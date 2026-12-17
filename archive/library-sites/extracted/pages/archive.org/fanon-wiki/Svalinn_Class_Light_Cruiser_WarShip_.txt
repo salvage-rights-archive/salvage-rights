@@ -1,0 +1,114 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Svalinn_Class_Light_Cruiser_(WarShip)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-17T01:33:07Z)
+TITLE: Svalinn Class Light Cruiser (WarShip)
+
+{{InfoBoxWarShip
+| image = [[FILE:Svalinn Light Cruiser (by Matt Plog 2020).jpeg|thumb|400px]]
+| name = '''''Svalinn-Class''''' Light Cruiser<ref>[https://bg.battletech.com/forums/index.php?topic=68348.msg1639135#msg1639135 Steve Cross posting on Forums for the stats for the Svalinn Light Cruiser (ATnT)]</ref>
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Irian Technologies (Company)<br>Shipyards of Clipperton (Location)
+| Use = Combatant <br> Escort Ship <br> Fighter Carrier <br> Fire Support
+| Tech Base = Clan Advanced
+| Cost = 12,048,398,000 C-bills
+| Introduced = 3005
+| Mass = 750,000 tons
+| Length = 703 Meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 5,000.0 tons Tons (12,500 Points)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 16
+| LF Battery = Yes
+| Armament = '''<u>Main Weaponry</u>'''
+*12x Armstrong II Series-325r<br>Heavy Naval Autocannons (NAC-35s)
+*12x Kreuss XX Type 9r<br>Heavy Naval Particle Cannons
+*4x Kreuss XV Type 7r<br>Medium Naval Particle Cannons
+*14x Maxell Series 7r<br>‘Starburst’ 45cm Naval Lasers
+*8x Type 22SR Mod 2r<br>Extended-Range Particle Projector Cannons
+*18x Series 7.5DS ER Large Lasers
+*22x Series 44.2SR Large Pulse Lasers
+*40x Type 11 “Protector” Anti-Missile System
+| Armor = <u>'''Lamellor Ferro-Carbide armor'''</u><br> <u>Fore</u>: 235<br><u>Fore-Left/Right</u>: 200/200<br><u>Aft-Left/Right</u>: 200/200<u>Aft</u>: 130
+| DropShip Capacity = 3
+| Small Craft/<br>AeroSpace Fighters = 12 / 36
+| Crew = 43 Officers <br> 156  Enlisted/non-rated <br> 53 Gunners <br> 85 Bay Personnel<br> 25 Battle Armor marines <br> 100 Marines
+| Grav Decks = 2 (100 Meters diameters)
+| Escape Pods/Life Boats = 25 / 15
+| Heat Sinks = 3150 (6,300‬) [[Double Heat Sinks]]
+| Structural Integrity = 80
+| BV (1.0) =
+| BV (2.0) = 120,071
+}}
+
+==<u>Overview</u>==
+The '''''Svalinn'''''-Class Light Cruiser is a replacement design created by Clan Snow Raven part of the fleet restoration plan set in the Zhukov AU. 
+
+*; Additionally : The ship was also introduced as part of the [[Alternate Timeline with Thanks]] fan story universe by Dragon Cat, whom created the background for the ship, Ship was originally designed by Steve Cross aka marauder648. History presented in this article only pretains to the Zhukov AU Ships.
+
+===<u>Deployment</u>===
+One of the biggest goals of the NELSON Project was not just the improvement of existing vessels but the construction of newer vessels for the future. It was clear that the extant ships wouldn't last forever, especially the older types like the Aegis class Heavy Cruisers. The new ''Typhon'' Destroyers would replace the old ''Essex II ''and ''Lola IIIs'', while the ''Nightlord'' would replace the old battleships. Still, something was missing: a ship that would occupy the spot between the destroyers and the “real”
+heavy cruisers. At first the Khans, the Admiralty, and the Scientist Caste considered restarting the production of either the ''Island'' or ''Mountain'' Frigates or the ''Belfast'' Light Cruisers for which they had all the specifications, but they didn't have the capacities to make the KF Cores and weapons necessary for those designs. After doing some research, however, the Scientists found a good source for KF Cores: the old ''Aegis''-class Heavy Cruisers of which the Ravens had quite a large
+number. Many of them were worn out, but the KF Cores only needed some reconditioning, so it was decided to proceed with a 750.000-ton vessel which would reuse the reactors and some of the weapons of ''Aegis'' while sourcing other equipment from a stricken ''McKenna''-class Battleship and decommissioned ''Potemkin'' Transport Cruisers. The first ship of the class, the CSR ''Svalinn'', was turned over to the Warrior Caste in early 3005.<br>
+
+----
+===<u>Weapons and Capacities</u>===
+
+The Svalinn’s 750.000-ton weight gave the Scientists a good amount tonnage to work with. The new Light Cruiser’s frame was a bit more reinforced than the ''Aegis’s'', allowing it to carry more armor. Clad in over 1000 tons of Lamellor Ferro-Carbide, it sported protection rarely found on a light cruiser, which allowed it to survive even heavy naval engagements intact. Only the cruiser’s rear armour was a bit on the thin side, although this was changed on later ships of the class. The ship’s main guns were
+a dozen Super-Heavy Naval Autocannons, all sourced from old ''Aegis'' Cruisers.
+
+This made the ''Svalinn'' especially dangerous at close ranges, giving it an edge over the unmodified vessels used by other Clans, and while dangerous at close ranges, it was equally strong at longer ranges. Its other main weapons were 12 Heavy Naval PPCs, of which eight were mounted in two quad turrets in the ship’s bow. A single salvo from these turrets could devastate almost everything up to cruiser-size with ease. On the first ships, these guns came mainly from the heavily damaged ''McKenna''-class Battleship SLS ''Hindenburg'', which had been used by the Ravens as a source for spare parts to keep the CSR ''James McKenna'' running. Other long-range weapons were four Medium Naval PPCs on the broadsides and fourteen 45cm Naval Lasers which were coupled to state-of-the-art anti-fighter targeting systems. For additional anti-fighter protection, the ship also carried a mixture of ER PPCs and ER Large  and Pulse Lasers in turrets around the hull, as well as the obligatory batteries of Anti-Missile Systems to defend it from Capital Missiles.
+
+Another important feature was the new transit drive system. The 1.5Gs of acceleration of the Aegis had been clearly too slow, so the new Lum Engine Works L4000 transit engines were chosen, propelling the ''Svalinn'' to a much more suitable acceleration of 2.5Gs. The Admiralty also demanded a large hangar for OmniFighters, so the ''Svalinn'' had enough space for three [[Stars]] of these machines, and it included launch catapults and a proper landing and recovery deck, something one would normally find on Battleships or dedicated carrier vessels. Another hangar carried five small craft, mainly the Ravens’ own advanced Moa. Like most Clan WarShips, the ''Svalinn'' also featured Lithium-Fusion Batteries for improved strategic mobility and a Mobile HPG System for fast, long-range communication with distant planets.
+
+====<u>Weapon Placement</u>====
+*;NOSE - : 4 x Naval PPC (Heavy), 4 x Naval PPC (Heavy)<br>5 x ER Large Lasers<br>5 Anti-Missile System (504 Shots)
+
+*;Front Right & Left (side) (per each firing arc) - : 2 x NAC/35 (100 Shots)<br>2 x NAC/35 (100 Shots)<br>3 x NL/45s<br>5 x Large Pulse Laser<br>5 Anti-Missile System (504 Shots)
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 2 x NAC/35 (100 Shots)<br>2 x NAC/35 (100 Shots)<br>2 x Naval PPC (Medium)<br>4 x ER PPCs<br>5 Anti-Missile System (504 Shots)
+
+*;AFT Right & Left (per each per firing arc) - : 2 x Naval PPC (Heavy)<br>2 x NL/45s<br>4 x ER Large Lasers<br>4 x Large Pulse Lasers<br>5 Anti-Missile System (504 Shots)
+
+*;AFT - : 4 x NL/45s<br>4 x ER Large Lasers<br>4 x Large Pulse Lasers<br>5 Anti-Missile System (504 Shots)
+----
+
+====<u>Additional Equipment</u>====
+*[[LF Battery]] - Allows for second jump when charged.
+*[[Mobile HPG]] - HPG Communication Suite
+
+==<u>Cargo</u>==
+*Bay 1: Fighters (30) with 5 doors        
+*Bay 2: Small Craft (12) with 1 doors        
+*Bay 3: Cargo (80,782.5 tons Cargo Capacity) with 2 doors
+----
+*<u>Wiki Note:</u>: This is was originally designed for TRO: Project Neptune, it has been shared to be part of the Alternate Universe with Thanks.
+
+==<u>Technical Information</u>==
+Tech Rating / Availability: : F/X-X-F-F
+Total Cost: 12,048,398,000 C-bills
+Battle Value: 120,071
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1j55TTF6tPgY_2RAb2Y-0rl6n4yfi0k4Z/view?usp=drive_link Svalinn Class Light Cruiser 2806 - MegaMek File]
+*[https://drive.google.com/file/d/17SbI1v4v7udxKVvp4hTzMhcwEqL3brsT/view?usp=drive_link Svalinn Class Light Cruiser 2806 - Record Sheet]
+*[https://drive.google.com/file/d/1SRAnRwDBZLEDalF9pca9WEn32es70-3d/view?usp=drive_link Svalinn Class Light Cruiser 2806 - Alpha Strike Data Card]
+
+==<u>Notes</u>==
+*'''Origin''' - Originally announced on Bg.Battletech.org/forums by marauder648 in 2020.  By 2024, Dragon Cat, the author of Alternate Timeline with Thanks whom collaborates with Dragon Cat in his universe, gave permission to use the ''Syalinn'' in is AU with own unique history being introduced 3130s vs 3005 as is in Zek universe. 
+
+*'''Image Note''' - The ''Syalinn'' was commissioned by Steve Cross to Matt Plog
+
+==<u>Bibliography</u>==
+* ''[[Alternate Timeline with Thanks]]'' (AU)
+* ''[[Technical Readout: Project Nelson]]'' (Zhukov AU)
+* ''Record Sheets: Project Neptune'' (Zhukov AU)
+
+==<u>References</u>==
+<references/>
+[[Category:Zhukov AU|Svalinn Class Light Cruiser]]
+[[Category:Works by Steve Cross|Svalinn Class Light Cruiser]]
+[[Category:Alternate Timeline with Thanks AU|Svalinn Class Light Cruiser]]
+[[Category:Large WarShips|Svalinn Class Light Cruiser]]
+[[Category:WarShipsCustom|Svalinn Class Light Cruiser]]

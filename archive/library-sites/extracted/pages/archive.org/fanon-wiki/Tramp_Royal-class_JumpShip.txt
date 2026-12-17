@@ -1,0 +1,12 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Tramp_Royal-class_JumpShip
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-07-26T18:27:54Z)
+TITLE: Tramp Royal-class JumpShip
+
+[[File:Tramp Jumpship.png|thumb|300x300px]]
+{{InfoBoxJumpShipSarna|title1=<i>Tramp Royal</i>-class JumpShip|manufacturer=O'Neil Yards|production_year=2754|type=Civilian JumpShip|tech_base=Inner Sphere|mass=250,000 tons|length=660 m|safe_thrust=0.1 g|max_thrust=0.15 g|fuel_(tons)=500|fuel_(days)=126.52|armament=8x ER Large Laser
+8x AMS|armor=31.5 tons Standard|crew=4 Officers<br />
+15 Crew<br />
+3 Gunners<br />
+10 Bay Personnel|cargo=Bay 1: 2 Small Craft/Fighters<br />Bay 2: Cargo (37 tons)<br />Bay 3: Cargo (37 tons)|escape_pods/life_boats=5/0|sail_diameter=1,135 m|lf_battery=Yes|dropship_capacity=4|grav_decks=1x 140 m}}A variant of the ''Tramp''-class JumpShip used by the SLDF Royal Dragoon Regiments, the ''Tramp Royal'' differs from the base design in its incorporation of both a fourth docking hardpoint and the inclusion of a Lithium-Fusion Battery.
+[[Category:JumpShipsCustom]]
+[[Category:Dust Devils AU]]

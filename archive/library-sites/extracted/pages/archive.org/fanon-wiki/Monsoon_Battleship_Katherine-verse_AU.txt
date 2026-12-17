@@ -1,0 +1,102 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Monsoon_(Battleship)_Katherine-verse_AU
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-09-20T19:50:27Z)
+TITLE: Monsoon (Battleship) Katherine-verse AU
+
+{{InfoBoxWarShip
+| image = [[File:Monsoon Battleship (space background).jpg|thumb|left|300px]]
+| name = '''''Monsoon-Class''''' Battleship, PPS ''Painkiller''
+| Fan Universe Associated With =  [[Katherine-verse AU]]
+| manufacturer = Clans /  Newgarge Yardship, SLS ''Shanghai''
+| Use = General Purpose Combatant <br> Flagship
+| Tech Base = Clan Advanced
+| Cost = 27,270,820,000 C-bills
+| Introduced = 3062
+| Mass =  1,310,000 tons
+| Length = 808 Meters
+| Sail Diameter = 1,144 meters 
+| Fuel = 4,284 Tons 
+| Burn Rate = 39.52
+| Safe Thrust = 2
+| Top Thrust = 3
+| Sail Integrity = 5
+| KF Drive Integrity = 26
+| LF Battery = No
+| Armament = '''Main Weaponry'''
+*8 Heavy Naval PPC 
+*16 Medium Naval PPC
+*16 NAC/20 
+*10 NAC/35
+*8 NL45
+*2 White Shark Capital Missile Launcher
+*10 Barracuda Capital Missile Launcher
+*35 ER Large Lasers
+| Armor = '''Standard Aerospace Armor''' <br> Nose: 269 <br> Fore Side: 222/222 <br> Aft Sides: 197/197 <br> 126
+| DropShip Capacity = 6
+| Small Craft/<br>AeroSpace Fighters = 10 / 30 
+| Crew = 102 Officers <br> 386 Enlisted/non-rated <br> 82 Gunners <br> 110 Bay Personnel <br> 25 Marines [[Battle Armor]] / [[Elementals]] 
+| Grav Decks = 3 (1 - 95 meter diameter, 1 - 65 meter, 1 - 65 mete diameter)
+| Escape Pods/Life Boats = 12 / 32
+| Heat Sinks = 3,413 (6,826)
+| Structural Integrity = 90
+| BV (1.0) =
+| BV (2.0) = 183,070<ref>[https://bg.battletech.com/forums/aerospace/pps-painkiller-monsoon-battleship/ PPS Painkiller, Monsoon Battleship (LF) BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of AlphaMirage, the '''''Monsoon'''''-Class Battleship, ''Painkiller'' is unique [[Clan]] refit of the ancient Terran Hegemony Battleship. The ship first appeared in AlphaMirage's Fan Stories set in the [[Katherine-verse AU]], notably in [[The Other War (Katherine-verse AU)|The Other War]] set in [[Clan Space]] in the early 3060s.
+
+==Class History==
+The eighth ''Monsoon'' battleship built by the [[Terran Hegemony]] THS ''Ukraine'' served admirably throughout the [[Age of War]] and won the Martial Olympiad in 2652. It mostly saw service in the Outworlds Alliance and was one of the participants of Amos Forlough's atrocities against the Alliance. The McKenna class took its place in the battle line and were deployed against the more militant Taurians and their vast fleet. 
+
+When the ''Monsoon'' class was retired it was one of the seven ''Monsoon'' Battleships sold to the [[Rim Worlds Republic]] Navy, renamed RWS ''Painkiller'', and upgraded on orders by Tadeo Amaris. It engaged the Lyran Commonwealth on a several occasions but was rarely deployed out of the Republic. During the Amaris Crisis it launched bombardment attacks on no less than four SLDF Castles Brian in the Terran Hegemony during the Amaris Crisis. As the Crisis continued however a junior officer Conrad Knox launched a mutiny against the Captain and other executives spacing them for war crimes.<br>
+
+Captain Knox launched attacks on the rest of the Republican Battlegroup taking advantage of the surprise attack to cripple three ''Lola II''-Class destroyers opening a salient for the SLDF to attack. Captain Knox's ship led assaults on Caspar SDS systems above Sirius, Procyon, and Rigil Kentares but the battleship was heavily damaged in the process. Damaged as it was it missed out on the actual invasion of Terra its holds instead supporting SLDF elements by guarding jumpships. ''Painkiller'' and another captured RWRN Monsoon ''Linsenmayer'' joined the Exodus Fleet accommodating belters and other space-bound colonists.<br> 
+
+Both were mothballed; the ''Painkiller'' around Circe, ''Linsenmeyer'' around Babylon prior to the [[Second Exodus]] and mostly stripped of useful materials. The ''Linsenmayer'' was lost during the [[Pentagon Civil War]] as it was not as damaged as the ''Painkiller''. When Admiral Stephen McKenna launched his campaign against the Spacers they were attempting to reactivate ''Painkiller'', but had to flee when the [[Snow Ravens]] moved to intercept. Ultimately the spacers were hunted down by [[Cloud Cobra]] SaKhan Rafe Kardaan who believed they were truly defeated. All were forcibly reincorporated into the Clans with a large number joining Mongoose. [[Star Captain]] Sava Knox (genemother to Alanah Knox, last [[SaKhan]] of Mongoose) led the task force that took control of the Circe Naval Cache and was a participant in SABLE SUN.<br> 
+
+The Mongooses defended it vigorously while using it to make her clan a potent naval power. Ultimately when the Mongooses were Absorbed by the [[Smoke Jaguars]] the ''Painkiller'' was joined by other heavily damaged warships still in Mongoose colors. In 3060 on the eve of the [[Great Refusal]] former Mongoose spacers from the ''Newgrange''-Class [[YardShip]], SLS ''Shanghai'' along with a group of rogue [[Fire Mandrills]] salvaged it and began to bring the infamous ship back to life. During the [[Wars of Sundering]] it repelled Snake Alliance warships and ensured the Lang Zhenzu system's independence and safety. Post Wars of Sundering it is the largest Clan Warship still in operation serving the new Pentagon Alliance but, like most other warships has been laid up in the yard for repairs most of the time.<br>
+
+==Canonity==
+This variant has never existed in canon. However, the Monsoon class itself is canon.
+
+==Armament and Equipment==
+The Painkiller and liker sisterships when first built for the Hegemony were moderately well armed Battleships from the ''Age of War Era'' until their replacedment during the [[Reunification War]] on behave of the newly form [[Star League]].
+
+Moderate range combatant, finding most it's firepower in it's broadsides, ship relies on it's array of Naval PPCs & White Shark Capital Missiles in it's nose and broadsides for range attacks as it closes. As ''Painkiller'' closes in on it's target and hammer it with it's 8 Class 35 Naval Autocannons.  It's nose and sides were not neglected, with small Medium Naval PPCs, Smaller Class 20 Naval Autocannons handle targets in it's nose, while only array Naval PPCs are found aft.
+
+Arguably the ship's principle weakness is it's smallcraft defenses, as it relies on small number of Barracuda missiles launchers, and Laser based Anti-Aerospace weapons dot the hull providing protection from Aerospace fighters and [[dropships]]. 
+
+The Feral is fitted with  1,243 tons of Ferro-carbide Armor, giving it considerable armor protection, superior the early Lola III.  The ship's armor placement has slight increase armor protection in Nose, while rest of the Battlecruiser's armor is almost evenly placed, with 10 percent reduction to the aft. 
+
+===Weapon Placement===
+*;Nose : x4 Medium NPPC <br>  x3 NAC/20 (60 rounds) <br> x2 Killer Whale - Capital Missile Launchers (20 Missiles) <br> x3 ER Large Lasers 
+
+*;Forward Right/Left Sides : x4 Medium NPPC <br> x3 NAC/30 (60 rounds) <br> x2 Killer Whale - Capital Missile Launchers (20 Missiles) <br> x3 ER Large Lasers
+
+*;Broadside Right/Left : x2 NAC/35 (40 rounds) <br> x2 NAC/35 (40 Rounds) <br> x2 NAC/35 (40 Rounds) <br> x2 NAC/35 (40 Rounds) <br> x2 Barracuda - Capital Missile Launchers (20 Missiles) <br> x4 ER Large Lasers 
+
+*;Aft (Rear) Right/Left Sides : x2 NAC/30 (100 rounds) <br> x4 NL/55 <br> x2 Barracuda Capital Missile Launchers (20 Missiles) <br> x3 Large Pulse Lasers <br> 2 LB-10X Autocannons (20 Rounds) <br> x4 AMS (48 Rounds) 
+
+*; Aft : x4 Medium NPPC <br> x3 NAC/20 (60 rounds) <br> x5 ER Large Lasers 
+
+==Cargo==
+*Bay 1:  Fighter (30)            2 Doors                                 
+*Bay 2:  Small Craft (10)        2 Doors                              
+*Bay 3:  Cargo (233127.0 tons)   2 Doors                                     
+
+==Notes==
+*The Clan variant of the ''Monsoon''-Class Battleship was originally posted on the official BattleTech Forums.<ref>[https://bg.battletech.com/forums/aerospace/pps-painkiller-monsoon-battleship/ PPS Painkiller, Monsoon Battleship - WarShip - on Bg.Battletech Forums.]</ref>
+
+*Fan art was used due to lack of what appearance of the ship is. However, due to this being a refit of the original ship, this image is similar to enough to be a close match what it would have been.
+
+==Bibliography==
+*[[The Other War (Katherine-verse AU)|The Other War]]
+*[[Fleet Admiral's Guide to the Inner Sphere (Katherine-verse)]]
+
+==References==
+<references/>
+[[Category:Works by AlphaMirage]]
+[[Category:Large WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Katherine-verse AU]]
+[[Category:Individual Ships]]

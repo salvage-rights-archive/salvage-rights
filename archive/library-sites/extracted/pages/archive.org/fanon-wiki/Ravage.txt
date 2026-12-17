@@ -1,0 +1,47 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ravage
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-11-01T13:48:52Z)
+TITLE: Ravage
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+|image= Ravage.jpg
+|name= Ravage
+|manufacturer= [[Arc-Royal Mech Industries]]
+|model= Prime
+|class= Assault
+|cost= 25,994,800 C-Bills
+|mass= 95
+|chassis= SS Endo Assault 
+Endo-Steel
+|armor= Royal Standard-7 Standard
+|engine= 380 Heavy Force XL
+|speed= 64.8
+|jumpjets= None
+|armament= Prime Configuration 
+*4 x [[ER Large Laser]]s 
+*2 x [[LRM-10]]s 
+*2 x [[ER Medium Laser]]s
+|BV (1.0)= ???
+|BV (2.0)= 2,996
+}} 
+
+
+
+==Description==
+With the Wolves-In-Exile building up their touman again after their own Exodus, they needed a long range mech that was good for assault. They were specific about it too. They wanted a good mech with a respectable missile package, but in order for the mech to stay in the fight for long, its main punch had to be energy weapons. The result was the Ravage. Parts from different mechs have been reverse engineered by the Wolves-In-Exile to make the Ravage chassis. Most notably the [[Executioner]], [[Dire Wolf]], and [[Timber Wolf]].
+
+==Armament==
+In weighing ninety five tons and protected by sixteen and a half tons of armor, the Ravage has an impressive long range punch with two [[LRM-10]]s, four [[Extended Range Large Laser]]s, and in case an enemy closes in, two [[Extended Range Medium Laser]]s. Twenty seven [[double heat sinks]] keep the mech cool no problem.
+
+==Variants==
+
+
+==References==
+Technical Readout: 3096
+<references />
+
+
+==Bibliography==
+
+
+Categories: [[BattleMechs]] | [[95 ton BattleMechs]] | [[Clan Wolf-In-Exile BattleMechs]] | [[Assault BattleMechs]] | [[Clan BattleMechs]]

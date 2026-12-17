@@ -1,0 +1,314 @@
+<HTML>
+<HEAD>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+browserName = navigator.appName;
+browserVer = parseInt(navigator.appVersion);
+
+// Image class isn't supported by MSIE 3.x and NN 2.x. 
+
+if (((browserName == "Netscape") && (browserVer >= 3)) || ((browserName == "Microsoft Internet Explorer") && (browserVer >= 4))) useImages = "1";
+else useImages = "0";
+
+if (useImages == "1")
+{
+  news_on = new Image;
+  news_on.src = "images/k_news_a.gif";  
+
+  news_off = new Image;
+  news_off.src = "images/k_news.gif";  
+
+  city_on = new Image;
+  city_on.src = "images/k_city_a.gif";  
+
+  city_off = new Image;
+  city_off.src = "images/k_city.gif";  
+  
+  project_on = new Image;
+  project_on.src = "images/k_project_a.gif";  
+
+  project_off = new Image;
+  project_off.src = "images/k_project.gif";  
+ 
+  board_on = new Image;
+  board_on.src = "images/k_board_a.gif";  
+
+  board_off = new Image;
+  board_off.src = "images/k_board.gif"; 
+  
+  files_on = new Image;
+  files_on.src = "images/k_files_a.gif";  
+
+  files_off = new Image;
+  files_off.src = "images/k_files.gif";  
+
+  links_on = new Image;
+  links_on.src = "images/k_links_a.gif";  
+
+  links_off = new Image;
+  links_off.src = "images/k_links.gif";   
+  
+  as_on = new Image;
+  as_on.src = "images/k_as_a.gif";  
+
+  as_off = new Image;
+  as_off.src = "images/k_as.gif";   
+  
+  cont_on = new Image;
+  cont_on.src = "images/k_cont_a.gif";  
+
+  cont_off = new Image;
+  cont_off.src = "images/k_cont.gif";
+}
+
+function ButtonOn(buttonId)
+{
+	 if ((document.images) && (useImages == "1"))
+	 {
+  		imgOn = eval(buttonId + "_on.src");
+ 		document.images[buttonId].src = imgOn;
+	
+ 	}
+}
+
+function ButtonOff(buttonId)
+{
+	 if ((document.images) && (useImages == "1"))
+ 	{
+  		imgOff = eval(buttonId + "_off.src");
+   		document.images[buttonId].src = imgOff;
+	
+ 	}
+}
+//-->
+</SCRIPT>
+
+<TITLE>BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Правила BattleTech</TITLE>
+<LINK REL="stylesheet" TYPE="text/css" HREF="my_bt.css">
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1251">
+<META NAME="keywords"
+CONTENT="Battletech BattleTech Книги Books Sourcebook Rulebook Technical Readout Правила Ангар MechWarrior Оленегорск Мурманск Olenegorsk Murmansk">
+<META NAME="description"
+CONTENT=" BattleTech Univers. Cайт города Оленегорска.">
+</HEAD>
+
+<BODY BGCOLOR="#000000" TEXT="#CCCCCC" LINK="#FF0000" VLINK="#CC0000" ALINK="#FFFF00">
+<TABLE WIDTH="750" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="CENTER">
+  <TR> 
+    <TD COLSPAN="5"><IMG SRC="images/b_tech.jpg" WIDTH="750" HEIGHT="80" ALT="BattleTech" BORDER="0"></TD>
+  </TR>
+  <TR> 
+    <TD HEIGHT="5" COLSPAN="5"></TD>
+  </TR>
+  
+  <TR> 
+    <TD WIDTH="162" VALIGN="TOP" BACKGROUND="images/vert_l.jpg"> 
+      <TABLE WIDTH="162" BORDER="0" CELLSPACING="1" CELLPADDING="0">
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_hist.html">История</A></TD>
+        </TR>
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_rule.html">Правила</A></TD>
+        </TR>
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_book.html">Книги</A></TD>
+        </TR>
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_gall.html">Галерея</A></TD>
+        </TR>
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_hangar.html">Ангар</A></TD>
+        </TR>
+         <TR>
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_link.html">Ссылки</A></TD>
+        </TR>
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="btech_down.html">Download</A></TD>
+        </TR>
+        <TR> 
+          <TD CLASS="Menu_line" HEIGHT="21">&nbsp;</TD>
+        </TR>
+        <TR> 
+          <TD BACKGROUND="images/bt_menu.gif" CLASS="Menu_line" HEIGHT="21"><A HREF="../index.html">Оленегорск</A></TD>
+        </TR>
+      </TABLE>
+      <BR>
+      <P> 
+        <!--begin of Top100-->
+        <A HREF="http://top100.rambler.ru/top100/"> <IMG SRC="http://counter.rambler.ru/top100.cnt?246929" ALT="Rambler's Top100" WIDTH=1 HEIGHT=1 BORDER=0 ALIGN="top"></A> 
+        <!--end of Top100 code-->
+      </P>
+    </TD>
+    <TD WIDTH="5">&nbsp;</TD>
+    <TD WIDTH="448" VALIGN="TOP" CLASS="body_text"> 
+      <P CLASS="Body_subtitle"><A NAME="up"></A><A NAME="up"></A>Правила BattleTech® 
+        Universe... <BR>
+        Введение</P>
+      <P>Почти тысячу лет люди путешествовали в дальние уголки пространства, колонизировали 
+        тысячи миров и создавали межзвездные альянсы. Из них сформировались пять 
+        огромных звездных империй, владения которых образовали так называемую 
+        Внутреннюю Сферу (Inner Sphere).<BR>
+        Внутренняя Сфера была разделена. Правящие династии постоянно воевали за 
+        подчинение себе колонизированных миров со значительными ресурсами. Результатом 
+        этой титанической борьбы стала разработка боевых роботов: гигантских, 
+        человекоподобных машин, начиненных смертоносным оружием. После 25 века 
+        эти ходячие танки властвовали на полях сражений. Боевые роботы и их опытные 
+        пилоты навсегда изменили понятие боя.<BR>
+        Из-за непрекращающихся конфликтов Внутренняя Сфера устала от войн. В 2571 
+        году пять ее главных домов объединились в Звездную Лигу (Star League). 
+        Эта федерация возглавлялась Первым Лордом и обслуживалась его собственной 
+        армией. В последующие две сотни лет Звездная Лига принесла во Внутреннюю 
+        Сферу мир и процветание.<BR>
+        В 2751 году, неожиданная смерть Первого Лорда оставила Звездную Лигу на 
+        попечении ребенка. Юный Ричард Камерон формально был главой, но реальная 
+        власть была сосредоточена в руках пяти Лордов-Консулов. Честолюбивые и 
+        недоверчивые, они интриговали друг против друга, пока дьявольский гений 
+        по имени Стефан Амарис не проник в доверчивое сердце Ричарда. В 2766 году 
+        Амарис убил Ричарда и взял под контроль Звездную Лигу, совершив кровавый 
+        переворот.<BR>
+        Силы Обороны Звездной Лиги (Star League Defense Forces) под командованием 
+        выдающегося генерала Александра Керенского отказалась признать главенство 
+        Амариса. В течение тринадцати лет они боролись с ним в изнурительной гражданской 
+        войне, ставшей самым крупнейшим конфликтом, среди всех известных человечеству, 
+        до и после. Войска Керенского победили, но ужасной ценой. В хаосе, который 
+        за этим последовал, каждый Лорд-Консул решил стать Первым Лордом и несмотря 
+        на усилия Керенского удержать их вместе, Звездная Лига распалась в 2781 
+        году.<BR>
+        Неспособный остановить надвигающийся конфликт, Керенский обратился к своим 
+        солдатам с призывом присоединиться к нему и покинуть Внутреннюю Сферу. 
+        Около 80 процентов армии Звездной Лиги отозвалось на призыв Керенского 
+        построить Звездную Лигу, где-нибудь далеко, за пределами исследованной 
+        вселенной. В 2784 году Керенский и его последователи покинули свои дома 
+        и скрылись в неотмеченном на карте месте, полагая что, никогда не вернутся 
+        обратно.<BR>
+        Война следовала за войной. После драматического ухода Керенского, в последующие 
+        три столетия Дома Внутренней Сферы дрались друг с другом в напрасной надежде 
+        завоевать власть над вселенной. Эти Наследные Войны создавали новые альянсы 
+        и стоили Внутренней Сфере драгоценных и незаменимых технологий. Постоянно 
+        меняя свои взгляды, Лорды осознали, что величайшие враги, которых они 
+        когда-либо встречали, были они сами.<BR>
+        Они ошиблись.<BR>
+        В то время, когда Внутренняя Сфера опускалась в варварство, последователи 
+        Керенского построили новое общество в суровых условиях окружающей среды 
+        за пределами исследованного пространства. Они разработали жесткую кастовую 
+        систему, предназначенную для создания исключительных воинов. В течение 
+        трех веков разделенные на касты Кланы Керенского были объединены<BR>
+        одной идеей: когда настанет время, они вернутся домой, и завоюют Внутреннюю 
+        Сферу. Они будут &quot;спасителями&quot; человечества, построив Звездную 
+        Лигу на свой лад. В 3048 году руководство Кланов решило, что настало время 
+        начать свое вторжение. Со своими мощными Мехами (Mechs) и высококлассными 
+        МехВоинами (MechWarriors) они быстро продвигались по направлению к Терре, 
+        колыбели человечества.<BR>
+        Столкнувшись с общим врагом, Дома Внутренней Сферы объединились против 
+        него. Но их вера была слабой, а их неоперившиеся альянсы не внушали доверия. 
+        Кланы тоже соперничали друг с другом за честь первыми достигнуть Терры. 
+        Но эти внутренние трения были ничто по сравнению с войной, развернувшейся 
+        между Кланами и Домами Внутренней Сферы.<BR>
+        Дом против Дома, Клан против Клана или Дом против Клана - всюду была война. 
+        Как командир сил боевых роботов, ты должен перехитрить, пересилить своего 
+        врага, чтобы взять верх на поле боя. Твой мех готов взять верх -готов 
+        ли ты вести его?<BR>
+      </P>
+      <P><A HREF="btech_rule.html"><IMG SRC="images/back.gif" WIDTH="11" HEIGHT="11" ALT="Обратно. Правила" BORDER="0"></A> 
+        |&nbsp;<A HREF="btech_rule_1.html#up"><IMG SRC="images/up.gif" WIDTH="11" HEIGHT="11" BORDER="0" ALT="Наверх"></A></P>
+      <P><A HREF="btech_hist.html">История</A> | <A HREF="btech_rule.html">Правила</A> 
+        | <A HREF="btech_book.html">Книги</A> | <A HREF="btech_gall.html" TARGET="_blank">Галерея</A> 
+        | <A HREF="btech_hangar.html">Ангар</A> | <A HREF="btech_link.html">Ссылки</A> 
+        | <A HREF="../index.html">Оленегорск</A></P>
+      <DIV ALIGN="CENTER"> 
+        <P><SPAN CLASS="Body_table_title">КАК С НАМИ СВЯЗАТЬСЯ</SPAN><BR>
+          <IMG SRC="images/mailto.gif" WIDTH="14" HEIGHT="10"> 184530, Мурманская 
+          обл., г. Оленегорск. А/Я 223<BR>
+          <A HREF="Mailto:anubis_z@mail.ru"> anubis_z@mail.ru</A> <BR>
+        </P>
+      </DIV>
+      <P> 
+        <!-- SpyLOG v2 f:0211 -->
+        <SCRIPT LANGUAGE="javascript"> 
+u="u1103.34.spylog.com";d=document;nv=navigator;na=nv.appName;p=1; 
+bv=Math.round(parseFloat(nv.appVersion)*100); 
+n=(na.substring(0,2)=="Mi")?0:1;rn=Math.random();z="p="+p+"&rn="+rn;y=""; 
+y+="<a href='http://"+u+"/cnt?f=3&p="+p+"&rn="+rn+"' target=_blank>"; 
+y+="<img src='http://"+u+"/cnt?"+z+ 
+"&r="+escape(d.referrer)+"&pg="+escape(window.location.href)+"' border=0 width=88 height=31 alt='SpyLOG'>"; 
+y+="</a>"; d.write(y);if(!n) { d.write("<"+"!--"); }//--></SCRIPT>
+        <NOSCRIPT> <A HREF="http://u1103.34.spylog.com/cnt?f=3&p=1" TARGET=_blank> 
+        <IMG SRC="http://u1103.34.spylog.com/cnt?p=1" ALT='SpyLOG' BORDER='0' WIDTH=88 HEIGHT=31 ALIGN="absmiddle" > 
+        </A></NOSCRIPT> 
+        <SCRIPT LANGUAGE="javascript1.2"><!-- 
+if(!n) { d.write("--"+">"); }//--></SCRIPT>
+        <!-- SpyLOG -->
+        <!--begin of Top100 logo-->
+        <A HREF="http://top100.rambler.ru/top100/" TARGET="_blank"> <IMG SRC="http://images.rambler.ru/top100/banner-88x31-rambler-gray2.gif" ALT="Rambler's Top100" WIDTH=88 HEIGHT=31 BORDER=0></A> 
+        <!--end of Top100 logo -->
+        <!--Rating@Mail.ru COUNTER--><SCRIPT LANGUAGE="JavaScript"><!--
+d=document;a='';a+=';r='+escape(d.referrer)
+js=10//--></SCRIPT><SCRIPT LANGUAGE="JavaScript1.1"><!--
+a+=';j='+navigator.javaEnabled()
+js=11//--></SCRIPT><SCRIPT LANGUAGE="JavaScript1.2"><!--
+s=screen;a+=';s='+s.width+'*'+s.height
+a+=';d='+(s.colorDepth?s.colorDepth:s.pixelDepth)
+js=12//--></SCRIPT><SCRIPT LANGUAGE="JavaScript1.3"><!--
+js=13//--></SCRIPT><SCRIPT LANGUAGE="JavaScript"><!--
+d.write('<a href="http://top.mail.ru/jump?from=201486"'+
+' target=_top><img src="http://top.list.ru/counter'+
+'?id=201486;t=70;js='+js+a+';rand='+Math.random()+
+'" alt="Рейтинг@Mail.ru"'+' border=0 height=31 width=38></a>')
+if(js>11)d.write('<'+'!-- ')//--></SCRIPT><NOSCRIPT><A
+TARGET=_top HREF="http://top.mail.ru/jump?from=201486"><IMG
+SRC="http://top.list.ru/counter?js=na;id=201486;t=70"
+BORDER=0 HEIGHT=31 WIDTH=38
+ALT="Рейтинг@Mail.ru"></A></NOSCRIPT><SCRIPT LANGUAGE="JavaScript"><!--
+if(js>11)d.write('--'+'>')//--></SCRIPT><!--/COUNTER--><!-- HotLog -->
+<SCRIPT LANGUAGE="javascript">
+hotlog_js="1.0";
+hotlog_r=""+Math.random()+"&s=112729&im=34&r="+escape(document.referrer)+"&pg="+
+escape(window.location.href);
+document.cookie="hotlog=1; path=/"; hotlog_r+="&c="+(document.cookie?"Y":"N");
+</SCRIPT><SCRIPT LANGUAGE="javascript1.1">
+hotlog_js="1.1";hotlog_r+="&j="+(navigator.javaEnabled()?"Y":"N")</SCRIPT>
+<SCRIPT LANGUAGE="javascript1.2">
+hotlog_js="1.2";
+hotlog_r+="&wh="+screen.width+'x'+screen.height+"&px="+
+(((navigator.appName.substring(0,3)=="Mic"))?
+screen.colorDepth:screen.pixelDepth)</SCRIPT>
+<SCRIPT LANGUAGE="javascript1.3">hotlog_js="1.3"</SCRIPT>
+<SCRIPT LANGUAGE="javascript">hotlog_r+="&js="+hotlog_js;
+document.write("<a href='http://click.hotlog.ru/?112729' target='_top'><img "+
+" src='http://hit5.hotlog.ru/cgi-bin/hotlog/count?"+
+hotlog_r+"&' border=0 width=88 height=31 alt=HotLog></a>")</SCRIPT>
+<NOSCRIPT><A HREF=http://click.hotlog.ru/?112729 TARGET=_top><IMG
+SRC="http://hit5.hotlog.ru/cgi-bin/hotlog/count?s=112729&im=34" BORDER=0 
+WIDTH="88" HEIGHT="31" ALT="HotLog"></A></NOSCRIPT>
+<!-- /HotLog -->
+
+      </P>
+    </TD>
+    <TD WIDTH="5">&nbsp;</TD>
+    <TD WIDTH="130" VALIGN="TOP" CLASS="r_body"> <IMG SRC="images/bt_rule.jpg" WIDTH="130" HEIGHT="184"> 
+      <B> <A HREF="btech_rule_1_1.html">BattleTech основные правила</A></B><BR>
+      <B><A HREF="btech_rule_1_2.html">BattleTech Уровень Два</A></B> 
+      <BR>
+      <BR>
+      <P ALIGN="CENTER"><A HREF="btech_map.html"><IMG SRC="images/bt_map.gif" WIDTH="100" HEIGHT="50" BORDER="0" ALT="Карта сайта"></A> 
+      <P>&nbsp; 
+  </TR>
+  <TR> 
+    <TD HEIGHT="5" COLSPAN="5" CLASS="body_text"> 
+      <DIV ALIGN="CENTER">Оптимизировано для просмотра в IE 4.0 800x600, лучше 
+        в 1024x768 :)&nbsp;</DIV>
+    </TD>
+  </TR>
+  <TR> 
+    <TD HEIGHT="5" COLSPAN="5"></TD>
+  </TR>
+  <TR> 
+    
+    <TD HEIGHT="17"  CLASS="autor" COLSPAN="5">Зубо Дмитрий, © 2000-2003. Последние 
+      изменения 
+      <!-- #BeginDate format:Ge1 -->06.06.2003<!-- #EndDate -->
+      . </TD>
+  </TR>
+</TABLE>
+</BODY>
+</HTML>

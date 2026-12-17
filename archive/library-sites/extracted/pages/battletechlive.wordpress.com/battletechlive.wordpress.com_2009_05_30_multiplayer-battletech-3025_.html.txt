@@ -1,0 +1,179 @@
+SOURCE URL: http://battletechlive.wordpress.com/2009/05/30/multiplayer-battletech-3025/
+CAPTURE: 20091112181710
+
+Multiplayer Battletech 3025 « Battletech Live 
+
+ Battletech Live 
+
+ Online, Turn-Based Battletech – Development Logs
+
+ Home 
+
+ About 
+
+ Getting Started 
+
+ Milestones 
+
+ World Builder 
+
+ Multiplayer Battletech 3025 
+
+ I was looking for artwork today and came across something called “Multiplayer Battletech 3025″.  Apparently, Electronic Arts was in development of a multiplayer Battletech game that may have been similar to what I’m working on, but their project was terminated in 2001, which is really too bad because it doesn’t look half bad at all.
+
+ May 30, 2009 - 
+
+ Posted by 
+ Charles Shoults | 
+ Project Development |
+ |
+ No Comments Yet 
+
+ No comments yet.
+
+ Leave a comment
+
+ Click here to cancel reply. 
+
+ Name (required) 
+
+ E-mailE-mail (required - will not be published) 
+
+ Website 
+
+ XHTML: You can use these tags: <a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <pre> <del datetime=""> <em> <i> <q cite=""> <strike> <strong> 
+-->
+
+ Notify me of follow-up comments via email. 
+
+ « Previous | Next » 
+
+ About 
+
+ Battletech Live is the child project of Charles R. Shoults, a Creative department System Administrator in Sidney, Nebraska.  The project came about one day in 2006 during a chat session with an old friend in Oklahoma City.  Chris Butler and Charles Shoults were friends and former roommates and discussion moved toward finding a way to play the table top Battletech game even though High School friends now lived in different states.
+
+ Development began using Visual Studio 2005 from Microsoft and written for Visual Studio.  battletech.cshoults.com was created, hosted by Jatol.com and widely-used discussion forum was created for all persons involved to keep contact and share ideas.  Progress was made up to the point of having a working map, on which a 2D marker could be moved around and the range between hexes determined.  However, the project was eventually suspended, in part due to frustration over the limitations of the platform and also to the destruction of Jatol and the disappearance of it’s owner.  Now, without a home, the developer and creative consultants went into theory mode all wanted a way to remove the operating system from the equation.  Relying on .NET Framework and problematic updates just didn’t work.  A way needed to be found to open up the idea to Linux and Mac users as well as having an Internet-connected application for low-bandwidth environments.
+
+ About a year later, information about Adobe Air began to surface and the capabilities of Flash and Flex Builder began to rejuvinate the project.  Design work resumed as a basement project of a home server and was eventually moved to a registered domain and became http://www.battletech-live.net 
+
+ Categories
+
+ Select Category 
+ General 
+ Model Rendering Tests 
+ Project Development 
+ World Builder 
+
+ Pages
+
+ About 
+
+ 1. Flash Front End 
+
+ 2. Database Connections 
+
+ 3. Graphics Engine 
+
+ 4. Notifications 
+
+ 5. Mercenaries 
+
+ Opener 
+
+ Getting Started 
+
+ 1. The Registration Process 
+
+ 2. Logging In 
+
+ Milestones 
+
+ World Builder 
+
+ Blogroll
+
+ Catalyst Game Labs, Classic Battletech 
+
+ Facebook Group 
+
+ MechWarrior: Living Legends Total Conversion 
+
+ Game
+
+ Battletech Live 
+
+ MechWarrior: Living Legends 
+
+ Meta
+
+ Log in 
+
+ Entries RSS 
+
+ Comments RSS 
+
+ WordPress.com 
+
+ May 2009 
+
+ S 
+ M 
+ T 
+ W 
+ T 
+ F 
+ S 
+
+ « Apr 
+
+ Jun » 
+
+   1 2 
+
+ 3 4 5 6 7 8 9 
+
+ 10 11 12 13 14 15 16 
+
+ 17 18 19 20 21 22 23 
+
+ 24 25 26 27 28 29 30 
+
+ 31 
+
+ Archives
+
+ October 2009 
+
+ September 2009 
+
+ August 2009 
+
+ July 2009 
+
+ June 2009 
+
+ May 2009 
+
+ April 2009 
+
+ March 2009 
+
+ February 2009 
+
+ January 2009 
+
+ December 2008 
+
+ Catalyst Game Labs 
+
+ Catalyst Game Labs At NeonCon October 28, 2009 Randall N. Bills (Catalyst Game Labs Managing Developer) and Matthew Grau (from WildFire, the creator of CthulhuTech) will be attending NeonCon in Las Vegas, from November 5th to the 8th. Matthew will be running the CthulhuTech RPG while Randall will be running a host of new casual games soon-to-be-published by Catalyst Game Labs, such as [...] Randall Bills 
+
+ Blog Stats
+
+ 2,016 hits
+
+ Site info
+
+ Battletech Live 
+
+ Theme: Andreas04 by Andreas Viklund . Blog at WordPress.com .

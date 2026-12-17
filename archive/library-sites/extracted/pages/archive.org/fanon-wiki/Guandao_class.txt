@@ -1,0 +1,74 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Guandao_class
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-04-23T16:07:32Z)
+TITLE: Guandao class
+
+{{InfoBoxWarShip
+| image = ???
+| name = Guandao class
+| manufacturer = 
+| Use = Frigate
+| Tech Base = Star League
+| Cost = ??? C-bills
+| Introduced = 2948
+| Mass = 575,000
+| Length = 548 m
+| Sail Diameter = ???
+| Fuel = 3,500 tons
+| Burn Rate = 39.52
+| Safe Thrust = 2G
+| Top Thrust = 3G
+| Sail Integrity = 4
+| KF Drive Integrity = 11
+| LF Battery = No
+| Armament = 1 x Heavy NPPC
+<br>3 x Medium NPPCs
+<br>11 x NL45s
+<br>7 x NL35s
+<br>8 x PPCs
+<br>16 x Large Lasers
+<br>16 x Medium Lasers
+| Armor = 400 tons of Standard
+| DropShip Capacity = 2
+| Aerospace Fighter Capacity = 12 with 6 launch doors
+| Crew = 288
+| Marines = 100
+| Passengers = 30
+| Grav Decks = 1
+| Escape Pods/Life Boats = 12/20
+| Heat Sinks = 2,583 Single Heat Sinks
+| Structural Integrity = 35 
+| Cargo Capacity=225,064 tons
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+
+
+
+==Description==
+
+The Guanado class was an early frigate model designed by shipwrights of the [[Capellan Confederation]]. It was meant to engage hostile warships attempting to engage the larger Du Shi Wang class battleships from the flanks and rear, to keep hostile fighters and dropships from engaging the larger warships of the Capellan fleet, and to escort convoys through contested or pirate infested areas. 4 were still in service when the First Succession War broke out and another 5 were recommissioned from storage but none survived the conflict with the final pair being lost alongside the last of the Capellan controlled Du Shi Wang class vessels.
+
+
+
+
+==Armament==
+For Anti-warship purposes the Gunando class has a single heavy Naval PPC, 3 NL35s and an NL45 in the nose. The fore and aft left and right bays each contain a NL45 and an NL35 while each broadside bay carries a medium Naval PPC, and 2 NL45s. Finally the aft bay contains one medium Naval PPC, and 2 NL45s Each bay also carries a single PPC, and pairs of medium and large lasers for use against hostile fighters.
+
+==Cargo==
+
+Fully loaded the vessel carries 12 aerospace fighters with 6 launch doors and 225,064 tons of cargo
+
+==Variants==
+After being decomissioned some were used as test beds for new technologies such as double heatsinks and improved armor types
+
+==What if Warships remained?==
+
+In this setting more Guanado class vessels were reactivated during the First Succession War. After that war the class became a popular Capellan export vessel becoming common among  Mercenary units that have served the Capellans, pirate bands and rebels in the Capellan March
+
+==References==
+<references />
+[[Category:WarShipsCustom]]
+[[Category:User: Roguestar]]
+[[Category:Small WarShips]]

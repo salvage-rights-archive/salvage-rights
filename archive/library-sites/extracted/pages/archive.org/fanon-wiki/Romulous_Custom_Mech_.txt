@@ -1,0 +1,39 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Romulous_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:47:12Z)
+TITLE: Romulous (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Romulous
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan 'Mech Works
+| model = ROM 1.1
+| class = Heavy
+| cost = 16,432,938
+| mass = 75 tons
+| chassis = [[Endo Steel]]
+| armor = [[Ferro Fibrous]]
+| engine = 300 XL
+| speed =
+Walk: 43.2 km/h
+Max: 64.8 km/h
+| jumpjets = 4
+| armament = 
+*1 [[Ultra AC/20]]
+*1 [[Gauss Rifle]]
+*2 [[Medium Pulse Laser]]s
+*1 [[ER Small Laser]]
+| BV (1.0) = 2,612
+| BV (2.0) = 2,691
+}}
+
+==Description==
+One of a pair of designs known as the two brothers.  This 'Mech, while lighter, carries the same loadout as its bigger brother.  The only difference between the two 'Mechs is the amount of armor that the machines carry.
+
+==Armament==
+
+
+==Variants==
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/CO-O1_Frosty
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-07-14T13:55:45Z)
+TITLE: CO-O1 Frosty
+
+{{InfoBoxBattleMechCustom
+| image = 
+| name = '''Frosty'''
+| designer = cdunn92788
+| manufacturer = DWMD 
+| model =CO-O1
+| class =Heavy BattleMech
+| cost =
+| mass =60
+| chassis =[[Endosteel]]
+| armor = [[Ferro Fibrous]]
+| engine =[[Fusion Engine]]
+| speed =56.0 km/h (Walk) <br/> 86.4 km/h (Run)
+| jumpjets = None
+| armament =
+*x1 [[Light Gauss Rifle]]
+*x2 [[Medium laser]]
+| BV (2.0) =
+}}
+
+==Description==
+Creation resulting in a near death experience during a hunting expedition on the desert planet Khartoom, one of DWMD lead engineers, Carl Marold, decided to build a mech that not just ran cool but was one of the coolest running mechs in the Inner Sphere.  The ''Frosty'' is the heavier companion Mech to the lighter ''[[SNM-7 Snowman|Snowman]]'' scout mech. Using it's C3 Master computer, a MechWarrior using the ''Forsty'' acts as a sniper, working in concert with the ''Snowman'', where he is spotting targets for the Mech.
+
+==Equipment and Capabilities==
+Built around the widely available C3 computer the Frosty is designed to anchor a C3 lance. In fact DWMD built a whole wing to build a lance comprised of C3 mounting mechs. With its above average speed and a main weapon that can hit targets at extreme ranges the Frosty is tailor made to carry a [[C3 Master Computer]]. The two medium lasers were put in to back the Gauss Rifle up. Designed to be operated in extremely hot environments, the Frosty is extremely cool running. In fact the [[TSM]] was installed to make the Frosty more dangerous if engine shielding is damaged in a hot environment. A rare event considering the massive amounts of armor the Frosty carries. 
+
+Powered by a Standard Fusion Engine, the Mech is able obtain moderate rate of speed while trying keep up with it's smaller spotter unit.  The design's hull is protected by 11 tons of Ferro-Fibrous BattleMech armor.
+
+==Notes==
+*'''Notes - Origin:''' Some information of Frosty's information was missing due to way the website originally hosting the stats was structured. This Mech's stats were salvaged from Cdunn's Mech archived by Archive.org's Waybackmachine. Information. The 'Mech written up here is a mild revamp to allow Mech functional as closely as possible to the original. It was originally scanned between in 2001-2009 by the Waybackmachine, the original poster made errors or did not post enough information to allow the mech work with the current construction rules. There also possibility the armor values or other stats differed in previous construction rules. It's highly likely whatever method was used to make the Snowman, it pre-date modern mech making programs such as Solaris Skunk Works (7.0) or the [https://megamek.org/ MegaMeklab]. The only adjustment done to the ''Frosty'' was removal of the Mech's left hand actuator, due to crit spaces needed fit all the stated equipment. This is mainly due to Ferro-Fibrous Armor and [[Triple Strength Myomer]].
+
+==External References==
+<references/>
+*[https://web.archive.org/web/20091021215155/http://geocities.com/cdunn92788/CO-O1.html http://geocities.com/cdunn92788/CO-O1.html - Cdunn97822's Mech Archive on its Geocity webpage]
+*[https://drive.google.com/file/d/1QQQE_uvqbXXOacXyI-Y8dL5J2V3nS7Ol/view?usp=sharing MegaMek File for the CO-O1 ''Frosty Boy'' stored in Fanon Wiki Storage.]
+[[Category:BattleMechsCustom]]

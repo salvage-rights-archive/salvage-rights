@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Amateraus_(Custom_ASF)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T14:42:05Z)
+TITLE: Amateraus (Custom ASF)
+
+{{SarnaFanon}}
+{{InfoBoxASFCustom
+| image = [[Image:amaterasu_asf.png|191px]]
+| name = Amaterasu
+| designer = Eriance 
+Siden Pryde
+| manufacturer = [[Midway Shipyards]], [[Midway]]
+| model = SL-0X
+| Class = Light
+| Tech Base = Inner Sphere
+| Introduced = 3081
+| mass = 35 tons
+| structural integrity = 8
+| frame = ???
+| power plant = 280 XLFE
+| Fuel = 480, 5 tons
+| armament = 
+*2x [[Light PPC]]s 
+*2x [[ER Medium Laser]]s
+*2x [[MML-3]]s
+| communications system = ???
+| tracking & targeting system = ???
+| heat sinks = 10 [[Double Heat Sink]]s
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+==Description==
+
+The Amaterasu is a fast and agile interceptor designed for the Draconis Combine. While still in the experimental stages, the Amaterasu has proven to be a capable design, capable of intercepting targets quickly while holding enough fuel for long engagements if necessary. The design is not designed to weather heavy punishment, however, as armor was sacrificed for its speed.
+
+==Armament==
+
+Armed with a pair of Light PPCs, ER Medium Lasers, and MML-3s, the Amaterasu can engage enemies from a substantial distance. Anything the Amaterasu cannot engage at the maximum reach of its weapons can easily be closed upon with its maximum speed.
+
+==Variants==
+
+No variants exist at the moment. The Amaterasu itself is still in its late testing stages.
+
+==References==
+Fan-made Aerospace Fighter
+
+
+[[Category:AeroSpace FightersCustom|{{PAGENAME}}]]

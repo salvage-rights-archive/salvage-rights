@@ -1,0 +1,192 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ITW-9
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-11T01:00:14Z)
+TITLE: ITW-9
+
+[[File:The Iron Talons - Waste (Cover Art).png|right|350px|link=The Iron Talons: Waste]]
+='''''[[The Iron Talons: Waste]]'''''=
+==- Chapter 9 -==
+'''<<[[ITW-8|Previous Chapter]]''' - <u>[[The Iron Talons: Waste#Chapter_Links|Return to Story Index]]</u> - '''[[ITW-10|Next Chapter]]>>'''<br>
+-----
+==='''<u>The Grey Line</u>'''===
+'''The Rust Canyons'''<br>
+'''Sector 9 (The Grinder)'''<br>
+'''Rasch System'''<br> 
+'''Hell's Horses Border'''<br>
+'''November, 3152'''
+
+The war for the Rasch system had settled into a rhythm. It was a violent, grinding cadence, like a piston firing in a dirty engine.
+
+For three days, the ''Iron Talons'' and the Hell's Horses ''[https://www.sarna.net/wiki/77th_Mechanized_Cavalry_(Clan_Hell's_Horses) 77th Mechanized Cavalry]'' had thrown themselves at each other across the jagged ridgelines. It was not the clean, surgical warfare of the holovids. It was a brawl of attrition.
+
+"Contact front," Kael reported, his voice tight. "Two ''[https://www.sarna.net/wiki/Epona Eponas]''. Flanking left."<br>
+"I see them," Jenna cut in.
+[[File:Flamberge Heavy OmniMech (In Prairie by ValkyrieRaptor).png|thumb|''Flamberge'' Heavy OmniMech]]
+The ''Flamberge'' stood on the crest of the ridge, silhouetted against the bloody afternoon sky. It was a target, but Jenna didn't care. She treated incoming fire as a personal insult to her bloodline.
+"Firing," Jenna announced.
+
+She didn't ripple fire. She unleashed a torrent. Her missiles shrieked, painting the sky with smoke trails. The missiles hammered the lead ''Epona'', stripping its skirt armor and sending it spinning into a canyon wall.
+
+"Target neutralized," Jenna stated. "Engaging secondary."
+"Hold fire," Callum ordered. "They are signaling."
+
+Down in the canyon, the second Epona had popped its hatch. A flare went up—green smoke. It wasn't a surrender; it was a "Technical Pause."
+
+Under the unspoken rules that had formed between the two units, Green meant a mobility kill or a recovery operation. It meant:We stop shooting so we can drag our dead out of the mud.
+
+"Cease fire," Callum broadcasted on the general channel. "All units, hold."
+"Negative," Jenna snapped. "They are exposed. I have a lock."
+"I said hold, Star Commander!" Callum barked.
+
+"This is war, not a duel!" Jenna argued, her targeting reticle hovering over the limping hovertank. "They are the enemy. They burn."
+
+"They are recovering wounded," Callum said, his voice cold iron. "If you fire on a recovery team, I will personally fuse your actuators."
+
+Jenna hesitated. The ''Flamberge'' stood motionless, its missile bay doors open like hungry mouths.
+Down below, a Hell's Horses recovery vehicle rumbled out. It hooked up the wrecked ''Epona''. The crew waved—a single, tired hand raised in the dust.
+
+Jenna slammed her fist against the console. "This is weakness," she muttered on the private channel, loud enough for Callum to hear. "You fight like a Spheroid. You treat them like neighbors."
+"They are neighbors," Callum replied wearily. "Tomorrow, we might need them to pull us out. Stand down."
+Jenna complied, but the ''Flamberge'' turned away with a jerk that stressed the hip actuator. She was obeying, but the metal was groaning under the strain of her restraint.
+
+-----
+'''Forward Maintenance Bay'''<br>
+'''Sector 9'''<br>'''November, 3152'''
+
+The hangar was a hive of controlled chaos. The attrition of the "Grinder" was eating the Iron Talons' hardware faster than the logistics chain could replace it.
+
+Maru slid out from under the chassis of a ''Bulldog'' tank. Her face was smeared with hydraulic fluid, and her hands were trembling—not from fear, but from a neurological confusion that wouldn't stop.
+"The feed linkage is cleared," Maru told the junior tech, a young [[Spheroid]] named Miller. "Cycle the power."
+
+Miller tapped the console. "Reading 80% flow. It’s still choking, ma'am."
+"It is not choking," Maru snapped. "It is hesitating." She reached out, placing her hand on the tank's heavy tread guard. Instinctively, she closed her eyes. She tried to push her mind into the machine, to reach for the familiar, copper-tasting hum of the magnetic containment field. For five years, diagnosing a blockage had been as simple as feeling a cramp in her own muscle. She would just look at the flow with her mind's eye and see the turbulence.
+
+She pushed.
+
+Nothing happened.
+
+There was no data stream. No thermal overlay. No comforting whisper of voltage. Just the cold, dead silence of a dumb machine. Her brain fired the synapses to query the diagnostic port, but the EI implants in her neck just flared with a phantom itch, ending in a dead wire. Maru gasped, pulling her hand back as if the metal had burned her. The silence in her head was sudden and vertiginous, making the room spin.
+
+"Ma'am?" Miller asked, looking concerned. "You okay?"
+
+"I am fine," Maru hissed. She grabbed a physical diagnostic slate from the workbench. It felt clumsy and heavy in her hand—a brick compared to the elegance of thought. She stared at the screen. Rows of numbers scrolled past.Pressure: 450 PSI. Heat: 380 K. "It is too slow," she muttered, tapping the screen aggressively. "Why do the numbers not stabilize?"
+
+"It’s an older slate," Miller apologized. "Refreshes every three seconds."
+
+"Three seconds is an eternity!" Maru threw the slate onto the bench. It clattered loudly, drawing stares from the crew working on an ''Archer'' across the bay. She grabbed a torque wrench and rolled back under the tank. "I will find it myself," she growled. She located the tertiary valve manually. She fit the wrench to the bolt. Her muscle memory screamed at her. Usually, the [[EI system]] governed her strength, applying exactly the necessary torque based on the tensile stress of the bolt, which she would feel in her wrist. She didn't feel the stress. She just felt the resistance. She pulled. Hard.
+
+'''SNAP'''
+
+The bolt head sheared off, the metal twisting like taffy before breaking. Maru stared at the broken bolt head in the wrench. She had stripped it. She, who could once pilot seventy tons of war machine through a needle's eye, had just broken a simple valve because she couldn't judge her own strength without the feedback.
+
+"Waste," she whispered, her voice trembling with rage.
+
+"It happens, Maru," Vane’s voice called out from the base of the gantry of the ''Summoner'' nearby. He didn't look down, pretending he hadn't noticed the slip. "Those Republic bolts are soft. Drill it out and re-tap it."
+
+Maru dropped the wrench. She looked at her shaking hands—flesh and bone, disconnected and deaf. "I cannot hear it," she whispered to the grease-stained floor. "I cannot hear anything."
+
+She picked up the drill. It was a crude tool for a crude task. She started to bore out the broken metal, the screech of the drill filling the silence that the machine used to occupy.
+
+-----
+'''Forward Command Post'''<br>
+'''1900 Hours'''
+
+The "détente" was a fragile thing, sustained only by the mutual exhaustion of two professional armies. Callum sat by the brazier, cleaning the dust from his [[neurohelmet]]. He watched Jenna pacing near the edge of the camp. She was vibrating with unspent aggression, checking her datapad, logging every ‘inefficiency’ she saw.
+
+"Star Captain," a voice interrupted his thoughts.
+
+It was Myles, the ranking officer of the [[Solahma]] infantry [[point]]. He was an old man, his face a map of scars, his hair a thin wisp. He stood at a version of attention.
+
+"Report, Myles," Callum said.
+
+"We... ah... conducted a reconnaissance in force, [[Star Captain]]," Myles said. He didn't look guilty, but he looked like he was trying to hide a smile.
+
+Callum frowned. "I did not order a recon sweep."
+
+"Negative, sir. Initiative. We detected movement in Sector 4. A crater near the border markers. We moved to investigate."
+
+"And?"
+[[File:Gnome Battle Armor (Geergutz).png|thumb|''Gnome'' Battle Armor]]
+"We encountered a point of ''Gnome'' Battle Armor," Myles reported. "Heavy infantry. Horses elite."
+Callum stiffened. "Did you engage?"
+
+"In a manner of speaking, sir." Myles cleared his throat. "We engaged in a high-stakes tactical simulation involving probability mechanics."
+Callum stared at him. "You were gambling."
+
+"We were assessing their strategic reserves," Myles corrected smoothly. "It turns out, the ''Gnome'' point commander carries very good freeze-dried synth-beef. And he has a terrible poker face."
+
+Callum rubbed his temples. "You took a point of unarmored soldiers into a crater with five pristine suits of Battle Armor... to play cards?"
+
+"They were bored too, sir," Myles shrugged. "Sitting in a tin can for twelve hours waiting for the mechs to stop dancing? It’s tedious. We exchanged rations. We played a few hands. Then we left when their Star Captain called a muster."
+
+Myles reached into his pocket and pulled out a heavy, Hell's Horses unit patch—the emblem of the ''[https://www.sarna.net/wiki/8th_Horde_(Clan_Hell's_Horses) 8th Horde Cluster]''.
+
+"I won this off a trooper named Harlon. He says their autocannon ammo is running low, by the way. They're switching to flak rounds."
+
+Callum looked at the patch. It was intel. Valuable intel, gained over a hand of cards in a crater.
+"If Varric hears about this..." Callum started.
+
+"Star Colonel Varric already knows," the cool voice cut in. Varric stepped out of the shadows. He looked at the patch in Myles' hand, then at the old soldier. "Fraternization is a court-martial offense," he noted, his tone mild.
+
+"It was an interrogation, Star Colonel," Myles lied seamlessly. "Psychological warfare."
+
+Varric actually smiled. It was a terrifying expression. "The intelligence regarding the flak rounds is noted. The Solahma are expendable assets. If you wish to risk your lives for synth-beef and patches, that is your prerogative. However..." Varric turned to look toward the hangars, where Jenna was shouting at a refueling crew.
+
+"...Star Commander Jenna will not be as understanding. She views this unit as a disease. And she is looking for a cure."
+
+Callum dismissed Myles with a wave. "Keep your heads down, Myles. No more 'reconnaissance.'"
+"[[Aff]], Star Captain." The old man saluted and sloped off, clutching his prize.
+
+"She is pushing, Callum," Varric said, watching Jenna. "She filed three reports against you today. One for the cease-fire. One for the fuel mixture. And one for 'insufficient disciplinary action regarding the infantry.'"
+
+"She wants perfection," Callum said.
+
+"She wants to beKhan," Varric corrected. "She is compressing like a spring. When she snaps, she will either break the unit, or she will break herself."
+"I can handle her," Callum said.
+
+"Can you?" Varric asked. "She is a Wolf, Callum. She does not understand the Grey Line. To her, there is only the prey and the kill. The longer you force her to walk this line... the more she will hate you for it."
+
+-----
+'''Hangar Bay 3'''<br>
+'''2100 Hours'''
+
+The inevitable collision happened two hours later.
+
+Callum walked into the bay to check on the ''Summoner''. He found Jenna standing beneath theFlamberge, holding a diagnostic slate. She wasn't shouting this time. She was quiet, which was worse. She was staring at the painted name on the mech's leg: ''Dancer''.
+
+"It is an emotional name," Jenna said without turning around. "Decorative. Inefficient."
+"It is – was – an appropriate name," Callum replied.
+
+"It is a relic," Jenna spat. She turned to face him. Her eyes were hard, lacking the fatigue that shadowed everyone else's. She was running on pure fanaticism.
+
+"I saw the infantryman," Jenna said. "The old one. He was eating Hell's Horses beef."
+Callum didn't flinch. "He secured intel."
+
+"He begged for scraps from the enemy!" Jenna stepped forward, invading Callum's personal space. "Do you not see it? The rot? You stop firing to let them heal. You let your soldiers gamble with them. You are not fighting a war, Star Captain. You are managing a social club."
+
+"I am managing survival," Callum said softly. "We are alone out here. The supply lines are thin. If we grind ourselves to dust, there is no replacement."
+
+"I am the replacement!" Jenna hissed. She slammed her hand against the Flamberge’s armor. "I am the standard! And I am drowning in your mediocrity."
+
+She leaned in, her voice dropping to a dangerous whisper. "You think Varric approves? He is watching you fail. He is waiting for a true Wolf to step up and cut the rot out."
+"Is that a challenge, Star Commander?" Callum asked.
+
+Jenna pulled back, a sneer curling her lip. "Not yet. I will follow the protocols. I will document every failure. Every unauthorized pause. Every gamble."
+
+She turned on her heel. "But do not mistake my discipline for obedience, 'Mongrel'. The next time you order me to hold fire while the enemy walks away... I will not miss."
+
+Callum watched her storm out. The baseline détente was holding with the enemy, but the war inside the tent was about to go hot. He looked at the ''Flamberge''. It felt alien now. It wasn't Maru's dancer anymore. It was a weapon waiting to be turned against him.
+
+----
+<br>
+A message chip was waiting for him when he returned to his quarters. On his bunk, not his desk. Eyebrows raised, he slotted it into his datapad. The message cleared using Helmer’s encryption.
+
+'''''Your ‘auditor’, Varric, is also being punished by his assignment. His superiors feel he lacks enthusiasm. Be certain you work out what his goal is. And be careful of any Wolf pups he brings home. Look for opportunities to expand your supply options. '''''
+
+Callum snorted. Too little, too late, too cryptic. It did explain why someone like Varric was being wasted out here. As for opportunities, the only ones he saw were bad ones.
+
+And then a thought struck him: messages were routed through the comms facility. A private message would be sent to a secure terminal – like the cockpit of his ''Summoner'', or a shielded comms room. So why – and how? – had this message turned up in his quarters?
+
+----
+'''<<[[ITW-8|Previous Chapter]]''' - <u>[[The Iron Talons: Waste#Chapter_Links|Return to Story Index]]</u> - '''[[ITW-10|Next Chapter]]>>'''<br>
+
+[[Category:The Iron Talons: Waste Chapters|Chapter 9]]

@@ -1,0 +1,59 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/TRO:_3176_Hegemony_Refits
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-07T20:49:40Z)
+TITLE: TRO: 3176 Hegemony Refits
+
+{{InfoBoxProduct
+| image               = TRO 3176 Hegemony Refits Cover.png
+| name                = TRO: 3176 Hegemony Refits
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = Red Pins
+| pages               = 23 (TRO) 26 (RS)
+| cover               = 
+| interiorart         = 
+| illustrations       = Alex Iglesias <br> Matt Plog <br> Chris Lewis <br> Duane Loose <br> Justin Nelson <br> Doug Chaffee
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/1eykOf-SSW7sHCmlL5ofsnZPOqtRyRKNL/view?usp=share_link TRO Download Link]
+| year                = February 2nd, 2023
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Battle Armor <br> Combat Vehicles <br> Aerospace Fighters <br> DropShip <br> BattleMechs
+| era                 = IlClan Era
+| timeline            = 3176
+| series              = Hegemony
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Technical Readout: 3176 Hegemony Refits''' (abbreviated '''TRO: 3176 Hegemony Refits''') is in-universe intelligence report of refitted classic equipment updated for the late 32nd Century service in the minor periphery nation, [[Marian Hegemony]].<br> 
+
+The book is written in concert with the fan story [[Hegemon]] by Red Pins.<br>A separate Record Sheet book is made available for use
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1eykOf-SSW7sHCmlL5ofsnZPOqtRyRKNL/view?usp=share_link TRO Book download Link for file]<br>
+[https://drive.google.com/file/d/1fpzk51q-v_68D7upcdoc0eCTbQs5MYGB/view?usp=drive_link Record Sheet Book download Link]
+
+==<u>Canonicity</u>==
+Units featured are canon, but the featured refits are not. Events of the Hegemon story reflected slightly altered future for the Periphery nation while not having direct change to main setting of the universe.<br>  
+
+==Contents==
+*Credits
+*;<u>''Battle Armor''</u> :''Miles'' Battle Armor
+*;''<u>Combat Vehicles</u>'' :''Scorpion'' Light Artillery Tank<br>GAL-104b ''Galleon'' Light Tank<br>''Cucurum'' VTOL<br>''Hunter'' (AIV) Artillery Tank<br>''Fulcrum IV'' HoverTank<br>''Pike'' Assault Vehicle (SN-PPC)<br>Heavy MML Carrier
+*;<u>BattleMech units</u> :COM-6H ''Commando'' Light 'Mech<br>''Rifleman IV'' Medium 'Mech<br>HBK-7H ''Hunchback'' Medium 'Mech<br>CPLT-H4 ''Catapult'' Heavy 'Mech<br>JM-H2 ''JagerMech'' Heavy 'Mech<br>ARC-10W ''Archer'' Heavy 'Mech<br>JAN-1S ''Janus'' Assault 'Mech<br>GOL-2H ''Goliath'' Assault 'Mech<br>CP-11-H ''Cyclops'' Assault 'Mech<br>MAD-4S ''Marauder II'' Assault 'Mech
+*;<u>Aerospace Units</u> :''Nike-01(P)'' Primitive Aerospace Fighter<br>VLC-3N ''Vulcan'' Primitive Heavy Aerospace Fighters<br>SB-37 ''Sabre'' Light Aerospace Fighters<br>LTN-G15b ''Lightning'' Medium Aerospace Fighters<br>TRB-D76 ''Thunderbird'' Heavy Fighter<br>''Monitor''-class Pocket Warship (DropShip)<br>
+*New Technologies
+*Record Sheets
+
+==<u>External Links</u>==
+*[https://bg.battletech.com/forums/fan-designs-rules/getting-better-at-this-tro-3176-hegemony-refits/msg1888590/#msg1888590 Thread on Bg.BattleTech.com/forums on TRO:3176 Hegemony Refits]
+==<u>Notes</u>==
+*As of this writing, there are no record sheets for this book.
+
+==References==
+<references />
+[[Category:Fan Technical Readouts|3176 Refits]]
+[[Category:Works by Red Pins|3176 Refits]]

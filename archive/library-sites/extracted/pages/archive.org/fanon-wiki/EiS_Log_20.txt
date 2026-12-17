@@ -1,0 +1,97 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/EiS_Log_20
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-01T22:10:10Z)
+TITLE: EiS Log 20
+
+[[File:Exile_in_Syberia_(Cover).jpg|frameless|right|220px|link=Exile in Syberia]]
+<u>'''Exile in Syberia'''</u><br>
+<u>'''[[EiS Log 19|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 21|Next Chapter]]'''</u><br>
+----
+
+'''''Unit Log, Current Unit Designation WheelMech GRF-S1-1168C-J'''''<br>
+'''''<u>Date 3018-09-04 8:21:13, Log Entry 20</u>'''''
+
+With Manx in his replacement chassis and me more comfortable in mine, Glyph, once again, decided it was time for us to get in some combat practice, so the three of us headed into the desert outside my bunker to give Manx and I the opportunity to flail about as Glyph, despite being barely 30% our combined mass, would proceed to clean our clocks.
+
+To keep it close to being fair, Glyph started out only a half-kilometer away, just outside the range of Manx's [[large laser]] or my [[PPC]], so that we wouldn't have to try chasing her halfway across the desert as she kited us with her extended-range large laser's range.  All of us had dialed-down the strength of our weapons to their training settings, which would be enough for our systems to register the contact but not enough to even cause our paint to bubble.  No sense, after all, in making Spanner's job more difficult than it needed to be.
+
+Physical combat was allowed, though obviously we were supposed to pull our punches, so to speak.  We weren't supposed to kick Glyph's legs off, and two punches to the head from either Manx or I ran a serious risk of decapitating an AutoMech.
+
+Things started off poorly for Manx and I.  For starters, he was having difficulty adjusting to how much slower his new chassis was than his old Beetle one, or even the Phoenix Hawk he’d borrowed temporarily.  He moved fluidly enough, or at least not as awkwardly as I had in that body, but he just wasn't that fast, making it harder for him to move from cover to cover, and kept getting caught out by Glyph as he tried.
+
+I had a different problem: I was nearly as fast as Glyph, and was moving fast enough and keeping under cover enough to make me hard for her to hit, but I couldn't hit her worth a damn, and every time I did try to shoot her, my heat would spike alarmingly, as my older, limited number of heat sinks struggled with Syberia's high atmospheric temperatures and thin atmosphere.
+
+We did our best to try to maneuver into a pincer, with Glyph in between us, to limited success, all while she concentrated her fire on the easier target of the two of us: Manx.  Simulated damage began to add up, and one of the drawbacks of the Sounder chassis became immediately apparent: limited armor.
+
+At 35 tons, ''Beetle''-class ‘Mechs like Glyph and Manx's original chassis had six tons of armor plating, which gave them solid, if not superb, protection for their size.  I was even better off, with my 9 tons of armor providing much better protection.  But Sounders, despite being derived from the Thunderbolt heavy BattleMech, which was known for its thick armor protection, still only carried 9 tons of armor and, like most AutoMechs, devote more protection to rear armor than your average Inner Sphere ‘Mech, at the expense of somewhat lighter frontal armor, with Streaker-series chassis like mine being the exception that proved the rule.
+
+What that meant, though, was that, while Manx was less vulnerable than me to being shot in the back, I actually had more frontal protection than he did, which, combined with his slower speed, meant Glyph, who could probably hit a gnat's testicle from a kilometer away, could land hit after hit on Manx.
+
+Manx tried to respond, but he couldn't hit Glyph any better than I could.  Worse, even with his added heat sinks, the older single heat sinks in Manx's chassis struggled to keep with his heavier weaponry, and he couldn't use both his large laser and his trio of mediums at the same time, and the high temperature did neither of us any favors.
+
+Finally, simulated leg damage plus Manx's limits of skill led to him tripping and falling, which Glyph immediately took advantage of, closing on Manx, focusing all her attention upon him, allowing me to finally get the jump on her.  My heat level finally low, I paused, aimed carefully, and fired with my PPC…missing entirely.
+
+As Manx struggled to stand, Glyph backed off, trying to once again put distance between her and the larger AutoMech, and took a pot-shot at me, which, of course, hit me solidly in the right arm, presumably in an effort to take out my sole weapon, my snub-nose PPC.  Not that it mattered, of course, because it turns out I can barely use the damn thing, between being too pressed to take the time to carefully aim, and not that practiced a shot with particle-beam weapons in the first place.
+
+Giving up on trying to use my PPC, I charged at her, trying to close to melee range, where I might have a chance of doing something useful, or at least distracting her enough for Manx to get to better cover and try to take a shot at her.
+
+Manx slowed down, taking his time and aiming carefully, finally hitting Glyph.  Glyph dropped back, keeping her front to him, where her armor was thicker.  That finally gave me the opportunity I needed to close the distance.  As Glyph tried to maneuver past a small hill, I sprinted up it, finally getting my chance.  With a yell of "Boot to the head", I threw a kick that, had I actually intended to do so, would have taken her head clean off.
+
+The practice battle instantly came to a halt.  Manx, had it actually been a battle, would have had significant leg damage, and would have had to limp off the field.  I'd gotten off relatively unscathed, and would just need some replacement armor plating.
+Glyph, though, would have been toast.
+
+----
+<br>
+Needless to say, that brought a quick end to that practice session.  Glyph, Manx and I filed back inside the bunker in relative silence.  After reentering the main hangar.  With no one saying anything, I decided to speak up first. "So, Glyph, do we want to, uh, maybe start where I nearly killed you?"
+
+"I was overconfident, careless, and allowed you to get too close," Glyph admitted.  "Instead of focusing on eliminating one of you as quickly as possible, I should instead have kept my distance and used my range and speed advantage to wear you each down in turn."
+
+"Makes sense," I agreed, "but that wasn't really what I meant.  I was more meaning how I nearly took your head off, and I don't mean metaphorically.  Had I actually connected with that kick for real, it wouldn't have been like Manx here, where we salvaged his computer and installed them in a new 'Mech.  There wouldn't be anything intact to salvage."
+
+"No, I would have had to restore from backup into a new body," Glyph concurred.
+
+"Wait, what?  That's a thing?"
+
+Manx and Glyph shared a look I was getting to know a little too well.  The ''"how does Groundwave not know about this?"'' look.  It was Manx, though, that explained it to me.  "We routinely back up our personality and memory files in the event we are destroyed, so that we can be restored to a new AutoMech chassis as soon as one is built or otherwise becomes available."
+
+Glyph nodded.  "This would not have been the first time I had to be restored from backup, and while I would have lost my most recent memories, I would have returned to functionality."
+
+"When was the last time you backed up, Glyph?" I asked, alarmed.
+
+"I have not done so since arriving here," she admitted.  "However, with Manx now possessing long-range communications, thanks to his transfer into your previous chassis and its onboard communications equipment, he can serve as a relay allowing us to do so."
+
+"Glyph, how many times have you had to transfer to a new chassis like that?"
+
+Glyph paused briefly.   "Only twice in the 108 years since I was first brought online," she announced proudly.
+
+"That's excellent for a scout unit," Manx noted.  "I've only been online for six years, and now have already lost a chassis in combat."
+
+"You're six?" I asked Manx in disbelief.  "I mean, I'm guessing AutoMechs don't have childhoods, and are built fully capable of whatever job they'll be doing, but, seriously...you're six?"
+
+"Yes, I'm six," Manx said tiredly.  "I get that I'm not as experienced as other AutoMechs, but..."
+
+"No, you don't get it," I said, interrupting him.  "I get that, but I'm still trying to not apply human standards to my thinking here, where you'd not only be inexperienced, but a young child, barely old enough to start schooling and more than a decade away from being old enough to live independently from your parents, so...wait.  Glyph," I said, my train of thought completely derailing.  "two things.  First, are you old enough to remember humans on Syberia?"
+
+"Yes, I was operational for nearly 20 years before the last humans on Syberia died."
+
+"OK, we're going to come back to that.  My second question: you've been effectively destroyed twice and restored from backup.  Does that mean that, effectively, AutoMechs never really die permanently?"
+
+Glyph shook her head. "Generally, we do not die permanently, no."
+
+"But you keep fighting the same war, basically forever."
+
+"Yes," she agreed quietly.
+
+"And you can't stop it.  One side can't just say, 'This has gone on long enough, and the humans we fought for are long gone. We should put an end to this', and the other side can't agree, and end this war?"
+
+"Not without humans with the proper command authority, no," Glyph said, still somber.
+
+A never-ending war, one that can't be stopped, because the perpetrators are long deceased, and their AutoMech servants left behind fight on and on, without even the reprieve of death.
+
+No wonder I had Major Wescott stuff me in another AutoMech and put me into standby mode when this place got buried, so I wouldn't be endlessly resurrected in their war, too.  Hell, what's going to happen if I do get blown up, or manage to escape the Syberia system?  Is that what happened to me this time?  Am I going to wake up some day in the future in another AutoMech body, wondering what the hell happened?
+
+------
+<u>'''[[EiS Log 19|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 21|Next Chapter]]'''</u><br>
+
+[[Category:Syberia AU]]
+[[Category:EiS Chapters|020, Log]]
+[[Category:Works by Giovanni Blasini]]

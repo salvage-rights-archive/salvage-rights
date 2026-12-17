@@ -1,0 +1,59 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Halvorson_Crowe
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-02-01T04:19:15Z)
+TITLE: Halvorson Crowe
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3049={{{1|[[File:Halvorson3049.jpeg|300px]]}}}
+{{!}}-{{!}}
+3062={{{2|[[File:Halvorson3062.jpeg|300px]]}}}
+{{!}}-{{!}}
+3067={{{3|[[File:Halvorson3067.jpeg|300px]]}}}
+{{!}}-{{!}}
+3085={{{4|[[File:Halvorson3085.jpeg|300px]]}}}
+}}
+|caption1=
+|title1=Halvorson Walter Crowe
+|aliases=*Little Skipper
+*Lil' Skip
+*Skipper
+|age=
+|date_of_birth=12 July 3030
+|died=
+|homeworld={{Sarna|Goderich}}
+|relatives=*[[Bayard Crowe]] <small>(father)</small>
+*[[Ainsley Toussaint-Crowe]] <small>(mother)</small>
+*[[Alana Crowe]] <small>(spouse)</small>
+*[[Grayson Crowe]] <small>(son)</small>
+*[[Blakely Crowe-Gavrilyuk]] <small>(daughter)</small>
+*[[Adam Crowe]] <small>(grandson)</small>
+|gender=Male
+|phenotype=
+|height=1.82 meters
+|weight=
+|eye_color=Blue
+|hair_color=Brown
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations=[[House Crowe]]
+|organization=[[Crowe's Bloody Buccaneers]]
+|unit=
+|formation=
+|position/rank=*{{Sarna|Lieutenant}} <small>(3049)</small>
+*{{Sarna|Captain}} <small>(3049—3050)</small>
+*{{Sarna|Major}} <small>(3050—3052)</small>
+*{{Sarna|Colonel}} <small>(3052—3091)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|BattleMaster|BLR-1G ''BattleMaster''}} "Hellhammer" <small>(3049—3091)</small>
+*{{Sarna|Atlas_(BattleMech)|AS7-D ''Atlas''}} "Deathblow" <small>(3052—3091)</small>
+
+*{{Sarna|Black_Knight|BL-6-KNT ''Black Knight''}} "Mordhau" <small>(3052—3091)</small>
+|mrbc_career_rating=Elite
+}}
+'''Colonel Halvorson Crowe''' was an {{Sarna|Inner_Sphere|Inner Sphere}} {{Sarna|Mercenary|mercenary}} commander, notable for serving as the leader of [[Crowe's Bloody Buccaneers]] for most of the 31st century's latter half, from the end of the {{Sarna|Clan_Invasion|Clan Invasion}} in 3052 through the early days of the {{Sarna|BattleTech_eras|Republic era}}. Son of the equally famous [[Bayard Crowe]], Halvorson cut his teeth as a {{Sarna|MechWarrior_(pilot)|MechWarrior}} serving alongside his father during the Clan Invasion, and after inheriting leadership over the Bloody Buccaneers at the end of that conflict, would go on to serve with distinction in the {{Sarna|FedCom_Civil_War|FedCom Civil War}} and the {{Sarna|Word_of_Blake|Word of Blake}} {{Sarna|Jihad}}, among other conflicts.
+[[Category:Characters]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Anonymous ONI agent]]
+[[Category:House Crowe]]
+[[Category:Works by Anonymous ONI agent]]

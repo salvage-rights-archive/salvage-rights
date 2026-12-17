@@ -1,0 +1,128 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Regulus_Class_Frigate_(ATwT)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-01-26T14:37:43Z)
+TITLE: Regulus Class Frigate (ATwT)
+
+{{InfoBoxWarShip
+| image = [[File:Regulus Class Frigate (full Thrust).png|thumb|300px]]
+| name = '''''Regulus-Class''''' Frigate<ref>[https://bg.battletech.com/forums/index.php?topic=41478.new#new DragonCat posting on Forums for the stats for the Regulus-Class Frigate (ATnT)]</ref>
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Irian Technologies (Company)<br>Shipyards of Clipperton (Location)
+| Use = Assault Vessel <br> Bombardment Vessel <br> Combat Ship
+| Tech Base = Inner Sphere Experimental
+| Cost = 15,075,562,400 C-bills
+| Introduced = 3085
+| Mass = 760,000 tons
+| Length = 703 Meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 40,000 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 16
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x1 Light Mass Driver
+*x8 Class 20 Naval Autocannon
+*x18 Class 55 Naval Lasers
+*x2 Killer Whale Capital Missile Launchers
+*x4 Barracuda Capital Missile Launchers
+*x4 Sub-Capital Medium Cannons
+| Armor = Lamellor Ferro-Carbide armor.<br> <u>Fore</u>: 218<br><u>Fore-Left/Right</u>: 198/198<br><u>Aft-Left/Right</u>: 198/198<u>Aft</u>: 178 
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 12 / 36
+| Crew = 42 Officers <br> 210 Enlisted/non-rated <br> 46 Gunners <br> 12 Second Class Passengers <br> 120 Battle Armor marines
+| Grav Decks = 1 (90 Meters diameters)
+| Escape Pods/Life Boats = 8 / 16
+| Heat Sinks = 1200 (2,400‬) [[Double Heat Sinks]]
+| Structural Integrity = 75
+| BV (1.0) =
+| BV (2.0) = 93,721
+}}
+
+==<u>Overview</u>==
+The '''''Regulus'''''-Class Frigate a ship of the line created by Regulan Fief, for purpose of subjugation of nearby worlds and destruction of the Manei Domini.<br> 
+
+The ship was introduced as part of the [[Alternate Timeline with Thanks]] fan story universe by Dragon Cat, whom created the background for the ship, Ship designed by Corsair SG.
+
+==<u>Known Ship History</u>==
+The Regulan Fiefs was the only nation to field this warship, having launched the first two ships in 3085 from Clipperton shipyards of Irian Technologies.<br>
+
+Ships have been deployed by Regulan Fiefs to subjugated independent planets.  Having bombarded worlds refusing the yield to them. 
+
+As for the Regulans tactics against anything that smells of [[Word of Blake|Blake]] they are going to attack with extreme prejudice. 
+They are also not below outright threats against neighboring worlds if  it gets them forward a strategy that is beginning to backfire on them with Bowangs unnoposed expansion when Regulus was occupied by the Manei Domini.
+
+The ship's plans were destroyed after one the ships were used to bombard Clan Sea Fox's enclave on Kyeinnisan. The class number would grow to 5 by service by 3092, prior to the shipyard's sacking by the Sea Foxes.
+
+------
+===<u>Notable Vessels</u>===
+*RFS ''Clipperton'' - Launched in 3085, it was actively deployed to subjugate independence worlds. In one mission, after government refused yield, the ship bombarded the planet's cities. The ship was destroyed in Clipperton system in 27th September 3093 by Clan Sea Fox after the ship bombarded Clan's Enclave
+*RFS ''Gibson'' - Launch in 3085
+*RFS ''Norfolk '' - Destroyed in defense of the Clipperton system in 27th September 3093 by Clan Sea Fox task force after the ship bombarded Clan's Enclave.
+
+===<u>Deployment</u>===
+The ''Regulus'' class appeared by surprise to the people of the Free Worlds League and the Inner Sphere, from Clipperton shipyards the vessels were launched in 3085 from a yard that had previously only built ''Agamemnon''-class Heavy Cruisers.  The first two vessels the ''Clipperton'' and the ''Gibson'' as soon as they were launched two more vessels began construction.<br>
+
+----
+===<u>Weapons and Capacities</u>===
+
+The ''Regulus'' has decent armor and engine acceleration capabilities which would allow it to keep up with most fleet vessels and survive some decent hits. Built around the rugged frame of a ''Congress''-class Frigate the vessel has a decent structure as well as Lamellor Ferro-carbide armor for the very best
+type of protection.  The hull also carries a Lithium Fusion Battery for full tactical flexibility.
+
+When arming the vessel, the Regulans armed the ''Regulus'' with only one real purpose - Orbital Bombardment - though the Regulans have said the vessel is built to claim territory the vessel’s forward armament and rumors of its weapons grid show they are built around destruction.  Up front the Regulus carries a Light Mass Driver that stretches its mainline, under the Mass Driver is a single Killer Whale Capital Missile Launcher, both these weapons are supplied with plenty of ammunition, for the Killer Whale it is rumored each Regulus carries a nuclear tipped warhead for one of its missiles coupled with the Mass Driver makes the vessel a potent weapon of mass destruction.
+[[File:Regulus Class Frigate (firing light mass driver at planet).png|thumb|Regulus Class Frigate, RFS ''Clipperton'' firing it's mass drive.]]
+In each forward flank the vessel’s armament is more conventional with six class-55 Naval Lasers which when configured as an Anti-Aircraft Battery make a potent weapons array against any target, alongside these weapons are two Barracuda-capital missile launchers with plenty ammunition.
+
+For a broadside the vessel has four light Class-20 Naval Autocannons and four Medium sub-capital cannons spread in two central-line turrets.  These weapons were originally designed to be able to fire into the forward arc however tests showed this plan was flawed, instead they sit in conventional mounts. 
+
+The aft quarters and aft array has a similar set up to the forward arcs the arcs have class-45 Naval Lasers and paired Barracuda-class capital missiles while aft there is a Killer Whale Capital Missile Launcher along the ventral central line just rear of the Light Mass Driver’s assembly, like the forward launcher it is rumored to have a nuclear warhead in reserve.
+
+====<u>Weapon Placement</u>====
+*;NOSE - : 1 x Mass Driver (Light), Light Mass Driver Ammo (20 shots)<br>1 x Killer Whale Capital Missile Launchers (15 Killer Whale Missiles)<br>
+
+*;Front Right & Left (side) (per each firing arc) - : 6 x NL/55s<br>2 x Barracuda Capital Missile Launchers (40 Barracuda Missiles)<br>
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 2 x Naval Autocannon (NAC/20 - 60 shots)<br> 2 x Naval Autocannon (NAC/20 - 60 shots)<br>
+
+*;AFT Right & Left (per each per firing arc) - : 3 x NL/55s.<br>2 x Capital Missile Launcher (Barracuda)<br>Barracuda Ammo (40 shots)<br>Sub-Capital Cannon (Medium - 240 shots)<br>
+
+*;AFT - : 1 x Killer Whale Capital Missile Launchers (15 Killer Whale Missiles)<br>
+----
+====<u>Additional Equipment</u>====
+*[[LF Battery]] - Allows for second jump when charged.
+
+==<u>Cargo</u>==
+*Bay 1: Fighters (36) with 4 doors        
+*Bay 2: Small Craft (12) with 2 doors        
+*Bay 3: Cargo (43574.0 tons Cargo Capacity) with 2 doors
+----
+*<u>Wiki Note:</u>: This ship was originally designed using Heavy Metal Aero (HMA) [Aerospace2 Rules / Old Equipment - Level 3], which <u>was</u> the official BattleTech record sheet design program. Ship here is updated version using MegaMek Lab, which is benchmark currently for the BattleTech Tabletop game and MegaMek.
+
+----
+==<u>Technical Information</u>==
+Tech Rating / Availability: E/X-X-F-F
+Total Cost: 15,075,562,400 C-bills
+Battle Value: 93,721
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1_-mza_gJhE0K3XSLA9p11yv_RzzzdhUM/view?usp=drive_link Regulus Class Frigate 2806 - MegaMek File]
+*[https://drive.google.com/file/d/147YKqH0HtN1KMV4zM_xoaE-FjUn0T51D/view?usp=drive_link Regulus Class Frigate 2806 - Record Sheet]
+*[https://drive.google.com/file/d/1h2UE7wZHM8FrXbAfll3Cf02XhL5dhjEA/view?usp=drive_link Regulus Class Frigate 2806 - Alpha Strike Data Card]
+
+==<u>Notes</u>==
+*'''Missing Information''' - Since the use of the HMA was missing information. Battle Value was not included in the original posting of the ship.
+
+*'''Image Note''' - The ''Regulus''-Class Frigate's image was a computer generated image.
+
+==<u>Bibliography</u>==
+* ''[[Alternate Timeline with Thanks]]'' (AU)
+
+==<u>References</u>==
+<references/>
+[[Category:Works by Corsair SG|Regulus Class Frigate]]
+[[Category:Works by Dragon Cat|Regulus Class Frigate]]
+[[Category:Alternate Timeline with Thanks AU|Regulus Class Frigate]]
+[[Category:Large WarShips|Regulus Class Frigate]]
+[[Category:WarShipsCustom|Regulus Class Frigate]]
+[[Category:Works by DragonCat]]

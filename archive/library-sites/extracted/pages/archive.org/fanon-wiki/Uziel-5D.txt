@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Uziel-5D
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T13:13:26Z)
+TITLE: Uziel-5D
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = UZIEL
+| designer = Steve Ronin
+| manufacturer = Defiance Industries
+| model = UZL-5D
+| class = Medium
+| cost = 10,337,250 Cbills
+| mass = 50 tons
+| chassis = Foundation E50 Endo Steel
+| armor = Maximillian 100 
+| engine = GM 300 XL
+| speed = 97.2 km/h
+| jumpjets = Rawlings 50
+| armament = 2x Light AutoCannon 5<br />  
+1x Streak SRM6<br />  
+2x ER Medium Laser<br />  
+2x ER Small Laser
+
+| BV (1.0) = 1,278
+| BV (2.0) = ???
+}}
+
+==Description==
+After compiling the feedback and AARs of Jacob Kincaid's heavily modified ''Uziel-2S'', Defiance Industries executives committed to this factory produced variant of the venerable -2S model.  Production of this model began in January 3073.  Key to this variant is the exchange of the standard gyroscopic control system for a lighter, but slightly bulkier XL Gyro.  Included in this revamp are a pair of GM Whirlwind Light AC/5's, paired ER Medium Lasers and ER Small Lasers, and a single Streak SRM-6 launcher.  The ''Uziel-5D'' is armored with ten tons of Maximillian 100 armor that gives the -5D much improved protection from enemy fire. Because of the low heat burden placed on the 'Mech by its weapons,it only has need of ten double heat sinks.  
+
+==Armament==
+The ''Uziel-5D'''s arsenal is based around mid to shorter range combat with paired GM Whirlwind Light AC/5s and paired Defiance Model XII ER Medium Lasers for medium range combat. It also has two Diverse Optics Type ER Small Lasers and a Guided Harvester Streak SRM-6 for close quarters combat.
+
+==Variants==
+Progenitors include the ''Uziel-2S'', -3S, and the -2S Jacob II.
+
+
+==References==
+''[[Uziel]]''
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

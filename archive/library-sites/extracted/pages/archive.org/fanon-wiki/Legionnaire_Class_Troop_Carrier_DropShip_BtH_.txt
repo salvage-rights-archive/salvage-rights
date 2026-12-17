@@ -1,0 +1,74 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Legionnaire_Class_Troop_Carrier_DropShip_(BtH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-12-17T17:16:32Z)
+TITLE: Legionnaire Class Troop Carrier DropShip (BtH)
+
+
+{{InfoBoxDropShipSarna
+|manufacturer=Taurian Concordat (Unknown Yard)
+|production_year=2565
+|use=Mech Carrier
+|type=Military Spheroid
+|tech_base=[[Inner Sphere Technology|Inner Sphere]]
+|mass=8,000 tons
+|structural_integrity=13
+|length=103 m
+|width=100 m
+|height=100 m
+|safe_thrust=3 g
+|max_thrust=5 g
+|fuel_(tons)=226
+|fuel_(days)=???
+|armament=12x LRM 15s<br />12x Autocannon/10<br />12x Medium Lasers
+|armor=50.5 tons <u>Standard Armor</u> <br> '''Nose:''' 208<br> '''Sides:''' 208(Each) <br> '''Aft:''' 164<br>
+|crew=3 Officers<br /> 10 Crew<br /> 7 Gunners<br /> 56 Bay Personnel <br> 44 Passengers (Steerage)
+|escape_pods/life_boats=20/0
+|heat_sinks=150
+|drive_system=Unknown
+|image1=[[File:DropShip.png|thumb|right|300px]]|title1=<i>Legionnaire</i>-class DropShip}}
+
+==Description==
+The ''Legionnaire''-Class Troop Carrier DropShip was a workhorse transport for the armed forces of the [[Taurian Concordat]] prior to the the diasterous [[Reunification War]], intended bring half battalion of 'Mechs & air support to combat zone.<br>The design was conceived by fan writer master arminas for his [[:Category: By the Horns AU|By the Horns AU]].
+
+==Weapons and Equipment==
+Intended to transport half of a [[Battalion]] of [[BattleMech]]s to a combat zone with enough air support.  The ship was well rounded design, with enough speed, adquete firepower and armor to get's troops to their objective. 
+
+===Weapon Placement===
+*;Nose : 2 - LRM-15 Launcher (120 rounds)<br> 2 - Class 10 Autocannons (120 rounds)<br> 3 - Medium Lasers
+
+*;Forward Right/Left Sides : 2 - LRM-15 Launcher (120 rounds)<br> 2 - Class 10 Autocannons (120 rounds)<br> 3 - Medium Lasers
+
+*;Aft (Rear) Right/Left Sides : 2 - LRM-15 Launcher (120 rounds)<br> 2 - Class 10 Autocannons (120 rounds)<br> 3 - Medium Lasers
+
+*;Aft : 2 - LRM-15 Launcher (120 rounds)<br> 2 - Class 10 Autocannons (120 rounds)<br> 3 - Medium Lasers
+
+*;Ammunition : 960 rounds of LRM 15 ammunition (120 tons) 
+
+==Cargo==
+*Bay 1:  Fighters (4)            2 Doors   
+*Bay 2:  BattleMechs (12)        2 Doors
+*Bay 3:  BattleMechs (12)        2 Doors 
+*Bay 4:  Cargo (303.0 tons)      1 Door 
+
+==Notes==
+*Total Cost:        398,750,352 C-Bills
+*Battle Value:      6,819
+*Cost per BV:       58,476.37
+*Weapon Value:      6,969 (Ratio = 1.02)
+*Damage Factors:    SRV = 292;  MRV = 165;  LRV = 30;  ERV = 0
+*Maintenance:       Maintenance Point Value (MPV) = 51,479<br>(25,649 Structure, 21,600 Life Support, 4,230 Weapons)<br>Support Points (SP) = 22,171  (43% of MPV)
+*BattleForce2:      MP: 3,  Armor/Structure: 13 / 13<br>Damage PB/M/L: 11/8/4,  Overheat: 0<br>Class: DL;  Point Value: 68<br>Specials: sph, if
+
+==Image Note==
+*Image used is a generic image. The vehicle is spheriod (rounded) style ship, where the similarities end.
+
+==Design Note==
+*Vehicle was created with Heavy Metal Aero, it is unclear stats match current rule requiements. Some information is missing.
+
+==References==
+<references />
+
+==External Links==
+*[https://forums.spacebattles.com/threads/by-the-horns-a-battletech-alternate-universe.261450/page-189?post=80786437#post-80786437 Original posting of Legionnaire-Class Troop Carrier DropShip on SpaceBattles.com's forums]
+[[Category:Works by master arminas|Legionnaire Class Transport (DropShip)]]
+[[Category:By the Horns AU|Legionnaire Class Transport (DropShip)]]
+[[Category:DropShipsCustom|Legionnaire Class Transport (DropShip)]]

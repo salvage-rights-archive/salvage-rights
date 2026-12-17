@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Inarcs_Jaegers
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-12-14T15:17:21Z)
+TITLE: Inarcs Jaegers
+
+{{InfoBoxMercUnit
+| image = 
+| unitname = Inarcs Jaegers
+| year = 3142
+| commander = 
+| jumpships = yes
+| dropships = yes
+| aero      = yes
+| armor     = yes
+}}
+
+==Description==
+The Inarcs Jaeguards (nicknamed ''the Plague Dogs'') are a Lyran Military command established by [[Archon]] Princess Katherine [[Steiner-Davion]] in 3066 as loyal command to the [[Lyran Alliance]] & later to reform Lyran Commonwealth. Elite unit, loyal only to the Archon. 
+
+This unit appears in the Administrator Series of Fan Books written by CannonShop.
+
+==History==
+One of the regional 'Jaeger units' created after the partition of the [[Federated Commonwealth]], the Inarcs Jaegers were trapped 'behind the line' in the Quarantine zone after the Arluna outbreak.  The 'Plague Dogs' next deployment was in the counter-attacks of the Jihad.  post-jihad, the Inarcs Jaegers were returned to the Quarantine zone, and participated in the 'removal and retirement' of Tanadi LaRue, Archonette of the region. Kept on their homeworld post-Archonette period as a check on the Ducal house, this unit eventually fell into the political orbit of House LaRue and their commanding officer aligned with Vedet Brewer's faction during the Coup.  
+
+In the wake of the counter-coup in late 3142/early 3143, the Inarcs Jaegers found themselves without a viable political sponsor and on the short end of the Commonwealth's supply department.  Luckily, thanks to being officially a "Quarantine Unit" the Jaegers did not lose their integral transport assets, and have several dedicated [[JumpShips]] with sufficient lift to move the entire [[RCT]] at any time, a status that is unusual in the post-Republic Treaty era among 'regular' (Non-Elite) commands.
+
+While in the service of the Quarantine Zone, the Inarcs Jaegers have participated in joint exercises with the Kowloon, Winter, Hood IV and Arluna Coast Guards, as well as joint training with the 171st and 172nd Volunteers Regiments.  Partially as a result of this, the Inarcs Jaegers are rated as 'competent' by the Kowloon Coast Guard Marines and they enjoy a fairly good reputation with the Guard.
+
+==Tactics==
+
+==Support==
+
+
+==Composition==
+
+
+==Notes==
+*Equipment Tables: When rolling up the unit, use the Lyran Alliance A and B tables circa [[Jihad Era]] should be used with the Inarcs Jaegers 'mech and armor units, while Battlearmor is confined to only two designs: Fenrir, and Fenrir II.
+
+*Aerospace (Fighter) tables are LCAF standard, leaning toward heavier superiority designs such as the Eisensturm.
+
+
+==References==
+*[[The Administrator|The Administrator AU]]
+
+==Bibliography==
+*[[The Administrator]]
+[[Category:Works by CannonShop]]
+[[Category:The Administrator AU]]
+[[Category:House Commands]]

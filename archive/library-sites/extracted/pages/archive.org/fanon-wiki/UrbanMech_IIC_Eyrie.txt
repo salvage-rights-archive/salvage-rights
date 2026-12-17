@@ -1,0 +1,70 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/UrbanMech_IIC_Eyrie
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-06T14:41:39Z)
+TITLE: UrbanMech IIC Eyrie
+
+{{InfoBoxBattleMechCustom
+| image = [[File:UrbanMech IIC Eryie (picture).png|226px]]
+| name = <u>'''''UrbanMech IIC Eyrie''''' Light BattleMech</u>
+| designer = Wrangler
+| manufacturer = Eagle Craft Group (Clan Jade Falcon)<br>Beta Plant 2W (Original Manufacture)
+| year of production = 3085-3095?
+| model = Prototype
+| class = Light
+| mass = 35 tons
+| chassis = Clan Model XT4 90 Prototype <br> 10 Double Heat Sinks
+| armor = '''Standard Armor''' with Clan style [[CASE]] <br> <u>Head</u>: 9 <br> <u>CT/CTR</u>: 10/3 <br> <u>LT/RT/LTR/RTR</u>: 8/2 <br> <u>Arms</u>: 6 <br> <u>Legs</u>: 9
+| engine = Clan Model XT4 90 Standard
+| speed =  54.4 kph (Run)
+| jumpjets = 150 meters<br>210 meters (Partial Wing)
+| armament =
+*2x ATM-6 Launchers
+| BV (1.0) = ???
+| BV (2.0) = 818
+}}
+
+==<u>Description</u>==
+Prototype to the ''Eyrie'' light Battlemech, Clan Jade Falcon scientists were task to create a totem 'mech for the next generation of Warriors of the Clan. Totem was intended as a way bolster the moral of their people. Born was '''''UrbanMech IIC Eyrie''''', the project called taking existing designs and upgrading them what fit the new flow of battle. ''UrbanMech IIC'' having well design, proved to be exceptional and inexpensive chassis to upgrade.       
+
+Removing it's legs for more akin to a falcon's legs, and design focus on improving the diminutively slow ''UrbanMech'' to improve it to a similar speed they desired.
+
+===<u>Development and Deployment</u>===
+High secretive operation, the ''UrbanMech IIC Eyrie'' prototypes were tested in the field in form of bandit hunting on the Falcon's periphery border.  While it's unclear the what engagements and individual accomplishments were archived, however the emergence of [https://www.sarna.net/wiki/Eyrie ''Eyrie'' Light Mech] itself among the machines of Clan Jade Falcon show to proved that design was successful enough give birth to full functional production model, which mirrors it's diminutive and less known prototype.
+
+The only one example of these prototype 'Mechs have been spotted.  This particular example was seen on the Periphery world of Van Zandt, where it was utilized during the world's annual "Urbie Derby" conducted on one it's moons.  Its believed that this example was a survivor of the clan's failed attempt to invaded Van Zandt, but effort was sorely dealt with by the surprising craft planetary militia and inhabitants.
+
+==<u>Armament and Equipment</u>==
+Designed to be highly mobile BattleMech, the standard ''Urbanmech IIC'' was redesigned, with rebuilt torso, while from torso down with different style bimodal legs, rear canted.
+
+While retain it's original ground mobility of the original ''UrbanMech IIC'', [[Improved Jump Jets]] are fitted in legs and side torsos to gain further mobility, while [[partial wings]] are added for additional flight time and coolant abilities while in atmosphere. 
+
+As for it weaponry, designers exclusively made the unit as a missile support machine. It is fitted with twin [[ATM 6]] Launchers to allow for flexibility of long and short range engagements no matter the battlefield setting it is operating on.
+
+==Notes==
+The 'Mech was appeared in the Black Pants Legion's youtube video Urbie Derby, which depicts this particular Mech as partipant in this non-canon world's activities in form of a race. The nameless Mech is clearly meant be a UrbanMech variant, as only ''Urbanmechs'' are only allowed to partipate in this specific race.  Weapons are determined by Wrangler on visual appearance of this DC Bruin's animated drawing of the 'Mech during the race.  
+
+==Design Quirks==
+*Prototype
+*Animalistic Appearance 
+*Extended Torso Twist 
+*Easy to Pilot 
+*No/Minimal Arms 
+*Easy to Maintain 
+*Reinforced Legs 
+*Ubiquitous (Clans)
+
+==Technical Notes==
+*Cost:  2,527,200 C-Bills
+*Tech Rating: F/X-X-E-D
+
+==Wiki Note==
+*Outsider7724 created the MegaMekLab files for this mech, since it was purely fluff (story based)
+
+==External Links==
+*[https://drive.google.com/file/d/1pNsn2tDoIiLX1pX8f-nQyh6T5tELqc5X/view?usp=drive_link MegaMek File for the ''UrbanMech IIC Eyrie'']
+*[https://drive.google.com/file/d/11s0kOjykDChi-gbldQqAO0tk6jKzGp04/view?usp=sharing PDF Record Sheet for ''UrbanMech IIC Eyrie'']
+
+==References==
+<references/>
+
+[[Category:Works by Outsider7724|UrbanMech IIC Eyrie]]
+[[Category:BattleMechsCustom|UrbanMech IIC Eyrie]]

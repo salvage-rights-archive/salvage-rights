@@ -1,0 +1,64 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Swordsman_Medium_BattleMech_(BotH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-10-19T00:38:59Z)
+TITLE: Swordsman Medium BattleMech (BotH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Swordsman SWD-3D (in wasteland).png|320px]]
+| name = <u>'''''Swordsman''''' Medium BattleMech</u>
+| designer = MarkWarrior
+| manufacturer = Durand Heavy Metals and Manufacturing <br> Pierce (World)
+| year of production = 3011
+| model = SWD-3D
+| class = Medium
+| mass = 40 tons
+| chassis = Dura-Man Standard Chassis
+| armor = '''Warworks Ecto-Mineral<br>Armorplate 2'''<br> <u>Head</u>: 9<br> <u>CT/CTR</u>: 18/5<br> <u>LT/RT/LTR/RTR</u>: 15/4<br> <u>Arms</u>: 11<br> <u>Legs</u>: 18
+| engine = Magna Metals<br>Warner 200 Fusion Engine
+| speed = Cruising Speed: 54 kph <br> Maximum Speed: 86.4 km/h
+| jumpjets = Archernor Rawlings 80 <br> Range = 90 Meters
+| armament =
+*1x [[LRM|LRM-5 Launcher]]
+*1x [[Large Laser]]
+*1x [[SRM-4]] 
+*2x [[Medium Laser]]
+| BV (1.0) = ???
+| BV (2.0) = 1,036
+}}
+
+==Description==
+The SWD-3D '''''Swordsman''''' is a resurrection of standard Medium weight BattleMech, This redesign, first pioneered by the Marksman mercenary group, ended up using many components from the reintroduced ''Toro''. Cooperation between Warworks and Duran Metals and Manufacturing allowed both to share ideas and improvements across designs and to develop the ''Swordsman'' and the ''[[Veritas Assault BattleMech (BotH)|Veritas]]'' rapidly simultaneously.
+
+This is a Succession Wars era variant. It was created by fan writer, MarkWarrior, for his fan book [[Blood on the Horizon]].
+
+==History==
+===<u>Background</u>===
+The ''Swordsman'' was an early Federated Suns medium BattleMech, initially built in 2463 with [[Primitive Technology]]. The ''Swordsman'' was authorized by First Prince James Davion upon his ascendance to the throne of House Davion. As the Federated Suns' third in-house designed BattleMech, it was created to be an inexpensive design for production in large numbers to bolster the ranks of the Armed Forces of the Federated Suns. At the time of its commission, the AFFS's ranks were laden with heavier designs. This design wasn't as capable and so fell by the wayside in the modern era. Later revived in 3011 during the [[3rd Succession War]], the newly improved and redesigned ''Swordsman'' was produced in large numbers and sold across the Federated Suns, Lyran Commonwealth, and Taurian Concordat.<br>
+
+===<u>Deployment</u>===
+The ''Swordsman'' was purchased and used by the Capellan March Militia units and wasn't intended for use on the front lines. However, losses taken in the advances of 3020 quickly changed that, and many units deployed it in place of ''Shadow Hawks'' and ''Wolverines'' as a leader of light lances.<br>
+
+==<u>Armament and Equipment</u>==
+Mark Hull first broached the Modernized ''Swordsman'' to Countess Durand of the planet Pierce in 3007. While not put into production until early 3011, the Medium 'Mech quickly became popular among militia units for its versatility and ease of maintenance.<ref>[[BoTH Chpt 76|Chapter 76, Blood on the Horizon]] - Deal is cut</ref>
+
+Designed as a brawler, the 'Mech primary gun which the forebarer carried, the AC/5 is removed in favor for a Large Laser. Additionally, while remaining medium lasers and 4-tubed Short Range Missile Launchers remain, the small laser is deleted to allow for weight to increase armor protection to 8 tons. Three Jump Jets are added giving it more tactical options in combat, but similarly giving it a limited 90 meter range like the ''Shadow Hawk''.
+
+==<u>Design Quirks</u>==
+*Accurate Weapon (Large Laser)
+*Easy to Maintain
+*Search Light
+
+==<u>Notes</u>==
+*Cost: 2,932,627 C-bills
+*Tech Rating: D/X-E-D-D
+*Role: Brawler
+
+==External Links==
+*[https://drive.google.com/file/d/1dMwB9wvowzyM0kZHed6cf6qEmh4nFvFw/view?usp=drive_link MegaMek File for the SWD-3D Swordsman]
+*[https://drive.google.com/file/d/19w4YSj9c5FY7bbUiHfFUcK-kj8DujG_G/view?usp=sharing Record Sheet for the SWD-3D Swordsman]
+
+
+==References==
+<references/>
+[[Category:Works by MarkWarrior|SWD-3D]]
+[[Category:BattleMechsCustom|Swordsman]]
+[[Category:Blood on the Horizon AU|SWD-3]]

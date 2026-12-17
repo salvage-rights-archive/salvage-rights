@@ -1,0 +1,85 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_3062_Orion_Aerospace_LTD
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-06-25T00:12:43Z)
+TITLE: Technical Readout: 3062 Orion Aerospace LTD
+
+[[File:TRO62OA (Cover Art).jpg|thumb|380x380px]]
+{{InfoBoxProduct
+|image = 
+|name = Technical Readout: 3062 Orion Aerospace LTD
+|type = Technical Readout
+|author = Johannes Mohr
+|pages = Book 1 - 16<br>Book 2 - 11
+|cover = Mark Mohr
+|illustrations = '''Fan Artist'''
+*Unspecified 
+|productioncode = [https://drive.google.com/file/d/1YABdLbBMLymB1666Fjya5LSAXdGz7oYq/view?usp=sharing Battletech Fanon Wiki Online Storage Link]
+|year = <br> Unknown
+|content = General
+|era = Civil War Era
+|timeline = 3060+
+|series = Arrow
+}}
+
+=Description=
+-----
+'''Technical Readout: 3062 Orion Aerospace LTD''' (abbreviated '''TR62OA'''), is a two volume fan project with a Aerospace focus & weapons/equipment. The TRO was created by Johannes Mohr. The first book was created with original art created by the author using 3D Software and free art from the internet.<br>
+
+The book is corporate profile of a [[Federated Commonwealth]] Aerospace company, show products being offered by the company. The founded reserved FedCom officer, Major Johannes Mohr.
+
+In book 1, is Technical Readout profiles written up on Aerospace based vehicles from Aerospace Fighters to Jumpships Orion offers from it's orbital Shipyards in New Avalon system.
+
+In book 2, the Addendum features additional items sold/manufactured by the company in the form of newly re-discovered weapons systems offered by the company (with rules how to use them.). The equipment for the book works with BattleMechs as well as Aerospace Units as well.
+
+==<u>Publisher's Description</u>==
+{{quote|''When I founded this company in May 3047, it was my intention to not merely re-hash and refit
+old designs, but to create new ones. Using a combination of recovered Star League technology and
+revived 21st century Terran technology, our designs incorporate features not found in the products
+of any other company.''<br>
+
+''This innovative concept has resulted in vessels with unprecedented capabilities, at costs
+comparable to the re-hashed designs of other companies. It was my intention to give the Federated
+Commonwealth and it’s allies a technological edge over their foes, real and potential. I like to think
+that I, and the thousands of others that work here, have accomplished that goal.''<br>
+
+''Within these pages you will find the history and policies of Orion Aerospace LTD, and a
+technical readout of each of our products. This file can serve as a catalogue from which to order our
+aerospace fighters, dropships and jumpships. Our rapid growth over the last fifteen years is thanks
+to a group of investors that has the vision and foresight to fund such an endeavor. - Major Johannes Mohr, 3062''}}
+
+==<u>Canonicity</u>==
+The book should be seen as parallel fan supplement, which does not change Battletech history other than offering fan made aerospace [[unit]]s in the existing [[canon]] universe. 
+
+==Contents==
+===<u>Book 1 - Aerospace Units</u>===
+*AF-14 ''Badger'' (Medium Aerospace Fighter)
+*AF-16 ''Falcon'' (Medium Aerospace Fighter)
+*''Thor'' Class Mech Carrier Dropship
+*''Valkyrie'' Class Assault DropShip
+*''Mercury'' Class JumpShip
+*''Neptune'' Class JumpShip
+
+===<u>Book 2 - Weapons & Equipment</u>===
+*''TargeTrak II TTS'' - Plugin External mounted Targeting Equipment
+*''DuoTrak FCS'' - Firing Control System
+*''Arrow V Missile'' - New version the Artillery Missile
+*''LRM-X / SRM-X Munitions'' - Optional High Damage Ammunition
+*''Hawkeye FCS'' - Improved Missile based fire control, Replacing Artemas IV
+*''Black Knight EWS'' - Improved Electronic Jamming Suite
+*''Laser TAG Units'' - Man-Portable & Long-Range Aircraft Mounted TAG units
+*''Laser Cannon'' - Mech-scale energy Weapon 
+
+==Also See==
+*[[Technical Readout: 3069 Orion Aerospace LTD]] - Sequel to this book
+
+==Notes==
+*Art used in the book was taken from public sources or made by author.
+
+==Download Links==
+*[https://drive.google.com/file/d/13tB24BTetQcV7XDGzcVLdnqJh8pGTXDK/view?usp=sharing - TRO: 3062 Orion Aerospace LTD - Wiki Down Storage link]
+*[https://drive.google.com/file/d/1n8EUzrL5NFlGy4wsVWoxRdy5ankNjmbz/view?usp=sharing - TRO: 3062 Orion Aerospace - Addendum - Wiki Down Storage link]
+
+==References==
+<references/>
+[[Category:Fan Technical Readouts|Orion Aerospace, TRO: 3062]]
+[[Category:Works by Mohr|Orion Aerospace, TRO: 3062]]
+[[Category:The Arrow Book Series]]

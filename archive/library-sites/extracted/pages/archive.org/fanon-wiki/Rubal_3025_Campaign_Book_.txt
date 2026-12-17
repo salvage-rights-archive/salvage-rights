@@ -1,0 +1,97 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Rubal_3025_(Campaign_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-04-06T00:55:12Z)
+TITLE: Rubal 3025 (Campaign Book)
+
+[[File:Rubal 3025 (Cover Art).png|frameless|right|380x380px]]
+{{InfoBoxProduct
+| image               = 
+| name                = Rubal 3025
+| type                = Campaign Book
+| author              = Wild-Cat144 
+| development         = 
+| primarywriting      = 
+| pages               = 13
+| cover               = WildCat-144
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      = [https://drive.google.com/file/d/1XE-IngkgLmENNw3OioO5oXHb89fmi62Y/view?usp=drive_link Download Link]
+| year                = March 3025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Campaign Rules<br>Planetary Conquest
+| era                 = [[Succession Wars Era]]
+| timeline            = 3025
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+----
+==<u>Description</u>==
+
+'''Rubal 3025''' is a Fan-Made created Mercenary Campaign book written by Wild-Cat144.  The book is written a planetary conquest mission, contracted by GM Corporation intended to take world of Rubal from the GM's rival defense corporation, EarthWerks Incorporated.  
+
+The Book is designed for a multiplayer campaign principally using [https://www.sarna.net/wiki/Total_Warfare Total Warfare tabletop combat rules]], with custom planetary conquest rules for large formation on planet. However, [https://www.sarna.net/wiki/Alpha_Strike_(product) Alpha Strike Game System] also maybe used as well.
+
+----
+==<u>Introduction</u>==
+{{quote|Greetings from the Chairman of General Motors. On behalf of our investors, we thank you for taking this contract with the utmost importance. The industrial world of Rubal, currently being controlled by EarthWerks Incorporated, is in a prime position to be taken for our ever growing and expanding venture. With you, and the other Mercenaries hired on board to complete this objective, I have no doubts you will succeed!}}
+
+==<u>Contents</u>==
+* Introduction
+* Rules of Engagement
+** Force Construction
+*** Recon/Scout
+*** Skirmishing/Striking
+*** Assault/Battleline
+*** Garrison
+*** Support/Artillery
+*** Command And Control
+*** Logistics
+* The Overworld / World Map (BattleForce 2 type Map)
+* Turns
+** Initiative
+** Movement
+** Engagement
+** Assessment
+** Assembly 
+* Hex Types
+** Industrial
+** Star-Port
+** City
+** Forward Operating Bases
+** Plains
+** Forest
+** Hills
+** Snow 
+** Ice
+** Coastal
+** Ocean
+* Salvage Rules
+* How Units Are Represented
+* Artillery Strikes
+* Aerospace Strikes
+* Engagements
+* Objectives
+** Cities
+** Industrial Hexes
+** Forward Operating Bases
+** Star-Ports
+* Unit Creation
+** Infantry
+** Weather
+** Pilot Skill Ups
+* Win/Loss Conditions
+
+==<u>Related Articles</u>==
+*[[Ace Combat: Conversion Rules for MechWarrior Destiny RPG|Ace Combat: Conversion Rules for MechWarrior Destiny RPG (Optional Aerospace Rules)]] - Compatible with Campaign
+
+----
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/1XE-IngkgLmENNw3OioO5oXHb89fmi62Y/view?usp=drive_link Wiki dowload Link for Campaign Book]
+
+[[Category:Fan Source Books]]
+[[Category:Works by WildCat-144]]
+[[Category:Scenario Books]]

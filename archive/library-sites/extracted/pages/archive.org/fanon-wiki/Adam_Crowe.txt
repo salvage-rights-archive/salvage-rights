@@ -1,0 +1,82 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Adam_Crowe
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-28T21:06:10Z)
+TITLE: Adam Crowe
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3140={{{1|[[File:AdamCrowe 3140.jpg|300px]]}}}
+{{!}}-{{!}}
+3151={{{2|[[File:AdamCrowe 3151.jpg|300px]]}}}
+}}
+|caption1=
+|title1=Adam Thomas Crowe
+|aliases=*Skip Junior
+*Skipper
+|age=
+|date_of_birth=3 September 3121
+|died=
+|homeworld={{Sarna|Algot|Algot V}}
+|relatives=*[[Antonio Gavrilyuk]] <small>(father)</small>
+*[[Blakely Crowe-Gavrilyuk]] <small>(mother)</small>
+*[[Annika Tomaszewski]]<br/><small>(fiancée)</small>
+*[[Greyson Crowe]] <small>(uncle)</small>
+*[[Halvorson Crowe]]<br/><small>(grandfather)</small>
+*[[Alana Crowe]] <small>(grandmother)</small>
+*[[Bayard Crowe]]<br/><small>(great-grandfather)</small>
+*[[Ainsley Toussaint-Crowe]] <small>(great-grandmother)</small>
+|gender=Male
+|phenotype=
+|height=1.81 meters
+|weight=
+|eye_color=Blue
+|hair_color=Brown
+|profession=*{{Sarna|MechWarrior (pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations=[[House Crowe]]
+|organization=[[Crowe's Bloody Buccaneers]] <small>(3139—)</small>
+|unit=
+|formation=
+|position/rank=*MechWarrior <small>(3139)</small>
+*{{Sarna|Lieutenant}} <small>(3138—3141)</small>
+*{{Sarna|Captain}} <small>(3140)</small>
+*{{Sarna|Colonel}} <small>(3140—)</small>
+|tactical_callsign=Galleon One
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Black Hawk (BattleMech)|''Black Hawk'' 3}} <small>(3139—3140)</small>
+*{{Sarna|Black Knight|BL-6-KNT ''Black Knight''}} "Mordhau" <small>(3140—)</small>
+*{{Sarna|BattleMaster|BLR-1G ''BattleMaster''}} "Hellhammer" <small>(3141—)</small>
+*{{Sarna|Atlas (BattleMech)|AS7-D ''Atlas''}} "Deathblow" <small>(3141—)</small>
+|mrbc_career_rating=Elite
+}}
+'''Colonel Adam Crowe''' (born '''Adam Gavrilyuk''') was a skilled {{Sarna|MechWarrior (pilot)|MechWarrior}} who commanded the [[Crowe's Bloody Buccaneers|Bloody Buccaneers]] {{Sarna|Mercenary|mercenary}} company from the late {{Sarna|BattleTech eras#Dark Age|Dark Age}} on into the {{Sarna|IlClan (Era)|ilClan era}}.
+
+==Biography==
+===Early life===
+Born on {{Sarna|Algot|Algot V}} in 3121 to {{Sarna|Capellan Confederation|Capellan}}-born {{Sarna|Republic of the Sphere}} political advisor and socialite [[Antonio Gavrilyuk]] and his wife [[Blakely Crowe-Gavrilyuk]], Adam lived a peaceful and uneventful life for most of his youth. His father was frequently absent due to the busy schedule demanded by his work, and being an only child this led to Adam forming a strong attachment to his doting stay-at-home mother. With what time the two did spend together, Antonio attempted to impress upon Adam the importance of political awareness and to extol to him the virtues of the Republic's philosophies of unity and peace for the {{Sarna|Inner Sphere}}, but was largely unsuccessful, with Adam being bored by politics and instead content to live with a carefree attitude towards life. Even after the {{Sarna|Blackout|crippling}} of the {{Sarna|Hyperpulse generator|HPG}} network and as anxiety began to mount among the adults around him about the increasingly aggressive posturing of the Capellan Confederation towards the rimward territories of the Republic, Adam paid it no mind, as for to him it felt like a foregone conclusion that life would continue on as it always had: comfortably and uneventfully.
+
+Reality would come crashing down in 3135, when the {{Sarna|Capellan Confederation Armed Forces|CCAF}} invaded Algot as part of {{Sarna|Operation GREAT FLOOD}}. With support from pro-Capellan partisans, Capellan forces were able to relatively quickly bring the world under the Confederation's control, and soon those partisans would make their way through Algot's population centers to purge potentially troublesome actors from the populace with support from the {{Sarna|Maskirovka}}. Adam's family quickly found themselves targeted, with his father being a well-known supporter of the Republic and regarded harshly by the partisans as a traitor to his birth nation, and his mother having familial ties to the {{Sarna|Federated Suns}} as a member of [[House Crowe]]. The Gavrilyuk family was dragged from their homes, briefly interrogated by Maskirovka agents, and then Adam was forced to watch in horror as his mother and father were lined up and shot alongside other adults deemed too potentially subversive, before he and everyone else left over were taken away for reeducation.
+
+==Personality & traits==
+
+==Relationships==
+
+==BattleMechs==
+While he would initially pilot a {{Sarna|Black Hawk (BattleMech)|''Black Hawk'' 3}} when he first started serving as an active MechWarrior with the Buccaneers, Adam would soon inherit the ancestral BattleMechs of the Crowe family from his uncle Greyson. Old and storied machines, by the time Adam came to use them, Greyson had long since largely retired these 'Mechs in favor of operating a ''{{Sarna|Mad Cat Mk II}}''. Nevertheless, Greyson had kept these machines updated with custom upgrades of Clan-grade technology as the company came into possession of ever greater amounts of it through their dealings with {{Sarna|Clan Sea Fox}}, both out of a sentimental desire to honor the company's legacy and keep the machines in fighting shape, as well as more practically as a means to provide the company's MechTechs with hands-on experience in performing exotic and complex refits and maintaining advanced technology without risking the operational readiness of more actively used machines. Adam however would choose to bring them back into full operational service as his command 'Mechs, in hopes of strengthing his connection to a heritage he had at the time only become involved with relatively recently.
+
+At times temperamental due to their age and bespoke nature both in terms of their maintenance requirements as well as in their handling while in operation, these were still nevertheless extremely potent machines, able to compare favorably with modern 32nd century production equivalents.
+
+==="Mordhau"===
+[[File:AdamMordhau.png|200px|thumb|left|Adam piloting "Mordhau" on {{Sarna|Cholame}} in 3148.]]
+"Mordhau" would be the first of the original Crowe family 'Mechs Adam would ride into battle with, and in so doing forged a lasting bond with it, which would ultimately lead to the 'Mech solidifying itself as his primary and signature steed throughout the years to come.
+
+Originally a late Star League-era production {{Sarna|Black Knight|BL-6-KNT ''Black Knight''}} found in the private collection of a Lyran noble by his great-grandfather during the latter years of the {{Sarna|Third Succession War|Third Succession War}}, "Mordhau" and its sister 'Mechs "Hellhammer" and "Deathblow" would each see multiple refits over the decades. Following the end of the initial {{Sarna|Clan_Invasion|Clan Invasion}} in 3052, Adam's grandfather Halvorson would slowly start to outfit "Mordhau" with a small array of salvaged Clan weapons: first a {{Sarna|Extended-Range Particle Projector Cannon#Type_22|Type 22}} {{Sarna|Extended-Range Particle Projector Cannon|ER PPC}} stripped from a {{Sarna|Warhawk (Masakari)|''Masakari'' C}} in 3052, followed by a pair of {{Sarna|Medium Pulse Laser#Series PPS-XIX|Series PPS-XIX}} {{Sarna|Medium Pulse Laser|medium pulse lasers}} and a {{Sarna|Small Pulse Laser|Chi Series small pulse laser}} taken from a Clan Smoke Jaguar stockpile during {{Sarna|Operation BULLDOG}} in 3059. Under the ownership of Greyson it would of course be refit with yet more Clan technology as the company acquired increasing amounts of it via the Sea Foxes, and by 3129 these refits would cumulatively see the 'Mech additionally outfitted with two {{Sarna|Extended-Range_Medium_Laser#Series_2b|Series 2b}} {{Sarna|Extended-Range_Medium_Laser|ER medium lasers}} and a pair of {{Sarna|Extended-Range Large Laser#Series 7K|Series 7K}} {{Sarna|Extended-Range Large Laser|ER large lasers}} linked into an {{Sarna|Targeting Computer|advanced targeting computer}} (along with the pre-existing ER PPC and pulse lasers), seventeen Clan {{Sarna|Double Heat Sink|double heat sinks}} and 11 tons of Alpha Compound Clan {{Sarna|Ferro-fibrous armor|ferro-fibrous armor}}, topped off with a Clan {{Sarna|Beagle Active Probe|Active Probe}} and Clan {{Sarna|Guardian ECM Suite|ECM suite}}. Adam would largely leave "Mordhau" in this same 3129 configuration, mostly only making ergonomic and electronic interface upgrades to the 'Mech's cockpit.
+{{Clear}}
+
+==="Hellhammer"===
+
+==="Deathblow"===
+[[Category:Anonymous ONI agent]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Characters]]
+[[Category:House Crowe]]
+[[Category:Works by Anonymous ONI agent]]

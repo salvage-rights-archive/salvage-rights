@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Advanced_Gun_System_(ATwT)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-08-21T20:01:35Z)
+TITLE: Advanced Gun System (ATwT)
+
+{{Infobox_MC1_weapon|title1 = Advance Gun System|image1 = *.*|caption1 = AGS |type = External Weapon System|abbreviation = AGS|weight_total = See Rules|ammo_count = See Rules|damage = See Rules|cluster_hit = See Rules|recycle = See Rules|targeting = See Rules|min_range = See Rules|short_range = See Rules|med_range = See Rules|max_range = See Rules|ammo_type = See Rules|ammo_wght = See Rules}}
+
+==Overview==
+The '''Advance Gun System ''' is an advanced version of the self-contained Handheld Weapon used on BattleMechs.   This was created by fan writer [[:Category:Works by DragonCat|Dragon Cat]].
+Like the regular Handheld system, the AGS is external mount for extra weapon held in a BattleMech's hand actuators. 
+
+==History==
+First built in the Twin Sons system of the [[Free Worlds League]] the advanced gun system was a high-tech variant of the Hand-Held Gun already employed by many of their Ultra-Light Mechs.  Designed for larger BattleMechs to allow them to bring an extra weapon to a fight.  These weapons were not designed to be long live affairs but instead an entry level piece of firepower which could be discarded and recovered once the battle was done.<br>
+
+<div class="gamerules">
+==<u>Game Rules</u>==
+===<u>Basic Rules</u>===
+The Advanced Gun System follows the Handheld Weapon System rules. No weapons mounted in torso nor arms save the AGS may be fired. This does not include leg or head mounted weapons.
+A BattleMech once discards the AGS, it is free to use all it's weapons mounted in torso and arms.
+
+===<u>Construction Rules</u>===
+Single Weapon system may be mounted at any time
+Ammunition, Heat Sinks and Armour added as standard
+Weight then halved once all have been added
+For every ten tons of weapon 1 ton of fire control must be paid any weapon built without fire control will gain +3 to hit
+-----
+;Example: <u>Autocannon/10 mounted in a Advanced Gun System</u><br>Autocannon/10          + 12 tons<br>Ammo AC/10 (10 Rounds)   + 1 ton<br>Fire Control         + 1.5 tons<br>Armor (8 Points)      + 0.5 tons<br>Total AGS Weight/2       = 7.5 tons
+-----
+
+===<u>Advanced Construction Rules</u>===
+Only one weapon (1 item, not type) may be included in any AGS<br>
++1 Penalty to hit when using the weapon<br>
+BattleMech must have two functioning hand actuators to use the weapon otherwise it cannot be used.<br>
+
+
+</div>
+
+==Notes==
+*Wiki Note: All known details how this system works is listed in this article. 
+
+==References==
+<references/>
+
+==External Links==
+*[https://bg.battletech.com/forums/fan-designs-rules/new-tech-from-alternate-timeline-with-thanks/msg1848639/#msg1848639 New Tech form Alternate Timeline with Thanks on Bg.BattleTech.com/forums]
+
+
+[[Category:Weapons|Advanced Gun System]]
+[[Category:Fan Weapons|Advanced Gun System]]
+[[Category:Works by DragonCat|Dragon Cat]]

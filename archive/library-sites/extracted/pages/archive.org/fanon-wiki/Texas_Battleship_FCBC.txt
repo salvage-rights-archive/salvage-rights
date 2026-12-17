@@ -1,0 +1,101 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Texas_(Battleship)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-04-11T15:30:14Z)
+TITLE: Texas (Battleship) FCBC
+
+{{InfoBoxWarShip
+| image =[[image:Texas (Delranes Fighting Ships 3061).jpg |300px]]
+| name = '''''Texas-Class''''' Battleship (2786)
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 1]]
+| manufacturer = Star League / Terran Hegemony / Hegemony
+| Use = Frontline Combatant <br> Flagship Ship <br> General Purpose Combat Vessel 
+| Tech Base = Inner Sphere Advanced
+| Cost =  31,113,138,000 C-bills
+| Introduced = 2786 
+| Mass = 1,560,000 tons 
+| Length = 1209 meters
+| Sail Diameter = 1,375 meters  
+| Fuel = 6,000 tons (15,000)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 7
+| KF Drive Integrity = 31
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x60 Naval Laser 55
+*x8 Naval Auto Cannon 40
+*x12 Naval Particle Beam Cannon (NPPC) Heavy
+*x8 Capital Missile Launcher (Killer Whale)
+*x12 AR-10 Capital Missile Launcher (all types)
+*x8 Large Pulse Lasers
+*x44 Small Pulse Lasers
+| Armor = '''Lamellor Ferro-Carbide''' <br> Nose: 342 <br> Fore Sides: 506/506 <br> Aft Sides: 506/506 <br> Aft: 340
+| DropShip Capacity = 6
+| Small Craft/<br>AeroSpace Fighters = 16 / 40 
+| Crew =   117 officers <br> 507 enlisted/non-rated <br> 171 gunners <br> 160 bay personnel <br> 112 marines      
+| Grav Decks =  3 (1 - 95 meter, 2 - 65 meters, 1 - 55 meter diameter)
+| Escape Pods/Life Boats = 31 / 20
+| Heat Sinks = 6500 (13000) [[Double Heat Sinks]]
+| Structural Integrity = 85
+| BV (1.0) =
+| BV (2.0) = 187,589<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648750/#msg1648750 Fate Can Be Cruel Part 1 - Texas Battleship (2786) BV and Stats]</ref>
+}}
+
+==Overview==
+The '''''Texas'''''-Class Battleship is a canon [[WarShip]], however it received a refit / variant and later produced in the [[Fate Can Be Cruel]] Fan-Story set in the [[Hegemony AU]]'s [[Star League Era]].  variant of the ship was introduced in 2786 and variant was created by 2ndAcr. 
+
+Usually referred to as the Texas Battleship in the story, the ship was storied warship and backbone of the SLDF Forgotten Corp which was Army of SLDF soldiers whom reestablished the Terran Hegemony in the abandoned colony area of the [[OutWorlds Alliance]] during the [[Periphery Uprising]]. Three noted Texas Class ships would be salvaged by Corp, in Inner Sphere and refitted for service in defense of the savage core worlds of the old Terran Hegemony. SLS ''Nebraska II'', SLS '''Phoenix''' and the SLS ''Sandy Hardee'', whom formed backbone of the ''1st Battle Squadron's'' of the ''11th Line Division'' of Warships under the command of Vice Admiral Vincent Zeibler, with ''Nebraska II'' as the flagship of the squadron.<ref>[[FCBC_-_2787#Hegemony_Naval_Forces_Jan_-_2787|Hegemony Naval Forces, 2787]] - Three refitted Texas Class Battleships in service of Hegemony listed.</ref>
+
+==Armament and Equipment==
+The ''Texas'' Class ships in the service of the Terran Hegemony (Periphery) operating in service SLDF Forgotten Corp, receive refit of it's weaponry. While retaining most of the original design's weaponry, including it's Class 40 Naval Auto Cannons (NAC/40), Class 55 Naval Lasers (NL/55), and Universal Capital Missile Launcher, the AR-10, the ship been given additional Large Pulse Lasers for anti-small craft defense, Small Pulse Lasers for point defense, while additional Capital weapons were, added to the nose, where original 2618 design did not have any. With addition of double number of Double Heatsinks for the ship to handle the additional firepower is was retrofitted with.
+
+===Weapon Placement===
+*;NOSE - : 10 x NL/55, 4 x Naval PPC (Heavy), 6 x Small Pulse Lasers (Point Defense)<br>
+
+*;Front Right & Left (side) (per each firing arc) - : 4 x Naval PPC (Heavy), 2 Class-40 Naval AutoCannon (NAC/40) - (40 Shots each), 4 Capital Missile Launchers (Killer Whale) (80 Shots), 4 x Large Pulse Lasers, 6 x Small Pulse Lasers (Point Defense)<br>
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 10 x NL/55,  2 Class-40 Naval AutoCannon (NAC/40) - (40 Shots each), AR10 Capital Missile Launcher (White Shark/Killer Whale/Barracuda) (40 shots each type), 6 x Small Pulse Lasers (Point Defense)<br>
+
+*;AFT Right & Left (per each per firing arc) - :  10 x NL/55, 4 x Naval PPC (Heavy), AR10 Capital Missile Launcher (White Shark/Killer Whale/Barracuda) (40 shots each type), 4 x Small Pulse Lasers<br>
+
+*;AFT : - 10 x NL/55, AR10 Capital Missile Launcher (White Shark/Killer Whale/Barracuda) (40 shots each type), 4 x Small Pulse Lasers<br>
+
+====Ammunition====
+*Ammunition:<br>
+    240 rounds of AR10 Killer Whale ammunition (12,000 tons),<br>
+    320 rounds of NAC/40 ammunition (384 tons),<br>
+    240 rounds of AR10 Barracuda ammunition (7,200 tons),<br>
+    160 rounds of Killer Whale ammunition (8,000 tons),<br>
+    240 rounds of AR10 White Shark ammunition (9,600 tons)<br>
+
+===Equipment===
+The ''Texas's'' hull has been fitted with by 2,652 tons of lamellor ferro-carbide armor. With 50% more armor on it's Sides and Broadsides, while the nose and aft arcs are moderately armored with almost even protection in the nose and aft. This was configured so the ship could fight from it's broadsides and side arcs where bulk of the ship's weapons are located.  To enhance it's fleet movement, the ship was given [[LF Battery|lithium-fusion battery system]] system to allow for a second jump through hyperspace.
+
+Hegemony's other refit includes; Mobile HPG for interstellar communication with similar refitted ships and facilities with [[HPG]] Stations.<br>
+
+==Cargo==
+* Bay 1 - Fighter (40)                    - 6 Doors
+* Bay 2 - Small Craft (40)                - 2 Doors
+* Bay 3 - Cargo (179056.0 tons)           - 2 Doors
+
+==Notes==
+*Tech Rating/Availability: F/X-X-F-F
+
+*This variant of the original ''Texas'' Battleship (2786) were originally posted on the official BattleTech Forums as part of the Fate Can Be Cruel - Part I fan story series.
+
+*Art used in this article is from [[Delrane's Fighting Ships 3061]] which also represent the Texas, but reimaged. The ship here is not what canon version looks like.
+
+==Variants==
+*; Texas Battleship (SS) : Refit / Redesign of the Texas Class developed in 2828.  The slight revision of the design, virtually all of Hegemony changes remaining intact as far weapons, armor protection, and it's weapons.  The difference lies it's designation as SlipStream (SS) capable vessel. Which is longer range hyperspace capacity established by Hegemony in the 29th Century. Guided by Autonomous Tactical Analysis Computer (ATAC), near self-ware based on the old [[Casper]] drone ships. With additional 3 Lithium-Fusion Batteries added to the existing system, which handles the extensive larger power load the Slipstream system requires. These changes are at the cost of the ship's cargo bays. Reduring     Bay 3:  Cargo to 101,056.0 tons. Built for 31,113,138,000 C-bills, Ship's Tech Rating is F/X-X-F-F with a BV2 of 187,589.<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-two-70854/msg1654056/#msg1654056 Texas Class Battleship (SS) Variant stats.]</ref> 
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648750/#msg1648750 AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part I]''
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-two-70854/msg1654056/#msg1654056 Aerospace/Fan Design and Rules - Fate Can Be Cruel - Part II]''
+*''[[Fate Can Be Cruel - Book One]]
+*''[[Fate Can Be Cruel - Book Two]]
+
+==References==
+<references/>
+[[Category:Large WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Works by 2ndAcr]]

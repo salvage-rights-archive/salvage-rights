@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Frost_Byte
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2016-12-31T00:23:50Z)
+TITLE: Frost Byte
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:FrostByte.ong|191px]]
+| name = Frost Byte
+| designer = Robot V-56 <br />
+| manufacturer = Shoponaro Industries
+| model = Heavy Combat
+| class = Medium
+| mass = 55 Tons
+| chassis = D4 Shoponaro
+| armor = Starshield
+| engine = VOX 280 XL
+| speed = 85 km/h
+| jumpjets = none
+| armament = Primary Arangement <br />2x [[Large Pulse Laser]] <br />2x [[Medium Pulse Laser]] <br />2x Shoponaro LRM-12 <br />1x Shoponaro GCS <br />1x Shoponaro infra red
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+In 2116, as the first permanent interstellar colony was established on [[New Earth]], the small group known as shoponaro set off to find their own planet. They wound up, after numerous jumps, in the [[Periphery]]. In 2989, they set up their own permanent colony on a remote planet named Tiati and with it the creation of their own 'Mech, ''[[Frost Byte]]''. If you see one of them, there are probably three more hiding behind nearby obstacles ready for an ambush.
+
+Note: This info is inaccurate and will be changed soon.
+
+==Armament==
+The pulse lasers are almost always imported but the Shoponaro LRM-12 are custom made and are said to be more accurate than most LRMs.
+The custom Shoponaro GCS (Gamma Cooling System) is unmatched in heat sinking technology making more use of the equipped weapons.
+The Starshield armor and the VOX 280 [[XL engine]] are also both imported but the custom Shoponaro D4 chassis is engineered completely independently and was very advanced for its time.
+Even null-sig 'Mechs can't hide from Shoponaro's custom built infra red sensory equipment, so avoiding these guys is highly unlikely.
+
+==Variants==
+None but the primary variant are known.
+
+==References==
+<references />
+[[Category:BattleMechsCustom]]

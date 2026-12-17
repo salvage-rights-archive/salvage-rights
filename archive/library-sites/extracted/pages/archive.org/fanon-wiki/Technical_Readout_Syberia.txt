@@ -1,0 +1,88 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_Syberia
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-10-22T23:03:39Z)
+TITLE: Technical Readout: Syberia
+
+[[File:TRO Syberia (Cover Art) V2.jpg|frameless|right|455px]]
+{{InfoBoxProduct
+| image               = 
+| name                = Technical Readout: Syberia
+| type                = Technical Readout
+| author              =
+| development         = 
+| primarywriting      = Herbert A. Beas II <br> (Assisted by)<br>FedComGirl <br> Giovanni Blasini <br> Glitterboy2098 <br> RifleMech
+| pages               = 234
+| cover               = Herbert A. Beas II
+| interiorart        &
+| illustrations       = Herbert A. Beas II (1st & 2nd Editions) <br> Jason Coffey (First Edition -Miniatures) <br> Luciora (First Edition - Miniatures) 
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/1lqae6k7bAfyLYB-WjsSR5dYBZ7Ek9_7Q/view?usp=drive_link via Google Drive Download Link]
+| year                = November 19th, 2022 (1st Edition) <br> October 20th, 2025 (2nd Edition)
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Unique Vehicles <br> Aerospace Fighters <br> DropShips <br> Battle Armor <br> BattleMechs <br> Construction Rules <br> RPG Characters Creation
+| era                 = [[Dark Age Era]] 
+| timeline            = 3120s
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Technical Readout: Syberia''' (abbreviated '''TRO:Syberia''') is a unique combination Technical Readout & Sourcebook written by BattleTech Freelance writer, Herbert A. Beas II.
+The book centers on world of Syberia within the [[California Nebula]] spinward of the Inner Sphere.  The book is written as a follow up report written by a lost [[Interstellar Expeditions]] group whom was found themselves stranded in the Nebula's impenetrable confines to revisit this world. This report was part of their continued investigation of the nebula in search of a habitable world. The decision was made that before settling down, they would revisit the lost colony of humans, whose technology rivaled that of the [[Star League]]. Among their achievements, they created a "race" of nearly sapient automatic machines with whom they waged their creators' wars endlessly, which themselves killed each side's creators centuries before.
+
+The book is a fan sequel to the non-canon Adventure Sourcebook, [https://www.sarna.net/wiki/Welcome_to_Nebula_California Welcome to Nebula California], giving more detail to the Parody to the [https://en.wikipedia.org/wiki/Transformers 1980s Cartoon show, '''''the Transformers'''''.]<br>
+
+It features rules allowing a player to wargame and roleplaying as these mighty self-thinking automated machines using [https://www.sarna.net/wiki/A_Time_of_War ''A Time of War'' RPG Rules] and regular table top game play with [https://www.sarna.net/wiki/Total_Warfare ''Total Warfare'' (Table Top Combat Rules)].<br>
+
+Also available is the full story behind the Sourcebook/Technical Readout itself, the [[Endless Loop (A Syberian Vignette)]].
+
+----
+
+==<u>Publisher's Description</u>==
+
+{{quote|'''Technical Readout: Syberia''' is a fan-made sourcebook for use with Total Warfare as well as A Time of War: The BattleTech Role-Playing Game, and the A Time of War Companion. Specifically designed as an expansion on the official (but non-canon) April 1 holiday setting known as the California Nebula Anomalous Zone, as described in electronically published Welcome to the Nebula California. The rules and descriptions in this book presume the players are familiar with the terms and rules for both the tabletop war game and the role-playing systems presented in Total Warfare and A Time of War, as well as the expansions Tactical Operations, Strategic Operations, and Interstellar Operations.<br><br>The general information contained here provides the tools needed for players to explore the official—but entirely non-canonical setting of Syberia, as was presented in Welcome to the Nebula California, the 2015 April Fool’s Day PDF published by Catalyst Game Labs. While the author of this tome is one and the same as the one who first wrote of Syberia in the aforementioned product, the following is strictly fan-based, and in no way intended to infringe on Catalyst Game Labs’ BattleTech license or copyrights. I did this for fun, folks, not money!<br><br>That being said, this fan project, though ostensibly presented as a Technical Readout, is broken up into major sections: [[Endless Loop (A Syberian Vignette)|Endless Loop (the opening fiction I hope you already enjoyed; see the rest of that tale on the official Fanfic Boards)]], the Introduction, The Syberia System, Technical Readout, and Syberian Rules Annex.<br><br>The Introduction section sets the timeline this book is set in and establishes the in-character narrative from which this Technical Readout comes to be.<br><br>The Syberia System covers a detailed, in-character overview of the Syberia solar system, the planet Syberia itself, its history, and a review of its present state as of the early 3120s. Included in this section is a run-down of the main factions caught up in Syberia’s ongoing war, and how they are doing thus far.<br><br>The Technical Readout is, of course, what the meat of this product is all about, providing stats for a broad range of known Syberian AutoMech and autonomous unit “models,” including common variants, design quirks, and a summary listing of notable AutoMechs of each model.<br><br>Finally, the Syberian Rules Annex defines the rules modifications for A Time of War and Total Warfare that give the Syberian robots}}<br>
+
+----
+==<u>Canonicity</u>==
+This book is not a canon product. While following construction rules for BattleTech, the unique "Auto"Mech featured are convert like [[Land Air Mechs]], but into any type ground, sea, or air vehicle. With Ai Robot Controls which are depicted as illegal Quirks.
+ 
+----
+==<u>Contents</u>==
+*''Endless Loop'' (Short Story)
+*Introduction
+*Planetary / Star System Profile 
+**Anatomy of a Solar System
+**History of the Syberia System
+**The Major Factions of Syberia
+*AutoMech / MiniMech Profiles & Stats
+*Technical Supplement: Non-'Mech AutoMechs and Support Vehicles
+*Rules Annex
+**The AutoMechs of Syberia
+**Role-playing Rules
+**Construction Rules
+*Frequent Construction Questions 
+
+==Notes==
+*Permission was given to upload this book to the wiki.
+
+*All drawn art was drawn/created by Herb Beas. First Edition which featured miniatures as well illustrations featured in this book were modded and painted by Luciora.
+
+*The book contains hundreds of entries into AutoMechs/MiniMechs(Battle Armor)/and non-Mech designs not individually listed in this article.
+[[File:TRO Syberia (Cover Art).png|thumb|right|220px|First Edition - Cover Art]]
+*This book was created by Herb A. Beas II as a passion project which started on the [https://bg.battletech.com/forums/battlemechs/gryphon-mirage-class-wheeled-syberian-automechs-looking-for-some-help/ BattleTech Forums]. The project grew as other community members contributed to ideas as well created miniature art and stats for the 'mechs featured in this book.  Its origin came from fan writer, Giovanni Blasini, whom own Syberia based story ''[[Exile in Syberia]]'' needed additional mechs for the story and started design forum which motivated Herb, the original author of the '''''Drones of Syberia''''' to make this sequel/expansion to his own story.
+
+*; Publishing History : Originally published in 2022, the book had been periodically updated with additional materials and images.  The completely updated version was published October 3025 which includes additional Automechs, and art work!
+
+==<u>Download Link</u>==
+[https://drive.google.com/file/d/1SuflZ9sZOPuxzXeIxG2zlzmiCiicy_Kp/view?usp=share_link via Google Drive Download Link (Second Edition)]<br>
+[https://drive.google.com/file/d/1SuflZ9sZOPuxzXeIxG2zlzmiCiicy_Kp/view?usp=share_link Wiki Download Link (First Edition)]
+
+==References==
+<references />
+
+[[Category:Fan Technical Readouts|Herbert A. Beas II]]
+[[Category:Fan Source Books|Syberia]]
+[[Category:Works by Herbert A. Beas II|Syberia]]
+[[Category:Works by Luciora|Syberia]]

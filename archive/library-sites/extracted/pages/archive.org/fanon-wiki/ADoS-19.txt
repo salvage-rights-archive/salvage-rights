@@ -1,0 +1,311 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ADoS-19
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-29T00:39:28Z)
+TITLE: ADoS-19
+
+[[File:A Degree of Separation (Cover Art).png‎‎|frameless|right|330px|link=A Degree of Separation]]
+==<u>Chapter 19 - [[A Degree of Separation]]</u>==
+'''<<[[ADoS-18|Previous Chapter]]''' - '''[[A Degree of Separation#Chapter_Links|Return to Story Index]]''' - '''[[ADoS-20|Next Chapter]]>>'''<br>
+-----
+'''[https://www.sarna.net/wiki/Ross_248 Ross 248 System]'''<br>
+'''August 10th, 3054'''
+
+The first hulls were arriving.  The Kowloonese had built the hulls, the Jump cores, and the maneuvering and sublight thrust packs, and installed the flight controls, leaving what amounted to sectional 'gaps' and a pair of jump collars. 
+
+Essentially underweight, with an oversized power distribution network with connectors to add more.
+
+Yard supervisor Steph Coffey sat down across from the Comstar representative, Adept XXI Glass.
+
+"It's eighty percent complete," she said.  "You could use it for a cargo dropship hauler right now, but there's plenty to do everything from emulating a [https://www.sarna.net/wiki/Tracker ''Tracker'' class], to more… powerful applications.  Your subcontractors did a good job.  Some of my people have questions though."
+
+"What kind of questions?"
+
+"All the control interfaces in the flight deck are analog.  Big ass buttons and levers," she began.  "The jump calculator uses actual buttons in a keyboard.  There are ports to plug in low-voltage displays.  All the stations with a seat have a connector to piped air."  She paused.  "You 'get' how weird that looks, don't you?  Or the minivac connector at the Nav Station and the command seat?"
+
+"Enlighten me."
+
+"The command deck, and most of the stationary stations for engineering are built to be run by people in pressure suits," she clarified.  "Not a touch-screen on the entire thing, and those jack interfaces work with [[SLDF]] vac-rated tanker helmets nobody's been building for the last two hundred years.  As that you guys?"
+
+"No."
+
+"Huh.  It's gonna take about forty five days to install the weapons spec you gave me.  This is weird, it's like it's plug-and-play.  Someone really thought this thing through."
+
+"And the additional systems?"
+
+"The Comm-scanner's already got the right voltage and grounding locations.  How you managed to get that without giving up the design of the equipment is a little disturbing.  They copied the plug architecture from a Bonaventure I'm pretty sure.  The late model one that wasn't for export until Richard's reign."
+
+"So, forty-five days?"
+
+"On the spec you gave me?  Yeah, assuming no last minute changes…  I'd love to meet the team who did their derivative work though.  That eighty percent hull is so complete  it's going to be like playing with Children's lock blox.  That thing can be anything from a quicker ''Tracker'' to a stretched ''Mako'' with collars and it won't flicker so much as a brownout.  The architecture engineering is gorgeous."
+
+"Is it as good as a Dante?"
+
+She inclined her head.  "Easier to maintain," she said.  "It has more potential for upgrades too.  There's enough room in the powerplant bay to install an [[LF battery]] without losing a [[DropShip Collar|drop collar]]…  And they've got the right connectors to do it…  The only real problem, is that I can't imagine anyone not doing that, and not installing an HPG, because everything but the actual installation is plumbed and wired for it."
+
+"So, tech secrets have been leaked," he frowned.
+
+"Probably, unless they salvaged an SLDF ship that had one, and had an  engineer smart enough to figure it out.  If they do?  I'd love to meet that guy too.  It's going to be nice working with something where we don't have to yard out half the utilities due to age and old damage."
+
+-------
+'''Alarion Naval Acceptance Shipyard'''<br>
+'''Alarion, Federated Commonwealth'''<br>
+'''August 10th, 3054'''
+
+Generalleutnant Franz Hoeffer looked at the new arrival with skepticism.  "It looks like someone gave a Mako a stretch," he finally said.  "What am I looking at here?"
+
+"Eighty percent complete.  The subcontractor's contract means they finished their part.  The final fitting for the weapons and attendant systems are supposed to be done here, or Gibbs."  
+
+"What are we supposed to do with it?"
+
+"Installing weapons, mostly.  The helm controls and navigation gear is already installed and complete.  We could hang dropships off those collars and just use it as a transport right now, except it only has two.  They even left structural elements to hang armor on it if that's what the Nation requires."
+
+"How ridiculous can it get?" Hoeffer asked.
+
+"Pretty ridiculous.  Put it this way: We can stuff whatever will fit, and unless that means heavy Naval PPCs on every weapons mount?  It won't even flicker the power grid a tiny bit."
+
+"Jesus."
+
+"I wouldn't suggest doing that.  A better use might be installing a flight deck.  There's plenty of space and padding on the life support systems to handle a couple airwings plus missile systems and point defenses."
+
+"What about LF batteries?"
+
+"The ones we're using on the Fox?  Can be installed in the main powerplant bays without having to cut into the hull…we don't even need to run extra plumbing or power connectors.  OR…  You can install more power plants, or tie in another drop-collar if you don't mind having to keep pace with standard non-upgraded jumpships."
+
+"So Father Christmas exists… Alright, get the engineering staff together with our Stores people and let's see what we can put into this thing."  Hoeffer had made his decision.
+
+"Jawohl, mein Herr."
+
+-------
+'''KCGS ''Travis Ngo'' - Second prototype, Sampan IV Class Corvette'''<br>
+'''Patrol 1, Alpha Squadron - Kowloon Coast Guard,'''<br>
+'''[https://www.sarna.net/wiki/Pain Rimward of Dijonne, former Rim Worlds…]'''
+
+Korvettenleutnant (reserve) Giao Pham studied the jumpship.  "Is it confirmed?" she asked.
+[[File:Sampan III Class Cutter - Full Thrust (Ngoverse).jpg|thumb|''Sampan IV'' Class Corvette underway.]]
+"Trans Union Federated Hauler 66, MS Moreley is confirmed.  Records show she was stolen or hijacked on the Filtvelt/Galax run in '28.  She's been identified at least twice as present at raids by Morrison's Extractors.  Once at Timbuktu, and once at Main Street."
+
+The jumpship in question had three dropships, one sporting faded SLDF colors, the other two sporting markings from half the sphere away.
+
+"Guns, target their helium tankage and sail.  All Marines to boats for boarding actions, fighters to fly CAP and Air Superiority in escort.  We're going to take this bastard alive so we can find out where he's porting."
+
+"Aye, mum."
+
+Searches and punitive raids had done exactly jack shit to deal with ''[https://www.sarna.net/wiki/Morrison%27s_Extractors Morrison's Extractors]'', who'd been giving the 8th a pretty humiliating time stubbornly failing to be eradicated by the AFFC's anti-piracy operations since sometime in the forties.
+
+"Remember, we want that navigation core intact, and anyone who might be running it.  Execute."
+
+In regular service, her command would merit an O-5 minimum, or even an O-6.  Technically, the Guard were a reserve formation under the blanket of 'planetary militia' for Kowloon.
+
+Technically.
+
+Giao watched as the shuttles carrying her Marines crossed the gulf of space.  The pirates weren't on their alert in this empty system.  They sure as hell weren't looking outward.  They didn't even have their active sensors up...  And an Invader class doesn't come stock with much in the way of passive sensors with range.
+
+She began softly counting.
+
+No fighter launches detected.  The dropships were still docked as fifty of Kowloon's best slid into position to invade through airlocks and service hatches.
+
+"Zero.  Execute fire orders."
+
+They had spares to fix the damage to the tanks, and splicing myomer and power connectors to a [[jumpsail]] is something every able spacer worth their haulage in water can do while sleep deprived.
+
+The 45cm Naval laser cut the power feeds to the target's jumpsail as solid-warhead barracuda missiles struck the main Helium tanks, punching holes and rupturing the vessels to make cooling the jump-core impossible until it was repaired.
+
+Unless Hopper's navigator had a full charge on that core, the target was going nowhere.
+
+"Welcome to another lovely day on patrol…"  She prayed it would be as 'ordinary' as possible, but Finagle might have other ideas.  Finagle, or Murphy.
+
+''Worry about it later.''
+
+-----
+'''Ia Drang, Crystal Flowers district level 4'''<br>
+'''Kowloon, Federated Commonwealth'''
+
+‘Rose’ scowled.
+
+There was no such thing as the perfect, completely undetectable assassin.  Especially when hiring out one’s services.
+
+But she and her family had been doing this a long time because they’d developed a set of rules that, if correctly followed, made it very difficult to prove they even existed.
+
+Unfortunately, clients don’t always follow the rules and oftentimes get impatient.
+
+She wasn’t sure which was the case this time but a warning had been discretely passed to her by one of her contacts.
+
+Someone was sniffing around the money trail for this job.
+
+So far there were no indications she’d been identified but it meant she was now on a much tighter deadline either way, and she did not like that in the slightest.
+
+Haste made for errors.
+
+Rose looked at the list of upcoming events that she knew her target would be at according to press releases.
+
+She’d have to risk the first one.  The others were too far out with someone on her trail now.
+
+The photos of the venue she took as part of her cover and what information she could get from the local infonets would have to suffice for now.
+
+Her tool of choice for this one?  It would surprise people what you can buy from a home goods store, a hardware store, and a thrift sale or two and make a very effective killing implement all without raising one red flag.  It’d be messier than she preferred, but it was her best shot.
+
+“Two to be found, one to do the job,” she said, reciting the ancient family motto.
+
+----
+'''Clan Conclave, along the Exodus Road…[[Deep Periphery]]'''
+
+"...offense to the entire way of the Clans!  I can hardly believe even the Jade Falcons would stoop so low!"
+
+Henry licked his thumb, and strode before the conclave, interrupting Brett Andrews mid-rant.
+
+"So, do we do this with logic and reason, or do I beat it into your head, Andrews?" the smaller man asked.  He never raised his voice above 'friendly conversation'.  "The very origin of your [[Bloodname]] was a [[freebirth]] from the Inner Sphere, you dumb jackass.  Maybe you should check out how much inbreeding has damaged your thinking meat?  The rules for adding, or reaving, a Bloodline are encoded right in 'The Way of The Clans', you ****** bigot."  Henry was playing a calculated risk, seeing if he could make his potential adversary so angry they’d lose the ability to think.  He spat on the floor.  "So, do we debate it like intelligent beings, or do you want to maybe try to kill me for something you have no business even talking about?"
+
+It helped that Clan Steel Viper didn't let anyone who wasn't a Trueborn into their military.
+
+"You are a Spheroid!  You have no right to ANY Bloodname!" 
+
+"Molon Labe, Andrews," Henry said.  "I think we have a nice circle right here.  There is an [[ilKhan]] right over there-" he pointed at Ulric Kerensky's seat.  "With a Loremaster for the Clans right there-" he pointed again.  "This is what you are after, [[quiaff]]?  An excuse to cut loose in public?  I am accepting your challenge, Jed."
+
+"What is 'jed'?"  Andrews looked puzzled for a moment.
+
+"Inbred Jed.  It is an actual slur, you moron.  It means you are the product of breeding siblings, of incest.  Because you sure as hell have a history of not engaging others.  You claim I do not have a right to my genetics.  I am going to insult you, and I will keep insulting you until you make me stop.  At least my gene parents were not close relatives.  Augmented or unaugmented, Bubba?"
+
+"You insult the Eugenics Program?"
+
+"No, I am insulting a particular branch of it that is clearly defective.  You failed to specify your preference, Bubba.  Are you even slower mentally than I thought?  Do you need me to read the rules to you so you understand?"
+
+Andrews let out a furious shout, and rushed him.  
+
+The throw left the Steel Viper [[Star Colonel]] slamming into the podium of the Ghost Bear [[saKhan]] with a loud thwump!!
+
+"Get up, Bubba Brett.  You can not be done yet."  Henry strode in a circling pattern, his hands relaxed at his sides.  "You called me an animal.  Can you do more than scream-and-leap?"
+
+Andrews found himself sliding face-first into his own Clan's Kakhan's podium, his expression a mix of stunned fury.
+
+"Get up.  What?  You cannot fight without a range advantage?" Henry scolded.  "You are supposed to be the alpha warriors, bred for conflict?  Get on your feet, Bubba.  Show me what your superior warrior training is worth!"
+
+Andrews stood, and made a more concentrated effort, bringing his fists to a guard position.
+
+"Footing, Bubba," Henry said, allowing the Steel Viper warrior to approach.  "You are watching my hands.  Mistake!"  The foot sweep was textbook, landing the boot against the taller man's right knee was not.  "Get up.  You want to contest the right of another Clan to add a Bloodname, or reactivate one?  Make your point."
+
+Andrews drove a flurry of blows at Henry's midsection and the smaller man took it, before shoulder-to-fist with his right, and sweeping the taller man's leg with his left, punctuating with a 'catching' knee to the middle of the other man's back.
+
+"Get up, Andrews.  I remain unconvinced.  A descendant of the Star League Defense Force should be better than this.  You have at least fifteen kilos on me, and more reach."
+
+Andrews sprang to his feet, and landed a blow to Henry's face.  Blood spattered out, but the smaller man's counterblow kicked boot to knee again with a snapping sound that echoed in the chamber as the Steel Viper's right leg caved sideways in a direction knees are not supposed to go.
+
+"Straighten it out and walk it off, Andrews," Henry said, stepping backward.  "This is a teachable moment.  Educate me.  See, you hit my face, and I used your momentum to add to my kick.  Show me your superiority.  Get to your feet and keep fighting."
+
+"AAGH… I… I can not!!"
+
+"So, not so superhuman after all.  Your knee is dislocated, not broken.  On Tukayyid, I led two shattered Trinaries without ammunition to the dropship.  We lost one of the best men I ever failed to meet before the end.  He would have gotten to his feet.  His name was [https://www.sarna.net/wiki/Aidan_Pryde Aidan Pryde].  He understood what is necessary.  You do not.  Do you yield?"
+
+"Ah… aff."
+
+"Apology accepted.  Can someone get a medtech in here to fix this injured warrior's leg?  His Clan will need him when the invasion resumes," Henry said a little louder.
+
+"So… are there any other objections?" Elias Crichell asked.
+
+"How is he in a 'mech?" Natasha Kerensky asked thoughtfully.
+
+Henry answered with a wavering gesture, "Okay enough, there are [[BattleRoms]].  I am not a living legend like yourself, Khan Kerensky."
+
+The Falcon Khan barely kept from laughing out loud.
+
+"What is so funny?" one of the Homeworld Khans asked.
+
+"He used rocks.  His [[Trinary]] were out of ammunition, so he threw rocks at the ComGuards."
+
+"I threw rocks for part of it.  The real weight was carried by the Falcon Guard at the river," Henry corrected.  "I do not measure up to that man… yet.  The rocks worked as a psychological move.  If they were better, it would not have worked.  So I threw rocks and told the other Warriors that the first man to even think 'surrender', I would shoot him."
+
+"Why?" Ulric asked.
+
+"An orderly retreat is the first step in a successful counterattack," Henry stated.  "With the senior leaders dead, supplies short and the depot in enemy hands?  The men were in shock.  That creates a problem.  That kind of problem results in a Rout.  So I took action and sounded confident and a little crazy on the radio, and it worked.  We stopped losing people.  The retreat was orderly in our sector, which bought time for the units that were in worse shape to make the dropships with what they had intact.  If we had the supplies, we could have turned the ComGuards in the killing box and taken the city.  They straggled on their attack, letting Aiden Pryde pick them off in small groups.  We lacked the resources for the counterattack that would have won that."
+
+"Cold," another Khan whose face Henry could not match stated.
+
+"Falcon sight means seeing the world as it is, not the way you want it to be," Henry stated in the same cold tone.  "Even when that vision makes you ill inside."
+
+"Where are you from, Star Captain Henry Ngo?" Ulric asked.
+
+"Kowloon.  I am a direct line descendant of Tranh Truk Ngo, of the 171st Volunteer Regiment.  I was captured on Blackjack.  It took them a month to put me back together after that one.  I was the last cadet to surrender.  I fought for three and a half days after everyone else gave up, and it took them a while after putting me back together before I surrendered to the Clan."
+
+"The Avenger of Elbar?" the Goliath Scorpion Khan blurted.
+
+"Yes sir," Henry answered.  "I saw his last conversation with General Kerensky recorded three days before [[Operation Exodus|Exodus]] launched.  It was over HPG and it was the last coherent words my ancestor spoke as he died."  Henry nodded to Crichell and Malthus.  "I expect my brother saw it by now, which means I will not be a welcome visitor."
+
+"Why?" the Scorpion asked.
+
+"Because Tranh Truk Ngo died cursing Alekandr Kerensky for abandoning the Star League, sir.  Because he predicted the trillions of deaths from the Succession Wars.  Because that's what the people back home are going to think, when they realize the Clans are the Star League Defense Force.  And it is why the Crusade absolutely must succeed to sponge away the stain.  Nothing else will stop the Lords of the Member States from renewing the horrors once they have a breath to do so…"  He raised a hand gesturing to the assembled Khans.  "YOU represent the only force that can make them think twice, can make them hesitate, make them think, or control their greed and bloodlust enough to end the plunge into darkness."
+
+Ulric looked skeptical.  "Your testimony is accepted, Star Captain Ngo, you may retire."
+
+Henry got what he was brought here for.  The ilKhan accepted the decision of his Khans: Clan Jade Falcon adding a new name to the rolls was allowed.
+
+----
+<br>
+"You angered a lot of important people in there," Nathan Roshak commented.
+
+"I expect I did," Henry agreed.  "But I got the head Scumdog to buy off on your gambit, which means it carries weight.  Crichell looks smarter, and that buys credit with the rest.  He made the Wardens do something they did not want to do, and embarrassed a Rust Snake Ristar in the process."
+
+"I meant that comment about The Father."
+
+"Yeah, well, I saw it,  Was I supposed to lie?" Henry asked.  "The fact is, without the Clans, the Great Houses would be gutting each other with renewed technology so they can burn MORE of civilization to the dirt.  Once the Clans have reclaimed Terra and the Terran Corridor, a force will be present that will make them hesitate.  Maybe even think things through instead of leaping like Smoke Jaguars at the first hint of an opportunity.  It might be enough to let civilization recover…  So, the Crusade has to succeed, so you can take up the mantle left behind in 2785."
+
+-----
+'''The site of Nha Tranh University (Former Governor's Palace)'''<br>
+'''Kowloon, Federated Commonwealth'''<br>'''3054'''
+
+Elijah sat in the 'green room', a former closet or security post or something, going over his notes for the opening.
+
+"...Forgotten so much, we no longer have words for what we have lost…" he muttered, reading from the cards.  
+
+"Honey!" Mia poked her head around the doorway.  "Are you ready yet?"
+
+"No, but I'm doing it anyway."
+
+She stepped in, "How do I look?"
+
+"Beautiful," he said admiringly.
+
+"No, silly, my outfit!!  Is it dignified enough?"
+
+"Yes, your clothes look fine," he assured her.  "You make them look better."
+
+"You're nervous, Eli…" she said, coming over and rubbing his shoulders.  "It's going to be fine!"
+
+"Maybe," Eli said.  "There's a track record of people trying what I'm trying.  They usually die."
+
+"Not this time.  Say it with me: 'Not this time'!!"
+
+He sighed, and humored her, "Not this time."
+
+"This time will be different!  Say it with me!!"
+
+"This time is going to be different, this time we're going to get out of the Dark Ages."
+
+"You should put that in your speech, dear," she told him with a kiss to his cheek.
+
+He turned his head and met her lips.  "Love you," he told her.
+
+"You better!" she said, gently patting her abdomen.
+
+"Love you both," he assured her.
+
+"You need to get ready then.  You're still not finished dressing!!" she mock-scolded.
+
+----
+<br>
+The search for answers," Elijah addressed the open university quad from a portable stage.  "That's what this is all really about, isn't it?  Philosophers for millennia have speculated on the meaning of life.  Religions have tried to answer that question, and sometimes fallen back on ineffability, on the existence of mystery.  The first statement of Science?  Is also 'I don't know'.  But we hunger for the underlying truth, so we seek answers."
+
+He walked with the aid of a medical exoskeleton, to keep the pressure off his damaged knee.
+
+"I don't know… So let's find out.  That's the most powerful phrase in science.  Without it, all our education is nothing more than a cook mixing a recipe.  As an Engineer, I get to work with what scientists uncover.  You can't get good engineering without fundamental knowledge.  Engineers did not discover… Well, anything, really, without first becoming scientists and realizing they didn't know, so it was time to find out.  The last two hundred and eighty years, we've lost knowledge.  I have less to work with now than anyone back then could have imagined, because we have forgotten so much, so many fundamentals, we don't even know the names of what we have lost."
+
+He paused, "We can't afford to lose more of it.  Our world, the world of mankind, is plunging into a Dark Age, an age of ignorance.  We can stop it.  We have to.  So, we're here."
+
+He gestured at the buildings, "One tiny step to slow the darkness, to push it back, for your children, or the ones you will have, and mine.  I dedicate this University to the pursuit of Answers, to the declaration, 'Let's Find Out'."  He glanced at Mia, and cut the ribbon.
+
+'''BA-WHUMP!!!'''
+
+The explosives were put under the stage, angled upward, right where Elijah would have been standing…
+
+The crowd was stunned for a moment, and then, realization set in, and they ''panicked''.
+
+----
+'''<<[[ADoS-18|Previous Chapter]]''' - '''[[A Degree of Separation#Chapter_Links|Return to Story Index]]''' - '''[[ADoS-20|Next Chapter]]>>'''<br>
+[[Category:A Degree of Separation Chapters|19]]

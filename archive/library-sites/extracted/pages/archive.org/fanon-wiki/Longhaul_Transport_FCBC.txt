@@ -1,0 +1,84 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Longhaul_(Transport)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-10-12T01:55:43Z)
+TITLE: Longhaul (Transport) FCBC
+
+{{InfoBoxWarShip
+| image =[[image:Leviathan (Delranes Fighting Ships 3061 - Modified).jpg|300px]]
+| name = '''''Longhaul-Class''''' Transport (2839)
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 2]]
+| manufacturer = The Hegemony / Terran Hegemony (Periphery)
+| Use = Heavy Transport <br> Colony Vessel <br> Multi-Function Support Vessel 
+| Tech Base = Inner Sphere Advanced
+| Cost = 148,282,632,000 C-bills
+| Introduced = 2839
+| Mass = 2,500,000
+| Length = 3,000 meters  
+| Width = 350 Meters <br> 400 Meters (Height) 
+| Sail Diameter = 1,375 meters  
+| Fuel = 10,000 tons (25,000)
+| Burn Rate = 39.52
+| Safe Thrust = 2
+| Top Thrust = 3
+| Sail Integrity = 9
+| KF Drive Integrity = 48
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x48 Naval Laser 55
+*x48 Large Pulse Lasers
+*x48 Small Pulse Lasers
+| Armor =  improved ferro-aluminum armor
+| DropShip Capacity = 50
+| Small Craft/<br>AeroSpace Fighters = 18 / 18 
+| Crew = 46 Officers <br> 102 officers <br> 443 enlisted/non-rated <br> 64 gunners <br> 126 bay personnel <br> 25,000 passengers <br> 224 marines 
+| Grav Decks = 4 (x3 250 meters, 1x 100 meters diameter)
+| Escape Pods/Life Boats = : 2,200 / 2,200
+| Heat Sinks = : 1800 (3600) [[Double Heat Sinks]]
+| Structural Integrity = 50
+| BV (1.0) =
+| BV (2.0) = 34,882<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-two-70854/msg1659845/#msg1659845 Fate Can Be Cruel Part 2 - BV and Stats]</ref>
+}}
+
+==Overview==
+The '''''Longhaul'''''-Class Transport is a [[WarShip]] type vessel intended for the long-range colony and transport roles in the [[Fate Can Be Cruel]] Fan-Story set in the [[Hegemony AU]].  It was introduced the story in 2839 by Fan Writer by 2ndAcr. 
+
+Designed to address Hegemony's leader, Director-General Amanda Cameron's desire to provide reliable long range, but swift transport for refugees fleeing the [[Inner Sphere]]'s on-going [[Succession Wars]].  Hegemony's exploration core was authorized Livingston Shipyards produce four these mammoth vessels, possibility largest Warships known to be built.
+
+==Armament and Equipment==
+The Long Haul in the service of the Hegemony, operating in service Hegemony's Exploration corp. Designed as long-range transport and colony ship, it was especially fitted with four [[LF Battery|LF Batteries]], gives the ship the ability, once charge, to make second Jump through Hyperspace without recharge and utilize the long range jumping ability of the Hegemony's exclusive Slip Stream Drive, which increases the ships range to 1,000 Light Years in 10 days.
+
+While not intended for combat with other Warships, the ship's does bolster long range anti-capital ship weaponry, with long range Class 55 Naval Lasers.
+
+The ship has also dedicated Laser bay with blend of Large and Small Pulse lasers to handle conventional fighters that may not be destroyed at longer ranges with Long Haul's capital weapons and escorting combat warships.
+
+===Weapon Placement===
+*NOSE - 6 NL/55, and 6 Large Pulse Lasers w/ 6 Small Pulse Lasers.
+*BROADSIDE (side) Right & Left (per each firing arc) - 6 NL/55, and 6 Large Pulse Lasers w/ 6 Small Pulse Lasers.
+*AFT Right & Left (per each per firing arc) -  6 NL/55, and 6 Large Pulse Lasers w/ 6 Small Pulse Lasers.
+*AFT -  6 NL/55, and 6 Large Pulse Lasers w/ 6 Small Pulse Lasers.
+
+===Equipment===
+The Longhaul's hull has been fitted with by 600 tons of improved ferro-aluminum armor. While not entirely thick for ship of it's size, the armor is equally distributed in all it's firing arc facings.
+
+The ship's 50 [[DropShip Collars]] dot the outside of the ship, giving it the ability to handle 325,000 colonists and 750,000 tons of cargo for establishing a colony.
+
+In time of War, the ship would be able transport full Corp of 8 Divisions of Combat formations.
+
+
+==Cargo==
+* Bay 1 - Small Craft (18)                - 12 Doors
+* Bay 2 - Fighters (18)                   - 18 Doors
+* Bay 3 -  Cargo (477,147.0 tons)         - 2 Doors
+
+==Notes==
+*Tech Rating/Availability: E/X-X-F-F
+
+*Note: The program used to create the ship did not allow for the author's Slip Stream Drive / Device to be added it. Cargo Capacity is reduced to represent the the presence of the drive. The original state for the record sheet shows the Slip Stream as a LF Battery System.
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648740/#msg1648740 AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part II]''
+*''[[Fate Can Be Cruel - Book Two]]''
+
+==References==
+<references/>
+[[Category:Works by 2ndAcr]]
+[[Category:Large WarShips]]

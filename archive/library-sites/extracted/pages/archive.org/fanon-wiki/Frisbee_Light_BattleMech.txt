@@ -1,0 +1,68 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Frisbee_Light_BattleMech
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-02-20T03:49:51Z)
+TITLE: Frisbee Light BattleMech
+
+{{InfoBoxBattleMechCustom
+| image = [[File:SB-X1 Frisbee Light Mech (by Zuper Dragon).png|360px]]
+| name = <u>'''''Frisbee''''' Light BattleMech</u>
+| designer = Zuper Dragon
+| manufacturer = Draconis Combine
+| year of production = 2799 (Prototyped)
+| model = FSB-X1
+| class = Light
+| mass = 30 tons
+| chassis = Standard
+| armor = '''Standard Armor''' with [[CASE]] <br> <u>Head</u>: 2 <br> <u>CT/CTR</u>: 6/2 <br> <u>LT/RT/LTR/RTR</u>: 5/2 <br> <u>Arms</u>: 4 <br> <u>Legs</u>: 4
+| engine = [[Compact Fusion Engine]] with [[MASC]]
+| speed =  64.8 km/h (Walk) <br> 91.6 km/h (Run) <br> 129.6 km/h (MASC)
+| jumpjets = None
+| armament =
+*1x Flamer
+*2x Small Lasers
+*1x MagShot Gauss Rifle<br><u>'''Equipment'''</u>
+*1x Chameleon Light Polarization Shield
+*1x Angel ECM
+*1x TAG
+| BV (1.0) = ???
+| BV (2.0) = 571
+}}
+
+==<u>Description</u>==
+The Frisbee is a experimental Stealth Recon BattleMech. Desiged during the last days of the Star League era, engineers from the fallen Terran Hegemony had perfected compact technology, which allow design survey the enemy forces with minimum risk of detection.
+
+Mech was created by Zuper Dragon and posted on Reddit.<ref>[https://www.reddit.com/r/battletech/comments/1ipwr18/two_months_after_misreading_a_post_about_a/ Original Reddit post of the Frisbee]</ref>
+
+===<u>History</u>===
+''Designed as advanced recon unit. It was equipped with the most advanced stealth tech on the market. The downside however,  was this equipment took up most of the tonnage, leaving it with only few tons of armor and only the lightest weapons systems.  The save weight further, standard components were replaced with compact versions including the cockpit making it a tight fit for the pilot.  With so much tech, the predicted maintenance cost was deemed...extreme for light mech. The design was shelved until its plans were rediscovered during the [[First Succession War]] by the [[Draconis Combine]] where it was given the name "Shuriken" for it's disc-shaped chassis.  By 2799 the unit entered limited production, when the examples of the mech were captured by the Federated Suns and renamed "[https://en.wikipedia.org/wiki/Frisbee Frisbee]" as a joke. No known examples exist on record.''
+[[File:SB-X1 Frisbee Light Mech (by Zuper Dragon) Profile.png|thumb|right|200px|Technical Profile of the ''Frisbee'']]
+''That is before the design reemerging briefly during the [[Jihad era]] among the [[Word of Blake]] forces of the [[Manei Domini]]. The FSB-X1 variant appeared briefly during the conflict and reeked havoc among Inner Sphere & Clan forces, until design disappeared once again.''
+
+==Armament and Equipment==
+Not intended for direct combat, the ''Frisbee'' relies on it's advanced Chameleon Light Polarization Shield with combination it's advanced Angel Electronic Warfare Suite and it's high speed to operate in the combat theater.  With tonnage use, the Mech utilizes only 2.5 tons of standard armor with minimum protection from small arms fire. Among other it's equipment for it's mission, the Mech is also fitted with a TAG equipment to spot for guided artillery and other ordinance .
+
+The FSB-X1 reasonably fast for it's day, powered by it's experimental 180-Rated Compact Fusion Engine, which was offered less vulnerably chances with being damage.  However, MechWarriors can use it's Myomer Accelerator Signal Circuitry for boost speed 129 kph hour. Other compact equipment included a Compact Gyro and small cockpit.
+
+It's weaponry include pair small lasers, mounted in each of it's arms. While a Flamer and magshot anti-personal guass rifle mounted center torso and right torso. CASE is installed to prevent castrophic damage from spreading should the Magshot weapon explodes from damage.
+
+==Variants==
+*;FSB-X : The original concept designed during the [[Star League era]], where the prior to compact engine & gryo technology. A standard Fusion Engine and Gyro would have been mounted.  A Guardian ECM was originally planned for this early design. While TAG and MASC were within available, the miniaturized anti-infantry gauss rifle had yet to be perfected. In place of the weapon was a [[anti-missile system]] with CASE protected 1 ton of ammo were fitted in the right torso. <br> '''BV2''': 575, '''C-Bills''': 3,634,540
+
+==<u>Technical Notes</u>==
+*Cost: 5,442,190 C-bills
+*Tech Rating: E/F-X-X-F
+
+==<u>Wiki Note</u>==
+*Outsider7724 re-created the MegaMek & Record Sheet files for this mech for the downloadable uses. FSB-X is a earlier variant based on technology in the Star League era.
+
+==<u>External Links</u>==
+*[https://drive.google.com/file/d/1PNqdJ07wWPFvo1kZsw5VJEbu9xNlW1W3/view?usp=drive_link MegaMek File for the FSB-X1 ''Frisbee'']
+*[https://drive.google.com/file/d/1J7WOhFjEYizd7FW1kb5zO-w0pPFhlVz1/view?usp=drive_link PDF Record Sheet for FSB-X1 ''Frisbee'']
+*[https://drive.google.com/file/d/1W-zqs141j2ckyyJ9bOUWROoXqJb-DC9X/view?usp=drive_link MegaMek File for the FSB-X ''Frisbee'']
+*[https://drive.google.com/file/d/1eo5h5eqh48eJ6FyzyQSTXsQt2Xw7KWfS/view?usp=drive_link PDF Record Sheet for FSB-X ''Frisbee'']
+*[https://cults3d.com/en/3d-model/game/frisbee-shaped-mech Link to the 3D-Model File of the Miniature of the ''Firebee'']
+
+==<u>References</u>==
+<references/>
+
+[[Category:Works by Zuper Dragon|Frisbee]]
+[[Category:BattleMechsCustom|Frisbee]]

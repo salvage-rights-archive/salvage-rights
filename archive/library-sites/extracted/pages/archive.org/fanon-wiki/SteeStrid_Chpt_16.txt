@@ -1,0 +1,108 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/SteeStrid_Chpt_16
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-05-29T23:58:38Z)
+TITLE: SteeStrid Chpt 16
+
+[[File:Steel Striders (Cover Art).png‎‎|frameless|right|250px|link=Steel Striders]]
+='''''[[Steel Striders]]'''''=
+==- Chapter 16 - <br> - Realignment pt 3 - 2789, November 2nd==
+'''<<[[SteeStrid Chpt 15|Next Chapter]]''' - <u>[[Steel Striders#Chapter_Links|Return to Story Index]]</u> - '''[[SteeStrid Chpt 17|Next Chapter]]>>'''<br>
+-----
+'''Saratoga Stewardship Executive Office #1'''<br>'''Primeval, Saratoga Cluster'''<br><br>'''Jerold Kerns'''
+
+Some of the most powerful corporations in the [[Inner Sphere]]—our military-industrial giants—fled with us. They had invested in our ancestors, and now, they were investing in our survival.
+ 
+They'd known the storm was coming. Long before the public did. Arms shipments, black market trades, insider whispers—they had a clearer picture of the collapse than most generals. The Inner Sphere was spiraling before Amaris fired a single shot.
+ 
+Deborah had reached out to Cosara Weaponries, and soon after, they came to me with a proposal: break ground for a ''Crab'' production line.
+[[File:Crab (In Snowy Woods - MW5 Nexus Mod version).png|thumb|right|300px|''Crab'' Medium 'Mech]]
+I consulted with everyone who mattered—veteran MechWarriors, grizzled techs, cold-eyed logisticians. Their consensus was unanimous.
+ 
+The ''Crab'' would be our frontline "trooper" mech, it was quick, hard hitting, and most importantly, easy to fix, maintain, and support logistically. 
+ 
+The only things it needed were spare parts and coolant; that was huge. 
+ 
+Cosara also told me that there were theoretical designs for new crab variants as well as new designs. 
+ 
+Just because Vinaya had decided to pass on the majority of Breach Tech weapons, did not mean that corporations did. 
+ 
+Diverse Optics was experimenting with Breach Tech lasers, which based on reports punched inordinately hard and were insanely accurate at closer ranges.
+ 
+Mydron Autocannons was experimenting with armor penetrating rounds which dealt damage to directly to structure.
+ 
+Pauliana Weapons was experimenting with a Thermal Discharger which could be used to vent excess heat out of a mech via a flamer-like apparatus. 
+ 
+Shield Projectors both vehicular and city sized were already being manufactured by Kerns Alm Singh or K.A.S., a government corporation which marketed government creations as well as small autonomous quadcopter-drones able to maintain battlefield control. 
+[[File:King Crab Assault Mech (On a burning battlefield - paint by Logicboy7) .png|thumb|right|300px|''King Crab'' Assault 'Mech]]
+Cosara wanted a ''King Crab'' that could survive drawn-out battles and hit harder from farther away. In the cities of the Terran Hegemony, the King Crab was fine, but on other worlds, it was bullied hard for its lackluster damage at range.
+ 
+The ''King Crab'' as of now was a fierce brawler, able to punch through the frontal armor of any mech with its massive class 20 autocannons.
+ 
+The Cosara redesign, tentatively labeled KGC-SA1*, incorporated many new discoveries into the mech. 
+ 
+They swapped the short ranged AC-20s to Gauss rifles with the same tonnage devoted to ammo. The LRM-15, its ammo, and the large laser were ripped out to put in two SRM-4s, one ton of ammo, and an ER PPC. With the tonnage and space left, Cosara Weaponries swapped the Ferro Fibrous to Titan Plate with Endo Steel, which with the Vlar 300 rated engine would regenerate around a ton of armor every 2-3 minutes.
+ 
+They used the extra weight bought by Endo Steel to put in CASE for the SRM ammo and Gauss Rifles along with two more tons of Gauss Rifle ammunition.
+[[File:Alacorn Heavy Tank (By yukuzhelev 3D Model).png|thumb|''Alacorn'' Heavy Tank]]
+I loved Gauss Rifles, ''Alacorn'' commander and personal bias aside here aside, opportunity cost spares no one. 
+ 
+This redesign made the SA1 feel... a little lighter in raw damage output. But it projected power farther than the original. It could engage at range, bleed damage, and keep going. The regenerating armor made the SA-1 more of a long term deployment machine. 
+ 
+This new redesign also made the original's 15 single heat sinks more manageable in terms of heat management. 
+ 
+Unlike the original, the Gauss Rifles have much more ammo. Even though you could machine some gauss ammo in a dropship machine shop with feedstock, this would greatly increase its staying power on the battlefield.
+ 
+Our Saratoga Armed Forces needed a different system of organization. 
+ 
+The lance was… serviceable. 
+ 
+However, making Battlemechs more like infantry squads could be a more ideal form of combat. 
+ 
+I'd love to annoy the Mechwarriors with some adjustments to their doctrine. 
+ 
+All units would need to coordinate together well with, say eight mechs/vehicles to a line. 
+ 
+Lines could be purely vehicle, purely mech, or more often, an equal split combination of both.
+ 
+These lines would combine together to form a platoon for 24 mechs/vehicles. 
+ 
+Three platoons to a battalion, for 72 mechs/vehicles.
+
+3 battalions for a regiment of 216 mechs/vehicles.
+ 
+3 regiments to a legion, for a total of 648 mechs/vehicles. Although legions would most likely never be deployed as their logistical and management ability would be greatly impaired. Thus, they were likely an organizational unit, for administrative reasons. I.E. 3rd Legion deployed in X system, need AC-10 ammo, LRM missiles, Locust parts, and double heat sinks. 
+ 
+More likely, Task Forces would be used which were some combination of regiment and battalions which were much more logistically viable. 
+ 
+On the small unit scale for dealing with pirates or hunting down insurgents, the Squad, consisting of one or two lines, would be sufficient.
+
+A Scout line would consist of light and lighter medium weight mechs/vehicles, used for getting eyes and [[Target Acquisition Gear]] on enemies, mechs and hovercraft like the ''Zephyr'' or ''Locust'' would be here. These mechs would likely be outfitted with sensors and portable drones able to better detect enemy movements. 
+ 
+A Skirmisher line would consist of heavier lights and medium weight mechs for hunting down scouts and executing flanking attacks, expect mechs like the Jenner and Shadow Hawk here. These mechs would often be equipped with ECM to better hunt down fire support units and mislead enemy units. 
+ 
+A Vanguard line would consist of medium to heavy mechs designed to act as either long range fire support with weapons like LRMs or as a hammer to the Anchor Lines. The ''Catapult'', ''Hunchback'' and the ''Von Luckner'' are great examples of them. These would be the workhorse units, constituting the majority of the Saratoga Armed Forces.
+ 
+An Anchor Line would consist of heavy to assault mech/vehicles designed to hold an objective and fight all comers or lead an assault on a fortified position. ''Demolishers'', ''King Crabs'', and ''Atlases'' would all be examples of Anchor Line members. Anchor lines would likely possess defensive upgrades enabling their continued survival in the face of terrifying firepower.
+ 
+Artillery would be attached at the battalion level and beyond with a lance of Thumpers for a battalion. One regiment would also add two lances of ''Long Toms'' for a total of three lances of ''Thumpers'' and two of ''Long Toms''. 
+[[File:Long Tom Artillery - Battery (Lance) painted by war4rged.png|thumb|right|300px|''Long Tom'' Artillery Pieces]]
+I don't know a whole lot about ASF, but ASF units would be split into dogfighter and ship-killer Lines. The former are able to take advantage of their speed and maneuverability to kill, and the latter's goal is to search and destroy enemy naval assets like Dropships, JumpShips, and warships then support allied dogfighters. These would be under the command of the navy if they were ship launched and under ground control if they were planet launched.
+ 
+I never liked flying—little armor, no cover, very few if any second chances. But I respected what they did. A good ASF pilot was a scalpel in a war of hammers.
+ 
+Analysts also recommended the phaseout of any ASF below 25 tons, mandatory escape systems, and more "on-stick" time. ASF pilots were arguably the most expensive type of soldier to produce. About two times as much as a Mechwarrior and eight times as much as a humble tanker such as myself, they argued that the cost would be worth it as an ace ASF pilot could kill many more mechs or vehicles than either of them could both on the ground and in space.
+ 
+For example, for a fire support mission, a ''Zephyr's'' drone would pick up an enemy company. This info would be relayed to command who then decided to hit them with artillery and ASF strikes. The Long Toms are in range while the ''Thumpers'' are not, so the ''Long Toms'' fire when a ''Locust'' in the same scout line marks them with a TAG. ASF launches from the ground, and if needed, the ground command can call for available ASF from the Dropships, JumpShips, and warships in orbit. This causes the enemy to begin to move under AA cover which is when a Skirmisher line begins to shoot at their backs. 
+
+To connect this diverse array of units was a command and control system patterned off the Breach-tech communication systems. Enabling audio and visual feeds of data, this technology would help maintain unit cohesion in chaotic situations. This "Breach-Link" would integrate live telemetry with drones, sensor grids, and recon satellites to show enemy and friendly positions as well as possessing adaptive routing to circumvent jamming attempts. 
+ 
+Crying shame, having this communications tech would've made fighting a whole lot easier. And dying a whole lot harder
+ 
+The SAF, like most institutions, was lukewarm- at best- about the decisions. Uptight bastards.
+
+----
+*; Chapter Notes from the Author : ''Some of you may be confused by the link. The Light Ferro Fibrous is used as a stand-in for Titan Plate. I went in and changed the armor values to match the tabletop King Crab, CASE doesn't take up weight in [https://en.wikipedia.org/wiki/MechWarrior_Online MWO].''
+
+----
+'''<<[[SteeStrid Chpt 15|Next Chapter]]''' - <u>[[Steel Striders#Chapter_Links|Return to Story Index]]</u> - '''[[SteeStrid Chpt 17|Next Chapter]]>>'''<br>
+
+[[Category:Steel Striders Chapters|Chapter 16]]

@@ -1,0 +1,28 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Designated_Urban_Model
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2016-01-02T20:06:30Z)
+TITLE: Designated Urban Model
+
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Designated Urban Model
+| designer = ???
+| manufacturer = [http://www.sarna.net/wiki/Hellespont_Industrials Hellespont Industrials]
+| model = DUM-S1X
+| class = Light
+| cost = ???
+| mass = 35 tons
+| chassis = R-RR
+| armor = Durallex Medium
+| engine = STD 120 / XL Engine 120
+| speed = 64.8 km/h
+| jumpjets = Pitban 6000
+| armament = *Ultra-AC/5 
+*4x Small Laser
+*ECM
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+==Description==
+==Weapons and Equipments==
+
+[[Category:Ahead01]]

@@ -1,0 +1,56 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Booker_Harris
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-19T09:21:27Z)
+TITLE: Booker Harris
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3018={{{1|[[File:Booker3018.jpeg|300px]]}}}
+{{!}}-{{!}}
+3025={{{2|[[File:Booker3025.jpeg|300px]]}}}
+{{!}}-{{!}}
+3049={{{3|[[File:Booker3049.jpeg|300px]]}}}
+{{!}}-{{!}}
+Pilot Suit={{{4|[[File:Bookersuit.png|300px]]}}}
+}}
+|caption1=
+|title1=Booker Emmett Harris
+|aliases=*Boogie
+*Boogieman
+*Booger
+|age=
+|date_of_birth=9 May 2984
+|died=
+|homeworld={{Sarna|Mitchella}}
+|relatives=*Antwone Harris <small>(father)</small>
+*Tanisha Harris <small>(mother)</small>
+*[[Xiàolǐ Maksimova-Harris]] <small>(spouse)</small>
+*[[Gabriela Harris]] <small>(daughter)</small>
+*[[Trayvon Harris]] <small>(son)</small>
+|gender=Male
+|phenotype=
+|height=1.92 meters
+|weight=
+|eye_color=Brown
+|hair_color=Black
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations={{Sarna|Outworlds_Alliance|Outworlds Alliance}}
+|organization=[[Crowe's Bloody Buccaneers]]
+|unit=
+|formation=
+|position/rank=*MechWarrior <small>(3012—3016)</small>
+*Master Sergeant <small>(3016—3021)</small>
+*Sergeant Major <small>(3021—3030)</small>
+*Captain <small>(3030—3042)</small>
+*Major <small>(3042—3052)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Warhammer|WHM-6R ''Warhammer''}} "Badboy"
+*{{Sarna|Awesome|AWS-8Q/AWS-9M ''Awesome''}} "Fatboy"
+*{{Sarna|Annihilator|ANH-1E ''Annihilator''}} "Tallboy"
+|mrbc_career_rating=Elite
+}}
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Works by Anonymous ONI agent]]

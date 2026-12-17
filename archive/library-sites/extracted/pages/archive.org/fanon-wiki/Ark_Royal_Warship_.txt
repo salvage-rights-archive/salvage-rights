@@ -1,0 +1,91 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ark_Royal_(Warship)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-12-23T00:38:55Z)
+TITLE: Ark Royal (Warship)
+
+{{InfoBoxWarShip
+| image = [[File:Ark_Royal_(Carrier).png|300px]]
+| name = '''''Ark Royal''''' Class Heavy Fleet Carrier
+| Fan Universe Associated With = [[Zhukov AU]]
+| Fan Project Associated With = [[Delranes Fighting Ships 3061]]
+| manufacturer = Krester Ship Construction / Star League
+| Use = Fighter Carrier <br> Command Ship <br> Transport
+| Tech Base = Inner Sphere Advanced
+| Cost =
+| Introduced = [[Star League Era|Early Star League Era]]
+| Mass = 1,400,000 tons
+| Length = 682 meters
+| Sail Diameter = 1,200 Meters
+| Fuel = 10,000 (25,000)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 6
+| KF Drive Integrity = 28
+| LF Battery = Yes
+| Armament = '''Ship Weaponry'''
+*x12 Heavy Naval PPCs
+*x12 Naval Laser/55 (NL55)
+*x12 White Shark (Capital missile launcher) 
+*x12 Barracuda (Capital missile launcher) 
+*x40 LRM 20+Artemis IV
+*x24 LB-X 10 Autocannon
+*x32 Anti-Missile System (AMS)
+| Armor = [[Ferro-carbide]]
+| DropShip Capacity = 6
+| Small Craft/<br>AeroSpace Fighters = 32/216
+| Crew = Crew: 68 officers <br> 339 enlisted/non-rated <br> 60 gunners <br> 592 bay personnel <br> 750 passengers <br> 150 marines
+| Grav Decks = 4 (95 Meter diag each.)
+| Escape Pods/Life Boats = 25 / 25
+| Heat Sinks = 2,000 (4,000)
+| Structural Integrity = 70
+| BV (1.0) =
+| BV (2.0) =
+}}
+
+==Overview==
+The ''Ark Royal''-Class Heavy Fleet Carrier is a [[WarShip]] produced during the early portion of the Star League Era shortly after the [[Reunification War]] that ended in 2597.  The design was intended to make up the short falls of [[Aerospace Fighter]] cover for ships of the era. 
+
+The League would produce 18 of the ships, originally slated for 32. During the SLS ''Ark Royal's'' first cruise, the ship showed vulnerabilities in the ship's performance when handling of fighters & small craft. It was felt the internal rail system could be crippled in battle, not allowing launch/landing vessels to move into and from the landing bay.  Additionally, the cost each ship dwarfed what was typically acceptable.
+
+The ships despite their deficiency, perform admirally during their careers during the Star League Navy. [[Star League Civil War]] decimated the class leaving three survivors, two operational enough to travel with the [[Exodus Fleet]] of the SLDF in 2781. 
+
+The ship appears in the [[:Category:Zhukov AU|Zhukov AU]] setting created by Steve Cross.
+
+==Armaments and Capacities==
+While based loosely on the older Monsoon Class Battleships, the ship improves on it for protection and speed. The ship's hull is protected with Ferro-carbide armor, with nearly even protection. It's engines create enough thrust to move the ship at speeds that rival a speedy cruiser.
+
+The ship's primary anti-ship weaponry comes from it's Broadside mounted Heavy Naval PPCs and its long reaching Class 55 Naval Lasers (bow and aft, 6 each laser bay), which are intended for the ship stand off enemy vessels, while depending on escorts to find off ships from closing in on the ship. The ship's capital missile launchers would be found its front and aft sides, with 3 tubes per White Shark and Barracuda Missile Launchers.
+
+While many ships of the period lack adequate anti-fighter weapons, the Ark Royal's shipwrights prevailed to add large banks of 20-Tubed LRM Launchers and LB10-X autocannons giving her ability to make in-bound fighters need to bolster their courage before making a run on it's ship.  While the ship missile protection is firmly fitted banks of 32 Anti-Missile Systems, evenly spread across the hull. Each weapons group mounted in each of the ship arcs's with (5 LB 10-X AC (150 shots), x4 LRM 20+Art IV (120 shots), and x5 Anti-Missile (252 shots).
+
+However, for it's primary mission of launching fighters which it's main weapon, the ship bolsters 216 fighters, with 20 supporting small craft help relay crew and marines for boarding actions or relay cargo from it's cavernous cargo bay.  
+
+==Cargo==
+*Bay 1: Small Craft (4)            4 Doors
+*Bay 2: Fighters (108)             8 Doors
+*Bay 3: Fighters (108)             8 Doors
+*Bay 4: Cargo (231,302 tons)        1 Doors
+
+==Variants==
+*;Ark Royal Class Heavy Fighter Carrier - Block II : Clan refit of the surviving ships of the fleet. Retaining much of the ship's armaments, but adding NavCom, Mobile HPG, and 2,268 tons of
+lamellor ferro-carbide armor.
+
+==Notable Ships==
+*SLS ''Ark Royal'' - Lead ship, flagship of the 222nd Fleet during the 2600s. Did not survive the Star League Civil War.
+*SLS ''Ranger'' - Fought during the [[Amaris Coup]], the ship was scuttled having surviving the war.
+*SLS ''Formidable'' - Fought survived the Amaris Coup / [[Star League Civil War]], joined Operation Exodus, leaving for the Deep Periphery. 
+ 
+==Record Sheets==
+*[https://drive.google.com/file/d/1nIceVcaa8mLuNpuBpREWQkxNOKbemDM7/view?usp=sharing Download Link for the Record Sheet of the Ark Royal]
+
+==Notes==
+Designed by Steve Cross for his PDF Book, commissioning the art by Matt Plog. The ship is part of the [[Zhukov AU]]
+
+==Also See==
+*[[Delranes Fighting Ships 3061]]
+*[[Technical Readout: Project Neptune]]
+*Record Sheets: Project Neptune
+[[Category:Large WarShips]]
+[[Category:Works by Steve Cross]]
+[[Category:WarShipsCustom]]
+[[Category:Zhukov AU]]

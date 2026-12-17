@@ -1,0 +1,66 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/A_Fool's_Errand_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-07T20:43:51Z)
+TITLE: A Fool's Errand (Scenario Book)
+
+{{InfoBoxProduct
+| image               = A Fools Errand (Cover Art).png|thumb|300px
+| name                = '''Though the Jaws of Defeat : A BattleTech Report'''
+| type                = Scenario Book
+| author              = Leevizer <br> Pike Grove
+| development         = 
+| primarywriting      = 
+| pages               = 23
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      = [https://drive.google.com/file/d/15j3CmE3-Q5EYoUcHnDIiEH9Gi2GbAs3R/view?usp=drive_link Download Link]
+| year                = September 13th, 2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = [[Clan Invasion Era|Late Clan Invasion]]
+| timeline            = 3060
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Though the Jaws of Defeat: A BattleTech Report ''' is a Fan-Made created scenario book written by Leevizer. This a tabletop playable scenario that shows player lances which fought one another. While the results of original scenario are published, players are encouraged game out this scenario for themselves and enjoy battle for themselves
+
+<u>Summary</u>: The scenario is continuation of the mercenary group known as the ''Carmine Company'', focus on the Command Staff as their assigned mission garrison in [https://www.sarna.net/wiki/Karkkila Karkkila System]. However the system two inhabitable worlds with rivalry between them. Duke of Karkkila Prime dispatches his ''Kommandos'' to raid the neighboring world, placing the bullseye on ''Carmine Company''.
+
+The book was designed using the [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.  The book also can be used with [https://www.sarna.net/wiki/Chaos_Campaign Chaos Campaign] / [https://www.sarna.net/wiki/Warchest_Point_System Warchest Points system], the scenario is design for [[lance]] size forces.
+
+==<u>Contents</u>==
+* Conflict Background
+* Combatants
+** Carmine Lance / Character Profiles
+** The Karkkila Kommandos / Character Profiles
+* A Flash in the Pan (Short Story by Pike Grove)
+* Battle Report
+** Battle Lance
+* Game Information<br>(Select Map & Scenario Rules)
+** ''Take InTack''
+*** Enemy Contact
+*** Holy Crab! 
+*** The Storm Arrives<br><br> - The History of a MechWarrior (Intermission)
+*** Tense Standoff
+* End Results
+* Aftermath
+
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/15j3CmE3-Q5EYoUcHnDIiEH9Gi2GbAs3R/view?usp=drive_link Author's Download Link]<br>
+*[https://drive.google.com/file/d/1D6StT71JUTpDxFRT9Wul-M4Gju-tS8nV/view?usp=drive_link Wiki's Backup Copy]
+
+==References==
+*[https://www.reddit.com/r/battletech/comments/1e83gph/i_wrote_another_battletech_battle_report/#lightbox Original Reddit post of Though the Jaws of Defeat ]
+
+[[Category:Fan Source Books|A Fool's Errand]]
+[[Category:Works by Leevizer|A Fool's Errand]]
+[[Category:Scenario Books|A Fool's Errand]]

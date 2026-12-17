@@ -1,0 +1,61 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_3069_Orion_Aerospace_LTD
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-06-25T00:14:44Z)
+TITLE: Technical Readout: 3069 Orion Aerospace LTD
+
+[[File:TRO3069OrionAero (Cover).png|thumb|380x380px]]
+{{InfoBoxProduct
+|image = 
+|name = Technical Readout: 3069 Orion Aerospace LTD
+|type = Technical Readout
+|author = Johannes Mohr
+|pages = 18
+|cover = Mark Mohr
+|illustrations = '''Fan Artist'''
+*Unspecified 
+|productioncode = [[:File:TRO3069.pdf|Battletech Fanon Wiki Online Storage Link]]
+|year = 2022
+|content = General
+|era = Jihad Era
+|timeline = 3060+
+|series = Arrow 
+}}
+
+=Description=
+-----
+'''Technical Readout: 3069 Orion Aerospace LTD''' (abbreviated '''TRO69Orion'''), is a third volume fan project with a Aerospace focus & weapons/equipment. The TRO was created by Johannes Mohr. The first book was created with original art created by the author using 3D Software and free art from the internet.<br>
+
+The book is the continuation of a corporate profile of a [[Federated Commonwealth]] Aerospace company, show products being offered by the company. The founded reserved FedCom officer, Major Johannes Mohr.
+
+==Canonicity==
+The book should be seen as parallel history to existing canon.
+
+==Contents==
+*AF-47 ''Lightning'' (Heavy Aerospace Fighter)
+*ER Gauss Rifle - "EGauss" Ballistic Weapon
+*''Arrow VB Missile'' - Artillery Missile
+*''Oden'' Class Aerodyne Assault DropShip
+*''Mercury IIC''/''M'' Class Armed JumpShip
+*''Neptune IIC''/''M'' Class Armed JumpShip
+*''Mk1 Torpedo'' - Light [[Capital Missile]]
+*''Watchdog SDS'' Class Space Station
+*''Arrow V Missile'' - New version the Artillery Missile
+*''Mule-IIC/P/T'' Class Cargo DropShip
+*''ExecJet'' Class Luxury DropShip
+
+==Download Links==
+*[https://drive.google.com/file/d/1ToTaD1KtZ9QNr3vAq_znarrAH7DtSfM4/view?usp=sharing - TRO: 3069 Orion Aerospace LTD - Wiki Down Storage link]
+
+==Also See==
+*[[Technical Readout: 3062 Orion Aerospace LTD]]
+*[[The Arrow Saga]]
+
+==Notes==
+*Art used in the book was taken from public sources or made by author.
+
+
+
+==References==
+<references/>
+[[Category:Fan Technical Readouts|Orion Aerospace, TRO: 3069]]
+[[Category:Works by Mohr|Orion Aerospace, TRO: 3069]]
+[[Category:The Arrow Book Series]]

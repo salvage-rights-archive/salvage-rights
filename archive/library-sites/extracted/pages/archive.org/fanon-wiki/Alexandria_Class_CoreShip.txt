@@ -1,0 +1,92 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Alexandria_Class_CoreShip
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-05-10T14:09:52Z)
+TITLE: Alexandria Class CoreShip
+
+{{InfoBoxWarShip
+| image = [[File:Alexandria Class Core Ship (XTRO Society).png|300px]]
+| name = '''''Alexandria''''' Class CoreShip
+| Fan Universe Associated With = [[The Society AU]]
+| Fan Project Associated With = [[Delranes Fighting Ships 3061]]
+| manufacturer = Krester Ship Construction / Star League
+| Use = Fighter Carrier <br> Command Ship <br> Transport
+| Tech Base = Inner Sphere Advanced
+| Cost =
+| Introduced = [[Jihad Era|Alternate (Late) Jihad Era]]<br>[[Dark Age Era|Alternate Dark Age Era]]
+| Mass = 2,000,000 tons
+| Length = 1,500 meters
+| Sail Diameter = 1,500 Meters
+| Fuel = 50,000 (125,000)
+| Burn Rate = 39.52
+| Safe Thrust = 2
+| Top Thrust = 3
+| Sail Integrity = 8
+| KF Drive Integrity = 38
+| LF Battery = Yes
+| Armament = '''Ship Weaponry'''
+*x16 Class 30 Naval Autocannons (NAC/30)
+*x80 Naval Laser/55 (NL/55)
+*x2 Killer Whale (Capital Missile launcher) 
+*x40 Class 40 Hyper-Assault Gauss Rifles
+*x30 Anti-Missile System (AMS)
+*x20 Laser Anti-Missile System (LAMS)
+| Armor = '''Lamellor Ferro-Carbide''' <br> Nose: 600 <br> Fore Sides: 700/700 <br> Aft Sides: 700/700 <br> Aft: 600
+| DropShip Capacity = 38
+| Small Craft/<br>AeroSpace Fighters = 36/81
+| Crew = Crew: 150 officers <br> 455 enlisted/non-rated <br> 105 gunners <br> 342 bay personnel <br> 200 1st Class passengers <br> 1000 2nd class passengers <br> 3000 steerage passengers <br> 300 BA troopers
+| Grav Decks = 16 (150 Meter diag each.)
+| Escape Pods/Life Boats = 25 / 25
+| Heat Sinks = 6,000 (12,000)
+| Structural Integrity = 90
+| BV (1.0) =
+| BV (2.0) = 220,473
+}}
+
+==Overview==
+The ''Alexandria''-Class CoreShip is new type of [[WarShip]] produced by survivors of the [[Society]], a renegade faction of the [[Clans]]. 
+Manufacture out of needs survival and desperation, the Society created early versions of this ship from wrecks of older [[WarShip]]s and converting them in mobile fortresses/communities. The ''Alexandria'' CoreShips were the refinement of these early vessels. While early CoreShips were comparable to the [[Clan Sea Fox]]'s [[ArcShip]]s, the ''Alexandria'' CoreShips are purpose-built vessels verses converted dedicated combat vessels downgraded to rag-tag mobile communities and CargoShips. 
+
+Each these vessels is able to provide home for people of the Society, with manufacturing / ship maintenance & mobile shipyard.  Within its hull, its has facilities raise new warriors for the Society as well as laboratories for it's scientists to create & experiment in. 
+
+-----
+*'''Wiki Note''': The ship first appeared appears in the [[:Category:The Society AU|The Society AU]] setting created by Maingunnery. It was later (with permission) adopted into the [[Category:Alternate Timeline with Thanks AU|Alternate Timeline with Thanks AU]] setting for the DragonCat's version of the Society.
+
+==Armaments and Capacities==
+Not intended for direct combat, each ship has considerable assets in form of dedicated DropShip & Aerospace Fighter support aside from it's always present escorting WarShips. Each ''Alexandria'' is capable of handling itself in direct combat, with dedicated defense system fend off missile strikes as well it's 3,588 tons of Lamellor Ferro-Carbide Armor.  
+
+===Weapon Placement===
+*;NOSE - : 10 x NL/55, 1 x Killer Whale Capital Missile Launcher (20 Shots), 3 x Hyper-Assault Gaussrifles (90 rounds), 6 x Anti-Missile System [AMS] (120 rounds)<br>
+
+*;Front Right & Left (side) (per each firing arc) - : 2 x Class-30 Naval AutoCannon (NAC/30) - (50 Shots each), 2 Class-30 Naval AutoCannon (NAC/30) - (50 Shots each), 2 Class-30 Naval AutoCannon (NAC/30) - (50 Shots each), 3 x Hyper-Assault Gaussrifles (90 rounds), 5 x Anti-Missile System [AMS] (120 rounds), 5 x Laser Anti-Missile System [L-AMS], Screen Launcher (20 missiles)<br>
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 10 x NL/55,  10 x NL/55<br>
+
+*;AFT Right & Left (per each per firing arc) - :  2 x Class-30 Naval AutoCannon (NAC/30) - (50 Shots each), 2 Class-30 Naval AutoCannon (NAC/30) - (50 Shots each), 2 Class-30 Naval AutoCannon (NAC/30) - (50 Shots each), 3 x Hyper-Assault Gaussrifles (90 rounds), 5 x Anti-Missile System [AMS] (120 rounds), 5 x Laser Anti-Missile System [L-AMS], Screen Launcher (20 missiles)<br>
+
+*;AFT : - 10 x NL/55, 1 x Killer Whale Capital Missile Launcher (20 Shots), 3 x Hyper-Assault Gaussrifles (90 rounds), 6 x Anti-Missile System [AMS] (120 rounds)<br>
+
+====Ammunition====
+*Ammunition:<br>720 rounds of HAG-40 ammunition (240 tons)<br>2,160 rounds of AMS ammunition (90 tons)<br>120 Screens (1,200 tons)<br>600 rounds of NAC/30 ammunition (480 tons)<br>40 rounds of Killer Whale ammunition (2,000 tons)<br>
+
+==Cargo==
+*Bay 1: Fighters (81)                             12 Doors
+*Bay 2: Small Craft (36)                          6 Doors
+*Bay 3: Reinforced Repair Bay [100kt cap.] (Nose) 1 doors
+*Bay 4: Factory Unit (100k tons)                  1 Doors
+*Bay 5: Cargo (222,996 tons)                      4 door
+
+==Notable Ships==
+*''Explorer Coreun'' - Designed as one few CoreShips dedicated to Exploration and supporting Society spies in the Wolf Empire.
+
+==Record Sheets==
+*[https://www.dropbox.com/s/swnr91w3u78xh48/Society%20XTRO%20%26%20RS.pdf?dl=0 Download Link for the Record Sheet of the Alexandria]
+
+==Notes==
+Originally Designed by Maingunnery for his PDF Book [[XTRO: The Society]], commissioning the art by Matt Plog. The ship is part of the [[Society AU]]<br>
+
+==Also See==
+----
+[[Category:Large WarShips|Alexandria]]
+[[Category:Works by Maingunnery|Alexandria]]
+[[Category:WarShipsCustom|Alexandria]]
+[[Category:The Society AU|Alexandria]]
+[[Category:Alternate Timeline with Thanks AU|Alexandria]]

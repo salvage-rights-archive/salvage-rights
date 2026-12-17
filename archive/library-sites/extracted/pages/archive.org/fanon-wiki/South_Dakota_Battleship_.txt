@@ -1,0 +1,120 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/South_Dakota_(Battleship)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-10-21T15:15:51Z)
+TITLE: South Dakota (Battleship)
+
+{{InfoBoxWarShip
+| image = [[Image:Texas (Delranes Fighting Ships 3061).jpg|300px]]
+| name = '''''South Dakota-Class''''' Battleship
+| Fan Universe Associated With = [[Outer Colonies (AU)]]
+| manufacturer = Argo Yards, Location: Rorkes Drift 
+| Use = Capital Ship <br> Frontline Combatant <br> Fire-Support <br> Flagship
+| Tech Base = Inner Sphere Advanced
+| Cost = 15,149,204,000 C-Bills
+| Introduced = 3067
+| Mass = 1,750,000 tons
+| Length = 1,500 Meters
+| Sail Diameter = 1,500 Meters
+| Fuel = 1,250 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 7
+| KF Drive Integrity = 34
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x24 NPPC (Heavy)
+*x8 Class 35 Naval Autocannons
+*x16 AR-10 Capital Missile Launchers
+*x78 Class 55 Naval Lasers
+*x16 LRM 15s + Artemis 
+*x24 PPCs
+*x40 ER Large Lasers
+*x32 Class 10 Autocannons
+*x32 Small Lasers
+*x32 Anti-Missile System
+| Armor = Lamellor Ferro-carbide
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 10 / 36 
+| Crew = 110 Officers <br> 320 Enlisted/non-rated <br> 150 Gunners <br> 36 Marines Battle Armor <br> 122 Bay Personnel
+| Grav Decks = 3 (1 - 55 meter diameter  <br> 1 - 65 meter diameter  <br> 1 - 95 Meters Diameter)
+| Escape Pods/Life Boats = 65 / 65
+| Heat Sinks = 6,950 (13,900) [[Double Heat Sinks]]
+| Structural Integrity = 100
+| BV (1.0) =125,609<ref>[https://www.ourbattletech.com/forum/index.php?topic=883.msg13132#msg13132 BV & Heavy Metal Aero Stats]</ref>
+| BV (2.0) =
+}}
+
+==Description==
+The '''''South Dakota'''''-Class Battleship is a [[WarShip]] produced in the JA Baker's [[Outer Colonies AU]]. Primary combatant constructed in in 31st Century by the Colonies starting in 3067.
+
+Fluff below will list both the original fluff for the South Dakota for BA Baker's Outer Colonies for the ship.
+
+===Overview of the South Dakota Class Battleship===
+The 3067 Strategic Defense Review sited several glaring problems with the
+Outer Colonies Defense Force, mainly its reliance on equipment that was
+hundreds of years old. With the cost of updating everything to modern
+standards prohibitive, the derision was made to come up with entirely new
+designs to compliment the existing order of battle.
+
+Based on the venerable Star League era ''Texas'', the ''South Dakota class'' was
+created to counter the large number of Battleship's in the Clan fleets, and
+can cripple a ship of similar mass with one or two well placed broadsides.
+
+==Armament and Equipment==
+Taking the base frame of the Texas and extending it slightly, the team
+behind the South Dakota came up with a much more powerful design intended to
+engage other Battleships in fleet actions, with or without the support of
+screening units. Much faster then many comparative designs, the South Dakota
+is also light on docking collars, a move driven by financial considerations on
+a project that was already over budget.
+
+With an armament built around Heavy Particle Projection Cannons and large
+caliber Lasers, the South Dakota can operate for a prolonged period of time
+away from support elements. Backing these up are a large number of capital
+scale autocannons and missile launchers, we well as a number of smaller
+weapons intended for anti-fighter and point-defense. A thick amour belt, much
+improved over that of the Texas, should, in theory, allow the South Dakota to
+take more damage then its predecessor. It also has a re-enforced internal
+structure, making it much more resilient to even penetrating hits, with
+computer simulations showing the vessel still capable of moving under its own
+power with up to 80% armor loss.
+
+==Cargo==
+* Bay 1 - Small Craft (10)                   - 2 Doors 
+* Bay 2 - Fighters (36)                      - 6 Doors
+* Bay 3 - Cargo (27,000 Tons)                - 2 Doors
+
+==Notable Ships==
+===Outer Colonies Alternate Universe===
+'''Notable Vessels & Crews'''<br>
+SLS ''South Dakota'' (Under Construction)<br>
+SLS ''Ohio '' (Under Construction)<br>
+SLS ''Indiana '' (Under Construction)<br>
+SLS ''Massachusetts '' (Under Construction)<br>
+SLS ''Alabama'' (Under Construction)<br>
+SLS '' North Carolina'' (Under Construction)<br>
+SLS ''Washington'' (Planned)<br>
+SLS ''Iowa'' (Planned)<br>
+SLS ''Wyoming'' (Planned)<br>
+SLS ''Florida'' (Planned)<br>
+SLS ''Montana'' (Planned)<br>
+SLS ''Maine'' (Planned)<br>
+
+==Notes==
+*'''Missing Information''' - The original program used to make the ''South Dakota'' was Heavy Metal Aero. The program while largely obsolete and no longer updated, which itself has issues. Its unclear if the Battle Value listed here is correct.
+
+*'''Wiki Note''' - No HMA file was provided, the additional Bay was added due to it being illegal to have fighters and small craft in same bay. The fighters and small craft are listed separately.
+
+*'''Image Note''' - Image used for this article is a substitute image. There has not been any actual art work made for this ship. The ship fluff indicate its based on the canon Texas Battleship, thus this ship using a fan created/funded variation of the Texas.
+
+==Bibliography==
+
+==External Links==
+*[https://www.ourbattletech.com/forum/index.php?topic=883.msg13132#msg13132 Original Post of the Ship, on OutBattletech.com forums.]
+
+==References==
+<references/>
+[[Category:Large WarShips]]
+[[Category:Works by JA Baker]]
+[[Category:Outer Colonies AU]]
+[[Category:WarShipsCustom]]

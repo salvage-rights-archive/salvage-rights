@@ -1,0 +1,130 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WCGW_Chpt_24
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-09-05T15:04:43Z)
+TITLE: WCGW Chpt 24
+
+[[File:What Could Go Wrong (Chapter Cover Art).png|frameless|right|300px]]
+'''<u><<[[WCGW Chpt 23|Previous Chapter]]''' - '''[[What Could Go Wrong#Chapter_Links|Return to Story Index]]''' - '''[[WCGW_Chpt_25|Next Chapter]]>>'''<br></u>
+==<u>Chapter 24 - [[What Could Go Wrong]]</u>==
+----
+'''6 May 3041'''<br>
+'''Terra (ComStar)'''<br>
+----
+
+Precentor ROM Charles Seneca read the report from his [[ROM|ROM agent]] on Inner End detailing quite a few suspicious HPG messages being sent from Inner End. While Inner End was on the far side of the Federated Suns and pretty much a back water system, the few details contained in the messages was enough to make a report to a higher authority. Precentor ROM Seneca slowly read the message copies attached to the report also noting the dates of those messages.<br>
+
+----
+<nowiki>==============================================================================================================</Nowiki><br>
+Sender - Harry Caldwell<br>
+Recipient - Fairchild Dornier, CEO<br>
+Priority - High<br>
+Rate C-Bill - 720<br>
+Transmission Date - 8 February 3041<br>
+Delivery Date - 10 February<br>
+
+Message:<br>
+
+''Have recovered a long-lost product of yours. Could be beneficial to your company to come have a look see. Inner End, Federated Commonwealth, reply to sender if interested and again on arrival via message board Caldwell10198''<br>
+''You really want to see this for yourself.''<br>
+
+Message End<br>
+----
+Sender - Harry Caldwell<br>
+Recipient - Bauer Enterprises, CEO<br>
+Priority - High<br>
+Rate C-Bill - 540<br>
+Transmission Date - 8 February 3041<br>
+Delivery Date - 10 February<br>
+
+Message:<br>
+
+''Have recovered a long-lost product of yours. Could be beneficial to your company to come have a look see. Inner End, Federated Commonwealth, reply to sender if interested and again on arrival via message board Caldwell10198''<br>
+''It is worth your time to see for yourself''.<br>
+
+Message End<br>
+-----
+Sender - Bauer Enterprises<br>
+Recipient - Harry Caldwell<br>
+Priority - Normal<br>
+Rate C-Bill - 31<br> 
+Transmission Date - 11 February 3041<br>
+Delivery Date - 14 February 3041<br>
+
+Message:<br>
+
+''Interested.''<br> 
+
+Message End<br>
+-----
+Sender - Fairchild Dornier<br>
+Recipient - Harry Caldwell<br>
+Priority - High<br>
+Rate C-Bill - 720<br> 
+Transmission Date - 12 February 3041<br>
+Delivery Date - 14 February 3041<br>
+
+Message:<br>
+
+''Will see what you have. Hope it is not a waste of our time.''<br> 
+
+Message End<br>
+----
+Sender - Carl Heinrich Theodor Knorr<br>
+Recipient - Bauer Enterprises, CEO<br>
+Priority - Priority<br>
+Rate C-Bill - 3100<br> 
+Transmission Date - 4 May 3041<br>
+Delivery Date - 5 May 3041<br>
+
+Message:<br>
+
+''Not a toy. Outside of my expertise. Verified it is one of our products. Military. Need guidance. Expected cost 90 Million C-Bills.''<br>
+
+Message End<br>
+
+-----
+Sender - Bauer Enterprises, CEO<br>
+Recipient - Carl Heinrich Theodor Knorr<br>
+Priority - Priority<br>
+Rate C-Bill - 3100<br> 
+Transmission Date - 5 May 3041<br>
+Delivery Date - 6 May 3041<br>
+
+Message:<br>
+
+''Purchase item, if it is worth it. Maybe we can produce it again.''<br>
+
+Message End<br>
+-----
+
+Sender - Petra Claus<br>
+Recipient - Fairchild Dornier, CEO<br>
+Priority - Priority<br>
+Rate C-Bill - 3100<br>
+Transmission Date - 5 May 3041<br>
+Delivery Date - 6 May 3041 Expected<br>
+
+Message:<br>
+
+''See item in lobby. This is much better than that. Purchased and additional items.''<br>
+
+Message End<br>
+
+<nowiki>==============================================================================================================</Nowiki><br>
+-----
+
+''Well, whatever was going on at Inner End seems to have caused quite a reaction'', Precentor ROM Seneca thought to himself. He pulled up a database and typed in Bauer Enterprises. He then selected another drop down, which called up all known products ever produced. He spent 20 minutes scrolling the list until he stopped when he read.<br>
+
+''Rapier Aerospace Fighter''. Versions RPR-100, RPR-101, RPR-102. [[Tharkad]] factory shut down due to technical reasons 2917.<br>
+
+''So, someone has probably located an old Rapier Aerospace fighter'', he thought. He called up additional information on the Rapier, learning that it has a sophisticated target and tracking system originally. Only the ComGuard are known to fly Rapier containing this advanced system. ''This is worth looking into this Harry Caldwell person'', Precentor ROM Seneca thought making a note to have the Inner End ROM team check it out.<br>
+
+He next called up Fairchild Dornier. Repeated the search for all known products ever produced. It took him less than a minute before his eyes spotted:
+
+SL-25 ''Samurai''. Obsolete [[Aerospace fighter]]. Production halted 2620<br>
+SL-26 ''Samurai''. [[Terran Hegemony]] Aerospace fighter used by SLDF. Mizar factory complex destroyed 2774<br>
+
+''But which one was found'', he asked himself. He made another note and circled it in red for the Inner End ROM team to check out Harry Caldwell ASAP.<br>
+
+-----
+'''<u><<[[WCGW Chpt 23|Previous Chapter]]''' - '''[[What Could Go Wrong#Chapter_Links|Return to Story Index]]''' - '''[[WCGW_Chpt_25|Next Chapter]]>>'''<br></u>
+[[Category:What Could Go Wrong Chapters|24]]

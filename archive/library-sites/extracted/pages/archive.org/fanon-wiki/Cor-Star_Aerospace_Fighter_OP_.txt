@@ -1,0 +1,65 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Cor-Star_Aerospace_Fighter_(OP)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-12T00:54:51Z)
+TITLE: Cor-Star Aerospace Fighter (OP)
+
+[[File:Corsair V12 - Aerospace Fighter (Robert Smith 1998).jpg|thumb|300px]]
+{{InfoBoxASFCustom
+| image = 
+| name = '''''Cor-Star'''''
+| designer = drakensis
+| manufacturer = Wangker AeroSpace<br>Primary Factories: Axton, Mars
+| model = Mk 39-007
+| Class = Heavy
+| Tech Base = Star League Technology
+| Introduced = 3051
+| mass = 50 tons
+| structural integrity = SI: 8<br><br><u>Armor Layout</u><br>(Ferro-Aluminum):<br><br><u>Nose</u>: 82<br><u>Wings (L/R)</u>: 58/58<br><u>Aft</u>: 43 
+| frame = Wangker II
+| power plant = 300 XLFE
+| Fuel = 400, 5 tons
+| armament = 
+*2x [[ER Large Laser]]s 
+*2x [[Medium Laser]]s
+*4x [[Small Laser]]s
+| communications system = Ranker 1008
+| tracking & targeting system = Ranker TA800
+| heat sinks = 15 (30) [[Double Heat Sink]]s
+| BV (1.0) = ???
+| BV (2.0) = 1,583
+}}
+
+
+==<u>Description</u>==
+
+The '''Cor-Star''' is Medium Aerospace Fighter built for ComStar and it's allies against onslaught of the Clans in 3051. 
+The fighter started as a refit of the CSR-V12 ''Corsair'', which was a refit of the existing fighter with Star League Technology for Inner Sphere.
+
+The refit for the Corsair was designed/stated out for fan story [[Opalescent Reflections]] by drakensis.
+
+----
+
+The ''Cor-Star'' didn't receive the enormously diverse production base of the ''[[Hippogriff Medium BattleMech (OP)|Hippogriff]].'' Wangker's Axton factory obtained the design data under circumstances ComStar elected not to investigate too closely, but the simple fact is that availability of factories for conversion wasn't wide enough.
+
+
+==<u>Weapons and Equipment</u>==
+Straight forward refit, which the aerospace plane retains it's original role as dog fighter, powered by a 300-rated Extra-Light Fusion engine it's enemies. The airfame in chassis of the ''Cor-Star'' is laden with 13.50 tons of Ferro-Aluminum, double armor mounted in it's nose.
+
+The fighter craft's primary long range weaponry comes from a pair nose mounted Extend-Range Large Lasers, while it's Corsair's original wing mounted medium lasers and it's four small lasers are retain in the nose and aft. The fight's shorter range arsenal more adjusted for  [https://en.wikipedia.org/wiki/Dogfight dogfighting range].  
+
+==<u>Game Stats Breakdown</u>==
+Tech Rating:       Tech Rating: E/X-X-E-D<br>
+Total Cost:        7,076,875 C-bills<br>
+Battle Value:      1,583 (BV2)<br>
+
+==<u>Notes</u>==
+*Fighter was conceived as part of number of assets for the fan story [[Weapons of War Saga: The Final March]], which was [https://bg.battletech.com/forums/index.php/topic,80855.msg1960183.html#msg1960183 posted on the SpaceBattles.com's thread Opalescent Reflections]
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1j5UQtQNwrA9Yr4hknAUrTuVcun9jR7g4/view?usp=sharing Downloadable PDF Record Sheet for the ''Cor-Star'' Medium Aerospace Fighter]<br>
+[https://drive.google.com/file/d/1jVHJ6mCpXEOWripu647LzfG6QN_9Hy6n/view?usp=drive_link Downloadable MegaMek File for the ''Cor-Star'' Medium Aerospace Fighter]<br>
+
+==References==
+<references/> 
+
+[[Category:AeroSpace FightersCustom|Cor-Star Aerospace Fighter]]
+[[Category:Works by Drakensis|Cor-Star Aerospace Fighter]]

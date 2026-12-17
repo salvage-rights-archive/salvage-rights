@@ -1,0 +1,93 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Yamato_Class_Battleship_(FedSuns_Reborn)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-03-15T20:23:41Z)
+TITLE: Yamato Class Battleship (FedSuns Reborn)
+
+{{InfoBoxWarShip
+| image = 
+| name = '''''Yamato-Class''''' Battleship
+| Fan Universe Associated With = [[The Federated Suns Reborn]]
+| manufacturer = Draconis Combine
+| Use = Frontline Combatant / Command Ship 
+| Tech Base = Inner Sphere Advanced
+| Cost =Unknown
+| Introduced = 3061
+| Mass = 1,440,000 tons
+| Length = 1,118 meters
+| Sail Diameter = 1,348 meters
+| Fuel = 7,650.00 Tons
+| Burn Rate = ?????
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 6
+| KF Drive Integrity = 27
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x8 Naval Gauss Rifle (Heavy)
+*x24 Naval Medium NPPC
+*x32 Naval Laser 35 
+*x24 NAC/30
+*x64 [[ER PPC]]s
+*x64 [[ER Large Lasers]]
+*x84 Large Pulse Lasers
+*x44 Medium Lasers
+*x112 Anti-Missile System
+| Armor =  Lamellor Ferro-carbide<br> <u>Fore</u>: 645<br><u>Fore-Left/Right</u>: 586/586<br><u>Aft</u>: 527
+| DropShip Capacity = 6
+| Small Craft/<br>AeroSpace Fighters = 16 / 120 
+| Crew = 90 Officers <br> 240 Enlisted/non-rated <br> 160 Gunners <br> 45 First Class Passengers <br> 90 Second Class Passengers <br> 120 Steerage Class Passengers <br>80 Marine Battle Armor Troopers <br> 132 Bay Personnel
+| Grav Decks = 3 (x2 135 Meters, 1x110 meter diameters)
+| Escape Pods/Life Boats = 85 / 85
+| Heat Sinks = 5,728 (11,456) [[Double Heat Sinks]]
+| Structural Integrity = 123
+| BV (1.0) =320,221<ref>[https://bg.battletech.com/forums/fan-fiction/the-federated-sun-s-reborn/msg1519339/#msg1519339 Billy Bob Mark II's posting on Forums of Heavy Metal Aero stats for the Yamato-Class Battleship (FedSuns Reborn)]</ref>
+| BV (2.0) =
+}}
+
+==Overview==
+The '''''Yamato'''''-Class Battleship is a Inner Sphere Warship produced in the [[The Federated Suns Reborn]] (TFSR) AU and designed by player Kioras in 2019 on the Alternate History website. Ship's background was part of the background story written by Billy Bob Mark II. The class was first introduced in the AU's universe year of 3061 based on the cancelled ''Yamato'' Battleship whom's stats were never published.<br> 
+
+===Notable Vessels & Crews:===
+*DCS ''Yamato'' - Launched in 3061, with the Draconis Combine hidding it's obvious flaws in the design from it's rivals.
+
+==Armament and Equipment==
+===Weapon Placement===
+*;NOSE - : 2 x Heavy N-Gauss (200 Rounds), 4 x Medium NPPC, 4 x Class 35 Naval Laser, 8 x ER PPC, 8 x ER Large Lasers, 10 x Large Pulse Lasers, 8 x Medium Pulse Lasers, 14 x [[AMS]] (900 Rounds)<br>
+
+*;Front Right & Left (side) (per each firing arc) - : 2 x Class-30 Naval AutoCannon (NAC/30) (200 Rounds), 2 x Class-30 Naval AutoCannon (NAC/30) (200 Rounds), 8 ER PPC, 8 x ER Large Lasers, 8 x Large Pulse Lasers, 8 x Medium Pulse Lasers, 14 x AMS (900 Rounds)<br>
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 2 x Heavy N-Gauss (100 Rounds), 2 x Class-30 Naval AutoCannon (NAC/30) (200 Rounds), 2 x Class-30 Naval AutoCannon (NAC/30) (200 Rounds), 4 x Medium NPPC, 4 x Class 35 Naval Laser, 8 ER PPC, 8 x ER Large Lasers, 8 x Large Pulse Lasers, 6 x Medium Pulse Lasers, 14 x [[AMS]] (900 Rounds)<br>
+
+*;AFT Right & Left (per each per firing arc) - :  2 x Class-30 Naval AutoCannon (NAC/30) (100 Rounds), 2 x Class-30 Naval AutoCannon (NAC/30) (100 Rounds), 4 x Medium NPPC, 4 x Class 35 Naval Laser, 8 ER PPC, 8 x ER Large Lasers, 8 x Large Pulse Lasers, 14 x [[AMS]] (900 Rounds)<br>
+
+*;AFT - : 2 x Heavy N-Gauss (200 Rounds), 4 x Medium NPPC, 4 x Class 35 Naval Laser, 8 x ER PPC, 8 x ER Large Lasers, 10 x Large Pulse Lasers, 8 x Medium Pulse Lasers, 14 x [[AMS]] (900 Rounds)<br>
+
+==Additional Equipment==
+*[[KF Battery]]
+
+==Cargo==
+*Bay 1: Fighters (36) with 6 doors<br>                                
+*Bay 2: Small Craft (12) with 2 doors<br>                            
+*Bay 3: Cargo (3,700 Cargo Capacity) with 4 doors<br>                                  
+
+*Note: This ship was designed using Heavy Metal Aero (HMA) [Aerospace2 Rules / Old Equipment - Level 3], which was the official BattleTech record sheet design program. However, this has been obsoleted since then.  It's uncertain Cargo layout noted above is correct. Original designer did not include weights of the cargo.  As well, combination of Shuttle & Fighter Bays using the same door. It is unclear this correct.<br>
+
+==Technical Information==
+Total Cost:                      22,194,962,000 C-Bills<br>
+Battle Value:                    320,221<br>
+Maintenance Point Value (MPV)  : 958,057<br>
+
+
+==Notes==
+*'''Missing Information''' - Since the use of the HMA was missing information. Battle Value was not included in the original posting of the ship.
+
+
+==Bibliography==
+* ''[[The Federated Suns Reborn]]'' (AU)
+
+==References==
+<references/>
+
+[[Category:Works by Billy Boy Mark II|Yamato Class Battleship]]
+[[Category:The Federated Suns Reborn AU|Yamato Class Battleship]]
+[[Category:Large WarShips|Yamato Class Battleship]]
+[[Category:WarShipsCustom|Yamato Class Battleship]]

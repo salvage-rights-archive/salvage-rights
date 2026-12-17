@@ -1,0 +1,39 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Demolisher_II_MT_(Custom)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-03-15T02:51:11Z)
+TITLE: Demolisher II MT (Custom)
+
+[[File:Demolisher (in spring bobthedino).jpg|thumb|right|300px|''Demolisher'' ]]
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| name = Demolisher II Mobile Turret Platform
+| designer = Underadarkhand
+| manufacturer = CCS
+| Mission = Heavy Mobile turret
+| Type = Tracked
+| Cost = 5,658,333
+| mass = 100 Tons
+| armor = Ferro-Fibrous
+| engine = 100 ICE
+| speed = 0 km/h
+| Crew = 5
+| armament = 
+*3x LB 20-x ACs
+| BV (1.0) = 1,003
+| BV (2.0) = 1,602
+}}
+
+
+==Description==
+
+After many other successful modifications in vehicle design to create mobile turrets, the Creative Combat Support took on the Demolisher II tank as its next project.  This is the results of their creativity.  Like all of the mobile turrets designed by CCS, the engine in the tank is exchanged with a light IC generator to give the machine the power necessary to run the turret and all internal equipment.  The downside of this is that there is no actual movement that this machine can do by itself.
+
+
+==Armament==
+
+In exchange for the loss of all of its mobility this machine exchanges the Ultra 20 with an LB 20-x and adds another LB 20-x and armor.
+
+==Variants==
+
+== References==
+
+[[Category:Combat VehiclesCustom|Demolisher II Mobile Turret Platform.]]

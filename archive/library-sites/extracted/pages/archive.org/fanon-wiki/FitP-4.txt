@@ -1,0 +1,342 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/FitP-4
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-09T02:07:49Z)
+TITLE: FitP-4
+
+[[File:Forged in the Periphery (Cover Art).png|right|350px|link=Forged in the Periphery]]
+='''''[[Forged in the Periphery]]'''''=
+==- Chapter 4 -<br><br>- ''The Day Loyalty Died IV'' -==
+'''<<[[FitP-3|Previous Chapter]]''' - <u>[[Forged in the Periphery#Chapter_Links|Return to Story Index]]</u> - '''[[FitP-5|Next Chapter]]>>'''<br>
+
+----
+'''Roth Plateau Quarry, Canopus'''<br>
+'''Magistracy of Canopus'''<br>
+'''March 15th, 3014'''
+
+The last small craft settled onto the quarry floor with a brief roar of fusion thrusters and a wash of hot air that sent dust skittering across the stone basin. Its landing struts bit into gravel. Then the noise faded, and the morning settled back in.
+
+Sunlight spilled over the eastern rim of the quarry and turned the drifting dust into a pale golden haze. It was a different world from the floodlit night we had arrived in, cleaner and almost peaceful at a distance. Up close, it was still controlled chaos.
+
+Soldiers guided civilians down ramps. Technicians hauled cargo nets and ration crates deeper into the hold. Someone had found another bundle of blankets. Someone else had found a child asleep inside an empty spare parts container. One soldier carried a crate labeled INFANT FORMULA as if it were ammunition. Another, inexplicably, had secured a bag of brightly colored plush animals that looked as though they'd been evacuated from a toy store at gunpoint.
+
+The quarry itself remained as it had the night before. Isolated, defensible, forgettable. People tend to forget how large planets are and how easy it is to vanish without a trace, even when you are hiding something as conspicuous as a DropShip. This was as good a hiding place as we were likely to find.
+
+I was tired enough to feel it in my teeth, but the exhaustion never quite reached my mind. Not now. The evacuation was complete. Everyone was aboard. The confusion, the triage, and the endless shuttle rotations had finally ended. What came next would still be dangerous, but at least it would be deliberate. And for the first time since Crimson Spaceport, that made me feel almost awake.
+
+"Major?"
+
+I turned. One of Beta's sergeants had come to the ramp at a jog, helmet tucked under one arm.
+
+"The command center is ready."
+
+"Good." I glanced back at the hold. "Any immediate problems?"
+
+The sergeant didn't even need to think.
+
+"Feeding schedule," he said. "We have three hundred eighty-six military personnel aboard. One hundred sixty-eight dependents. The ship's kitchen was built to keep a company fed. It can do that."
+
+I exhaled slowly. "I will address this at the meeting."
+
+The sergeant nodded. "And the quartermaster wants to know if we're allowed to throw the stuffed animals out the airlock."
+
+I stared at him, considering the absurdity of the question. It was not as though we lacked the space for a bag of plush animals. And we were still on the ground, so the airlock part felt more dramatic than practical.
+
+He held his expression perfectly neutral.
+
+"…No," I said at last. "We are not throwing morale out the airlock. Tell them I'm on my way."
+
+"Yes, Major."
+
+I left the ramp and headed inward.
+
+-----
+<br>
+The command center sat above the cargo deck like the ship's nervous system. Cooler air, controlled lighting, and a constant background hum of systems that still worked exactly as designed centuries ago.
+
+The Intruder was built for infantry assault operations, but its command center was far more sophisticated than a ship of its size had any right to possess. Mapboards, tactical intelligence displays, battle computers, and layered communications consoles filled the compartment, giving it command-and-control capabilities that rivaled the command variants of the much larger Overlord-class DropShip, even though it was still limited to coordinating smaller battalion-sized formations.
+
+At the center of it all sat the tactical projection array. Several high-end holographic projectors, imported from the [[Free Worlds League]] and built by [https://www.sarna.net/wiki/Andurien_AeroTech Andurien AeroTech,] were mounted around a circular table, their outputs layered into a single coherent display.
+
+Commander Jakob Eder stood at the forward station, watching telemetry feeds and time stamps scroll by.
+
+Commander Lysa Quintero was already leaning against the table's edge, helmet tucked under one arm, looking like she'd decided exhaustion was an abstract concept.
+
+Commander Tomasz Zielinski, second in command of Beta Company, stood silent near the rear displays, posture straight and expression unreadable.
+
+Ensign Marco Ibanez hovered near the flight and maintenance consoles, eyes darting between shuttle status and projected depot locations.
+
+And Dr. Rhea Graves stood at the medical station with Ensign Elio Navarro beside her, calmly reviewing inventory lists like they were prescriptions.
+
+Rhea looked up as I entered.
+
+"Serina," she said, and nodded once, more an acknowledgment than a greeting.
+
+"Doctor."
+
+Her eyes flicked briefly over my face, my posture, the tension in my shoulders, and whatever else she liked to catalog. Then she returned to her screen as if satisfied that I still had all my limbs.
+
+Eder turned.
+
+"Evacuation is complete. All five craft returned. No losses. Minor maintenance issues, nothing critical."
+
+"Good," I said. "Let's talk about supplies."
+
+Lysa didn't wait for ceremony. She tapped the table controls.
+
+The city bloomed into pale blue light above the table. Crimson Spaceport. The central districts. Garrison zones. Military depots. Patrol corridors. Radar coverage. Civilian traffic lanes. It all hovered in layered geometry between us like a clean, precise lie.
+
+Lysa reached over and touched a control pad. Four points on the map brightened red. Then she expanded the first marker. MAF Infantry Logistics Depot 12.
+
+"Barracks modules," she said. "Infantry bay sets. Bedding. Lockers. Sanitation modules. Hygiene kits. Field kitchens. All containerized for rapid transport and deployment."
+
+The depot's rough footprint expanded. Long storage halls, loading yards, a modest security office, and vehicle access ramps. Exactly the sort of place no one thought about until an army actually needed it. Nothing inside was glamorous, but it marked the difference between an organized ship and a floating refugee camp.
+
+Eder glanced at his own display. "A field kitchen is rated for about one hundred fifty personnel under normal conditions."
+
+He didn't need to say the rest. As the sergeant had told me earlier, we now had three hundred eighty-six military personnel and one hundred sixty-eight dependents aboard.
+
+"If we cannot feed people on schedule, discipline and morale will start to fray. So we take three additional kitchens," I said immediately. "Minimum."
+
+"The second," Lysa continued, touching another marker, "is MAF Aerospace Support Depot, Crimson Flight Annex. Life-support filters, CO₂ scrubbers, emergency oxygen supplies, environmental systems components, water recycling cartridges, and every common spare part the Night Talon doesn't need until the exact moment it absolutely does."
+
+Ibanez leaned in like the map owed him money. "That's the stuff that keeps air breathable when we turn the cargo deck into an extension of the habitation spaces."
+
+That was certainly one way to put it. The ship's life-support system could handle a company comfortably. It could handle more people for a while. But "for a while" was not a plan. It was a countdown.
+
+Lysa touched the third marker. MAF Medical Logistics Facility, Central District.
+
+Rhea moved before anyone else spoke. "Pharmaceuticals," she said calmly. "Trauma packs. Pediatric medicine. Sterile supplies. Diagnostic consumables. Anything that can be used without a hospital's full support chain."
+
+She paused, just long enough to make the next part land.
+
+"And prosthetics. Not because I'm bored. Because if we're doing this long enough, someone will need one."
+
+Then Navarro, poor bastard, said the wrong thing. "Ma'am, I'm not sure prosthetics are a first-priority item."
+
+Rhea turned her head and regarded him with gentle patience.
+
+"Ensign," she said, "I admire your optimism. But we are a special operations unit fleeing a political purge with over five hundred people aboard a military vessel that was not designed to be a refugee transport. We are going to be improvising medical care under field conditions for an indefinite period of time."
+
+She folded her hands behind her back.
+
+"If anyone loses a hand, I would prefer to replace it with something more dignified than a hook and good intentions."
+
+Nobody said anything for a second.
+
+Then Lysa smirked. "See, that's the kind of positive thinking I find reassuring."
+
+Rhea gave her a thin, perfectly sincere smile. "I am always positive around trauma."
+
+I decided not to pursue that line of thought.
+
+"The fourth depot," Lysa said, tapping the final marker, "is MAF Infantry Armory Warehouse, Crimson Garrison. Small arms, ammunition, and power packs. Replacement body armor, demolitions, jump packs. Riot-control gear."
+
+That one drew the most attention. Even Zielinski looked more awake.
+
+Weapons meant commitment. Not because we intended to start a war tonight, but because leaving without them would have been professionally indefensible. Choosing not to take them would have meant choosing weakness on purpose, and none of us were stupid enough for that.
+
+I held my gaze on the garrison marker for another second, weighing the obvious risks against the even more obvious necessity. Then I made my decision.
+
+"That one is mine," I said.
+
+Lysa's smile sharpened. "Not trusting anyone else with the interesting work?"
+
+I didn't look away from the map. "If anything goes pear-shaped, it will be at the garrison armory."
+
+I studied the four red markers, then looked at the city around them.
+
+"And the civilian side?" I asked.
+
+That answer came not from Lysa, but from one of the quartermaster projections Eder had brought up earlier. Three commercial warehouses lit amber across the map.
+
+"Crimson Cooperative Supply Warehouse," Eder said. "Clothing, boots, blankets, general household goods."
+
+Another marker brightened.
+
+"Canopus Agricultural Distribution Center. Bulk food, powdered milk, infant formula."
+
+And then the last.
+
+"Crimson Recreational Goods Distributor. Toys, games, cheap electronics, media."
+
+I stared at that final marker for half a second.
+
+Rhea, without looking up from her display, said, "Before anyone starts moralizing, children do better when they are not treated like inconvenient baggage."
+
+Lysa snorted. "And adults do better when they have something to do besides panic."
+
+I didn't argue. "Fine. We run one craft purely civilian. Priority: formula, clothes, shoes, blankets, entertainment."
+
+"And stuffed animals?" Lysa asked.
+
+I didn't dignify that with words. I just gave her a flat stare.
+
+She grinned. "Understood."
+
+Eder cleared his throat softly and brought up the requisition chain. It wasn't a single forged order. It was an entire administrative ecosystem. Deployment support authorizations. Emergency readiness draws. Routing instructions. Inventory transfers. Enough paperwork to make our resupply operation look legitimate for a few precious hours.
+
+"Several paper trails," Eder said. "Some of them contradict each other, but not in ways anyone will notice immediately. According to the system, Beta Company was ordered to prepare for an unannounced readiness deployment. Gamma Company was flagged for possible follow-on operations. Multiple support draws were pre-approved."
+
+Lysa whistled low. "He didn't forge a requisition. He forged a reality."
+
+"That's Kessler," I murmured.
+
+Rhea glanced over, expression faintly amused. "Dramatic paperwork is still paperwork."
+
+Eder toggled the comms display, and the projector array dimmed slightly as a secure channel overlay appeared. No video. No face. Just a stylized black-and-gray veil pattern pulsing across the screen. Unnecessarily theatrical. Very Kessler.
+
+His voice came through clean but subtly filtered, like a man who knew how to build mystique even when speaking from a broom closet.
+
+"Major Morano."
+
+"Kessler," I said. "You're enjoying yourself."
+
+A pause followed, just long enough to imply an innocent expression.
+
+"Enjoyment is a strong word," he replied. "I prefer 'maintaining composure.'"
+
+Lysa mouthed told you.
+
+Kessler continued, all business now. "Requisition windows are live. Depot staff will accept the orders if you present them at shift-supervisor level or below. Do not get pulled into conversations with senior officers. Not because they'll recognize you, but because they'll ask questions they do not need answered."
+
+"How long until the audits start?" I asked.
+
+"Hours," he said. "Less, if Royal Operations gains access to the same systems I used. More, if they're busy arresting each other."
+
+"That is more than enough," Lysa said.
+
+I looked at her. "Is it?"
+
+"For us?" she said. "Yes."
+
+"Assuming we're subtle," Zielinski added.
+
+Lysa snorted. "We're ARC. Subtle is part of the job."
+
+Zielinski did not even blink. "You set a warehouse on fire during training on Gallis."
+
+"It was a very subtle fire."
+
+Lysa was doing it on purpose, needling the room just enough to keep it from collapsing under its own tension. I cut the exchange off before it went any further.
+
+"Where are you?" I asked Kessler.
+
+A short pause followed.
+
+"Not with you," he admitted. "Yet."
+
+Lysa raised her eyebrows, but Kessler's voice remained calm.
+
+"I have my own extraction problem, Major. I will move once I can do so without leading an investigator back to your hiding site. If all goes well, I will rendezvous at your next secure point before you leave Canopus space."
+
+"So you're coming," I said.
+
+"Yes," he replied simply. "I am coming."
+
+For a moment, the room settled into silence, broken only by the low hum of the projection array and the quiet murmur of the ship's ventilation.
+
+Then I nodded once. "Don't die. We're short on analysts."
+
+"Noted," Kessler said dryly. "Anything else?"
+
+"Yes," I said. "Confirm our doctrine for the record."
+
+Lysa answered for him, smug as anything. "We're not stealing."
+
+Kessler's tone shifted into something flatter and more official.
+
+"You are requisitioning supplies in support of an Active Response Corps readiness deployment under MIM operational authority."
+
+He added, as if he could not help himself, "Please sound irritated. It helps."
+
+Then the secure channel went dark, and the veil pattern vanished from the display.
+
+Eder brought the mission roster up on the side display.
+
+"Five craft," he said. "Five teams."
+
+I keyed the roster and began assigning leaders and objectives.
+
+"Team Morano. MAF Infantry Armory Warehouse, Crimson Garrison. First Platoon, Beta Company. Small arms, ammunition, infantry gear."
+
+I shifted the next marker west.
+
+"Team Quintero. MAF Infantry Logistics Depot 12. First Platoon, Gamma Company. Barracks modules, sanitation units, bedding, three field kitchens."
+
+Another marker lit near the spaceport.
+
+"Team Ibanez. MAF Aerospace Support Depot, Crimson Flight Annex. Third Platoon, Gamma Company. CO2 scrubbers, filters, oxygen reserve modules, water recycler cartridges, critical spare parts."
+
+Rhea did not look up, but I saw Navarro straighten beside her.
+
+"Team Graves, with Ensign Navarro. MAF Medical Logistics Facility, Central District. Second Platoon, Beta Company. Pharmaceuticals, trauma kits, pediatric supplies, sterile consumables, diagnostics, prosthetics."
+
+I moved to the final amber marker.
+
+"Team Zielinski. Civilian warehouse run. Third Platoon, Beta Company. Formula, clothes, shoes, blankets, entertainment."
+
+I let my eyes move from one face to the next around the table, making sure each of them understood what the assignments actually meant.
+
+"Three platoons stay with the Night Talon," I said. "Internal security. Perimeter. Civilian control. Load crews. Emergency response. Two of Gamma's platoons are still under-equipped. Until that changes, Beta's Fourth Platoon is my only fully outfitted reserve."
+
+Gamma had arrived with people, dependents, and barely enough time to bring what mattered most. Weapons and spare armor had come second to getting bodies out alive. Everyone in the room understood that, and no one looked inclined to challenge the math.
+
+I let the roster remain on the display for another moment, then pointed at its header, still labeled '''ARC Strike Company Beta / ARC Strike Company Gamma''' in the system.
+
+"And remember something."
+
+Lysa tilted her head. "What?"
+
+"That is what the paperwork still calls us," I said. Then I tapped the city map. "Out there, it means nothing. Out there, we are only as legitimate as we can make ourselves look."
+
+Lysa's expression sharpened.
+
+"In the system, we're ARC," she said. "In the real world, we're suspects."
+
+"Close enough," I said. "So we act like what we are."
+
+I looked from one face to the next.
+
+"Professionals."
+
+I gestured to the side table.
+
+Nonlethal weapons were laid out in neat rows.
+
+Sonic Stunners and Stunsticks.
+
+"Lead elements carry nonlethal," I said. "We go hybrid. We use the requisitions. We bluff entry. We stun anyone who tries to be a hero."
+
+"And lethal?" Zielinski asked.
+
+I met his eyes.
+
+"Only if necessary," I said. "Only if someone forces it."
+
+That was the kind of order nobody in the room needed explained twice. Everyone there understood both what I meant and how quickly a clean requisition could turn into something uglier.
+
+Eder checked the clock.
+
+"Launch in twenty minutes."
+
+I nodded once.
+
+"Brief your [[platoon]]s," I ordered. "Load plans. Cargo priorities. We move fast, we move clean, we come back heavier."
+
+Chairs moved. People turned. The room snapped into motion.
+
+Ibanez was already demanding updated lift tolerances from engineering. Navarro was asking Graves whether pediatric sedatives counted as luxury cargo. Zielinski had begun reordering his civilian priority list by bulk density. Lysa lingered for one heartbeat longer at the edge of the table, watching the city glow above it.
+
+"This," she said, "is going to be incredibly illegal."
+
+I did not smile. At that point, legality felt less like a rule and more like a border we had crossed hours ago.
+
+"It was illegal the moment we lifted off without clearance," I said.
+
+I shut down the projection table, and the depot markers vanished into darkness.
+
+"Now let's make it survivable."
+
+----
+'''<<[[FitP-3|Previous Chapter]]''' - <u>[[Forged in the Periphery#Chapter_Links|Return to Story Index]]</u> - '''[[FitP-5|Next Chapter]]>>'''<br>
+
+[[Category:Forged in the Periphery Chapters|Chapter 4]]

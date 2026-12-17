@@ -1,0 +1,52 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Dominion_Class_Combat_DropShip
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-07-26T00:34:32Z)
+TITLE: Dominion Class Combat DropShip
+
+
+{{InfoBoxDropShipSarna|manufacturer=Taurian Concordat|production_year=3027|use=Fire Support|type=Military Spheroid|tech_base=Inner Sphere (Experimental)|mass=3,600 tons|structural_integrity=14|length=81.5 m|width=81.5 m|height=78 m|safe_thrust=3 g|max_thrust=5 g|fuel_(tons)=250|fuel_(days)=73.37|armament=2xAR10 Capital Missile Launchers
+2xSubCapital Laser/1s<br/>
+8x Large Lasers|armor=50 tons Standard<br><u>ArmorLayout</u><br>Nose:254<br>LS/RS:214<br>Aft:174|crew=3 Officers<br>
+8 Base Crew<br>
+6 Gunners|escape_pods/life_boats=7/0|heat_sinks=90 [180]|drive_system=Majestic 650 XL|image1=[[File:Dominion Class (White Elephant) Pocket Warship DropShip (TBG).png|250px]]|title1=<i>Dominion</i>-class Combat DropShip/DropShip|cargo=74 tons}}
+
+==<u>Description</u>==
+The '''''Dominion'' Class Combat DropShip''' were the first attempts by the [[Taurian Concordat]] Navy begin process of developing capital weaponry armed vessels in hopes developing into functional Warship.   The ship design being base ''Union'' Class vessel, repurposing the design into a form of fire support vessel.  The Combat DropShip, featuring AR10 Capital Missile launcher, with newly developed "Sub-Capital" Laser weapon, reduced power of a Naval Laser, but able fit into a Dropship. 
+
+The Class was refit of existing and ability to produce the ship in serial production.  However, due to teething issues, the concept provided to be not as effective.
+
+;Wiki Note :The ship was conceived by Fabius Maximus for his fan story [[The Bull and the Genie]]. The ship is set in a universe where certain technologies were developed before their time, this class of Combat DropShip what would become a [[Pocket Warship]] type Dropship is in [[canon]]. The term was in this setting, but very rarely.
+
+-----
+===<u>Class Deployment & History</u>===
+The Nadir of the Class experience occurred in 3035 when a Marian pirate band disabled and captured the TCN ''Wilson River'', forcing it to be destroyed by a Concordat naval strike. After this, most of the class were modified, losing their capital ship missiles, and being refitted as (somewhat cramped but well protected) conventional Unions. The last unmodified member of the class, the TCN ''Timmis Lake'', found itself (briefly) enjoying the honor of being the first TCN warship to engage a Clan ''McKenna'' Class Battleship.
+
+==<u>Armament</u>==
+Based on a ''Union'' Class Dropship hull, to take advantage of the already existence infrastructure, the Dominion mounted two AR-10 launchers with fairly large magazines, along with eight large lasers and two sub capital lasers, along with a considerable armor belt. the price it paid was the loss of all secondary systems, making it very much a one trick pony. I addition, mounting the SubCapital Lasers in independent sponsors made it impossible to concentrate fire--they could reach out and touch an enemy, but very seldom did enough damage to be worth the weight in the opinion of commanders. Being first designed before the development of AMS systems, the ''Dominion'' never had anything like an adequate anti-fighter or anti-missile fit, and were thus chained to other escort ships. A number of other minor issues made the ships unpopular with the crew and admiralty alike. 
+
+===<u>Weapons Layout</u>===
+*Nose : 2 x AR10 Capital Missile Launchers (15xAR10 Barracuda,10xAR10 Killer Whales, 10xWhite Sharks), 2 x Large Lasers
+*Right / Left Front Sides (per side): 1x Sub-Capital Lasers/1, 2x Large Lasers
+*Aft : 2 x Large Lasers  
+
+==<u>Cargo</u>==
+*Bay 1: Cargo 74.5 tons - 2 Doors
+
+==<u>Named Vessels</u>==
+
+* TCN ''Wilson River''
+* TCN ''Timmis Lake''
+
+==<u>Game Stats Breakdown</u>==
+'''Tech Rating''': E/X-X-F-D<br>
+'''Cost:''' 163,965,200 C-bills<br>
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1DWlaJO2_AsSEHVmk2rgefEJOc9cGbwzB/view?usp=drive_link Dominion Class Combat DropShip- MegaMek File]
+*[https://drive.google.com/file/d/1okIxmrIoBi9Y_05tqjRndZPmlyP-IHS5/view?usp=drive_link  Dominion Class Combat DropShip - Record Sheet]
+
+==<u>Notes</u>==
+*Creator's Notes : ''The biggest problem with the Dominion was that it was a very "tight" ship. Granted, in 3027, anyone else would be very unhappy to run into it, but in this AU, anti-missile systems become somewhat more common more early, and even before they developed them, the idea of small craft serving as a screen was quickly developed. There's also the factor that it's "slow" compared to what the Concordat felt was the minimum combat ship acceleration (4/6).''
+
+[[Category:DropShipsCustom]]
+[[Category:Works by Fabius Maximus]]
+[[Category:The Bull and the Genie AU]]

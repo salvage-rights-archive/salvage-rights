@@ -1,0 +1,85 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Charos_Ikeda
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-05-12T20:46:41Z)
+TITLE: Charos Ikeda
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3025={{{1|[[File:Ikeda_3025.jpeg|300px]]}}}
+{{!}}-{{!}}
+3052={{{2|[[File:Ikeda_3052.jpeg|300px]]}}}
+{{!}}-{{!}}
+Pilot Suit={{{3|[[File:Ikeda_Suit.png|300px]]}}}
+}}
+|caption1=
+|title1=Charos Ikeda
+|aliases=*Shūichi Kobayashi <small>(birth name)</small>
+*The Red Nightmare
+*''Akai-kaibutsu''
+*The Red Ronin <small>(after the death of Gideon Tanaka)</small>
+|age=
+|date_of_birth=17 November 2996
+|died=12 March 3052
+|homeworld={{Sarna|Kagoshima}}
+|relatives=*Ezekiel Kobayashi <small>(father)</small>
+*Mirai Kobayashi <small>(mother)</small>
+*{{Sarna|Hisao Ikeda}} <small>(grandson)</small>
+|gender=Male
+|phenotype=
+|height=1.8 meters
+|weight=
+|eye_color=Blue
+|hair_color=Blond
+|profession={{Sarna|MechWarrior_(pilot)|MechWarrior}}
+|political_affiliations=*{{Sarna|Draconis_Combine|Draconis Combine}}
+*House Kobayashi <small>(2996—3014)</small>
+*House Ikeda <small>(3026—)</small>
+|organization=*{{Sarna|Sun_Zhang_MechWarrior_Academy|Sun Zhang MechWarrior Academy}} <small>(3010—3014, as Shūichi Kobayashi)</small>
+*{{Sarna|Draconis_Combine_Mustered_Soldiery|Draconis Combine Mustered Soldiery}} <small>(3014—3052)</small>
+**{{Sarna|Legions_of_Vega|Legions of Vega}} <small>(3014—3026)</small>
+**{{Sarna|Sword_of_Light|Sword of Light}} <small>(3026—3048)</small>
+**{{Sarna|Proserpina_Hussars|Proserpina Hussars}} <small>(3048—3052)</small>
+|unit=*{{Sarna|11th_Legion_of_Vega|11th Legion of Vega}} <small>(3014—3026)</small>
+*{{Sarna|2nd_Sword_of_Light|2nd Sword of Light}} <small>(3026—3048)</small>
+**3rd Battalion
+*6th Proserpina Hussars <small>(3048—3052)</small>
+|formation=
+|position/rank=*''Heigakkō-seito'' <small>(3010—3014, as Shūichi Kobayashi)</small>
+*''Chu-i'' <small>(3014)</small>
+*''Tai-i'' <small>(3014—3016)</small>
+*''Sho-sa'' <small>(3016—3025)</small>
+*''Chu-sa'' <small>(3025—3040)</small>
+*''Tai-sa'' <small>(3040—3052)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Grasshopper|GHR-5H ''Grasshopper''}}
+*{{Sarna|Hatamoto-Chi|HTM-26T/HTM-27T ''Hatamoto-Chi''}} "Goryō"
+|mrbc_career_rating=
+}}
+'''''Tai-sa'' Charos Ikeda''' (池田カロス, ''Ikeda Karosu'') was an accomplished and well-decorated {{Sarna|MechWarrior_(pilot)|MechWarrior}} of the {{Sarna|Draconis_Combine|Draconis Combine}} {{Sarna|Draconis_Combine_Mustered_Soldiery|Mustered Soldiery}}. Often known by his ''nom de guerre'' "The Red Nightmare" and by his comrades-in-arms by the comparable Japanese moniker ''Akai-kaibutsu'', Ikeda was renowned and feared in equal measure for his exceptional skill in piloting {{Sarna|BattleMech|BattleMechs}}.
+
+Originally born as '''Shūichi Kobayashi''', he was the son of esteemed {{Sarna|Nobility#Draconis_Combine|''daimyō''}} Ezekiel Kobayashi and a star student at the {{Sarna|Sun_Zhang_MechWarrior_Academy|Sun Zhang MechWarrior Academy}}. Graduating at the top of his class, his father's political rival {{Sarna|Nobility#Draconis_Combine|''shishaku''}} Gideon Tanaka used his graduation celebration as an opportunity to assassinate his father, in addition killing all living males of the Kobayashi bloodline and rounding up all of the women to be sold into forced prostitution.
+
+Faking his death, he changed his name and became a 'Mech pilot in the recently-formed {{Sarna|Legions_of_Vega|Legions of Vega}}, where he impressed with his incredible skill. He quickly ascended to the rank of ''Sho-sa'', with his ultimate goal being to ascend the rungs of the DCMS and make his way into a position in which he would be able to avenge his family and kill Gideon Tanaka. Before {{Sarna|Theodore_Kurita|Theodore Kurita}} took command of the Legions of Vega, the units under Ikeda's command were some of the only MechWarriors in the Legions with a reputation for success. In recognition of his exceptional performance, in 3025 the newly-in-command Theodore Kurita personally promoted Ikeda to ''Chu-sa'', and in 3026 he would be recommended by the future {{Sarna|Coordinator_of_Worlds|Coordinator of Worlds}} as a candidate to join the prestigious {{Sarna|Sword_of_Light|Sword of Light}} regiments. He would pass the Sword of Light trials flawlessly, being assigned to the {{Sarna|2nd_Sword_of_Light|Second Sword of Light}} and placed in command of its 3rd Battalion, becoming the first member of the Legions of Vega to enter a Sword of Light unit.
+
+Throughout his career up to this point, Ikeda had frequently come to blows with the {{Sarna|Mercenary|mercenary}} commander [[Bayard Crowe]] and his [[Crowe's Bloody Buccaneers|Bloody Buccaneers]]. This had begun with his first true taste of combat at the [[Battle of Ensirion]] in 3018, during which he would kill the Buccaneer's original commander, [[Walter Vandrel]], and throughout the years after both would come to have killed a number of each other's friends and comrades, resulting in an ever-deepening bitter rivalry between the two MechWarriors.
+
+It would be during the {{Sarna|War_of_3039|War of 3039}} that Ikeda's dream of retribution for his family would finally have a chance to reach fruition. In October 3039, during the Draconis Combine's counterattack against the {{Sarna|Lyran_Commonwealth_Armed_Forces|LCAF's}} {{Sarna|War_of_3039#Commonwealth_Thrust_-_Operation_WINTERSCHNEE|Operation WINTERSCHNEE}} offensive, the Second Sword of Light would be deployed to {{Sarna|Kessel}} alongside the {{Sarna|5th_Sun_Zhang_Academy_Cadre|Fifth}} and {{Sarna|12th_Sun_Zhang_Academy_Cadre|Twelfth}} {{Sarna|Sun_Zhang_MechWarrior_Academy_Cadre|Sun Zhang Academy Cadre}} to turn back {{Sarna|Lyran_Commonwealth|Lyran}} forces under the command of {{Sarna|Caesar_Steiner|Caesar Steiner}}, who had captured the system earlier in the year. While the 2nd was underway to Kessel, Ikeda learned that Gideon Tanaka was present in the system attempting to broker the services of or otherwise strongarm a DCMS unit into reclaiming his lost holdings on the world, unable to hire mercenaries to do so thanks to {{Sarna|Takashi_Kurita|Takashi Kurita's}} {{Sarna|Death_to_Mercenaries|"Death to Mercenaries"}} edict from years earlier.
+
+Upon the Second Sword of Light's arrival to Kessel, with the blessing of the regiment commander Ikeda contacted Tanaka and pledged his personal {{Sarna|Inner_Sphere_Military_Structure#Lance|lance}} in Tanaka's service, placing his XO in command of the Third Battalion in his stead.
+
+Upon deploying to the planet's surface, Ikeda and his lance found Tanaka waiting in a {{Sarna|Quickdraw|''Quickdraw''}} on a clifftop overlooking his seaside manor. Patrolling the coastal valley estate below were two lances of the {{Sarna|2nd_Donegal_Guards|Second Donegal Guards}}. Ikeda was first into the fray, immediately stripping the chest armor of a {{Sarna|Griffin|''Griffin'' GRF-1S}} with a pair of {{Sarna|Particle_Projector_Cannon|PPC}} bolts before igniting its {{Sarna|Long-Range_Missile|long range missile}} stores with a volley from one of his {{Sarna|Hatamoto-Chi|''Hatamoto-Chi's''}} own {{Sarna|SRM-6#Bical-6|Bical-6}} SRM launchers. ''Daimyō'' Tanaka quickly followed suit, as did Ikeda's lancemates.
+
+Short work was made of the remainder of the first lance, with Ikeda also felling its commander, a ''{{Sarna|Thunderbolt}}''. Then came the second lance from further afield, headed by a {{Sarna|Zeus|ZEU-6S ''Zeus''}}. The lone ''{{Sarna|Commando}}'' skirmisher was brought down quickly as it moved up to engage the Kuritans, with Ikeda peeling the armor from its torso with another pair of well-placed PPC shots, before his lancemate ''Sho-sa'' Vasily Togosaka set off the ammo stores for the Lyran's CT-mounted six-tube SRM launcher with a volley of {{Sarna|Medium_Laser|medium laser}} fire from his {{Sarna|Jenner|JR7-D ''Jenner''}}. Tanaka, ''Sho-sa'' Grendel Borowitz, and ''Tai-i'' Yuuki Yoshida dealt with the two main-line enemy mechs, an ''{{Sarna|Orion}}'' and a {{Sarna|Shadow_Hawk|''Shadow Hawk''}}, while Ikeda and Togosaka moved in on the Lyran lance commander, Togosaka taking advantage of the ''Jenner's'' speed to distract the ''Zeus'' while Ikeda peppered it with PPC fire. By the time the ''Zeus'' collapsed with its center torso a smoking wreck, the other two Lyran mechs also laid as lifeless hulks in the dirt.
+
+Upon their confirming their victory, Tanaka requested that Ikeda and his lancemates gather with him at the gates of his estate's main building, and that Ikeda himself dismount from his 'Mech so that Tanaka could show his gratitude face to face. Ikeda obliged, but as he approached a warmly smiling Tanaka he did not greet the ''daimyō'' with a respectful bow, instead drawing his katana and slashing the traditional ''uwa-obi'' tied around Tanaka's {{Sarna|Cooling_Vest|cooling vest}}, sending the nobleman's ''daishō'' clattering to his feet. As Tanaka stood dumbfounded before him, Ikeda assumed a fighting stance and issued a challenge:
+
+"''I am Ikeda Charos, but you may know me better as Kobayashi Shūichi. The last time we met you killed my father, ''daimyō'' Kobayashi Ezekiel, along with what I suspect you believed was every heir to his title, stealing it illegally for yourself. However, as the late ''daimyō's'' first-born son, his title is rightfully mine to inherit.''" Motioning with his sword towards that of Tanaka, he continued: "''Should you wish to continue using your stolen title and not face the wrath of the Coordinator for your treachery, you will have to strike me down in single combat. Take up your sword and prepare yourself if you have the spine to do so, otherwise I shall claim you as my prisoner and I will drag you rotten excuse for a man to {{Sarna|Luthien}} myself once Kessel is reclaimed from the rest of these Lyran dogs.''".
+
+Tanaka's face remained stone-cold, asking just how long Ikeda had waited for this moment. The MechWarrior told him he had waited 25 years; 25 years to see the false ''daimyō'' die by his hand or grovel for the Coordinator's mercy.
+
+"''A shame then that you'll have the satisfaction of neither,''" Tanaka sneered, suddenly reaching for something at his hip. Ikeda cried out, lunging forward in hopes of severing Tanaka's hand, but it was too little, too late; he had underestimated the full extent of the ''daimyō's'' spiteful perfidy. Tanaka drew the {{Sarna|Laser_Pistol|laser pistol}} and pressed it firmly against his chin. With a final, sneering grin and eyes filled with vitriol, he squeezed the trigger, sending boiling brain matter showering out the back of his skull.
+
+Ikeda fell to his knees as Tanaka's body slumped over. In the 25 years that he had waited for his revenge, never had he imagined that Tanaka would be willing to throw away what little personal honor he had left just to deny Ikeda any possible hint of satisfaction.
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

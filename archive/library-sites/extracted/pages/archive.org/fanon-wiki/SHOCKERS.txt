@@ -1,0 +1,129 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/SHOCKERS
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-08-30T17:21:09Z)
+TITLE: SHOCKERS
+
+{{SarnaFanon}}
+{{InfoBoxMercUnit
+| image        = [[File:Shockers.png]]
+| year         = http://www.sarna.net/wiki/3030 3030
+| unitname     = The Shockers
+| commander    = [[User:Shockeray|Brigadier Shockeray Rayson]]
+| jumpships    = Yes
+| dropships    = Yes
+| aero         = No
+| armor        = Yes
+| infantry     = Yes
+}}
+
+==Unit Description==
+'''''The Shockers''''' were began by [[User:Shockeray|Shockeray Rayson]], buying and selling on the black market he became successful and was able to fund the creation of the Shockers completely independently.<br />
+With a gaining reputation for triumph, the Shockers logo is one that can unsettle any solder or mech pilot.
+
+Although Shockeray has claimed multiple times that he is a descendant of the bloodname Rayson of the Ex-Clan Wolverine, his DNA have never been tested to prove his claim.
+
+*;Wiki Editor's Note : ''It should be noted this Custom Mercenary Command article is combination of both command profile and a fan story per chapter.  This Mercenary Command's story is '''Incomplete''', only  chapters links CH1, CH2 are written out''
+
+== [[Shockers CH1]] ==
+
+=== 1 = [http://www.sarna.net/wiki/Titan_(Dropship) Titan] Dropship-Jumpship ===
+
+: 12 = Mechs<br />
+: 6 = Heavy Vehicles<br />
+: 12 = Mech Pilots<br />
+: 50 = Infantry<br />
+: 200 Ton Armament
+
+'''Armed with:'''<br />
+: 20 = Pontiac [http://www.sarna.net/wiki/Autocannon/20 Autocannon/20]<br />
+: 18 = BlazeFire [http://www.sarna.net/wiki/Large_Laser Large Lasers]<br />
+: 4 = [http://www.sarna.net/wiki/ERPPC ER PPC]<br />
+: 6 = Delta-X [http://www.sarna.net/wiki/LRM-20 LRM-20]<br />
+: 10 = Hellion-b [http://www.sarna.net/wiki/Medium_Laser Medium Lasers]<br />
+
+The bulk of the weapons are forward facing, most grouped in the Titans nose, though at least one AC/20 and LRM-20 cover the aft quarters of the craft.
+
+'''With an Additional: '''
+
+: 1 = K-F drive coil, for Jumping
+
+=== '''Mechs''' ===
+
+=== 1 = [http://www.sarna.net/wiki/Blood_Asp Blood Asp] ===
+
+'''Armed with:'''<br />
+: 2 = [http://www.sarna.net/wiki/Gauss_Rifle Gauss Rifle], mounted on shoulders<br />
+: 2 = [http://www.sarna.net/wiki/Streak SRM-6 Streak SRM-6], mounted in shoulders<br />
+: 2 = [http://www.sarna.net/wiki/Heavy_Medium_Laser Heavy Medium Lasers], mounted under shoulders<br />
+: 2 = [http://www.sarna.net/wiki/Heavy_PPC Heavy PPC], Mounted in Arms<br />
+: 2 = [http://www.sarna.net/wiki/Medium_Pulse_Laser Medium Pulse Lasers], Mounted in arms<br />
+: 3 = [http://www.sarna.net/wiki/Heavy_Machine_Gun Heavy Machine Gun], mounted in Torso<br />
+
+=== 1 = [http://www.sarna.net/wiki/Longbow Longbow LGB 12-C] ===
+
+'''Armed with:'''<br />
+: 2 = [http://www.sarna.net/wiki/LRM-20 LRM-20], mounted in arms<br />
+: 2 = [http://www.sarna.net/wiki/LRM-15 LRM-15], mounted in arms<br />
+: 3 = [http://www.sarna.net/wiki/ER_Small_Laser ER Small Laser], mounted in torso
+
+=== 1 = [http://www.sarna.net/wiki/Warhammer Warhammer] ===
+
+'''Equipped with an additional:'''<br />
+: 5 = [http://www.sarna.net/wiki/Double_Heat_Sink Double Heat Sink]
+
+=== 1 = [http://www.sarna.net/wiki/Catapult Catapult] ===
+
+=== 2 = [http://www.sarna.net/wiki/Sha_Yu Sha Yu] ===
+
+'''Equipped with an additional:'''<br />
+: 1 = Sensor Intermediate
+: 1 = Jumpjets
+
+=== '''Hover-Tanks''' ===
+
+=== 2 = [http://www.sarna.net/wiki/Fulcrum Fulcrum] ===
+
+=== 1 = [http://www.sarna.net/wiki/Regulator Regulator II] ===
+
+== [[Shockers CH2]] ==
+
+=== '''Mechs ''' ===
+
+=== +1 = [http://www.sarna.net/wiki/Fafnir Fafnir] ===
+
+=== Blood Asp ===
+
+'''Equipped with an additional:'''<br />
+: 1 = Jumpjet
+
+== Shockers CH3 ==
+
+Just adding what wight be in the next story.
+
+=== '''Mechs ''' ===
+
+=== -1 = [http://www.sarna.net/wiki/Catapult Catapult] ===
+
+=== +1 = [http://www.sarna.net/wiki/Black_Hawk-KU Black Hawk-KU] ===
+
+== Shockers CH4 ==
+
+I have not written this chapter so these are just ideas...
+
+=== '''Mechs ''' ===
+
+=== +1 = [http://www.sarna.net/wiki/Cyclops Cyclops] ===
+
+'''Equipped with an additional:'''<br />
+: 1 = Sensor Advanced
+
+=== +1 = [http://www.sarna.net/wiki/Kit_Fox Kit Fox] ===
+
+
+=== +1 = [http://www.sarna.net/wiki/Nova Nova (Black Hawk)] ===
+
+==Author's Notes==
+
+I will write stories of the [[Shockers]] that will appear at the following links:<br />
+[[Shockers CH1|Chapter 1]], [[Shockers CH2|Chapter 2]].  Unfortunately Chapter 3 & Chapter 4 remain unwritten as of this writing.
+[[Category:Fan Fiction]]
+[[Category:Fan Mercenary Commands|Shockers]]

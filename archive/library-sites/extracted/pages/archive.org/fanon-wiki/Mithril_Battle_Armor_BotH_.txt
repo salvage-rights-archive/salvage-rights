@@ -1,0 +1,74 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Mithril_Battle_Armor_(BotH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-06T02:08:09Z)
+TITLE: Mithril Battle Armor (BotH)
+
+[[File:Mithril Power Armor (in Ruins).png||right|frameless|362x362px]]
+{{InfoBoxBattleArmorCustom
+| Name = Mithril Battle Armor
+| Designer = MarkWarrior
+| Manufacturer = 
+| Use = Special Ops <br> Anti-BattleMech
+| Weight Class = Light
+| Tech Base = [[Inner Sphere Technology|Inner Sphere Technology]]
+| Cost = 1,716,480 C-Bills
+| Introduced = Circa 3006 (Marksman) <br> 3007-3008 (Mass Production)
+| Mass = 750 kg (Per Suit) 
+| Top Speed = 5 km/h
+| Armament = '''''Weapons & Equipment'''''
+*x1 SRM 2
+*x1 Auto Rifle
+*x2 Armored Gloves
+*x1 Power Pack
+*x1 Anti-Personnel Weapon Mount
+*x1 Jump Jets (1 Hex)
+| Armor Type = Standard
+| BV (1.0) = ???
+| BV (2.0) = 167 (Pre BA Squad 6 Troopers)<br>97 (Per BA Squad 4 Troopers)
+}}
+
+==Description==
+'''Mithril Battle Armor''' is a uniquely created combat suit devised by the mercenary unit, The Marksman.
+
+*; Wiki Editor's Note : ''The suit was created for the fan story, [[Blood on the Horizon]]''. Permission was given to the wiki post the design and other elements featured in the story. The armor is refer too often as Power Armor in the story, but construction is that of Battle Armor. This is a story background choice made by the Author, hense designation of "Battle Armor" had not been introduced to the Inner Sphere by 3006-3007
+
+===<u>Overview</u>===
+Mounting a left shoulder fired SRM2 with two reloads, jump jets, a [https://www.sarna.net/wiki/Anti-Personnel_Weapon_Mount modular weapons mount], and whatever primary weapons the [[squad]] carried, the M1-TRA (the first iteration of the powered armor), was an introduction to a new kind of warfare. One that made infantry relevant and dangerous to 'mechs again.
+
+Wildly modular and capable of jumping, ''Mithril'' found its place on the  battlefield among the ''Marksmen'' and a few years later began proliferating among the Inner Sphere. While it took a decade for other nations to crack the code on the micro-fusion reactors it used, the design fueled a new age of technological research in the Inner Sphere.
+
+Typically, ''Mithrils'' operated by the Marksman were groups in squads of six-troopers.
+
+==Armament and Capabilities==
+The ''Mithril'' intended for both for anti-BattleMech operation and Special ops operations.  The suit is protected by 100 kg of [[standard armor]].  At the time was largely terror on the battlefield, where normal infantry not fair as well during the late [[Third Succession War]] battlefields of the 31st Century.  While not as far ranged as [[Jump Infantry]] troops, the suit are fitted with Jump Jets giving squads flexibility soaring 30 meters in air, where normal infantry would be at disadvantage. The Suit however is not swift, but can ride as Mechanized Battle Armor aboard Personal carriers able handle the nearly 1 ton troopers.
+
+It's primary anti-mech weapon is it's [[SRM|SRM-2 missile launcher]], which each suit fitted to it's left arm, with two reloads mounted each troop's body.  For anti-personnel, typically a ''Mithril'' troop carries a Auto Rifle which is mounted in it's Anti-Personal Mount.  Powering the suit is a [https://www.sarna.net/wiki/Power_Pack_(Battle_Armor) Power Pack].
+
+*'''Attack Abilities - '''<u>Swarm/Leg Attack/Mechanized/AP</u>: Yes/Yes/Yes/Yes
+
+==Variants==
+*; M1-TRB : Introduced in 3018, the M1-TRB was the first true Battle Armor developed by the Inner Sphere. By upscaling the frame, the engineers at Taurus Warworks found they could boost armor, speed, and weapons capability. Eventually, they managed to fit a lot more armor onto the suit and even incorporated the ''Wolf's Dragoons'' Small laser design into the left arm. As the original, 1-B ''Mithril'' was more expensive, most units preferred to buy the original variant, keeping the larger "Battle Armor" in reserve for emergency situations. ''The Marksmen'', ''Wolf's Dragoons'', and Taurian Concordat did not subscribe to this philosophy, and the one ton variant of Mithril quickly became their go-to armor for the field. Variant Summary: Each Unit is 1 ton (1,000 kg), differing from the older variant, the M1-TRB is armed with Small Laser in additional existing TRA, the 1-B comes with 250 kg of Standard Armor, with 60 meters jump capacity, with increased to it's ground speed. BV (2.0) 355, Cost: 3,163,980 C-bills, (for six suits), Tech Rating: E/X-X-E-D
+
+==Technical Notes - M1-TRA ==
+Tech Rating/Availability: E/X-X-E-D<br>
+Cost: 1,716,480 C-bills<br>
+Weight: 1 ton, 4 tons (4-Trooper Squads) 6 tons (Six-Trooper Squads)
+
+==<u>Design Quirks</u>==
+The ''Mithril'' has the following {{Sarna|Design_Quirks|Design Quirk}}:
+*{{Sarna|Design_Quirks#Easy to Maintain|Easy to Maintain}}
+*{{Sarna|Design_Quirks#Rugged|Rugged (1)}}
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/13oiwq5ZeU70zBMc9fQJoJl80Y17WyDLs/view?usp=drive_link MegaMek file for M1-TRA Mithril Battle Armor]
+*[https://drive.google.com/file/d/1tlFq5v-NwmTEZm7nILsX6upsE6OGXAZY/view?usp=drive_link Record Sheet for the M1-TRA Mithril Battle Armor - Squad (6 Troopers)]
+*[https://drive.google.com/file/d/1SOq3aZebSS37VgxyE5GebAHhqRxKiqs8/view?usp=drive_link Record Sheet for the M1-TRA Mithril Battle Armor - Squad (4 Troopers)]
+
+*[https://drive.google.com/file/d/1dgI4Yibx95LBchbZZEJniuoEMTd0jP92/view?usp=drive_link MegaMek file for M1-TRB Mithril Battle Armor]
+*[https://drive.google.com/file/d/1Rv1u-rm2gOMCjM2BcWJay9YmyPCqQR__/view?usp=drive_link Record Sheet for the M1-TRB Mithril Battle Armor - Squad (6 Troopers)]
+
+==References==
+*[[Blood on the Horizon]] (Story)
+
+[[Category:Blood on the Horizon AU|Mithril]]
+[[Category:Battle ArmorCustom|Mithril]]
+[[Category:Works by MarkWarrior|Mithril]]

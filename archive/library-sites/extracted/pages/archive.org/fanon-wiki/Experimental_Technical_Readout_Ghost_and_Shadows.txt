@@ -1,0 +1,87 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Experimental_Technical_Readout:_Ghost_and_Shadows
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-28T15:02:39Z)
+TITLE: Experimental Technical Readout: Ghost and Shadows
+
+[[File:Experimental Technical Readout Ghost and Shadows (Cover).JPG|frameless|right|450px]]
+{{InfoBoxProduct
+| image               = 
+| name                = Experimental Readout: Ghost and Shadows
+| type                = Technical Readout
+| author              = Steve Cross
+| development         = Will Teal (PDF Editing)<br>Robert Schuster (Proof Reader)
+| primarywriting      = Steve Cross
+| pages               = 50
+| cover               = Unspecified
+| interiorart         = Matt Plog
+| illustrations       = Matt Plog <br> Sheda Lane <br> Matt Maeda <br> Ian Gibney <br> Christopher Sanders
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/19NRRMi65Yx-M8N8cJC_05drXxJYHx_pZ/view Google Drive Download Link for TRO]<br> [https://drive.google.com/file/d/1-xJ5KEGNhK8pPtsnc0rd8O5ZfBZxf5Oa/view?usp=sharing Google Drive Download Link for Record Sheets] <br> [https://drive.google.com/drive/folders/1nRyWGvrXo0Dw01_f68KBebBvVdNGgoCa?usp=sharing Google Drive Download Link for MegaMek Files]
+| year                = June 17th, 2022 
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Infantry Equipment<br>BattleMechs<br>AeroSpace Unit
+| era                 = Star League Era <br> Clan Invasion Era
+| timeline            = 3058
+| series              = [[:Category:Zhukov AU|Zhukov AU]]
+| precededby          = [[BattleTech: Wars of Grievance]]
+| followedby          = [[Delranes Military Equipment 3059]]
+}}
+
+==Description==
+'''Experimental Technical Readout: Ghosts and Shadows''' (abbreviated '''XTRO:GNS'''), is a fan produced TRO created by Battletech fan Steve "marauder648" Cross.  This book is a form "What-If" showcases lost special operations technology developed by [[Terran Hegemony]].  Principally, featuring mechs to dropships, many were enhanced by the Star League's advanced stealth technologies.
+
+----
+
+The project to make this PDF took over a year to create and fund. Cross and his fellow contributors produced TRO. Book is set in the Zhukov Alternative Universe written by Steve Cross. The book taps into hidden history of the Star League Defense Force's special operations team, which employed new technology and designs which were only uncovered in game year 3058.
+
+Additionally, a separate Record Sheet Book, MegaMek Files have been published so players may use these units physical tabletop & MegaMek games.
+
+==Canonicity==
+This book is not a canon product, it is alternate timeline where lost designs from mechs to dropships, all which were enhanced by the Star League's advanced stealth technologies. While these technologies were [[canon]], the units in this book or variants of canon units are not.
+
+==<u>Contents</u>==
+*Introduction & Credits
+* Background & History
+**Intro
+**The All Weather Combat Corp (AWCC)
+**AWCC Deployments
+**The Flying Lions
+**The Special Operations Executive
+**The Civil War and Aftermath
+**Cache Gamma 441
+**Design History
+**Operations
+**Epilogue
+**SOE Equipment<br>Mk 72 Pilot Combat Suit<br>Mk XXI (Mod 1) Nighthawk PA(L)<br>Rebirth
+**Quirks and optional rules<br>missiles<br>Quirks<br>SOE Mechs<br>Pilots
+**Rebalancing the Fleet
+===<u>Armoury</u>===
+
+*MA-8TN ''Marten'' Light BattleMech
+*SPR-5F ''Spector'' Light BattleMech
+*VIG-T9b ''Vigilante'' Light BattleMech
+*TR-5A ''Triarii''  Medium BattleMech
+*MO-D6b ''Mordred'' Medium  BattleMech
+*TA-8RT ''Tatar'' Medium  BattleMech
+*PE-9VLb ''Percival'' Heavy BattleMech 
+*EXT-4Cb ''Exterminator'' Heavy BattleMech
+*CH-4R ''Chevalier'' Assault BattleMech
+*HE-7C ''Hercules'' Assault BattleMech
+*''Chiodhia'' Light BattleMech
+*''Dormarch'' Light  BattleMech
+*''Badb'' Medium  BattleMech
+*''Vosegus'' Heavy BattleMech
+*''Afanc'' Heavy BattleMech
+*''Dullahan'' Assault BattleMech
+*''Gwyllgi'' Class DropShip
+
+==<u>Notes</u>==
+*Like his earlier books, the Author self-paid for this artwork found this product, which is equal in quality to the art found in later [[canon]] Battletech books.
+*First Release of his book was June 2022.  With it, MegaMek files, Record Sheets, and the main book self.
+
+==References==
+<references />
+[[Category:Fan Technical Readouts|EXTRO Ghost and Shadows]]
+[[Category:Works by Steve Cross|EXTRO Ghost and Shadows]]
+[[Category:Zhukov AU|EXTRO Ghost and Shadows]]

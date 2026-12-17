@@ -1,0 +1,81 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/T-Minus_80_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-24T20:08:41Z)
+TITLE: T-Minus 80 (Scenario Book)
+
+[[File:T-Minus 80 (Cover Art).PNG|thumb|300px]]
+{{InfoBoxProduct
+| image               = 
+| name                = '''T-Minus 80 : A BattleTech Report'''
+| type                = Scenario Book
+| author              = Leevizer 
+| development         = 
+| primarywriting      = 
+| pages               = 27
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1A1T1yfW-NV9LT3vYa-a2UiTeXSQKpkX5/view?usp=drive_link Download Link]
+| year                = December 20th, 2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = [[Jihad Era|Jihad]]
+| timeline            = 3070
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''T-Minus 80: A BattleTech Report''' is a Fan-Made created scenario book written by Leevizer. This a tabletop playable scenario that shows player lances which fought one another. While the results of original scenario are published, players are encouraged game out this scenario for themselves and enjoy battle for themselves.  This unlike typical Battle Reports, is a full multi-track scenario.
+
+<u>Summary</u>: ''A Jihad-era Battle report of the daring rescue attempt of a defecting WoB scientist before the facility she works in is destroyed by ICBM strike. Posting in two parts due to it's length. Part 2 in the comments.''  
+
+The book was designed using the [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.  The book also can be used with [https://www.sarna.net/wiki/Chaos_Campaign Chaos Campaign] / [https://www.sarna.net/wiki/Warchest_Point_System Warchest Points system], the scenario is design for [[lance]] size forces.
+
+==<u>Contents</u>==
+* Conflict Background
+** Blacksite 28
+** Operation Thunderstruck
+** Dr. Yeclaw’s Defection 
+* Game Information
+** Scenario Objects
+** Force Creation
+** Special Rules
+** Recovering Dr. YeClaw
+** Unit Specific Rules
+** Deployment
+** End of Day
+* Combatants
+** Guardian Level II - Word of Blake Militia - Lockdale Task Force / Character Profiles
+** Battle Lance - Davion Heavy Guards / Character Profiles
+** Cavalry Lance - Marnon’s Maulers mercenary Company / Character Profiles
+* Battle Report 
+** Game Information<br>(Select Map & Scenario Rules)
+*** A Mad Dash Towards Death
+*** The Heavy Guard Falters
+*** The Maulers Earn Their Paycheck
+*** Securing the Package
+*** T-minus Zero
+* End Results
+* Aftermath
+* Maxim - Stealth Variant
+** Record Sheet
+----
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/1A1T1yfW-NV9LT3vYa-a2UiTeXSQKpkX5/view?usp=drive_link Author's Download Link]<br>
+*[https://drive.google.com/file/d/1ZhIQxwou7Uw1VhTaSoALVCS60rjOo_Ch/view?usp=drive_link Wiki's Backup Copy]
+*[https://drive.google.com/file/d/1_hyY7yQMvpBGEq_opHyRsKRbI_Y4BSJ_/view?usp=drive_link Download Link for the MegaMek file for the Maxim - Experimental Stealth Variant]
+*[https://drive.google.com/file/d/1gsBG3LpRbh8ayxIHFlHqudO08H6kUq6T/view?usp=drive_link Download link for the Record Sheet for the Maxim - Experimental Stealth Variant] 
+
+==References==
+*[https://www.reddit.com/r/battletech/comments/1fobgee/carving_their_own_destiny_a_battletech_report/ T-Minus 80]
+
+[[Category:Fan Source Books|T-Minus 80]]
+[[Category:Works by Leevizer|T-Minus 80]]
+[[Category:Scenario Books|T-Minus 80]]

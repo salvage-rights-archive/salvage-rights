@@ -1,0 +1,76 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/BATTLETECH_-_Alpha_Strike_House_Rules;_Fleet_Engagements
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-04-06T18:18:52Z)
+TITLE: BATTLETECH - Alpha Strike House Rules; Fleet Engagements
+
+[[File:BATTLETECH - Alpha Strike House Rules; Fleet Battles (cover).PNG|frameless|right|450px]]
+{{InfoBoxProduct
+| image               = 
+| name                = BATTLETECH - Alpha Strike House Rules; Fleet Engagements
+| type                = Rulesbook
+| author              = Wild-Cat144<br>Feildin2002 (Playtesting)
+| development         = 
+| primarywriting      = 
+| pages               = 10
+| cover               = Wild-Cat144
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      = [https://drive.google.com/file/d/1i-OUcAkDTB9pZaOaNQCb9ItREurmozT2/view?usp=drive_link Rule Book Download Link]
+| year                = April 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Alpha Strike Miniature Rules for Aerospace Fighters & Warships <br>Squadron Record Sheets
+| era                 = Any
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+-----
+==<u>Description</u>==
+'''BATTLETECH - Alpha Strike House Rules; ''Fleet Engagements''''' is a Fan-Made book  (abbreviated '''ASHR:FE''') also known as '''''Alpha Strike: Fleet Battles''''' created by Battletech fans Wild-Cat144 and assisted/testplayed with Feildin2002.
+
+This rules book contains blank squadron record sheets and homebrewed house rules for warship and capital scale Battletech combat using the '''[https://www.sarna.net/wiki/Alpha_Strike:_Commander%27s_Edition Alpha Strike Tabletop Rules]'''. The house rules presented here are intended to be played on principally on 4 x 17 hex space maps. 
+
+*;'''Wiki Editor Note''': This is intended as adaption for the deficiency original canon rules capital ships and fighter squadrons. 
+
+-----
+==<u>Description of the sourcebook by it's Author</u>==
+''"These rules were made as an attempt to see warship and capital scale Battletech combat in Alpha Strike be developed further to be more interesting in the future. Due to the lack of abstraction rules for Fighter Squadrons, and the complications of the “Radar Map” that capital scale aerospace takes place on, these rules were developed by myself (Wild-Cat144) and with significant ideas and playtesting help from Feildin2002."<br>"By no means should these be taken as a “you must play this way.” These are house rules first and foremost. These we found to be fun, and easy to build up off of. So please take parts of these rule sets as you go."''
+
+===<u>Background</u>===
+''So at beginning of April I had gone down a rabbit hole to try and make BattleTech Fleet Engagements more... approachable.''<br><br>''This led me to finding old copies of the Alpha Strike Companion edition that did actually have the Aerospace Capital Ship scale rules. But then I realized those rules were... mostly good but had some flaws. So me, Feildin2002 on discord, and a few others interested at my LGS helped me compile these rules and set out play testing!''<br><br>''The main one found was that the map they used made... no sense. Or at least didn't seem functionally realistic to try and set up for a tabletop wargame. So that rule was changed.''<br><br>''The other major one was the lack of any sort of fighter squadron unit rules. I went searching high and low and only found mention of fighters, but never as in squadrons. Which made me believe they expected folks to just field like... 40 individual fighters on a table. So we made rule for that!''
+
+----
+==<u>Downloading Link for Book</u>==
+[https://drive.google.com/file/d/1i-OUcAkDTB9pZaOaNQCb9ItREurmozT2/view?usp=drive_link Download Link for Alpha Strike; Fleet Battles]
+
+==<u>Contents</u>==
+* Introduction
+* Map Rules
+** Ranges
+* Movement
+* Fighter Squadrons
+** Movement
+** Combat
+** Dog Fighting
+** Formations
+** Capital Scale Weapons On Fighters
+** Squadron Composition 
+* Aerospace Fighter Squadron Record Sheet (Blank)
+
+-----
+==<u>Related Articles</u>==
+* [[Ace Combat: Conversion Rules for MechWarrior Destiny RPG]]
+
+==<u>External Links</u>==
+*[https://docs.google.com/document/d/1GLK6QU90mtLxVjAHXeBtFfIaYbi168-ALZXTlNkMiyU/edit?usp=sharing Author's Original Upload Link]
+*[https://www.reddit.com/r/battletech/comments/1jsgpjn/battletech_alpha_strike_house_rules_fleet/ Reddit Posting for the Game]
+
+[[Category:Fan Source Books|Fleet Engagements]]
+[[Category:Works by @allaruscustodes|Fleet Engagements]]
+[[Category:Works by Wild-Cat144|Fleet Engagements]]
+[[Category:Rule Books|Fleet Engagements]]
+[[Category:House Rules|Fleet Engagements]]

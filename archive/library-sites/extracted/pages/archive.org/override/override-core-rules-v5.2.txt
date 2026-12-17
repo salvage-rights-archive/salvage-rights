@@ -1,0 +1,2359 @@
+Core Rules Reference
+death from above wargaming
+
+battletech: override
+
+WRITING                         CREDITS
+
+  Aaron Falcone                          RULES DEVELOPMENT
+
+CONCEPT DESIGN                               Aaron Falcone, Thom Berg, Kevin Peters,
+                                             Randall Burt, Matt Birdsall, Dan Hornick,
+  Aaron Falcone & Kevin Peters               Henning Boessler, Noah Chinn and Adrian
+                                             Beale
+GRAPHICAL LAYOUT
+                                         SPECIAL THANKS
+  Aaron Falcone
+                                             ...to all of our patrons for additional
+                                             playtesting & feedback!
+
+FIND US AT
+
+      youtube.com/deathfromabovewargaming
+      patreon.com/dfawargaming
+      facebook.com/dfawargaming
+      @dfawargaming
+      dfawargaming.com | battlytics.com
+
+Death From Above Wargaming and Battlytics are registered trademarks of Death From Above Media Group,
+LLC. in the United States and other countries.
+BattleTech, 'Mech, BattleMech, and MechWarrior are registered trademarks and/or trademarks of The Topps
+Company, Inc. in the United States and other countries.
+Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+death from above wargaming
+
+battletech: override
+
+FOREWORD
+
+WHAT IS BATTLETECH: OVERRIDE?                     WHAT IS THE FUTURE OF OVERRIDE?
+
+BattleTech: Override combines the BattleMech      Death From Above Wargaming® will continue to
+combat system from the MechWarrior: Destiny       develop the system as needed but has no
+RPG with the streamlined movement and             intentions of recreating the entire BattleTech
+targeting components from Alpha Strike.           experience. Override is intended to be a (fairly
+                                                  complete) framework upon which you can
+It expands on the base offerings in Destiny and   expand with your own house rules.
+sprinkles in inspiration from Classic BattleTech
+to create an exciting, fast-paced cinematic       BattleTech: Override is and will always be an
+version of BattleTech rooted in published rules.  alternate way to use existing, official, published
+                                                  rules from CGL to play out epic battles in the
+In that regard, it offers some of the simulation  31st (32nd?!) Century.
+aspects of Classic BattleTech while retaining a
+good deal of speed from Alpha Strike. Most        We hope you enjoy playing this "middle ground"
+importantly, it has a low barrier of entry and    system as much as we do!
+can make use of the DFA-designed Strike
+Operations force building framework to allow
+players to get into the action quickly.
+
+WHY ISN'T IT CALLED DESTINY?
+
+Earlier versions of this system did go by the
+name "BattleTech: Destiny" because of the
+strong inspiration from (and integration with)
+the RPG, going forward this system will be
+known as BattleTech: Override.
+
+There are two primary reasons for this.
+
+First, we do not want to create confusion with
+the RPG of a similar name. Second, it is
+important to differentiate this system from any
+"official" CGL product.
+
+BattleTech: Override is entirely fan-made - as
+the entire team at Death From Above
+Wargaming® are, in fact, fans just like you!
+
+                                                                                                            1
+death from above wargaming
+
+battletech: override
+
+INTRODUCTION
+
+WHAT IS THIS DOCUMENT?                             While the game is intended to be played on 3D
+                                                   terrain, you can also play BattleTech: Override
+This document contains references to all the       on traditional paper hex maps by replacing any
+rules you will need to play BattleTech: Override,  references to "inches" with "hexes".
+along with the optional and house rules we
+recommend to maximize your gameplay                FORCE BALANCING
+experience.
+                                                   Because BattleTech: Override is intended to be
+This document is not intended to be a              a cinematic wargame, we recommend
+complete rule book. It assumes you have            leveraging the DFA-designed Strike Operations
+read, played, or understand the rules of Classic   rules for quickly selecting, upgrading, and
+BattleTech and/or Alpha Strike.                    fielding a combined arms force without all the
+                                                   heavy math overhead. The rules for Strike
+In order to maximize gameplay, you will want a     Operations are included in this document, which
+copy of the following rule books from Catalyst     also contain further options for pilot
+Game Labs :                                        customization.
+
+35185 MechWarrior: Destiny                         However, BattleTech: Override can also use the
+35680 Alpha Strike: Commander's Edition            Battle Value (BV2) system to balance forces.
+35010 BattleMech Manual                            Each unit's Battle Value should be adjusted for
+                                                   gunnery and piloting skill, per the matrix (and
+Some of the advanced tech and force balancing      errata) found in the Tech Manual.
+may require additional reading from
+sourcebooks like Tactical Operations and the
+Tech Manual.
+
+DFA Tip You can also use Total Warfare
+in place of the BattleMech Manual, but not all
+equipment is listed in Total Warfare. Older
+versions of Alpha Strike are not recommended
+due to mechanical differences between these
+versions and the newer Commander's Edition.
+
+SCALE
+
+BattleTech: Override is designed to be played on
+
+a hexless battlegrid. BattleTech: Override uses
+
+a 1 inch = 1 hex (aka 1:1) conversion.
+
+                                                                                                            2
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+GAME PHASE OVERVIEW                                 INITIATIVE
+
+BattleTech: Override follows the same general       In the Initiative phase, each force rolls 2d6 and
+phase structure as Alpha Strike:                    adds any applicable bonuses. The force with
+                                                    the highest roll has won the initiative; the other
+Initiative                                          force has lost initiative.
+... based on multiple BattleTech systems with
+inspiration from other popular wargames to          OPTIONAL: Basic Initiative
+improve the flow of gameplay.                       Follow the rules in the BattleMech Manual for
+                                                    initiative, with each force taking turns selecting
+Movement                                            a unit and preforming an action, starting with
+... follows all the rules in the Alpha Strike:      the losing force.
+Commander's Edition, with some additional
+modifications and optional rules to provide         OPTIONAL: Fast Initiative
+balance and alignment with Classic BattleTech.      Follow the rules in the Alpha Strike:
+                                                    Commander's Edition for initiative, with the
+Combat                                              losing force performing an action with all units,
+... the line-of-sight rules are based on Alpha      followed by the winning force.
+Strike with some additional customization to
+firing arcs based on Classic BattleTech.            CINEMATIC INITIATIVE
+... target numbers are derived from Alpha           Each unit is assigned to a numerical initiative
+Strike following the "SATOR" method - except        bracket which is equal to the unmodified base
+that the range modifier is based on the             TMM of the unit (ignoring sprint or jump TMM).
+modifiers found in MechWarrior: Destiny.
+... damage and critical hits follow the rules from  Begin with the lowest numerical bracket. The
+MechWarrior: Destiny with additions for             force that lost initiative moves (or attacks with)
+advanced tech - except all damage and critical      all their units in the lowest bracket first, then
+effects are resolved at the end of the phase.       the force that won initiative moves all their units
+... piloting skill rolls and pilot damage are       in the same bracket. After all the units in the
+derived from MechWarrior: Destiny and               bracket have activated, progress incrementally
+influenced by Classic BattleTech modifiers.         to the next bracket.
+
+Heat                                                A player may choose to have any of their
+... follows all the rules in MechWarrior: Destiny.  units "act early" in a lower bracket but this
+                                                    must be declared while that player is active in
+End                                                 the bracket (in other words, they cannot "jump
+... based on Alpha Strike, but blends concepts      in" when their opponent is activating).
+like pilot consciousness from MechWarrior:
+Destiny and includes additional rules for morale.                                                      3
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+OPTIONAL: Modified Reactions                        The movement phase would progress in the
+When playing with cinematic initiative, use the     following way
+modified TMM (including penalties from heat
+and critical hits) and apply a -1 penalty for each   TMM 1 Bracket: Aaron would have to move
+hit on the condition monitor to determine the        his Zeus, Orion and Rifleman in any order.
+brackets for movement and combat.                    Kevin would not have to move any units since
+                                                     he has no units in this bracket.
+Note: It is possible for the force that lost
+initiative to act last in the movement or combat     In the shooting phase, Aaron could
+phase. Also note that in any situation where a       choose a different order.
+force has multiple units within the same
+bracket, the controlling player may choose the       TMM 2 Bracket: Because Kevin lost initiative,
+order in which these units activate. This order      he would have to move all his units in this
+can change in subsequent phases.                     bracket (the Gargoyle and Vulture) before
+                                                     Aaron moves his Starslayer.
+
+Example: Aaron's force consists of a Zeus,           TMM 3 Bracket: The Mongrel is the only
+Rifleman, Orion, and Starslayer and Kevin's          'mech in this bracket. Kevin would move this
+force consists of a Gargoyle, Vulture, and           unit last even though he lost initiative.
+Mongrel. The following table shows the TMM of
+each unit.                                          The combat phase would follow the same
+                                                    method.
+
+In the initiative phase, each player rolls 2d6.     SPOTTING & INITIATIVE
+Aaron gets a 9 and Kevin gets a 5. Aaron has        You can spot with a unit that has not yet acted
+won initiative.                                     in the combat phase or did not sprint per the
+                                                    rules in Alpha Strike. Track or mark the unit for
+                                                    purpose of tracking firing penalties. Remember
+                                                    that any unit may "act early" per the rules
+                                                    outlined in the cinematic initiative section.
+                                                    Note that once a unit has acted, a player may
+                                                    not "go back" and declare it is spotting.
+
+Kevin and Aaron group their units into brackets
+based on TMM. In the movement and combat
+phases, the players would start with the lowest
+bracket, and progress incrementally.
+
+                                                                                                            4
+death from above wargaming
+
+battletech: override
+
+                                BASICS OF GAMEPLAY
+
+MOVEMENT                                                                 GOING PRONE
+                                                                         A BattleMech may choose to go prone at no
+Units activate in order per the initiative rules.                        cost. Attacking and being attacked while prone
+                                                                         confers special modifiers per the Prone
+Follow all the rules in the Alpha Strike:                                Shooting/Prone Targets section.
+Commander's Edition in the movement phase,
+converting to a 1:1 scale (see basic                                     CRAWLING
+movement costs*)                                                         'Mechs may crawl 1" while prone. They still
+                                                                         retain a facing and must shoot from a prone
+BASIC MOVEMENT COSTS                                                     position. Crawling units have a TMM of 0.
+                                                                         'Mechs with one leg may crawl.
+Type                    Cost    Notes
+Road                      **    w, h, t vehicles gain +1" to move        STATIONARY
+Rough                     +1"   prohibited: w                            Stationary units have a TMM of 0 but receive a
+Rubble                    +1"                                            -1 attacker modifier shooting per the Alpha
+Woods                     +1"   prohibited: w, h, v, g                   Strike: Commander's Edition rules.
+Water
+                          +0"   prohibited: all except: h, g, n, (amp)   STANDING UP
+ On Surface               +0"   prohibited: w, t, h, g, f, j, m          It costs 2" of movement to stand up. If a 'Mech
+ D0 Water                 +1"   prohibited: w, t, h, g, f, j, m          has a move of 1", then it may still attempt to
+ D1 Water                 +3"   prohibited: w, t, h, g, f, j, m          stand but cannot move any further. Units that
+ D2 Water                                                                stand reduce their TMM by 1 (to a minimum of
+Elevation Change          +1"   +2" for: w, t, h, g, f, j, m             0) for the remainder of the turn.
+ Per 1 Level              +2"   prohibited: w, t, h, g, f, j, m, protos
+ Per 2 Level              +2"*  +1" for infantry/battle armor/quad       OPTIONAL: Run & Gun
+Hull Down (or leaving)    +2"   `Mechs only; prone is a free move        When a unit sprints, it can declare a "Run &
+Standing                                                                 Gun". The unit builds up 1 heat in the heat
+                                                                         phase. In the combat phase, the unit may
+*see rules and quick reference sheet for more details                    make ranged and physical attacks as well as
+                                                                         spot for indirect fire but takes a +1 penalty to all
+Units still retain TMM and movement type code                            attacks made. The unit still gains +1 TMM per
+per the Alpha Strike rules. If you are using the                         the sprinting rules.
+MechWarrior: Destiny "tags" then you can
+convert based on the rules outlined in both
+books (e.g., w = wheeled). Alternatively, you
+can use the DFA Override Card Generator,
+which will add the movement type for you.
+
+SPRINTING
+When a unit sprints, add +1 to its TMM.
+Sprinting units may not shoot. The DFA Card
+Generator includes the TMM for all modes of
+movement (standard/sprint/jump).
+
+JUMPING                                                                  Note: A unit does not build up 1 heat if it
+Certain units may execute a jump move.                                   declares a Run & Gun, but chooses not
+Jumping BattleMechs build up 1 point of heat in                          to attack or spot in the combat phase.
+
+the heat phase and suffer a +2 attacker                                                                               5
+
+modifier to ranged and physical attacks.
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+COMBAT                                               A 'Mech may fire both arms into the rear arc,
+                                                     as long as it is firing at least two TICs that only
+Units activate in order per the initiative rules.    contains co-located arm mounted weapons.
+
+TARGET & TIC DECLARATION                             Example: Aaron's RFL-3N Rifleman has a LLAS
+When a unit is active, it declares one or more       and AC/5 in the Left Arm on TIC1, and a LLAS
+targets. If choosing multiple targets, follow the    and AC/5 in the Right Arm on TIC2. Both TICs
+rules in Alpha Strike: Commander's Edition for       could be fired in the rear arc because the
+secondary targets.                                   individual TICs only contain weapons in the same
+                                                     arm.
+When declaring targets, you must declare
+which TICs are firing at which targets before        This represents the `Mech's superior
+rolling. A single TIC may not be split across        maneuverability to torso twist and fire with one
+multiple targets. A unit may make only one type      arm, then swing around and fire with the other
+of physical attack per turn but may shoot any        arm.
+number of TICs and also make a physical attack,
+with some exceptions (see Physical Attacks).         Note: There is no concept of "arm flipping" or
+                                                     "side arcs" in BattleTech: Override.
+LINE OF SIGHT & PARTIAL COVER
+Use the rules in the Alpha Strike: Commander's       CALCULATE TARGET NUMBER (TN)
+Edition for determining line-of-sight. In addition,  Follow the rules in the Alpha Strike:
+use the Woods (Advanced) optional rule               Commander's Edition to calculate the target
+modified for a 1:1 scale. This is reflected on       number with two notable exceptions:
+the DFA BattleTech: Override Quick Reference.
+                                                     1. Gunnery instead of Skill
+Any unit can claim partial cover if  to  of the      BattleTech: Override uses the gunnery skill in
+model is hidden from the attacker. This confers      place of the generic "Skill" value in Alpha Strike.
+a +1 penalty, but any location may still be hit      Remember if the pilot/crew has taken damage,
+(there is no exception for legs as in Classic).      their gunnery skill is modified (+1 per hit).
+
+Firing Arcs                                          2. Range Mod from BattleTech: Override
+Use the Alpha Strike: Commander's Edition            Range modifiers are determined by the
+firing arcs. TICs that contain only turret           weapons in a TIC. Find the distance to the
+mounted weapons may fire in both the front and       target and use the corresponding modifier for
+rear arcs. TICs that only contain weapons            the TIC on the unit's BattleTech: Override record
+mounted in the same arm may fire in both the         card.
+front and rear arcs (but not if the TIC has
+weapons in both arms).                                                                                  6
+      death from above wargaming
+
+      battletech: override
+
+                   BASICS OF GAMEPLAY
+
+RANGE BRACKETS                                       qualify for the IF ability in AS). All weapons in a
+                                                     TIC must qualify for the special attack, or the
+PB S  M         L                    X               entire TIC is ineligible.
+
+1" 3" 12" 21" 30"                                    Example: A VND-1R Vindicator has its LRM-5 on
+                                                     TIC1. It could make an indirect fire attack. If it
+*always round up the measured range                  also had its PPC on TIC1, it would not be able
+                                                     to make indirect fire attacks.
+Note: Always measure distance from the closest
+points of each base. Also note PB range is
+considered any distance up to 1" between bases.
+
+Example: Cal's THG-10E Thug is firing twin SRM-4's   Once eligibility has been determined, follow the
+at Ben's Black Knight. The two `Mechs are 10"        rules and modifiers in the Alpha Strike:
+apart, which puts them at medium range. Cal          Commander's Edition for the special attack.
+checks his record card and notes the modifier for
+his x2 SRM-4 TIC at medium range is +2.              PHYSICAL ATTACKS
+                                                     Follow the rules in Alpha Strike: Commander's
+PRONE SHOOTING/PRONE TARGETS                         Edition for physical attacks with the following
+In some cases, BattleMechs may be prone              changes and clarifications:
+(intentionally or otherwise). If a BattleMech has
+both arms, it can fire all but one functional TICs,  Follow the steps in the calculating the target
+to a minimum of one TIC. If a BattleMech has         number section but use piloting skill instead of
+either arm destroyed, it cannot fire from a          skill and using the range modifier on the
+prone position.                                      Override record sheet.
+
+Firing from a prone position incurs a +2 penalty.    A unit may only make one physical per turn.
+Firing at a prone target incurs a +1 penalty,
+unless at point blank in which case it confers a     A unit cannot make a physical attacks if prone.
+-2 bonus.
+                                                     A 'Mech must not fire weapons mounted on an
+SPECIAL ATTACKS                                      arm that is also making a punch attack.
+For special attacks, such as indirect fire and
+artillery, follow the rules in the BattleMech        A unit cannot fire any leg mounted weapons and
+Manual to determine if the unit is eligible to       make a kick attack.
+make the special attack. This means a
+BattleMech with a single LRM-5 may make an           A melee weapon attack (e.g., hatchet) replaces
+indirect fire attack (even though this may not       a punch but follows the same rules as above.
+
+                                                     Note: Some physical attacks force a PSR on the
+
+                                                     target (see Piloting Skill Rolls). Death From
+
+                                                     Above, Charge, and Ram attacks must be
+
+                                                     declared in the movement phase, and thus
+
+                                                     must be executed on targets with lower initiative
+
+                                                     (that have already moved). The declaration of
+
+                                                     these attacks follows the rules in the Alpha
+
+                                                     Strike: Commander's Edition.                   7
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+PHYSICAL ATTACKS (continued)                         considered a rear shot. Follow the most recent
+You may shoot while executing a Death From           rules in the Alpha Strike Commander's Edition
+Above, Charge, or Ram attack. Ram, Charge,           for determining rear arc.
+and DFA attacks use the unit's current,
+modified TMM to determine damage instead             A rear shot that rolls a 6, 7, or 8 for location
+of movement. See the Alpha Strike:                   will hit the rear torso/ rear/aft armor.
+Commander's Edition rulebook for information         Additionally, rear shots against an Aerospace
+on how to execute these attacks and the              Fighters that roll a 2 or 12 for location hit the
+MechWarrior: Destiny rulebook to determine           aft armor.
+damage (also in the quick reference sheet). The
+attacker must be able to move in base-to-base        OPTIONAL: Limited Damage Transfer
+with the target in order to execute a ram,           Damage does not transfer outside a given
+charge, or DFA.                                      location from a single TIC. If a unit deals 5
+                                                     damage to a location that only has 3 pips
+Punch, kick, and melee weapon attacks must           remaining, the additional 2 damage is lost.
+always be made at point blank range, which is        Subsequent hits to a missing location transfer
+within 1" (not necessarily base to base). A          normally.
+Death From Above attack builds up 1 point of
+heat from jumping. If using the Run & Gun            Note: "M" and "C" dice count as their own block
+optional rule (see Movement), all other physical     for purpose of limited damage transfer.
+attacks are subject to the +1 TN attack penalty.
+                                                     GLANCING HEAD SHOTS
+DAMAGE RESOLUTION
+                                                     Each TIC (including all M and C dice in that TIC)
+Follow the rules in MechWarrior: Destiny for         with more than one weapon may only deal a
+resolving damage with the following additions:       maximum of 2 damage to the head; all
+                                                     remaining damage is transferred to the torso
+                                                     (front or rear, see Rear Shots).
+
+DEALING DAMAGE                                       CRITICAL HITS
+A unit's record card lists the damage for each
+TIC. When determining damage dealt from a            For each time location is rolled, and damage is
+physical attack, follow the rules found in           dealt to structure, roll to confirm a critical. A
+MechWarrior: Destiny and this rules reference.       roll of 8+ will confirm a critical hit.
+Some melee attacks (punch, kick, and melee
+weapons) are listed on the unit's record card.       Roll on the critical hit table (by unit type, by
+                                                     location) to determine the result of the critical
+REAR SHOTS                                           hit. A confirmed critical hit to a 'Mech's head
+Rear armor has been added to BattleMechs in          destroys it.
+BattleTech: Override. If a shot draws line of
+sight through the rear face of a unit's base, it is  Note that critical hits take effect at the end
+
+                                                     of the phase in which they occur.               8
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+FLOATING CRITICALS                                    ENGINE CRITICAL HITS
+When a "2" is rolled for location (also a "12" on     Some engines have a higher risk of critical hits,
+vehicles), roll again for location. Deal damage       so there is an additional step in checking for
+normally but also roll to confirm a critical hit. If  torso critical hits when a `Mech's equipment
+structure is also damaged, a second critical hit      lists "IS XL Engine", "Clan XL Engine", "IS XXL
+may occur if both are confirmed.                      Engine", "Clan XXL Engine", or "Light Engine".
+
+WEAPON CRITICAL HITS                                  When a torso critical is confirmed but before
+A weapon critical hit destroys a weapon               rolling on the standard torso critical table,
+(attacker's choice) in the location that was hit.     roll 1d6. An engine critical hit occurs on the
+All other weapons that share a TIC with a             following roll (by engine type):
+destroyed weapon are rendered inoperable at
+the end of the phase. Reroll this result if there
+are no remaining weapons in the location
+(inoperable weapons can still be destroyed).
+
+LEG ACTUATOR & MOTIVE CRITICAL HITS                   If an engine hit occurs in this manner, the
+Reduce movement by 2 and TMM by 1. A unit             critical hit is resolved. Otherwise, roll on the
+may take any number of actuator/motive                standard torso critical hit table. An engine
+critical hits until they are immobilized.             critical hit can still occur via the standard table.
+
+LEG DESTRUCTION                                       Example: Thom's Summoner has just taken
+A 'Mech with a destroyed leg has its movement         structure damage to the torso, and Matt has
+reduced to 1, TMM reduced to 0, automatically         confirmed the critical hit. Since the Summoner
+fails a PSR and falls. It may not attempt to          lists a Clan XL Engine in the equipment section,
+stand and can only crawl for the remainder of         Matt first rolls 1d6 to see if he hits the engine.
+the battle. Any subsequent actuator hits or the
+destruction of all legs will immobilize the 'Mech.
+
+Immobilized Units                                     He rolls a 4. Not enough to get an initial engine
+Any unit that has its movement reduced to 0 via       hit (he needed a 5+). Now Matt rolls on the
+critical hits or motive hits (not from a heat         normal Torso critical hit table... he could still
+penalty) is immobilized. An immobilized unit has      get an engine hit on the normal table.
+a movement of 0, TMM of 0 and cannot jump.
+Immobilized aircraft are immediately destroyed.       GYRO CRITICAL HITS
+                                                      The first hit confers a +2 penalty to PSRs. The
+Attacks (ranged or physical) targeting an             second hit reduces the unit's movement to 1, it
+immobile unit get a -2 bonus. Conversely,             cannot jump or stand, and the unit automatically
+immobile units are considered stationary when         fails a PSR and falls (see piloting skill rolls).
+firing, and gain a bonus as well.
+                                                      Reroll any subsequent gyro critical hits 9
+
+                                                      beyond the second.
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+AMMO CRITICAL HITS                                 Automatic Success
+Ammo critical hits usually destroy a unit, except  A unit that is already prone automatically
+when CASE or CASEII is equipped (see unit          passes all PSRs.
+conversion and equipment). If a unit survives
+an ammo explosion, the pilot/crew takes two        Going Prone and Standing Up
+hits, and the weapon is inoperable if no other     There is no PSR required for going prone or
+ammo for that weapon is available. If there is no  standing up. Remember that BattleMechs with
+ammo in the location, the result becomes a         one leg cannot attempt to stand up.
+weapon critical hit result instead.
+                                                   MAKING THE PSR
+PILOTING SKILL & DAMAGE                            When any PSR situations apply, the unit must
+                                                   make one PSR with all modifiers factored into
+These rules use the term pilot and crew            the target number at the end of the phase. The
+interchangeably.                                   PSR is based on the unit's piloting skill plus the
+                                                   modifiers listed below. Remember if the
+PILOTING SKILL ROLLS (PSR)                         pilot/crew has taken damage, their piloting skill
+A PSR is a 2d6 roll to maintain control of a       is modified (+1 per hit).
+BattleMech or vehicle. Failure means the unit
+falls or loses control. There are three main       PILOTING SKILL ROLLS
+situations when a unit must make a PSR:
+                                                   Situations (when PSRs must be made)
+Excessive Damage: When a unit takes 7 or
+more damage, the unit must make a PSR. This         Excessive Damage
+is modified by +1 for every full 7 damage.          TMM Reduced1
+
+TMM Reduction: When a unit takes a critical         Gyro Damaged
+hit to a leg actuator, gyro, takes a motive
+hit/critical, or loses a leg, it must make a PSR.   Damaged from a Kick
+                                                    Damaged in a Charge/Ram2
+Physical Attacks: When a unit takes damage          Damaged in a DFA2
+from a Kick, Charge, Ram, or Death From
+Above attack - whether executing the attack or     Modifiers          +1/7 dmg
+targeted by the attack - it must make a PSR.        Excessive Damage  +2/1 TMM1
+                                                    TMM Reduced
+Circumstances of Automatic Failure                  Gyro Damaged      +2
+There are circumstances that will cause a PSR
+to fail automatically. No roll is made and the     Circumstances (when PSRs fail automatically)
+unit falls/loses control. These circumstances
+themselves do not cause a PSR to be made;          Immobilized        Auto Failure
+these situations are listed separately.
+                                                   Shutdown           Auto Failure
+
+                                                   Unconscious        Auto Failure
+
+                                                   Gyro Destroyed     Auto Failure
+
+                                                   Leg Destroyed      Auto Failure
+
+                                                   Missed DFA         Auto Failure
+
+                                                   1 from critical/motive hits or leg destruction (not heat)
+                                                   2 check for both the attacker and the target
+
+                                                   Note: A separate check is made to determine if the
+
+                                                   pilot/crew takes damage (see pilot damage checks). 10
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+Example: Ben's Warhammer has sustained 20             DAMAGE RESOLUTION FROM PSR FAILURE
+points of damage and taken a gyro hit. At the         All damage dealt from a PSR failure is resolved
+end of the phase, Ben will need to make a PSR.        at the end of the phase that the damage
+His unit has piloting skill 3 modified for excessive  occurs.
+damage (+2) and a gyro hit (+2).
+He will need to roll a 7+ to pass this PSR.           Example: Thom's Catapult falls in the movement
+                                                      phase after sprinting across ice, taking enough
+FALLING DAMAGE                                        damage to destroy the left arm. The damage is
+Follow the rules in MechWarrior: Destiny to           resolved at the end of the movement phase.
+determine falling damage to a BattleMech. All         During the combat phase, Thom would not be
+damage is dealt in a single group and never hits      able to fire his LRM-15 on the left arm, as it
+the rear armor of a `Mech.                            was destroyed in the movement phase.
+
+LOSING CONTROL                                        PILOT DAMAGE CHECKS
+Anytime a ground vehicle fails a PSR, and the         A pilot/crew can take damage per the rules in
+unit takes damage, use these rules instead:           MechWarrior: Destiny. Typically, this occurs
+                                                      from an ammo critical hit, head shot, or
+A vehicle takes crash damage equal to its             falling/losing control.
+tonnage/30 rounded up. This reflects the
+vehicle skidding into a rough patch, going            Anytime a pilot takes damage, mark off one box
+airborne, even rolling over and landing back on       on the condition monitor. The pilot/crew will
+its tracks. This damage triggers a normal             need to make a consciousness check. (see End
+motive check, as described in MechWarrior:            Phase). Once a pilot has taken 6 hits, the unit
+Destiny under the Damage to Aerospace                 is considered destroyed.
+Fighters and Combat Vehicles section.
+                                                      Each time a box is marked off on the condition
+VTOLs never take damage from losing control.          monitor, the pilot/crew is considered to have
+Instead, they lose 1 level of elevation. If their     taken a hit. Each hit translates into a +1
+elevation level is equal to the terrain the unit      penalty to gunnery AND piloting skill levels which
+occupies, the unit crashes and is destroyed.          take effect at the end of the phase in which the
+                                                      damage occurred.
+
+All vehicles still need to make a second PSR to       DFA Tip Each box on the Override
+check if the crew takes damage when they lose         condition monitor represents 3 hits on the
+control (see pilot damage).                           MechWarrior: Destiny condition monitor.
+                                                      Players may opt to use the Destiny condition
+All crews automatically regain control of their       monitor (and associated penalties) instead!
+vehicle at the beginning of the next turn. Motive
+hits that are a result of losing control never                                                         11
+trigger another PSR.
+death from above wargaming
+
+battletech: override
+
+              BASICS OF GAMEPLAY
+
+HEAT                                                  the end phase. Crippled units that pass their
+                                                      morale test and rally do not need to retest
+Gaining and dissipating heat follows the rules in     unless they take damage in a subsequent turn
+MechWarrior: Destiny. When a unit is in depth         (see retesting morale).
+1+ water, it will dissipate one additional point of
+heat. Also, a unit can only ever gain a               The base target number for a morale test is
+maximum of 3 additional heat per turn from            8+. A morale test is modified by the following
+outside sources, such as H dice (e.g., flamers)       conditions.
+and environmental effects.
+
+SHUTDOWN MECHS AND HEAT                                +1 TN if the unit has lost any weapons due to
+Shutdown units reduce their heat to 0 in the           a critical hit, including an ammo explosion
+heat phase. BattleMechs can still gain heat
+from outside sources while shutdown, but the           +1 TN if the unit has taken an engine, gyro,
+maximum additional heat is 2. In this regard, a        actuator, or motive critical hit
+'mech that is restarting after a shutdown can
+never begin the turn with more than 2 heat.            +1 TN for each pilot/crew hit
+
+END                                                    --2 TN if the force's commander is not
+                                                       destroyed or in forced withdrawal and is not
+The end phase is where players complete                unconscious
+miscellaneous actions (remove destroyed units,
+roll for consciousness, roll for reactor restart).     --1 TN if the force has at least one NCO that is
+Additionally, units will need to check morale if       is not destroyed or in forced withdrawal and is
+they are crippled (see below).                         not unconscious
+
+RESTARTING                                            Example: Aaron's Starslayer has just taken
+Units automatically restart in the end phase if       enough damage to be considered crippled. In
+they were shutdown at the beginning of their          addition, the 'mech has three weapons
+turn.                                                 destroyed (+1 TN), plus actuator and engine
+                                                      critical hits (+1 TN). Aaron's commander is still
+CRIPPLING DAMAGE                                      conscious (-1 TN), but his force has no NCOs
+A unit is considered crippled when the                remaining. The pilot also has marked off 1 box
+remaining torso/front armor is 0 and structure        of the condition monitor (a --1 penalty to the
+is less than or equal to 4. When a unit is initially  final roll).
+crippled, it must make a morale test in the end
+phase.                                                In the end phase, Aaron will need to make a
+                                                      morale test for the Starslayer pilot; the morale
+                                                      test target number is 10 (8+1+1+1).
+
+MORALE TESTS                                          Aaron rolls a 9 on 2d6. Since he did not meet
+
+When a unit is initially crippled or takes damage the target number the Starslayer fails its
+
+while crippled - it must take a morale test in morale check.                                  12
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+Passing Morale
+Pilots who meet or beat their morale target
+number are considered to have rallied. In this
+case, the unit is still considered crippled, but
+the pilot/crew can act normally.
+
+Failing Morale (Forced Withdrawal)
+Pilots who roll less than their morale target
+number are placed into forced withdrawal. The
+unit must end their movement a full 1" closer to
+their home edge.
+
+A unit does not need to sprint or jump unless it    Blacking Out and Morale Checks
+must do so to meet these requirements.              If a pilot blacks out from a consciousness
+                                                    check (see below) before they have a chance to
+Any unit in forced withdrawal that is prone must    make a morale test, they automatically pass the
+attempt to stand and complete their required        morale check when they regain consciousness.
+movement if it can do so.
+                                                    Shutting Down and Morale Checks
+In the case that a unit is not immobilized or       A pilot must still make morale checks as normal
+unconscious but otherwise cannot complete           in the end phase, even if the unit is shutdown.
+their forced withdrawal move (e.g., due to
+terrain costs) then move that unit 1" closer to
+their home edge.
+
+Attacking and Forced Withdrawal                     Automatic Ejection & Abandonment
+Withdrawing units may shoot, make physical          If a unit is immobilized and in forced withdrawal
+attacks, spot, etc. However, all attacks are at     the pilot will eject, or the crew will abandon the
+a +2 penalty as the pilot/crew is focused on        vehicle. The unit is considered destroyed for
+dodging incoming fire and falling back to safety.   the purposed of the mission.
+
+There is no additional penalty to spotting, but if  Retesting Morale
+a unit in forced withdrawal opts to spot and        Units in forced withdrawal can retest morale
+attack, they would be at a net +3 penalty.          every End phase until they rally. Once a unit has
+                                                    rallied, they do not need to test morale again
+Going Prone while in Withdrawal                     unless the unit takes damage from any source
+A unit in forced withdrawal may voluntarily go      (including falling, environmental conditions, etc.).
+prone but must move 1" towards their home
+edge per normal.                                                                                      13
+death from above wargaming
+
+battletech: override
+
+BASICS OF GAMEPLAY
+
+CONSCIOUSNESS CHECKS                                His condition monitor would look like this:
+Pilots/crews that take damage (the pilot, not
+the 'Mech or vehicle) must make a                    X
+consciousness check in the End phase, per the
+rules in MechWarrior: Destiny.
+
+The target number for a consciousness check is      In end phase of the turn Thom's pilot takes
+listed on the BattleTech: Override record card,     damage, he will need to make a consciousness
+within each box. The target number is fixed and     check with a target number of 5+. If he meets
+based on the amount of damage a pilot/crew          or beats a 5 on 2d6, the pilot will remain
+has taken.                                          conscious...
+
+This 2d6 roll is never modified except by           In any case the pilot will suffer a -2 penalty to
+special rules listed in Strike Operations. The      the 2d6 total of all attack rolls, PSRs, morale
+penalty from the condition monitor itself is never  tests, and optionally initiative brackets.
+applied to a consciousness check.
+
+Failing a Consciousness Check
+When a pilot/crew fails this check, the unit may
+not act in any phase of the following turn. In the
+end phase of that following turn, the unit may
+retest against the appropriate target number.
+
+If the pilot/crew took additional damage in the
+turn it was unconscious, only test once, using
+the highest check target number.
+
+Note: An unconscious VTOL crew will lose half
+its current maximum movement (rounded down)
+in elevation
+
+Example: Thom's Eris pilot had fallen down
+earlier in the game and already taken 1 hit on
+the condition monitor. Now, his 'mech just took
+a headshot so he marks off a second box on the
+condition monitor.
+
+                                                                                                 14
+death from above wargaming
+
+battletech: override
+
+ADVANCED GAMEPLAY
+
+INFANTRY & BATTLE ARMOR                            takes the full damage indicated by the
+                                                   weapon/attack.
+Infantry and battle armor units follow all of the
+rules found in Alpha Strike with respect to        Damage is tracked row-by-row (across, then
+movement and targeting modifiers. Note that        down) for conventional infantry and battle
+infantry and battle armor do not gain a bonus      armor. Additionally, for battle armor, any
+for being stationary or a penalty from jumping.    excess damage from an attack that exceeds the
+                                                   remaining pips in a row is lost. Said differently,
+INFANTRY PLATOONS                                  a single attack (TIC) can only ever destroy a
+When creating a platoon, there is no direct way    maximum of one armored trooper.
+to convert from other BattleTech systems.
+Instead, use the card builder to construct a       Dealing Damage
+platoon, with the following guidance:              Each row also has a corresponding damage
+                                                   value to represent the maximum damage for its
+· A platoon represents a single unit/base of       active troops. Battle armor may list multiple
+    conventional infantry.                         weapons per row. When a platoon hits with an
+                                                   attack, only use the damage value from the top-
+· A platoon must have 1-6 squads, with less        most row that is still active.
+    than or equal to 30 troopers.
+                                                   An infantry unit can make a single attack on a
+· A platoon's troop count represents the           single target during its turn, but otherwise
+    defensive capability of the unit (pips),       follow the normal rules for resolving combat.
+    grouped in rows by its squad sizes.            Battle armor may make one attack for each
+                                                   weapon per the normal rules.
+· A platoon must choose from 1 motive type
+    and 1 weapon type for the entire platoon.      Some infantry weapon types use a damage
+                                                   value separated by commas, for example: 2, 2,
+BATTLE ARMOR                                       2. This is equivalent to three 2-point damage
+Battle armor is set up in rows of pips, but each   groups. Roll to-hit once for the whole platoon
+row represents a single armored trooper            but a separate location for each group.
+instead of a squad.
+                                                   Anti-Infantry Weapons
+INFANTRY & BATTLE ARMOR IN COMBAT                  Anti-Infantry (AI) weapons like MGs and flamers
+These units follow the same rules and modifiers    inflict an additional 1d6 damage to a platoon.
+found in the Alpha Strike: Commander's Edition.    Physical attacks, from any source, inflict an
+                                                   additional 1d6 damage to a platoon. This
+Taking Damage                                      includes physical attacks from battle armor.
+There are no location rolls for hits against
+infantry or battle armor units. Whenever an                                                          15
+infantry or battle armor unit takes damage,
+regardless of the weapon type and source, it
+death from above wargaming
+
+battletech: override
+
+ADVANCED GAMEPLAY
+
+Maximum Range                                      Follow the rules in the Alpha Strike:
+Infantry and battle armor cannot make attacks      Commander's Edition regarding embarking and
+or deal damage at extreme range.                   disembarking from transports, when that is
+                                                   allowed, how it occurs, the movement costs,
+Anti-Mech Attacks                                  etc. Remember to halve any movement costs,
+Some infantry platoons and battle armor squads     as Alpha Strike is 2:1 scaling.
+can make an anti-mech attack as noted on their
+record card. If a unit chooses to make an anti-    Infantry platoons may be deployed inside a
+mech attack, then that unit can make no other      transport at the beginning of a mission, and the
+attacks that turn. An anti-mech attack follows     platoon and the transport are treated as a
+the rules for a normal attack (choose any TIC)     single unit for purposes of deployment. This
+but has a +1 penalty and uses the anti-mech        decision must be made before deployment
+skill. An anti-mech attacks that hit also          begins.
+generate a bonus critical hit chance which still
+must be confirmed on a 2d6 roll of 8+.             BATTLE ARMOR
+                                                   All biped battle armor of size heavy of less may
+Jump platoons and battle armor roll on the         embark on an OmniMech. Follow the rules in
+normal location table. Infantry platoons without   the Alpha Strike: Commander's Edition for
+jump movement will roll location using kick table  embarked battle armor, including the chance
+found in MechWarrior: Destiny. When                for battle armor to be struck while embarked.
+attacking a vehicle, roll on the normal location
+table. Rear shots are determined normally per       DFA Tip Some battle armor have unique
+the rules in the Damage Resolution section.         rules in Classic about what they can/cannot
+The bonus critical hit applies to the first         embark on. Feel free to house rule what
+location rolled in the case of clusters, etc.       makes sense for your gaming group.
+
+TRANSPORTING UNITS                                 Battle armor may be deployed embarked on an
+                                                   Omnimech. This must be declared before
+Some vehicles and 'Mechs can transport             deployment begins.
+infantry platoons and battle armor squads.
+Embarked units may not act other than to           Note: All embarked units may choose to
+disembark.                                         disembark in the initiative bracket of their
+                                                   transport (or in a lower bracket). However,
+INFANTRY PLATOONS                                  units that have disembarked may not act further
+All non-mechanized infantry platoons can be        (ex. make an attack) if their own initiative
+mounted in a transport. The transport capacity     bracket has passed.
+of a vehicle is determined by IT(#) equipment,
+which stands for "infantry transport". The #                                                         16
+represents the maximum amount, in tons, the
+vehicle can carry.
+death from above wargaming
+
+battletech: override
+
+ADVANCED GAMEPLAY
+
+AEROSPACE FIGHTERS                                   AEROSPACE TMM
+                                                     Unlike Alpha Strike, there is no flat modifier for
+Aerospace fighters follow all the movement           targeting aerospace fighters. Instead, use their
+rules presented in the Alpha Strike:                 safe thrust value +1 to determine TMM (this
+Commander's Edition, including the use of            value is calculated on the DFA cards already).
+Thrust to reposition after each move.
+
+DETERMINING RANGE IN COMBAT                          SPECIAL ATTACKS
+Follow the steps listed in Alpha Strike for air-to-  A strafing run can be made by an aerospace
+ground and air-to-air combat, with the following     fighter at low or medium altitude only. Any
+changes to Step 3: Determine Range.                  enemy units in a 12" continuous line within 3" of
+                                                     the flight path may be attacked once. Only a TIC
+When determining the range bracket, first            containing exclusively energy weapons may be
+measure the distance of the closest point on         used in this mode of attack, and heat is
+the flight path to the target. Then add the          accumulated each time that TIC is fired (these
+following distance based on chosen altitude for      TICs may be used once against each target).
+the aerospace fighter during the movement            Each TIC attack in a strafing run incurs a +3
+phase:                                               penalty.
+
+                                                     There is no striking attack; this is replaced by
+                                                     making one or more standard attacks with TICs.
+
+                                                     Bombs follow the rules listed in the Alpha Strike,
+                                                     though the bombs use the following damage and
+                                                     area of effect:
+
+                                                     TAKING DAMAGE
+                                                     Follow the rules in MechWarrior: Destiny for
+                                                     making control checks and taking critical hits
+                                                     when aerospace fighters are damaged.
+
+                                                                                                       17
+FORCE BUILDING
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING BASICS
+
+INTRODUCTION TO FORCE BUILDING                      featured in the battles. In this regard, it uses
+                                                    abstracted Force Value (FV) to determine the
+BattleTech: Override is a cinematic game, and       strength of an overall force.
+like many things in the BattleTech universe, it
+emphasizes the importance the pilots and            Strike Operations can be used with Classic
+crews.                                              BattleTech, Alpha Strike, and BattleTech:
+                                                    Override.
+This document offers two quick and easy ways
+to get into the action - either through the Strike  HOW ELSE CAN I USE THIS?
+Operations framework, or through simple skill
+assignment which should be used in conjunction      The method for building forces found in Strike
+with BV2 balanced forces. Agree with your           Operations is also an excellent way to quickly
+opponent beforehand on how to balance units         assemble formations and related support for a
+and pilot skills.                                   one-off game of BattleTech of any flavor.
+
+BV2 FORCE BALANCING                                 This is also called the "pick off the shelf" method
+                                                    at DFA, because you can grab the units you
+Before diving into Strike Operations, the most      want to play and quickly have a rough order of
+familiar way for existing BattleTech players to     magnitude value to balance against your
+get into the action is through a Battle Value       opponent.
+(BV2) balanced force.
+
+BV2, or "Battle Value version 2", is a complex      DFA Tip Strike Operations is not about
+measure of unit's relative worth in a game of       perfect balance but getting into the action.
+Classic BattleTech. The BV2 for any unit can be     Even the most meticulously balanced game
+found on Master Unit List, or in a tool such as     can become absolute chaos on turn 1 by a
+MegaMek.                                            lucky headshot or through-armor critical hit.
+
+Follow the rules in the Tech Manual (with errata)   In that regard, focus more on bringing the
+for adjust BV2 based on the gunnery and             units you want to use, and less on agonizing
+piloting skills of each unit.                       over the math!
+
+STRIKE OPS FORCE BALANCING
+
+Strike Operations is a force building framework
+developed by Death From Above Wargaming®.
+
+Strike Operations is focused on getting into the
+
+action quickly without worrying about the fine
+
+details of accounting. It allows players to focus
+
+on the evolving narrative, units, and characters    19
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+A NOTE ON TERMINOLOGY                             RPG CHARACTERS
+
+In some cases, the word formation can have        Although Strike Operations predefines the skill
+multiple meanings. In the context of Strike       levels of the pilots within a formation, there are
+Operations force building & selection, a          upgrades and archetypes which allow for
+formation is a construct that ultimately defines  commanders, NCOs, experts, and so forth.
+the cost of a group of units. All BattleMechs
+must be assigned to a formation (ex: a Heavy      Find the closest skill alignment with your custom
+Lance is a formation).                            character and simply plug them into the
+                                                  formation. If there is no corollary, work with
+In Alpha Strike, a formation type refers to an    your opponent (or GM) - either they can take a
+optional grouping of units (based on role, etc.)  similarly skilled pilot to add to the opposing
+that grants all units in that formation one or    force, or you can come to some other
+more special abilities. One example of this is    agreement that makes sense in the context of
+the Battle Lance. These formations types are      the narrative battle.
+also referred to as formation specializations in
+this document.
+
+                                                  20
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+FORMATIONS                                         ANATOMY OF A CARD
+
+Forces in a Strike Operation are designed at the   The card is broken into five main sections: the
+formation level. A formation represents a          header, requirements, force value, roster, and
+collection of BattleMechs that aligns with the     experience track.
+constructs canonized in the BattleTech lore.
+                                                   HEADER
+Each basic formation has a unique card that        This section notes the class and type (e.g.,
+details its cost requirements, roster, experience  medium lance or heavy star) and room to note a
+and upgrades. Many of these concepts will be       narrative name for the formation and any other
+introduced in greater detail in subsequent         campaign or mission related notes.
+sections.
+                                                   REQUIREMENTS
+FORMATION TYPE                                     Tech Base: Every unit in the formation must
+The Inner Sphere organizes into Lances of four     match the formation's tech base, which aligns
+BattleMechs, while the Clans are grouped into a    with the overall formation type (e.g., "Clan").
+Star of five BattleMechs. Currently, there is no   The tech base can be found in a `Mech lab tool
+support for a ComStar Level II in Strike           (like MegaMek). There are exceptions to this
+Operations.                                        rule for mixed-tech and late era units.
+
+FORMATION CLASS                                    Unit Count: This is the number of BattleMechs
+There are four basic formation classes: Light,     that must be included when a formation is built.
+Medium, Heavy, and Assault. Each of these          The only exception is when a Clan unit selects
+classes has a unique set of requirements, which    the "Bid Down" upgrade.
+can be found on the formation card.
+                                                   Composition: This is the minimum and
+                                                   maximum number of BattleMechs, by weight
+                                                   class, allowed. A dash means there are no
+                                                   `mechs of this class allowed.
+
+                                                   Example: A Medium Lance must be made up of
+                                                   four Inner Sphere BattleMechs. It must contain
+                                                   at least 2 medium `mechs, may have up to 1
+                                                   heavy mech, and any number of light mechs (up
+                                                   to four `mechs in total, matching the unit
+                                                   count).
+
+                                                   21
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+FORCE VALUE                                         EXPERIENCE
+There are three components that make up the         Each formation has a unique experience ("XP")
+force value of a formation.                         track at the bottom of the formation card. The
+                                                    number in the hexagon along the XP track is
+Base Cost: This is a fixed cost per formation       referred to as the rank of the unit. Each rank
+and never changes.                                  will usually grant an increase to gunnery and
+                                                    piloting. This skill increase applies to every pilot
+XP Cost: This is the experience cost, which is      in the formation.
+determined by the number of experience points
+invested into the formation; this reflects the      The number in the hex at the top of each
+overall rank and skill level of the formation.      column reflects the FV cost required for a given
+                                                    level. This cost should be recorded in the "xp"
+Upgr Cost: This is the upgrade cost, which is       hex in the force value section of the card.
+determined by the number of upgrades taken on
+this formation. Most upgrades are classified as     Example: Aaron is building a medium lance. It's
+character, specializations, and support - though    base FV is 6. With no investment in XP, all the
+support upgrades are not fixed and thus not         pilots would have 4 gunnery and 5 piloting.
+tracked here..
+                                                    Aaron decides he wants to invest 3 XP into the
+On the formation card, there are three hexes to     formation. This will increase the gunnery to 2,
+fill in each of these base, xp, and upgr costs      piloting to 4. Aaron would then fill a "3" in the
+and a total hex to represent the complete cost      xp hex in the Force Value section, and the total
+of the formation; this is for ease of tracking.     Force Value of the formation would be 9 (6
+                                                    base + 3 xp). The lance would be considered a
+Simply add base+xp+upgr to get the total force      Rank 3 Medium Lance.
+value for a unit.
+
+                       xp                           Note: Remember that the XP track is different
+                                                    for each formation. The above example is for a
+     total base                                     Medium Lance.
+                      upgr
+                                                                                                      22
+ROSTER
+The roster section is a place to track the type of
+`mech, pilot name/callsign, and key primary and
+secondary skills for each unit in the formation.
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+UPGRADES                                           NCO (+1 FV)
+                                                   Choose one non-character pilot in the formation
+Each formation can be equipped with a variety of   to be the NCO; there can only be one NCO per
+features from special characters, specializations  formation. The NCO increases its individual
+& training, additional units, or modifications to  rank by 1 gaining the listed gunnery and piloting
+basic formation structure. These are               increases. This does not affect the rank of the
+collectively known as upgrades.                    formation.
+
+DFA Tip Upgrades are not mandatory.                An NCO also provides additional benefits to
+For new players and introductory games, we         morale. See the section on morale tests.
+recommend playing without character and
+specialization upgrades.                           OPTIONAL: Expert (+1 FV)
+                                                   Choose any pilot in the formation to be a expert
+CHARACTER ARCHETYPES                               (including a Commander or NCO); there can be
+A player may choose to upgrade certain pilots      a total number of experts equal to the formation
+to character archetypes.                           rank - 1. Each expert may choose one of the
+                                                   following areas of expertise:
+
+Commander (+1 FV)                                  TACTICIAN
+Choose one non-character pilot in the formation
+to serve as the commander; there can only be       Improve the initiative bracket of this unit by one.
+one commander per force. The commander
+increases its individual rank by 2 gaining all     COMMANDO
+listed gunnery and piloting increases. This does
+not affect the rank of the formation.              Reduce any penalty from the condition monitor by one
+                                                   and gain a +1 bonus to morale test rolls.
+A commander also provides additional benefits
+to morale. See the section on morale tests.        ENGINEER
+
+                                                   Weapons never jam and gain a +1 bonus to any roll for
+                                                   heat related shutdown and ammo checks.
+
+Example: Aaron decides to add a Commander          SCOUT
+to the medium lance he has been building. His
+lance is rank 3, so the commander's skills         Increase visibility range (in all conditions) and sensor
+would be based on the rank 5 column on the XP      range (all types) by 9".
+track (gunnery 2 and piloting 3). The total FV
+for the formation would increase to 10             RANGER
+(6+3+1).
+                                                   Increase the radius of ECM/AECM by 6". If this unit is
+                                                   stationary in cover, increase the cover bonus by one.
+
+                                                   23
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+SPECIALIZATION UPGRADES                            Skill bonuses and special abilities afforded by the
+Basic formations can choose to further             formation likewise apply to (and can be activated
+differentiate by selecting a specialization. Note  by) each pilot individually.
+that all formation requirements (such as TMM
+and role) must be met per the requirements.        The following section outlines the available
+All specializations cost +2 FV.
+                                                   specializations. Each entry contains the name,
+Note that specialization requirements (such as
+TMM must be met individually by every unit in      requirements and granted special abilities.
+the formation. Also note that TMM always
+refers to walk or jump TMM (never sprint).         name             requirements
+
+                                                   special ability
+
+COMMAND Specialization
+
+Requires: Heavy or Assault Formation  Rank 3+  Commander Upgrade
+Situational Awareness: Gain an additional +1 to initiative rolls.
+
+BATTLE Specialization
+
+Requires: Any Formation  Rank 2+  All units must be the same type and within 1 size category
+
+Coordinated Attack: If one unit in this formation is spotting for any other attacking units in this formation
+and the spotter does not attack, the attacking units may roll one extra dice on a single attack roll of their
+choice, discarding any one dice. The decision to roll an extra dice must be made before rolling.
+
+FIRE SUPPORT Specialization
+
+Requires: Medium, Heavy or Assault Formation  Rank 1+  All units must have long range M damage
+
+Fire Discipline: If one unit in this formation is spotting for any other attacking units in this formation and the
+spotter does not attack, the attacking units do not suffer the +1 penalty for indirect fire and may reroll any
+number of M dice they choose.
+
+                                                                                                                    24
+         death from above wargaming
+
+            battletech: override
+
+       FORCE BUILDING with STRIKE OPERATIONS
+
+DIRECT FIRE Specialization
+
+Requires: Medium, Heavy or Assault Formation  Rank 1+  All units must have long range damage
+Fire Fusillade: When two or more units in this formation deal damage to the same target in the combat
+phase, the target takes a +2 penalty to any PSR it makes this turn.
+
+STRIKE Specialization
+
+Requires: Light, Medium or Heavy Formation  Rank 1+  TMM 2+  0 Assault `Mechs
+Advanced Deployment: At the beginning of the mission, after all units have deployed but before turn 1
+begins, redeploy up to 6" in any direction (ignore terrain modifiers for purposes of this 6" move, though the
+final placement must be legal).
+
+SIEGE Specialization
+
+Requires: Assault Formation  Rank 2+  TMM 0 - 1  2+ Assault `Mechs
+Inexorable Advance: Units in this formation treat the PSR penalty for excessive damage as +1/10 damage
+(instead of +1/7 damage).
+
+RECON Specialization
+
+Requires: Light Formation  Rank 3+  TMM 2+  0 Medium 'Mechs
+Distracting Shot: When one unit in this formation deals damage to a target at short range in the combat
+phase, subsequent attacks from other units this formation are resolved against the rear arc of the target
+regardless of actual LOS.
+
+PURSUIT Specialization
+
+Requires: Light or Medium Formation  Rank 2+  TMM 2+  0 - 1 Heavy `Mechs
+Advanced Navigation: All units in this formation may ignore the first 2" of terrain penalties each movement
+phase (example: a unit moving through 5" of forest would only pay an additional +3").
+
+SWEEPER Specialization
+
+Requires: Light, Medium or Heavy Formation  Rank 3+  TMM 1+  0 Assault `Mechs
+Triangulation: If one unit in this formation is spotting for any other attacking units in this formation and the
+spotter does not attack, the attacking units may ignore partial cover and intervening terrain modifiers up to
++3 for that attack as long as the attack is not indirect. This ability does not affect LOS restrictions.
+
+                                                                                                          25
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+SUPPORT UPGRADES                                     Skills & XP
+Although BattleMechs are the focus of                Unlike BattleMech formations, support units
+BattleTech, they are often supported by tanks,       come with fixed piloting and gunnery skills;
+VTOLs, infantry, battle armor, and even              support units cannot be improved by investing
+aerospace fighters. Rather than managing             XP.
+these unit types as separate formations in
+Strike Operations, they are bought as an             Transports
+upgrade with a `mech formation.                      When transporting infantry and battle armor,
+                                                     there is no restriction on which units can be
+OPTIONAL: Limited Support                            carried by which transports other than the
+If using this optional rule, the total cost of       normal rules.
+support upgrades is limited to half the base
+cost of Inner Sphere formations and one              Example: Matt purchases two squads of battle
+quarter the base cost of Clan formations that        armor as part of a Light Lance upgrade, and a
+contain. Round up in both cases. This optional       pair of Maultier Hover APCs as part of an
+rule is recommended to prevent "spamming"            Assault Lance upgrade. During deployment,
+certain unit types.                                  Matt could choose to mount his Battle Armor
+                                                     squads in the Maultiers. During the game Matt
+Example: A Medium Lance (6 FV) could take up         could embark any legal units in the Maultiers.
+to 3 FV worth of support upgrades while a
+Medium Star (11 FV) could take 3 FV of support       Platoons and Squads
+upgrades.                                            An infantry platoon in BattleTech: Override can
+                                                     be as small as a single squad in Total Warfare,
+Support Units & Mission Rules                        though players should follow the sizes outlined in
+Units taken via support upgrades can contest,        Total Warfare (also found in a 'Mech lab tool like
+capture, and score objective points.                 MegaMek).
+
+Although they are an upgrade to the formation,       Support Packages
+support units are not considered part of the         Some support units - like infantry - come in
+formation itself. For example, a Battle Lance's      packages containing a specific mix of different
+Coordinated Attack special rule would not            unit types. The composition and requirements
+extend to support units. Each support choice is      are detailed in the entry.
+managed separately for purposes of initiative.
+They also count towards the total number of          For example, a Ground Division Support
+units in a force for purposes of special rules like  Upgrade contains a pair of foot platoons as well
+Pyrrhic Victory and can capture objectives per       as a pair of transports. All of this is included in
+the mission rules.                                   the listed upgrade cost of 1 FV.
+
+                                                     26
+                   death from above wargaming
+
+                   battletech: override
+
+         FORCE BUILDING with STRIKE OPERATIONS
+
+SUPPORT UNIT CATALOG
+
+LIGHT VEHICLE SUPPORT                            +1 FV                  VTOL SUPPORT                                                     +1 FV
+
+Composition: 1 Combat Vehicle                                           Composition: 1 Combat Vehicle
+
+   3       5        Inner Sphere tech base only                            3       5        Inner Sphere tech base only
+                    t, w, or h motive type                                                  v motive type
+Gunnery  Piloting   55 ton maximum per vehicle                          Gunnery  Piloting   35 ton maximum per vehicle
+
+HEAVY VEHICLE SUPPORT                            +2 FV                  LIGHT AEROSPACE SUPPORT                                          ** FV
+
+Composition: 1 Combat Vehicle                                           Composition: 1 Aerospace Fighter
+
+   3       5        Inner Sphere tech base only                            3       4        Inner Sphere or Clan tech base
+                    t, w, or h motive type                                                  45 ton maximum
+Gunnery  Piloting   100 ton maximum per vehicle                         Gunnery  Piloting
+                                                                                           **Inner Sphere aerospace fighters cost +2 FV
+                                                                                           **Clan aerospace fighters cost +3 FV
+
+SECOND LINE VEHICLE SUPPORT                      +2 FV                  MEDIUM AEROSPACE SUPPORT                                         ** FV
+
+Composition: 1 Combat Vehicle /                                         Composition: 1 Aerospace Fighter
+
+   3       5        Clan tech base only                                    2       4        Inner Sphere or Clan tech base
+                    t, w, h or v motive type                                                70 ton maximum
+Gunnery  Piloting   100 ton maximum per vehicle                         Gunnery  Piloting
+                                                                                           **Inner Sphere aerospace fighters cost +3 FV
+                                                                                           **Clan aerospace fighters cost +4 FV
+
+BATTLE ARMOR SUPPORT                             +1 FV                  HEAVY AEROSPACE SUPPORT                                          ** FV
+
+Composition: 1-2* Battle Armor Squad                                    Composition: 1 Aerospace Fighter
+
+3        3          Any tech base                                          2       3        Inner Sphere or Clan tech base
+                    up to six troopers                                                      100 ton maximum
+Gunnery Anti-Mech                                                       Gunnery  Piloting
+                   *2 squads in Alpha Strike only; 1 squad in Override                     **Inner Sphere aerospace fighters cost +4 FV
+                   and Classic BattleTech                                                  **Clan aerospace fighters cost +5 FV
+
+                                                                        OPTIONAL: Vehicle Formations
+                                                                        In some scenarios, one force may opt not to
+                                                                        field any BattleMechs or want to field vehicles in
+                                                                        larger numbers. In this case, follow the Light
+                                                                        Lance and Heavy Lance requirements for IS
+                                                                        vehicles and Medium Star and Heavy Star
+                                                                        requirements for Clan vehicles. Replace all
+                                                                        references to BattleMech with vehicles.
+
+                                                                        Vehicles do not need to be bought in pairs, and
+                                                                        can be given upgrades and specializations
+
+                                                                        provided they can meet the requirements. 27
+                   death from above wargaming
+
+                   battletech: override
+
+         FORCE BUILDING with STRIKE OPERATIONS
+
+GROUND SUPPORT                                      +1 FV  OPTIONAL: Support Choices as Characters
+                                                           In some cases, your campaign will feature
+Composition: 2 Platoons + 2 Transports                     heroic tank crews or bold aerospace pilots, in
+                                                           which case you may want them to upgrade
+Infantry Platoons                                          them as Commanders, NCOs or Experts.
+
+4        4          Inner Sphere tech base only            First, increase the base cost of the support
+                    foot platoons only                     choice by +1 FV.
+Gunnery Anti-Mech   any platoon weapon type
+                                                           When advancing the unit further (before or
+Transports          Inner Sphere tech base only            during the campaign) find the starting/base
+                    t, w, or h motive type                 gunnery and piloting of the support upgrade on
+   4       4        maximum 25 tons/transport              the XP track. Each incremental advance beyond
+                    minimum 3 tons cargo space/transport   that point costs +1 FV.
+Gunnery  Piloting
+                                                           Note: This optional rule does is not intended for
+AIRBORNE SUPPORT                                    +1 FV  use with support choices that contain multiple
+                                                           units. Use at your own risk!
+Composition: 2 Platoons + 2 Transports                     Example: Rick has a Demolisher Tank (a Heavy
+                                                           Vehicle Support upgrade), which cost 2 FV and
+Infantry Platoons                                          has base skills of 3 gunnery and 4 piloting.
+                                                           Rick wants the Demolisher to be a character
+4        4          Inner Sphere tech base only            unit which will increase the base cost by +1 FV.
+                    foot or jump platoons                  He wants to give the Demolisher an NCO which
+Gunnery Anti-Mech   any platoon weapon type                costs an additional +1 FV.
+
+Transports          Inner Sphere tech base only            Rick could make it a 2/3 for another +2 FV (a
+                    v motive type only                     grand total 6 FV). Perfect for his campaign!
+   4       4        maximum 30 tons/transport
+                    minimum 3 tons cargo space/transport                                                     28
+Gunnery  Piloting
+
+SPECIAL OPS SUPPORT                                 +1 FV
+
+Composition: 4 Platoons
+
+2        3          Inner Sphere or Clan tech base
+                    any platoon motive type
+Gunnery Anti-Mech   any platoon weapon type
+
+SOLAHMA SUPPORT                                     +1 FV
+
+Composition: 2 Platoons + 1 Transport
+
+Infantry Platoons
+
+4        4          Clan tech base only
+                    foot platoons only
+Gunnery Anti-Mech   any platoon weapon type
+
+Transports          Clan tech base only
+                    t, w, or h motive type
+   4       4        maximum 30 tons/transport
+                    minimum 3 tons cargo space/transport
+Gunnery  Piloting
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+MISCELLANEOUS UPGRADES                            OPTIONAL: BattleMech Support
+                                                  It is not uncommon for narratives to depict
+Bid Down (variable FV)                            forces consisting of a pair BattleMechs
+Since clan stars can have a high force value,     supported by vehicles - or a lone OmniMech
+this upgrade serves as a method to bring less     against all odds. This optional rule provides a
+than a full star on a mission. This upgrade is    way to purchase BattleMechs individually. It is
+unique in that it can be added or removed after   not as cost efficient as purchasing units as a
+the complete formation is assembled (ex during    formation, and so should not replace the
+the drop declaration step - see the DFA           standard Strike Operations method.
+campaign or mission documents for details).
+                                                  When advancing a Lone Wolf unit, use the
+Choose a formation with a Clan tech base.         advancement table of the corresponding
+Reduce the unit count to 3 BattleMechs for that   formation listed in the table below, but halve the
+formation; this does not affect the composition   cost (round up). For mixed tech units, base it
+requirements.                                     on the unit's tech base.
+
+In addition, reduce the base FV cost of the       This miscellaneous upgrade is purchased like a
+formation by halving the original base FV (round  formation and can be improved with XP
+up), and adding 1. The following table outlines   advancements and given support upgrades. A
+the costs for Bid Down Stars.                     BattleMech support choice cannot be given any
+                                                  other upgrades
+
+Note that Bid Down stars still have the same
+costs associated with XP and upgrades even
+though there are less units. This is intentional.
+
+If you are using the optional Support Unit
+Limitations rule, the limit is based on the new,
+Bid Down FV (said differently, Bid Down stars
+can take less support units than a full star).
+
+                                                                                                           29
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+Example (with formation): Ben has built a deadly  OPTIONAL: Cross Tech (-1 to +1 FV)
+Heavy Fire Support Lance supported by a pair of   In the BattleTech lore, it is not uncommon to
+Condor Hover Tanks. He has spent 16 FV (rank      see a Clan OmniMech amongst Inner Sphere
+2, CO and NCO character upgrades, fire            forces, Clan Stars with Inner Sphere
+support specialization plus two light vehicle     BattleMechs, or mixed-tech machines stalking
+support choices).                                 the battlefield.
+
+His opponent is playing a 20 FV list, and Ben     If this optional rule is in use, any Inner Sphere
+would like to match him. He decides that a pair   lance may swap a unit to mixed- or Clan tech
+of light harassing mechs would be perfect to      unit for the cost of +1 FV.
+support his hovercraft and adds a two individual
+rank 2 Wolfhounds.                                A Clan star may swap a unit to Inner Sphere
+                                                  tech for -1 FV. Clan stars may swap a clan unit
+Each Wolfhound would cost 2 FV. A light mech      for a mixed tech unit at no cost/benefit.
+under the BattleMech Support optional rule
+costs 1 FV, and a rank 2 XP advancement           You cannot upgrade units already affected by
+would cost an additional 1 FV (2 * ½ = 1).        this upgrade, and it does not change any other
+                                                  requirements for the unit other than the tech
+Example (without formation): Dave is building a   base.
+corporate defense force for a small 10 FV
+game. His corporation is tiny, so they wouldn't   Both players should agree to the maximum
+have the resources for an entire lance of         number of swaps per force or per formation.
+BattleMechs. Dave decides the centerpiece of      This could be era dependent, and DFA
+his force will be the trusty Centurion CN9-A,     recommends a maximum of 1 era-appropriate
+supported by the ubiquitous Locust. The           upgrade (or two downgrades) per formation
+'mechs will be supported by infantry and          post 3055.
+transports, a few tanks, and an attack VTOL.
+Dave's force would look like this:
+
+x1 Centurion CN9-A (Rank 2)         2 FV
+x1 Locust LCT-1V (Rank 0)           1 FV
+x2 Bulldog Medium Tanks             4 FV
+x1 Striker Light Tank               1 FV
+x1 Ground Support                   1 FV
+x1 Air Support                      1 FV
+
+Note that Dave and his opponent are not using
+
+the Limited Support optional rule.                32
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+FORCE BUILDING EXAMPLE                            Thom has allocated 10 FV so far... 8 for the
+                                                  base formation and 2 for rank advancement.
+The following section will walk through creating
+a force suitable for a game of BattleTech:        [5] Add Upgrades
+Override.                                         Thom gives his Thug the Commander upgrade
+                                                  (+1 FV). The Thug's pilot is upgraded to
+Initially, players should agree on both an FV     gunnery 2 / piloting 4.
+maximum for each force and an era of play.
+Players can track forces using the Strike Ops     Thom also decides to spend +2 FV on the Battle
+formation and roster cards, but this is entirely  Lance specialization since his lance meets the
+optional.                                         requirements. Everything so far has cost Thom
+                                                  13 FV, leaving him with 7 FV to spend.
+[1] Set a Force Value Maximum and Era
+Aaron and Thom decide to play a 20 FV game        To round out his force, Thom selects two heavy
+in the late Succession Wars era.                  vehicle support choices (2x2 = 4 FV) and
+                                                  chooses Ontos Heavy Tanks, which meet the
+[2] Force Planning                                requirements. He also has a couple of Striker
+Thom wants to use a tough Inner Sphere lance      Light Tanks he wants to put on the table; since
+featuring his newly painted Catapult and Thug     these would fit in the light vehicle support
+models. Preferably the lance would be backed      choice, they cost 1 FV each for a total of 2 FV.
+up by some tanks and airborne infantry.
+
+[3] Pick Base Formations                          Thom also adds an airborne support choice (1
+After looking at the lance compositions, Thom     FV) which allows him to choose two foot or jump
+decides a Heavy Lance will best suit his needs.   platoons with two VTOLS up to 30 tons each.
+Thom must have at least 2 heavy `mechs to         He picks two Jump SRM Platoons and a pair of
+meet the lance requirements, so in addition to    Kestrel VTOLs to carry them.
+the Thug and Catapult, he chooses a Marauder
+and a Cataphract. Thom should also pick           Thom has spent a total of 20 FV.
+variants for all of these `mechs at this time.
+                                                  All that is left for Thom to do is print off the
+[4] Set Experience Level                          record sheets for the units and optionally fill in
+Thom decides to upgrade his formation to a        his formation card if he wants to track it over
+rank 2 Heavy Lance. Each of the pilots in this    the course of a campaign, etc. This is not
+formation are improved to gunnery 3 and           mandatory and is completely up to the player.
+piloting 4.
+
+                                                  31
+death from above wargaming
+
+battletech: override
+
+FORCE BUILDING with STRIKE OPERATIONS
+
+FORCE BUILDING EXAMPLE                            The formation cards (free to download) can be
+                                                  printed and used to track the units, XP rank,
+In the above example, Thom was able to quickly    skills, and character upgrades of a formation -
+pull together a combined arms force consisting    this is particularly useful for longer-running
+of 4 BattleMechs, 4 tanks, 2 VTOLs, and 2         campaigns where formations might advance or
+infantry platoons. A force roster can help to     gain/lose units.
+keep track of relevant stats and total FV costs.
+
+This formation card is what Thom's lance would look like from the Force Building Example on the
+prior page.
+
+                                                                                                           32
+UNIT CONVERSION & EQUIPMENT
+               death from above wargaming
+
+               battletech: override
+
+               UNIT CONVERSION & EQUIPMENT
+
+OVERVIEW                                                               Light/Active/Bloodhound Probes
+                                                                       Probes allow units to detect enemy units farther
+MechWarrior: Destiny contains a robust set of                          away than normal sensors. See the "Sensor
+rules for converting units from Classic                                Range" chart.
+BattleTech (aka Total Warfare) to the
+BattleTech: Override system.                                           OPTIONAL: Advanced Detection
+                                                                       Units with probes reduce any penalties
+Although the rules in MechWarrior: Destiny                             associated with weather, partial cover, and
+have quite a few pieces of equipment covered,                          intervening terrain by 1 when making an attack
+there are several that were not included in the                        against a target within sensor range. This
+final release.                                                         includes physical attacks. Additionally, probes
+                                                                       can see targets up to 4" through intervening
+The DFA Override Card Generator has additional                         terrain, instead of the usual 3".
+weapons and equipment out beyond the Clan
+Invasion, and we have also devised some                                ECM
+additional Battlytics®-driven rules for things like                    ECM equipped units create a 6" disruption
+NARC, Artemis FCS. and XL engines (see the                             sphere. C3 networks passing through this
+section on Critical Hits).                                             bubble are disrupted per the rules in Alpha
+                                                                       Strike. Additionally, Artemis Guided missiles
+SENSORS                                                                firing through an ECM bubble lose the special
+When playing with fog of war, sensors can be a                         rules for Artemis missiles (4s and 5s count as
+powerful advantage. You can use the optional                           a missed cluster). Similarly, NARC beacons do
+rules for Concealing Unit Data in the Alpha                            not function within an ECM bubble.
+Strike: Commander's Edition, along with the
+following sensor ranges:                                               Angel ECM
+                                                                       In addition to standard ECM rules, the Angel
+SENSOR RANGE                                                           ECM treats streak missile attacks as normal
+                                                                       missile attacks (they do not automatically
+               ------------------------ versus ----------------------  confirm M dice) firing through or into the Angel
+                                                                       ECM bubble.
+Sensor         Standard ECM AECM
+                                                                       C3 Systems
+Standard       12"  12"  12"                                           Follow the rules in Alpha Strike for various C3
+Light Probe                                                            systems and how they interact with ECM.
+Beagle/Active  18"  12"  12"
+Bloodhound                                                                                                               34
+               21"  12"  12"
+
+               30"  30"  12"
+
+DFA Tip We use weather, blip counters,
+and hidden record cards when employing these
+rules. The blip counters are numbered so the
+owning player can keep track of which blip
+corresponds to which unit.
+death from above wargaming
+
+battletech: override
+
+                 UNIT CONVERSION & EQUIPMENT
+
+ARTEMIS IV FIRE CONTROL SYSTEM                   rules for TAG and Light TAG. This interacts
+When firing missiles equipped with an Artemis    with all the Alpha Strike rules with respect to
+IV FCS, you count any result of 4 on the M dice  calculating a target number. However, like
+as a 3.                                          Total Warfare, TAG is fired in its own phase,
+                                                 before any other attacks are made.
+ARTEMIS V FIRE CONTROL SYSTEM
+When firing missiles equipped with an Artemis    Note on M Dice: In some cases, a player may
+V FCS, you count any result of 4 or 5 on the M   exceed their maximum damage via multiple M
+dice as a 3.                                     dice. In this case, apply the biggest groups
+                                                 towards the maximum first, and reduce any
+Note that you may not group any Artemis-guided   remaining damage to meet the maximum.
+missiles with non-Artemis missiles on the same
+TIC, but you may group Artemis-guided missiles   Example: Kevin's Archer fires a TIC containing
+with other direct fire (non "M dice") weapons.   twin LRM-15s which deals 2+M6 (10). Kevin
+                                                 hits, rolls six M dice to confirm and gets
+APOLLO FIRE CONTROL SYSTEM                       1,1,2,3,3,5. This would total 12 damage
+When a unit with Apollo FCS fires a TIC          (2+1+1+2+3+3) - two points over his maximum.
+containing only MRMs, reduce the targeting       Kevin would choose the biggest groups first and
+number by 1 at all ranges. This is already       deal 2 base damage + groups 3, 3, 2 to reach
+calculated for you in the DFA Card Generator.    the maximum of 10.
+
+NARC
+NARC beacons follow the same "to hit" rules as
+a normal weapon. Once a target is "NARC'd",
+any attack against that target may reroll the M
+dice if a 4+ is rolled. If an ammo critical is
+rolled in a location that only contains NARC
+ammo, it does not deal damage or destroy the
+unit. NARC beacons do not stack with Artemis
+and NARC beacons do not apply to artillery.
+
+There is no need to track the location of a
+NARC on the target. Once a target is NARC'd,
+they remain NARC'd until the end of the
+mission.
+
+TAG & Light TAG
+
+Follow the Alpha Strike: Commander's Edition     35
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+MASC & SUPERCHARGER                               ACTUATOR ENHANCEMENT SYSTEM (AES)
+Use the Alpha Strike conversion rules for         If the AES is mounted in the arms, then any TIC
+calculating a speed adjustment for units          with exclusively arm mounted weapons and
+equipped with either MASC or a Supercharger       punch/melee weapon attacks benefits from a -1
+(x1.25).                                          to-hit bonus. When mounted in the legs, the
+                                                  unit benefits from a -2 bonus to piloting skill
+Double Equipped                                   rolls and a -1 to-hit bonus to kicks.
+If a unit is equipped with both MASC and a
+Supercharger, follow the rules in Alpha Strike    ARMORED COMPONENT
+(x1.5).                                           Ignore the first critical hit to a location with an
+                                                  armored component.
+OPTIONAL: Catastrophic Motive Failure
+If a unit equipped with MASC or a Supercharger    CASE II
+takes a leg actuator critical hit, their move is  When ammunition protected by CASE II in the
+reduced to 1. If their move was already 1, then   torso explodes, remove any remaining rear
+it is reduced to 0.                               armor, and gain 1 heat. If ammo protected by
+                                                  CASE II is in any other location, gain 1 heat and
+TRIPLE STRENGTH MYOMER (TSM)                      remove any remaining armor (e.g., in the case
+When the unit has 2 or more heat, increase        of a thru-armor critical). Damage from CASE II
+the unit's walk speed by +2, run speed by +3,     does not generate additional critical hits.
+and double all physical attack damage.
+Additionally, the unit does not suffer a          VEHICLE CASE
+movement penalty from heat when it reaches 2      When ammunition protected by CASE in a
+heat. This means the 'Mech still takes a penalty  vehicle explodes, remove all remaining rear
+when at only 1 heat. If a 'Mech is using a        armor and the vehicle suffers a "crew stunned"
+Supercharger with TSM, always apply the TSM       critical hit.
+bonus afterwards, following the method in Alpha
+Strike.                                           WATCHDOG CEWS
+                                                  A watchdog system will be listed as an Active
+PARTIAL WING                                      Probe and ECM on the record card. Follow the
+Light and medium 'Mechs gain +2 jump              rules listed for these two systems.
+movement, while heavy and assault 'Mechs gain
++1 jump movement. All units equipped with a       HEAVY DUTY GYRO
+Partial Wing increase their total sinks by 1.     Ignore the first gyro critical hit to this `Mech.
+                                                  Instead of filling in the circle, mark it with a
+AMS & LAMS                                        slash to note the first ignored critical hit.
+Treat LAMS as AMS, which can be found in the
+MechWarrior: Destiny rules.                                                                         36
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+IMPROVED JUMP JETS                                    HARDENED ARMOR
+Improved Jump Jets function like standard        Reduce the damage taken from all attacks by
+Jump Jets, but do not build up any heat when     50% (round final damage down to a minimum of
+used.                                            zero). Critical hits against a unit with Hardened
+                                                 Armor must be confirmed on a 10+ (not 8+).
+     REFLECTIVE ARMOR
+Reduce the damage and heat taken from any        Reduce the 'Mechs sprint move by 1. Apply
+TICs containing Laser, PPCs, Plasma Weapons      this reduction before any other speed
+and/or Flamers by 2, to a minimum of 1.          adjustments such as MASC or a Supercharger.
+                                                 Additionally, units with Hardened armor always
+     REACTIVE ARMOR                              take a +1 penalty to all piloting skill rolls.
+Reduce the damage taken from any TICs
+containing LRM, MRM, SRM, ATM, and/or                 FERRO-LAMELLOR ARMOR
+MMLs by 2, to a minimum of 1.                    Reduce the damage taken from all attacks by
+                                                 20% (round final damage down to a minimum of
+     BALLISTIC REINFORCED ARMOR                  zero).
+Reduce the damage taken from any TICs
+containing LRM, MRM, SRM, ATM, MMLs,             ROUNDING
+Gauss, ACs, LB-X, UACs, RACs and/or HAGs         Note that when damage rounding for Ferro-
+by 2, to a minimum of 1.                         Lamellor and Hardened Armor, you round
+                                                 down. This means attacks dealing 1 point of
+     STEALTH ARMOR                               damage will be reduced to 0 damage, which
+Follow the Stealth (STL) rules in the Alpha      cannot generate critical hits, injure pilots/crew,
+Strike for adjusting the targeting modifier.     or trigger piloting/control checks.
+Reduce the final number of sinks (after coolant
+pods) by 2. This reduction is applied            Note: In addition to being listed in the equipment
+automatically in the DFA Card Builder.           section, special armor types in the DFA Card Builder
+                                                 can be easily identified by the color or markings of their
+                                                 pips, which are noted next to the entries above.
+
+                                                 37
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+COOLANT PODS                                         COMPOSITE STRUCTURE
+Coolant Pods do not show up in the equipment         Halve the TW structure before converting to the
+section, but rather factor directly into the unit's  BattleTech: Override value. This will be
+dissipation (sinks) on the record card.              automatically reflected in the card generator.
+
+Use the following steps to determine the             REINFORCED STRUCTURE
+additional cooling capacity of a unit with Coolant   Double the TW structure before converting to
+Pods:                                                the BattleTech: Override value. This will be
+                                                     automatically reflected in the card generator.
+1. Determine the maximum amount of extra
+      cooling capacity by multiplying the number of  SMALL COCKPIT
+      heatsinks by the number of coolant pods (a     Apply a +1 penalty to all PSRs.
+      double heatsink still only counts as one).
+                                                     TORSO MOUNTED COCKPIT
+2. Divide this number by 10, do not round in this    'Mechs with a torso mounted cockpit can
+      step.                                          survive head destruction, but instead cannot
+                                                     shoot and are immediately considered crippled.
+3. Divide the result in step 2 by 5, and round       Torso hits never damage the pilot. If the `Mech
+      normally to a minimum of 0.                    takes an ammo critical to the Torso, regardless
+                                                     of CASE, the pilot is killed. If the ammo critical
+4. Add 1 to the result.                              is rolled, but no ammo is onboard, roll again as
+                                                     normal, but if the reroll is also a 1, the pilot is
+5. Add the result from step 4 to the base sinks      killed and the 'Mech is considered destroyed.
+      for the unit.
+                                                     PULSE LASERS
+Example: The Supernova 5 has 24 double               Follow the rules found in MechWarrior: Destiny.
+heatsinks and 4 coolant pods. Here are the           The modifiers are already applied in the DFA
+calculations by step:                                Override Card Builder.
+
+1. 24 x 4 = 96
+2. 96/10 = 9.6
+3. 9.6/5 = 1.92 rounded up = 2
+4. 2+1 = 3
+5. 48/5, round = 10 + 3 = 13
+
+UNDERWATER MANEUVERING UNIT (UMU)                    TARGETING COMPUTER
+Treat UMU exactly as jump jets when a 'Mech is       Follow the rules found in MechWarrior: Destiny.
+completely submerged, except that a Death            The modifiers are already applied to the
+From Above attack may not be executed.               applicable weapons in the DFA Card Builder.
+                                                     Note that if you group ineligible weapons with
+MECHANICAL JUMP BOOSTERS                             eligible weapons on the same TIC, the bonus
+Treat mechanical jump boosters exactly as jump       from the targeting computer is lost.
+jets, except they build up NO heat and may not
+be used to execute a Death From Above attack.                                                          38
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+ADVANCED WEAPONS                                    His shot hits, but now needs to confirm his
+                                                    clusters. He rolls 6d6 (for C6) and rolls a 1, 2,
+Several weapons have been added to the              3, 3, 5, 6. Four of the clusters hit and two
+BattleTech: Override system that are not found      miss. He needs to roll five locations (each
+in the MechWarrior: Destiny rulebook. These         dealing 1 damage).
+weapons can be found in the DFA Override Card
+Builder. Those rules are described in this          Note: LB 2-X intentionally does not have a C
+section.                                            value to account for minimum damage.
+
+VARIABLE DAMAGE WEAPONS                             OPTIONAL RULE: Buckshot
+Some weapons do different damage at different       After confirming clusters, combine the C
+ranges. These weapons are expressed like:           and/or M damage into groups of 2 damage. In
+                                                    the above example, Aaron would only roll three
+SNPPC 4|3|2                                         locations (1, 2, 2 damage) as the 4 clusters
+                                                    would group into two 2-point groups. If five
+This means at point-blank and short range, the      clusters hit, it would group into 1, 2, 2 and 1.
+Snub-Nose PPC does 4 damage. At medium
+range, it does 3. At long and extreme ranges,       Note: the BASE damage is never grouped.
+it does 2 damage. The SNPPC cannot deal
+damage at extreme range, but the pattern            CALCULATIONS
+applies such that the third number listed applies   To determine the damage value of a TIC
+to both long and/or extreme range.                  containing a cluster weapon, use the following
+                                                    steps in the example below:
+
+CLUSTER WEAPONS                                     Assume the following TIC: LB 5-X, erLLas
+Some weapons - notably LB-X and HAGs - fire
+submunitions that scatter across the target.        1. Sum the TW damage for the entire TIC (13),
+Cluster weapons are expressed like:                 divide by 3, round up (5)
+                                                    2. Sum up only the cluster weapons TW
+LB 20-X 1+C6                                        damage (5) and divide by 3, round up (2)
+                                                    3. Subtract the result from Step 2 from Step 1
+C dice may be automatically added as damage         (5-2 = 3); this is the base damage
+when slug fired (in this case, dealing 7 damage     4. Add the number of cluster weapons (1) to
+to one location), or optionally may be fired as     the base damage (3+1=4)*
+clusters. If you choose to fire clusters, you must  5. Subtract the number of cluster weapons
+confirm the clusters on 3+ and then deal that       from the result in step 2 (2-1=1); this is the C
+many 1-point damage groups.                         number (C1)
+                                                    6. Concatenate 4+C1
+
+Example: Aaron is firing a TIC with an LB 20-X *allows for minimum damage of 1 on all cluster weapons
+
+(1+C6) and declares he is firing cluster rounds.                                                       39
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+SPECIAL RULES: ONE SHOT WEAPONS (OS)                To determine the damage of a rapid-fire
+TICs denoted with OS may only be used once          weapon, simply use its base damage value.
+per game. OS weapons can only be grouped            The exception here is RACs.
+with other OS weapons.
+                                                    SPECIAL RULES: RACs
+SPECIAL RULES: HAGs                                 When calculating the TW damage value of
+HAGs can only be fired as clusters. HAGs can        RACs, use the following:
+only be grouped with other HAGs.
+                                                    RAC/2 base TW = 3
+SPECIAL RULES: SILVER BULLET GAUSS                  RAC/5 base TW = 8
+Silver Bullet Gauss can only be fired as clusters.
+                                                     DFA Design Note These numbers account
+RAPID-FIRE (RF) WEAPONS                              (rounded) for the average calculated damage
+Some weapons can optionally fire twice with a        after factoring in cluster hits of RACs fired at
+risk of jamming. Rapid-fire weapons can only be      2 and 5 shots - but also factors in the change
+grouped with other rapid-fire weapons, and the       in hit probability on the second round.
+entire TIC is noted with a "(RF)" tag like this:
+                                                    SPECIAL RULES: RE-ENGINEERED LASERS
+x2 UAC/5 (RF)                                       When dealing damage from a TIC that only
+                                                    contains re-engineered lasers, ignore any
+If rapid fire is declared, the entire TIC may be    benefits the target may have for special armor.
+fired twice. Rapid fire must be declared at the
+beginning of that unit's combat phase. When         STREAK MISSILES
+rapid firing a TIC, you make two separate           Streak missiles automatically confirm all M dice
+attacks - roll to hit and location twice, and the   up to the maximum damage, using the smallest
+unit builds up twice the amount of the TIC's        number of groups possible.
+listed heat.
+                                                    Note: Steak LRMs cannot indirectly fire.
+Rapid firing can also jam the weapon systems.
+Any unmodified to-hit roll of 2 on the second       MELEE WEAPONS
+attack only jams the weapon, which disables         Each melee weapon follows the rules for
+the entire TIC for the remainder of the game        punching but must be placed on a TIC. Always
+                                                    using the piloting skill when making a physical
+Example: Thom is rapid firing the RAC/5 (3          attack with a melee weapon.
+damage, 1 heat) on his Sentinel. He hits the
+target and rolls for location normally dealing 3    Hatchet: Tonnage/15
+damage. He rolls for his second shot and
+misses. Thom builds up 2 total points of heat.      Sword:  Tonnage/30 and -2 TN
+
+                                                    Mace:   Tonnage/12 and +1 TN
+
+                                                    Claws:  Tonnage/20 and +1 TN  40
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+ARTILLERY                                          Artillery Heat
+Artillery conversion is not done by straight TW    Use the normal method for calculating Override
+damage. In order to balance the damage             heat levels for artillery pieces.
+output of artillery with the reduced amount of
+armor in the BattleTech: Override system, all      Artillery Damage Table
+artillery uses several M dice to "splash" the
+damage across multiple locations.                                          Damage
+
+Follow all rules in the Alpha Strike:              Piece           1" Blast        3" Blast
+Commander's Edition for using artillery,           Arrow IV       4+M2 (7)              -
+including interaction with TAG, POI attacks,       Long Tom       3+M5 (10)            3
+modifiers (+4 at all brackets), limitations of     Sniper         2+M4 (7)              -
+artillery cannons, and so forth.                   Thumper        2+M3 (5)              -
+
+There are a few key differences/clarifications:    Long Tom Cannon 3+M3 (7)        -
+
+1. Remember to halve the blast radius, as          Sniper Cannon  2+M2 (4)         -
+     Alpha Strike is played in a 2:1 scale, and
+     Override is played in a 1:1 scale.            Thumper Cannon 1+M2 (2)         -
+
+2. Artillery cannot be fired at point blank        Remember that artillery only scatters on a
+     range.                                        miss.
+
+3. Only the Long Tom has a blast radius            TIC ASSIGNMENT & MAXIMUMS
+     bigger than 1" and as such, reduces the
+     damage for any targets that are wholly        The MechWarrior: Destiny rules note that
+     beyond the 1" diameter blast.                 certain groupings of weapons can imbalance
+                                                   gameplay and it is ultimately up to the Game
+4. If any part of the unit's base is caught in     Master to decide which groupings are allowed.
+     the blast radius it takes the damage listed
+     in the Artillery Damage Table.                In that regard, BattleTech: Override limits the
+                                                   total base damage of any single TIC to 5 with
+ DFA Design Note In one of our playtest            a max of (14). Base damage is the first
+ Battle Reports, we found the direct damage        number of damage listed plus any C dice (since
+ (to a single location) of artillery pieces to be  in most cases they can be slug fired).
+ overwhelmingly powerful - especially with a POI
+ attack that ignores TMM. In this regard, we       For example, 7+M10 (22) is NOT a legal TIC as
+ felt the M dice mechanic was a good balance.      the base damage exceeds 7 and the maximum
+                                                   damage exceeds 14.
+
+                                                   Single weapons that exceed a base damage of 5
+                                                   (e.g., Heavy Gauss) can still be assigned
+                                                   to their own TIC.
+
+                                                                                               41
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+This is meant to balance gameplay as all          HEAD ARMOR
+weapons on the same TIC hit a single location
+(but could represent the mechanical limitations   Use the following chart to determine HD armor:
+of interlock circuits).
+
+ARMOR CONVERSION                                                  Pips
+
+MechWarrior: Destiny calculates the torso         NON-BATTLEMECH ARMOR DIVISOR
+armor from the center torso only, ignoring the
+side torsos. In addition, there is no concept of  To bring other units in-line with the conversion
+rear armor on 'Mechs, which is an important       armor loss of BattleMechs, divide all non-mech
+part of both Classic BattleTech and Alpha         armor locations by 4 instead of 3. This includes
+Strike.                                           Battle Armor but has no effect on Infantry.
+
+TORSO ARMOR                                       Example: Aaron is converting the armor on his
+Some `Mechs have particularly weak side toros     Scorpion Light Tank. It has a front armor value
+and overly benefit from this conversion;          of 16, so it would have 4 points of BattleTech:
+conversely units with strong side torsos tend to  Override armor (16/4) .
+lose out.
+                                                  AEROSPACE DAMAGE THRESHOLD
+To rebalance this, we use the following formula
+to calculate torso armor:                         Damage Threshold (DThr) for fighters is
+                                                  calculated by adding nose, aft, and one wing's
+(CT+LT+RT) / 6                                    armor together, and dividing the result by 30,
+                                                  rounding normally. Note that this is not how
+round up or down to the nearest whole number      MechWarrior: Destiny handles threshold, but
+                                                  this formula blends Classic and Alpha Strike.
+REAR ARMOR
+In order to calculate the rear armor for          WEAPON UPDATES
+BattleMech units, use the following formula:
+                                                  Some weapons have additional minor changes
+(CTr+LTr+RTr) / 6                                 to better reflect their capabilities in BattleTech:
+                                                  Override.
+round up or down to the nearest whole number
+
+Note that rear armor will take damage if the      Extended Range Medium Lasers (erMLas)
+torso is hit and one of the following is true:    Increase the TW long range value for the Inner
+                                                  Sphere erMLas to 13.
+- an attacker draws line of sight through the
+    rear facing of the unit's base                Var Speed Medium Pulse Laser (vspMPLas)
+
+- a POI attack lands in the target's rear arc     Increase the medium range value for the  42
+
+                                                  vspMPLas to 6.
+death from above wargaming
+
+battletech: override
+
+UNIT CONVERSION & EQUIPMENT
+
+CONVERTING WEAPON RANGES
+
+BattleTech: Override uses a simple "bracket"
+system to determine the base modifier for a
+weapon; this can be further modified per the
+rules (e.g., by the pulse quality).
+
+Always use the Classic/Total War range
+numbers as the input.
+
+Point Blank (PB)
++4: if the min range value is 4 or more
++2: if the min range value is 1 to 3
++0: if the min range value is 0
+
+Short (S)                                      HIT LOCATIONS
++2: if the min range value is 4
++0: all other weapons                          Note that hit locations for combat vehicles
+                                               (including VTOLs) and fighters (aerospace and
+Medium (M)                                     conventional) have been changed.
++4: if the med range value is 4 to 5
++2: if the med range value is 6 to 12
++0: if the med range value is 13 or more
+
+no M value if med range is less than 4
+
+Long (L)                                                            /
++4: if the long range value is 13 to 18
++2: if the long range value is 19 to 30                            /
++0: if the long range value is 31 or more
+                                               *follow the rules for Floating Critical on a TAC (through-armor critical)
+no L value if long range is less than 13
+                                               The updated hit locations can be found on the
+Extreme (X)                                    record cards created by the DFA Override Card
++4: if the long range value is 19 to 24        Generator.
++2: if the long range value is 25 or more
+                                                                                                 43
+no X value if long range is less than 19
+
+note that extreme range is calculated from TW
+long range; this is intentional.
+death from above wargaming
+
+battletech: override
+
+APPENDIX: QUAD BATTLEMECHS
+
+OPTIONAL: Advanced Quad 'Mechs (Quads)              Leg Loss
+For simple gameplay, quadruped BattleMechs -        Each time a quad 'mech loses a leg it falls over
+or 'mechs with four legs - can be treated the       automatically. Follow the normal rules for falling.
+same as regular BattleMechs with a different
+armor diagram. However, these optional rules        Leg Loss: First Leg
+provide another level of differentiation for quad   If the quad 'mech hasn't already taken a motive
+'mechs.                                             crit, then it takes one at this point. However, it
+                                                    can stand up and move. Note that it needs to
+Stable Platform                                     make a PSR to stand up in this case and breaks
+Quad 'mechs gain -2 to pilot skill rolls (PSRs)     the normal rules for standing after losing a leg.
+due to the inherent stability of their mechs.
+They can go prone / stand up as normal and          Leg Loss: Second Leg
+suffer no penalties to fire while prone. If the     When the quad 'mech loses its second leg, it
+mission has any terrain that tests for bogging      acts just like a bipedal 'mech that has lost a leg.
+or becoming stuck, quad mechs receive a             It can no longer stand up and can only crawl.
+bonus -1 to PSRs to avoid this. These bonuses
+are lost once the mech loses any leg.               Leg Loss: Third Leg
+                                                    When the quad 'mech loses its third leg, there
+No Arms                                             is no change.
+Quad 'mechs lack arms, and instead have four
+legs. Quad 'mechs cannot make punch attacks,        Leg Loss: Fourth Leg
+but they can kick in any direction while they have  When the quad 'mech loses its final leg, it acts
+all four legs. Per usual, the 'mech cannot make     just like a bipedal mech that has lost both legs
+a kick attack if it has fired a weapon mounted      and becomes immobilized
+on one or more legs.
+
+                                                    44
+death from above wargaming
+
+battletech: override
+
+APPENDIX: SPECIAL AMMUNITION
+
+GENERAL RULES                                        Flechette
+                                                     When dealing damage conventional infantry
+Special ammunition is an optional set of rules       units, TICs with a weapon using this ammunition
+available to players; both players should agree      deal an additional 1d6 damage. When dealing
+to use special ammunition in their game.             damage to all other units, halve all damage on a
+                                                     successful hit for the entire TIC (round down) to
+When equipping special ammunition, note it           a minimum of 0.
+clearly on the record card as well as which
+weapon it is associated with. A unit may only        Precision
+take ONE type of special ammunition.                 Apply a -1 bonus to hit rolls for TICs with a
+                                                     weapon using this ammunition. If an attack
+Weapons equipped with special ammunition             using this ammunition hits, apply +1 damage for
+cannot be combined on a TIC with weapons that        each weapon in the TIC using this ammunition.
+are not using the same special ammunition.
+                                                     Tracer
+Weapons equipped with special ammunition             Remove any penalties associated with low light
+may still fire "standard" ammunition at any time,    conditions (dusk/dawn) and reduce all other
+but the ammunition used must be declared             darkness modifiers by 1. Note this applies to all
+before the attack roll is made.                      attacks made by this unit, and not just attacks
+                                                     made by the TIC with the weapon using this
+AUTOCANNON MUNITIONS                                 ammunition, however the weapon using this
+                                                     ammunition must be fired in the same turn to
+ACs, LACs and PACs may equip special                 gain the benefit.
+munitions; LB-X and Ultra ACs may not use
+special munitions.                                   MISSILE MUNITIONS
+
+Armor-Piercing                                       Inferno munitions may be used by SRMs (not
+Apply a +1 penalty to hit rolls for TICs with a      streaks); all other munitions may be used by
+weapon using this ammunition. This penalty           LRM and MMLs.
+does not stack. If an attack using this
+ammunition hits, roll 2d6 for each weapon in         Inferno
+the TIC using this ammunition; a 10+ results in      Follow the rules in MechWarrior: Destiny. Also
+a through-armor critical hit.                        see the section on Heat in this document.
+
+Flak                                                 Semi-Guided
+When targeting units with the v or a movement        If the target has been successfully designated
+type, apply a -2 bonus to hit rolls for TICs with a  by TAG/LTAG, then a hit from a TIC with a
+weapon using this ammunition. This bonus             weapon using this ammunition is treated
+does not stack. When targeting any other type
+of unit, halve all damage on a successful hit for    as if the TIC is also using Artemis IV FCS. 45
+the entire TIC (round down) to a minimum of 0.
+death from above wargaming
+
+battletech: override
+
+APPENDIX: SPECIAL AMMUNITION
+
+Smoke                                               iNARC MUNITIONS
+Smoke rounds generate a 1" diameter smoke
+marker. The smoke counts as 2 levels high and       These special ammunition options may only be
+acts as woods for the purposes of determining       used by iNarc launchers. Unlike standard
+LOS. Follow the rules in Alpha Strike:              NARC ammunition, special iNarc ammunition
+Commander's Edition for smoke dissipation.          affects the target in the subsequent turn (from
+Multiple missile launchers using this ammunition    initiative to end phase).
+within a TIC do not affect the size or dissipation
+of the smoke.                                       ECM
+                                                    The pod creates a hostile ECM field which
+Thunder                                             affects the target only. See Alpha Strike:
+Thunder rounds create a 2" diameter circular        Commander's Edition and this rules reference
+minefield marker. When any unit (friendly or        for more information on ECM.
+enemy) moves into minefield (even partially) roll
+2d6. On an 8+, the minefield is triggered and       Haywire
+deals half the listed TIC damage (rounded           The target suffers a +1 modifier to all attack
+down). Roll M dice normally, but ignore any fire    rolls and may not spot for indirect fire.
+control benefits from systems like Artemis,
+Apollo, etc. The minefield is removed after it is
+triggered twice.
+
+                                                    46
+ATTACK MODIFIERS                                                          RANGE BRACKETS
+
+Attacker Movement           --1 (moved < 1")                              PB S M L X
+                            +0                                             1" 3" 12" 21" 30"
+       Standstill           +2
+       Ground               no attack                                     *always round up the measured range
+       Jump
+       Sprint
+
+Target Movement                                                           BASIC MOVEMENT COSTS
+
+Immobile                    --2                                           Type               Cost                                                         Notes
+Shutdown                    --2
+Unconscious                 --2                                           Road                **                                                          w, h, t vehicles gain +1" to move
+Stationary                  +0                                            Rough               +1"                                                         prohibited: w
+Standard                    +TMM                                          Rubble              +1"
+Jump                        +TMM+11,2                                     Woods               +1"                                                         prohibited: w, h, v, g
+Sprint                      +TMM+11                                       Water
+                                                                                              +0"                                                         prohibited: all except: h, g, n, (amp)
+                                                                           On Surface
+
+Cover & Terrain                                                           D0 Water                                +0"                                     prohibited: w, t, h, g, f, j, m
+
+Hull Down                   +1                                            D1 Water                                +1"                                     prohibited: w, t, h, g, f, j, m
+
+<  Cover                    +0                                            D2+ Water                               +3"                                     prohibited: w, t, h, g, f, j, m
+
+ to  Cover                  +1                                            Elevation Change
+
+>  Cover                    no LOS                                        Per 1 Level                             +1"                                     +2" for: w, t, h, g, f, j, m
+
+Intervening Woods           +1/1" (round up)                              Per 2 Level                             +2"                                     prohibited: w, t, h, g, f, j, m, protos
+
+Intervening > 3"            no LOS                                        Hull Down (or leaving) +2"*                                                     +1" for infantry/battle armor/quad
+
+Other                                                                     Standing                                +2"                                     `Mechs only; prone is a free move
+
+Area of Effect              +1                                            *when attempting hull down (not leaving), after spending move cost, roll 2d6 and succeed
+                                                                          only on 7+; 5+ if occupying terrain with a movement cost or within one level of elevation change
+Indirect Firing             +1                                             when the entire move is on road; see Alpha Strike: Commander's Edition.
+
+Spotter Attacking           +1
+
+   Spotting                 +1                                            PILOTING SKILL ROLLS                                                            CRITICAL HITS
+   Secondary Target         +1
+   Rear Target              +1                                            Situations                                                                      MECHS
+   Prone Attacker           +2                                             Excessive Damage                                                                        Torso
+   Prone Target             +1/--2 (at point blank)                        TMM Reduced1
+                                                                           Gyro Damaged                                                                   1 Ammo (or weapon)
+Type                        included in unit TMM 1                         Damaged from a Kick                                                            2 Weapon (attacker's choice)
+                            included in unit TMM 1                         Damaged in a Charge/Ram2                                                       3-4 Gyro (+2 PSR then fall/speed 1)
+   Aerospace (flying)                                                      Damaged in a DFA2                                                              5-6 Engine (+1 heat then destroyed)
+   VTOL/WiGE (flying)
+
+Battle Armor                included in unit TMM 1                        Modifiers                                                                       Arm
+
+Physical                                                                   Excessive Damage                       +1/7 dmg                                1 Ammo (or weapon)
+                                                                           TMM Reduced                            +2/1 TMM1                               2-6 Weapon (attacker's choice)
+Charge                      +1                                             Gyro Damaged                           +2
+                                                                                                                                                                    Leg
+DFA                         +1                                            Circumstances                           Auto Failure                            1 Ammo (or weapon)
+                                                                           Immobilized                            Auto Failure                            2-6 Actuator (-2 move/-1 TMM)
+Anti-Mech                   +1                                             Shutdown                               Auto Failure
+                                                                           Unconscious                            Auto Failure                            VEHICLES
+1 already adjusted on the DFA Destiny record sheet                         Gyro Destroyed                         Auto Failure                                      Front/Turret
+2 adjust for weak/strong jump jets                                         Leg Destroyed
+
+SENSOR RANGE
+
+                  ------------------------ versus ----------------------  Missed DFA                              Auto Failure                            1 Crew Hit (pilot damage)
+                                                                                                                                                          2 Stunned (-2 skill rolls next turn)
+Sensor            Standard ECM AECM                                       1 from critical/motive hits or leg destruction (not heat)                       3-6 Weapon (attacker's choice)
+                                                                          2 check for both the attacker and the target
+Standard               12"         12"              12"
+
+Light Probe            18"         12"              12"                   MELEE ATTACKS                                                                             Side
+Beagle/Active                                                                                                                                             1-6 Motive (-2 move/-1 TMM)
+Bloodhound             21"         12"              12"                   Mode Damage
+
+                       30"         30"              12"                                                                Notes
+
+MORALE TESTS                                                              Punch      Mass/30                           1, 4                                        Rear
+                                                                          Kick       Mass/15                           1, 2, 3
+Base TN: 8                                                                Charge     Mass/30 x TMM                     1, 2, 3, 4                         1-2 Ammo (or motive hit)
+                                                                          Ram        Mass/30 x TMM                                                        3-6 Motive (-2 move/-1 TMM)
+
++1 TN if any weapons are disabled                                         DFA        Mass/30 x TMM 1, 2, 5, 6 note: when a w/t/h vehicle it hit by a TIC,
+
++1 TN if any other critical or motive hits have been taken                1 Target makes a PSR if damaged                                                 it suffers a motive critical hit on 8+
++1 TN for each hit on the condition monitor                               2 Attacker makes a PSR if damaged
+                                                                          3 Attacker takes damage                                                         AEROSPACE
+--2 TN if CO is not destroyed/in withdrawal/unconscious                   4 Damage against `mech is to legs only                                                     All
+--1 TN if NCO is not destroyed/in withdrawal/unconscious                  5 Attacker takes damage to legs only
+                                                                          6 Use Jump TMM                                                                  2 Nose Weapon
+
+                       death from above wargaming®                                                                                                        3 Avionics (+2 PSR)
+                                                                                                                                                          4 Fuel Tank (destroyed on 10+)
+
+                   battletech: override quick reference                                                                                                   5-6 RW Weapon
+                                                                                                                                                          7 Engine (+1 heat then destroyed)
+
+          www.youtube.com/deathfromabovewargaming | www.dfawargaming.com | www.battlytics.com                                                             8-9 LW Weapon
+                                                                                                                                                          10 Ammo (or weapon)
+
+          Death From Above Wargaming® and Battlytics® are registered trademarks of Death From Above Media Group, LLC. in the U.S. and other countries.    11 Bomb Disabled (or reroll)
+          MechWarrior: Destiny, BattleTech, Classic BattleTech, BattleMech and `Mech are registered trademarks of the Topps Company Inc. in the U.S. and  12 Cockpit (pilot damage)
+          other countries.
+STRIKE OPERATIONS
+
+FORCE BUILDER QUICK REFERENCE
+
+FORMATIONS                               Composition                                                      XP Track
+
+Type           FV       Light            Med Heavy Assault                   0   1        2      3     4       5      6   7                             8   9   10
+
+Light Lance      5       2+              0 -2    --     --              4/5 3/5 3/4 2/4 2/3 1/3                       --  --                            --  --  --
+Medium Lance     6       0+               2+   0 -1     --
+Heavy Lance      8       0+               0+    2+    0 -1              4/5 3/5 3/4 2/4 2/3 2/3 1/3                       --                            --  --  --
+Assault Lance    9        --              0+    0+     2+
+Light Star     9/6       3+              0 -2           --              4/5 3/5 3/4 3/4 2/4 2/3 2/3 1/3                                                 --  --  --
+Medium Star    11/7      0+               2+     --     --
+Heavy Star     13/8      0+               1+   0 -1   0 -1              4/5 3/5 3/4 3/4 2/4 2/4 2/3 2/3 1/3                                                 --  --
+Assault Star   15/9       --              0+   1 -4   0 -3
+                                                1+                      3/5 3/5 3/4 3/4 2/4 2/3 2/3 1/3                                                 --  --  --
+
+                                                                        3/5 3/5 3/4 3/4 2/4 2/4 2/3 2/3 2/3 1/3                                                 --
+
+                                                                        3/5 3/5 3/4 3/4 3/4 2/4 2/4 2/3 2/3 2/3 1/3
+
+                                                                        3/5 3/5 3/4 3/4 3/4 2/4 2/4 2/4 2/3 2/3 2/3
+
+CHARACTER UPGRADES
+
+CO (1 FV):     Choose one non-character pilot in the formation to serve as the commander (only one per force). This pilot increases its skills as if it was
+               two ranks higher and grants a --2 bonus to morale across the force. You may only have one commander per force.
+
+NCO (1 FV): Choose one non-character pilot in the formation to serve as the NCO. This pilot increases its skills as if it were one rank higher and grants
+                   a --1 bonus to morale within the formation. You may only have one NCO per formation.
+
+Expert (1 FV): Choose any pilot in the formation to serve as an expert. A formation can have a number of experts equal to the formations rank minus
+                   one This pilot may choose an area of expertise (see entry).
+
+SUPPORT UPGRADES
+
+Type           FV Skill    Tech                Composition                          Type            FV Skill Tech Composition
+
+Vehicles                      IS               x1 vehicles (t,w,h) max 55 tons      Infantry/BA
+ Light                        IS               x1 vehicles (t,w,h) max 100 tons
+ Heavy             1  3/5     IS               x1 vehicles (v) max 35 tons          Battle Armor 1        3/3 Any         x1 (2) battle armor squad
+ Air                        Clan               x1 vehicles (t,w,h) max 100 tons
+ Second Line       2  3/5                                                           Ground          1             IS      x2 foot platoons
+                                                                                                                          x2 vehicles (t,w,h) max 25 tons*
+                   1  3/5                                                           - Platoons            4/4     IS
+                                                                                                                          x2 foot/jump platoons
+                   2  3/5                                                           - Transports          4/4     IS      x2 vehicles (v) max 30 tons*
+                                                                                                                          x4 platoons (any)
+                                                                                    Airborne        1             IS
+                                                                                                                          x2 foot platoons
+Aerospace                                                                           - Platoons            4/4     IS      x1 vehicle (t,w,h) max 30 tons*
+ Light
+ Light             2  3/4      IS              x1 fighter max 45 tons               - Transports          4/4     IS
+ Medium
+ Medium            3  3/4      Clan x1 fighter max 45 tons                          Special Ops     1     2/3     IS
+ Heavy
+ Heavy             3  2/4      IS              x1 fighter max 70 tons               Solahma         1             Clan
+
+                   4  2/4      Clan x1 fighter max 70 tons                          - Platoons            4/4 Clan
+
+                   4  2/3      IS              x1 fighter max 100 tons              - Transports          4/4 Clan
+
+                   5  2/3      Clan x1 fighter max 100 tons                         *see entry for additional rules on transport capacity requirements
+                                                                                     in Alpha Strike, the Battle Armor support choice grants 2 squads
+
+SPECIALIZATIONS                                       Light                      BATTLEMECH SUPPORT & MISCELLANEOUS
+                                                          Medium
+                           Requirements                        Heavy                Type            Tech Base           FV Formation
+                                                                    Assault
+Name           Rank TMM Other/Special                                               Light Mech      Inner Sphere          1 Light Lance
+
+Command        3+ --       Yes, see entry                                           Medium Mech Inner Sphere              1 Medium Lance
+                           Yes, see entry
+Battle         2+ --       Yes, see entry                                           Heavy Mech      Inner Sphere          2 Heavy Lance
+                           Yes, see entry
+Fire Support 1+ --         0 Assault 'Mechs                                         Assault Mech Inner Sphere             2 Assault Lance
+                           2+ Assault 'Mechs
+Direct Fire 1+ --          0 Medium 'Mechs                                          Light Mech      Clan                  2 Light Star
+                           0 - 1 Heavy 'Mechs
+Strike         1+ 2+       0 Assault 'Mechs                                         Medium Mech Clan                      2 Medium Star
+
+Siege          2+ 0 -1                                                              Heavy Mech      Clan                  3 Heavy Star
+
+Recon          3+ 2+                                                                Assault Mech Clan                     3 Assault Star
+
+Pursuit        2+ 2+
+
+Sweeper        3+ 1+                                                                Cross Tech (+/- 1 FV): see riles for limitations and details.
+
+                                                                                       www.youtube.com/deathfromabovewargaming | www.dfawargaming.com | www.battlytics.com
+
+Death From Above Wargaming® and Battlytics® are registered trademarks of Death From Above Media Group, LLC. in the U.S. and other countries. MechWarrior: Destiny, BattleTech, Classic BattleTech, BattleMech and `Mech are registered trademarks of the Topps Company Inc. in the U.S. and other countries.-
+UPDATE LOG
+death from above wargaming
+
+battletech: override
+
+UPDATE NOTES v5.2
+
+Initiative: Added basic (classic) and fast (alpha   Pilot Damage Checks: reworked to support the
+strike) initiative modes as optional rules.         updated condition monitor with conversion
+                                                    to/from RPG to tabletop. Each hit affects
+Standing Up: simplified rule so that standing up    gunnery and piloting and occurs at the end of
+always reduced TMM by 1 for the turn.               the phase in which the damage was taken.
+
+Run & Gun: updated so units no longer build up      Heat: added a section to clarify shutdown
+heat if they choose not to attack, and units        'mechs gaining heat from outside sources. A
+using this optional rule may also spot.             'mech can never gain more than 2 points of
+                                                    heat when restarting, so there will never be a
+Range Brackets: added note for measuring            situation where units can be "locked" in
+and point blank range.                              shutdown.
+
+Glancing Head Shots: updated this optional          Heat Example: A 'mech shuts down with 5
+rule so it only applies to TCs with more than one   points of heat. In the subsequent turn, the unit
+weapon AND this rule is no longer optional.         is hit by 5 flamers. In the heat phase, it
+                                                    removes all heat tokens and then takes a 2
+Spotting & Initiative: sprinting units can no       points of heat from the flamers (note the heat is
+longer spot. Note that this can be overridden       capped at 2 because the 'mech was shutdown).
+with the use of the Run & Gun optional rule.        At the start of the following turn it can act as
+                                                    normal and will have two points of heat on the
+Ram/Charge/DFA: clarified that the TMM              scale.
+used to calculate damage is the current,
+modified TMM of the unit.                           Morale Tests: updated & removed references
+                                                    to leadership.
+
+Critical Hits: clarified the critical process, and  Restarting: adding a section in the end phase
+that floating critical hits deal damage to armor    for units restarting from shutdown.
+first with a critical confirmation; clarified that
+confirmed critical hits the head destroy a 'mech.   Crippling Damage: simplified such that
+                                                    structure is less than or equal to 4 and all
+Gyro Critical Hits: added a section to clarify the  front/torso armor is destroyed.
+results of the first and second gyro hits.
+
+Rerolling Critical Hits: clarified what happens     Prone in Withdraw: units can now voluntarily
+when no ammo or weapons are available (ammo         go prone while in forced withdrawal as long as
+becomes weapon, weapon rerolls), and for gyro       they still move 1" towards their home edge.
+hits after the gyro is destroyed (reroll).
+                                                    Consciousness Checks: updated & removed
+                                                    references to guts.
+          death from above wargaming
+
+            battletech: override
+
+                      UPDATE NOTES v5.2
+
+Infantry & Battle Armor: reordered section
+and added dedicated header for anti-infantry
+weapons.
+
+Transports: clarified that while embarked,
+infantry/battle armor can choose to disembark
+in the TMM bracket of their transport (not their
+own) but may not act further if their own
+initiative bracket has passed.
+
+CASE II: no longer deals 1 point of structure
+damage to limbs.
+
+General Language Clarifications/Updates for
+... Condition Monitor penalty
+... Firing Arcs/Rear Shots
+... Limited Damage Transfer
+... Floating Criticals
+... Spotting & Initiative
+... Bid Down Stars
+... Buckshot Optional Rule
+death from above wargaming
+
+battletech: override
+
+UPDATE NOTES v5.2
+
+STRIKE OPS                                         NEW WEAPONS & EQUIPMENT
+Formation Cards: removed all references to         PPC Capacitors: added to the card builder
+secondary skills.                                  which assumes the capacitor is "always on" and
+                                                   linked to all PPCs in the same location; use the
+Character Upgrades: added archetype                modified TW damage and heat to calculate
+terminology, removed references to secondary       Override damage (the card builder does this
+skills, and added "Experts" as an optional rule.   automatically). PPC Capacitors cannot be
+                                                   charged, do not explode, and cannot be
+Specializations: removed references to Edge;       disabled independently of the weapon. In this
+revised Battle, Fire Support, and Recon            regard there are no "special rules" that need to
+specializations.                                   be followed outside the data on the record card.
+
+Support Upgrades: removed references to            iATMs: function the same as ATMs but can fire
+secondary skills and Edge.                         indirectly, per the TW rules. There is no benefit
+                                                   in Override for their streak guidance system.
+Force Builder Quick Reference: updated to
+remove secondary skills references and align       GENERAL BUILDER UPDATES
+with other updates throughout the document.        VTOLS: units with the movement type "v" now
+                                                   sprint, per the ASCE errata.
+Force Building Example: updated to remove
+secondary skills references and align with other   Head Armor: head armor is now stratified
+updates throughout the document; general           differently, with a maximum of 5 pips (4 armor
+language clarifications.                           + 1 structure). This is intended to limit head
+                                                   kills while also giving a "boost" to big damage
+Support Skills: heavy vehicle, ground, airborne    weapons like Gauss and AC/20s. A chart was
+and solahma support choices have revised skill     added in the unit conversion section of this
+values for gunnery and piloting/anti-mech.         document.
+
+Vehicle Lances: added optional rules for fielding
+vehicle as formations instead of support
+choices.
+
+BattleMech Support: added optional rules for
+fielding al a cart 'mechs either with and without
+pre-existing formations.
+

@@ -1,0 +1,162 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/MacHi3
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-01-04T00:20:59Z)
+TITLE: MacHi3
+
+[[File:MacCleary's Highlanders (Cover Art).png|right|350px|link=MacCleary's Highlanders]]
+='''''[[MacCleary's Highlanders]]'''''=
+==- Chapter 3 -==
+'''<<[[MacHi2|Previous Chapter]]''' - <u>[[MacCleary's Highlanders#Chapter_Links|Return to Story Index]]</u> - '''[[MacHi4|Next Chapter]]>>'''<br>
+-----
+==='''''<u>Hitting the Motherload</u>'''''===
+'''Castle Nautilus'''<br>
+'''[https://www.sarna.net/wiki/Artru Artru System]'''<br>
+'''June 3010'''
+
+It's the next day, and all the company's key players have gotten together in the commanding officers' meeting room on the command level of the castle. The rest of yesterday was all about looking at what was in that massive hanger and then taking inventory of all the rest of the stored goods present in the facility with the commander's intention of having a brief come lunchtime today, which, as it happens, was a few minutes ago.
+
+And no, Star League [[MRE|MREs]] don't last that long.
+
+It takes a moment for everyone to find their seats, Geoffrey to my right, Captain Lucas my left, followed by Captain Davies and Bruce of our two dropships – whom I had lift ship and land outside the main entrance – making up the left side of the table. To the right, I have Ayako and Niamh; they have taken care of various tasks in reviewing the facility.
+
+I start the show with a rap on top of the table. "Well, I have to say, we never expected to find ourselves in this situation, even in the slightest. But here we are, and we must decide how to handle it. It will be easy for us to botch this up and make a proper mess of things." I start by stating the obvious, sure, but sometimes you have to say it anyways.
+
+I get nods all around, and while the dropper captains don't have much to add to the meeting, they deserve to be present and nod in complete agreement. "Shame we didn't find a nice big dropper here, but then, I think we came out ahead here regardless. Geoffrey, why don't you give us what we found in that hanger?" I say, starting things off.
+
+With a laugh, Geoffrey agrees with how well we came out here, and he nods as he looks down at his notes in his notepad.
+
+"Well, we found the motherload. And a very skewed motherload it is as well. There are sixty mechs in the hangar, just shy of two battalions. I haven't the first clue why they were here, as they are all marked to serve as replacements for a unit I honestly didn't recall the existence of until I dug into the files tucked away in the servers here." He starts, pausing to look about to see the reactions of the others, "[https://www.sarna.net/wiki/13th_Royal_French_Demi-Brigade The 13th Royal French Demi-Brigade]." He says, getting looks of puzzlement, though while Ayako has a puzzled look on her face that indicates the name is ringing a bell, I have a bit stronger reaction.
+
+"Wait, seriously? The bloody French Foreign Legion?" I ask, leaning forward and getting a nod from my second. "Well, I'll be. I read about them years ago, but I forgot what wound up happening to them after the civil war."
+
+Geoffrey nods his head and then continues. "As such, all the mechs present are lostech: with about half of them royal grade at that." He says, getting whistles all around in reaction to that news.
+
+Captain Lucas is the first to speak up, "Well, between those mechs and the ones we already have, we are what, a [[lance]] shy of two battalions in strength?"
+
+I shake my head with a smile, "Yes, but also no, but we will get to that point later. Go on, Geoff?" I say, looking back at him.
+[[File:Atlas II Assault BattleMech (Against the Infantry - Nexus mod by BoukObelisk).png|thumb|''Atlas II'' Assault 'Mech]]
+"Right, well, the mechs are a mix of five designs. The lightest of the bunch is a [[company]] of Royal grade ''Griffins''. The heaviest is two lances of ''Atlas IIs''. In case you didn't know, and I didn't till I saw the specs, those was a special design introduced at the start of the Periphery uprising and was very carefully handed out. We have two lances of ''Black Knights'', [[lostech]], but not royal, and a [[company]] of ''Thugs'': of which four are royal, the rest standard 11E's." He pauses, smiling as everyone is doing the mental math, as that is a substantial amount of mechs, and he still hasn't talked about the last twenty.
+
+"But those are ''Highlanders'', judging from the heads I saw through that window," points out Niamh, who gets a nod in agreement from Geoffrey.
+
+"Yes, a dozen of those are Royal, the rest standard lostech. I think it's safe to say those, if nothing else, we will keep?" He asks, looking towards me.
+
+I nod but wiggle my hand. "Mostly, yes. The Royals, for sure. One of them is mine, in fact." I point out, to no one's surprise. With that, Geoffrey nods and looks towards Niamh for her to give her brief.
+
+"While everyone was drooling over the big shiny's, I took a couple of squads of techs and went deep into the storerooms. The good news is that there is a mountain of supplies, including a remarkable amount of specialist ammunition. I have our EOD guys taking close looks at the munitions to see if they are still safe and good to go; after all, they are all the better part of 300 years old. Worse case is that we will have to strip out the propellants, keep the specialty electronics and projectiles for the Artemis IV and LBX munitions, and find ways to retrofit them onto new build munitions." She says, pausing a moment to review the notes before her.
+
+"As to spare parts, we are largely in luck. The ''Griffins ''and ''Black Knights'' are perhaps the worse off as far as spares go: plenty by current standards, but not near as well off as I would like if we were putting them into service ourselves. The ''Atlas' ''are slightly better, but the areas they are weakest is spares that we can source for standard ''Atlas'' mechs, so that isn't a large issue, just an annoyance." She says, getting nods from everyone as they all understand the single biggest issue of using lostech: keeping it up and running in an environment with a near-total lack of spares.
+
+"The ''Thugs'' and ''Highlanders'', on the other hand, are sitting pretty. Even better, there is a serious overabundance of structural components for the Thugs in storage, which is great since it uses [[Endo-Steel]]. Spare armor, both standard and ferro, is ample and there is a just under a thousand freezers boxed up. Spare weapons are hit-and-miss, but on average, it's decent enough. The worst case systems are replacement Large Pulse Lasers and Active Probes. We have ER PPCs coming out of our ears: enough so it might be possible to have our techs make the standard 11E Thugs match the Royal Grade ones without hurting our pile of spares."
+
+Everyone gives that some thinking as she sits down, yielding the table to Ayako.
+
+"I was asked to dive deep into the systems here to figure out what they were working on." She starts, and she grins. "Bad news is, there was a trap inside the systems. Thankfully, the company policy of using only dedicated computers not linked to the rest of the unit to access outside systems kept it from infecting our systems. I was able to fence it off, and it's no longer an issue."
+
+Everyone chuckles at that, as when I established that policy, I got some gripes, but over the years, they all saw the wisdom of it. With that, Ayako continues.
+
+"This wasn't a military facility – it was more a research site that got seconded over to the French Demi Legion and some Black Ops sorts to operate against the Bulls. They focused hard on AI development, which is why the defense was all drones. I guess they were further developing the SDS systems that defended Terra." She pauses, glancing down, and then smiles. "We can save all the research and the like onto memory cores and can take them with us; I am sure that someone will be more than happy to buy it off of us at no small amount of profit, though that someone will probably be one of the great houses."
+
+With that, she nods to Captain Lucas, who, after glancing about, gives his report on the facility's state.
+
+"Right, alas, we are not planning on staying here; if we were, we would be set as far as facilities go. The environmental plant is in perfect shape or will be with perhaps a week's work, and the bulk of the defensive systems are still functional. With all the hangar space, you might be able to base a Regiment of Mechs out of here, at worse, two of those large Taurian Battalions. There is plenty of room for quartering a few thousand personnel, plenty of storage for consumables, the works. With about a month's worth of work, this place will be at 100% and give it about two months to get supplies in from the Concordat even the trashed turrets can be replaced."
+
+I've already been over the information, having been handed the first reports at the end of the evening yesterday, which has let me take a few hours to plan things out. With that, I have a plan. A good one? Who knows, but it is a plan.
+
+"Right. As I hinted, we won't be keeping the facility. We will be handing this place over to the Bulls when they arrive. This means that before they do, we need to strip this place of everything that we want to keep, which is about everything save the bits needed for the castle itself. That's why I had you two shift your ships over here." I say, giving the nod to our two dropship captains, who both nod, and I can see the wheels start to turn on how they will make things happen.
+
+"Good news is, they shouldn't be here for ten or so days, and it's a five-day burn to get here. So, we have two weeks. Should be plenty of time." I say, getting chuckles, as that is about twice the time we would honestly need. This lets us do things just right.
+
+"We won't be switching to the new mechs while out here in the Periphery. We will train on them, but we won't be using them. I will come up with a list of who will get which mech and how the lances will be broken down. The good news is that the guys I brought with me from the homestead? Well, they are no longer dispossessed."
+
+That gets smiles from everyone, as it is not only a smart move but also a generous one.
+
+"As to everyone else? I'll provide options as to what we will do with their existing mechs, whether they will keep them, sell them to the company, or what have you – that will also decide how we will hand over the replacement mechs. No matter what, I will not be a jerk about this, but let's be honest, who doesn't want to trade their existing mech in for an SLDF Royal?" I ask, getting laughs from everyone.
+
+Ayako interjects with a grin, "Please don't offer me a Thug. It's a nice Mech, a super Warhammer," She starts, then she puts on a snobbish air, "But I am not a Thug." She states, crossing her arms primly and getting laughs from everyone.
+
+I shake my head, snickering lightly as she isn't that, and then pick up from there. "We will be handing off the Black Knights, the Griffins, and 8 of the Highlanders. Not sure to whom I will try to sell the knights to, but the Griffins are going to be used to curry favor and suck up to the Archon, as I imagine that she won't say no to having the two ''Griffins'' in the Throne Room swapped with Royals, if for no other reason than to show off."
+
+"And the ''Highlanders''? I thought we would be keeping them all?" Asks Geoffrey.
+
+"Oh, I considered that, but I think we have options. But before I commit to anything, I want to think things over to be sure it's the right play." I say, getting nods of agreement from everyone. A moment later, I then grin. "Right, Geoffrey, I am giving you Callum, Brian, and one of our dispossessed warriors, four of the Royal ''Thugs''. Thomas and Robert, as well as two of the other dispossessed, will be given Atlas's; I think those two won't mind the upgrade from a Commando to those. And yes, I picked them because who hasn't laughed at the Steiner Scout Lance joke?" I point out, getting even louder laughter.
+
+"Niamh, I know you have wanted a jumper for ages, so you'll stay with Ayako and me and one of the dispossessed, and we will run Royal Highlanders. That gets us up to Company strength, though I will be looking out for people we can trust to make up the fourth lance since we have the bays for it. Debating between Thugs or Highlanders for the fourth lance."
+
+Niamh pumps her fist, the redhead getting an early Christmas present as she always joked that she wanted to jump atop a mech. However, I foresee a load of special training ahead of us.
+
+"Right, well, we have a lot of stuff to do. Captain Lawless," I say, looking at the captain of the Mule, "Between you and Captain Lucas, you two are in charge of putting together the plan to load everything up. Go ahead and load up the lance of Highlanders and Atlas's into the Glenfinnan but put together a load plan that swaps out our existing mechs for Thugs and Highlanders, depending on how we decide to go when we get the chance after this contract."
+
+After a moment of thought, I frown a bit as we still have the dozen-strong Magistracy Liaison team on board the Glenfinnan. "And I forgot about Margret's team. We can't keep them cooped up on the Overlord, but I don't want them to see the mechs. Find a way to get them in here for a tour and the like, keep them away from the really good loot, and get the mechs out and onboard the two ships while they are in here. The rest I won't mind as much, as a crate is a crate, is a crate."
+
+Geoffrey laughs, "You know she is probably MIM, right?" He asks, and I roll my eyes at that.
+
+"Of course she is, but she is professional enough not to spill the beans if she figures things out, and I might let them have a copy of the R&D data in exchange for a nice well-padded account on Canopus."
+
+The others look at me curiously, and I decide to explain what I mean.
+
+"While the odds of coming out here again are small, it isn't impossible; if anything is constant in this universe, there will always be work for Mercs out here. If it isn't pirates, it's dealing with some of the bandit kingdoms that keep popping up. And besides, the Magistracy has perhaps the highest level of medical tech in the sphere; keeping on their good side and having them owe favors can't ever be bad." I say, pausing as I lean back, looking slightly smug.
+
+"MIM is everywhere. They might not be the penultimate intelligence agency, but no one doubts that they get into places they have no business getting into. Sure, we are not on their radar as a group to get to know well – if anything, that's one of the things they are evaluating on this trip. But someday, I plan on being on that list, and having them have a good opinion of us will be a good idea."
+
+No one can argue that point, though it's a bit further on the long-term thinking than most are used to; Geoffrey nods his head as he has thought that far ahead, though not as far as I have. He then gives me a speculative look as he does the sums between that statement and the earlier ones about cutting deals for the excess mechs. I grin, toss him a wink, and then rap on the table again. "Right; anything else?"
+
+And with that, we started getting into the nitty gritty of making things happen and waiting for the Taurians to show up. None of it is hard, but then there is a lot of it. It also doesn't hurt that I am a believer in having an abundance of spare hands: I try and keep our manpower level at least twenty percent over needs, just in case I need to come up with bodies on short notice to staff up or crew up salvage.
+
+But have you ever felt there is more to something than what you see? I am getting that in spades here. This is supposedly an R&D facility. Sure, it's about AI, and for the SLDF, who could not think of anything other than on a grand scale, that meant the Space Defense System that protected the key Hegemony worlds. There is no need for this place to be able to support a Mech Regiment – and the more we all look at the facility, it feels as if the R&D was a cover for that.
+
+To say that something stinks here is an understatement.
+
+So, everyone is tasked with moving stuff out of the castle and into the dropships, and I have assigned myself to sort this mystery out.
+
+It took me a little over a week till I figured out what was going on here. The R&D facility was legit: the SLDF felt that putting a facility out back of beyond was a good idea. However, High Command was nervous about having it out here without some degree of protection, hence the deployment of the ''13th Royal French Demi-Brigade'' to the facilities here until the Drone defenses came online. This might be why everyone lost track of them when the Periphery Uprising started: they were probably pulled back here and back into the black side of the SLDF when things went pear-shaped for extra security.
+
+If I had to guess, they left these Mechs behind when they abandoned the facility – they needed the lift for all the personnel and techs of the regiment and the facility itself. And there is clear evidence of SLDF special operations having operated out of here between the times the Demi-Brigade was stationed here as well as during. This makes perfect sense: it's a black site close to the Concordat.
+
+Which is why I kept digging. The entire SLDF was consistently behaving like squirrels with an overabundance of nuts: digging holes and stuffing them with stuff before piling the dirt back on top. And the black ops sorts – even without the knowledge my previous life gave me – were even worse.
+
+And my timing was near perfect enough. Nine days after the briefing, the expected arrival of the Taurian Jumpship was detected, and we sent out the message giving them our location and an invite to join us, as we had something for them. This gave us 4 to 5 days to ensure everything was as it should be. Though I told our people, they had three to encourage them to step things up.
+
+While they were doing so, I found what I was looking for: a discrepancy. One of the lab spaces set aside for prototyping when the facility was built dropped off of the maps of the facility and was never mentioned again. Deciding that there was something there, I decided to check it out myself – though, after a moment's thought, I paused and called for one of our EOD guys to meet me at the lift that would take us to that level. I bumped into Ayako and Niamh on the way there and had them come with me.
+
+According to the original facility map, we got to what looked like a blank wall where there should have been a large door. And to give them credit, it looked like a door was never there. But clearly, they had to pass through that wall somehow. I had our EOD tech run his checks and then told him to head off and don't tell anyone about anything.
+
+It took us a good hour, but we figured out what it would take to open the door – naturally, we needed to spoof new IDs, something I did before I even headed down here, but I had to figure out how to use them. As it turns out, a concealed credential reader was built into one of the wall lights opposite the spot where the door was.
+
+And it was disappointing.
+
+I was hoping for a pile of cool stuff, but the large annex – laid out with several small offices and briefing rooms, and then at the back, a door leading to a large storage room, was as empty as can be at first look.
+
+Not even papers left in and on the desks – not even blank sheets. Which I guess shouldn't be surprising; they would no doubt have good information security, as evidenced by the lack of computer terminals.
+
+But it wasn't a total bust. It took all my self-control not to start bouncing when we walked into the storeroom and found several olive-drab shipping cases. ''Finally, paydirt!''
+
+It wasn't as good as I had hoped, at least initially. For whatever reason, they decided to tuck away a small mountain of Mechwarrior Combat Suits. Not Cooling Suits, Combat. And even better, they also had SLDF Neurohelmets.
+
+Not going to complain, I assure you. The three of us started rooting through the boxes: each case consisting of a Helmet and a Suit, along with the various accessories. The meds probably need to be replaced, but it's a good find. And even better, we found suits that fit all of us – and enough to outfit twice the Mechwarriors we currently have with more left over. These are not going to get traded away.
+
+The cases weren't arranged carefully, by all appearances; they were all tucked into here pretty quickly to hide them from an inspector or someone who didn't have clearance to know combat personnel was present in the castle.
+
+And this hid the real paydirt.
+
+Finally, those professional paranoids made a goof. When they packed out, they cleaned everything out as they should – but the combat suits were common enough that they felt they could leave those behind safely, intending only to bring what they needed while saving room for as many people as possible.
+
+All logical, and all of it makes perfect sense. I would be hard-pressed not to make the same judgment.
+
+But in the process, they covered up six larger cases. Cases sized the same as a large coffin got Niamh and Ayako looking at them with puzzled looks. For my sake, while the old pre-awareness me would be doing the same, the previous inner life is screaming in delight as there is only one thing that makes sense here.
+
+Niamh moves to open up the case with a bit of trepidation, as while she knows it's not a coffin, it is sized about right. After a moments peek under the lid, she lifts it all the way open, exposing an exoskeleton of some sort.
+
+"That's weird; why would they crate up an exoskeleton in a case like this?" she asks, looking at it in askance, while Ayako moves over to peek in the case as well.
+
+Seeing an exoskeleton in itself isn't out of the ordinary: in fact, I have plans for them and made sure that I have so many of them for cargo handling it tends to raise a few eyebrows. But as much as I hoped to get my hands on a few of these, I seriously doubted that I ever would. Christmas clearly came early for me.
+
+"Yeah, weird looking one too – looks like they encased it in armor plate of some kind, and there is a Mauser960 in the case as well. What do you think it is?" She asks, turning to face me – thankfully though, I got my game face on by this time.
+
+"No idea, but being stuck in here? It's probably some black ops shit. Let's case all this up, tell no one about these six cases, and sneak them back about the Glenfinnan. For the rest of the combat suits, we will sort out how to distribute them later. Go ahead, grab a set in your size, and move them to your bunks when we get everything loaded." I tell them, cracking a smile. "This is a good find if I say so myself."
+
+Niamh shakes her head as she hears the instructions, but she isn't one to argue the point either. "Well, if you say so, not sure what these are or are for, though I think I can take a guess it's a combat suit of some kind, but then I've never heard of what this ''[https://www.sarna.net/wiki/Nighthawk Nighthawk]'' is."
+
+----
+'''<<[[MacHi2|Previous Chapter]]''' - <u>[[MacCleary's Highlanders#Chapter_Links|Return to Story Index]]</u> - '''[[MacHi4|Next Chapter]]>>'''<br>
+
+[[Category:MacCleary's Highlanders Chapters|Chapter 3]]

@@ -1,0 +1,48 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_3071_Faberystwyth_Militia
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-04-28T16:23:07Z)
+TITLE: Technical Readout: 3071 Faberystwyth Militia
+
+{{InfoBoxProduct
+| image               = 
+| name                = Technical Readout: 3071 Faberystwyth Militia
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = Unknown
+| pages               = 16
+| cover               = None
+| interiorart         = 
+| illustrations       = Computer Generated (unknown source)
+| publisher           = 
+| productioncode      = [https://drive.google.com/open?id=14leJPI1BDB4KGmDZhvEHPZmALASjR5lC Wiki Google Drive Link to - TRO:3071 Download]
+| downloadlink        = [https://drive.google.com/open?id=14leJPI1BDB4KGmDZhvEHPZmALASjR5lC Wiki Google Drive Link to - TRO:3071 Download]
+| year                = 2007(?)
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Mini-TRO
+| era                 = Jihad Era
+| timeline            = 3071
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==Description==
+This is a fan Technical Readout produced in the theme of a intelligence report of a planetary militia unit assets operating on the canon Lyran world of Aberystwyth. Set in year 3071, the units featured were in use since early 31st Century.
+
+The computer graphics used to produce the original images of the vehicles/mechs/aerospace units in the book was primitive (except the WarShip). However, units covered by the book are unique, functional, and have colorful write ups and abilities.
+
+==Contents==
+* Dove-Class Utility Helicopter - UH-212 ([[VTOL]]) 
+* Oldsmobile Cutlass Police Interceptor (Wheeled Combat Vehicle)
+* Dieter Attack VTOL - AH-125 (VTOL)
+* Panache-Class Coast Guard Cutter (Naval Combat Vehicle)
+* System-Class Patrol Cruiser (Naval Combat Vehicle)
+* LST-47T Last Rites (Assault [[BattleMech]])
+* Indianapolis-Class Corvette/Raider ([[WarShip]]) 
+
+==Notes==
+No cover art was created for this publication.
+[[Category:Fan Technical Readouts]]
+[[Category:Works by Unknown Artists]]

@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Helepolis_HEP-3Hb
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-11-19T19:49:56Z)
+TITLE: Helepolis HEP-3Hb
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Helepolis HEP-3Hb (FCBC).jpg|226px]]
+| name = Helepolis 
+| designer = 2ndAcr
+| manufacturer = Hegemony Industries  <br> Star League (Periphery)
+| year of production = 2784
+| model = HEP-3Hb 
+| class = Heavy
+| mass = 75 tons
+| chassis = Endo Steel
+| armor = Standard
+| engine = Fusion 300
+| speed = 64 km/h
+| jumpjets = None
+| armament =
+*1xSniper (Artillery)
+*1xER Large Laser
+*3xMedium Laser
+| BV (1.0) = ???
+| BV (2.0) = 1,445<ref>[https://bg.battletech.com/forums/battlemechs/fate-can-be-cruel-part-two-70903/msg1650096/#msg1650096 Bg.BattleTech Fan Design forms - Fate Can Be Cruel Part 1 - BattleMech designs]</ref>
+}}
+
+==Description==
+The ''Helepolis'', an heavy artillery [[BattleMech]] designed by the [[Terran Hegemony]] as highly mobile artillery piece for long -range fire support. A Variant of the original 'Mech,  modification of the original HEP-3H Heleopis were done at direction of the Terran Hegemony Commanding General Rita Mitchel, whom needed better guard units for command lances.  
+
+The deep periphery manufacture, Hegemony Industries, would recreated the Mech by reverse engineering existing centuries old 'Mech they had on hand. The HEP-3Hb would be used by the Hegemony, in the formations plan to equip each of their Independent Regiments with a full Company consisting of six Helepolis Artillery Mechs, 2 Daedalus GTX2A forming the 2 firing lances with a Command Lance of bodyguard Battlemechs.<ref>[[FCBC_-_2786#February|Hegemony Industries plans updating the HEP-3H - Year Chapter 2786 - February]]</ref>    
+
+------
+This variant was created by fan writer, 2ndAcr, for his fan book [[Fate Can Be Cruel - Book One]].
+
+==Armament and Equipment==
+The Hegemony Industries would change the Mech's standard chassis for a Endo Steel based one which allowed them to upgrade the engine to a 300-rated Fusion to increase it's speed. 
+
+The design's principle weapon is it's Sniper Artillery piece, while retaining the HEP-3H's ER Large Laser. 
+The HEP-3Hb's three ton of Sniper ammo was added to the design while removing the SRM6 and LRM10 from the Battlemech. To provide close quarters combat in the place of the missile launchers, 3 medium lasers were added, 2 in center, one in the left torso.  Armor protection would be increased to the maximum. This used up the additional space freed up from removal of the missile launchers and their ammo.
+
+==References==
+<references/>
+[[Category:Works by 2ndAcr]]
+[[Category:Hegemony AU]]
+[[Category:BattleMechsCustom]]

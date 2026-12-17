@@ -1,0 +1,3716 @@
+{
+ "zenodo": {
+  "7373620": [
+   "BTECH",
+   "Journal article",
+   "https://zenodo.org/records/7373620"
+  ],
+  "7373624": [
+   "BTECH EC",
+   "Journal article",
+   "https://zenodo.org/records/7373624"
+  ],
+  "7438753": [
+   "BTech-Mech",
+   "Journal article",
+   "https://zenodo.org/records/7438753"
+  ],
+  "7382257": [
+   "btech cv",
+   "Journal article",
+   "https://zenodo.org/records/7382257"
+  ],
+  "7438983": [
+   "BTECH-ECE",
+   "Journal article",
+   "https://zenodo.org/records/7438983"
+  ],
+  "7382267": [
+   "btech cv",
+   "Journal article",
+   "https://zenodo.org/records/7382267"
+  ],
+  "7382243": [
+   "btech cv",
+   "Journal article",
+   "https://zenodo.org/records/7382243"
+  ],
+  "7438985": [
+   "BTECH-ECE",
+   "Journal article",
+   "https://zenodo.org/records/7438985"
+  ],
+  "7437772": [
+   "Btech common",
+   "Journal article",
+   "https://zenodo.org/records/7437772"
+  ],
+  "7381999": [
+   "btech cv",
+   "Journal article",
+   "https://zenodo.org/records/7381999"
+  ],
+  "7378174": [
+   "BTECH CSE",
+   "Journal article",
+   "https://zenodo.org/records/7378174"
+  ],
+  "11615063": [
+   "Case Study of : Role of Social Entrepreneur in Rural Area of Maharashtra State",
+   "Journal article",
+   "https://zenodo.org/records/11615063"
+  ],
+  "7437533": [
+   "btech first year",
+   "Journal article",
+   "https://zenodo.org/records/7437533"
+  ],
+  "7236101": [
+   "Evolutions of Intel processors",
+   "Journal article",
+   "https://zenodo.org/records/7236101"
+  ],
+  "3248630": [
+   "Innovation in B.Tech. Curriculum as B.Tech. (Hons) by  integrating STEAM, ESEP & IPR features",
+   "Journal article",
+   "https://zenodo.org/records/3248630"
+  ],
+  "24466320": [
+   "Raw data: Cr(VI) extraction using thymol–decanoic acid deep eutectic solvent (CHP400A, IIT Roorkee)",
+   "Dataset",
+   "https://zenodo.org/records/24466320"
+  ],
+  "3250009": [
+   "UPGRADING B.TECH. CURRICULUM AS B.TECH.  (HONS) BY INTEGRATING STEAM, ESEP & IPR  FEATURES",
+   "Conference paper",
+   "https://zenodo.org/records/3250009"
+  ],
+  "3461547": [
+   "UPGRADING B.TECH. CURRICULUM AS B.TECH.  (HONS) BY INTEGRATING STEAM, ESEP & IPR  FEATURES",
+   "Conference paper",
+   "https://zenodo.org/records/3461547"
+  ],
+  "15307062": [
+   "COMPARISON OF RECENT COOLING  TECHNIQUES FOR ENHANCING THE  PERFORMANCE OF PHOTOVOLTAIC CELLS",
+   "Thesis",
+   "https://zenodo.org/records/15307062"
+  ],
+  "6298736": [
+   "A Peer-to-Peer File Storage System Using Blockchain and Interplanetary File System",
+   "Journal article",
+   "https://zenodo.org/records/6298736"
+  ],
+  "8151800": [
+   "ENVIRONMENTAL STUDIES (For Building Sustainable Society)",
+   "Book",
+   "https://zenodo.org/records/8151800"
+  ],
+  "23037900": [
+   "Cluster and R-Mode Factor Analysis Applied to Soil Geochemical Data from Lafiagi Area, North Central, Nigeria",
+   "Thesis",
+   "https://zenodo.org/records/23037900"
+  ],
+  "21258288": [
+   "AI-Based Intelligent Transportation Systems and Smart Mobility",
+   "Book chapter",
+   "https://zenodo.org/records/21258288"
+  ],
+  "19651401": [
+   "Signal-Processing-Based Multimodal Deepfake Detection: AUnified Framework for Image and Audio Forensics Without Deep Learning Infrastructure",
+   "Conference paper",
+   "https://zenodo.org/records/19651401"
+  ],
+  "19683428": [
+   "FoodExpiryVision",
+   "Journal",
+   "https://zenodo.org/records/19683428"
+  ],
+  "21003070": [
+   "mech-uvl/mech-uvl: mech-uvl 0.1",
+   "Software",
+   "https://zenodo.org/records/21003070"
+  ],
+  "7438777": [
+   "B.Tech-Mech",
+   "Journal article",
+   "https://zenodo.org/records/7438777"
+  ],
+  "14906194": [
+   "Politics, Culture and Socialism",
+   "Journal",
+   "https://zenodo.org/records/14906194"
+  ],
+  "10023334": [
+   "Forest restoration and fuels reduction work: Different pathways for achieving success in the Sierra Nevada",
+   "Dataset",
+   "https://zenodo.org/records/10023334"
+  ],
+  "8429078": [
+   "Forest restoration and fuels reduction work: Different pathways for achieving success in the Sierra Nevada",
+   "Software",
+   "https://zenodo.org/records/8429078"
+  ],
+  "14921630": [
+   "India's Postmodernist History",
+   "Journal",
+   "https://zenodo.org/records/14921630"
+  ],
+  "14921535": [
+   "The Meches of Assam Their Process of Acculturation",
+   "Journal",
+   "https://zenodo.org/records/14921535"
+  ],
+  "14906143": [
+   "Darwin's Theory of Origin of Species",
+   "Journal",
+   "https://zenodo.org/records/14906143"
+  ],
+  "14906181": [
+   "Science, History and Society",
+   "Journal",
+   "https://zenodo.org/records/14906181"
+  ],
+  "14906133": [
+   "History of Post Modernism",
+   "Journal",
+   "https://zenodo.org/records/14906133"
+  ],
+  "14906205": [
+   "A Remark on a Marxist View of Indian History",
+   "Journal",
+   "https://zenodo.org/records/14906205"
+  ],
+  "14906122": [
+   "History of Social Formations in India",
+   "Journal",
+   "https://zenodo.org/records/14906122"
+  ],
+  "6412976": [
+   "sPHENIX-Test/coresoftware: Test release mech",
+   "Software",
+   "https://zenodo.org/records/6412976"
+  ],
+  "887593": [
+   "varocarbas/FlexibleParser: NumberParser v. 1.0.85",
+   "Software",
+   "https://zenodo.org/records/887593"
+  ],
+  "16047874": [
+   "Leadership in Wolf, Canis lupus, packs",
+   "Journal article",
+   "https://zenodo.org/records/16047874"
+  ],
+  "16495839": [
+   "Breeding season of Wolves, Canis lupus, in relation to latitude",
+   "Journal article",
+   "https://zenodo.org/records/16495839"
+  ],
+  "16424536": [
+   "A Gray Wolf (Canis lupus) delivers live prey to a pup",
+   "Journal article",
+   "https://zenodo.org/records/16424536"
+  ],
+  "16196081": [
+   "Precision of Descriptors for Percent Marrow Fat Content for White-tailed Deer, Odocoileus viriginianus",
+   "Journal article",
+   "https://zenodo.org/records/16196081"
+  ],
+  "15961628": [
+   "Incidence of Mink, Mustela vision, and River Otter, Lutra canadensis, in a highly urbanized area",
+   "Journal article",
+   "https://zenodo.org/records/15961628"
+  ],
+  "15347421": [
+   "Materials Selection for Engineering.",
+   "Book",
+   "https://zenodo.org/records/15347421"
+  ],
+  "16457149": [
+   "A record large wolf, Canis lupus, pack in Minnesota",
+   "Journal article",
+   "https://zenodo.org/records/16457149"
+  ],
+  "2076641": [
+   "The Late Mr. Greene Smith",
+   "Journal article",
+   "https://zenodo.org/records/2076641"
+  ],
+  "16323351": [
+   "Urine-marking and Ground-scratching by Free-ranging Arctic Wolves, Canis lupus arctos, in Summer",
+   "Journal article",
+   "https://zenodo.org/records/16323351"
+  ],
+  "5837410": [
+   "Kinetics and mechanism of the reactions of chromium(m) and L-ornithine in aqueous solution",
+   "Journal article",
+   "https://zenodo.org/records/5837410"
+  ],
+  "5539862": [
+   "Khufu's Coffer",
+   "Report",
+   "https://zenodo.org/records/5539862"
+  ],
+  "11610574": [
+   "A practical guide to building and evaluating lab-scale solid-state batteries",
+   "Other",
+   "https://zenodo.org/records/11610574"
+  ],
+  "15046152": [
+   "Optimizing battery cell performance and safety through  pressure monitoring systems",
+   "Publication",
+   "https://zenodo.org/records/15046152"
+  ],
+  "6351161": [
+   "On the Polarographic Reduction Mechanism of Some Heterocyclic Compounds",
+   "Journal article",
+   "https://zenodo.org/records/6351161"
+  ],
+  "58224": [
+   "How to: PDI (in the age of SPHERE and GPI)",
+   "Presentation",
+   "https://zenodo.org/records/58224"
+  ],
+  "15315476": [
+   "Dataset to accompany publication \"Distinguishing Inner and Outer-Sphere Hot Electron Transfer in Au/p-GaN Photocathodes\"",
+   "Dataset",
+   "https://zenodo.org/records/15315476"
+  ],
+  "7510342": [
+   "DESI-UR/VAST: VAST 1.3.0",
+   "Software",
+   "https://zenodo.org/records/7510342"
+  ],
+  "1317525": [
+   "Testing disk dissipation mechanisms with SPHERE and ALMA on the HD 100453 system",
+   "Presentation",
+   "https://zenodo.org/records/1317525"
+  ],
+  "7474433": [
+   "Cation-coordinated inner-sphere CO2 electroreduction at Au-water interfaces-related dataset",
+   "Dataset",
+   "https://zenodo.org/records/7474433"
+  ],
+  "19693058": [
+   "Hijab: Unveiling Queer Muslim Lives",
+   "Book",
+   "https://zenodo.org/records/19693058"
+  ],
+  "15677770": [
+   "Pretend dive video album",
+   "Video/Audio",
+   "https://zenodo.org/records/15677770"
+  ],
+  "13842414": [
+   "Methodical approach to the  formation of rubricators-adapter for analysis of Web of Science and Scopus area in terms of priorities The  strategy of scientific and technological development of The Russian Federation",
+   "Journal article",
+   "https://zenodo.org/records/13842414"
+  ],
+  "5003719": [
+   "High-efficient fabrication of core-shell-shell structured SiO2@GdPO4:Tb@SiO2 nanoparticles with improved luminescence",
+   "Dataset",
+   "https://zenodo.org/records/5003719"
+  ],
+  "25254608": [
+   "The onset of local time in a spherical shell",
+   "Preprint",
+   "https://zenodo.org/records/25254608"
+  ],
+  "4971473": [
+   "Data from: Adsorption of heavy metal with modified eggshell membrane and in situ synthesis of Cu-Ag/MESM composites",
+   "Dataset",
+   "https://zenodo.org/records/4971473"
+  ],
+  "4953516": [
+   "Data from: Preparation, characterization and luminescence properties of core–shell ternary terbium composites SiO2(600)@Tb(MABA-Si)•L",
+   "Dataset",
+   "https://zenodo.org/records/4953516"
+  ],
+  "5034407": [
+   "DATA_Diffusion-free scaling in rotating spherical RB convection",
+   "Dataset",
+   "https://zenodo.org/records/5034407"
+  ],
+  "4963598": [
+   "Data from: Biotic stability mechanisms in Inner Mongolian grassland",
+   "Dataset",
+   "https://zenodo.org/records/4963598"
+  ],
+  "4947651": [
+   "Land use alters relationships of grassland productivity with plant and arthropod diversity in Inner Mongolian grassland",
+   "Dataset",
+   "https://zenodo.org/records/4947651"
+  ],
+  "7075472": [
+   "Methods for Managing the Health and Active Longevity of the Population Over the Working Age in Russia: Prospects for Improvement",
+   "Preprint",
+   "https://zenodo.org/records/7075472"
+  ],
+  "5774212": [
+   "Phytolith-occluded carbon sequestration potential in three major steppe types along a precipitation gradient in Northern China",
+   "Dataset",
+   "https://zenodo.org/records/5774212"
+  ],
+  "4127156": [
+   "Data from: Phylogenetic structure and formation mechanism of shrub communities in arid and semi-arid areas of the Mongolian Plateau",
+   "Dataset",
+   "https://zenodo.org/records/4127156"
+  ],
+  "6851397": [
+   "The main driver of soil organic carbon differs greatly between topsoil and subsoil in a grazing steppe",
+   "Dataset",
+   "https://zenodo.org/records/6851397"
+  ],
+  "13770599": [
+   "Data from: Ecological responses of <em>Orientallactaga sibirica</em>: Variations in body size and trophic niche across changing habitats",
+   "Software",
+   "https://zenodo.org/records/13770599"
+  ],
+  "1292674": [
+   "Demonstration of true 3D micro-power readout for liquid argon time projection chambers",
+   "Poster",
+   "https://zenodo.org/records/1292674"
+  ],
+  "23777889": [
+   "Few-bit digitization of superconducting-qubit readout: Code and results.",
+   "Software",
+   "https://zenodo.org/records/23777889"
+  ],
+  "19763024": [
+   "Vectorizing Going-Concern Capacity Institutional Viability, Collapse Bands, and AI-Era Structural Readout",
+   "Technical note",
+   "https://zenodo.org/records/19763024"
+  ],
+  "7706488": [
+   "Wide-field fluorescence lifetime imaging of neuron spiking and sub-threshold activity in vivo",
+   "Software",
+   "https://zenodo.org/records/7706488"
+  ],
+  "25032141": [
+   "Outcome-Resolved Mid-Circuit Readout Excitation Transfer and State-Independent Virtual-Z Phase Compensation on QuTech Tuna-9",
+   "Technical note",
+   "https://zenodo.org/records/25032141"
+  ],
+  "20605239": [
+   "OT/GKSL Readout Certification: Noncommutative Transport, Gram-Rank Margins, and Bridge Defect Bounds",
+   "Preprint",
+   "https://zenodo.org/records/20605239"
+  ],
+  "10974183": [
+   "Autonomous cyber defence: Beyond games?",
+   "Publication",
+   "https://zenodo.org/records/10974183"
+  ],
+  "3599493": [
+   "DUNE DAQ R&D integration in ProtoDUNE Single-Phase at CERN",
+   "Presentation",
+   "https://zenodo.org/records/3599493"
+  ],
+  "4088462": [
+   "CTD2020: Allen: A high level trigger on GPUs for LHCb",
+   "Conference paper",
+   "https://zenodo.org/records/4088462"
+  ],
+  "4034353": [
+   "CTD2020: Allen: A high level trigger on GPUs for LHCb",
+   "Presentation",
+   "https://zenodo.org/records/4034353"
+  ],
+  "23346894": [
+   "Finite Quantum Records and Source-Inclusive Coherence Tests",
+   "Preprint",
+   "https://zenodo.org/records/23346894"
+  ],
+  "24407001": [
+   "A per-job readout probe rescues qubit selection on one IBM Heron r2 processor and hurts it on another: a preregistered three-device test (TESSERACT-MAP-04)",
+   "Preprint",
+   "https://zenodo.org/records/24407001"
+  ],
+  "18526966": [
+   "Emergent Gravity and Quantum Optimal Transport — Companion Document Glossary, conventions, and technical clarifications - V1.0 (Reference release (prior to journal submission)",
+   "Preprint",
+   "https://zenodo.org/records/18526966"
+  ],
+  "17952075": [
+   "2024 multi-shot EPI with shot-to-shot phase fluctuations extracted by shifted kernels from overlapped k-space regions",
+   "Publication",
+   "https://zenodo.org/records/17952075"
+  ],
+  "7273637": [
+   "Commissioning of a hybrid readout TPC test set-up and gas gain simulations",
+   "Conference paper",
+   "https://zenodo.org/records/7273637"
+  ],
+  "13349541": [
+   "Benchmarking the performance of GPT-2 type applications on GPU-accelerated computing resources",
+   "Technical note",
+   "https://zenodo.org/records/13349541"
+  ],
+  "6789052": [
+   "FERS-5200: a distributed Front-End Readout System for multidetector arrays",
+   "Presentation",
+   "https://zenodo.org/records/6789052"
+  ],
+  "24420902": [
+   "Stale snapshots, not hidden physics: readout faults on three IBM Heron r2 processors are rare, persist for tens of minutes, and do not depend on measurement context (TESSERACT-RO-06/RO-07)",
+   "Preprint",
+   "https://zenodo.org/records/24420902"
+  ],
+  "7937818": [
+   "Research data for \"Cavity-enhanced single-shot readout of a quantum dot spin within 3 nanoseconds\"",
+   "Dataset",
+   "https://zenodo.org/records/7937818"
+  ],
+  "22268012": [
+   "Reader Distillation: From 24-Cell Occupancy to Sign Concordance and Autocorrelation",
+   "Preprint",
+   "https://zenodo.org/records/22268012"
+  ],
+  "1289192": [
+   "The ENUBET neutrino beam - Enabling high precision flux measurements in conventional neutrino beams",
+   "Poster",
+   "https://zenodo.org/records/1289192"
+  ],
+  "15304264": [
+   "Next Generation Electronics for the Read Out of Micro Pattern Gaseous Detectors",
+   "Thesis",
+   "https://zenodo.org/records/15304264"
+  ],
+  "21433253": [
+   "Einstein–Readout Compatibility as a Certified Closure Criterion in the Einstein-Locked OT/GKSL Framework",
+   "Preprint",
+   "https://zenodo.org/records/21433253"
+  ],
+  "6784451": [
+   "A High-Granularity Timing Detector for the ATLAS Phase-II upgrade",
+   "Poster",
+   "https://zenodo.org/records/6784451"
+  ],
+  "3949609": [
+   "DYNAMIC VARIABLE VOLUME SAMPLING METHOD FOR DETERMINING MASS EMISSIONS OF POLLUTING SUBSTANCES WITH EXHAUST GASES",
+   "Journal article",
+   "https://zenodo.org/records/3949609"
+  ],
+  "17457974": [
+   "A STUDY ON INFLUENCE OF MARS IN THE HOROSCOPE OF SURGEONS",
+   "Publication",
+   "https://zenodo.org/records/17457974"
+  ],
+  "17574241": [
+   "A STUDY ON INFLUENCE OF JUPITER ON THE PROSPERITY OF OBSTETRICIANS & GYNECOLOGISTS",
+   "Publication",
+   "https://zenodo.org/records/17574241"
+  ],
+  "2238818": [
+   "The Syncytium.",
+   "Journal article",
+   "https://zenodo.org/records/2238818"
+  ],
+  "18059222": [
+   "Lifting the Parliamentary Immunity of a Member of Parliament in Cases of Flagrant Crime",
+   "Journal article",
+   "https://zenodo.org/records/18059222"
+  ],
+  "3561868": [
+   "Cost-efficient lowest-energy multifamily houses in Vienna - Part 1: Design strategies",
+   "Presentation",
+   "https://zenodo.org/records/3561868"
+  ],
+  "17342566": [
+   "A STUDY ON INFLUENCE OF THE SUN ON THE PROSPERITY OF GOVERNMENT DOCTORS",
+   "Publication",
+   "https://zenodo.org/records/17342566"
+  ],
+  "18421973": [
+   "UZBEKISTANLANGUAGETEACHINGMETHODOLOGY",
+   "Dataset",
+   "https://zenodo.org/records/18421973"
+  ],
+  "10405169": [
+   "FROM ANXIETY TO ATARAXIA",
+   "Journal article",
+   "https://zenodo.org/records/10405169"
+  ],
+  "22298488": [
+   "Administrative Overreach in Judicial Decision-Making: A Multi-Period Evidence Review",
+   "Report",
+   "https://zenodo.org/records/22298488"
+  ],
+  "10608209": [
+   "La reestructuración del sector público a partir de la normativa de contratación pública y disciplina presupuestaria",
+   "Journal article",
+   "https://zenodo.org/records/10608209"
+  ],
+  "24821438": [
+   "Pit of 45 × 45 × 45 cm with 3:1 topsoil:compost mixture: Indian monsoon-climate contrast with EXCLUDED-† label, not a recommendation for Colombia",
+   "Journal article",
+   "https://zenodo.org/records/24821438"
+  ],
+  "24821473": [
+   "Single leader with cotton string up to ~200 cm and cut at 180 cm: so the Lavras trial was set up, not a measured training optimum",
+   "Journal article",
+   "https://zenodo.org/records/24821473"
+  ],
+  "20000030": [
+   "The Shari'ah Wisdoms and Etiquettes Related to Seeking Permission (Isti'dhān)",
+   "Journal article",
+   "https://zenodo.org/records/20000030"
+  ],
+  "14092547": [
+   "PM_116924_B_Oudenaarde",
+   "Photo",
+   "https://zenodo.org/records/14092547"
+  ],
+  "20570159": [
+   "USING THE HERITAGE OF SCIENTISTS IN FORMING A MILITARY-PATRIOTIC SPIRIT IN STUDENTS",
+   "Dataset",
+   "https://zenodo.org/records/20570159"
+  ],
+  "24821460": [
+   "The Indian plantlet goes to the field at ~3 months, with pricking out to a 10 × 22 cm bag at 4–6 leaves: second-hand intermediate point between the conventional one and the \"mudão\"",
+   "Journal article",
+   "https://zenodo.org/records/24821460"
+  ],
+  "24821426": [
+   "Do not discard the latada for severity: severity equality between latada and vertical trellis is a second-hand claim, without magnitude of its own",
+   "Journal article",
+   "https://zenodo.org/records/24821426"
+  ],
+  "18648222": [
+   "REPRESENTATION OF GEOMETRIC PATTERNS IN SYMBOLS",
+   "Dataset",
+   "https://zenodo.org/records/18648222"
+  ],
+  "4092551": [
+   "Technical Debt: A Clean Architecture Implementation",
+   "Video/Audio",
+   "https://zenodo.org/records/4092551"
+  ],
+  "14092595": [
+   "PM_116925_B_Oudenaarde",
+   "Photo",
+   "https://zenodo.org/records/14092595"
+  ],
+  "1621459": [
+   "Grimsby Hospital. Case of Perforating Wound of the Right Pleura ; Recovery ; Remarks",
+   "Journal article",
+   "https://zenodo.org/records/1621459"
+  ],
+  "1771172": [
+   "Sequelae of Epidemic (Lethargic) Encephalitis",
+   "Journal article",
+   "https://zenodo.org/records/1771172"
+  ],
+  "15919610": [
+   "A NEW VIOLET FROM NEW ENGLAND",
+   "Journal article",
+   "https://zenodo.org/records/15919610"
+  ],
+  "16111080": [
+   "On the origin of the clymenid ammonoids",
+   "Journal article",
+   "https://zenodo.org/records/16111080"
+  ],
+  "16390252": [
+   "THE PECK TESTIMONIAL EXHIBIT OF MUSHROOM MODELS",
+   "Journal article",
+   "https://zenodo.org/records/16390252"
+  ]
+ },
+ "commons": {
+  "Cosplay": "Dungeon Explore), Anime Expo 2015 Barbie, MCM London Comic Con 2015 Atlas (<span class=\"searchmatch\"",
+  "File:Baliuag Polytechnic College Cheerleaders1.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> (Dalub",
+  "File:ENTRADA PRINCIPAL FIEC.jpg": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the f",
+  "File:Fiec bandeiras.jpg": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the f",
+  "File:BTECH Logo.png": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the f",
+  "File:01354jfBaliuag Polytechnic Collegefvf 11.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 28.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:09876jfBaliuag Polytechnic Collegefvf 16.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 04.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 05.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 18.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:01354jfBaliuag Polytechnic Collegefvf 04.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:01354jfBaliuag Polytechnic Collegefvf 17.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:01354jfBaliuag Polytechnic Collegefvf 14.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:01354jfBaliuag Polytechnic Collegefvf 16.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 15.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 02.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 21.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 14.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 23.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 20.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 34.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:01354jfBaliuag Polytechnic Collegefvf 01.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 24.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 07.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 27.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:Btech logo.png": "org/wiki/user:Btechmagyarorszag Wikimedia username: Btechmagyarorszag author name string: <span clas",
+  "File:09876jfBaliuag Polytechnic Collegefvf 01.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 11.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:09876jfBaliuag Polytechnic Collegefvf 29.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:01354jfBaliuag Polytechnic Collegefvf 12.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:01354jfBaliuag Polytechnic Collegefvf 19.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:01354jfBaliuag Polytechnic Collegefvf 05.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 25.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 33.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 06.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 13.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 36.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:09876jfBaliuag Polytechnic Collegefvf 19.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 07.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:09876jfBaliuag Polytechnic Collegefvf 09.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 08.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 32.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 18.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 06.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:09876jfBaliuag Polytechnic Collegefvf 13.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 20.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 30.jpg": "Poblacion 14°57&#039;17&quot;N 120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch",
+  "File:09876jfBaliuag Polytechnic Collegefvf 10.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:09876jfBaliuag Polytechnic Collegefvf 26.jpg": "120°54&#039;2&quot;E I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby p",
+  "File:01354jfBaliuag Polytechnic Collegefvf 10.jpg": "Baliuag <span class=\"searchmatch\">Polytechnic</span> <span class=\"searchmatch\">College</span> 14°57&",
+  "File:PK-CMW 'Bersyeba'.jpg": "DescriptionPK-<span class=\"searchmatch\">CMW</span> &#039;Bersyeba&#039;.jpg English: Sriwijaya Air B",
+  "File:VP-CMW (27077574341).jpg": "DescriptionVP-<span class=\"searchmatch\">CMW</span> (27077574341).jpg Dassault Falcon 7X of Volkswage",
+  "File:CMW 1955.jpg": "Description<span class=\"searchmatch\">CMW</span> 1955.jpg English: Charles Marquis Warren in 1955. So",
+  "File:CMW Black Logo.png": "Description<span class=\"searchmatch\">CMW</span> Black Logo.png English: Logo of Creative Minds Webde",
+  "File:Krystyna Kondratiuk CMW Lodz.jpg": "DescriptionKrystyna Kondratiuk <span class=\"searchmatch\">CMW</span> Lodz.jpg Polski: Rzeźba przedsta",
+  "File:CMW shirt.jpg": "Description<span class=\"searchmatch\">CMW</span> shirt.jpg English: Canadian Music Week that includes",
+  "File:Unstrutring CMW 1.jpg": "DescriptionUnstrutring <span class=\"searchmatch\">CMW</span> 1.jpg Deutsch: 3 Oldtimer in der dritten",
+  "File:Portrait of William Gossage CHE CMW 1984 38.tiff": "English",
+  "File:Pharmacy of CMW prcticants.jpg": "DescriptionPharmacy of <span class=\"searchmatch\">CMW</span> prcticants.jpg Русский: Аптека Общества ",
+  "File:Kayvon Zahedi CMW 2009.jpg": "Zahedi <span class=\"searchmatch\">CMW</span> 2009.jpg Check out: [1] for more exclusive Kayvon Pics D",
+  "File:Unstrutring CMW 2.jpg": "DescriptionUnstrutring <span class=\"searchmatch\">CMW</span> 2.jpg Deutsch: Blick in Richtung der zwe",
+  "File:Updated-CMW-Logo-final-02.png": "DescriptionUpdated-<span class=\"searchmatch\">CMW</span>-Logo-final-02.png English: Maxine Waters Dat",
+  "File:CRH6A-0216@CMW (20250404115143).jpg": "DescriptionCRH6A-0216@<span class=\"searchmatch\">CMW</span> (20250404115143).jpg English: C6612 from ",
+  "File:CRH6A-0216@CMW (20250404115149).jpg": "DescriptionCRH6A-0216@<span class=\"searchmatch\">CMW</span> (20250404115149).jpg English: C6612 from ",
+  "File:Bob Lefsetz CMW 2009.jpg": "DescriptionBob Lefsetz <span class=\"searchmatch\">CMW</span> 2009.jpg Bob Lefsetz (American music ind",
+  "File:Ambre McLean at CMW 2014.jpg": "DescriptionAmbre McLean at <span class=\"searchmatch\">CMW</span> 2014.jpg English: Singer/Songwriter ",
+  "File:181217-FS-Trapper Creek JC-CMW-001 (49029478083).jpg": "Description181217-FS-Trapper Creek JC-<span class=\"searchmatch\">CMW</span>-001 (49029478083).jpg Eng",
+  "File:Rockers April Wine @ CMW 2009 (3367619650) (cropped).jpg": "April Wine @ <span class=\"searchmatch\">CMW</span> 2009 (3367619650) (cropped).jpg Rockers April Wine",
+  "File:Rockers April Wine @ CMW 2009 (3367619650).jpg": "April Wine @ <span class=\"searchmatch\">CMW</span> 2009 (3367619650).jpg Rockers April Wine @ <span c",
+  "File:181217-FS-Trapper Creek JC-CMW-004 (49029985031).jpg": "Description181217-FS-Trapper Creek JC-<span class=\"searchmatch\">CMW</span>-004 (49029985031).jpg Eng",
+  "File:Universal cyclopædia and atlas Vol. 8 (MECH-OPTA) (IA universalcyclopa08unse).pdf": "Universal cyclopædia and atlas Vol. 8 (<span class=\"searchmatch\">MECH</span>-OPTA)   (  ) Title Univ",
+  "File:181217-FS-Trapper Creek JC-CMW-002 (49029477753).jpg": "Description181217-FS-Trapper Creek JC-<span class=\"searchmatch\">CMW</span>-002 (49029477753).jpg Eng",
+  "File:181217-FS-Trapper Creek JC-CMW-003 (49030199687).jpg": "Description181217-FS-Trapper Creek JC-<span class=\"searchmatch\">CMW</span>-003 (49030199687).jpg Eng",
+  "File:CMW Group vehicle hire, Dover - geograph.org.uk - 4902152.jpg": "Creative Commons Attribution-Share Alike 2.0 Generic license. Attribution: <span class=\"searchmatch\"",
+  "File:Public notice- Permit application no. SAJ-2020-00801(SP-CMW) - USACE-p16021coll7-13938.pdf": "English: Public notice: Permit application no. SAJ-2020-00801(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2015-01634(SP-CMW) - USACE-p16021coll7-4676.pdf": "English: Public notice: Permit application no. SAJ-2015-01634(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2017-02172(SP-CMW) - USACE-p16021coll7-9961.pdf": "English: Public notice: Permit application no. SAJ-2017-02172(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2018-02782(SP-CMW) - USACE-p16021coll7-8905.pdf": "English: Public notice: Permit application no. SAJ-2018-02782(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Richard George Mathews-John Chipman Kerr, V.C. (CMW 19710261-0403).jpeg": "English determination method or standard: SHA-1",
+  "File:Public notice- Permit application no. SAJ-2019-02850(SP-CMW) - USACE-p16021coll7-13236.pdf": "English: Public notice: Permit application no. SAJ-2019-02850(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Kayvon of Kayvon TV with Rockers April Wine @ CMW 2009 (3366796849).jpg": "DescriptionKayvon of Kayvon TV with Rockers April Wine @ <span class=\"searchmatch\">CMW</span> 2009 (",
+  "File:Public notice- Permit application no. SAJ-2021-03080(SP-CMW) - USACE-p16021coll7-20113.pdf": "English: Public notice: Permit application no. SAJ-2021-03080(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2001-00273(SP-CMW) - USACE-p16021coll7-19243.pdf": "English: Public notice: Permit application no. SAJ-2001-00273(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2017-00687(SP-CMW) - USACE-p16021coll7-16900.pdf": "English: Public notice: Permit application no. SAJ-2017-00687(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2018-00957(SP-CMW) - USACE-p16021coll7-13776.pdf": "English: Public notice: Permit application no. SAJ-2018-00957(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2016-00046 (SP-CMW) - USACE-p16021coll7-12621.pdf": "English: Public notice: Permit application no. SAJ-2016-00046 (SP-<span class=\"searchmatch\">CMW</spa",
+  "File:Interviews of female candidates for 18-month CMW training (Buner) (1) (13143466294).jpg": "for 18-month <span class=\"searchmatch\">CMW</span> training (Buner) (1) (13143466294).jpg With the su",
+  "File:Public notice- Permit application no. SAJ-2018-01143(SP-CMW) - USACE-p16021coll7-13019.pdf": "English: Public notice: Permit application no. SAJ-2018-01143(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Interviews of female candidates for 18-month CMW training (Buner) (2) (13143165095).jpg": "for 18-month <span class=\"searchmatch\">CMW</span> training (Buner) (2) (13143165095).jpg With the su",
+  "File:Public notice- Permit application no. SAJ-2006-02828(SP-CMW) - USACE-p16021coll7-14685.pdf": "English: Public notice: Permit application no. SAJ-2006-02828(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2017-02172(SP-CMW) - USACE-p16021coll7-5779.pdf": "English: Public notice: Permit application no. SAJ-2017-02172(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2020-01676(SP-CMW) - USACE-p16021coll7-14502.pdf": "English: Public notice: Permit application no. SAJ-2020-01676(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2017-00594(SP-CMW) - USACE-p16021coll7-4884.pdf": "English: Public notice: Permit application no. SAJ-2017-00594(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2018-01964(SP-CMW) - USACE-p16021coll7-9673.pdf": "English: Public notice: Permit application no. SAJ-2018-01964(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2020-00044(SP-CMW) - USACE-p16021coll7-13697.pdf": "English: Public notice: Permit application no. SAJ-2020-00044(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2018-01780(SP-CMW) - USACE-p16021coll7-7896.pdf": "English: Public notice: Permit application no. SAJ-2018-01780(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2003-04340(SP-CMW) - USACE-p16021coll7-17261.pdf": "English: Public notice: Permit application no. SAJ-2003-04340(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2016-02963(SP-CMW) - USACE-p16021coll7-8259.pdf": "English: Public notice: Permit application no. SAJ-2016-02963(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2007-05901(SP-CMW) - USACE-p16021coll7-4780.pdf": "English: Public notice: Permit application no. SAJ-2007-05901(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Public notice- Permit application no. SAJ-2005-08559(SP-CMW) - USACE-p16021coll7-6645.pdf": "English: Public notice: Permit application no. SAJ-2005-08559(SP-<span class=\"searchmatch\">CMW</span",
+  "File:Sphere With Inner Form.jpg": "Description<span class=\"searchmatch\">Sphere</span> With <span class=\"searchmatch\">Inner</span> Form.",
+  "File:Outer sphere MLC and inner sphere mechanisms.jpg": "Attribution-Share Alike 4.0 truetrue English The outer <span class=\"searchmatch\">sphere</span> mecha",
+  "File:Outer sphere MLC mechanism and inner sphere mechanism.jpg": "Attribution-Share Alike 4.0 truetrue English The outer <span class=\"searchmatch\">sphere</span> mecha",
+  "File:KMM Hepworth Sphere with inner form.JPG": "DescriptionKMM Hepworth <span class=\"searchmatch\">Sphere</span> with <span class=\"searchmatch\">inner",
+  "File:Inner Vs Outer Sphere Mechanisms.png": "Attribution-Share Alike 4.0 truetrue English The outer <span class=\"searchmatch\">sphere</span> mecha",
+  "File:The Atom (without its inner sphere) - geograph.org.uk - 4213434.jpg": "Attribution-Share Alike 2.0 Generic license. Attribution: The Atom (without its <span class=\"searchm",
+  "File:SPHERE image of the inner disc around AB Aurigae.tiff": "Description<span class=\"searchmatch\">SPHERE</span> image of the <span class=\"searchmatch\">inner</spa",
+  "File:ALMA and SPHERE view of GW Orionis (superimposed) (eso2014c).tiff": "partner, and the <span class=\"searchmatch\">SPHERE</span> instrument on ESO’s Very Large Telescope ha",
+  "File:ALMA and SPHERE view of GW Orionis (superimposed) (eso2014c).jpg": "partner, and the <span class=\"searchmatch\">SPHERE</span> instrument on ESO’s Very Large Telescope ha",
+  "File:ALMA and SPHERE view of GW Orionis (side-by-side) (eso2014b).tiff": "partner, and the <span class=\"searchmatch\">SPHERE</span> instrument on ESO’s Very Large Telescope ha",
+  "File:ALMA and SPHERE view of GW Orionis (side-by-side) (eso2014b).jpg": "partner, and the <span class=\"searchmatch\">SPHERE</span> instrument on ESO’s Very Large Telescope ha",
+  "File:SPHERE images of the AB Aurigae system (side by side) (eso2008c) (cropped).jpg": "English Image of the AB Aurigae system showing the <span class=\"searchmatch\">inner</span> region of ",
+  "File:SPHERE images of the AB Aurigae system (side by side) (eso2008c).tiff": "zoomed-in version of the central part of the image on the left, shows the <span class=\"searchmatch\">",
+  "File:SPHERE images of the AB Aurigae system (side by side) (eso2008c).jpg": "zoomed-in version of the central part of the image on the left, shows the <span class=\"searchmatch\">",
+  "File:Raytraced red sphere with photon mapping.png": "finish{reflection 1 specular 0.3} } } #declare sph= difference{ <span class=\"searchmatch\">sphere</sp",
+  "File:Raytraced red sphere with photon mapping (4000x3000).png": "a red sphere and a black torus, above a white plane. The thick red <span class=\"searchmatch\">sphere<",
+  "File:4 spheres, triangles, set 2 inner.png": "Description4 <span class=\"searchmatch\">spheres</span>, triangles, set 2 <span class=\"searchmatch\">in",
+  "File:Barbara Hepworth, Sculptures in the San Francisco Museum of Modern Art, SFMOMA 07.jpg": "truetrue English <span class=\"searchmatch\">Sphere</span> with <span class=\"searchmatch\">Inner</span>",
+  "File:Inner super earths or inner rocky planets 2 1 1 1.png": "#local jx = rand(MySeed)*0.5 - 0.25; #local jz = rand(MySeed)*0.5 - 0.25; <span class=\"searchmatch\">",
+  "File:Inner super earths or inner rocky planets 1 1 1 1.png": "#local jx = rand(MySeed)*0.5 - 0.25; #local jz = rand(MySeed)*0.5 - 0.25; <span class=\"searchmatch\">",
+  "File:Mu Mansion inner gate.JPG": "statement has role: photographer author name string: Broken<span class=\"searchmatch\">Sphere</span> W",
+  "File:SPHERE image of the disc around AB Aurigae - Eso2008a.tif": "Description<span class=\"searchmatch\">SPHERE</span> image of the disc around AB Aurigae - Eso2008a.ti",
+  "File:Chatuchak weekend market inner stalls.JPG": "org/wiki/user:Broken<span class=\"searchmatch\">Sphere</span> author name string: Broken<span class=\"s",
+  "File:BMonSphere.jpg": "torus. # calculate a Brownian motion on the <span class=\"searchmatch\">sphere</span>; the output is a",
+  "File:Mu Mansion small inner courtyard mosaic.JPG": "author name string: Broken<span class=\"searchmatch\">Sphere</span> Wikimedia username: Broken<span cl",
+  "File:Mu Mansion small inner courtyard 2.JPG": "statement has role: photographer author name string: Broken<span class=\"searchmatch\">Sphere</span> W",
+  "File:Mu Mansion small inner courtyard 1.JPG": "statement has role: photographer author name string: Broken<span class=\"searchmatch\">Sphere</span> W",
+  "File:War Memorial Opera House inner doorway.JPG": "https://commons.wikimedia.org/wiki/user:Broken<span class=\"searchmatch\">Sphere</span> object of stat",
+  "File:Sphere and Duties of Government.djvu": "Description<span class=\"searchmatch\">Sphere</span> and Duties of Government.djvu The <span class=\"se",
+  "File:Solar system orrery inner planets.webp": "image was created with POV-Ray. English Orrery showing the motions of the <span class=\"searchmatch\">",
+  "File:Apophysis 3D fractal ball.jpg": "between the <span class=\"searchmatch\">inner</span> and outer <span class=\"searchmatch\">spheres</span",
+  "File:Point-charge-twin-sphere-electric-flux.svg": "<span class=\"searchmatch\">sphere</span>-electric-flux.svg English: Electric flux for two <span class",
+  "File:The sphere and duties of government (IA spheredutiesofgo00humb).pdf": "The <span class=\"searchmatch\">sphere</span> and duties of government   (  ) Author Humboldt, Wilhelm",
+  "File:Parlement européen - cour intérieure - sphère (Strasbourg).jpg": "<span class=\"searchmatch\">sphère</span> (Strasbourg).jpg Français : <span class=\"searchmatch\">Sphère",
+  "File:A treatise on the circle and sphere (IA circleandsphere00coolrich).pdf": "treatise on the circle and <span class=\"searchmatch\">sphere</span>   (  ) Author Coolidge, Julian Lo",
+  "File:Unidentified Gold Decorative Sphere (FindID 468359).jpg": "Decorative <span class=\"searchmatch\">Sphere</span> Photographer Sussex Archaeological Society, Steph",
+  "File:Photo of 4 valence and 2 inner electrons in carbon atom.png": "Attribution-Share Alike 4.0 truetrue English The photo shows four valence and two <span class=\"searc",
+  "File:Parlement européen - Cour intérieure - sphère - plaque (Strasbourg).jpg": "Parlement européen à Strasbourg (Bas-Rhin, France). English: <span class=\"searchmatch\">Sphere</span>",
+  "File:The use of sphere gaps at radio frequencies. (IA useofspheregapsa00oler).pdf": "The use of <span class=\"searchmatch\">sphere</span> gaps at radio frequencies.   (  ) Author Oler, Ch",
+  "File:The present age and inner life; a sequel to spiritual intercourse. Modern mysteries classified and explained (IA presentageinnerl00davi).pdf": "The present age and <span class=\"searchmatch\">inner</span> life; a sequel to spiritual intercourse. ",
+  "File:High-frequency scattering from a coated sphere (IA jresv66Dn5p613).pdf": "scattering from a coated <span class=\"searchmatch\">sphere</span>   (  ) Author Weston, V.H. Hemenger",
+  "File:The geometry of circles orthogonal to a given sphere.. (IA geometryofcircle00forb).pdf": "to a given <span class=\"searchmatch\">sphere</span>..   (  ) Author Forbes, Charles Savage, 1879- [fr",
+  "File:SPHERE images of the AB Aurigae system (side by side, annotated).tif": "Description<span class=\"searchmatch\">SPHERE</span> images of the AB Aurigae system (side by side, an",
+  "File:Scattering of underwater sound from a porous solid sphere (IA scatteringofunde00husk).pdf": "from a porous solid <span class=\"searchmatch\">sphere</span>   (  ) Author Huskey, Theodore W. L. Tit",
+  "File:Inner Jerusalem (IA innerjerusalem00goodiala).pdf": "<span class=\"searchmatch\">Inner</span> Jerusalem   (  ) Author Goodrich-Freer, A. (Ada), 1865-1931 T",
+  "File:SPHERE images of the AB Aurigae system (side by side, annotated) (cropped).tif": "Description<span class=\"searchmatch\">SPHERE</span> images of the AB Aurigae system (side by side, an",
+  "File:Use of the Ulbricht Sphere in Measuring reflection and transmission factors (IA useofulbrichtsph17203karr).pdf": "Use of the Ulbricht <span class=\"searchmatch\">Sphere</span> in Measuring reflection and transmission",
+  "File:The inner life (IA innerlife00lead).pdf": "The <span class=\"searchmatch\">inner</span> life   (  ) Author Leadbeater, C. W. (Charles Webster), 1",
+  "File:The inner light .. (IA innerlight00town).pdf": "The <span class=\"searchmatch\">inner</span> light ..   (  ) Author [Townsend, Adoniram Justin], 1854-",
+  "File:The inner beauty (IA innerbeauty00maetiala).pdf": "The <span class=\"searchmatch\">inner</span> beauty   (  ) Author Maeterlinck, Maurice, 1862-1949 Titl",
+  "Barbara Hepworth": "sculptor. Monolyth-Empyrean, 1953 Winged Figure, 1963 <span class=\"searchmatch\">Sphere</span> with <",
+  "Gravure sur bois de Flammarion": "head through the firmament of a flat Earth to view the mechanics of the <span class=\"searchmatch\">sp",
+  "Church architectural elements": "structural element of architecture that resembles the hollow upper half of a <span class=\"searchmatc",
+  "Seattle": "Seattle skyline taken from a cruise ship in June of 2007. The Amazon <span class=\"searchmatch\">Spher",
+  "Sundials": "vertical sundial made ​​of opal glass. A little <span class=\"searchmatch\">sphere</span> on the top s",
+  "Earth": "Africa-centered &quot;upside-down&quot; earth Ice age Earth Satellite image flyby curved map <span c",
+  "The Garden of Earthly Delights": "See also: Category:The Garden of Earthly Delights, center panel. — Hell — <span class=\"searchmatch\">",
+  "Atlas of Mongolia": "Republic, ► Tuva and ► Buryatia to the north and ► China with ► Xinjiang and ► <span class=\"searchma",
+  "Atlas of Tunisia": "Carthage and Carthaginian influence <span class=\"searchmatch\">sphere</span> before the First Punic W",
+  "Atlas of Algeria": "Carthage and Carthaginian influence <span class=\"searchmatch\">sphere</span> before the First Punic W",
+  "Atlas of Libya": "Location of Carthage and Carthaginian influence <span class=\"searchmatch\">sphere</span> before the F",
+  "Atlas of Turkmenistan": "Western (purple) and Eastern (blue) Göktürk Khaganates at their height, ca. 600 CE. Lighter areas sh",
+  "Atlas of Morocco": "Location of Carthage and Carthaginian influence <span class=\"searchmatch\">sphere</span> before the S",
+  "Atlas of Tajikistan": "Western (purple) and Eastern (blue) Göktürk Khaganates at their height, ca. 600 CE. Lighter areas sh",
+  "Atlas of Portugal": "Portuguese linguistic <span class=\"searchmatch\">sphere</span> resulting from the colonization proces",
+  "Atlas of Uzbekistan": "Western (purple) and Eastern (blue) Göktürk Khaganates at their height, ca. 600 CE. Lighter areas sh",
+  "Atlas of Kyrgyzstan": "Western (purple) and Eastern (blue) Göktürk Khaganates at their height, ca. 600 CE. Lighter areas sh",
+  "Atlas of Russia": "Western (purple) and Eastern (blue) Gokturk khaganates at their height, c. 600 CE. Lighter areas sho",
+  "Atlas of Egypt": "Location of Carthage and Carthaginian influence <span class=\"searchmatch\">sphere</span> before the F",
+  "Atlas of Kazakhstan": "height, ca. 600 CE. Lighter areas show direct rule; darker areas show <span class=\"searchmatch\">sphe",
+  "Atlas of Ukraine": "Western (purple) and Eastern (blue) Gokturk khaganates at their height, c. 600 CE. Lighter areas sho",
+  "Atlas of Africa": "Mittani (red). Lighter areas show direct control, darker areas represent <span class=\"searchmatch\">s",
+  "Atlas of Asia": "Mittani (red). Lighter areas show direct control, darker areas represent <span class=\"searchmatch\">s",
+  "Paintings by Hieronymus Bosch": "Garden of Eden human lawn unicorn elephant creation God crown Bible Psalm 33 <span class=\"searchmatc",
+  "Atlas of Italy": " Though the battle had no clear winner, Carthage managed to expand its <span class=\"searchmatch\">sph",
+  "Paintings by Maarten van Heemskerck": "the Great Geometry No/unknown value 16th century oil paint panel allegory <span class=\"searchmatch\">",
+  "Boydell's picturesque scenery of Norway": "encouraging them to hope, that they might live to taste the fruit. But the <span class=\"searchmatch\"",
+  "Paintings in the Mauritshuis": "crucifixion of Jesus crucifix tapestry globe chalice checkerboard glass <span class=\"searchmatch\">sp",
+  "Paintings in the Kunsthistorisches Museum": "bow Francis I, Holy Roman Emperor man standing table telescope armillary <span class=\"searchmatch\">s",
+  "Paintings in the Scottish National Gallery": "Petrus Peckius the Younger Petrus Peckius the Younger 88429 Horse&#039;s Skull, <span class=\"searchm"
+ },
+ "arquivo": {
+  "https://arquivo.pt/wayback/20131106025038/https://ajsportugal.org/forumajsp/index.php?board=16.0;nowap": [
+   "Battletech",
+   "20131106025038",
+   "https://ajsportugal.org/forumajsp/index.php?board=16.0;nowap"
+  ],
+  "https://arquivo.pt/wayback/20210318031100/https://lparchive.org/battletech": [
+   "Battletech",
+   "20210318031100",
+   "https://lparchive.org/battletech"
+  ],
+  "https://arquivo.pt/wayback/20090921195836/https://webshop.simtasia.eu/science_fictionboardgames_ziimportzjbattletech.html": [
+   "BattleTech",
+   "20090921195836",
+   "https://webshop.simtasia.eu/science_fictionboardgames_ziimportzjbattletech.html"
+  ],
+  "https://arquivo.pt/wayback/20090919093640/https://rpg.eu/battletech_en.html": [
+   "BattleTech",
+   "20090919093640",
+   "https://rpg.eu/battletech_en.html"
+  ],
+  "https://arquivo.pt/wayback/20160110224712/https://hlpdf.falbalas.eu/battletech-techmanual-catalyst-game-54478111.pdf": [
+   "Battletech Techmanual (Classic Battletech)",
+   "20160110224712",
+   "https://hlpdf.falbalas.eu/battletech-techmanual-catalyst-game-54478111.pdf"
+  ],
+  "https://arquivo.pt/wayback/20230531210553/https://store.steampowered.com/app/637090/battletech": [
+   "BATTLETECH on Steam",
+   "20230531210553",
+   "https://store.steampowered.com/app/637090/battletech"
+  ],
+  "https://arquivo.pt/wayback/20220911151206/https://store.steampowered.com/app/637090/battletech": [
+   "BATTLETECH on Steam",
+   "20220911151206",
+   "https://store.steampowered.com/app/637090/battletech"
+  ],
+  "https://arquivo.pt/wayback/20100810091642/https://abreojogo.com/taxonomy/term/1263/feed": [
+   "battletech",
+   "20100810091642",
+   "https://abreojogo.com/taxonomy/term/1263/feed"
+  ],
+  "https://arquivo.pt/wayback/20110521135243/https://abreojogo.com/taxonomy/term/1263/feed": [
+   "battletech",
+   "20110521135243",
+   "https://abreojogo.com/taxonomy/term/1263/feed"
+  ],
+  "https://arquivo.pt/wayback/20191227083327/https://wildtangent.com/games/battletech": [
+   "BATTLETECH",
+   "20191227083327",
+   "https://wildtangent.com/games/battletech"
+  ],
+  "https://arquivo.pt/wayback/20200107053235/https://wildtangent.com/games/battletech": [
+   "BATTLETECH",
+   "20200107053235",
+   "https://wildtangent.com/games/battletech"
+  ],
+  "https://arquivo.pt/wayback/20160517154318/https://olenegorsk.murman.ru/bt/btech_rule.html": [
+   "BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Правила BattleTech",
+   "20160517154318",
+   "https://olenegorsk.murman.ru/bt/btech_rule.html"
+  ],
+  "https://arquivo.pt/wayback/20190929115003/https://bg.battletech.com/": [
+   "BattleTech: The Board Game of Armored Combat",
+   "20190929115003",
+   "https://bg.battletech.com/"
+  ],
+  "https://arquivo.pt/wayback/20180717071730/https://bg.battletech.com/index.php?ajax=true&action=register": [
+   "BattleTech: The Board Game of Armored Combat",
+   "20180717071730",
+   "https://bg.battletech.com/index.php?ajax=true&action=register"
+  ],
+  "https://arquivo.pt/wayback/20091003145652/https://theargument.net/classic-battletech.html": [
+   "Classic Battletech, Battletech Technical Readout, Battletech Technical, Technical Readout, Classic Battletech Technical",
+   "20091003145652",
+   "https://theargument.net/classic-battletech.html"
+  ],
+  "https://arquivo.pt/wayback/20110108232741/https://battletechlive.wordpress.com/2009/05/30/multiplayer-battletech-3025": [
+   "Multiplayer Battletech 3025 « Battletech Live",
+   "20110108232741",
+   "https://battletechlive.wordpress.com/2009/05/30/multiplayer-battletech-3025"
+  ],
+  "https://arquivo.pt/wayback/20141127192435/https://agpdf.hegrewretcesr.eu/federated-suns-battletech-field-manual-fasa-30072683.pdf": [
+   "Federated Suns: Battletech Field Manual (Battletech, FAS1719) (Battletech 1719) ",
+   "20141127192435",
+   "https://agpdf.hegrewretcesr.eu/federated-suns-battletech-field-manual-fasa-30072683.pdf"
+  ],
+  "https://arquivo.pt/wayback/20221113024646/https://moments-in-love.de/battletech-lance-composition.html": [
+   "Battletech lance composition Battletech Miniatures",
+   "20221113024646",
+   "https://moments-in-love.de/battletech-lance-composition.html"
+  ],
+  "https://arquivo.pt/wayback/20180717064936/https://battletechgame.com/": [
+   "BATTLETECH - Tactical 'Mech Combat. Available Now on Steam, GoG & Humble!",
+   "20180717064936",
+   "https://battletechgame.com/"
+  ],
+  "https://arquivo.pt/wayback/20221110221723/https://jkchn.sundrop.shop/battletech-mech-manual-pdf.html": [
+   "Battletech mech manual pdf BattleTech: BattleMech ",
+   "20221110221723",
+   "https://jkchn.sundrop.shop/battletech-mech-manual-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20231020133756/https://cheathappens.com/65256-pc-battletech-(2017)-trainer": [
+   "Battletech (2017) Trainer  | Cheat Happens PC Game Trainers",
+   "20231020133756",
+   "https://cheathappens.com/65256-pc-battletech-(2017)-trainer"
+  ],
+  "https://arquivo.pt/wayback/20221111063541/https://blocksmith.shop/battletech-beginner-box-amazon.html": [
+   "Battletech beginner box amazon Battletech Beginner",
+   "20221111063541",
+   "https://blocksmith.shop/battletech-beginner-box-amazon.html"
+  ],
+  "https://arquivo.pt/wayback/20221126072716/https://nlg.rottine.info/battletech-pdf-downloads.html": [
+   "Battletech pdf downloads #Battletech pdf downloads",
+   "20221126072716",
+   "https://nlg.rottine.info/battletech-pdf-downloads.html"
+  ],
+  "https://arquivo.pt/wayback/20110528144601/https://abreojogo.com/jogosdetabuleiro/1540": [
+   "BattleTech | abreojogo.com",
+   "20110528144601",
+   "https://abreojogo.com/jogosdetabuleiro/1540"
+  ],
+  "https://arquivo.pt/wayback/20221111220459/https://hlmn.proclamationapparel.shop/battletech-pdf-trove.html": [
+   "Battletech pdf trove Download Battletech Citytech ",
+   "20221111220459",
+   "https://hlmn.proclamationapparel.shop/battletech-pdf-trove.html"
+  ],
+  "https://arquivo.pt/wayback/20221103082933/https://da-cappo.de/battletech-pdf-trove.html": [
+   "Battletech pdf trove Download Battletech Citytech ",
+   "20221103082933",
+   "https://da-cappo.de/battletech-pdf-trove.html"
+  ],
+  "https://arquivo.pt/wayback/20160110225408/https://rfxxpdf.falbalas.eu/battletech-wars-of-reaving-ben-h-48382280.pdf": [
+   "Battletech Wars of Reaving (Battletech Sourcebooks)",
+   "20160110225408",
+   "https://rfxxpdf.falbalas.eu/battletech-wars-of-reaving-ben-h-48382280.pdf"
+  ],
+  "https://arquivo.pt/wayback/20221224210306/https://zmxv.progolf-euregio.de/battletech-miniatures.html": [
+   "Battletech miniatures The BattleTech Beginner Box ",
+   "20221224210306",
+   "https://zmxv.progolf-euregio.de/battletech-miniatures.html"
+  ],
+  "https://arquivo.pt/wayback/20221118203316/https://maikhaesner.de/battletech-evasion.html": [
+   "Battletech evasion BattleTech. Streak missiles are",
+   "20221118203316",
+   "https://maikhaesner.de/battletech-evasion.html"
+  ],
+  "https://arquivo.pt/wayback/20221103214339/https://wentylacja-przemyslowa.pl/battletech-bta-save-editor.html": [
+   "Battletech bta save editor BattleTech - Miniature ",
+   "20221103214339",
+   "https://wentylacja-przemyslowa.pl/battletech-bta-save-editor.html"
+  ],
+  "https://arquivo.pt/wayback/20141125154438/https://coloniacon.eu/cc21/programm/battletech": [
+   "BattleTech | ColoniaCon",
+   "20141125154438",
+   "https://coloniacon.eu/cc21/programm/battletech"
+  ],
+  "https://arquivo.pt/wayback/20160108051556/https://coloniacon.eu/cc21/programm/battletech": [
+   "BattleTech | ColoniaCon",
+   "20160108051556",
+   "https://coloniacon.eu/cc21/programm/battletech"
+  ],
+  "https://arquivo.pt/wayback/20200107053141/https://wildtangent.com/games/battletech-flashpoint": [
+   "BATTLETECH Flashpoint",
+   "20200107053141",
+   "https://wildtangent.com/games/battletech-flashpoint"
+  ],
+  "https://arquivo.pt/wayback/20210613073538/https://ecndu.impiegataamministrativa.it/moderbjorn-battletech.html": [
+   "Moderbjorn battletech",
+   "20210613073538",
+   "https://ecndu.impiegataamministrativa.it/moderbjorn-battletech.html"
+  ],
+  "https://arquivo.pt/wayback/20210317055439/https://xgky.mariodrago.it/moderbjorn-battletech.html": [
+   "Moderbjorn battletech",
+   "20210317055439",
+   "https://xgky.mariodrago.it/moderbjorn-battletech.html"
+  ],
+  "https://arquivo.pt/wayback/20220219085711/https://dealsfor.life/en-au/product/battletech-442340": [
+   "BATTLETECH [Paradox]",
+   "20220219085711",
+   "https://dealsfor.life/en-au/product/battletech-442340"
+  ],
+  "https://arquivo.pt/wayback/20230823092307/https://dealsfor.life/en-au/product/battletech-442340": [
+   "BATTLETECH [Paradox]",
+   "20230823092307",
+   "https://dealsfor.life/en-au/product/battletech-442340"
+  ],
+  "https://arquivo.pt/wayback/20200102085350/https://usgamer.net/games/battletech": [
+   "BattleTech | USgamer",
+   "20200102085350",
+   "https://usgamer.net/games/battletech"
+  ],
+  "https://arquivo.pt/wayback/20171209065939/https://zjaukedp.comunidades.net/battletech-total-warfare-classic-battletech-pdf": [
+   "Battletech Total Warfare (Classic Battletech) pdf",
+   "20171209065939",
+   "https://zjaukedp.comunidades.net/battletech-total-warfare-classic-battletech-pdf"
+  ],
+  "https://arquivo.pt/wayback/20160621104155/https://zjaukedp.comunidades.net/battletech-total-warfare-classic-battletech-pdf": [
+   "Battletech Total Warfare (Classic Battletech) pdf",
+   "20160621104155",
+   "https://zjaukedp.comunidades.net/battletech-total-warfare-classic-battletech-pdf"
+  ],
+  "https://arquivo.pt/wayback/20221214185318/https://in-erster-linie.de/en/battletech-new-mechs.html": [
+   "Battletech new mechs BattleTech (MechWarrior) Sinc",
+   "20221214185318",
+   "https://in-erster-linie.de/en/battletech-new-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20221125072321/https://gameofcrimespodcast.shop/battletech-unbound-pdf.html": [
+   "Battletech unbound pdf Battletech Universe Novels ",
+   "20221125072321",
+   "https://gameofcrimespodcast.shop/battletech-unbound-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/19961013190902/https://virtualworld.com/battletech/btmaster.html": [
+   "BattleTech Masters",
+   "19961013190902",
+   "https://virtualworld.com/battletech/btmaster.html"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/audio.htm": [
+   "BattleTech Novels",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/audio.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/novels2.htm": [
+   "BattleTech Novels",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/novels2.htm"
+  ],
+  "https://arquivo.pt/wayback/20191222082643/https://keywordspy.com/overview/keyword.aspx?q=battletech%20movie": [
+   "battletech movie",
+   "20191222082643",
+   "https://keywordspy.com/overview/keyword.aspx?q=battletech%20movie"
+  ],
+  "https://arquivo.pt/wayback/20260913193619/https://en.wikipedia.org/wiki/battletech": [
+   "BattleTech - Wikipedia",
+   "20260913193619",
+   "https://en.wikipedia.org/wiki/battletech"
+  ],
+  "https://arquivo.pt/wayback/20260525010948/https://en.wikipedia.org/wiki/battletech": [
+   "BattleTech - Wikipedia",
+   "20260525010948",
+   "https://en.wikipedia.org/wiki/battletech"
+  ],
+  "https://arquivo.pt/wayback/20221110220119/https://ircacl.tortendruck.shop/battletech-mech-manual-pdf.html": [
+   "Battletech mech manual pdf BattleTech compilation,",
+   "20221110220119",
+   "https://ircacl.tortendruck.shop/battletech-mech-manual-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20110108232351/https://battletechlive.wordpress.com/feed": [
+   "Battletech Live",
+   "20110108232351",
+   "https://battletechlive.wordpress.com/feed"
+  ],
+  "https://arquivo.pt/wayback/20110108232638/https://battletechlive.wordpress.com/": [
+   "Battletech Live",
+   "20110108232638",
+   "https://battletechlive.wordpress.com/"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/scene2.htm": [
+   "BattleTech Scenarios",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/scene2.htm"
+  ],
+  "https://arquivo.pt/wayback/20160110230628/https://gqhzpdf.fruitsummit.eu/battletech-technical-readout-3055-upgrad-herbert-a-55145334.pdf": [
+   "Battletech Technical Readout 3055 Upgrad (Battletech (Unnumbered))",
+   "20160110230628",
+   "https://gqhzpdf.fruitsummit.eu/battletech-technical-readout-3055-upgrad-herbert-a-55145334.pdf"
+  ],
+  "https://arquivo.pt/wayback/20160110235011/https://qscwpdf.falbalas.eu/battletech-technical-readout-3055-herbert-a-78196312.pdf": [
+   "Battletech Technical Readout 3055 Upgrad (Battletech (Unnumbered))",
+   "20160110235011",
+   "https://qscwpdf.falbalas.eu/battletech-technical-readout-3055-herbert-a-78196312.pdf"
+  ],
+  "https://arquivo.pt/wayback/20190620130522/https://btbooks.ru/": [
+   "Библиотека Battletech",
+   "20190620130522",
+   "https://btbooks.ru/"
+  ],
+  "https://arquivo.pt/wayback/20190620130526/https://btbooks.ru/index.php?format=feed&type=rss": [
+   "Библиотека Battletech",
+   "20190620130526",
+   "https://btbooks.ru/index.php?format=feed&type=rss"
+  ],
+  "https://arquivo.pt/wayback/20140620230950/https://obskures.de/tag/battletech/feed": [
+   "obskures.de » Battletech",
+   "20140620230950",
+   "https://obskures.de/tag/battletech/feed"
+  ],
+  "https://arquivo.pt/wayback/20141127200056/https://kxnpdf.hegrewretcesr.eu/comstar-fasa-49927249.pdf": [
+   "Comstar (Battletech)",
+   "20141127200056",
+   "https://kxnpdf.hegrewretcesr.eu/comstar-fasa-49927249.pdf"
+  ],
+  "https://arquivo.pt/wayback/20220602052327/https://ign.com/games/battletech": [
+   "BattleTech - IGN",
+   "20220602052327",
+   "https://ign.com/games/battletech"
+  ],
+  "https://arquivo.pt/wayback/20221015051034/https://ign.com/games/battletech": [
+   "BattleTech - IGN",
+   "20221015051034",
+   "https://ign.com/games/battletech"
+  ],
+  "https://arquivo.pt/wayback/20181102231224/https://showmetech.com.br/tag/battletech": [
+   "battletech - Showmetech",
+   "20181102231224",
+   "https://showmetech.com.br/tag/battletech"
+  ],
+  "https://arquivo.pt/wayback/20221111075824/https://qirler.sundrop.shop/battletech-new-mechs.html": [
+   "Battletech new mechs Battletech Advanced 3062 curr",
+   "20221111075824",
+   "https://qirler.sundrop.shop/battletech-new-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20221103232357/https://maximuswohnen.de/battletech-new-mechs.html": [
+   "Battletech new mechs Battletech Advanced 3062 curr",
+   "20221103232357",
+   "https://maximuswohnen.de/battletech-new-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20140608134330/https://rashy.de/index.php/rss/feed/tag/tag/4": [
+   "Battletech - Battlemech",
+   "20140608134330",
+   "https://rashy.de/index.php/rss/feed/tag/tag/4"
+  ],
+  "https://arquivo.pt/wayback/20231201080347/https://eurogamer.net/games/battletech": [
+   "Battletech | Eurogamer.net",
+   "20231201080347",
+   "https://eurogamer.net/games/battletech"
+  ],
+  "https://arquivo.pt/wayback/20110128144619/https://abreojogo.com/jogosdetabuleiro/1540": [
+   "BattleTech | abreojogo.com",
+   "20110128144619",
+   "https://abreojogo.com/jogosdetabuleiro/1540"
+  ],
+  "https://arquivo.pt/wayback/20191019010401/https://wildtangent.com/games/battletech-flashpoint": [
+   "BATTLETECH Flashpoint",
+   "20191019010401",
+   "https://wildtangent.com/games/battletech-flashpoint"
+  ],
+  "https://arquivo.pt/wayback/20110528185054/https://abreojogo.com/jogos/battletech?sort=asc&order=data": [
+   "battletech | abreojogo.com",
+   "20110528185054",
+   "https://abreojogo.com/jogos/battletech?sort=asc&order=data"
+  ],
+  "https://arquivo.pt/wayback/20120128101345/https://abreojogo.com/jogos/battletech": [
+   "battletech | abreojogo.com",
+   "20120128101345",
+   "https://abreojogo.com/jogos/battletech"
+  ],
+  "https://arquivo.pt/wayback/20110528154944/https://abreojogo.com/taxonomy/term/1743/feed": [
+   "Battletech CCG",
+   "20110528154944",
+   "https://abreojogo.com/taxonomy/term/1743/feed"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/scenario.htm": [
+   "BattleTech Scenarios",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/scenario.htm"
+  ],
+  "https://arquivo.pt/wayback/20100602085052/https://abreojogo.com/jogosdetabuleiro/1540": [
+   "Battletech | abreojogo.com",
+   "20100602085052",
+   "https://abreojogo.com/jogosdetabuleiro/1540"
+  ],
+  "https://arquivo.pt/wayback/20091227191501/https://abreojogo.com/jogosdetabuleiro/1540": [
+   "Battletech | abreojogo.com",
+   "20091227191501",
+   "https://abreojogo.com/jogosdetabuleiro/1540"
+  ],
+  "https://arquivo.pt/wayback/20160524011830/https://localditch.com/mechwarrior/history.html": [
+   "Mechwarrior - History",
+   "20160524011830",
+   "https://localditch.com/mechwarrior/history.html"
+  ],
+  "https://arquivo.pt/wayback/20200610141119/https://watimu.webcindario.com/?c=1&p=29": [
+   "Mechwarrior 4 mercenaries fix",
+   "20200610141119",
+   "https://watimu.webcindario.com/?c=1&p=29"
+  ],
+  "https://arquivo.pt/wayback/20190914054048/https://mwomercs.com/": [
+   "MWO: The Future Is War",
+   "20190914054048",
+   "https://mwomercs.com/"
+  ],
+  "https://arquivo.pt/wayback/20170614184456/https://mwomercs.com/": [
+   "MWO: The Future Is War",
+   "20170614184456",
+   "https://mwomercs.com/"
+  ],
+  "https://arquivo.pt/wayback/20230809231750/https://mw5mercs.com/novellas": [
+   "MechWarrior 5: Mercenaries - MechWarrior 5 Origins Series",
+   "20230809231750",
+   "https://mw5mercs.com/novellas"
+  ],
+  "https://arquivo.pt/wayback/20241011224622/https://pt.ign.com/mechwarrior-5-clans/141707/gallery/mechwarrior-5-clans-imagens": [
+   "Slideshow: MechWarrior 5: Clans - Imagens",
+   "20241011224622",
+   "https://pt.ign.com/mechwarrior-5-clans/141707/gallery/mechwarrior-5-clans-imagens"
+  ],
+  "https://arquivo.pt/wayback/20241016214248/https://pt.ign.com/mechwarrior-5-clans/141707/gallery/embed": [
+   "Slideshow: MechWarrior 5: Clans - Imagens",
+   "20241016214248",
+   "https://pt.ign.com/mechwarrior-5-clans/141707/gallery/embed"
+  ],
+  "https://arquivo.pt/wayback/20090505210702/https://geocities.com/timessquare/arena/3438/view.html": [
+   "Solaris Mechworks - Mechwarrior, Mechwarrior 2, Mechwarrior 3",
+   "20090505210702",
+   "https://geocities.com/timessquare/arena/3438/view.html"
+  ],
+  "https://arquivo.pt/wayback/20191008140519/https://epicgames.com/store/en-us/product/mechwarrior-5/home": [
+   "Mechwarrior 5 - MechWarrior 5",
+   "20191008140519",
+   "https://epicgames.com/store/en-us/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20200318105114/https://epicgames.com/store/th/product/mechwarrior-5/home": [
+   "Mechwarrior 5 - MechWarrior 5",
+   "20200318105114",
+   "https://epicgames.com/store/th/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20080215061930/https://microsoft.com/games/mechwarrior4": [
+   "Microsoft Game Studios - MechWarrior 4: Vengeance",
+   "20080215061930",
+   "https://microsoft.com/games/mechwarrior4"
+  ],
+  "https://arquivo.pt/wayback/20080305113409/https://microsoft.com/games/mechwarrior4/default.aspx": [
+   "Microsoft Game Studios - MechWarrior 4: Vengeance",
+   "20080305113409",
+   "https://microsoft.com/games/mechwarrior4/default.aspx"
+  ],
+  "https://arquivo.pt/wayback/20220524081843/https://mw5mercs.com/": [
+   "MechWarrior 5: Mercenaries",
+   "20220524081843",
+   "https://mw5mercs.com/"
+  ],
+  "https://arquivo.pt/wayback/20220210015538/https://mw5mercs.com/": [
+   "MechWarrior 5: Mercenaries",
+   "20220210015538",
+   "https://mw5mercs.com/"
+  ],
+  "https://arquivo.pt/wayback/20200318105025/https://epicgames.com/store/zh-hant/product/mechwarrior-5/home": [
+   "Mechwarrior 5 - 《MechWarrior 5》",
+   "20200318105025",
+   "https://epicgames.com/store/zh-hant/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20010709152250/https://terravista.pt/meco/2492/mechwarrior.htm": [
+   "MECHWARRIOR",
+   "20010709152250",
+   "https://terravista.pt/meco/2492/mechwarrior.htm"
+  ],
+  "https://arquivo.pt/wayback/20091224133752/https://promocoesnarede.com.pt/shopping.asp?as_categ=44486&name_categ=mechwarrior": [
+   "MechWarrior",
+   "20091224133752",
+   "https://promocoesnarede.com.pt/shopping.asp?as_categ=44486&name_categ=mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20090927214446/https://promocoesnarede.com.pt/shopping.asp?as_categ=44747&name_categ=mechwarrior": [
+   "MechWarrior",
+   "20090927214446",
+   "https://promocoesnarede.com.pt/shopping.asp?as_categ=44747&name_categ=mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20141022030547/https://criarforuns.com.pt/tag/mechwarrior": [
+   "Mechwarrior",
+   "20141022030547",
+   "https://criarforuns.com.pt/tag/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20151130061919/https://forumgratis.com.pt/tag/mechwarrior": [
+   "Mechwarrior",
+   "20151130061919",
+   "https://forumgratis.com.pt/tag/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20260913203842/https://en.wikipedia.org/wiki/mechwarrior": [
+   "MechWarrior - Wikipedia",
+   "20260913203842",
+   "https://en.wikipedia.org/wiki/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20260908015710/https://en.wikipedia.org/wiki/mechwarrior": [
+   "MechWarrior - Wikipedia",
+   "20260908015710",
+   "https://en.wikipedia.org/wiki/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20220126114124/https://mobygames.com/game/dos/mechwarrior": [
+   "MechWarrior for DOS (1989) - MobyGames",
+   "20220126114124",
+   "https://mobygames.com/game/dos/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20241107042014/https://store.steampowered.com/app/2000890/mechwarrior_5_clans": [
+   "MechWarrior 5: Clans on Steam",
+   "20241107042014",
+   "https://store.steampowered.com/app/2000890/mechwarrior_5_clans"
+  ],
+  "https://arquivo.pt/wayback/20241107042009/https://store.steampowered.com/app/2000890/mechwarrior_5_clans/?snr=1_4_4__tab-upcoming": [
+   "MechWarrior 5: Clans on Steam",
+   "20241107042009",
+   "https://store.steampowered.com/app/2000890/mechwarrior_5_clans/?snr=1_4_4__tab-upcoming"
+  ],
+  "https://arquivo.pt/wayback/20230828023446/https://playminigames.in/game/mechwarrior": [
+   "MechWarrior / और MechWarrior - ऑनलाइन खेलना",
+   "20230828023446",
+   "https://playminigames.in/game/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20091016034659/https://kotaku.com/5370684/mechwarrior-the-movie": [
+   "Mechwarrior: The Movie? - mechwarrior - Kotaku",
+   "20091016034659",
+   "https://kotaku.com/5370684/mechwarrior-the-movie"
+  ],
+  "https://arquivo.pt/wayback/20210914071055/https://mwomercs.com/forums": [
+   "MWO: Forums - MechWarrior Online",
+   "20210914071055",
+   "https://mwomercs.com/forums"
+  ],
+  "https://arquivo.pt/wayback/20050720203432/https://trucoteca.com/trucos/6/3492/mechwarrior.php": [
+   "trucos para MECHWARRIOR\t\t de Playstation  trampas  para MECHWARRIOR\t\t MECHWARRIOR",
+   "20050720203432",
+   "https://trucoteca.com/trucos/6/3492/mechwarrior.php"
+  ],
+  "https://arquivo.pt/wayback/20170614184456/https://mwo.gamepedia.com/main_page": [
+   "MechWarrior Online Wiki | mwo game, mechwarrior online, mechwarrior faq, mech game",
+   "20170614184456",
+   "https://mwo.gamepedia.com/main_page"
+  ],
+  "https://arquivo.pt/wayback/20221029005815/https://zlobekzarow.pl/mechwarrior-online.html": [
+   "Mechwarrior online MechWarrior description. The fi",
+   "20221029005815",
+   "https://zlobekzarow.pl/mechwarrior-online.html"
+  ],
+  "https://arquivo.pt/wayback/20190918102850/https://papermodelers.com/forum/alternate-dimensions/28290-mw4-wolfhound.html": [
+   "MW4 Wolfhound - PaperModelers.com",
+   "20190918102850",
+   "https://papermodelers.com/forum/alternate-dimensions/28290-mw4-wolfhound.html"
+  ],
+  "https://arquivo.pt/wayback/20190925131810/https://papermodelers.com/forum/alternate-dimensions/28290-mw4-wolfhound.html": [
+   "MW4 Wolfhound - PaperModelers.com",
+   "20190925131810",
+   "https://papermodelers.com/forum/alternate-dimensions/28290-mw4-wolfhound.html"
+  ],
+  "https://arquivo.pt/wayback/20210928050214/https://mechlivinglegends.net/": [
+   "MechWarrior: Living Legends | official website",
+   "20210928050214",
+   "https://mechlivinglegends.net/"
+  ],
+  "https://arquivo.pt/wayback/20191006220553/https://mechlivinglegends.net/": [
+   "MechWarrior: Living Legends | official website",
+   "20191006220553",
+   "https://mechlivinglegends.net/"
+  ],
+  "https://arquivo.pt/wayback/20160108145451/https://playagame.eu/play-game/3d_mechwarrior__1036.html": [
+   "3D Mechwarrior",
+   "20160108145451",
+   "https://playagame.eu/play-game/3d_mechwarrior__1036.html"
+  ],
+  "https://arquivo.pt/wayback/20170604033019/https://playagame.eu/play-game/3d_mechwarrior__1036.html": [
+   "3D Mechwarrior",
+   "20170604033019",
+   "https://playagame.eu/play-game/3d_mechwarrior__1036.html"
+  ],
+  "https://arquivo.pt/wayback/20200215111419/https://eurogamer.pt/games/mechwarrior": [
+   "MechWarrior • Eurogamer.pt",
+   "20200215111419",
+   "https://eurogamer.pt/games/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20090902032532/https://tapety.7it.eu/gry/slides/mechwarrior.htm": [
+   "gry: mechwarrior",
+   "20090902032532",
+   "https://tapety.7it.eu/gry/slides/mechwarrior.htm"
+  ],
+  "https://arquivo.pt/wayback/20090717025019/https://geocities.com/kapluie/mwar3.html": [
+   "MechWarrior 3",
+   "20090717025019",
+   "https://geocities.com/kapluie/mwar3.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062440/https://geocities.com/timessquare/alley/6172/mw3.html": [
+   "MechWarrior 3",
+   "20101020062440",
+   "https://geocities.com/timessquare/alley/6172/mw3.html"
+  ],
+  "https://arquivo.pt/wayback/20120128101254/https://abreojogo.com/jogos/mechwarrior": [
+   "Mechwarrior | abreojogo.com",
+   "20120128101254",
+   "https://abreojogo.com/jogos/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20110521145118/https://abreojogo.com/jogos/mechwarrior": [
+   "Mechwarrior | abreojogo.com",
+   "20110521145118",
+   "https://abreojogo.com/jogos/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20191222083228/https://keywordspy.com/overview/keyword.aspx?q=mechwarrior%20darkage": [
+   "mechwarrior darkage",
+   "20191222083228",
+   "https://keywordspy.com/overview/keyword.aspx?q=mechwarrior%20darkage"
+  ],
+  "https://arquivo.pt/wayback/20190923064914/https://bg.battletech.com/forums/index.php?topic=44478.0": [
+   "SOLUTION to MechCommander 2 and Mechwarrior 4: Mercenaries NEEDED",
+   "20190923064914",
+   "https://bg.battletech.com/forums/index.php?topic=44478.0"
+  ],
+  "https://arquivo.pt/wayback/20190929114158/https://bg.battletech.com/forums/index.php?topic=44478.0": [
+   "SOLUTION to MechCommander 2 and Mechwarrior 4: Mercenaries NEEDED",
+   "20190929114158",
+   "https://bg.battletech.com/forums/index.php?topic=44478.0"
+  ],
+  "https://arquivo.pt/wayback/20190328150131/https://myabandonware.com/game/mechwarrior-4-mercenaries-3ak": [
+   "Download MechWarrior 4: Mercenaries (Windows) - My Abandonware",
+   "20190328150131",
+   "https://myabandonware.com/game/mechwarrior-4-mercenaries-3ak"
+  ],
+  "https://arquivo.pt/wayback/20231211165715/https://myabandonware.com/game/mechwarrior-4-mercenaries-3ak": [
+   "Download MechWarrior 4: Mercenaries (Windows) - My Abandonware",
+   "20231211165715",
+   "https://myabandonware.com/game/mechwarrior-4-mercenaries-3ak"
+  ],
+  "https://arquivo.pt/wayback/20221107015811/https://vebako.de/mechwarrior-5-industrial-hubs-map.html": [
+   "Mechwarrior 5 industrial hubs map MechWarrior: Des",
+   "20221107015811",
+   "https://vebako.de/mechwarrior-5-industrial-hubs-map.html"
+  ],
+  "https://arquivo.pt/wayback/20221107221241/https://misshotty.shop/mechwarrior-5-best-mech-builds.html": [
+   "Mechwarrior 5 best mech builds Mechwarrior Online ",
+   "20221107221241",
+   "https://misshotty.shop/mechwarrior-5-best-mech-builds.html"
+  ],
+  "https://arquivo.pt/wayback/20090710235308/https://vg247.com/tag/mechwarrior": [
+   "VG247   » mechwarrior",
+   "20090710235308",
+   "https://vg247.com/tag/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20020224135551/https://terravista.pt/meco/3234/codigos/mechwarrior_2.htm": [
+   "MECHWARRIOR 2",
+   "20020224135551",
+   "https://terravista.pt/meco/3234/codigos/mechwarrior_2.htm"
+  ],
+  "https://arquivo.pt/wayback/20091013100442/https://tugafun.com/tag/mechwarrior": [
+   "MechWarrior | TugaFUN",
+   "20091013100442",
+   "https://tugafun.com/tag/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/20221106020604/https://levigata-onlineshop.de/mechwarrior-5-timeline-unlocks.html": [
+   "Mechwarrior 5 timeline unlocks MechWarrior 5: Merc",
+   "20221106020604",
+   "https://levigata-onlineshop.de/mechwarrior-5-timeline-unlocks.html"
+  ],
+  "https://arquivo.pt/wayback/20210603120320/https://wn.com/mechwarrior_5": [
+   "Mechwarrior 5",
+   "20210603120320",
+   "https://wn.com/mechwarrior_5"
+  ],
+  "https://arquivo.pt/wayback/20160207090032/https://filintomelo.net/probankruptcy/mechwarrior-lot?q=220": [
+   "Mechwarrior Lot",
+   "20160207090032",
+   "https://filintomelo.net/probankruptcy/mechwarrior-lot?q=220"
+  ],
+  "https://arquivo.pt/wayback/20190326231253/https://gamespot.com/mechwarrior": [
+   "MechWarrior - GameSpot",
+   "20190326231253",
+   "https://gamespot.com/mechwarrior"
+  ],
+  "https://arquivo.pt/wayback/200012031813/https://gamesdomain.telepac.pt/gdreview/zones/reviews/pc/jul99/mw3menu.html": [
+   "Mechwarrior 3",
+   "200012031813",
+   "https://gamesdomain.telepac.pt/gdreview/zones/reviews/pc/jul99/mw3menu.html"
+  ],
+  "https://arquivo.pt/wayback/20221125213524/https://hbi.thecollectibles.shop/mechwarrior-5-annihilator-1e.html": [
+   "Mechwarrior 5 annihilator 1e MechWarrior 5: Mercen",
+   "20221125213524",
+   "https://hbi.thecollectibles.shop/mechwarrior-5-annihilator-1e.html"
+  ],
+  "https://arquivo.pt/wayback/20181114095613/https://exeq.xn--mgbbfkcz5khe9b.xn--ngbc5azd/driver/1841428": [
+   "EXEQ MechWarrior برامج حمل مجاناً",
+   "20181114095613",
+   "https://exeq.xn--mgbbfkcz5khe9b.xn--ngbc5azd/driver/1841428"
+  ],
+  "https://arquivo.pt/wayback/20180721022959/https://exeq.xn--mgbbfkcz5khe9b.xn--ngbc5azd/driver/1841428": [
+   "EXEQ MechWarrior برامج حمل مجاناً",
+   "20180721022959",
+   "https://exeq.xn--mgbbfkcz5khe9b.xn--ngbc5azd/driver/1841428"
+  ],
+  "https://arquivo.pt/wayback/200101140311/https://planeta.clix.pt/rosasleitao/mechw2.htm": [
+   "Mechwarrior 2",
+   "200101140311",
+   "https://planeta.clix.pt/rosasleitao/mechw2.htm"
+  ],
+  "https://arquivo.pt/wayback/20010727081914/https://softline.pt/inforkids/inforkids/coiote/mech2.htm": [
+   "Mechwarrior 2",
+   "20010727081914",
+   "https://softline.pt/inforkids/inforkids/coiote/mech2.htm"
+  ],
+  "https://arquivo.pt/wayback/20191210230629/https://epicgames.com/store/zh-hant/product/mechwarrior-5/home": [
+   "Mechwarrior 5 - MechWarrior 5: Mercenaries",
+   "20191210230629",
+   "https://epicgames.com/store/zh-hant/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20191210230619/https://epicgames.com/store/ja/product/mechwarrior-5/home": [
+   "Mechwarrior 5 - MechWarrior 5: Mercenaries",
+   "20191210230619",
+   "https://epicgames.com/store/ja/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20191210230634/https://epicgames.com/store/fr/product/mechwarrior-5/home": [
+   "MechWarrior 5 - MechWarrior 5: Mercenaries",
+   "20191210230634",
+   "https://epicgames.com/store/fr/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20200318105030/https://epicgames.com/store/fr/product/mechwarrior-5/home": [
+   "MechWarrior 5 - MechWarrior 5: Mercenaries",
+   "20200318105030",
+   "https://epicgames.com/store/fr/product/mechwarrior-5/home"
+  ],
+  "https://arquivo.pt/wayback/20230327220226/https://mwomercs.com/forums": [
+   "MWO: Forums - MechWarrior Online",
+   "20230327220226",
+   "https://mwomercs.com/forums"
+  ],
+  "https://arquivo.pt/wayback/20191016071122/https://mwomercs.com/forums/topic/203880-full-list-of-commandscontrols": [
+   "MWO: Forums - Full List Of Commands/controls",
+   "20191016071122",
+   "https://mwomercs.com/forums/topic/203880-full-list-of-commandscontrols"
+  ],
+  "https://arquivo.pt/wayback/20241017094349/https://mwomercs.com/": [
+   "MWO: Become a Legend",
+   "20241017094349",
+   "https://mwomercs.com/"
+  ],
+  "https://arquivo.pt/wayback/20230812071026/https://mwomercs.com/": [
+   "MWO: Become a Legend",
+   "20230812071026",
+   "https://mwomercs.com/"
+  ],
+  "https://arquivo.pt/wayback/20091110022729/https://geocities.com/area51/atlantis/2882/mechpix.html": [
+   "Mechwarrior Pix",
+   "20091110022729",
+   "https://geocities.com/area51/atlantis/2882/mechpix.html"
+  ],
+  "https://arquivo.pt/wayback/20220120050633/https://btech.pt/btech/btech-2": [
+   "BTech – BTech",
+   "20220120050633",
+   "https://btech.pt/btech/btech-2"
+  ],
+  "https://arquivo.pt/wayback/20230824064557/https://btech.com.tr/tr/anasayfa": [
+   "Anasayfa - Btech Innovation",
+   "20230824064557",
+   "https://btech.com.tr/tr/anasayfa"
+  ],
+  "https://arquivo.pt/wayback/20240824155843/https://btech.com.tr/tr/anasayfa": [
+   "Anasayfa - Btech Innovation",
+   "20240824155843",
+   "https://btech.com.tr/tr/anasayfa"
+  ],
+  "https://arquivo.pt/wayback/20200610215022/https://b2b.avpro.pt/search.php?keywords=btech": [
+   "Resultados da pesquisa - AVPRO - Audio e Vídeo para Profissionais",
+   "20200610215022",
+   "https://b2b.avpro.pt/search.php?keywords=btech"
+  ],
+  "https://arquivo.pt/wayback/20201210101800/https://b2b.avpro.pt/search.php?keywords=btech": [
+   "Resultados da pesquisa - AVPRO - Audio e Vídeo para Profissionais",
+   "20201210101800",
+   "https://b2b.avpro.pt/search.php?keywords=btech"
+  ],
+  "https://arquivo.pt/wayback/20090722095024/https://miscode.net/clientes/banema/nm_catalogo.php?cat=2": [
+   "..::banema::..",
+   "20090722095024",
+   "https://miscode.net/clientes/banema/nm_catalogo.php?cat=2"
+  ],
+  "https://arquivo.pt/wayback/20131106184424/https://banema.pt/nm_catalogo.php?cat=2": [
+   "..::banema::..",
+   "20131106184424",
+   "https://banema.pt/nm_catalogo.php?cat=2"
+  ],
+  "https://arquivo.pt/wayback/20210909164304/https://careers360.com/courses/b-tech-bachelor-of-technology": [
+   "B Tech: Full Form, Courses, Admission Process, Subjects, Fees, Career Options | Careers360",
+   "20210909164304",
+   "https://careers360.com/courses/b-tech-bachelor-of-technology"
+  ],
+  "https://arquivo.pt/wayback/20210909164310/https://careers360.com/courses/b-tech-bachelor-of-technology/amp": [
+   "B Tech: Full Form, Courses, Admission Process, Subjects, Fees, Career Options | Careers360",
+   "20210909164310",
+   "https://careers360.com/courses/b-tech-bachelor-of-technology/amp"
+  ],
+  "https://arquivo.pt/wayback/20200411080045/https://healthcarestudies.com/btech-in-biomedical-technology/south-africa/university-of-johannesburg": [
+   "BTech in Biomedical Technology, Johannesburg, South Africa 2020",
+   "20200411080045",
+   "https://healthcarestudies.com/btech-in-biomedical-technology/south-africa/university-of-johannesburg"
+  ],
+  "https://arquivo.pt/wayback/20240824155824/https://btech.com.tr/en/home": [
+   "Home - Btech Innovation",
+   "20240824155824",
+   "https://btech.com.tr/en/home"
+  ],
+  "https://arquivo.pt/wayback/20160111034314/https://bloemen.in-links.eu/?q=btech": [
+   "BTECH",
+   "20160111034314",
+   "https://bloemen.in-links.eu/?q=btech"
+  ],
+  "https://arquivo.pt/wayback/20160111094322/https://patienten.in-links.eu/?q=btech": [
+   "BTECH",
+   "20160111094322",
+   "https://patienten.in-links.eu/?q=btech"
+  ],
+  "https://arquivo.pt/wayback/20210927031538/https://u-btech.com/": [
+   "HOME - UBTECH",
+   "20210927031538",
+   "https://u-btech.com/"
+  ],
+  "https://arquivo.pt/wayback/20220428102053/https://u-btech.com/": [
+   "HOME - UBTECH",
+   "20220428102053",
+   "https://u-btech.com/"
+  ],
+  "https://arquivo.pt/wayback/20230816094101/https://sunstone.in/colleges/btech": [
+   "btech",
+   "20230816094101",
+   "https://sunstone.in/colleges/btech"
+  ],
+  "https://arquivo.pt/wayback/20230217001653/https://living-jewels.com/btech.htm": [
+   "btech",
+   "20230217001653",
+   "https://living-jewels.com/btech.htm"
+  ],
+  "https://arquivo.pt/wayback/20190623205752/https://btech.rs/feed": [
+   "BTech",
+   "20190623205752",
+   "https://btech.rs/feed"
+  ],
+  "https://arquivo.pt/wayback/20090426220615/https://geocities.com/zhcet/btech.html": [
+   "BTech",
+   "20090426220615",
+   "https://geocities.com/zhcet/btech.html"
+  ],
+  "https://arquivo.pt/wayback/20110102162446/https://terapdf.com/uptu-btech.pdf": [
+   "Uptu Btech pdf | Download Free Uptu Btech Ebook",
+   "20110102162446",
+   "https://terapdf.com/uptu-btech.pdf"
+  ],
+  "https://arquivo.pt/wayback/20101224151355/https://pdffact.com/uptu-btech.pdf": [
+   "Uptu Btech pdf | Download Free Uptu Btech Ebook",
+   "20101224151355",
+   "https://pdffact.com/uptu-btech.pdf"
+  ],
+  "https://arquivo.pt/wayback/20230329192509/https://btech.id/": [
+   "Btech - Enterprise Cloud System Integrator",
+   "20230329192509",
+   "https://btech.id/"
+  ],
+  "https://arquivo.pt/wayback/20101225013650/https://spsu.ac.in/admission/btech_admission/btech%20admission%20form%202010.pdf": [
+   "Btech Admission Form 2010",
+   "20101225013650",
+   "https://spsu.ac.in/admission/btech_admission/btech%20admission%20form%202010.pdf"
+  ],
+  "https://arquivo.pt/wayback/20181213020121/https://timesofindia.indiatimes.com/home/education/news/b-tech-admissions-2019-opens-at-bennett-university-apply-bennett-edu-in-bu/articleshow/67022811.cms": [
+   "BTech Admissions 2019 in Delhi, India | Bennett University opens the admissions for B.Tech 2019",
+   "20181213020121",
+   "https://timesofindia.indiatimes.com/home/education/news/b-tech-admissions-2019-opens-at-bennett-university-apply-bennett-edu-in-bu/articleshow/67022811.cms"
+  ],
+  "https://arquivo.pt/wayback/20190724025109/https://m.timesofindia.com/home/education/news/b-tech-admissions-2019-opens-at-bennett-university-apply-bennett-edu-in-bu/articleshow/67022811.cms": [
+   "BTech Admissions 2019 in Delhi, India | Bennett University opens the admissions for B.Tech 2019",
+   "20190724025109",
+   "https://m.timesofindia.com/home/education/news/b-tech-admissions-2019-opens-at-bennett-university-apply-bennett-edu-in-bu/articleshow/67022811.cms"
+  ],
+  "https://arquivo.pt/wayback/20200221233846/https://btechacoustics.com/": [
+   "BTech Acoustics",
+   "20200221233846",
+   "https://btechacoustics.com/"
+  ],
+  "https://arquivo.pt/wayback/20170301025201/https://vaboose.pt/varejista/u-btech-solutions.html": [
+   "U Btech Solutions - U Btech Solutions",
+   "20170301025201",
+   "https://vaboose.pt/varejista/u-btech-solutions.html"
+  ],
+  "https://arquivo.pt/wayback/20171215011247/https://btech.pt/shop/?product_orderby=rating&product_order=asc&product_count=24": [
+   "Produtos – BTech",
+   "20171215011247",
+   "https://btech.pt/shop/?product_orderby=rating&product_order=asc&product_count=24"
+  ],
+  "https://arquivo.pt/wayback/20171219191008/https://btech.pt/shop/?product_orderby=popularity&product_view=list&product_order=desc&product_count=12": [
+   "Produtos – BTech",
+   "20171219191008",
+   "https://btech.pt/shop/?product_orderby=popularity&product_view=list&product_order=desc&product_count=12"
+  ],
+  "https://arquivo.pt/wayback/20110120205842/https://banema.banema.pt/nm_quemsomos.php?id=120&id_org=0&dumpcache=4d388af4e5e35": [
+   "..::banema::.. btech",
+   "20110120205842",
+   "https://banema.banema.pt/nm_quemsomos.php?id=120&id_org=0&dumpcache=4d388af4e5e35"
+  ],
+  "https://arquivo.pt/wayback/20110520052132/https://banema.banema.pt/nm_quemsomos.php?id=120&id_org=0&dumpcache=4dd5dde991a59": [
+   "..::banema::.. btech",
+   "20110520052132",
+   "https://banema.banema.pt/nm_quemsomos.php?id=120&id_org=0&dumpcache=4dd5dde991a59"
+  ],
+  "https://arquivo.pt/wayback/20210916001102/https://tudublin.ie/study/undergraduate/courses/networking-technologies-tu716": [
+   "Networking Technologies / Teicnealaíochtaí Líonraithe | TU Dublin",
+   "20210916001102",
+   "https://tudublin.ie/study/undergraduate/courses/networking-technologies-tu716"
+  ],
+  "https://arquivo.pt/wayback/20101224232125/https://andhrauniversity.info/sde/be-btech%201st%20year%20results.pdf": [
+   "be-btech 1st year results.doc",
+   "20101224232125",
+   "https://andhrauniversity.info/sde/be-btech%201st%20year%20results.pdf"
+  ],
+  "https://arquivo.pt/wayback/20120121223226/https://banema.pt/artigos,btech": [
+   "btech ..::banema::..",
+   "20120121223226",
+   "https://banema.pt/artigos,btech"
+  ],
+  "https://arquivo.pt/wayback/20110701210301/https://banema.pt/artigos,btech": [
+   "btech ..::banema::..",
+   "20110701210301",
+   "https://banema.pt/artigos,btech"
+  ],
+  "https://arquivo.pt/wayback/20230329192242/https://btech.id/trainings": [
+   "Btech - Trainings",
+   "20230329192242",
+   "https://btech.id/trainings"
+  ],
+  "https://arquivo.pt/wayback/20230714020303/https://btechconsortium.com/feed": [
+   "Btech Consortium",
+   "20230714020303",
+   "https://btechconsortium.com/feed"
+  ],
+  "https://arquivo.pt/wayback/20090705085949/https://iitb.ac.in/academic/btech.jsp": [
+   "btech information",
+   "20090705085949",
+   "https://iitb.ac.in/academic/btech.jsp"
+  ],
+  "https://arquivo.pt/wayback/20090705080732/https://iitb.ac.in/academic/hbtech.html": [
+   "btech information",
+   "20090705080732",
+   "https://iitb.ac.in/academic/hbtech.html"
+  ],
+  "https://arquivo.pt/wayback/20200627083035/https://zaask.pt/user/btech": [
+   "BTech - Zaask",
+   "20200627083035",
+   "https://zaask.pt/user/btech"
+  ],
+  "https://arquivo.pt/wayback/20170815173259/https://vaboose.pt/varejista/u-btech-solutions.html": [
+   "Vaboose - U Btech Solutions - U Btech Solutions",
+   "20170815173259",
+   "https://vaboose.pt/varejista/u-btech-solutions.html"
+  ],
+  "https://arquivo.pt/wayback/20171218193400/https://vaboose.pt/varejista/u-btech-solutions.html": [
+   "Vaboose - U Btech Solutions - U Btech Solutions",
+   "20171218193400",
+   "https://vaboose.pt/varejista/u-btech-solutions.html"
+  ],
+  "https://arquivo.pt/wayback/20220911005129/https://behance.net/feeds/user?username=btechdesign": [
+   "BTech Design",
+   "20220911005129",
+   "https://behance.net/feeds/user?username=btechdesign"
+  ],
+  "https://arquivo.pt/wayback/20170706091813/https://btechc.com/feed": [
+   "Btech C",
+   "20170706091813",
+   "https://btechc.com/feed"
+  ],
+  "https://arquivo.pt/wayback/20240716190222/https://indiatoday.in/education-today/best-colleges/btech-colleges": [
+   "BTech Colleges",
+   "20240716190222",
+   "https://indiatoday.in/education-today/best-colleges/btech-colleges"
+  ],
+  "https://arquivo.pt/wayback/20191106124149/https://mybtech.in/feed": [
+   "My Btech",
+   "20191106124149",
+   "https://mybtech.in/feed"
+  ],
+  "https://arquivo.pt/wayback/20230724144522/https://encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/btech": [
+   "BTech | Encyclopedia.com",
+   "20230724144522",
+   "https://encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/btech"
+  ],
+  "https://arquivo.pt/wayback/20230824064603/https://btech.com.tr/en/home": [
+   "Home - Btech Innovation",
+   "20230824064603",
+   "https://btech.com.tr/en/home"
+  ],
+  "https://arquivo.pt/wayback/20171208123811/https://btech.pt/categoria-produto/smartphones/?product_orderby=rating&product_view=grid&product_order=asc": [
+   "Smartphones – BTech",
+   "20171208123811",
+   "https://btech.pt/categoria-produto/smartphones/?product_orderby=rating&product_view=grid&product_order=asc"
+  ],
+  "https://arquivo.pt/wayback/20170813024910/https://btech.pt/categoria-produto/smartphones/?product_orderby=name&product_view=grid&product_order=asc": [
+   "Smartphones – BTech",
+   "20170813024910",
+   "https://btech.pt/categoria-produto/smartphones/?product_orderby=name&product_view=grid&product_order=asc"
+  ],
+  "https://arquivo.pt/wayback/20220120050932/https://btech.pt/btech/maxpng": [
+   "MaxPNG – BTech",
+   "20220120050932",
+   "https://btech.pt/btech/maxpng"
+  ],
+  "https://arquivo.pt/wayback/20220120041537/https://btech.pt/author/admin": [
+   "admin – BTech",
+   "20220120041537",
+   "https://btech.pt/author/admin"
+  ],
+  "https://arquivo.pt/wayback/20170225093938/https://btech.pt/author/admin": [
+   "admin – BTech",
+   "20170225093938",
+   "https://btech.pt/author/admin"
+  ],
+  "https://arquivo.pt/wayback/20220120041333/https://btech.pt/contactos": [
+   "Contactos – BTech",
+   "20220120041333",
+   "https://btech.pt/contactos"
+  ],
+  "https://arquivo.pt/wayback/20220120044120/https://btech.pt/contactos/embed": [
+   "Contactos – BTech",
+   "20220120044120",
+   "https://btech.pt/contactos/embed"
+  ],
+  "https://arquivo.pt/wayback/20170225174928/https://btech.pt/slide/recolha": [
+   "Recolha – BTech",
+   "20170225174928",
+   "https://btech.pt/slide/recolha"
+  ],
+  "https://arquivo.pt/wayback/20180410020234/https://btech.pt/slide/recolha": [
+   "Recolha – BTech",
+   "20180410020234",
+   "https://btech.pt/slide/recolha"
+  ],
+  "https://arquivo.pt/wayback/20170801110122/https://btech.pt/categoria-produto/tablets": [
+   "Tablets – BTech",
+   "20170801110122",
+   "https://btech.pt/categoria-produto/tablets"
+  ],
+  "https://arquivo.pt/wayback/20170225093207/https://btech.pt/categoria-produto/tablets": [
+   "Tablets – BTech",
+   "20170225093207",
+   "https://btech.pt/categoria-produto/tablets"
+  ],
+  "https://arquivo.pt/wayback/20220120051225/https://btech.pt/btech/attachment/505618": [
+   "505618 – BTech",
+   "20220120051225",
+   "https://btech.pt/btech/attachment/505618"
+  ],
+  "https://arquivo.pt/wayback/20220120041256/https://btech.pt/assistencia": [
+   "Assistência – BTech",
+   "20220120041256",
+   "https://btech.pt/assistencia"
+  ],
+  "https://arquivo.pt/wayback/20220120044050/https://btech.pt/assistencia/embed": [
+   "Assistência – BTech",
+   "20220120044050",
+   "https://btech.pt/assistencia/embed"
+  ],
+  "https://arquivo.pt/wayback/20220120050200/https://btech.pt/obsidian": [
+   "obsidian – BTech",
+   "20220120050200",
+   "https://btech.pt/obsidian"
+  ],
+  "https://arquivo.pt/wayback/20220120044023/https://btech.pt/servicos/embed": [
+   "Serviços – BTech",
+   "20220120044023",
+   "https://btech.pt/servicos/embed"
+  ],
+  "https://arquivo.pt/wayback/20220120040945/https://btech.pt/servicos": [
+   "Serviços – BTech",
+   "20220120040945",
+   "https://btech.pt/servicos"
+  ],
+  "https://arquivo.pt/wayback/20170225093540/https://btech.pt/cart": [
+   "Cart – BTech",
+   "20170225093540",
+   "https://btech.pt/cart"
+  ],
+  "https://arquivo.pt/wayback/20170801110439/https://btech.pt/cart": [
+   "Cart – BTech",
+   "20170801110439",
+   "https://btech.pt/cart"
+  ],
+  "https://arquivo.pt/wayback/20220120052927/https://btech.pt/btech/12581280751445287689maxim2_printer_monitor-svg-hi": [
+   "12581280751445287689maxim2_printer_monitor.svg.hi – BTech",
+   "20220120052927",
+   "https://btech.pt/btech/12581280751445287689maxim2_printer_monitor-svg-hi"
+  ],
+  "https://arquivo.pt/wayback/20220120045931/https://btech.pt/04_29": [
+   "04_29 – BTech",
+   "20220120045931",
+   "https://btech.pt/04_29"
+  ],
+  "https://arquivo.pt/wayback/20220120045420/https://btech.pt/servicos/m": [
+   "m – BTech",
+   "20220120045420",
+   "https://btech.pt/servicos/m"
+  ],
+  "https://arquivo.pt/wayback/20220120045147/https://btech.pt/servicos/attachment/2": [
+   "2 – BTech",
+   "20220120045147",
+   "https://btech.pt/servicos/attachment/2"
+  ],
+  "https://arquivo.pt/wayback/20220120050325/https://btech.pt/big_logo_shadow": [
+   "big_logo_shadow – BTech",
+   "20220120050325",
+   "https://btech.pt/big_logo_shadow"
+  ],
+  "https://arquivo.pt/wayback/20220120051812/https://btech.pt/btech/apps": [
+   "Apps – BTech",
+   "20220120051812",
+   "https://btech.pt/btech/apps"
+  ],
+  "https://arquivo.pt/wayback/20220120060717/https://btech.pt/category/uncategorized/feed": [
+   "Uncategorized – BTech",
+   "20220120060717",
+   "https://btech.pt/category/uncategorized/feed"
+  ],
+  "https://arquivo.pt/wayback/20220120050612/https://btech.pt/category/uncategorized": [
+   "Uncategorized – BTech",
+   "20220120050612",
+   "https://btech.pt/category/uncategorized"
+  ],
+  "https://arquivo.pt/wayback/20200605161039/https://bettilt.com/pt/play/battlemech_earth/demo": [
+   "Battlemech Earth",
+   "20200605161039",
+   "https://bettilt.com/pt/play/battlemech_earth/demo"
+  ],
+  "https://arquivo.pt/wayback/20221109023503/https://obybez.pl/battletech-battlemech-manual-2020-pdf.html": [
+   "Battletech battlemech manual 2020 pdf BattleMech M",
+   "20221109023503",
+   "https://obybez.pl/battletech-battlemech-manual-2020-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20230331081056/https://sarna.net/wiki/mongrel_%28battlemech%29": [
+   "Mongrel (BattleMech) - BattleTechWiki",
+   "20230331081056",
+   "https://sarna.net/wiki/mongrel_%28battlemech%29"
+  ],
+  "https://arquivo.pt/wayback/20241025030026/https://sarna.net/wiki/mongrel_%28battlemech%29": [
+   "Mongrel (BattleMech) - BattleTechWiki",
+   "20241025030026",
+   "https://sarna.net/wiki/mongrel_%28battlemech%29"
+  ],
+  "https://arquivo.pt/wayback/20241025030041/https://sarna.net/wiki/index.php?title=mongrel_(battlemech)&action=edit": [
+   "Editing Mongrel (BattleMech) - BattleTechWiki",
+   "20241025030041",
+   "https://sarna.net/wiki/index.php?title=mongrel_(battlemech)&action=edit"
+  ],
+  "https://arquivo.pt/wayback/20221111225011/https://eatit.shop/online-food-suppliers.html": [
+   "Online food suppliers Food & Nutrition Marketing S",
+   "20221111225011",
+   "https://eatit.shop/online-food-suppliers.html"
+  ],
+  "https://arquivo.pt/wayback/20221115212158/https://kosmetik-labeaute.de/battletech-sourcebooks-pdf.html": [
+   "Battletech sourcebooks pdf MechWarrior, BattleMech",
+   "20221115212158",
+   "https://kosmetik-labeaute.de/battletech-sourcebooks-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20210907152646/https://b2b.partcommunity.com/community/knowledge/en/detail/9015/battlemech": [
+   "BattleMech - 3D Gaming - 3D Gamification",
+   "20210907152646",
+   "https://b2b.partcommunity.com/community/knowledge/en/detail/9015/battlemech"
+  ],
+  "https://arquivo.pt/wayback/20110108232751/https://battletechlive.wordpress.com/2009/06/05/battlemech-design-options": [
+   "BattleMech design options. « Battletech Live",
+   "20110108232751",
+   "https://battletechlive.wordpress.com/2009/06/05/battlemech-design-options"
+  ],
+  "https://arquivo.pt/wayback/20221118114525/https://allkauf-haus-erfahrungen.de/co2-laser-tubes.html": [
+   "Co2 laser tubes CO 2 is a triatomic molecule - mea",
+   "20221118114525",
+   "https://allkauf-haus-erfahrungen.de/co2-laser-tubes.html"
+  ],
+  "https://arquivo.pt/wayback/20230722032412/https://nesninja.com/genre/simulation/battlemech": [
+   "Simulation » BattleMech » NES Ninja",
+   "20230722032412",
+   "https://nesninja.com/genre/simulation/battlemech"
+  ],
+  "https://arquivo.pt/wayback/20091225052405/https://oletaluton.ifrance.com/lib/mechs.html": [
+   "BattleMech - the free encyclopedia Mechs",
+   "20091225052405",
+   "https://oletaluton.ifrance.com/lib/mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20191227214104/https://lparchive.org/mech-commander/update%2054": [
+   "Mech Commander Part #54 - BattleMech Hunchback",
+   "20191227214104",
+   "https://lparchive.org/mech-commander/update%2054"
+  ],
+  "https://arquivo.pt/wayback/20191227214053/https://lparchive.org/mech-commander/update%2063": [
+   "Mech Commander Part #63 - BattleMech Awesome",
+   "20191227214053",
+   "https://lparchive.org/mech-commander/update%2063"
+  ],
+  "https://arquivo.pt/wayback/20191227214056/https://lparchive.org/mech-commander/update%2065": [
+   "Mech Commander Part #65 - BattleMech Atlas",
+   "20191227214056",
+   "https://lparchive.org/mech-commander/update%2065"
+  ],
+  "https://arquivo.pt/wayback/20210927110817/https://battlemechclub.blogspot.com/2015/05/scotts-mwo-atlas.html": [
+   "FCY: Battlemech Models: Scott's MWO Atlas",
+   "20210927110817",
+   "https://battlemechclub.blogspot.com/2015/05/scotts-mwo-atlas.html"
+  ],
+  "https://arquivo.pt/wayback/20020622135154/https://7mares.terravista.pt/carlyle/isunit.html": [
+   "Inner Sphere unit structure BattleMech Organizatio",
+   "20020622135154",
+   "https://7mares.terravista.pt/carlyle/isunit.html"
+  ],
+  "https://arquivo.pt/wayback/20221110222432/https://dnaqyl.sundrop.shop/battletech-mech-manual-pdf.html": [
+   "Battletech mech manual pdf BattleMech Manual Beta ",
+   "20221110222432",
+   "https://dnaqyl.sundrop.shop/battletech-mech-manual-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20170603032708/https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation": [
+   "MechWarrior Online – BattleMech Simulation | Just! MMO – Old",
+   "20170603032708",
+   "https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation"
+  ],
+  "https://arquivo.pt/wayback/20160107213230/https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation": [
+   "MechWarrior Online – BattleMech Simulation | Just! MMO – Old",
+   "20160107213230",
+   "https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation"
+  ],
+  "https://arquivo.pt/wayback/20141126150605/https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation/feed": [
+   "Kommentare zu: MechWarrior Online – BattleMech Simulation",
+   "20141126150605",
+   "https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation/feed"
+  ],
+  "https://arquivo.pt/wayback/20221029184208/https://simonesapienza.info/battletech-stl-files-free.html": [
+   "Battletech stl files free BattleMech Mechwarrior M",
+   "20221029184208",
+   "https://simonesapienza.info/battletech-stl-files-free.html"
+  ],
+  "https://arquivo.pt/wayback/20221118110212/https://klapptischheld.de/osha-10-final-exam-quizlet.html": [
+   "Osha 10 final exam quizlet fake id no longer scann",
+   "20221118110212",
+   "https://klapptischheld.de/osha-10-final-exam-quizlet.html"
+  ],
+  "https://arquivo.pt/wayback/20221122012810/https://lotionpump.shop/battletech-battlemech-manual-2020-pdf.html": [
+   "Battletech battlemech manual 2020 pdf Using the mo",
+   "20221122012810",
+   "https://lotionpump.shop/battletech-battlemech-manual-2020-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20101020065931/https://geocities.com/zero_x_titanium/armor.html": [
+   "Modern BattleMech armor is comprised of multiple l",
+   "20101020065931",
+   "https://geocities.com/zero_x_titanium/armor.html"
+  ],
+  "https://arquivo.pt/wayback/20101020065931/https://geocities.com/zero_x_titanium/chassis.html": [
+   "Every BattleMech has 8 chassis locations where arm",
+   "20101020065931",
+   "https://geocities.com/zero_x_titanium/chassis.html"
+  ],
+  "https://arquivo.pt/wayback/20221118225034/https://afd-fraktion-frechen.de/battletech-battlemech-manual-2020-pdf.html": [
+   "Battletech battlemech manual 2020 pdf Battletech B",
+   "20221118225034",
+   "https://afd-fraktion-frechen.de/battletech-battlemech-manual-2020-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20230722032226/https://nesninja.com/genre/action/action-arcade/battlemech": [
+   "BattleMech » Arcade & Action » Action-Arcade » NES Ninja",
+   "20230722032226",
+   "https://nesninja.com/genre/action/action-arcade/battlemech"
+  ],
+  "https://arquivo.pt/wayback/20221121205715/https://blackstones.shop/batch-file-loop-through-string.html": [
+   "Batch file loop through string Some languages chan",
+   "20221121205715",
+   "https://blackstones.shop/batch-file-loop-through-string.html"
+  ],
+  "https://arquivo.pt/wayback/20230103025358/https://ordnenundverstauen.de/young-couples-group-sex.html": [
+   "Young couples group sex Taboo Sex. 5553 total. Hot",
+   "20230103025358",
+   "https://ordnenundverstauen.de/young-couples-group-sex.html"
+  ],
+  "https://arquivo.pt/wayback/20221110221148/https://ditsux.yokohamavip.shop/battletech-mech-manual-pdf.html": [
+   "Battletech mech manual pdf The modern BattleMech i",
+   "20221110221148",
+   "https://ditsux.yokohamavip.shop/battletech-mech-manual-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20030430203326/https://7mares.terravista.pt/carlyle/clanunit.html": [
+   "Clan unit structure Point: 1 BattleMech or Aerospa",
+   "20030430203326",
+   "https://7mares.terravista.pt/carlyle/clanunit.html"
+  ],
+  "https://arquivo.pt/wayback/20141017190914/https://ninjatoes.blogspot.pt/2011/12/dl-papercraft-battletech-locust.html": [
+   "Ninjatoes' papercraft weblog: D/L #papercraft Battletech Locust Battlemech:",
+   "20141017190914",
+   "https://ninjatoes.blogspot.pt/2011/12/dl-papercraft-battletech-locust.html"
+  ],
+  "https://arquivo.pt/wayback/20220419081849/https://tsviewer.com/index.php?page=ts_viewer&id=1111541": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 - TSViewer.com [en]",
+   "20220419081849",
+   "https://tsviewer.com/index.php?page=ts_viewer&id=1111541"
+  ],
+  "https://arquivo.pt/wayback/20220419081858/https://tsviewer.com/index.php?page=ts_viewer&id=1111541&newlanguage=en": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 - TSViewer.com [en]",
+   "20220419081858",
+   "https://tsviewer.com/index.php?page=ts_viewer&id=1111541&newlanguage=en"
+  ],
+  "https://arquivo.pt/wayback/20230504204218/https://1-win.mx/slots/battlemech-mars": [
+   "Battlemech Mars Tragaperras juega gratis sin descargar | 1Win Casino",
+   "20230504204218",
+   "https://1-win.mx/slots/battlemech-mars"
+  ],
+  "https://arquivo.pt/wayback/20230504204218/https://1-win.com.ar/slots/battlemech-mars": [
+   "Battlemech Mars Tragaperras juega gratis sin descargar | 1Win Casino",
+   "20230504204218",
+   "https://1-win.com.ar/slots/battlemech-mars"
+  ],
+  "https://arquivo.pt/wayback/20101020065931/https://geocities.com/zero_x_titanium/cockpit.html": [
+   "Situated in the head of the BattleMech, the cockpi",
+   "20101020065931",
+   "https://geocities.com/zero_x_titanium/cockpit.html"
+  ],
+  "https://arquivo.pt/wayback/20220419081854/https://tsviewer.com/index.php?page=ts_viewer&id=1111541&newlanguage=de": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 - TSViewer.com [de]",
+   "20220419081854",
+   "https://tsviewer.com/index.php?page=ts_viewer&id=1111541&newlanguage=de"
+  ],
+  "https://arquivo.pt/wayback/20190902220113/https://moddb.com/mods/mechcommander-omnitech/images/owens-battlemech-wip": [
+   "Owens Battlemech WIP image - MechCommander Omnitech mod for MechCommander 2 - Mod DB",
+   "20190902220113",
+   "https://moddb.com/mods/mechcommander-omnitech/images/owens-battlemech-wip"
+  ],
+  "https://arquivo.pt/wayback/20190908101841/https://moddb.com/mods/mechcommander-omnitech/images/owens-battlemech-wip": [
+   "Owens Battlemech WIP image - MechCommander Omnitech mod for MechCommander 2 - Mod DB",
+   "20190908101841",
+   "https://moddb.com/mods/mechcommander-omnitech/images/owens-battlemech-wip"
+  ],
+  "https://arquivo.pt/wayback/20190908101831/https://moddb.com/mods/mechcommander-omnitech/images/thanatos-battlemech-wip": [
+   "Thanatos battlemech WIP image - MechCommander Omnitech mod for MechCommander 2 - Mod DB",
+   "20190908101831",
+   "https://moddb.com/mods/mechcommander-omnitech/images/thanatos-battlemech-wip"
+  ],
+  "https://arquivo.pt/wayback/20230130012958/https://1-win.pt/slots/battlemech-mars": [
+   "Battlemech Mars slot machine jogar de graça sem download | 1Win Casino",
+   "20230130012958",
+   "https://1-win.pt/slots/battlemech-mars"
+  ],
+  "https://arquivo.pt/wayback/20230331081132/https://sarna.net/wiki/index.php?title=mongrel_(battlemech)&action=edit": [
+   "Editing Mongrel (BattleMech) - BattleTechWiki",
+   "20230331081132",
+   "https://sarna.net/wiki/index.php?title=mongrel_(battlemech)&action=edit"
+  ],
+  "https://arquivo.pt/wayback/20191227191821/https://lparchive.org/mech-commander/update%2064": [
+   "Mech Commander Part #64 - BattleMech Masakari",
+   "20191227191821",
+   "https://lparchive.org/mech-commander/update%2064"
+  ],
+  "https://arquivo.pt/wayback/20191227214108/https://lparchive.org/mech-commander/update%2056": [
+   "Mech Commander Part #56 - BattleMech Centurion",
+   "20191227214108",
+   "https://lparchive.org/mech-commander/update%2056"
+  ],
+  "https://arquivo.pt/wayback/20160107213243/https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation/feed": [
+   "Kommentare zu: MechWarrior Online – BattleMech Simulation",
+   "20160107213243",
+   "https://mmo.justnetwork.eu/2013/07/14/mechwarrior-online-battlemech-simulation/feed"
+  ],
+  "https://arquivo.pt/wayback/20191227191837/https://lparchive.org/mech-commander/update%2055": [
+   "Mech Commander Part #55 - BattleMech Hunchback IIC",
+   "20191227191837",
+   "https://lparchive.org/mech-commander/update%2055"
+  ],
+  "https://arquivo.pt/wayback/20101020065931/https://geocities.com/zero_x_titanium/overview.html": [
+   "T o t a l Mechwarrior: BattleMech Overview Every B",
+   "20101020065931",
+   "https://geocities.com/zero_x_titanium/overview.html"
+  ],
+  "https://arquivo.pt/wayback/20220419110908/https://tsviewer.com/index.php?page=change&id=1111541": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 [edit] - TSViewer.com [en]",
+   "20220419110908",
+   "https://tsviewer.com/index.php?page=change&id=1111541"
+  ],
+  "https://arquivo.pt/wayback/20220419110857/https://tsviewer.com/index.php?page=codegenerator_iframe&id=1111541": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 [Code Generator] - TSViewer.com [en]",
+   "20220419110857",
+   "https://tsviewer.com/index.php?page=codegenerator_iframe&id=1111541"
+  ],
+  "https://arquivo.pt/wayback/20190327024543/https://moddb.com/mods/mechcommander-omnitech/images/thanatos-battlemech-wip": [
+   "Thanatos battlemech WIP image - MechCommander Omnitech mod for MechCommander 2 - Mod DB",
+   "20190327024543",
+   "https://moddb.com/mods/mechcommander-omnitech/images/thanatos-battlemech-wip"
+  ],
+  "https://arquivo.pt/wayback/20220419110921/https://tsviewer.com/index.php?page=userhistory&id=1111541": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 [User History] - TSViewer.com [en]",
+   "20220419110921",
+   "https://tsviewer.com/index.php?page=userhistory&id=1111541"
+  ],
+  "https://arquivo.pt/wayback/20220419110913/https://tsviewer.com/index.php?page=change&id=1111541&newlanguage=de": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 [Editierung] - TSViewer.com [de]",
+   "20220419110913",
+   "https://tsviewer.com/index.php?page=change&id=1111541&newlanguage=de"
+  ],
+  "https://arquivo.pt/wayback/20220419110925/https://tsviewer.com/index.php?page=userhistory&id=1111541&newlanguage=de": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 [User History] - TSViewer.com [de]",
+   "20220419110925",
+   "https://tsviewer.com/index.php?page=userhistory&id=1111541&newlanguage=de"
+  ],
+  "https://arquivo.pt/wayback/20220419110901/https://tsviewer.com/index.php?page=codegenerator_iframe&id=1111541&newlanguage=de": [
+   "1st Royal Battlemech Regiment - Morgan's Lions TeamSpeak 3 [Code Generator] - TSViewer.com [de]",
+   "20220419110901",
+   "https://tsviewer.com/index.php?page=codegenerator_iframe&id=1111541&newlanguage=de"
+  ],
+  "https://arquivo.pt/wayback/20231219061815/https://d3p.co.jp/cmw/en": [
+   "CUSTOM MECH WARS",
+   "20231219061815",
+   "https://d3p.co.jp/cmw/en"
+  ],
+  "https://arquivo.pt/wayback/20230901031048/https://store.playstation.com/en-us/concept/10007386": [
+   "CUSTOM MECH WARS",
+   "20230901031048",
+   "https://store.playstation.com/en-us/concept/10007386"
+  ],
+  "https://arquivo.pt/wayback/20240810032517/https://d3p.co.jp/cmw/jp": [
+   "CUSTOM MECH WARS -カスタムメックウォーズ-",
+   "20240810032517",
+   "https://d3p.co.jp/cmw/jp"
+  ],
+  "https://arquivo.pt/wayback/20231219061402/https://d3p.co.jp/cmw/jp": [
+   "CUSTOM MECH WARS -カスタムメックウォーズ-",
+   "20231219061402",
+   "https://d3p.co.jp/cmw/jp"
+  ],
+  "https://arquivo.pt/wayback/20231020103020/https://metacritic.com/game/custom-mech-wars": [
+   "Custom Mech Wars - Metacritic",
+   "20231020103020",
+   "https://metacritic.com/game/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240822042509/https://opencritic.com/game/15965/custom-mech-wars": [
+   "Custom Mech Wars Reviews - OpenCritic",
+   "20240822042509",
+   "https://opencritic.com/game/15965/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215184411/https://apocanow.com/trainers/2047/custom-mech-wars/amp": [
+   "󾠊 Custom Mech Wars Trainer • Apocanow.com",
+   "20240215184411",
+   "https://apocanow.com/trainers/2047/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240215171600/https://apocanow.com/trainers/2047/custom-mech-wars": [
+   "󾠊 Custom Mech Wars Trainer • Apocanow.com",
+   "20240215171600",
+   "https://apocanow.com/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240816162334/https://dlcompare.nl/games/100025860/custom-mech-wars-steam-key-kopen": [
+   "Koop Custom Mech Wars | DLCompare.nl",
+   "20240816162334",
+   "https://dlcompare.nl/games/100025860/custom-mech-wars-steam-key-kopen"
+  ],
+  "https://arquivo.pt/wayback/20240215185426/https://apocanow.de/trainers/2047/custom-mech-wars/amp": [
+   "󾠊 Custom Mech Wars Trainer • Apocanow.de",
+   "20240215185426",
+   "https://apocanow.de/trainers/2047/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240215171603/https://apocanow.de/trainers/2047/custom-mech-wars": [
+   "󾠊 Custom Mech Wars Trainer • Apocanow.de",
+   "20240215171603",
+   "https://apocanow.de/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240816161830/https://dlcompare.se/spel/100025860/shoppa-custom-mech-wars-steam-key": [
+   "Köp Custom Mech Wars | DLCompare.se",
+   "20240816161830",
+   "https://dlcompare.se/spel/100025860/shoppa-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240215184356/https://apocanow.com/cheats/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Custom Mech Wars Cheats • Apocanow.com",
+   "20240215184356",
+   "https://apocanow.com/cheats/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240207172829/https://jp.ign.com/custom-mech-wars.xml": [
+   "IGN Japan custom-mech-wars",
+   "20240207172829",
+   "https://jp.ign.com/custom-mech-wars.xml"
+  ],
+  "https://arquivo.pt/wayback/20240816161920/https://dlcompare.ru/games/100025860/buy-custom-mech-wars-steam-key": [
+   "Купить ключ Custom Mech Wars | DLCompare.ru",
+   "20240816161920",
+   "https://dlcompare.ru/games/100025860/buy-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240215171606/https://apocanow.fr/trainers/2047/custom-mech-wars": [
+   "󾠊 Trainer de Custom Mech Wars • Apocanow.fr",
+   "20240215171606",
+   "https://apocanow.fr/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215185437/https://apocanow.fr/trainers/2047/custom-mech-wars/amp": [
+   "󾠊 Trainer de Custom Mech Wars • Apocanow.fr",
+   "20240215185437",
+   "https://apocanow.fr/trainers/2047/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240215171616/https://apocanow.nl/trainers/2047/custom-mech-wars": [
+   "󾠊 Trainer van Custom Mech Wars • Apocanow.nl",
+   "20240215171616",
+   "https://apocanow.nl/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215185433/https://apocanow.nl/trainers/2047/custom-mech-wars/amp": [
+   "󾠊 Trainer van Custom Mech Wars • Apocanow.nl",
+   "20240215185433",
+   "https://apocanow.nl/trainers/2047/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240215171605/https://apocanow.es/trainers/2047/custom-mech-wars": [
+   "󾠊 Trainer de Custom Mech Wars • Apocanow.es",
+   "20240215171605",
+   "https://apocanow.es/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215185421/https://apocanow.es/trainers/2047/custom-mech-wars/amp": [
+   "󾠊 Trainer de Custom Mech Wars • Apocanow.es",
+   "20240215185421",
+   "https://apocanow.es/trainers/2047/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240202091834/https://apocanow.pt/trainers/2047/custom-mech-wars": [
+   "󾠊 Trainer de Custom Mech Wars • Apocanow.pt",
+   "20240202091834",
+   "https://apocanow.pt/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240202091841/https://apocanow.pt/trainers/2047/custom-mech-wars/amp": [
+   "󾠊 Trainer de Custom Mech Wars • Apocanow.pt",
+   "20240202091841",
+   "https://apocanow.pt/trainers/2047/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240219095914/https://apocanow.it/trainers/2047/custom-mech-wars": [
+   "󾠊 Trainer di Custom Mech Wars • Apocanow.it",
+   "20240219095914",
+   "https://apocanow.it/trainers/2047/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20220413230741/https://kbdfans.com/products/kbdfans-starry-handmade-custom-mechanical-keyboard-usb-c-cable.oembed": [
+   "{\"product_id\":\"kbdfans-starry-handmade-custom-mech",
+   "20220413230741",
+   "https://kbdfans.com/products/kbdfans-starry-handmade-custom-mechanical-keyboard-usb-c-cable.oembed"
+  ],
+  "https://arquivo.pt/wayback/20240816162555/https://dlcompare.de/spiele/100025860/custom-mech-wars-steam-key-kaufen": [
+   "Custom Mech Wars zum besten Preis | DLCompare.de",
+   "20240816162555",
+   "https://dlcompare.de/spiele/100025860/custom-mech-wars-steam-key-kaufen"
+  ],
+  "https://arquivo.pt/wayback/20240816162539/https://dlcompare.pl/gry/100025860/kup-custom-mech-wars-steam-key": [
+   "Custom Mech Wars w najlepszej cenie | DLCompare.pl",
+   "20240816162539",
+   "https://dlcompare.pl/gry/100025860/kup-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240807191938/https://dlcompare.pt/jogos/100025860/comprar-custom-mech-wars-steam-key": [
+   "Custom Mech Wars ao melhor preço | DLCompare.pt",
+   "20240807191938",
+   "https://dlcompare.pt/jogos/100025860/comprar-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240215184826/https://apocanow.de/cheats/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Custom Mech Wars Cheats und Tipps • Apocanow.de",
+   "20240215184826",
+   "https://apocanow.de/cheats/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240816163621/https://dlcompare.in/games/100025860/buy-custom-mech-wars-steam-key": [
+   "Custom Mech Wars at an unbeatable price | DLCompare.in",
+   "20240816163621",
+   "https://dlcompare.in/games/100025860/buy-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240215170956/https://apocanow.es/trucos/multi/30796/custom-mech-wars": [
+   "󾠊 Trucos y Códigos de Custom Mech Wars • Apocanow.es",
+   "20240215170956",
+   "https://apocanow.es/trucos/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215184834/https://apocanow.nl/trucs/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Trucs en Codes van Custom Mech Wars • Apocanow.nl",
+   "20240215184834",
+   "https://apocanow.nl/trucs/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240816162537/https://dlcompare.fr/jeux/100025860/acheter-custom-mech-wars-steam-key": [
+   "Comparer les prix de Custom Mech Wars | DLCompare.fr",
+   "20240816162537",
+   "https://dlcompare.fr/jeux/100025860/acheter-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240202090644/https://apocanow.pt/truques/multi/30796/custom-mech-wars": [
+   "󾠊 Truques e codigos de Custom Mech Wars • Apocanow.pt",
+   "20240202090644",
+   "https://apocanow.pt/truques/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240817223420/https://apocanow.it/trucchi/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Trucchi e Codici di Custom Mech Wars • Apocanow.it",
+   "20240817223420",
+   "https://apocanow.it/trucchi/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240219095337/https://apocanow.it/trucchi/multi/30796/custom-mech-wars": [
+   "󾠊 Trucchi e Codici di Custom Mech Wars • Apocanow.it",
+   "20240219095337",
+   "https://apocanow.it/trucchi/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240823041246/https://dlcompare.com/games/100025860/buy-custom-mech-wars-steam-key": [
+   "Custom Mech Wars at the best price | DLCompare.com",
+   "20240823041246",
+   "https://dlcompare.com/games/100025860/buy-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240816162601/https://dlcompare.es/juegos/100025860/comprar-custom-mech-wars-steam-key": [
+   "Custom Mech Wars key al mejor precio | DLCompare.es",
+   "20240816162601",
+   "https://dlcompare.es/juegos/100025860/comprar-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240816162550/https://dlcompare.co.uk/games/100025860/buy-custom-mech-wars-steam-key": [
+   "Custom Mech Wars at the most competitive prices | DLCompare.co.uk",
+   "20240816162550",
+   "https://dlcompare.co.uk/games/100025860/buy-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240816162605/https://dlcompare.it/giochi/100025860/compra-custom-mech-wars-steam-key": [
+   "Paragona prezzi e compra Custom Mech Wars key | DLCompare.it",
+   "20240816162605",
+   "https://dlcompare.it/giochi/100025860/compra-custom-mech-wars-steam-key"
+  ],
+  "https://arquivo.pt/wayback/20240816162933/https://dlcompare.vn/games/100025860/mua-custom-mech-wars": [
+   "Custom Mech Wars ở mức giá tốt nhất | DLCompare.vn",
+   "20240816162933",
+   "https://dlcompare.vn/games/100025860/mua-custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215170958/https://apocanow.fr/astuces/multi/30796/custom-mech-wars": [
+   "󾠊 Astuces et codes de triche de Custom Mech Wars • Apocanow.fr",
+   "20240215170958",
+   "https://apocanow.fr/astuces/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20160523011854/https://mech-tronics.net/": [
+   "Mech-Tronics: Custom Transformers",
+   "20160523011854",
+   "https://mech-tronics.net/"
+  ],
+  "https://arquivo.pt/wayback/20240517121458/https://jp.ign.com/custom-mech-wars/70677/preview/custom-mech-wars-vertgs2023": [
+   "魔改造メカアクション『CUSTOM MECH WARS -カスタムメックウォーズ-』は、まさしく「ロボVer地球防衛軍」【TGS2023】",
+   "20240517121458",
+   "https://jp.ign.com/custom-mech-wars/70677/preview/custom-mech-wars-vertgs2023"
+  ],
+  "https://arquivo.pt/wayback/20240829012050/https://jp.ign.com/custom-mech-wars/70677/preview/custom-mech-wars-vertgs2023": [
+   "魔改造メカアクション『CUSTOM MECH WARS -カスタムメックウォーズ-』は、まさしく「ロボVer地球防衛軍」【TGS2023】",
+   "20240829012050",
+   "https://jp.ign.com/custom-mech-wars/70677/preview/custom-mech-wars-vertgs2023"
+  ],
+  "https://arquivo.pt/wayback/20141125153957/https://abbare.eu/video/fjmlmebpdgu": [
+   "STONE WARRIOR MECH Custom Lego Ninjago Rebooted 70503 70500 70723 Animated Building Review >motocykle custom",
+   "20141125153957",
+   "https://abbare.eu/video/fjmlmebpdgu"
+  ],
+  "https://arquivo.pt/wayback/20141125153909/https://abbare.eu/video/ttamgj74br0": [
+   "GODZILLA GARMADON MECH Custom Lego Ninjago 70504 70505 70725 70726 Animated Building Review >motocykle custom",
+   "20141125153909",
+   "https://abbare.eu/video/ttamgj74br0"
+  ],
+  "https://arquivo.pt/wayback/20170219142256/https://lvmenes.blogspot.pt/2014/01/scribblenauts-unmasked-creations-necro.html": [
+   "LVMENES: Scribblenauts Unmasked Creations: Necro Mech and a Custom Robot",
+   "20170219142256",
+   "https://lvmenes.blogspot.pt/2014/01/scribblenauts-unmasked-creations-necro.html"
+  ],
+  "https://arquivo.pt/wayback/20141001133533/https://lvmenes.blogspot.pt/2014/01/scribblenauts-unmasked-creations-necro.html": [
+   "LVMENES: Scribblenauts Unmasked Creations: Necro Mech and a Custom Robot",
+   "20141001133533",
+   "https://lvmenes.blogspot.pt/2014/01/scribblenauts-unmasked-creations-necro.html"
+  ],
+  "https://arquivo.pt/wayback/20231213005023/https://4gamer.net/games/734/g073421/20231018023": [
+   "ロボットを魔改造して戦う「CUSTOM MECH WARS」，登場人物のプロフィールや，Gメックのカスタマイズ要素，パーツ収集などの情報が公開に",
+   "20231213005023",
+   "https://4gamer.net/games/734/g073421/20231018023"
+  ],
+  "https://arquivo.pt/wayback/20141121182008/https://airsoftnews.eu/gallery.php?curdir=./custom%20work/mech%20labo%20-%20japan": [
+   "Airsoftnews.EU :: Cynical news with a sceptical comment. And an unhealthy dose of sarcasm on top.",
+   "20141121182008",
+   "https://airsoftnews.eu/gallery.php?curdir=./custom%20work/mech%20labo%20-%20japan"
+  ],
+  "https://arquivo.pt/wayback/20141121160410/https://airsoftnews.eu/gallery.php?curdir=./custom%20work": [
+   "Airsoftnews.EU :: Cynical news with a sceptical comment. And an unhealthy dose of sarcasm on top.",
+   "20141121160410",
+   "https://airsoftnews.eu/gallery.php?curdir=./custom%20work"
+  ],
+  "https://arquivo.pt/wayback/20221114195548/https://hxypk.houseofswagger.shop/gfripxhtml": [
+   "Barbe4 shop near me Are you looking for highly tra",
+   "20221114195548",
+   "https://hxypk.houseofswagger.shop/gfripxhtml"
+  ],
+  "https://arquivo.pt/wayback/20211022080913/https://drop.com/buy/keydous-nj68-bluetooth-hot-swappable-rgb-mechanical-keyboard": [
+   "Keydous NJ68 Bluetooth Hot-Swappable RGB Mech Keyboard | Mechanical Keyboards | Custom Layout Mechanical Keyboards | Drop",
+   "20211022080913",
+   "https://drop.com/buy/keydous-nj68-bluetooth-hot-swappable-rgb-mechanical-keyboard"
+  ],
+  "https://arquivo.pt/wayback/20170614091038/https://profi-mech.cz/custom.bsautocomplete": [
+   "Elektrocentrály, motorová čerpadla, svářecí agregáty, vysokotlaké myčky",
+   "20170614091038",
+   "https://profi-mech.cz/custom.bsautocomplete"
+  ],
+  "https://arquivo.pt/wayback/20210327014347/https://static.mwomercs.com/packages/stryker/css/mech-package-custom.css?v6": [
+   "/* custom styles for the packages */ /* ==========",
+   "20210327014347",
+   "https://static.mwomercs.com/packages/stryker/css/mech-package-custom.css?v6"
+  ],
+  "https://arquivo.pt/wayback/20211107151348/https://static.mwomercs.com/packages/hunter/css/mech-package-custom.css?v5": [
+   "/* custom styles for the packages */ /* ==========",
+   "20211107151348",
+   "https://static.mwomercs.com/packages/hunter/css/mech-package-custom.css?v5"
+  ],
+  "https://arquivo.pt/wayback/20141125153857/https://abbare.eu/video/ano5yijhfkm": [
+   "LLOYD vs JAY - Lego Ninjago MECH BATTLE #2 - Ending A >motocykle custom",
+   "20141125153857",
+   "https://abbare.eu/video/ano5yijhfkm"
+  ],
+  "https://arquivo.pt/wayback/20141202002720/https://digitaltutors.com/lesson/20650-creating-custom-brushes": [
+   "ZBrush Tutorials > Modeling a Mech Robot in ZBrush > Creating custom brushes\n Tutorial > Digital-Tutors",
+   "20141202002720",
+   "https://digitaltutors.com/lesson/20650-creating-custom-brushes"
+  ],
+  "https://arquivo.pt/wayback/20240720193021/https://tomshardware.com/laptops/enthusiast-ejects-failing-lenovo-laptop-keyboard-upgrades-system-with-custom-titanium-case-and-mechanical-keyboard": [
+   "Enthusiast ejects failing Lenovo laptop keyboard, upgrades system with custom titanium case and mechanical keyboard | Tom's Hardware",
+   "20240720193021",
+   "https://tomshardware.com/laptops/enthusiast-ejects-failing-lenovo-laptop-keyboard-upgrades-system-with-custom-titanium-case-and-mechanical-keyboard"
+  ],
+  "https://arquivo.pt/wayback/20141202002932/https://digitaltutors.com/lesson/20648-creating-custom-menus-and-hotkeys": [
+   "ZBrush Tutorials > Modeling a Mech Robot in ZBrush > Creating custom menus and hotkeys\n Tutorial > Digital-Tutors",
+   "20141202002932",
+   "https://digitaltutors.com/lesson/20648-creating-custom-menus-and-hotkeys"
+  ],
+  "https://arquivo.pt/wayback/20240215170957/https://apocanow.com/cheats/multi/30796/custom-mech-wars": [
+   "󾠊 Custom Mech Wars Cheats • Apocanow.com",
+   "20240215170957",
+   "https://apocanow.com/cheats/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240829071026/https://d3p.co.jp/cmw/jp/buy.html": [
+   "購入ガイド | CUSTOM MECH WARS -カスタムメックウォーズ-",
+   "20240829071026",
+   "https://d3p.co.jp/cmw/jp/buy.html"
+  ],
+  "https://arquivo.pt/wayback/20240215170952/https://apocanow.de/cheats/multi/30796/custom-mech-wars": [
+   "󾠊 Custom Mech Wars Cheats und Tipps • Apocanow.de",
+   "20240215170952",
+   "https://apocanow.de/cheats/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240215184822/https://apocanow.es/trucos/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Trucos y Códigos de Custom Mech Wars • Apocanow.es",
+   "20240215184822",
+   "https://apocanow.es/trucos/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240215171008/https://apocanow.nl/trucs/multi/30796/custom-mech-wars": [
+   "󾠊 Trucs en Codes van Custom Mech Wars • Apocanow.nl",
+   "20240215171008",
+   "https://apocanow.nl/trucs/multi/30796/custom-mech-wars"
+  ],
+  "https://arquivo.pt/wayback/20240202090648/https://apocanow.pt/truques/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Truques e codigos de Custom Mech Wars • Apocanow.pt",
+   "20240202090648",
+   "https://apocanow.pt/truques/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20240215184838/https://apocanow.fr/astuces/multi/30796/custom-mech-wars/amp": [
+   "󾠊 Astuces et codes de triche de Custom Mech Wars • Apocanow.fr",
+   "20240215184838",
+   "https://apocanow.fr/astuces/multi/30796/custom-mech-wars/amp"
+  ],
+  "https://arquivo.pt/wayback/20141125153820/https://abbare.eu/video/lnmk4j5qava": [
+   "JAY vs KAI - Lego Ninjago MECH BATTLE #1 - Ending A >motocykle custom",
+   "20141125153820",
+   "https://abbare.eu/video/lnmk4j5qava"
+  ],
+  "https://arquivo.pt/wayback/20160109203826/https://innerspherewars.eu/stagingpage/isw2/fighthistory.php?propconf=mwo": [
+   "Inner Sphere Wars",
+   "20160109203826",
+   "https://innerspherewars.eu/stagingpage/isw2/fighthistory.php?propconf=mwo"
+  ],
+  "https://arquivo.pt/wayback/20020912050822/https://7mares.terravista.pt/carlyle/mechnames.html": [
+   "Inner Sphere - Clan mech names Inner Sphere name C",
+   "20020912050822",
+   "https://7mares.terravista.pt/carlyle/mechnames.html"
+  ],
+  "https://arquivo.pt/wayback/20170607014516/https://bandzone.cz/innersphere": [
+   "Inner Sphere - Úvod | Bandzone.cz",
+   "20170607014516",
+   "https://bandzone.cz/innersphere"
+  ],
+  "https://arquivo.pt/wayback/20210922202359/https://chemtube3d.com/tm-innersphere": [
+   "Inner Sphere Electron Transfer Mechanism",
+   "20210922202359",
+   "https://chemtube3d.com/tm-innersphere"
+  ],
+  "https://arquivo.pt/wayback/20220127205813/https://orionsarm.com/eg-topic/45bcbcab90032": [
+   "Orion's Arm - Encyclopedia Galactica - Inner Sphere",
+   "20220127205813",
+   "https://orionsarm.com/eg-topic/45bcbcab90032"
+  ],
+  "https://arquivo.pt/wayback/20220418135319/https://orionsarm.com/eg-topic/45bcbcab90032": [
+   "Orion's Arm - Encyclopedia Galactica - Inner Sphere",
+   "20220418135319",
+   "https://orionsarm.com/eg-topic/45bcbcab90032"
+  ],
+  "https://arquivo.pt/wayback/20230328161613/https://goldbook.iupac.org/terms/view/i03052": [
+   "IUPAC - inner-sphere electron transfer (I03052)",
+   "20230328161613",
+   "https://goldbook.iupac.org/terms/view/i03052"
+  ],
+  "https://arquivo.pt/wayback/20240206142318/https://gameplay.pt/en/by-request/100290-battletech-inner-sphere-direct-fire-lance-0850011819005.html": [
+   "BattleTech: Inner Sphere Direct Fire Lance",
+   "20240206142318",
+   "https://gameplay.pt/en/by-request/100290-battletech-inner-sphere-direct-fire-lance-0850011819005.html"
+  ],
+  "https://arquivo.pt/wayback/20240206142328/https://gameplay.pt/es/para-pedir/100290-battletech-inner-sphere-direct-fire-lance-0850011819005.html": [
+   "BattleTech: Inner Sphere Direct Fire Lance",
+   "20240206142328",
+   "https://gameplay.pt/es/para-pedir/100290-battletech-inner-sphere-direct-fire-lance-0850011819005.html"
+  ],
+  "https://arquivo.pt/wayback/20221107234403/https://freshfaced.shop/battletech-inner-sphere-light-mechs.html": [
+   "Battletech inner sphere light mechs BATTLETECH - I",
+   "20221107234403",
+   "https://freshfaced.shop/battletech-inner-sphere-light-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20221210094936/https://brasilien-ot.de/battletech-inner-sphere-light-mechs.html": [
+   "Battletech inner sphere light mechs Battletech Ext",
+   "20221210094936",
+   "https://brasilien-ot.de/battletech-inner-sphere-light-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20030430203514/https://7mares.terravista.pt/carlyle/ismechs.html": [
+   "Inner Sphere Mechs A [Annihilator] [Archer] [Assas",
+   "20030430203514",
+   "https://7mares.terravista.pt/carlyle/ismechs.html"
+  ],
+  "https://arquivo.pt/wayback/20190326231259/https://gamespot.com/mechwarrior-4-inner-sphere-mech-pack": [
+   "MechWarrior 4: Inner Sphere 'Mech Pack - GameSpot",
+   "20190326231259",
+   "https://gamespot.com/mechwarrior-4-inner-sphere-mech-pack"
+  ],
+  "https://arquivo.pt/wayback/20221116002036/https://kosmetik-labeaute.de/battletech-inner-sphere-light-mechs.html": [
+   "Battletech inner sphere light mechs This a listing",
+   "20221116002036",
+   "https://kosmetik-labeaute.de/battletech-inner-sphere-light-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20141129000326/https://cestinadohry.eu/mechwarrior-4-inner-sphere-mech-pak": [
+   "Čeština do MechWarrior 4: Inner Sphere 'Mech Pak",
+   "20141129000326",
+   "https://cestinadohry.eu/mechwarrior-4-inner-sphere-mech-pak"
+  ],
+  "https://arquivo.pt/wayback/20220127224338/https://orionsarm.com/eg-article/49fc193234b06": [
+   "Orion's Arm - Encyclopedia Galactica - Inner Sphere Star List",
+   "20220127224338",
+   "https://orionsarm.com/eg-article/49fc193234b06"
+  ],
+  "https://arquivo.pt/wayback/20230120122222/https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/threadmarks.rss": [
+   "Titans in The Inner Sphere (Battletech/Titanfall/SRW)",
+   "20230120122222",
+   "https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/threadmarks.rss"
+  ],
+  "https://arquivo.pt/wayback/20221116184340/https://melaniesparadies.de/walmart-tint.html": [
+   "Walmart tint battletech inner sphere light mechs B",
+   "20221116184340",
+   "https://melaniesparadies.de/walmart-tint.html"
+  ],
+  "https://arquivo.pt/wayback/20230721062017/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss": [
+   "Raiders of the Inner Sphere (A Battletech/Starcraft story)",
+   "20230721062017",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss"
+  ],
+  "https://arquivo.pt/wayback/20230721062024/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss?threadmark_category=1": [
+   "Raiders of the Inner Sphere (A Battletech/Starcraft story)",
+   "20230721062024",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss?threadmark_category=1"
+  ],
+  "https://arquivo.pt/wayback/20221116000247/https://vegantester.de/battletech-inner-sphere-light-mechs.html": [
+   "Battletech inner sphere light mechs A page for des",
+   "20221116000247",
+   "https://vegantester.de/battletech-inner-sphere-light-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20141210171412/https://gamernews.eu/public/news/2014-11-05/133/mechwarrior_dev_vlog_talks_inner_sphere_quirks__faction_switching.asp": [
+   "MechWarrior dev vlog talks inner sphere quirks, faction switching",
+   "20141210171412",
+   "https://gamernews.eu/public/news/2014-11-05/133/mechwarrior_dev_vlog_talks_inner_sphere_quirks__faction_switching.asp"
+  ],
+  "https://arquivo.pt/wayback/20221029184139/https://simonesapienza.info/battletech-inner-sphere-light-mechs.html": [
+   "Battletech inner sphere light mechs In the lore, i",
+   "20221029184139",
+   "https://simonesapienza.info/battletech-inner-sphere-light-mechs.html"
+  ],
+  "https://arquivo.pt/wayback/20230429004157/https://fi.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere": [
+   "MechWarrior 5: Mercenaries - Inner Sphere -pelikatsauksen sankarit - Movie Rewievs",
+   "20230429004157",
+   "https://fi.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20220816061913/https://fi.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere": [
+   "MechWarrior 5: Mercenaries - Inner Sphere -pelikatsauksen sankarit - Movie Rewievs",
+   "20220816061913",
+   "https://fi.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20210910035557/https://gog.com/game/mechwarrior_5_heroes_of_the_inner_sphere": [
+   "MechWarrior 5: Heroes of the Inner Sphere on GOG.com",
+   "20210910035557",
+   "https://gog.com/game/mechwarrior_5_heroes_of_the_inner_sphere"
+  ],
+  "https://arquivo.pt/wayback/20211020165322/https://sphere.social/hello/blogs/view/253859/the-inner-explosion": [
+   "The inner explosion | Sphere Social",
+   "20211020165322",
+   "https://sphere.social/hello/blogs/view/253859/the-inner-explosion"
+  ],
+  "https://arquivo.pt/wayback/20211012233357/https://sphere.social/hello/blogs/view/253859/the-inner-explosion": [
+   "The inner explosion | Sphere Social",
+   "20211012233357",
+   "https://sphere.social/hello/blogs/view/253859/the-inner-explosion"
+  ],
+  "https://arquivo.pt/wayback/20220125130213/https://epicgames.com/store/en-us/p/mechwarrior-5--heroes-of-the-inner-sphere": [
+   "MechWarrior 5: Heroes of the Inner Sphere - Epic Games Store",
+   "20220125130213",
+   "https://epicgames.com/store/en-us/p/mechwarrior-5--heroes-of-the-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20220504171113/https://store.epicgames.com/en-us/p/mechwarrior-5--heroes-of-the-inner-sphere": [
+   "MechWarrior 5: Heroes of the Inner Sphere - Epic Games Store",
+   "20220504171113",
+   "https://store.epicgames.com/en-us/p/mechwarrior-5--heroes-of-the-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20230429004202/https://ger.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere": [
+   "MechWarrior 5: Mercenaries – Heroes of the Inner Sphere Spielbericht - Filmkritiken",
+   "20230429004202",
+   "https://ger.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20230804103421/https://ger.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere": [
+   "MechWarrior 5: Mercenaries – Heroes of the Inner Sphere Spielbericht - Filmkritiken",
+   "20230804103421",
+   "https://ger.gov-civil-vilareal.pt/mechwarrior-5-mercenaries-heroes-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20220210121252/https://epicgames.com/store/pl/p/mechwarrior-5--heroes-of-the-inner-sphere": [
+   "MechWarrior 5: Heroes of the Inner Sphere — Epic Games Store",
+   "20220210121252",
+   "https://epicgames.com/store/pl/p/mechwarrior-5--heroes-of-the-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20200102085446/https://artofbattletech.tumblr.com/post/186613617445/ai-upscaling-of-inner-sphere-sourcebooks-cover": [
+   "Art of Battletech | AI upscaling of Inner Sphere sourcebook’s cover...",
+   "20200102085446",
+   "https://artofbattletech.tumblr.com/post/186613617445/ai-upscaling-of-inner-sphere-sourcebooks-cover"
+  ],
+  "https://arquivo.pt/wayback/20220210121012/https://epicgames.com/store/de/p/mechwarrior-5--heroes-of-the-inner-sphere": [
+   "MechWarrior 5: Heroes of the Inner Sphere – Epic Games Store",
+   "20220210121012",
+   "https://epicgames.com/store/de/p/mechwarrior-5--heroes-of-the-inner-sphere"
+  ],
+  "https://arquivo.pt/wayback/20200206092502/https://oasys2.confex.com/acs/229nm/techprogram/p844897.htm": [
+   "CHED 1075 - Simple model sytem for inner sphere electron transfer",
+   "20200206092502",
+   "https://oasys2.confex.com/acs/229nm/techprogram/p844897.htm"
+  ],
+  "https://arquivo.pt/wayback/20210606072247/https://mmorpg.com/editorials/mechwarrior-5-mercenaries-heroes-of-the-inner-sphere-impressions-2000122177": [
+   "Mechwarrior 5 Mercenaries: Heroes Of The Inner Sphere Impressions | MMORPG.com",
+   "20210606072247",
+   "https://mmorpg.com/editorials/mechwarrior-5-mercenaries-heroes-of-the-inner-sphere-impressions-2000122177"
+  ],
+  "https://arquivo.pt/wayback/20200102085611/https://artofbattletech.tumblr.com/post/186613617445/ai-upscaling-of-inner-sphere-sourcebooks-cover/amp": [
+   "Art of Battletech — AI upscaling of Inner Sphere sourcebook’s cover...",
+   "20200102085611",
+   "https://artofbattletech.tumblr.com/post/186613617445/ai-upscaling-of-inner-sphere-sourcebooks-cover/amp"
+  ],
+  "https://arquivo.pt/wayback/20030112044444/https://7mares.terravista.pt/carlyle/is3056.html": [
+   "3056 Map of the Inner Sphere [Back]",
+   "20030112044444",
+   "https://7mares.terravista.pt/carlyle/is3056.html"
+  ],
+  "https://arquivo.pt/wayback/20020621075623/https://7mares.terravista.pt/carlyle/mechlab.html": [
+   "Military unit structure Inner Sphere Unit structur",
+   "20020621075623",
+   "https://7mares.terravista.pt/carlyle/mechlab.html"
+  ],
+  "https://arquivo.pt/wayback/20021102043708/https://7mares.terravista.pt/carlyle/is3025.html": [
+   "3025 Map of the Inner Sphere [Back]",
+   "20021102043708",
+   "https://7mares.terravista.pt/carlyle/is3025.html"
+  ],
+  "https://arquivo.pt/wayback/20020119232332/https://7mares.terravista.pt/carlyle/is3050.html": [
+   "3050 Map of the Inner Sphere [Back]",
+   "20020119232332",
+   "https://7mares.terravista.pt/carlyle/is3050.html"
+  ],
+  "https://arquivo.pt/wayback/20020119224959/https://7mares.terravista.pt/carlyle/is3062.html": [
+   "3062 Map of the Inner Sphere [Back]",
+   "20020119224959",
+   "https://7mares.terravista.pt/carlyle/is3062.html"
+  ],
+  "https://arquivo.pt/wayback/20020912050300/https://7mares.terravista.pt/carlyle/is3063.html": [
+   "3063 Map of the Inner Sphere [Back]",
+   "20020912050300",
+   "https://7mares.terravista.pt/carlyle/is3063.html"
+  ],
+  "https://arquivo.pt/wayback/20230721065940/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-tech-and-misc-discussion.1050538/threadmarks.rss?threadmark_category=1": [
+   "Raiders of the Inner Sphere: Tech and Misc. Discussion",
+   "20230721065940",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-tech-and-misc-discussion.1050538/threadmarks.rss?threadmark_category=1"
+  ],
+  "https://arquivo.pt/wayback/20230120121721/https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462": [
+   "Titans in The Inner Sphere (Battletech/Titanfall/SRW) | SpaceBattles",
+   "20230120121721",
+   "https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462"
+  ],
+  "https://arquivo.pt/wayback/20220418153022/https://orionsarm.com/eg-article/4e297b0884b1a": [
+   "Orion's Arm - Encyclopedia Galactica - (TEST) Inner Sphere Wormhole Gazetteer",
+   "20220418153022",
+   "https://orionsarm.com/eg-article/4e297b0884b1a"
+  ],
+  "https://arquivo.pt/wayback/20020911224234/https://7mares.terravista.pt/carlyle/maps.html": [
+   "Maps of the Inner Sphere 3025 3050 3056 3062 3063 ",
+   "20020911224234",
+   "https://7mares.terravista.pt/carlyle/maps.html"
+  ],
+  "https://arquivo.pt/wayback/20230721065705/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-tech-and-misc-discussion.1050538": [
+   "Raiders of the Inner Sphere: Tech and Misc. Discussion | SpaceBattles",
+   "20230721065705",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-tech-and-misc-discussion.1050538"
+  ],
+  "https://arquivo.pt/wayback/20230120122214/https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/threadmarks": [
+   "Titans in The Inner Sphere (Battletech/Titanfall/SRW) - Threadmarks | SpaceBattles",
+   "20230120122214",
+   "https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/threadmarks"
+  ],
+  "https://arquivo.pt/wayback/20230804165338/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss?threadmark_category=10": [
+   "Raiders of the Inner Sphere (A Battletech/Starcraft story) - Media",
+   "20230804165338",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss?threadmark_category=10"
+  ],
+  "https://arquivo.pt/wayback/20230721061457/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570": [
+   "Raiders of the Inner Sphere (A Battletech/Starcraft story) | SpaceBattles",
+   "20230721061457",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570"
+  ],
+  "https://arquivo.pt/wayback/20030430203718/https://7mares.terravista.pt/carlyle/warships.html": [
+   "Inner Sphere Mechs A [Aegis] B [Black Lion] C [Cam",
+   "20030430203718",
+   "https://7mares.terravista.pt/carlyle/warships.html"
+  ],
+  "https://arquivo.pt/wayback/20230804170817/https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss?threadmark_category=13": [
+   "Raiders of the Inner Sphere (A Battletech/Starcraft story) - Apocrypha",
+   "20230804170817",
+   "https://forums.spacebattles.com/threads/raiders-of-the-inner-sphere-a-battletech-starcraft-story.1049570/threadmarks.rss?threadmark_category=13"
+  ],
+  "https://arquivo.pt/wayback/20230120122553/https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/page-17?post=89795822": [
+   "Titans in The Inner Sphere (Battletech/Titanfall/SRW) | Page 17 | SpaceBattles",
+   "20230120122553",
+   "https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/page-17?post=89795822"
+  ],
+  "https://arquivo.pt/wayback/20230120122507/https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/page-17": [
+   "Titans in The Inner Sphere (Battletech/Titanfall/SRW) | Page 17 | SpaceBattles",
+   "20230120122507",
+   "https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/page-17"
+  ],
+  "https://arquivo.pt/wayback/20230120122237/https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/page-15": [
+   "Titans in The Inner Sphere (Battletech/Titanfall/SRW) | Page 15 | SpaceBattles",
+   "20230120122237",
+   "https://forums.spacebattles.com/threads/titans-in-the-inner-sphere-battletech-titanfall-srw.1064462/page-15"
+  ],
+  "https://arquivo.pt/wayback/20160622010417/https://peenati4.comunidades.net/battletech-technical-readout": [
+   "Battletech technical readout",
+   "20160622010417",
+   "https://peenati4.comunidades.net/battletech-technical-readout"
+  ],
+  "https://arquivo.pt/wayback/20160205222949/https://peenati4.comunidades.net/battletech-technical-readout": [
+   "Battletech technical readout",
+   "20160205222949",
+   "https://peenati4.comunidades.net/battletech-technical-readout"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sb-dock.html": [
+   "Technical readout - Spacedocks",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sb-dock.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-ch.html": [
+   "Technical readout - Cheyenne Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ch.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-ob.html": [
+   "Technical readout - Oberth Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ob.html"
+  ],
+  "https://arquivo.pt/wayback/20141127192837/https://cttpdf.hegrewretcesr.eu/battletech-technical-readout-catalyst-game-12470417.pdf": [
+   "Battletech Technical Readout 3039",
+   "20141127192837",
+   "https://cttpdf.hegrewretcesr.eu/battletech-technical-readout-catalyst-game-12470417.pdf"
+  ],
+  "https://arquivo.pt/wayback/20141127193707/https://jieqpdf.hegrewretcesr.eu/battletech-technical-readout-3039-catalys-24353226.pdf": [
+   "Battletech Technical Readout 3039",
+   "20141127193707",
+   "https://jieqpdf.hegrewretcesr.eu/battletech-technical-readout-3039-catalys-24353226.pdf"
+  ],
+  "https://arquivo.pt/wayback/20210927105640/https://sarna.net/wiki/experimental_technical_readout:_boondoggles": [
+   "Experimental Technical Readout: Boondoggles - BattleTechWiki",
+   "20210927105640",
+   "https://sarna.net/wiki/experimental_technical_readout:_boondoggles"
+  ],
+  "https://arquivo.pt/wayback/20160111093643/https://xvf.brologistics.eu/battletech-technical-readout-catalys-91696851.html": [
+   "Battletech Technical Readout 3039 | BRO Logistics",
+   "20160111093643",
+   "https://xvf.brologistics.eu/battletech-technical-readout-catalys-91696851.html"
+  ],
+  "https://arquivo.pt/wayback/20171209073518/https://zconstablesd.comunidades.net/free-battletech-technical-readout-3145-pdf": [
+   "[ FREE ] Battletech Technical Readout 3145 pdf",
+   "20171209073518",
+   "https://zconstablesd.comunidades.net/free-battletech-technical-readout-3145-pdf"
+  ],
+  "https://arquivo.pt/wayback/20160621111035/https://zconstablesd.comunidades.net/free-battletech-technical-readout-3145-pdf": [
+   "[ FREE ] Battletech Technical Readout 3145 pdf",
+   "20160621111035",
+   "https://zconstablesd.comunidades.net/free-battletech-technical-readout-3145-pdf"
+  ],
+  "https://arquivo.pt/wayback/20171210162825/https://ycromindibu.comunidades.net/battletech-technical-readout-3060-pdf-download": [
+   "Battletech Technical Readout 3060 Pdf Download",
+   "20171210162825",
+   "https://ycromindibu.comunidades.net/battletech-technical-readout-3060-pdf-download"
+  ],
+  "https://arquivo.pt/wayback/20171209121353/https://kunsclosoutnonur.comunidades.net/battletech-technical-readout-3050-pdf-download": [
+   "Battletech Technical Readout 3050 Pdf Download",
+   "20171209121353",
+   "https://kunsclosoutnonur.comunidades.net/battletech-technical-readout-3050-pdf-download"
+  ],
+  "https://arquivo.pt/wayback/20141127191932/https://wdpdf.hegrewretcesr.eu/classic-battletech-technical-readout-fanpro-36469459.pdf": [
+   "Classic Battletech: Technical Readout: Vehicle Annex (FPR35022)",
+   "20141127191932",
+   "https://wdpdf.hegrewretcesr.eu/classic-battletech-technical-readout-fanpro-36469459.pdf"
+  ],
+  "https://arquivo.pt/wayback/20160110233906/https://kippdf.falbalas.eu/battletech-technical-readout-3055-upgrad-herbert-89400525.pdf": [
+   "Battletech Technical Readout 3055 Upgrad (Battletech (Unnumbered))",
+   "20160110233906",
+   "https://kippdf.falbalas.eu/battletech-technical-readout-3055-upgrad-herbert-89400525.pdf"
+  ],
+  "https://arquivo.pt/wayback/20160622173855/https://iotherguisep.comunidades.net/battletech-technical-readout-3058-upgrade-pdf-down": [
+   "Battletech Technical Readout 3058 Upgrade pdf down",
+   "20160622173855",
+   "https://iotherguisep.comunidades.net/battletech-technical-readout-3058-upgrade-pdf-down"
+  ],
+  "https://arquivo.pt/wayback/20160622051252/https://jbloodwortz.comunidades.net/classic-battletech-technical-readout-3026-the-su": [
+   "Classic Battletech Technical Readout: 3026 (The Su",
+   "20160622051252",
+   "https://jbloodwortz.comunidades.net/classic-battletech-technical-readout-3026-the-su"
+  ],
+  "https://arquivo.pt/wayback/20160621103134/https://zflatboato.comunidades.net/battletech-technical-readout-3039-pdf-free-down": [
+   "Battletech Technical Readout 3039  pdf [ Free Down",
+   "20160621103134",
+   "https://zflatboato.comunidades.net/battletech-technical-readout-3039-pdf-free-down"
+  ],
+  "https://arquivo.pt/wayback/20171210161840/https://zflatboato.comunidades.net/battletech-technical-readout-3039-pdf-free-down": [
+   "Battletech Technical Readout 3039  pdf [ Free Down",
+   "20171210161840",
+   "https://zflatboato.comunidades.net/battletech-technical-readout-3039-pdf-free-down"
+  ],
+  "https://arquivo.pt/wayback/20160110231417/https://qopdf.falbalas.eu/battletech-the-future-of-warfare-carl-sargent-1509325.pdf": [
+   "BattleTech: The Future of Warfare: Technical Readout 3058 ",
+   "20160110231417",
+   "https://qopdf.falbalas.eu/battletech-the-future-of-warfare-carl-sargent-1509325.pdf"
+  ],
+  "https://arquivo.pt/wayback/20221110083309/https://parent-life.de/real-truck-bed-covers.html": [
+   "Real truck bed covers Technical Readout: 3150 (abb",
+   "20221110083309",
+   "https://parent-life.de/real-truck-bed-covers.html"
+  ],
+  "https://arquivo.pt/wayback/20160110230904/https://gcspdf.falbalas.eu/battletech-technical-readout-3026-todd-35921620.pdf": [
+   "Battletech: Technical Readout 3026, Vehicles and Personal Equipment",
+   "20160110230904",
+   "https://gcspdf.falbalas.eu/battletech-technical-readout-3026-todd-35921620.pdf"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-am.html": [
+   "Technical readout - Ambassador Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-am.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-sv.html": [
+   "Technical readout - Sovereign Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-sv.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-ri.html": [
+   "Technical readout - Rigel Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ri.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-ni.html": [
+   "Technical readout - Niagara Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ni.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-in.html": [
+   "Technical readout - Interpid Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-in.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-de.html": [
+   "Technical readout - Deneva Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-de.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-me.html": [
+   "Technical readout - Mediterranean Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-me.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-mi.html": [
+   "Technical readout - Miranda Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-mi.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-an.html": [
+   "Technical readout - Antares Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-an.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-va.html": [
+   "Technical readout - Valiant Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-va.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-ne.html": [
+   "Technical readout - Nebula Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ne.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-yo.html": [
+   "Technical readout - Yorkshire Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-yo.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-so.html": [
+   "Technical readout - Soyuz Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-so.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-dn.html": [
+   "Technical readout - Danube Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-dn.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-ho.html": [
+   "Technical readout - Hokule'a Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ho.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-co.html": [
+   "Technical readout - Constitution Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-co.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-sy.html": [
+   "Technical readout - Sydney Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-sy.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-br.html": [
+   "Technical readout - Bradbury Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-br.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-re.html": [
+   "Technical readout - Renaissance Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-re.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-mc.html": [
+   "Technical readout - Merced Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-mc.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-wa.html": [
+   "Technical readout - Wambundu Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-wa.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-cs.html": [
+   "Technical readout - Constellation Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-cs.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-ex.html": [
+   "Technical readout - Excelsior Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ex.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-ap.html": [
+   "Technical readout - Apollo Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ap.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-da.html": [
+   "Technical readout - Daedalus Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-da.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-ga.html": [
+   "Technical readout - Galaxy Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ga.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-is.html": [
+   "Technical readout - Istanbul Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-is.html"
+  ],
+  "https://arquivo.pt/wayback/20101020062245/https://geocities.com/televisioncity/set/4721/trek/sh-su.html": [
+   "Technical readout - Surak Class",
+   "20101020062245",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-su.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-ko.html": [
+   "Technical readout - Korolov Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-ko.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sh-nw.html": [
+   "Technical readout - New Orleans Class",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sh-nw.html"
+  ],
+  "https://arquivo.pt/wayback/20091015212806/https://geocities.com/televisioncity/set/4721/trek/sb-ds9.html": [
+   "Technical readout - Deep Space Nine(Terek Nor)",
+   "20091015212806",
+   "https://geocities.com/televisioncity/set/4721/trek/sb-ds9.html"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/protomek.htm": [
+   "Optional Rules: ProtoMechs",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/protomek.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/actuators.htm": [
+   "Optional Rules: Actuators",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/actuators.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/house.htm": [
+   "Optional Rules",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/house.htm"
+  ],
+  "https://arquivo.pt/wayback/20160111092828/https://etk.brologistics.eu/classic-battletech-handbook-fanpro-22398129.html": [
+   "Classic Battletech Handbook: House Steiner (FPR35001) | BRO Logistics",
+   "20160111092828",
+   "https://etk.brologistics.eu/classic-battletech-handbook-fanpro-22398129.html"
+  ],
+  "https://arquivo.pt/wayback/20050621204948/https://google.com/top/games/board_games/war_and_politics/battletech": [
+   "Google Directory - Games > Board Games > War and Politics > BattleTech",
+   "20050621204948",
+   "https://google.com/top/games/board_games/war_and_politics/battletech"
+  ],
+  "https://arquivo.pt/wayback/20041116201438/https://directory.google.pt/top/games/board_games/war_and_politics/battletech": [
+   "Google Directory - Games > Board Games > War and Politics > BattleTech",
+   "20041116201438",
+   "https://directory.google.pt/top/games/board_games/war_and_politics/battletech"
+  ],
+  "https://arquivo.pt/wayback/20221223024614/https://icclithuania.eu/battletech-dropship-construction-rules.html": [
+   "Battletech dropship construction rules The BattleT",
+   "20221223024614",
+   "https://icclithuania.eu/battletech-dropship-construction-rules.html"
+  ],
+  "https://arquivo.pt/wayback/20221108184723/https://reisen-austria.de/battletech-sourcebooks-pdf.html": [
+   "Battletech sourcebooks pdf Aug 14, 2013 · Every Ba",
+   "20221108184723",
+   "https://reisen-austria.de/battletech-sourcebooks-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20220417021736/https://drivethrurpg.com/browse/pub/3281/akr-productions-limited": [
+   "DriveThruRPG.com - AKR Productions Limited - The Largest RPG Download Store!",
+   "20220417021736",
+   "https://drivethrurpg.com/browse/pub/3281/akr-productions-limited"
+  ],
+  "https://arquivo.pt/wayback/20221029014915/https://instalrypin.pl/battletech-alpha-strike.html": [
+   "Main Main A fictional universe and the valiant str",
+   "20221029014915",
+   "https://instalrypin.pl/battletech-alpha-strike.html"
+  ],
+  "https://arquivo.pt/wayback/20171209064141/https://zstocktakers.comunidades.net/classic-battletech-handbook-house-steiner-fpr350": [
+   "Classic Battletech Handbook: House Steiner (FPR350",
+   "20171209064141",
+   "https://zstocktakers.comunidades.net/classic-battletech-handbook-house-steiner-fpr350"
+  ],
+  "https://arquivo.pt/wayback/20160621102410/https://zstocktakers.comunidades.net/classic-battletech-handbook-house-steiner-fpr350": [
+   "Classic Battletech Handbook: House Steiner (FPR350",
+   "20160621102410",
+   "https://zstocktakers.comunidades.net/classic-battletech-handbook-house-steiner-fpr350"
+  ],
+  "https://arquivo.pt/wayback/20221125185252/https://ztbq.rottine.info/battletech-pdf-downloads.html": [
+   "Battletech pdf downloads The free BattleTech Unive",
+   "20221125185252",
+   "https://ztbq.rottine.info/battletech-pdf-downloads.html"
+  ],
+  "https://arquivo.pt/wayback/20221224201815/https://oajy.sz-ticker.de/battletech-alpha-strike.html": [
+   "Battletech alpha strike BattleTech: Alpha Strike A",
+   "20221224201815",
+   "https://oajy.sz-ticker.de/battletech-alpha-strike.html"
+  ],
+  "https://arquivo.pt/wayback/20221126025637/https://hkp.investclub.info/battletech-pdf-downloads.html": [
+   "Battletech pdf downloads : Downloads: docs/record_",
+   "20221126025637",
+   "https://hkp.investclub.info/battletech-pdf-downloads.html"
+  ],
+  "https://arquivo.pt/wayback/20210317052315/https://wfhhp.kimaevent.it/battletech-flashpoint-kurita-alliance.html": [
+   "Battletech flashpoint kurita alliance",
+   "20210317052315",
+   "https://wfhhp.kimaevent.it/battletech-flashpoint-kurita-alliance.html"
+  ],
+  "https://arquivo.pt/wayback/20210613132110/https://tgc.netius.it/battletech-flashpoint-kurita-alliance.html": [
+   "Battletech flashpoint kurita alliance",
+   "20210613132110",
+   "https://tgc.netius.it/battletech-flashpoint-kurita-alliance.html"
+  ],
+  "https://arquivo.pt/wayback/20210910013944/https://evenicolas.com/poker-primrose-sgockwi/551e6f-battletech%3a-a-game-of-armored-combat-rulebook-pdf": [
+   "battletech: a game of armored combat rulebook pdf",
+   "20210910013944",
+   "https://evenicolas.com/poker-primrose-sgockwi/551e6f-battletech%3a-a-game-of-armored-combat-rulebook-pdf"
+  ],
+  "https://arquivo.pt/wayback/20221129074035/https://soul-stix.de/battletech-alpha-strike.html": [
+   "Battletech alpha strike So, that was my first ever",
+   "20221129074035",
+   "https://soul-stix.de/battletech-alpha-strike.html"
+  ],
+  "https://arquivo.pt/wayback/20221125222529/https://fbmges.zodiacsigncompatibility.info/battletech-pdf-downloads.html": [
+   "Battletech pdf downloads JUMP BACK INTO THE COCKPI",
+   "20221125222529",
+   "https://fbmges.zodiacsigncompatibility.info/battletech-pdf-downloads.html"
+  ],
+  "https://arquivo.pt/wayback/20230422230530/https://bicesse.recerc.eu/filme-porn%c3%b4-gr%c3%a1tis-sex-shop-lappeenranta-acompanhantes-independentes-da-noruega-imagem-er%c3%b3tica-de-v%c3%addeo-de-sexo-da-noruega": [
+   "Virtual Tour | House of Blues Anaheim. Featuring a",
+   "20230422230530",
+   "https://bicesse.recerc.eu/filme-porn%c3%b4-gr%c3%a1tis-sex-shop-lappeenranta-acompanhantes-independentes-da-noruega-imagem-er%c3%b3tica-de-v%c3%addeo-de-sexo-da-noruega"
+  ],
+  "https://arquivo.pt/wayback/20230727014250/https://cabanas-de-viriato.phytoform.eu/prostitutas-vilafranca-prostitutas-baratas-em-barcelona-prostitutas-v%c3%addeos-de-sexo-prostitutas-de-rua-f%c3%b3rum-de-acompanhantes-namoro-perugia-cremona": [
+   "North American House Hippo - YouTube. Clever publi",
+   "20230727014250",
+   "https://cabanas-de-viriato.phytoform.eu/prostitutas-vilafranca-prostitutas-baratas-em-barcelona-prostitutas-v%c3%addeos-de-sexo-prostitutas-de-rua-f%c3%b3rum-de-acompanhantes-namoro-perugia-cremona"
+  ],
+  "https://arquivo.pt/wayback/20160622152118/https://kunskillednessa.comunidades.net/free-jane-austen-and-the-english-landscape-pdf": [
+   "[ FREE ] Jane Austen and the English Landscape pdf",
+   "20160622152118",
+   "https://kunskillednessa.comunidades.net/free-jane-austen-and-the-english-landscape-pdf"
+  ],
+  "https://arquivo.pt/wayback/20221031193339/https://die-internet-akademie.de/field-manual-draconis-combine-pdf.html": [
+   "Field manual draconis combine pdf This classified ",
+   "20221031193339",
+   "https://die-internet-akademie.de/field-manual-draconis-combine-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20221031001656/https://cafeshor.shop/field-manual-draconis-combine-pdf.html": [
+   "Field manual draconis combine pdf This document is",
+   "20221031001656",
+   "https://cafeshor.shop/field-manual-draconis-combine-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20221211002440/https://bluesdoc.de/field-manual-draconis-combine-pdf.html": [
+   "Field manual draconis combine pdf This document is",
+   "20221211002440",
+   "https://bluesdoc.de/field-manual-draconis-combine-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20210317050801/https://pvht.verdessenza.it/battletech-total-warfare-pdf.html": [
+   "Battletech total warfare pdf",
+   "20210317050801",
+   "https://pvht.verdessenza.it/battletech-total-warfare-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20210311145223/https://fattoriagarbole.it/battletech-total-warfare-pdf.html": [
+   "Battletech total warfare pdf",
+   "20210311145223",
+   "https://fattoriagarbole.it/battletech-total-warfare-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20110622103649/https://pt.wikipedia.org/wiki/battletech": [
+   "BattleTech – Wikipédia, a enciclopédia livre",
+   "20110622103649",
+   "https://pt.wikipedia.org/wiki/battletech"
+  ],
+  "https://arquivo.pt/wayback/20221110194713/https://vndrlt.thumbsupbeauty.shop/house-liao-pdf.html": [
+   "House liao pdf No. $50.00. Be the first to review ",
+   "20221110194713",
+   "https://vndrlt.thumbsupbeauty.shop/house-liao-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20221110220914/https://ircacl.tortendruck.shop/house-liao-pdf.html": [
+   "House liao pdf Home. 35204 - House Liao Handbook. ",
+   "20221110220914",
+   "https://ircacl.tortendruck.shop/house-liao-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20221111220516/https://thy.winevalley.shop/house-liao-pdf.html": [
+   "House liao pdf how to squat with bar properly x wo",
+   "20221111220516",
+   "https://thy.winevalley.shop/house-liao-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20210613145113/https://nbxrc.unarifnazionale.it/battletech-campaign-operations-pdf.html": [
+   "Battletech campaign operations pdf",
+   "20210613145113",
+   "https://nbxrc.unarifnazionale.it/battletech-campaign-operations-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20210613114844/https://yyiwf.elisa-atzori.it/battletech-campaign-operations-pdf.html": [
+   "Battletech campaign operations pdf",
+   "20210613114844",
+   "https://yyiwf.elisa-atzori.it/battletech-campaign-operations-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20221114203627/https://hipfashion.shop/battletech-strategic-operations-pdf.html": [
+   "Battletech strategic operations pdf TW.Introductio",
+   "20221114203627",
+   "https://hipfashion.shop/battletech-strategic-operations-pdf.html"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/ferro.htm": [
+   "Optional Rules: Ferro Fibrous",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/ferro.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/critical.htm": [
+   "Optional Rules: Critical Spaces",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/critical.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/endo.htm": [
+   "Optional Rules: Endo Steel",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/endo.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/heatsink.htm": [
+   "Optional Rules: Heat Sinks",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/heatsink.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/armour.htm": [
+   "Optional Rules: Armour",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/armour.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/physical.htm": [
+   "Optional Rules: Physical Combat",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/physical.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/hatchet.htm": [
+   "Optional Rules: Hatchets",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/hatchet.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/topgun.htm": [
+   "Optional Rules: Conventional Aircraft",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/topgun.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/damage.htm": [
+   "Optional Rules: Damage and Repair",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/damage.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/quads.htm": [
+   "Optional Rules: Quad",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/quads.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/weapons.htm": [
+   "Optional Rules: Equipment",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/weapons.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/dropship.html": [
+   "Optional Rules: Dropships",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/dropship.html"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/miscrules.htm": [
+   "Optional Rules: Misc.",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/miscrules.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/vehimech.html": [
+   "Optional Rules: VehiMechs",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/vehimech.html"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/classic2.htm": [
+   "Classic BattleTech Items",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/classic2.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/classic.htm": [
+   "Classic BattleTech Items",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/classic.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/supplies.htm": [
+   "Order BattleTech Stuff!",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/supplies.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/supply2.htm": [
+   "Order BattleTech Stuff!",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/supply2.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/battletech.xls": [
+   "HTML clipboard",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/battletech.xls"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/unknown.htm": [
+   "Unknown Status",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/unknown.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/unknown2.htm": [
+   "Unknown Status",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/unknown2.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/level_iii.htm": [
+   "BattleTech Products Master List",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/level_iii.htm"
+  ],
+  "https://arquivo.pt/wayback/20090427170808/https://geocities.com/kioshii/koichi/master.html": [
+   "BattleTech Products Master List",
+   "20090427170808",
+   "https://geocities.com/kioshii/koichi/master.html"
+  ],
+  "https://arquivo.pt/wayback/20091023193816/https://geocities.com/timessquare/alley/3484/boards.htm": [
+   "Board Games --- In Association with Amazon.com",
+   "20091023193816",
+   "https://geocities.com/timessquare/alley/3484/boards.htm"
+  ],
+  "https://arquivo.pt/wayback/20040322202327/https://btech.home.sapo.pt/clix.html": [
+   "MegaMek Tribute",
+   "20040322202327",
+   "https://btech.home.sapo.pt/clix.html"
+  ],
+  "https://arquivo.pt/wayback/20220413023329/https://games.softpedia.com/get/freeware-games/megamek.shtml": [
+   "MegaMek Download",
+   "20220413023329",
+   "https://games.softpedia.com/get/freeware-games/megamek.shtml"
+  ],
+  "https://arquivo.pt/wayback/20220121005927/https://games.softpedia.com/get/freeware-games/megamek.shtml": [
+   "MegaMek Download",
+   "20220121005927",
+   "https://games.softpedia.com/get/freeware-games/megamek.shtml"
+  ],
+  "https://arquivo.pt/wayback/20220121034531/https://games.softpedia.com/progchangelog/megamek-changelog-7587.html": [
+   "MegaMek Changelog",
+   "20220121034531",
+   "https://games.softpedia.com/progchangelog/megamek-changelog-7587.html"
+  ],
+  "https://arquivo.pt/wayback/20110704012440/https://comunidade.magalhaes.caixamagica.pt/index.php?pagina=produto&v=mg1&c=7&r=23609": [
+   "Caixa Mágica Magalhães :: MegaMek",
+   "20110704012440",
+   "https://comunidade.magalhaes.caixamagica.pt/index.php?pagina=produto&v=mg1&c=7&r=23609"
+  ],
+  "https://arquivo.pt/wayback/20190414033312/https://freegamer.blogspot.com/search/label/megamek": [
+   "Free Gamer - Open Source Games: MegaMek",
+   "20190414033312",
+   "https://freegamer.blogspot.com/search/label/megamek"
+  ],
+  "https://arquivo.pt/wayback/20110524224038/https://darkstar.ist.utl.pt/gentoo/portage/games-board/megamek": [
+   "Index of /gentoo/portage/games-board/megamek",
+   "20110524224038",
+   "https://darkstar.ist.utl.pt/gentoo/portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20080303191042/https://darkstar.ist.utl.pt/gentoo/portage/games-board/megamek": [
+   "Index of /gentoo/portage/games-board/megamek",
+   "20080303191042",
+   "https://darkstar.ist.utl.pt/gentoo/portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20220120013442/https://bugs.gentoo.org/show_bug.cgi?id=179801": [
+   "179801 – games-board/megamek uses bundled jars",
+   "20220120013442",
+   "https://bugs.gentoo.org/show_bug.cgi?id=179801"
+  ],
+  "https://arquivo.pt/wayback/20080213055209/https://darkstar.ist.utl.pt/gentoo/distfiles/megamek-v0.32.2.zip": [
+   "megamek/mmconf/MegaMek.bat @echo off echo Starting",
+   "20080213055209",
+   "https://darkstar.ist.utl.pt/gentoo/distfiles/megamek-v0.32.2.zip"
+  ],
+  "https://arquivo.pt/wayback/20180726181324/https://calculate-linux.barata.pt/grp/i686/games-board/megamek": [
+   "Index of /grp/i686/games-board/megamek/",
+   "20180726181324",
+   "https://calculate-linux.barata.pt/grp/i686/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20170813041912/https://calculate-linux.barata.pt/grp/i686/games-board/megamek": [
+   "Index of /grp/i686/games-board/megamek",
+   "20170813041912",
+   "https://calculate-linux.barata.pt/grp/i686/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20141025224512/https://cesium.di.uminho.pt/pub/gentoo-portage/games-board/megamek": [
+   "Index of /pub/gentoo-portage/games-board/megamek",
+   "20141025224512",
+   "https://cesium.di.uminho.pt/pub/gentoo-portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20091001213521/https://cesium.di.uminho.pt/pub/gentoo-portage/games-board/megamek": [
+   "Index of /pub/gentoo-portage/games-board/megamek",
+   "20091001213521",
+   "https://cesium.di.uminho.pt/pub/gentoo-portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20191012104340/https://megamek.org/": [
+   "MegaMek - Unofficial BattleTech Java Based Client/Server - Home",
+   "20191012104340",
+   "https://megamek.org/"
+  ],
+  "https://arquivo.pt/wayback/20191012104459/https://megamek.org/downloads.html": [
+   "MegaMek - Unofficial BattleTech Java Based Client/Server - Downloads",
+   "20191012104459",
+   "https://megamek.org/downloads.html"
+  ],
+  "https://arquivo.pt/wayback/20200104064241/https://freegamer.blogspot.com/search/label/megamek?updated-max=2012-12-30t13:59:00z&max-results=20&start=20&by-date=false": [
+   "Free Gamer - Open Source Games (Free/Libre): MegaMek",
+   "20200104064241",
+   "https://freegamer.blogspot.com/search/label/megamek?updated-max=2012-12-30t13:59:00z&max-results=20&start=20&by-date=false"
+  ],
+  "https://arquivo.pt/wayback/20200306070354/https://freegamer.blogspot.com/search/label/megamek": [
+   "Free Gamer - Open Source Games (Free/Libre): MegaMek",
+   "20200306070354",
+   "https://freegamer.blogspot.com/search/label/megamek"
+  ],
+  "https://arquivo.pt/wayback/20090924233850/https://comunidade.magalhaes.caixamagica.pt/softwarerdc/megamek-0.32.2-0.0.2mdv2008.0.x86.cm": [
+   "megamek urpm http://ftp.caixamagica.pt/12/oficial/",
+   "20090924233850",
+   "https://comunidade.magalhaes.caixamagica.pt/softwarerdc/megamek-0.32.2-0.0.2mdv2008.0.x86.cm"
+  ],
+  "https://arquivo.pt/wayback/20080215025405/https://ftp.dei.uc.pt/pub/linux/gentoo/portage/games-board/megamek": [
+   "Index of /pub/linux/gentoo/portage/games-board/megamek",
+   "20080215025405",
+   "https://ftp.dei.uc.pt/pub/linux/gentoo/portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20100601174757/https://ftp.rnl.ist.utl.pt/pub/gentoo/gentoo-portage/games-board/megamek": [
+   "Index of /pub/gentoo/gentoo-portage/games-board/megamek",
+   "20100601174757",
+   "https://ftp.rnl.ist.utl.pt/pub/gentoo/gentoo-portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20091001211815/https://ftp.rnl.ist.utl.pt/pub/gentoo/gentoo-portage/games-board/megamek": [
+   "Index of /pub/gentoo/gentoo-portage/games-board/megamek",
+   "20091001211815",
+   "https://ftp.rnl.ist.utl.pt/pub/gentoo/gentoo-portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20080317143241/https://ftp.gil.di.uminho.pt/pub/mirrors/gentoo-portage/games-board/megamek": [
+   "Index of /pub/mirrors/gentoo-portage/games-board/megamek",
+   "20080317143241",
+   "https://ftp.gil.di.uminho.pt/pub/mirrors/gentoo-portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20110528180412/https://bergantim.di.fc.ul.pt/pub/linux/gentoo/portage/games-board/megamek": [
+   "Index of /pub/linux/gentoo/portage/games-board/megamek/",
+   "20110528180412",
+   "https://bergantim.di.fc.ul.pt/pub/linux/gentoo/portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20100621044555/https://bergantim.di.fc.ul.pt/pub/linux/gentoo/portage/games-board/megamek": [
+   "Index of /pub/linux/gentoo/portage/games-board/megamek/",
+   "20100621044555",
+   "https://bergantim.di.fc.ul.pt/pub/linux/gentoo/portage/games-board/megamek"
+  ],
+  "https://arquivo.pt/wayback/20170802234804/https://freegamer.blogspot.pt/search/label/megamek": [
+   "Free Gamer - Open Source Games",
+   "20170802234804",
+   "https://freegamer.blogspot.pt/search/label/megamek"
+  ],
+  "https://arquivo.pt/wayback/20150416042959/https://freegamer.blogspot.pt/search/label/megamek": [
+   "Free Gamer - Open Source Games",
+   "20150416042959",
+   "https://freegamer.blogspot.pt/search/label/megamek"
+  ],
+  "https://arquivo.pt/wayback/20091224220455/https://bergantim.di.fc.ul.pt/pub/linux/gentoo/distfiles/megamek-v0.34.9.zip": [
+   "build.bat @if not exist classes mkdir classes java",
+   "20091224220455",
+   "https://bergantim.di.fc.ul.pt/pub/linux/gentoo/distfiles/megamek-v0.34.9.zip"
+  ],
+  "https://arquivo.pt/wayback/20070612031307/https://ftp.dei.uc.pt/pub/linux/gentoo/distfiles/megamek-v0.32.0.zip": [
+   "build.bat @if not exist classes mkdir classes java",
+   "20070612031307",
+   "https://ftp.dei.uc.pt/pub/linux/gentoo/distfiles/megamek-v0.32.0.zip"
+  ],
+  "https://arquivo.pt/wayback/20160213150943/https://mirrors.net.ipl.pt/gentoo/distfiles/megamek-v0.34.10.zip": [
+   "HACKING ATTENTION TO FREE/LIBRE/OPEN SOURCE SOFTWA",
+   "20160213150943",
+   "https://mirrors.net.ipl.pt/gentoo/distfiles/megamek-v0.34.10.zip"
+  ],
+  "https://arquivo.pt/wayback/20090927054504/https://ftp.di.fc.ul.pt/pub/linux/gentoo/distfiles/megamek-v0.34.6.zip": [
+   "HACKING ATTENTION TO FREE/LIBRE/OPEN SOURCE SOFTWA",
+   "20090927054504",
+   "https://ftp.di.fc.ul.pt/pub/linux/gentoo/distfiles/megamek-v0.34.6.zip"
+  ],
+  "https://arquivo.pt/wayback/20091227001145/https://comunidade.magalhaes.caixamagica.pt/web3.php?ap=2927&categ=7&subcateg=0&o=1": [
+   "Comunidade Caixa Mágica Magalhães",
+   "20091227001145",
+   "https://comunidade.magalhaes.caixamagica.pt/web3.php?ap=2927&categ=7&subcateg=0&o=1"
+  ],
+  "https://arquivo.pt/wayback/20090721085755/https://happypenguin.org/newsitem?id=9500": [
+   "The Linux Game Tome",
+   "20090721085755",
+   "https://happypenguin.org/newsitem?id=9500"
+  ],
+  "https://arquivo.pt/wayback/20090721073815/https://happypenguin.org/newsitem?id=9505": [
+   "The Linux Game Tome",
+   "20090721073815",
+   "https://happypenguin.org/newsitem?id=9505"
+  ],
+  "https://arquivo.pt/wayback/20150411192226/https://hotud.org/component/content/article/44-content/games/war/24924-sp-333996356": [
+   "Home of the Underdogs",
+   "20150411192226",
+   "https://hotud.org/component/content/article/44-content/games/war/24924-sp-333996356"
+  ],
+  "https://arquivo.pt/wayback/20160622054715/https://hotud.org/component/content/article/44-content/games/war/24924-sp-333996356": [
+   "Home of the Underdogs",
+   "20160622054715",
+   "https://hotud.org/component/content/article/44-content/games/war/24924-sp-333996356"
+  ],
+  "https://arquivo.pt/wayback/20101226223923/https://suif.stanford.edu/~jwhaley/papers/aplas05b.ppt": [
+   "Program Analysis using Binary Decision Diagrams",
+   "20101226223923",
+   "https://suif.stanford.edu/~jwhaley/papers/aplas05b.ppt"
+  ],
+  "https://arquivo.pt/wayback/20110109032407/https://suif.stanford.edu/~jwhaley/plditutorial.ppt": [
+   "bddbddb: Using Datalog and BDDs for Program Analysis",
+   "20110109032407",
+   "https://suif.stanford.edu/~jwhaley/plditutorial.ppt"
+  ],
+  "https://arquivo.pt/wayback/20240125083446/https://chasingdings.com/wp-json/wp/v2/comments?post=13428": [
+   "[{\"id\":15984,\"post\":13428,\"parent\":15983,\"author\":",
+   "20240125083446",
+   "https://chasingdings.com/wp-json/wp/v2/comments?post=13428"
+  ],
+  "https://arquivo.pt/wayback/20210613124105/https://klah.telecomcloud.it/ark-mega-mek-spawn-command.html": [
+   "Ark mega mek spawn command",
+   "20210613124105",
+   "https://klah.telecomcloud.it/ark-mega-mek-spawn-command.html"
+  ],
+  "https://arquivo.pt/wayback/20210314180702/https://rez.chimiline.it/ark-mega-mek-spawn-command.html": [
+   "Ark mega mek spawn command",
+   "20210314180702",
+   "https://rez.chimiline.it/ark-mega-mek-spawn-command.html"
+  ],
+  "https://arquivo.pt/wayback/20101226023537/https://aqfl.com/mmnet/eclipse%20installation%20and%20configuration%20for%20mekwars-mysql.pdf": [
+   "Microsoft Word - Eclipse Installation and Configuration for MekWars-MySQL.doc",
+   "20101226023537",
+   "https://aqfl.com/mmnet/eclipse%20installation%20and%20configuration%20for%20mekwars-mysql.pdf"
+  ],
+  "https://arquivo.pt/wayback/20091004102257/https://escolas.caixamagica.pt/web3.php?ap=2927&categ=7&proj=0&repos=1&o=1": [
+   "Escolas Linux",
+   "20091004102257",
+   "https://escolas.caixamagica.pt/web3.php?ap=2927&categ=7&proj=0&repos=1&o=1"
+  ],
+  "https://arquivo.pt/wayback/20091228111421/https://escolas.caixamagica.pt/web2b.php?categ=7&proj=1&repos=1&o=1": [
+   "Escolas Linux",
+   "20091228111421",
+   "https://escolas.caixamagica.pt/web2b.php?categ=7&proj=1&repos=1&o=1"
+  ],
+  "https://arquivo.pt/wayback/20140607002404/https://hpgstation.de/tag/fall-of-terra": [
+   "Fall of Terra | HPG Station",
+   "20140607002404",
+   "https://hpgstation.de/tag/fall-of-terra"
+  ],
+  "https://arquivo.pt/wayback/20210607181738/https://sarna.net/wiki/main_page": [
+   "BattleTechWiki",
+   "20210607181738",
+   "https://sarna.net/wiki/main_page"
+  ],
+  "https://arquivo.pt/wayback/20210627110549/https://sarna.net/wiki/main_page?src=prebid_prebid_4.16.0": [
+   "BattleTechWiki",
+   "20210627110549",
+   "https://sarna.net/wiki/main_page?src=prebid_prebid_4.16.0"
+  ],
+  "https://arquivo.pt/wayback/20140609124332/https://hpgstation.de/tag/wiesbaden": [
+   "Wiesbaden | HPG Station",
+   "20140609124332",
+   "https://hpgstation.de/tag/wiesbaden"
+  ],
+  "https://arquivo.pt/wayback/20230901024914/https://core.ac.uk/download/pdf/13245866.pdf": [
+   "Understanding widespread changes: A taxonomic study",
+   "20230901024914",
+   "https://core.ac.uk/download/pdf/13245866.pdf"
+  ],
+  "https://arquivo.pt/wayback/20140607052450/https://hpgstation.de/tag/atlas": [
+   "Atlas | HPG Station",
+   "20140607052450",
+   "https://hpgstation.de/tag/atlas"
+  ],
+  "https://arquivo.pt/wayback/20231217031843/https://mekcity.com/": [
+   "Welcome to Mek City - Mek City",
+   "20231217031843",
+   "https://mekcity.com/"
+  ],
+  "https://arquivo.pt/wayback/20221125232609/https://firstviewstyle.shop/battletech-mechs-by-year.html": [
+   "Battletech mechs by year Re: Old Battletech Cardbo",
+   "20221125232609",
+   "https://firstviewstyle.shop/battletech-mechs-by-year.html"
+  ],
+  "https://arquivo.pt/wayback/20140926232555/https://freegamer.blogspot.pt/2012/01/html5-defense-minimek-urbie-defense.html": [
+   "HTML5 Defense: MiniMek Urbie Defense",
+   "20140926232555",
+   "https://freegamer.blogspot.pt/2012/01/html5-defense-minimek-urbie-defense.html"
+  ],
+  "https://arquivo.pt/wayback/20240809233221/https://gpo.zugaina.org/games-board": [
+   "Gentoo Portage Overlays - Browse games-board",
+   "20240809233221",
+   "https://gpo.zugaina.org/games-board"
+  ],
+  "https://arquivo.pt/wayback/20220122132312/https://pastebin.com/pe2f7tr5": [
+   "AGAINST THE BOT NEWBIES GUIDE (15th Nov 2014)Step 1) get the latest version - Pastebin.com",
+   "20220122132312",
+   "https://pastebin.com/pe2f7tr5"
+  ],
+  "https://arquivo.pt/wayback/20220414175658/https://pastebin.com/pe2f7tr5": [
+   "AGAINST THE BOT NEWBIES GUIDE (15th Nov 2014)Step 1) get the latest version - Pastebin.com",
+   "20220414175658",
+   "https://pastebin.com/pe2f7tr5"
+  ],
+  "https://arquivo.pt/wayback/20050623171636/https://descobre.com/digital/viewtopic.php?p=5959": [
+   "- Jogos livres e \"open source\"",
+   "20050623171636",
+   "https://descobre.com/digital/viewtopic.php?p=5959"
+  ],
+  "https://arquivo.pt/wayback/20050606195655/https://descobre.com/digital/viewtopic.php?amp;sid=36d0770040f104bd9fb82fe1978bbbdd&p=5819": [
+   "- Jogos livres e \"open source\"",
+   "20050606195655",
+   "https://descobre.com/digital/viewtopic.php?amp;sid=36d0770040f104bd9fb82fe1978bbbdd&p=5819"
+  ],
+  "https://arquivo.pt/wayback/20230430030524/https://libhunt.com/l/java/feed": [
+   "Java LibHunt's Top Open-Source Projects",
+   "20230430030524",
+   "https://libhunt.com/l/java/feed"
+  ],
+  "https://arquivo.pt/wayback/20230829113835/https://onworks.net/software/windows/app-apache-apisix?amp=1": [
+   "Apache APISIX download for Windows",
+   "20230829113835",
+   "https://onworks.net/software/windows/app-apache-apisix?amp=1"
+  ],
+  "https://arquivo.pt/wayback/20230829113600/https://onworks.net/software/windows/app-emercoin?amp=1": [
+   "emercoin download for Windows",
+   "20230829113600",
+   "https://onworks.net/software/windows/app-emercoin?amp=1"
+  ],
+  "https://arquivo.pt/wayback/20091002084122/https://comunidade.magalhaes.caixamagica.pt/web3.php?ap=2927&categ=7&subcateg=0&o=1": [
+   "Comunidade Caixa Mágica Magalhães",
+   "20091002084122",
+   "https://comunidade.magalhaes.caixamagica.pt/web3.php?ap=2927&categ=7&subcateg=0&o=1"
+  ],
+  "https://arquivo.pt/wayback/20140518054827/https://hpgstation.de/2012/06/feencon-und-battletech/dscf0622": [
+   "Drakonis Kombinat | HPG Station",
+   "20140518054827",
+   "https://hpgstation.de/2012/06/feencon-und-battletech/dscf0622"
+  ],
+  "https://arquivo.pt/wayback/20160602020856/https://freegamer.blogspot.pt/2012/01/html5-defense-minimek-urbie-defense.html": [
+   "HTML5 Defense: MiniMek Urbie Defense",
+   "20160602020856",
+   "https://freegamer.blogspot.pt/2012/01/html5-defense-minimek-urbie-defense.html"
+  ],
+  "https://arquivo.pt/wayback/20140608150008/https://hpgstation.de/2012/04/bauanleitung-ihr-entscheidet/?replytocom=257": [
+   "Bauanleitung: Ihr entscheidet | HPG Station",
+   "20140608150008",
+   "https://hpgstation.de/2012/04/bauanleitung-ihr-entscheidet/?replytocom=257"
+  ],
+  "https://arquivo.pt/wayback/20220121034544/https://games.softpedia.com/downloadtag/battletech": [
+   "Battletech and related apps",
+   "20220121034544",
+   "https://games.softpedia.com/downloadtag/battletech"
+  ],
+  "https://arquivo.pt/wayback/20220413051951/https://games.softpedia.com/downloadtag/battletech": [
+   "Battletech and related apps",
+   "20220413051951",
+   "https://games.softpedia.com/downloadtag/battletech"
+  ],
+  "https://arquivo.pt/wayback/20140611114442/https://hpgstation.de/tag/pdf/page/2": [
+   "PDF | HPG Station | Seite 2",
+   "20140611114442",
+   "https://hpgstation.de/tag/pdf/page/2"
+  ]
+ },
+ "osf": {},
+ "loc": {}
+}

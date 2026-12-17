@@ -1,0 +1,111 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Battletech:_Delta_Horizon
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-21T22:35:47Z)
+TITLE: Battletech: Delta Horizon
+
+[[File:Battletech Delta Horizon (Cover Art).png|frameless|center|650px]]
+{{InfoBoxProduct
+| image               = 
+| name                = BATTLETECH: Delta Horizon
+| type                = Sourcebook / Rule Book
+| author              = EMD
+| development         = 
+| primarywriting      = 
+| pages               = 15
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/drive/folders/1UUR08LVi-ZwGaROUSo02pA8UP8ggyik_?usp=sharing Game Rule Book Download Link]
+| year                = 2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Game Play Rulebook
+| era                 = Any
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''BATTLETECH: Delta Horizon''' (also known as '''BattleTech Δ Horizon‎‎''') is a Fan-Made Rule book (abbreviated '''BDH''') created by Battletech fan EMD.  This is a strategic combat game where allows for large formation of forces to be guided on the battlefield.  This is scale of combat, which uses existing unit stats used for the Abstract Combat Rules ([https://www.sarna.net/wiki/Interstellar_Operations Interstellar Operations Rulebook]), BattleForce 1/2 ([https://www.sarna.net/wiki/Strategic_Operations Strategic Operations Rulebook])
+
+Delta Horizon (previously BT2000) is a BattleTech/BattleForce/Alpha Strike modification that seeks to create a RealScaleTM Mech' experience by changing the map scale down to 1:6300, where 8 hexes is represents ~1 mile, and infantry have a sight limit of 24 hexes because enemy units beyond that start to fade under the horizon.
+
+*;'''Wiki Editor Note''': This is a [https://en.wikipedia.org/wiki/Living_document LIVING DOCUMENT] as of this writing.  Current downloadable document is version 5.  The book is being updated still. Wiki maintains copy, but downloaders should use the Author's Link due to it being updated.  Permission has been granted by the author to allow the wiki to link this project here.
+
+==<u>Downloading Link for Book</u>==
+[https://drive.google.com/file/d/1vdjMqDvUwSnyrwVmIVimqwHVtaaQQqEr/view?usp=drive_link Main Rule book]
+
+[https://drive.google.com/drive/folders/1UUR08LVi-ZwGaROUSo02pA8UP8ggyik_?usp=sharing Download Link for BattleTech: Delta Horizon - Author's Folder]
+
+[https://drive.google.com/file/d/1csZ7jIMkzWJcohBAEprxh3mBvKW0T_h6/view?usp=drive_link Wiki Cloud download <u>Backup</u>]
+
+==<u>Contents</u>==
+* Table of Content
+* What's in this Book
+* A Change on the Horizon
+* What’s Needed To Play BattleTech: Delta Horizon
+* Game Play at a Glance
+* Playing the Game - Standard Sequence of Play
+** Initiative Phase
+** Movement Phase
+** Combat Phase
+** End Phase
+* Playing the Game - Playing with Random Draw
+** Build the Draw Bag
+** Draw
+** Movement Phase
+** Combat Phase
+** Draw Next Activation
+** Unactivated Combat Phase
+** End Phase
+* New and Advanced Rules
+** Abandon Elements
+** Ambushing
+** Attacking Enemy Elements
+** BattleMech Supremacy
+** Close Combat
+** Combat Attrition
+** Engaged
+** Extreme & Horizon Damage
+** Flanking
+** Formation Strength
+** Horizon Sight Limits
+** Infantry Occupied Obj & CQB
+** Jump Jets in Mixed Units
+** Micro-Terrian & Infantry
+** Multiple Team Elements
+** Partial Movement
+** Massive Buildings
+** Sprint Jump
+** Terrain Movement - On Road
+** Weapon Ranges & Modifiers
+* New Infantry Types
+** Mechanized Infantry
+* Playing with Random Draws
+* Movement
+* Combat
+* End Phase
+* Special Abilities
+* Urban Combat
+* Battlefield Support
+* Aerospace 
+* Electronic Warfare
+* Information Warfare
+* Formation Strength
+* Delta Horizon Unit Conversion
+* Force Construction
+* Scenarios
+* Delta Horizon Tables
+
+==<u>External Links</u>==
+*[https://drive.google.com/drive/folders/1UUR08LVi-ZwGaROUSo02pA8UP8ggyik_ Author's Main download Site for game including Test Game, units, maps]
+
+*[https://www.reddit.com/r/battletech/comments/17fw2mz/battletech_instant_action_a_classic_battletech/ Reddit Post of Battletech Delta Horizon]
+*[https://www.reddit.com/r/battletech/comments/1f7j67l/battletech_delta_horizon_status_update_1/ Reddit Post of Battletech Delta Horizon Update 1]
+
+[[Category:Fan Source Books|Delta Horizon]]
+[[Category:Works by Rawbert414|Delta Horizon]]
+[[Category:Rule Books]]

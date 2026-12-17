@@ -1,0 +1,117 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Danai_Class_Battleship/Battle_Carrier_(RR_AU)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-01-04T04:05:52Z)
+TITLE: Danai Class Battleship/Battle Carrier (RR AU)
+
+[[FILE:Danai Class Battleship-Battle Carrier (RR AU).png|frameless|right|400px]]
+{{InfoBoxWarShip
+| image = 
+| name = '''''Danai'''''-Class Battleship/Battle Carrier
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Magistracy of Canopus<br> Dunianshire, Magistracy of Canopus (Location)
+| Use = Frontline Combatant <br> Fighter Carrier 
+| Tech Base = Inner Sphere Experimental
+| Cost = 22,225,131,600 C-bills
+| Introduced = 3144
+| Mass = 1,800,000 tons
+| Length = 1,578 meters Meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 1,200 tons Tons (3,000 Points)
+| Burn Rate = 39.52
+| Safe Thrust = 2
+| Top Thrust = 3
+| Sail Integrity = 7
+| KF Drive Integrity = 35
+| LF Battery = Yes
+| Armament = '''<u>Main Weaponry</u>'''
+*16 Heavy Naval Gauss Rifles
+*16x Class 35 Naval Autocannons (NAC-35s)
+*16x Class 25 Naval Autocannons (NAC-25s)
+*16x Class 10 Naval Autocannons (NAC-10s)
+*8x Class 55 Naval Lasers
+*16x Class 45 Naval Lasers
+*24x Class 35 Naval Lasers
+*8x Killer Whale Capital Missile Launchers
+*16x Barracuda Capital Missile Launchers
+*12x White Shark Capital Missile Launchers
+*100x Extended-Range<br>Particle Projector Cannons
+| Armor = <u>'''Lamellor Ferro-Carbide armor'''</u><br> <u>Fore</u>: 721<br><u>Fore-Left/Right</u>: 593/593<br><u>Aft-Left/Right</u>: 527/527<br><u>Aft</u>: 333
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 0 / 48
+| Crew = 112 Officers <br> 293 Enlisted/non-rated <br> 600 Gunners <br> 96 Bay Personnel<br> 85 Marines <br>48 Battle Armor marines
+| Grav Decks = None
+| Escape Pods/Life Boats = 215 / 0
+| Heat Sinks = 7,500 (15,000) [[Double Heat Sinks]]
+| Structural Integrity = 90
+| BV (1.0) =
+| BV (2.0) = 354,011
+}}
+
+==<u>Overview</u>==
+The '''''Danai'''''-Class Battleship built by [[Magistracy of Canopus]] in 3144, set in the Reily's Ranger AU created by Riley Centrella.
+
+===<u>History</u>===
+The longer the [[Dark Age era|Dark Age]] went on, the more dangerous it became for everyone in the Inner Sphere and even more so for those living in the Periphery. Rampant clans now living in and conquering worlds in the Inner Sphere, the Republic of the Sphere shrinking in on itself and communications blackouts all made life harder, especially for organized armed forces. The Magistracy of Canopus, while not known for warmongering, nevertheless saw the signs of even more turmoil down the road and so more money was funneled into military projects. One of these was for the production of a new battleship from Majesty Metals & Manufacturing orbital shipyards. The final design submitted weighed 1.8 million tons and met every criteria Ilsa Centrella-Liao had. It was christened the Danai in honor of the daughter of Emma Centrella who perished helping the Inner Sphere forces during the Great Refusal.
+
+*; Wiki Editor's Note : Permission was given to the wiki to publish this ship on the wiki by the author/designer.
+
+----
+===<u>Weapons and Capacities</u>===
+The ''Danai'' was meant to be a classic battleship meant for direct engagements and able to dole out massive amounts of hurt to enemy vessels. It was built using a lithium-fusion battery as well allowing it to travel further before needing to recharge to help it stay in the fight during longer engagements. It also carried 1,200 tons of fuel allowing it to operate up to a full month without needing to top up. The massive warship was plated with more than 3,200 tons of lamellor ferro-carbide armor for protection. 
+
+Weaponry took up a massive amount of the total weight of the craft and allowed it to engage targets at nearly any range. Every side of the warship was covered with naval grade heavy gauss rifles, autocannons, lasers and missile launchers, on top of standard ER PPCs bays. On top of this armament, the ''Danai'' also had four bays, each of which could hold 12 aerospace fighters, giving the battleship even more in terms of both offense and defense. The ship also included a fifth bay capable of carrying more than 77,000 tons of cargo. 
+
+The warship required a large crew to operate. 600 gunners were needed to operate the weapons and an additional 405 were required to run all the other systems. The crew were given mixed quarters based on their ranks, with there being 115 first class & officer quarters available, 525 standard and 525 second-class. 215 available lifeboats were spread all over the battleship, allowing all the crew and any passengers to escape unharmed in the event of a critical failure.
+Deployment
+
+*; Ammunition: 1,600 rounds of NAC/10 ammunition (320 tons)<br> 1,600 rounds of NAC/25 ammunition (960 tons), 320 rounds of Killer Whale ammunition (16,000 tons)<br> 800 rounds of Heavy N-Gauss ammunition (400 tons)<br> 480 rounds of White Shark ammunition (19,200 tons)<br> 1,600 rounds of NAC/35 ammunition (1,600 tons)<br> 800 rounds of Barracuda ammunition (24,000 tons)
+
+*Weapon Placement Note: Entries with "/" is note these weapons are in the same Capital Weapons Bay. 
+
+====<u>Weapon Placement</u>====
+*;NOSE - : 2 x Naval Gauss Rifle (Heavy) (100 Shots)<br>2 x NAC/25 (200 Rounds) / 2 x NAC/10 (100 Rounds)<br> 2 x NAC/35 (200 Rounds) <br> 25 x ER PPCs)<br>3 x White Shark (60 Missiles) / 4 x Barracuda (100 Missiles) / 2 x Killer Whale (40 Missiles)<br> 2 x NL/55s / 6 x NL35s / 4 x NL45<br> 25 x ER PPCs
+
+*;Front Right & Left (side) (per each firing arc) - : 2 x Naval Gauss Rifle (Heavy) (100 Shots)<br>2 x NAC/25 (200 Rounds) / 2 x NAC/10 (100 Rounds)<br> 2 x NAC/35 (200 Rounds) <br> 25 x ER PPCs)<br>3 x White Shark (60 Missiles) / 4 x Barracuda (100 Missiles) / 2 x Killer Whale (40 Missiles)<br> 2 x NL/55s / 6 x NL35s / 4 x NL45<br> 25 x ER PPCs
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 2 x Naval Gauss Rifle (Heavy) (100 Shots)<br>2 x NAC/25 (200 Rounds) / 2 x NAC/10 (100 Rounds)<br> 2 x NAC/35 (200 Rounds) <br> 25 x ER PPCs)<br>3 x White Shark (60 Missiles) / 4 x Barracuda (100 Missiles) / 2 x Killer Whale (40 Missiles)<br> 2 x NL/55s / 6 x NL35s / 4 x NL45<br> 25 x ER PPCs
+
+*;AFT Right & Left (per each per firing arc) - : 2 x Naval Gauss Rifle (Heavy) (100 Shots)<br>2 x NAC/25 (200 Rounds) / 2 x NAC/10 (100 Rounds)<br> 2 x NAC/35 (200 Rounds) <br> 25 x ER PPCs)<br>3 x White Shark (60 Missiles) / 4 x Barracuda (100 Missiles) / 2 x Killer Whale (40 Missiles)<br> 2 x NL/55s / 6 x NL35s / 4 x NL45<br> 25 x ER PPCs
+
+*;AFT - : 2 x Naval Gauss Rifle (Heavy) (100 Shots)<br>2 x NAC/25 (200 Rounds) / 2 x NAC/10 (100 Rounds)<br> 2 x NAC/35 (200 Rounds) <br> 25 x ER PPCs)<br>3 x White Shark (60 Missiles) / 4 x Barracuda (100 Missiles) / 2 x Killer Whale (40 Missiles)<br> 2 x NL/55s / 6 x NL35s / 4 x NL45<br> 25 x ER PPCs
+----
+==<u>Additional Equipment</u>==
+*Equipped with lithium-fusion battery system and 3,240 tons of lamellor ferro-carbide armor.
+
+==<u>Cargo</u>==
+*Bay 1: Fighters (12) with 2 doors        
+*Bay 2: Fighters (12) with 2 doors
+*Bay 3: Fighters (12) with 2 doors      
+*Bay 4: Fighters (12) with 2 doors                 
+*Bay 5: Cargo (77261.0 tons) with 1 door
+
+
+*Wiki Editor's Note (Bays) - The original Magazine entry for the shipis in error for listing 5 fighter bays (no cargo bay) but original record sheet produced by Riley Centrella shows 4 bays, 1 cargo bay.
+
+----
+
+==<u>Technical Information</u>==
+Tech Rating / Availability: E/X-X-X-X<br>
+Total Cost: 22,225,131,600 C-bills<br>
+Battle Value: 354,011<br>
+PV (Alpha Strike) : 2,479<br>
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1t6Y7SP2kWDcTnRqt1TeHQiBDRObwmMvJ/view?usp=drive_link Danai Class Battleship - MegaMek File]
+*[https://drive.google.com/file/d/1Rbum_4hxU4yv8JsRLZgZ-nSnlaUnX0YW/view?usp=drive_link Danai Class Battleship - Record Sheet]
+*[https://drive.google.com/file/d/1HvkBXDh7F04B5RQrQMbqy-3wfSZS_hBb/view?usp=drive_link Danai Class Battleship - Alpha Strike Data Card]
+
+==<u>Notes</u>==
+*'''Origin''' - The design was publish in author's fan-magazine, Magistracy Monthly 
+
+*'''Image Note''' - The ''Danai'' was commissioned by Riley Centrella to canon freelance artist Oswald
+
+==<u>References</u>==
+<references/>
+[[Category:Riley's Rangers AU|Danai Class Battleship]]
+[[Category:Works by Riley Centrella|Danai Class Battleship]]
+[[Category:Large WarShips|Danai Class Battleship]]
+[[Category:WarShipsCustom|Danai Class Battleship]]

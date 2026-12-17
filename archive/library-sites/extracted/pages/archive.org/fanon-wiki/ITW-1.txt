@@ -1,0 +1,198 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ITW-1
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-27T23:16:42Z)
+TITLE: ITW-1
+
+[[File:The Iron Talons - Waste (Cover Art).png|right|350px|link=The Iron Talons: Waste]]
+='''''[[The Iron Talons: Waste]]'''''=
+==- Chapter 1 -==
+'''<<[[TMD-10|Previous Book]]''' - <u>[[The Iron Talons: Waste#Chapter_Links|Return to Story Index]]</u> - '''[[ITW-2|Next Chapter]]>>'''<br>
+
+-----
+==='''<u>The Auditor</u>'''===
+'''Landing Zone "Anvil" '''<br>
+'''Rasch System'''<br>
+'''Hell's Horses Border'''<br> 
+'''October, 3152'''
+
+Gravity returned not as a friend, but as a heavy hand pressing down on the chest. The ''Overlord''-class DropShip ''Void Breaker'' descended on a pillar of fusion fire, shaking the very bedrock as it settled into the designated landing field.
+[[File:Overlord Dropship (Take off-landing - Dave School MW).png|thumb|''Overlord'' Class DropShip descending]]
+Steam hissed from the cooling vents, mingling with the crisp, pine-scented air of the northern highlands. It was a sharp contrast to the humid rot of the Capellan border, or the dryer air of Sydney. Here, the air tasted clean, cold, and thin.
+
+Star Captain Callum stood at the base of the ramp, his boots sinking slightly into the loamy soil. He watched the ''Iron Talons'' deploy. It was a chaotic ballet he had come to appreciate: the Oros rumbling down the heavy ramp like prehistoric beasts, their treads churning the earth; the Solahma infantry spilling out of the personnel hatches, moving with the jerky, efficient speed of tired soldiers who wanted to secure the perimeter before their joints stiffened; and the Mechs stepping delicately onto the alien soil.
+
+Kael’s ''Grendel'' led them. The word MONGREL was painted in stark white letters across the grey torso, a defiant scar against the pristine [[Star League]] paint job. It moved with a predator’s grace, its legs flexing as it tested the terrain.
+
+"Deployment timeline is ahead of schedule," a voice said from behind him. It was a voice like a scalpel—precise, cold, and utterly devoid of friction.
+
+Callum turned. Standing on the ramp was [[Star Colonel]] Varric.
+
+The Wolf Observer was a study in contradictions. He was tall, even for a [[trueborn]], with the lean, predatory build of a Wolf pilot. His uniform was immaculate, not a crease out of place despite two  weeks in deep space. But it was his eyes that unsettled Callum. They were pale grey, unblinking, and they didn't look at the unit; they looked through it, decomposing the men and machines into variables in an equation.
+
+"Star Colonel," Callum greeted, keeping his face neutral. "We drill for efficiency."
+
+"Efficiency is a baseline, [[Star Captain]]. Not an achievement," Varric replied, stepping past him. He held a datapad in one hand, his fingers dancing over the screen. "I have reviewed your combat logs from the Capellan border. The outcomes are... statistically anomalous."
+
+"We call it 'winning,' sir," Captain Noor said, stepping up beside Callum. Her tone was respectful, but her stance was rigid.
+
+Varric paused, glancing at the Spheroid officer with mild curiosity, as if a wrench had just spoken to him. "Winning is a binary state, Captain Noor. How one arrives there determines the cost of the next engagement. Your unit consumes resources at a rate of 1.4 times the standard Wolf cluster. You expend armor like ammunition." He pointed the stylus at the Mongrel. "And you embrace semantic insults as heraldry. Interesting."
+
+"It is morale, Star Colonel," Callum interposed, stepping smoothly between Varric and Noor. "The troops require an identity. A wolf pack howls. A falcon screeches. We... accept what we are."
+
+Varric looked at the Mongrel, then back at Callum. "Inelegant. But the data suggests efficiency. I am here to see if the data is flawed."
+
+He tucked the datapad under his arm. "Proceed with deployment. I wish to inspect the maintenance bays. I am told your Quartermaster has been... creative."
+
+-----
+'''Forward Maintenance Bay 2'''<br>'''Hours Later'''
+
+Technician Vane looked like a man who had been asked to defuse a bomb using only a spoon. He was covered in grease, his issue coveralls stained dark, and he was currently shouting at a diagnostic computer connected to the flank of a Bulldog tank.
+
+"It is not compatible!" Vane roared at the screen. "You cannot route a Clan heavy laser through an Inner Sphere power coupling! The impedance mismatch will melt the focus lens in three shots!"
+
+"Problem, Quartermaster?" Varric’s voice cut through the noise of the hangar like a drop in temperature.
+
+Vane froze. He spun around, wiping grease from his forehead and snapping a frantic salute. "Star Colonel! I... I did not expect an inspection so soon."
+
+Varric walked over to the open panel on the tank. He peered inside at the mess of wires and bypass feeds. "Explain this abomination."
+
+"The armor," Vane said, his voice trembling slightly. "The [[Hell's Horses]] use a localized ferro-fibrous weave on their heavy tanks. It disperses thermal energy exceptionally well. Our standard lasers dissipate too quickly against it. I am attempting to use old techniques to overcharge the focusing arrays to create a 'thermal spike.' To punch through before the heat spreads."
+
+Varric raised an eyebrow. "You are overriding the safety limiters on the weapons."
+
+"[[Aff]], Star Colonel," Vane admitted miserably. "I am effectively turning high-tech weaponry into blowtorches. Heat is much worse, and the barrel life is halved. But..."
+
+"But it will penetrate," Varric finished. He looked at Vane, not with anger, but with that same detached, scientific scrutiny. "You are degrading the weapon to defeat the defense. It is crude."
+
+"It is necessary," Callum said, walking into the bay with Noor trailing him. "We do not have the supply lines of the ''Wolf Guards'', Star Colonel. We fight with what we can scrounge."
+
+Varric turned to face them. "Adaptation is the hallmark of the Clans, Star Captain. But there is a line between adaptation and degradation. You tread it heavily."
+
+He tapped the tank's hull. "However, if the Horses rely on thermal dispersion, your 'blowtorches' may prove effective. Continue the modification. But if a laser explodes and kills a crewman, the failure is yours."
+
+He turned on his heel and marched out, leaving a silence that felt heavier than the gravity.
+
+Vane slumped against the tank. "He scares me," the technician whispered. "Marston Ward just hated us. This one... he looks at us like we are lab rats."
+
+"Lab rats survive if they run the maze correctly, Vane," Noor said, patting the man on the shoulder. "Just keep the heavy lasers from exploding."
+
+----
+'''Command Tent '''<br>
+'''1900 Hours'''
+
+The holographic map of the Rasch continent hovered in the center of the tent, bathing the faces of the command staff in a pale green light. "The Hell's Horses 77th Mechanized Cavalry is garrisoned here," Callum said, pointing to a cluster of mesas in the 'Rust Canyons.' "They control the high ground. Their tank binaries utilize the canyon floors for cover, while their infantry holds the ridges."
+
+"Standard defensive posture," Varric noted. He was standing slightly apart from the table, watching the projection. "They expect a traditional Clan assault. A [https://www.sarna.net/wiki/Zellbrigen zellbrigen] duel or a frontal charge."
+
+"Which is why we won't give them one," Noor said. She highlighted a series of narrow goat paths winding up the canyon walls. "We send the Solahma infantry up these trails at night. They infiltrate the ridge lines. When the main engagement starts, they use satchel charges to drop the canyon walls on the tanks."
+
+Varric frowned. "You propose using infantry as a primary offensive element against heavy armor? That is... irregular. Infantry is for holding ground, not breaking it. The casualty projections for such a maneuver would be forty percent."
+
+"Forty percent if they are seen," Noor countered sharply. "These are not standard troopers. They are veterans. They know how to move. They know how to wait."
+
+"Risk," Varric stated. "You rely on the 'human element.' Variables. A tank does not feel fear. An infantryman does. If they break, your entire flank collapses."
+
+"They won't break," Callum said. His voice was quiet, but it carried the weight of iron.
+
+Varric looked at him. "You speak with certainty. Data does not support certainty regarding the Solahma caste. They are the old. The dying."
+
+"They are the survivors," Callum corrected. "And in this unit, Star Colonel, we do not waste them. We spend them only when the purchase is worth the price."
+
+"Very well," Varric said, lowering his eyes to his datapad. "Execute your plan. I will observe. But be warned, Star Captain: if your 'knife' dulls, I will recommend this unit be disbanded and reassigned to sanitation duties. The Wolf Empire has no use for dull blades."
+
+----
+<br>
+The night air was freezing outside the command tent. Callum stood by the brazier, warming his hands. Noor stepped out a moment later, lighting a cigarette.
+
+"He's not wrong, you know," Noor said, exhaling a plume of smoke that mingled with the steam. "About the casualties. If the [[Solahma]] get caught up there..."
+
+"They know the risk," Callum said. "Myles asked for the mission. He said his men were tired of sleeping in the hangar."
+
+Noor chuckled darkly. "Old warhorses smelling the powder." She looked at Callum. In the flickering light of the fire, the lines of his face looked deeper. He wasn't the arrogant Falcon she had met months ago. He was something harder, yet more brittle. He was staring at the command tent where Varric was still reviewing their logs.
+
+"He is dissecting us, Noor," Callum murmured. "He is looking for the seam. He wants to know where the Falcon ends and the Republic begins."
+
+"Then we make sure he can't find it," Noor said. She stepped closer, lowering her voice. "My father worked in the archives on Terra. He used to talk about the old nuclear protocols. The launch silos."
+
+Callum frowned, confused by the shift. "Relevance?"
+
+"Two keys," Noor said, holding up two fingers. "That was the protocol. To launch a weapon that dangerous, you needed two officers. Two keys, turned at the exact same time. One couldn't do it without the other. It was the only way to ensure the system couldn't be hijacked." She pointed at the tent, then back to Callum. "That's us, Callum. That's how we handle Varric. If he comes to you and tries to pull rank on a tank deployment, you don't answer until I turn my key. If he tries to bully me about mech tactics, I don't move until you turn yours. We lock the system down."
+
+Callum processed the metaphor. It wasn't about friendship. It was about structural integrity. A failsafe mechanism. "Two keys," he repeated slowly. "He cannot play us against each other if the system requires simultaneous actuation."
+
+"Exactly," Noor nodded, dropping her cigarette and crushing it under her heel. "He's looking for a wedge. We give him a wall. We don't make a move—not one single tactical shift—unless we both agree. We force him to deal with the alloy, not the elements."
+
+Callum looked at her. He saw the logic in her eyes—cold, hard, Republic logic. It was a strategy for survival, devoid of sentiment but full of utility. "Agreed. Two keys. One turn." He looked out at the camp, where the Mongrel stood sentinel in the moonlight, its ugly, painted name gleaming. "Get some rest, Captain. Tomorrow, we see if the data holds."
+
+"[[Aff]], Star Captain," Noor said, slipping back into the Republic informality for just a second before snapping a salute. "Goodnight."
+
+Callum watched her go. He stood for a moment longer in the cold, feeling the weight of the command not as a burden, but as a shared load. He checked the perimeter one last time—the habit of a lifetime—and then turned toward his quarters.
+
+Varric was inside the wire, but the system was locked.
+
+----
+'''Forward Vehicle Park'''<br>
+'''Rasch System '''<br>
+'''October 3152'''
+
+The dispute in the vehicle bay was not about doctrine or tactics. It was about mud.
+
+The designated hardstand—a slab of pre-fab ferrocrete sheltered by a rocky overhang—was barely large enough for four heavy vehicles. It was the only dry spot in a sector rapidly turning into a freezing quagmire as the landing heat melted the permafrost.
+[[File:Schrek PPC Carrier (Urban Battlefield - Turret Turned - by porble).jpg|thumb|''Shrek'' PPC Carrier]]
+Sergeant Miller stood in the center of the slab, his face flushed a dangerous shade of red that matched the stripes on his ''Schrek’s'' barrel. "I placed the beacons here an hour ago," Miller snarled, pointing a grease-stained finger at the massive, blocky shape of a Clan ''Oro Heavy Tank''. "This is the designated maintenance zone for the PPC carriers. Move your brick, Vathan."
+
+Warrior Vathan stood on the hull of his ''Oro'', looking down at the Spheroid with the disdain a wolf might reserve for a particularly noisy rodent. He was a Trueborn tank commander, a rarity in the Clans, and he wore his arrogance like armor. "The ''Oro'' requires precise calibration of its LB-X autocannons," Vathan stated, his voice cool. "It cannot be calibrated on uneven ground. Your Schreks are crude energy projectors. They function adequately in the dirt. Therefore, the dirt is yours."
+
+"Adequate?" Miller stepped forward, his hand drifting dangerously close to the heavy wrench hanging from his belt. "My Schreks held the line at Ruchbah while you were still figuring out which end of the barrel the bullets come out of. Move the tank, or I’ll strip your treads off myself."
+
+Vathan’s hand dropped to the laser pistol at his hip. The movement was fluid, practiced. Around the bay, work stopped. The Republic crews on one side, the Wolf reinforcements on the other, all turned to watch. The ‘alloy’ Callum spoke of was suddenly looking very brittle.
+
+"You threaten a Warrior of the Clan?" Vathan hissed. "I should gut you where you stand, freebirth."
+
+"Try it," Miller challenged. "See what happens when you miss."
+
+The air crackled with violence.
+
+"You are both standing in my light."
+
+The voice was dry, scratchy, and quiet. It came from the shadows of the rock overhang.
+
+[[Point Commander]] Myles sat on a fuel crate, a combat knife in one hand and a whetstone in the other. The Solahma infantry leader didn't look up. He scraped the blade against the stone—shhhk, shhhk — a rhythmic, grating sound that cut through the tension.
+
+"Point Commander," Vathan acknowledged stiffly, though his eyes didn't leave Miller. "This does not concern the infantry."
+
+"It concerns the infantry if the tanks are broken before the shooting starts," Myles said. He held the knife up to the light, inspecting the edge. "And it concerns me if I have to clean your blood off my hardstand." he stood up. He moved with  slow deliberation, walking between the two men. He was half Vathan's size and older than Miller, but the space around him seemed to chill.
+
+"Vathan," Myles said, pointing the knife casually at the Oro. "You claim that tank is superior Clan technology. [[Quiaff]]?"
+
+"Aff," Vathan replied, straightening. "It is sixty tons of—"
+
+"If it is superior," Myles interrupted, "then surely it does not need a warm blanket and a flat pillow to function. Unless you are saying Clan engineering is... fragile?"
+
+Vathan bristled. "It is not fragile."
+
+"Then park it in the mud," Myles snapped. "Show the freebirths that a Clan machine works anywhere." He turned on Miller before the Sergeant could grin. "And you, Miller. You claim you are the Anvil. The Shield."
+
+"Damn right," Miller said.
+
+"A shield does not whine about the weather," Myles said, his voice dropping to a rasp. "And a Sergeant does not pull a wrench on an ally when the Wolf Observer is watching." Myles gestured with his chin toward the ridge line, where the distant figure of Star Colonel Varric could be seen observing the deployment through thermal binoculars.
+
+"He is waiting for you both to crack," Myles whispered. "He wants to write the report that says the 'Mongrel' unit failed because the children could not share their toys. Do you want to give him that satisfaction?"
+
+Miller looked at the ridge, then at Vathan. He spat into the mud. "No."
+
+"[[Neg]]," Vathan agreed, though the word looked like it tasted sour.
+
+"Good," Myles said. He sheathed his knife with a sharp click. "Vathan, take the left side of the slab. Miller, take the right. If you scratch each other's paint, I will have my squad weld your hatches shut with you inside." The old man stared at them for a second longer, his eyes hard as flint, before turning back to his crate. "Now get back to work. You are blocking my view of the sunset."
+
+Miller and Vathan exchanged one last glare, but the killing rage was gone, replaced by a sullen, shared embarrassment.
+
+"Move the ''Oro'' left," Vathan barked at his driver.
+
+"Guidance," Miller muttered to his crew. "Shift us right. Watch the clearance."
+
+Myles sat back down and picked up his whetstone. Shhhk. Shhhk. The sound of the ''Iron Talons'' sharpening, whether they wanted to or not.
+
+----
+'''<<[[TMD-10|Previous Book]]''' - <u>[[The Iron Talons: Waste#Chapter_Links|Return to Story Index]]</u> - '''[[ITW-2|Next Chapter]]>>'''<br>
+
+[[Category:The Iron Talons: Waste Chapters|Chapter 1]]

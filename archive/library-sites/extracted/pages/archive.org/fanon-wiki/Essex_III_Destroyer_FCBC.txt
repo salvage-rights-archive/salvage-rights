@@ -1,0 +1,68 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Essex_III_(Destroyer)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-09-06T11:59:10Z)
+TITLE: Essex III (Destroyer) FCBC
+
+{{InfoBoxWarShip
+| image = [[Image:Essex Class Destroyer (Matt Plog).jpg |291px]]
+| name = '''''Essex III-Class''''' Destroyer
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 2]]
+| manufacturer = Hegemony
+| Use = General Purpose <br> Escort 
+| Tech Base = Inner Sphere Advanced
+| Cost = 9,474,856,000 C-bills
+| Introduced = 2790
+| Mass = 620,000 
+| Length = 685 Meters
+| Width = 
+| Sail Diameter = 1,120 Meters
+| Fuel = 3,000 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 5
+| KF Drive Integrity = 14
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x2 Naval PPC (Heavy)
+*x24 Naval PPC (Medium)
+*x20 NL/55s
+*x34 Large Pulse Lasers
+*x34 Medium Pulse Lasers
+*x38 Small Pulse Lasers
+| Armor = Ferro-Carbide Armor.
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 4 / 12 
+| Crew = 40 Officers <br> 129 Enlisted/non-rated <br> 68 Gunners <br> 44 Bay Personnel
+| Grav Decks = 2 (1 = 55, 1 = 65 meter diameter)
+| Escape Pods/Life Boats = 12 / 12
+| Heat Sinks = 3,000 (6,000) [[Double Heat Sinks]]
+| Structural Integrity = 71
+| BV (1.0) =
+| BV (2.0) = 71,846<ref>[https://bg.battletech.com/forums/index.php?topic=70854.msg1648832#msg1648832 Fate Can Be Cruel Part 2 - 2nd Post- BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of 2ndAcr, the '''''Essex III'''''-Class Destroyer is a warship design produced in the [[Fate Can Be Cruel]]/[[Hegemony AU]]'s Hegemony faction. Based on the ''Essex II''-Class Destroyers once built in early 28th Century.  The ships were built in secret by the Hegemony as replacement for older ships inherited from old Star League and original Terran Hegemony, first coming online in 2790. The ship being designed to be self-sufficient, with little reliance on expendables. However, the ship lacks [[Dock Collars]] for [[DropShips]]. 
+
+==Armament and Equipment==
+Built with no expendable weaponry in mind, the ship uses all energy weapons for both it's capital and standard weapon bays. Primary weapons comes from number Naval Medium PPCs, found in the ship's broadsides, where it's maximum firepower can be focused. Forward arc mounts pair of Naval Heavy PPCs in a single Capital Weapons bay.  Long-Range firepower needs is handled is further enhanced by four Class-55 Naval Lasers mounted in each of the ship's firing arc with exception of the front. The ship's secondary defenses comes from array pulse lasers providing for anti-aerospace fire support and point defense.
+
+While retaining the same speed as older Essex Class [[WarShips]] built in the past, the ''Essex III'' has been armored by 740 tons of Ferror-carbide armor. Mostly even in it's protection with slightly more in nose of the ship and right and left front facing arcs.
+
+==Cargo==
+* Bay 1 - Fighters (12) / Small Craft (4)    - 6 Doors
+* Bay 2 - Small Craft (4)                    - 2 Doors
+* Bay 3:  Cargo (53361.0 tons)               - 1 Door  
+==Notes==
+*The ''Essex III'' was originally posted on the official BattleForums as part of the Fate Can Be Cruel - Part II fanstory series.
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/index.php?topic=70854.msg1648832#msg1648832 Bg.BattleTech Forums - AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part II]''
+*''[[Fate Can Be Cruel - Book Two]]
+
+==References==
+<references/>
+[[Category:WarShipsCustom]]
+[[Category:Hegemony AU]]
+[[Category:Works by 2ndAcr]]
+[[Category:Small WarShips]]

@@ -1,0 +1,94 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Gator_&_LOS_Trainer_(Game_Aid)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-07-27T21:16:22Z)
+TITLE: Gator & LOS Trainer (Game Aid)
+
+[[file:Gator & LOS Trainer (Cover Art).png|right|380px]]
+{{InfoboxDigitalArticle
+  | image1=
+  | caption-image1=
+  | TitleofArticle='''GATOR & LOS Trainer'''
+  | Type='''Game Aid'''
+  | function='''Tabletop Game Aid'''
+  | creator='''GamesbyFelix'''
+  | publishing_date='''2024'''
+  | ExtraInfo=Browser-based Java Program
+  | caption-external_link
+  | Download_or_hyperlink=[https://gamesbyfelix.com/playeraids/battletech/gator-trainer/ Gator & LOS Trainer Webpage]
+}}
+
+==<u>Overview</u>==
+'''GATOR & LOS Trainer''' is online browser teaching aid that assists players new to <u>Learn how line sight works</u>  in Tabletop Game.
+
+This free software browser based that can be downloaded and installed on a PC if users wishes to use it.  
+
+The program that was devised by Felix. It is currently still being developed, and fully usable for anyone to use.
+
+==<u>How it Works</u>==
+The A simple graphical representation on a battlefield from vertical look down view between a attacker (On top) and a target bottom.
+
+The program can be adjusted based on rules used; BEG = Beginner,  ADV = Advanced, and TW = Total Warfare (regular tabletop rules)
+
+===<u>Breakdown of Icons & Commands</u>===
+*; Dice Colors :  White = Walk<br>Black = Run<br>Red = Jump<br>Teal = Stationary
+
+*'''Stationary Indicator''' - "X" instead of "6" 
+
+*'''Prone Indicator''' - Superimpose yellow "PRONE" over Mech
+
+*'''Jump TMM''' - Include +1 Jump TMM in target die value
+
+  <u>Difficulty Levels</u>
+  BEG:
+  - Weapons without modifiers
+  - Gunnery always 4
+  ADV:
+  - All Weapons
+  - Gunnery randomized
+  - Heat
+  - Prone Status
+  TW (Total Warefare):
+  - All Weapons
+  - Gunnery randomized
+  - Heat
+  - All Statuses
+  - Water
+  
+  <u>Miscellaneous</u>
+  - Arm Actuator & Shoulder Hits are always on Weapon Arm.
+  - If the weapon type is unsuitable for an underwater attack, select 'No LOS!'.
+    - Total Warfare rules apply.
+  
+  <u>Keyboard Shortcuts</u>
+  x: "No LOS!" button
+  ENTER: Input/Check/Hide/Reveal
+  c: Check/Hide/Reveal
+  n: New
+
+===<u>Steps on Usage</u>===
+The following is basics of using the GATOR & LOS Trainer; (Note This is Basic instructions, not details)
+
+1) Go to https://gamesbyfelix.com/playeraids/battletech/gator-trainer/
+
+2) Enter Gunnery number 0 (elite) to (7 Untrained) in the RED Field
+
+3) Type n change maps, terrain and distance between the Target and the Attacker (you).  Each click will be random distance and terrain. 
+
+4) Click on Reveal / Hide Button to give information on numbers Needed targeting solutions
+
+-----
+
+<gallery>
+File:Gator_&_LOS_Trainer_-_Example_1.png|Example of Beginner, Hidden Game Results
+File:Gator_&_LOS_Trainer_-_Example_2.png|Example of Beginner, Hidden Game Results with different results 
+File:Gator_&_LOS_Trainer_-_Example_3.png|Example of Advanced
+File:Gator_&_LOS_Trainer_-_Example_4.png|Example of Total Warfare, Shown Game Results No Line Sight! 
+</gallery>
+
+----
+
+==<u>External Links</u>==
+*[https://gamesbyfelix.com Main Page of Games by Flex]  
+*[https://gamesbyfelix.com/playeraids/battletech/gator-trainer/ Gator Trainer Page]
+
+[[Category:Digital Game Aids|GATOR & LOS Trainer]]
+[[Category:Works by GamesbyFelix]]

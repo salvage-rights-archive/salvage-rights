@@ -1,0 +1,43 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Combat_Talon
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T14:52:15Z)
+TITLE: Combat Talon
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| image = [[Image:*.***|191px]]
+| name = Combat Talon
+| designer = [[User:Porty1119|Porty1119]]
+| manufacturer = OPFOR Aerospace Ltd.
+| Model = MC-969H
+| Mission = Special Operations Support Aircraft
+| Type = [[VTOL]]
+| Cost = 4,347,000 C-Bills
+| Introduced = 3059
+| mass = 100
+| armor = Skyshield
+| engine = Fuel Cell
+| speed = 150 km/h
+| Crew = 8
+| armament =  2x [[MML-9]], [[LB 10-X AC]]
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+==Description==
+Also developed from the OPFOR [[Hercules]] transport aircraft, the Combat Talon is designed as a midpoint between the Spooky and Combat Shadow. It is far less expensive than the Spooky, and has similar transport capacity to the Shadow. Primarily designed to operate as an escort for a flight of Shadows, the Talon is a contrast to the Spooky's typical operations, which call for a flight to be dispatched to trouble spots by commanders on the ground. 
+ 
+
+
+==Armament==
+Taking advantage of the [[Multi-Missile Launcher]] technology to give superior firepower at most ranges, the Combat Talon fits an [[MML-9]] rack under each wing. 
+
+==Variants==
+
+ 
+
+==References==
+<references />
+
+
+[[Category:Support VehiclesCustom]]

@@ -1,0 +1,48 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hercules_(Combat_Vehicle)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T15:21:29Z)
+TITLE: Hercules (Combat Vehicle)
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| image = [[Image:Hercules C-969E.png|191px]]
+| name = Hercules Tactical Transport
+| designer = [[User:Porty1119|Porty1119]]
+| manufacturer = OPFOR Aerospace Ltd.
+| Model = C-969E
+| Mission = Transport
+| Type = [[VTOL]]
+| Cost = 3,107,000 C-Bills
+| Introduced = 3055
+| mass = 100
+| armor = Skyshield
+| engine = Fuel Cell
+| speed = 150 km/h
+| Crew = 4
+| armament = [[Guardian ECM Suite]], [[Anti-Missile System]]
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+==Description==
+
+The first in the C-969 tilt-rotor series including the [[Spooky]], [[Combat Talon]], and [[Combat Shadow]], the Hercules is OPFOR's crowning achievement. It has seen service in most [[Successor State]] militaries, with production licenses being granted to dozens of small manufacturers. Never the leader of the charge, the Hercules instead takes a personnel and supply transport role, also having the ability to transport light vehicles. It is especially popular with fast-moving regiments with a need for fast resupply and a healthy respect for the ability to drop a full [[Motorized Infantry]] battalion with a wing of transports. 
+
+
+==Armament==
+
+Though not boasting any direct offensive weaponry, the Hercules still mounts a [[Guardian ECM Suite]] and [[Anti-Missile System]] for self-defense.
+
+==Variants==
+
+*MC-969J [[Combat Shadow]]-lightly-armed variant for combat insertions.
+*MC-969H [[Combat Talon]]-more heavily-armed variant used for light support and escorting unarmed transports.
+*AC-969U [[Spooky]]-extremely heavily-armed gunship conversion suited for destroying nearly any surface target. It mounts a massive [[AC/20]], one of the only aircraft to do so.
+
+==Additional Images==
+[[Image:Zebra Sharks Hercules C-969E.png|191px]]
+Hercules aircraft in service of the [[Zebra Sharks]] mercenary unit
+<references />
+
+
+[[Category:Support VehiclesCustom]]

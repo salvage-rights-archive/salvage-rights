@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Wasp_WSP-2K_(FuH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-10-06T16:46:01Z)
+TITLE: Wasp WSP-2K (FuH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Wasp (Pickledtezcat version).jpg|225px]]
+| name = Wasp
+| designer = evilauthor
+| manufacturer = Draconis Combine
+| model = WSP-2K
+| class = Light
+| mass = 20 tons
+| chassis = 1A Type 3 Standard
+| armor = Heavy Ferro-Fibrous <br><u>Armor Layout</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 8/2<br> <u>R/L Torso (Rear)</u> 7/1<br> <u>R/L Arm</u>: 6<br> <u>R/L Leg</u>: 6<br>
+| engine = GM 120 Fusion Engine
+| speed = 97.2 km/h
+| jumpjets = None
+| armament =
+*1x[[Light PPC]]
+*1x[[MRM|Medium Ranged Launcher/10]]
+| BV (1.0) = 
+| BV (2.0) = 481
+}}
+
+==Overview==
+The WSP-2K variant of the ancient ''Wasp'' Light 'Mech design was created for the fan story, [[Fighting Uphill]] by fan author evilauthor on the SpaceBattle.com forums.<br> 
+
+==Background==
+The ''Wasp'' is the most commonly produced mech in the Inner Sphere, and the Draconis Combine is the most profligate user of the ''Wasp''. DCMS Doctrine is to use lances and even companies of ''Wasps'' to probe enemy positions to gather information on defenses and to soften them up before committing more valuable mechs and mechwarriors. Wasps are so commonly used in the DCMS that specialized custom Dropship cubicles were created for them so that common carrier Dropships can carry more Wasps than they would be able to otherwise.<br>
+
+This is a result - or perhaps the cause - of the Combine having the most factories that produce Wasps. Some of them are automated [[Star League Era]] factories still producing the classic 1A model. But during the [[Succession Wars]], the Combine has managed to produce even more Wasp factories. While not as automated as the Star League era factories, the new factories use legions of unskilled workers to factory line produce ''Wasp''.<br>
+
+The current model produced by the newer factories is the WSP-2K, a trooper mech instead of a scout, intended for new mechwarrior recruits who enter the DCMS lacking their own mechs. Recruits that survive long enough to achieve a decent level of skill or otherwise distinguish themselves will often be promoted to better, more advanced mechs. Although some pilots have been known to get attached to their issued mechs and will use their savings to customize them with more advanced technologies.<br>
+
+Attrition rates are high for ''Wasp'' 2Ks and their pilots, but the DCMS honors their bravery and sacrifice even as it quickly replaces them with more ''Wasps'' and pilots.<br>
+
+==Armament and Capacities==
+Unlike the ''Wasp'' 1A, the ''Wasp'' 2K isn't armed for self defense, but fore pure offense. The 1A's weapons load has been swapped out entirely for a Light PPC and a small MRM launcher, giving the recruit quite a bit of reach and damage potential for such a light mech. This helps guarantee that even the rawest, greenest mechwarrior recruit can inflict at least some damage on the enemy before sacrificing themselves for the glory of the Dragon.<br>
+
+The armor has been swapped out for an equal tonnage of [[Heavy Ferro-Fibrous]] armor in order to give some additional protection and survival-ability, at least against weaker weaponry.<br>
+
+Some life support equipment has been removed from the cockpit, as the usual amenities common to most mech cockpits have been deemed by the Combine's leaders as superfluous extra expenses. The freed space was used to store ammo for the MRM launcher and a heat sink to help keep the pilot cool. The WSP-2K retains the original 1A's ten Single Heat Sinks to regulate heat of the Machine.  This poses challenge to new trainee [[MechWarriors]], lesson in heat management of the 'Mech.
+
+==Variants==
+* WSP-2X - Early experimental models of the 2K attempted to use a [[fuel cell]] and even [[internal combustion engine]]s to cut down the mech's cost, but the small reduction in cost was deemed not worth the resulting overheating issues and their impact on the ''Wasp's'' performance. BV (1.0) = ???, BV (2.0) = ???
+
+==Technical Notes==
+Total Cost: 1,648,520 C-Bills<br>
+Battle Value: 481<br>
+
+==References==
+*[https://forums.spacebattles.com/threads/battletech-fighting-uphill.956044/page-38#post-78060869 A Fan Made BattleMech from SpaceBattles.com]
+*[[Fighting Uphill - Chapter 23]]
+
+[[Category:Works by evilauthor|Wasp, WSP-2K]]
+[[Category:BattleMechsCustom|Wasp, WSP-2K]]
+[[Category:Fighting Uphill AU|Wasp, WSP-2K]]

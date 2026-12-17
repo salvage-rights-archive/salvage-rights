@@ -1,0 +1,224 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/TEFAC_Chpt_23
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-20T02:53:29Z)
+TITLE: TEFAC Chpt 23
+
+[[File:Time Enough For A Cat (Chapter Cover Art).png|frameless|right|400px|link=Time Enough For A Cat]]
+'''[[TEFAC Chpt_22|Previous Chapter]]>>''' - <u>'''[[Time Enough For A Cat#Chapter_Links|Return to Story Index]]'''</u> - '''[[TEFAC Chpt_24|Next Chapter]]>>'''<br>
+==<u>Chapter 23 - [[Time Enough For A Cat]] -<br><br>- '''Final Exam I: Deployment''' -</u>==
+-----
+===='''''<u>Pre-Mission Briefing</u>'''''====
+'''Exercise ROLAND, Day 0'''<br>
+'''NAIS Dropship Port'''<br>
+'''New Avalon, Federated Suns'''<br>
+'''01245, June 16th, 3028'''
+
+Sitting in the cockpit of my Grasshopper, I breathed in deeply. This was just a training exercise. This was just a training exercise.
+ 
+"Hey, Captain Louis, how they hanging?" a voice asked me, and I breathed in deeply.
+ 
+"About curled up as tight as they can get, Lieutenant Panard," I replied, looking at the Union we were getting ready to board. "This is gonna be a hell of a fight."
+ 
+"A hell of a fight? This is just a training exercise, not an actual duel to the death," Panard said, trying to get me to settle my nerves. "We're gonna spend a week in the bush doing recon, and probably miss the big fight altogether."
+ 
+"Yeah, see, I'd believe that if the leader of our regiment wasn't Colonel Thierot," I replied, tapping the dash as the comms board kept queuing personnel to board their droppers. "Thierot's here because he's an academic who needs to hit general-grade and can't admit he needs to get out of the Battlemech command track. This is his final exam."
+ 
+"Okay, so upper levels are a little scuffed," Panard chuckled, before walking over to me and holding out his Phoenix Hawk's arm for a wrist-bump. Taking it with a clanking crash, I smiled a little at the friendly gesture. "But you're getting to get your Major Exercise credit out of the way a year early, and you're getting to do it as a rank over your actual position. If you go into this all doom and gloom you're just gonna get knocked out by artillery or something. Have a laught like me and you won't kill yourself by miring in depression first!"
+   
+"I still want to know why I got this slot, though," I muttered, tapping my hand along the left-side console, before adjusting one of my rear view cameras to get a better shot of my feet.
+ 
+A chuckle broke into our line. "Because you took Professor Cat's class," a piqued soprano said, her voice sharp enough to cut if it was angry.
+ 
+"Major Senec!" I snapped, turning about. Standing there, arms curled in on themselves to protect their PPCs, was my boss in her Warhammer. "Didn't see you there!"
+ 
+"I'd hope not, or else you'd miss you're two slots away from boarding," she replied, a little smirk in her voice. "I've just been doing the rounds to make sure everyone's holding up okay- there's a lot of nerves going around today."
+ 
+"Well yeah, it's a big exercise!" I said, spreading my mech's hands out in a little in an unconscious gesture. "And here I am, jumped up to company commander for no reason!"
+ 
+I could feel the eyeroll at Senec's next words. "Well no, there's a pretty good reason I put you there. You're the most cautious and orthodox officer I could hypothetically put there, and I don't want all my recon being ran by plan B."
+ 
+"Who's plan B?" Panard asked, curious.
+ 
+"Beauregard."
+ 
+"Fuck," I said in synch with Panard. Beau was a good officer, decent dude, and generally a nice guy. Who drove a ''Longbow''.
+ 
+"Exactly. Besides, you took the Cat's class, and when I took it for a lark a few semesters ago it was actually pretty good- it would have saved me a lot of trouble my first few deployments. That puts you a head over Gohlesn, and that was my other pick to put in the recon company."
+ 
+"That and the fact I have a Grasshopper and he has a -3E Banshee, you mean."
+ 
+"You say that like I'm happy I have him in my command lance, Louis."
+ 
+"Fair enough," I muttered, before my panel blinked. "Time for us to load up. Panard, get your lance stowed away please."
+ 
+As I started to turn my hips, I felt a slight pressure, my mech's hips flexing and a light 'tonk' ring through my cockpit. Looking behind me, I blinked. Had- had Senec patted me on the head with her PPC barrel?
+ 
+She had.
+
+-----
+==='''''<u>Orbital Drops</u>'''''===
+'''Exercise ROLAND, Day 0'''<br>
+'''4hr to Exercise Start'''<br>
+'''In Orbit over New Avalon'''<br>
+'''0800, June 16th, 3028'''
+
+"Current orbital and ASF recon indicates that our enemy has spent an unknown amount of time digging in, protecting the mech refit facility here," the automated voice reading the Colonel's briefing said, before the map sent with the file lit up. "Unfortunately, the enemy has sufficient [[ASF]] cover to prevent a bombing run from knocking it out, and the area is sufficiently subdivided to prevent standard high-altitude bombing runs from getting the job done. Therefore, we're going to be landing in the following areas…"
+ 
+Words could not describe how much I hated this briefing. If this plan of attack was any more ironclad we'd be Lyrans, and if our enemy had any artillery then three of our four [[LZ|LZs]] were going to be smack under their guns.
+ 
+Map-wise, the target was pretty cannily placed: back to a scree slope nobody could hope to climb, front to three main axis of approach. Axis one: mountain canyons. Absolute fucking garbage pathway, and there was no way anyone would be able to get through. Axis two: basically Thermopylae. A strip of land between another scree slope down the mountain a mile and a half wide, then another scree slope down to the local terrain datum. Axis three: a long, wide effluvial ramp that connected with the area behind the Thermopylae axis. It was a very gentle 2% grade, had a ton of light woods and whatnot providing cover, and the enemy mech repair facility actually had direct line of sight on it at several points.
+ 
+Any one of the three paths was going to be hell to take, basically.
+ 
+The current plan- if I dignified myself by calling it a plan- was to put two battalions of our armor up in Thermopylae, and then have recon assets like myself probe the way up the long slope. I didn't like this plan, for obvious reasons. We were working in a fairly constrained environment, that would play hell on our sensors, and while not as infantry-ridden as the canyons would still be pretty nasty to traverse if a few infantry battalions went into making it Inhospitable.
+ 
+About an hour later, Senec's battle plan came in.
+ 
+The plan? My company, since we were light on jumpers, was going to take dead center of the slope and slowly work our way up the middle, with the other two battalions of armor screening our flanks. Infantry would be rolling along in APCs directly behind us, so if we made contact our orders were to break contact and fall back so that the rest of 2 Battalion could filter forward and engage, Once we'd identified and stabilized on the enemy main line of resistance, intense artillery and air bombardment would try and degrade enough of a hole for 1 Battalion to shove on through.
+ 
+Now I had to make my plan. First Platoon, with me, would be the far left and rearmost platoon, with Second and Third platoons further forward and right of us. The idea was simple: if any platoon hit difficulty, the next one could either fold in behind the problem pocket that was probably an infantry company, or the rest could run up straight into their flank. Anything hitting the ends of the line, then we could just sicc the ''Vedettes'' on them.
+ 
+This was a terrible plan, we were all going to get slaughtered. However, it was also a deadass simple plan, and more importantly I could call up the 4 Battalion and 3 Battalion Armored and actually talk to the captains that would be flanking my recon formation- both companies monolithic masses of ''Vedettes''. They'd been waffling on what to do themselves, so rolling with my staggered assaulting echelon formation was something they jumped on. This then propagated out to the rest of the armor battalions, whom had their majors like the plan enough to bounce it back to Senec.
+ 
+Senec- my Major- liked it, so she formally reformatted her war plan, and propagated it. Our infantry backup- 21 Battalion and 23 Battalion- both worked themselves in simply and cleanly, and this then all finally permeated up to Colonel Thierot, whom then conferred it with the General Staff, and then pushed it back down to us with a big rubber stamp on it.
+ 
+This managed to eat literally all four hours left before exercise start, and soon enough we were hurtling in towards the ground. The landing was rough, but soon enough we were rolling hot for the slope, ready to start scouting.
+
+-----
+==='''''<u>Riggers of Riding herd on Mechs & Men</u>'''''===
+'''Exercise ROLAND, Day 1'''<br>
+'''Tableau Ronde Military Exercise Area'''<br>
+'''New Avalon, Federated Suns'''<br>
+'''1345, June 16th, 3028'''
+
+Slowly, methodologically, we were picking our way up the slope. Over in Axis Thermopylae, the armor elements were already trading fires at the extreme edges of their respective ranges, taking probing shots at each other. Meanwhile, in Axis Canyon, tentative recon had revealed that an expected battalion of infantry backed up with Battle Armor was hunkering down there.
+ 
+Currently, the Regimental Intelligence Company was figuring we'd probably found, eh, half their forces. It was fairly standard for this wargame scenario to include an infantry regiment that had been rotated back to New Avalon for rebuilding, plus some of the ''Davion Heavy Guard'' to give it stiffener, and a mercenary unit on a downtime contract for mechanized firepower. As such, judging by the intensity of fires in Thermopylae and the infantry units in the canyons, we currently believed that both units of the Davion Heavy Guard were engaged, and that only the mech forces were unaccounted for.
+ 
+Well, let me rephrase: RegInt thought that. I called bullshit.
+ 
+Reasonably speaking, we'd been slowboating our way up this slope for, eh, call it half an hour. In that time, we hadn't seen anything. No triplines, no listening posts, no sensor drones, nothing. This was very much a [https://schlockmercenary.fandom.com/wiki/The_Seventy_Maxims_of_Maximally_Effective_Mercenaries Maxim 53] moment, and I didn't like that one bit. According to projections, it should only take us about six hours at the very, very gentle walk I'd put us on to get to the top of the scree. It was frighteningly consistent- we'd push a little more, wait, look for trouble, and then push a little more, wait, push a little more…
+[[File:Grasshopper (Front View - Facing ruined Building - NoGutNoGalaxy Rudy Valle) 1.png|thumb|''Grasshopper'' Heavy 'Mech]]
+…it was nerve-wracking, especially since my relatively slow ''Grasshopper'' needed to constantly be at a dead sprint or mid-jump to keep up with the [[Bugmechs]] in my [[company]]. My piloting skills weren't being pushed to the brink, but it was definitely enough to make me feel uncomfortable as we threw ourselves up that slope.
+   
+It was at an hour in when it finally happened- the sound of someone in the company to our left calling out 'Contact!' as the scream of PPC fire started ringing. To our right, the tanks stopped, turrets slewing, as I winced.
+ 
+"Armor, what are we looking at?" I asked, scanning frantically.
+ 
+"Heading towards you from the east, four fast movers-" one of the armor lieutenants said, before I saw the incoming mech engines myself. They looked vaguely like a Stinger, but bigger and with massive jump jet arrays on their back and- were those wings? What the fuck-?
+ 
+Then they opened up on us, and I saw long lightning trails of [[PPC]] fire and the time for hesitation was not now.
+ 
+"Recon company, go evasive!" I snapped, throwing on my own Jump Jets and painting one up in a target lock. As my LRM pack fired, they jumped again with an almost ethereal quality to it- until I realized they were jumping closer. Fuck that noise- I had a [[Large Laser]] with their names on it, and my command lance was right behind me. Charging in, I nearly swore as more and more tools came out from them- this time, swords?
+ 
+''Seriously, who put a sword on a mech? Kuritans?''
+ 
+Then they were still fucking charging, though, and all of them were aiming at me! Jumping over the first, I met the second with an [[alpha strike]] followed by a fist to center mass, enough to knock him over. Turning, I gasped- two of them had managed to cut one of the backing Stingers to bits behind me, and the last was plugging PPC fire at the backup trying to get into the fight. Twisting, I opened up with my medium lasers, but it wasn't enough- two creased his legs, and the bastard had the gall to salute me before jumping out.
+ 
+"[[Command lance]], sound off," I asked, putting a few more LRM salvos at the retreating skirmishers.
+ 
+"Febrouch here, down a leg and stripped to the bone on the other."
+ 
+"Oliver, my mech's lost a side torso and arm notionally. Proctors are letting me know it's simulated melee damage."
+ 
+"Aaron reporting, no melee damage but I did catch a PPC bolt. Weird thing is though it thinks I lost only a medium laser hit's worth of armor."
+ 
+"Right, I'm calling that one in," I said, changing my radio over to the proctor channel. "Test proctoring, this is Captain Louis Agramac, 2 Battalion Recon. One of my pilots is reading a PPC hit as a Medium Laser hit, is that a bug?"
+ 
+"Negative, Captain," the smooth tones of a proctor read out. "That's a known item and is in line with simulations. You're reading everything right."
+ 
+"Thank you?"
+ 
+"You're welcome."
+ 
+I just shook my head, before getting back on the comms. "Aaron, proctors say that one's normal. Looks like we're fighting some weird shit."
+ 
+"Got it, Louis."
+ 
+About then, a voice came in from further up my echelon- one of my lieutenants. "Captain, found some listening posts up here. We're hitting infantry, and- shit! What the fuck?!"
+ 
+"Talk to me, Charlie," I said, trying and failing to get anything I could lock my LRMs onto to support him with. "What's the problem?"
+ 
+"Fuckers got- damnit!- recoilless rifles everywhere! I mean every damn foxhole and dugout we're getting tapped at with one, and those things can reach!"
+ 
+"Pull back then," I soothed. "We're hitting enough resistance I want to call in some air support, maybe tube artillery."
+ 
+"Pulling back, aye," Charlie said. "Lt. Bravo, you read that?"
+ 
+"I read, aye," Bravo called out. "Captain, that sounds like [[battle armor]], and my mechs are packing Infernos. Want us to go in there and try to clean house?"
+ 
+"Negative," I replied, as up the line another pair of mech lances burst out of what looked like concealed dugouts. "I've got the feeling we're gonna get re-tasked soon. This just became prime fire lance territory."
+ 
+Behind us, my rear camera showed another company of mechs coming up to replace us: a mass of Enforcers and Centurions, with a Catapult and a Marauder heading it up. "Captain Louis! It's me, Goshawk!"
+ 
+"Gos?" I asked, blinking. "What do you need?"
+ 
+"We're your replacements as things settle down into a skirmish line. We're not going to push this for a few hours until the fire bases are done, and you should be getting a call-"
+ 
+"Captain Louis, this is Major Senec. Pull back to grid square 340-519 for rest and repair."
+ 
+"-and that's my cue," I said, stepping over the end of Goshawk's talking. "I'll rotate us out by lance, but be careful: these guys have the good infantry kit. Lots of recoilless rifles, and those sting. It won't be the only surprise in Professor Cat's toolbox either: they've got some weird mechs and PPCs. Be careful."
+ 
+"I will," Goshawk replied. I didn't doubt him, but I was feeling cautious. Those, whatever they were, had spooked me good.
+
+-----
+==='''''<u>Mounting Frustation</u>'''''===
+'''Exercise ROLAND, Day 1'''<br>
+'''Tableau Ronde Military Exercise Area, Hill 1831'''<br>
+'''New Avalon, Federated Suns'''<br>
+'''1512, June 16th, 3028'''
+
+I had to admit: Senec knew how to lay out a good field base. Six earthen berms were already up to hip height for mechs, while tank revets surrounded the outside of the area. Both her Sniper artillery pieces were dug in well too, and the large mech repair tents were up and getting dug in by a pair of bulldozers as I watched. Taking a knee, I got ready to dismount as a cherry-picker came up to my cockpit. It didn't take more than a minute to disconnect my coolant suit, tosing the mainline over my shoulder and popping my canopy.
+ 
+The cool air of the Tableau Ronde hit me then, and I got to the picker without any grief, before I was lowered down to start hiking my way over to the battalion HQ. A pair of command vehicles made up most of it, with tents and tarps shading the work tables and frantically running intelligence officers while a pair of proctors sat around with bottles of lemonade. Walking up, I saluted, before getting a messy one back from an armor officer I didn't recognize.
+[[File:Olympia Command HQ Vehicle (Design by Matt Cross & Painted by Joshua Bressel).png|thumb|Mobile HQ Command Vehicle]]
+"Louis, don't grandstand, get the fuck over here," Senec snapped. "Thierot's intel team couldn't organize a piss-up in a brewery, so I'm writing off everything the regimental intel shop has to say unless they're moving it between battalion shops."
+ 
+"Being fair, I don't think anyone had 'quarter-kilometer jumping PPC and a knife' mechs on their bingo books before this exercise started," I replied, looking around. "Because I know I didn't."
+ 
+"Yeah, and their infantry ain't nothing to sneeze at either," one of the armor officers said, grinning sardonically. "I'm Major Bluefort, by the way."
+ 
+"Captain Louis, then," I replied. "Are we doing what I think we're doing?"
+ 
+"If you mean brevet promoting me to Lieutenant Colonel via the power of democracy and buck-passing? Yes," Senec grumbled. "We've also gattai'd the [[intel]] shops, and right now they're screaming in tongues about all the new shit we're seeing."
+ 
+"Not suprised, the three times we interacted with Battle Armor in class it was fucking weird," I muttered. "Do we have warbooks on any of 'em?"
+ 
+"No," Bluefort said. "That should have been what RegInt sent out, but their warbooks don't have it."
+ 
+"Motherfucker they were literally in class with me!" I snapped, stomping a foot. "Do you need me to write a warbook on 'em?"
+ 
+"Please."
+ 
+I rolled my eyes. "Alright. Short version: Rapscallion's the first one: it's got an integrated recoilless rifle, an SRM-2 with three salvos, hands, and claws. They'll run up and swarm your legs. Don't get close, just paste a spot with infernos and keep moving. Nue's the bastard one with LRMs, but it also has a recoilless rifle so you're in trouble either way. They're less likely to swarm, but they can if they're out of missiles. Last is the Hellion. Plus side, no recoilless rifle. Minus side, it's got a flamer and a small laser and it will swarm you if you so much as sneeze at it, and also it'll just turn infantry into mulch."
+ 
+"That'll work for now," Senec said, sighing. "Naturally, our own battle armor is being held in reserve."
+ 
+"Naturally," Bluefort said, smirking.
+ 
+"So you want someone who's got a light company that's well suited to doing anti-infantry work to try and fend them off."
+ 
+"Naturally," the other armor officer said. Staring at them, I had to raise an eyebrow at the name 'Redfield'. Someone was having a funny on us.
+ 
+"This person should ideally also be relatively close to base so they can load up on MG ammo and Infernos for this job," I added, sighing.
+ 
+"Naturally." added Senec.
+ 
+"I'll let everyone know to load for crunchies I guess." I grumbled.
+ 
+"Why though? That would be silly?" Senec said, smirking at me. "You've got a [[warbook]] to write and your company did take some hits. I want you fixed up and that paperwork done, then you're going to be on the far side of the field. Something fishy is going on over there, and I want to get eyes on it- some sort of field fortification that the Davion Guards are fighting tooth and nail to keep the Thermopylae group off of. If you can sneak up the back, well, it might be enough."
+ 
+"We might need fire support," I warned.
+ 
+"I'm getting a battery of Snipers soon, you'll get sent after they arrive," Senec promised. "Once we have that, you'll figure out what this weird fort is, and I'll know whether or not I need to panic or if we can push through."
+ 
+"Somehow, I think a battalion with a bug company, a medium mixed bag, and a middleweight heavy company isn't going to be pushing through the ''Davion Heavy Guard''," I snarked, rubbing my head lightly. "We've already seen them pull out one completely whole-ass new mech design, Major Senec, and of the Blades I know, most of them drive heavy mechs with Royal tech on average."
+ 
+"You say that like I don't think Professor Cat is up to something," Senec replied, raising an eyebrow archly. "Until we find out what it is, though, I'm not going to hold my best cards in reserve and get them on the board too late to matter."
+ 
+"Let's just hope it doesn't get me and mine killed, then."
+ 
+That earned a laugh from Redfield. "Captain," he said, coming over to slug me in the arm. "That's our job. Your job is to make sure it sticks."
+ 
+----
+'''[[TEFAC Chpt_22|Previous Chapter]]>>''' - <u>'''[[Time Enough For A Cat#Chapter_Links|Return to Story Index]]'''</u> - '''[[TEFAC Chpt_24|Next Chapter]]>>'''<br>
+[[Category:Time Enough For A Cat Chapters|23]]

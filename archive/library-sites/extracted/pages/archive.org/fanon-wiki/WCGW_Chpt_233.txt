@@ -1,0 +1,54 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WCGW_Chpt_233
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-03-01T02:54:42Z)
+TITLE: WCGW Chpt 233
+
+[[File:What Could Go Wrong (Chapter Cover Art).png|frameless|right|300px]]
+----
+'''<u><<[[WCGW Chpt 232|Previous Chapter]]''' - '''[[What Could Go Wrong#Chapter_Links|Return to Story Index]]''' - '''[[WCGW_Chpt_234|Next Chapter]]>>'''<br></u>
+==<u>Chapter 233 - [[What Could Go Wrong]]</u>==
+----
+'''Thazi (Independent System)'''<br>
+'''13th August, 3046'''<br>
+----
+
+Professor Hiram Ingram was proud of the technical teams that had been working on the recovered Battlemechs from Onverwacht. They had spent the first six months back from Onverwacht just studying the various parts to sort out what was worth working on and then they had finally begun work trying to reassemble them. Even going so far as taking the various salvaged parts to rebuild 9 additional Battlemechs. But they had finally completed the massive task, adding 57 Battlemechs to the ''SaRI'' inventory. As the more complicated work had been completed, he had begun looking over what could be done with the Battlemechs of the ''199th Light Horse''.<br>
+
+It became rapidly apparent that any changes would be fairly simple to make. The TLN-5V ''Talon'' was a simple upgrade, just swap the standard PPC for a ER PPC and it was now a TLN-5W. The ''Crab's'' CRB-27 was also a pretty simple upgrade, Double Heat Sinks and replace the standard Large Lasers for [[ER Large Lasers]] to produce the CRB-27b. They did not have any [[XL Fusion Engines]] to turn the ''Mongoose's'' MON-66 into a MON-66b, so he started playing with the Merlin, simply drawing up possible upgrades, consulting with the techs until they all agreed with a new variant. He took that to Brigadier General Herbert Horbaugh.<br>
+
+"We can upgrade the ''Merlin'' Battlemechs to advanced technology. It will not impact their maintenance needs any, the techs are getting really good at maintaining the systems now. My calculations show that it will take about a month per Merlin, only because we are moving some weapons systems around and adding in others. I propose that we remove the 18 Single Heat Sinks and replace them with 15 Double Heat Sinks. The standard PPC goes away and is replaced with a [[ER PPC]]. The right arm [[Medium Laser]] is moved to the left arm with the other Medium Laser. We add a Small Pulse Laser to the right arm, remove the machine gun and ammo. Flamer moves from the left torso to the head. We drop the LRM/5 but relocate a SRM/6 in its place to the center torso and the ammo in the left torso. We then max out the armor by boosting it to 12.5 tons of standard plate with the remaining weight saved. <br>
+
+It should have minimal heat buildup on a jumping Alpha, but I honestly doubt that will ever be a real issue in an actual combat situation or at least one that can be easily compensated for by the pilot. It increases the engagement range initially while increasing the close in firepower and staying power. The [[Small Pulse Laser]] easily replaces the machine gun and is not limited by ammunition for anti-infantry work. The techs and I agree that this upgrade is the best one possible with what we have on hand and no need for outside support.", Professor Hiram Ingram said<br>
+
+"I am not sure I like taking a full [[Battalion]] offline to make these upgrades. But if you agree to cycle them in, say a company at a time, I will agree to the upgrades.", Brigadier General Horbaugh replied<br>
+
+"That is easy to agree to sir. I also want to upgrade the 199th Light Horse Battlemechs, the Talon and Crab's. Those are easy upgrades. Simple Double Heat Sink and weapons upgrades. We can easily complete this while working on the Merlins. We have completed the work on the recovered Battlemechs from Onverwacht and the 199th can swap their CRB-27 for the CRB-27b version. They will only be down their Talons for a couple days." Professor Ingram said<br>
+
+"Make it happen, Professor. Leave me a list of what you plan to do and what is available now." Brigadier General Horbaugh replied.<br>
+
+<u>Refurbished Onverwacht Battlemechs</u>
+
+3x Thunderbolt, TDR-5S<br>
+3x Archer, ARC-2R<br>
+14x Thug, THG-11Eb<br>
+4x Archer, ARC-2Rb<br>
+5x Thunderbolt, TDR-5Sb<br>
+14x Night Hawk, NTK-2Q<br>
+14x Crab, CRB-27b<br>
+
+Proposed Upgrades to ''199th Light Horse''<br>
+
+Talon, TLN-5V to TLN-5W<br>
+Crab, CRB-27 to CRB-27b<br>
+
+Merlin upgrade<br> 
+
+----
+'''Linden (Former Outworlds System)'''<br>
+
+"Why does this Shipyard look so different than any other I have seen?" Chief Engineer Vincent Zuniga said more to himself than anyone else as he wandered the halls.<br> 
+
+Work crews of locals were being ferried over to help bring the station back to life and perform some long overdue maintenance on the machinery. He was used to a more rounded hull shape on the few shipyards he had been on but this one seemed to be squarer. He stopped to study a hull joint which was covered by a thin plastic strip for some reason. He popped the plastic strip off to expose the joint itself. ''What the hell'', he thought as he looked at what was clearly a thick rubber seal between the two hull sections, held together with a row of bolts and nuts. He knew this was not anything he had seen before, normally all hulls were welded and then pressure tested. ''Why the seal and why bolts?'', he thought.<br>
+
+----
+'''<u><<[[WCGW Chpt 232|Previous Chapter]]''' - '''[[What Could Go Wrong#Chapter_Links|Return to Story Index]]''' - '''[[WCGW_Chpt_234|Next Chapter]]>>'''<br></u>
+[[Category:What Could Go Wrong Chapters|233]]

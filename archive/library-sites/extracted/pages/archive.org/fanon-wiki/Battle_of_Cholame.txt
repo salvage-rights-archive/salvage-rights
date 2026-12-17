@@ -1,0 +1,76 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Battle_of_Cholame
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-20T02:00:56Z)
+TITLE: Battle of Cholame
+
+{{InfoBox Conflict
+|width=400px
+|prev=
+|conc=
+|next=
+|name=Battle of Cholame
+|image=
+|conflict={{Sarna|Operation_PERCEVAL|Operation PERCEVAL}}
+|date=18 July 3148 — 1 September 3148
+|place={{Sarna|Cholame}}, {{Sarna|Crucis_March|Crucis March}}, Federated Suns
+|cause=
+|result=*Federated Suns tactical and strategic victory
+**Cholame is held by {{Sarna|Armed_Forces_of_the_Federated_Suns|AFFS}} forces; {{Sarna|Draconis_Combine_Mustered_Soldiery|DCMS}} forces are driven out of the system.
+*Nominal Draconis Combine strategic victory
+**An AFFS offensive on {{Sarna|Rochester}} is prevented.
+**Combined with other counterattacks across the front, a coordinated response to Task Force Tsujigiri's attack on {{Sarna|Remagen}} is prevented.
+**Major damage inflicted to AFFS forces as well as both military and industrial infrastructure on Cholame.
+**Leftenant General Wallace Glynn is killed in action.
+|side1=<center>{{Sarna|Federated_Suns|Federated Suns}}</center>
+|side2=<center>{{Sarna|Draconis_Combine|Draconis Combine}}</center>
+|side3=
+|side4=
+|commanders1=*{{Sarna|Lieutenant_General#Armed_Forces_of_the_Federated_Suns|Leftenant General}} {{Sarna|Wallace_Glynn|Wallace Glynn}}
+*{{Sarna|Colonel}} Jin-sung Hernandez
+*Colonel [[Adam Crowe]]
+*Colonel Colin Davis
+|commanders2=*{{Sarna|Colonel#Draconis_Combine_Mustered_Soldiery|''Tai-sa''}} Yeong-Su Hwan
+*{{Sarna|Lieutenant_Colonel#Draconis_Combine_Mustered_Soldiery|''Chu-sa''}} [[Yoshiro Hayasaka]]
+*''Chu-sa'' Dmitriy Votyakov
+*''Magna Dominus'' [[Arlowe Sheffield]]
+|commanders3=
+|commanders4=
+|forces1=*{{Sarna|4th_Federated_Suns_Lancers|4th Federated Suns Lancers}} {{Sarna|Inner_Sphere_military_structure#Light_Combat_Team|LCT}}
+*{{Sarna|1st_Crucis_Lancers|1st Crucis Lancers}} {{Sarna|Inner_Sphere_military_structure#Regimental_Combat_Team|RCT}}
+**1st {{Sarna|Inner_Sphere_military_structure#Battalion|Battalion}}
+**3rd Battalion
+**2nd Armored {{Sarna|Inner_Sphere_military_structure#Regiment|Regiment}}
+**2nd Infantry Regiment
+**5th Infantry Regiment
+**3rd Artillery {{Sarna|Inner_Sphere_military_structure#Company|Company}}
+**1st Aerospace {{Sarna|Inner_Sphere_military_structure#Wing|Wing}}
+**2nd Aerospace {{Sarna|Inner_Sphere_military_structure#Wing|Wing}}
+*[[Crowe's Bloody Buccaneers]]
+**1st Battalion
+***Battle Company Alpha
+*Davis's Marauders
+|forces2=*[[20th Benjamin Regulars]]
+*{{Sarna|2nd_Benjamin_Regulars|2nd Benjamin Regulars}}
+**2nd Battalion
+**17th Benjamin Guards
+***1st Battalion
+**Shannon's Vanguards
+***2nd Battalion
+**War Shrikes
+***77th {{Sarna|Inner_Sphere_military_structure#Squadron|Squadron}}
+***101st Squadron
+*{{Sarna|19th_Galedon_Regulars|19th Galedon Regulars}}
+**2nd Battalion
+**91st Galedon Regulars
+***3rd Battalion
+**177th Heavy Armor
+***2nd Battalion
+**33rd Aerospace Wing
+***41st Squadron
+*''[[Cohors Catēnae]]''
+|forces3=
+|forces4=
+|casual1=
+|casual2=
+|casual3=
+|casual4=
+}}

@@ -1,0 +1,184 @@
+SOURCE URL: http://battletechlive.wordpress.com/2009/06/05/battlemech-design-options/
+CAPTURE: 20090831205906
+
+BattleMech design options. « Battletech Live 
+
+ Battletech Live 
+
+ Online, Turn-Based Battletech – Development Logs
+
+ Home 
+
+ About 
+
+ Getting Started 
+
+ Milestones 
+
+ BattleMech design options. 
+
+ Other than breaking things in Battletech Live and fixing other things, I’ve been looking at design options for various units. I’ve started with Atlas.
+
+ Illustration of the original FASA Atlas model.
+
+ An Atlas in use in Classic BattleTech.
+
+ Atlas from MechCommander 2
+
+ The original Atlas is a little chunky, but still a good design.  The pewter model is nice but in some ways, still seems like a collection of boxes piled together.  The model used in MechCommander 2 is extremely plain, as most of the models are, and uses the paint scheme to make it appear to have more detail than it really does.  The first picture below is a drawing I found of an Atlas that has been heavily redesigned.  While this is an excellent picture, I think it’s a little too far separated from the original Atlas.  I might make something like this available to the later time periods, but not to the early years.  The next picture is the lower half of a Kodiak.  I think that they’re similar enough that this could serve as a workable style element for Atlas.  I like the angular look to it.  The third is a Mad Cat made with Google Sketchup.  This is probably fairly typical for polycounts.
+
+ A very advanced redesign of an Atlas.
+
+ Lower half of a Kodiak as drawn for MechWarrior 4.
+
+ Mad Cat
+
+ When all said and done, I’m hoping that the look and level of detail will be similar to the following:
+
+ June 5, 2009 - 
+
+ Posted by 
+ Charles Shoults | 
+ Model Rendering Tests |
+ |
+ No Comments Yet 
+
+ No comments yet.
+
+ Leave a comment
+
+ Click here to cancel reply. 
+
+ Name (required) 
+
+ E-mailE-mail (required - will not be published) 
+
+ Website 
+
+ XHTML: You can use these tags: <a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <pre> <del datetime=""> <em> <i> <q cite=""> <strike> <strong> 
+-->
+
+ Notify me of follow-up comments via email. 
+
+ « Previous | Next » 
+
+ About 
+
+ Battletech Live is the child project of Charles R. Shoults, a Creative department System Administrator in Sidney, Nebraska.  The project came about one day in 2006 during a chat session with an old friend in Oklahoma City.  Chris Butler and Charles Shoults were friends and former roommates and discussion moved toward finding a way to play the table top Battletech game even though High School friends now lived in different states.
+
+ Development began using Visual Studio 2005 from Microsoft and written for Visual Studio.  battletech.cshoults.com was created, hosted by Jatol.com and widely-used discussion forum was created for all persons involved to keep contact and share ideas.  Progress was made up to the point of having a working map, on which a 2D marker could be moved around and the range between hexes determined.  However, the project was eventually suspended, in part due to frustration over the limitations of the platform and also to the destruction of Jatol and the disappearance of it’s owner.  Now, without a home, the developer and creative consultants went into theory mode all wanted a way to remove the operating system from the equation.  Relying on .NET Framework and problematic updates just didn’t work.  A way needed to be found to open up the idea to Linux and Mac users as well as having an Internet-connected application for low-bandwidth environments.
+
+ About a year later, information about Adobe Air began to surface and the capabilities of Flash and Flex Builder began to rejuvinate the project.  Design work resumed as a basement project of a home server and was eventually moved to a registered domain and became http://www.battletech-live.net 
+
+ Categories
+
+ Select Category 
+ General 
+ Model Rendering Tests 
+ Project Development 
+
+ Pages
+
+ About 
+
+ 1. Flash Front End 
+
+ 2. Database Connections 
+
+ 3. Graphics Engine 
+
+ 4. Notifications 
+
+ 5. Mercenaries 
+
+ Opener 
+
+ Getting Started 
+
+ 1. The Registration Process 
+
+ 2. Logging In 
+
+ Milestones 
+
+ Blogroll
+
+ Catalyst Game Labs, Classic Battletech 
+
+ Facebook Group 
+
+ MechWarrior: Living Legends Total Conversion 
+
+ Game
+
+ Battletech Live 
+
+ MechWarrior: Living Legends 
+
+ Meta
+
+ Log in 
+
+ Entries RSS 
+
+ Comments RSS 
+
+ WordPress.com 
+
+ June 2009 
+
+ S 
+ M 
+ T 
+ W 
+ T 
+ F 
+ S 
+
+ « May 
+
+ Jul » 
+
+   1 2 3 4 5 6 
+
+ 7 8 9 10 11 12 13 
+
+ 14 15 16 17 18 19 20 
+
+ 21 22 23 24 25 26 27 
+
+ 28 29 30 
+
+ Archives
+
+ August 2009 
+
+ July 2009 
+
+ June 2009 
+
+ May 2009 
+
+ April 2009 
+
+ March 2009 
+
+ February 2009 
+
+ January 2009 
+
+ December 2008 
+
+ Catalyst Game Labs 
+
+ Are Kids Interested In Pencil and Paper RPGs? August 25, 2009 Right out of the gate I’d like to apologize for my pontification. I’m not that guy, as I tend towards wanting to simply make and play cool games. So if you’re like me and tend not to like such soap-boxery…I hope you’ll bear with me, as I feel driven to post my thoughts on this [...] Randall Bills 
+
+ Blog Stats
+
+ 1,196 hits
+
+ Site info
+
+ Battletech Live 
+
+ Theme: Andreas04 by Andreas Viklund . Blog at WordPress.com .

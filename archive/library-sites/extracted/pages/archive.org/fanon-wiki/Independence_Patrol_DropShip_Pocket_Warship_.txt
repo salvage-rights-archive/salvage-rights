@@ -1,0 +1,96 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Independence_Patrol_DropShip_(Pocket_Warship)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-12-16T00:53:52Z)
+TITLE: Independence Patrol DropShip (Pocket Warship)
+
+[[File:DropShip.png|thumb|right|300px]]
+{{InfoBoxDropShipCustom
+| name = '''Independence Patrol DropShip (Pocket WarShip)'''
+| Designer = Giovanni Blasini
+| manufacturer = Niops Association
+| Use = Modular / Space Superiority Vessel / Armed Escort Vessel / Orbital Fire Support Vessel 
+| Type = Military Spheriod
+| Tech Base = Inner Sphere (Experimental) / [[Primitive Technology|Primitive]] 
+| Introduced = 2243 / 3145
+| Mass =  6,000 tons
+| Structural Integrity = 30
+| Length = 
+| Width =
+| Height = 
+| Drive System = Saturn Power Plant
+| Safe Thrust = 2
+| Maximum Thrust = 3
+| Fuel = 200 tons (3,750)
+| Burn Rate = 1.84 per burn day
+| Armament = 
+*12 x SubCapital Laser 1
+*4 x Piranha SubCapital Missile Launchers
+*6 x Binary Laser (Blazer) Cannon 
+*24 x Primitive Small Lasers 
+| Armor = Primitive Aerospace Armor  
+| Crew = 3 officers <br> 3 enlisted/non-rated <br> 5 gunners <br> 46 bay personnel
+| Passengers = None
+| Heat Sinks = 298 (Single)
+| BV (1.0) = ???
+| BV (2.0) =  4,353
+}}
+
+==Description==
+The ''Independence''-Class Patrol [[DropShip]] is a Primitive DropShip built for the Niops Association Militia.  Intended to bolster the defense of the [[Periphery]] nation, using what technologies the now technologically lagging [[Niops Association]] can get their hands on.
+
+The Class was built follow up on their smaller modified [[NMS Saturn Patrol DropShip|''Saturn''-Class Patrol DropShip]]s as a larger and more potent combatant.
+
+===Development===
+Wanting a more heavy-duty combatant than their revamped ''Saturn'' class patrol ships, the Niops Association put forth an RFP for a new combat DropShip.  The original goal was a baseline armored vessel with modular mission pallets that could be swapped out, allowing the ship to function as an escort carrier, Pocket WarShip, or marine transport.  Intending to simplify their manufacture and logistics, NAM requested the design be based around the same drive system as the smaller Saturn, assuming that the resultant vessel would be either 2000 tons, and capable of 1.5-2.5 Gs of thrust, or 3000 tons, and capable of 1-1.5 Gs of thrust.
+
+That...was not the result.<br>
+
+Instead, the resulting design proposed by the Niopian Belters, in conjunction with the Project Workshops, would mass 6000 tons, requiring use of two Saturn-class drive systems to manage 1 G of cruising thrust, and looking like a ''Vincent'' class corvette's "mini-me", but also far more capable than a smaller vessel would be.
+
+The following is stats for Militia's Pocket WarShip variant.
+
+==Background Information==
+This ship and it's variant were created by Giovanni Blasini for his book of his [[The Adventures of the Beer Keg of Science!]] in the fan universe, the [[:Category:The Administrator AU|Administrator (AU)]].
+
+==Weapons and Equipment==
+With no interest in force projection beyond their own system, the Independence class is, as with the smaller Saturn, a primitive DropShip, lacking any form of [[KF boom]].  At 6000 tons, it's five times the baseline mass of the Saturn, but bears a number of resemblances, including the primitive small laser mounts, though the primitive AC/5s have been finally replaced by blazer cannons.  Cargo is a respectable 222 tons, with 200 tons of fuel allowing for extended deployments.  Crew accommodations are significantly better than the ''Saturn'' class, much to the relief of their crews.  The ship's hull is protected by 108 tons of Primitive Aerospace Armor, with even spread of protection in each of it's facing firing arc with slight increase armor in the nose. 
+
+The Pocket WarShip's loadout includes mission modules carrying four Piranha launchers, backed by ten missiles each, and twelve SCL/1s.  Additional power distribution and cooling systems attempt to handle the load of these systems, but fall short, meaning that a Independence captain would sometimes be forced to choose whether to use his chaser point defense and anti-fighter weapons, or refrain from firing one quarter-arc's worth of sub-capital weaponry.
+
+===Weapon Placement===
+*;Nose :  x1 Piranha SubCapital Missile Launcher (10 Missiles),x1 SubCapital Laser, x1 Binary Laser (Blazer) Cannon, x4 Small Lasers
+
+*;Forward Right/Left Sides : x1 Piranha SubCapital Missile Launcher (10 Missiles),x1 SubCapital Laser, x1 Binary Laser (Blazer) Cannon, x4 Small Lasers
+
+*;Aft (Rear) Right/Left Sides : x1 Piranha SubCapital Missile Launcher (10 Missiles),x1 SubCapital Laser, x1 Binary Laser (Blazer) Cannon, x4 Small Lasers
+
+*; Aft : x1 Piranha SubCapital Missile Launcher (10 Missiles),x1 SubCapital Laser, x1 Binary Laser (Blazer) Cannon, x4 Small Lasers
+
+==Cargo==
+*Bay 1:  Small Craft (1)         1 Door       
+*Bay 2:  Cargo (200 tons)        1 Door 
+
+==Notes==
+*Tech Rating/Availability: D/X-X-X-X 
+*Escape Pods: 4 / Life Boats: 4
+*Total Cost Per Ship : 245,349,440 C-bills
+
+==Variants==
+There are number of ''Independence'' Class variants 
+
+*;'''Independence'''-Class Patrol DropShip (Escort Carrier) : This version of the ''Independence'', operates like Aerospace Carrier. Engineers increased it's small craft compliment to 2, increases its fuel capacity to 200s, a fighter bay with 18 fighters also added. Carrier version drops the [[SubCapital]] Lasers 1 while retaining the remain of the ship's weaponry. The ship's heatsinks are decrease to 120. BV (2.0)=3,806<ref>[https://bg.battletech.com/forums/aerospace/independence-class-patrol-dropship-ngoverse-the-administrator-adjacent/msg1604417/#msg1604417  BG.Battletech Post for Light Armor variant of the Independence-Class DropShip (Escort Carrier).]</ref>
+
+*;'''Independence'''-Class Patrol DropShip (Marine Transport) : Retains the Escort Carrier's full compliment of weapons, it's fighter capacity is reduced to 6, while increasing smallcraft capacity to 6. This is to make room for 84 marines. BV (2.0)=3,988<ref>[https://bg.battletech.com/forums/aerospace/independence-class-patrol-dropship-ngoverse-the-administrator-adjacent/msg1604419/#msg1604419  BG.Battletech Post for Light Armor variant of the Independence-Class DropShip (Marine Transport).]</ref>
+
+==Image Note==
+*Image use is not canon image of the ''Independence''-Class DropShip, this is a generic image. The vehicle is spheroid (rounded) style ship, where the similarities end.
+
+*States Note: Original posting of this ship, the ship's tonnage was incorrectly entered, with both subcapital weapons not included in it's firing arcs. If a recreation of the ship's stats is done, there is expectancy of the tonnage and battlevalue changes.
+
+==References==
+<references />
+
+==External Links==
+*[https://bg.battletech.com/forums/aerospace/independence-class-patrol-dropship-ngoverse-the-administrator-adjacent/msg1604417/#msg1604417 Original posting of Independence-Class Patrol DropShip on Bg.Battletech.com's forums]
+[[Category:Works by Giovanni Blasini]]
+[[Category:The Administrator AU]]
+[[Category:DropShipsCustom]]

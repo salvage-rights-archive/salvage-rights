@@ -1,0 +1,104 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Blender_Battletech_(Game)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-03-20T21:06:42Z)
+TITLE: Blender Battletech (Game)
+
+[[File:Blender Battletech - Start Screen.jpg|right|380px]]
+{{InfoBoxProduct
+| image               = 
+| Series Name         = Blender Battletech
+| type                = Computer Game <br> 3D PC Computer 
+| author(s)           = Pickledtezcat
+| primarywriting      = Pickledtezcat
+| Fan Sourcebooks     = 
+| No# Books in series = 
+| Fan Stories         = 
+| Source Hyper Link   = [https://drive.google.com/file/d/1uG_gv_SjJ5QVvRos-RHWsjaCgl665sQ-/view?usp=sharing Download Link 1 (Wiki)]<br>[ Original Download Site]
+| First Published     =2015
+| content             = Blender Language Mech Combat Simulator for the Personal Computer
+
+| era                 = [[Succession Wars Era]]<br>[[Clan Invasion Era]]
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Overview</u>==
+'''Blender Battetech''' is a Free [[BattleTech]] First Person simulator / Arcade style game for the PC.  Blender-based software, this is a game gives the user a arcade style combat, piloting limited array of classic BattleMechs per faction.
+
+Originally conceived by Pickledtezcat, this game was a learning project as he learned how to write in the Blender programing language.
+
+The game is a one-person combat game, where you pilot a Mech. Graphics are dated, but game remains very playable for enthusiasts of the genre. 
+
+This article is only note of game and lists it's basic features.  This game still works as of Windows 10.  Links to the game are provided in the info box above or from the original source page.
+
+[[File:Blender Battletech - Battle between medium mechs.png|thumb|Battle between two medium sized BattleMechs, third person view]]
+
+----
+==Gameplay==
+Player is teamed with one AI / Ally Mech, usually fights 2 to 4 Mechs together.
+
+A player call in airstrike to hit a targeted Mech which too much for them to handle.
+
+More damage inflicted gains more points until destroyed. Once opposing Mechs are destroyed, game score is displayed and you can choose continue to progress through missions.  High Levels allows the player to be assigned to [[Star League Technology]] level opponents. Where slight more advanced technology can be found on their and your 'Mechs.
+
+----
+==<u>How it Works and Game Play</u>==
+Game loads, the player chooses a faction to fight for; Federated Suns, Capellan Confederation, Draconis Combine, Free Worlds League, Lyran Commonwealth, and Mercenaries.  Each faction has certain BattleMech designs they may choose from which is specifically catered to that faction.
+
+They then choose which planet to fight for, they are then randomly assigned to 'Mech.
+
+The cockpit gives you radar, weapons selection to toggle through, view port to see through, damage diagram for your 'Mech and targeted enemy Mech.
+
+----
+==Basic Controls==
+[[File:Blender Battletech - Raven in My Sites.jpg|thumb|Cockpit view in a BattleMech with Head Up Display.]]
+===Steering===
+A BattleMech is controlled by the following keyboard controls; "W" - Forward, "A" - Turn Left, "D" - Turn Right, "S" - Stop, and "X" - Backup, "Spacebar" - Jump (if equipped)
+
+Mech's torso may be turned by using the Mouse.  "F" - Straightens Mech out to move towards that direction you are facing.
+
+===Weapons=== 
+*<u>Weapon Selection</u> : Mouse Left Button - Toggles through weapons on the 'Mech. 
+
+*<u>Firing Selected Weapon</u> : Mouse Right Button - Clicking will fire the weapon.<br>(If a weapon selection has more than one assigned to it. A player may fire 2nd weapon after discharging/firing the first one.)
+
+==Damage==
+As Mech takes damage, you take first armor damage. If enemy weapons are strong enough, you will get alerts of internal damage and possibly critical hits causing weapon destroyed, malfunction, possibly critical component ([[Gyro]], [[Fusion Engine|Engine]]), which usually has limited tolerances to damage and will result in the destruction of the 'Mech.
+
+==Other Features==
+*Ejection - This features allows the player to view the battlefield while descending from ejection seat. While doing so player can turn and few the AI continue to fight. Pressing the "E" button will allow you to eject.  *Note* This feature was not fully finished, the player views once landed are limited and not necessary able to see battle.
+
+*Air Support - When in a situation where you are desperate straights and at a disadvantage, a player can call in air support.  By pressing F1 Key a radio static sound will be heard and a conventional fighter or Helicopter will attack the enemy force.  It will do so as long it's not shot down.    This can be done even if the pilot has ejected or their 'mech been knocked down. 
+
+*Ending the Game - By typing the (Esc button).
+
+==<u>Note</u>==
+Blender BattleTech came in 5 versions (technically 6, not published). The game was never fully completed, functional enough for a player to use.
+
+The author of the game prior moving on to different learning project had begun attempting to make [[Land-Air Mech]]s to work in the game.  Models were display at one point, but feature wasn't completed.
+
+==Gallery==
+<gallery orientation="square" widths="185" columns="4">
+Blender Battletech - Allied 63R UrbanMech.jpg|thumb|''UrbanMech''
+Blender Battletech - Atlas on the rampage.jpg|''Atlas'' Assault 'Mech
+Blender Battletech - Grasshopper.jpg|''Grasshopper''
+Blender Battletech - Griffen.jpg|''Griffin ''(In combat)
+Blender Battletech - Damaged TDR-5E Thunderbolt.JPG|Thunderbolt (Damaged)
+Blender Battletech - OSR-2C Ostroc.JPG|''Ostroc''
+Blender Battletech - Locust.JPG|LCT-1S ''Locust'' Light 'Mech
+Blender Battletech - Longbow.JPG|''Longbow'' Firesupport 'Mech
+Blender Battletech - PHX-1 Phoenix Hawk in my sights.JPG|''Phoenix Hawk'' Medium BattleMech
+Blender Battletech - TDR-5SE Thunderbolt.jpg|''Thunderbolt'' (Climbing a hill)
+Blender Battletech - RFL-3N Rifleman.JPG|''Rifleman''
+Blender Battletech - Valkyrie.JPG|Valkyrie Light 'Mech
+</gallery>
+
+==External Links==
+*[https://drive.google.com/file/d/1uG_gv_SjJ5QVvRos-RHWsjaCgl665sQ-/view?usp=sharing Download Link 1 (Wiki)]<br>[ Original Download Site]
+*[https://gamejolt.com/games/blender-battletech/76068 Gamejolt game page for Blender BattleTech]  
+*[https://www.youtube.com/watch?v=5E-vw9HBZ2k&feature=youtu.be Youtube tutorial for Blender BattleTech]
+
+[[Category:Fan Computer Game Groups]]
+[[Category:Works by Pickledtezcat]]
+[[Category:Fan Video Games]]

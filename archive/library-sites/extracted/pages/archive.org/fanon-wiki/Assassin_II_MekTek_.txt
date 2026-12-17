@@ -1,0 +1,37 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Assassin_II_(MekTek)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-08-24T23:52:10Z)
+TITLE: Assassin II (MekTek)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[File:Assassin Medium BattleMech (MW5).png|300px]]
+| name = Assassin II
+| designer = [[MekTek]]
+| manufacturer = [[Maltex Corporation]]
+| model = 
+| class = Medium
+| mass = 45 Tons
+| chassis = 
+| armor = 
+| engine = 
+| speed =  km/h
+| jumpjets = none
+| armament = 
+*4 x [[Medium Pulse Laser]]s
+*2 x [[SRM-4]]s
+*1 x [[LRM-10]] with [[Artemis IV]]
+*1 x [[Laser Anti-Missile System]]
+| BV (1.0) = N/A
+| BV (2.0) = N/A
+}}
+==Description==
+The '''''Assassin II''''' is the result of a [[Federated Suns]] specification calling for a "quick strike harasser unit". The [[Maltex Corporation]] proposed a major redesign of their older ''[[Assassin]]'' chassis, the resulting BattleMech exceeded all expectations and has started to see use as a counter to the stealth technology employed by the [[Capellan Confederation]].
+
+==Armament==
+
+==Variants==
+
+==Bibliography==
+[[MechWarrior IV: Mercenaries]] MekTek ''MekPak'' Expansion
+
+[[Category:BattleMechsCustom]]

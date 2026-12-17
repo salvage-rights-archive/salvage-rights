@@ -1,0 +1,60 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Wiki_Content_Guide
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-11-30T17:08:36Z)
+TITLE: Wiki Content Guide
+
+[[File:Wiki Content Guide (Cover Art).png|frameless|right|400px]]
+=='''Overview'''==
+
+This Article is provides Links to various Templates and Help Pages help you add content to the wiki.  This is arranged per articles.  This is a guide for those whom may not have used a wiki before.  This is not forums, but more complicated arrangement.  Wiki can have links within the wiki self linking to other parts of story or related article pages.<br><br><u> As rule of thumb</u>, it's best to look at existing articles related to what you wish to post here see what style they used. A editor (you) can make a copy of existing article open the editor, highlight entire thing.  Copy it.  Create your own article, clear out the old content fill in your own.   Just don't '''Save''' over a existing article layout.
+ 
+The Index Below has List of type articles created on the wiki.  Allowing first time users or old ones better guide their intended efforts with better easy.
+
+It is incomplete, using existing articles maybe advisable as long as old information is cleared out. 
+ 
+----
+=='''Index'''==
+==='''<u>How add a Fan Story</u>'''=== 
+
+*; Summary: ''Fan Fiction is arranged depending on their intended length.'' ''Stories are categorized on wiki as:''<br><br>'''Short Stories''' - This is a story that self-contain and can fit on one page.<br><br>'''Regular Story - Index Page & Chapter Pages''' - This is primary style of story/fiction layout. Index page is where you describe what your story is about, who author is and other associated information. With this type story layout essentially story is spread out by pages that act as chapters with a Index page, the Main page which has wiki links to each chapter/page. Each chapter page has it's own link to following chapter/page.<br><br>Process adding the story you intend to post.  The wiki provides help / templates that may be copied and be modified by the author. Seen below. Following is the how to create a page for a fan story here. It's recommended to open second tab containing the template if you wish make page then copy it. Or move other parts over when your ready.  This is a basic guide.
+
+---- 
+===='''<u>How add a Short Story</u>'''==== 
+*; Steps to Making a Short Story : ''1) Go to link make a copy a Short Story Template''<br><br> ''2) Go to the Search icon (Spy Glass) on upper right of the screen''<br><br>3) ''Type name of the story you intended to make.'' <<Note: Beware of other stories that reside on the wiki, it's recommended to have unique name or Has own characteristics - Example: The Challenge (MechWarrior MisAdventure)>><br><br>4) ''Once name is entered (Click return) the wiki will show the <u>Search Results</u>. The wiki will give option to create the story / article.'' Example: Create the page "The Challenge" on this wiki! See also the search results found.<br><br>5) ''Copy and Paste the Template if you choose to use one into the new;y made page.''<br><br>6) ''Remember add category for Short story to this page so it's findable by the server.'' <nowiki>[[Category:Short Story]]</nowiki><br><br>''7) ''Save Story by pressing save button on the bottom right.  If you wish see how looks like before saving, press the Preview button (Eyeball) on left side.''
+
+---- 
+==== '''<u>Regular Story Chapter Instructions</u>''' ====
+*; Steps to Making a Regular Story (Index page and chapter pages) : 
+
+*''1) Make a index page first. Go to link make a copy a Template for Fiction Index Page (Main Story Page). Make copy of this page, you do not need to edit this page to make a copy.  Just high light and copy.''
+
+*''2) Go to the Search icon (Spy Glass) on upper right of the screen''
+
+*3) ''Type name of the story you intended to make.'' <<Note: Beware of other stories that reside on the wiki, it's recommended to have unique name or Has own characteristics - Example: Never Ending Battle (War Saga)>>
+
+*4) ''Once name is entered (Click return) the wiki will show the <u>Search Results</u>. The wiki will give option to create the story / article.'' Example: Create the page "Never Ending Battle (War Saga)" on this wiki! See also the search results found.
+
+*5) ''Copy and Paste the Fiction Index Page Template if you choose to use one into the newly made page.''
+
+*6) '''''Customization!''', This is where you make your article unique.  Add the author's name, summary what story is about.  Perhaps mention when how close to canon it is, if it's it's own Alternate Universe vs being story in canon universe and it doesn't change anything.  You can add Pictures, while are not mandatory, but having one (please get permission or change picture with story's name on it for copyright sake. Please see [[Wiki Posting Pictures Guide]])''
+**6a) Chapter Links (aka page per chapter) : Each Index page should have in order list links for a reader to go to each chapter/pages. Links show in the template are meant to be changed.  Full name of the story is not necessary but it's important to keep them in order.  Typically a hyphenated version of the name of story is used following by number of the chapter it represents.  For Example: For "Never Ending Battle (War Sage)", individual chapter pages should be named NEBWS-1, NEBWS-2.  These pages will be created same way as index pages are made. When ready, begin posting chapters.  Click the first chapter of the story's main page and it will open up first.  <u>Remember</u>: you must try keep chapter arrangements in order keep the story as big as regular story together and make sense.
+**6b) Add Categories! Remember to add  Categories: Works by (Author Name), Index to Fan Fiction Story, and Fan Fiction.  These categories are important for stories to be found on wiki.
+
+*7) '''Preview it''', Using the eye ball at bottom of the editing page. Check out there no problems or typos you wish not to publish.  The page can be edited once created, but its better catch these before going.
+**7a) '''Fandom Spacing Issues''', This is when there section that are indented. This a Space before beginning of a paragraph, the code the wiki will encapsulate the effect section in a box. Which is not very attractive to read, may look like there problem with page. Simple solution is remove space in front beginning of each word, letter, section that has space at beginning of it.  This only happens at the BEGINNING of a paragraph. HOWEVER this effect can be useful should you have a section that needs to stand out.  Wiki code has VERY LIMITED means of making text stand out. Mobile view that phone users or casual users may be using may not see this effect of leaving space in front of words. It's strongly discourage removing any spacing in front of beginning text.
+
+*8) '''Save it''', Once done or want save it for now.  Click '''Save''' button bottom right. 
+
+*9) '''Check those Links!''', Remember you want make page connect to the next page. Remember check spelling of the next page chapters or any important links.  FANDOM code will preview possible links if you do <nowiki>[[(title of page)</nowiki> without having extra double brackets at end. These will be added if you choose a chapter.
+
+*<u>Options </u>: 
+*; Chapter Art: Story is not limited to text alone. The template does not show means adding picture.  Please try to use existing wiki art before you upload normal art from a [[canon]] or Fan sources. The Wiki tries<u> very hard</u> respect the original artist.  Art / Pictures already found on wiki have been loaded up with permission of the original art or created by the editor themselves.<br><br> Chapter art for the story, can have links hidden in them to save on adding name story
+*; Links to Supportive Resource / Related Pages : You may have made stats for a unique variant or all together new sort Mech/vehicle/etc related to your story! So you can add link to that profile of what your story has featured in it.  Record Sheets in PDF form can be uploaded to the wiki.  However, you have becareful how you set it up. It can be tricky, in some cases the PDF may automatically pop open or download.  Some people may find this undesirable.
+----
+====='''<u>Fan Stories / Chapters Page Temples</u>'''=====
+----
+===Templates===
+[[:Help:CreateFictionIndexPage|Template for Fiction Index Page (Main Story Page)]]<br>
+[[:Help:CreateStoryChapterPage|Template for Story Chapter Pages (Chapter Pages)]]
+
+----
+[[Category:Wiki Reference]]

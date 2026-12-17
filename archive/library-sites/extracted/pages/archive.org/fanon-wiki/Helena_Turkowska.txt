@@ -1,0 +1,43 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Helena_Turkowska
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-07-03T06:59:33Z)
+TITLE: Helena Turkowska
+
+{{Character infobox 
+|image       = [[File:Helena Turkowska.png|250px]]
+|name        = Helena Turkowska
+|alias       = Frostbite
+|age         = 83
+|birth       = 2991
+|death       = 3077
+|home        = Arcturus
+|gender      = Female
+|eyes        = Blue
+|hair        = Blonde
+|height      = 
+|profession  = MechWarrior, Mercenary Commander
+|mech        = FS9-A ''Firestarter''<br/>SHD-2Hb ''Shadow Hawk''<br/>VTR-9D ''Victor''
+|position    = Mercenary Officer
+|affiliation = House Turkowska<br/>Mercenary (Lyran Commonwealth)
+|unit        = [[Turkowska’s Lifeguard Irregulars]]
+}}
+
+'''Helena Turkowska''', callsign '''''Frostbite''''', was the founder of the [[Turkowska’s Lifeguard Irregulars|Lifeguard Irregulars’]] and the elder sister of [[Aira Turkowska|Aira]]. A textbook MechWarrior, Helena was a top student of [https://www.sarna.net/wiki/The_Nagelring The Nagelring] and undoubtedly her father’s favorite daughter which led to a significant rift between herself and her younger sister. After serving four years with the [https://www.sarna.net/wiki/13th_Lyran_Guards 13th Lyran Guards], Helena would go on to found the mercenary company that would bear her family’s name.
+
+==Biography==
+===Early Life===
+
+
+==BattleMechs==
+Helena was most famously known for piloting a [https://www.sarna.net/wiki/Victor VTR-9D ''Victor''] for the majority of her time as commanding officer of the Irregulars. However, she often cited her decision to pilot the ''Victor'' more out of practice as a commanding officer and instead preferred her heavily customized [https://www.sarna.net/wiki/Catapult CPLT-C1 ''Catapult'']. She was also known to have piloted a [https://www.sarna.net/wiki/Firestarter FS9-A ''Firestarter'']
+
+==Positions==
+{| align="center" border="1" cellpadding="5" style="border-collapse:collapse; width:70%"
+|- 
+| align="center" width="220" | '''Preceded By'''<br/>N/A
+| align="center" width="220" | '''CO of [[Turkowska’s Lifeguard Irregulars]]'''<br/>3015 - 3067
+| align="center" width="220" | '''Succeeded By'''<br/>[[Natalia Turkowska]]
+|-
+|}
+
+[[Category:Characters]]
+[[Category:Articles by ChibiPotatoes]]

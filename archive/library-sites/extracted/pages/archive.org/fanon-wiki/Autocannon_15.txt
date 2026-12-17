@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Autocannon/15
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:28:54Z)
+TITLE: Autocannon/15
+
+{{SarnaFanon}}
+{{InfoBoxWeaponCustom
+| image=
+| name=Autocannon 15
+| Designer = Kronos Riker
+| Type=Ballistic
+| Tech Base=Inner Sphere
+| Year Availability=Unknown
+| Heat=5
+| Damage=15
+| Minimum Range=-
+| Short Range=4
+| Medium Range=8
+| Long Range=12
+| Tons=13
+| Critical Slots=9
+| Ammo Per Ton=7
+| Cost (unloaded)=250,000
+| Ammo Cost (per ton)=8,000
+| BV (1.0)=178
+| BV (2.0)=
+}}
+
+==Description==
+A logical expansion to the lists of auto cannons available, these
+auto-cannons are a compromise of the Class 10 and Class 20 units. These
+units have better range than the Class 20 units, but are more powerfull
+than the class 10 units.
+
+
+==References==
+[http://www.solaris7.com/Fiction/FictionInfo.asp?ID=784 www.Solaris7.com]
+
+
+
+[[Category:WeaponsCustom]]

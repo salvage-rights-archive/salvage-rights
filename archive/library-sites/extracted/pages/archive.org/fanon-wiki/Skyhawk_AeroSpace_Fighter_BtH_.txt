@@ -1,0 +1,66 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Skyhawk_AeroSpace_Fighter_(BtH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-12-11T03:56:24Z)
+TITLE: Skyhawk AeroSpace Fighter (BtH)
+
+{{InfoBoxASFCustom
+| image = [[File:Aerospace Fighter (Wing Type - Generic Papercraft).png|191px]]
+| designer = master arminas 
+| name = Skyhawk
+| manufacturer = Pinard Protectorate Limited
+| model = 
+| Class = Medium
+| Tech Base = Inner Sphere
+| Introduced = 2575/3025
+| mass = 50
+| structural integrity = 8
+| frame = Standard Chassis<br>'''<u>Armor</u>'''<br> <u>Nose</u>:50<br> <u>Left/Right Wings</u>:50<br> <u>Aft</u>: 42<br> 
+| power plant = 300 [[Fusion Engine]]<br>Cruise = 8<br>Flank = 12<br>
+| Fuel = 5 tons
+| armament = <u>Weapons</u>:
+* 1x [[Large Laser]]
+* 4x [[Medium Laser]]s
+| communications system = Unknown
+| tracking & targeting system = Unknown
+| heat sinks = 12 [[Heat Sinks]]
+| BV (1.0) = 993<ref>[https://forums.spacebattles.com/threads/by-the-horns-a-battletech-alternate-universe.261450/page-187?post=80711893#post-80711893 Original Stats for the Skyhawk Fighter on Space Battles.com]</ref>
+| BV (2.0) = 1175
+}}
+
+==Description==
+The '''''Skyhawk''''' is Medium Fighter originally built by [[Taurian Concordat]] piror to to break out of the [[Reunification War]]. These modest fighter aircraft were best of the Taurian armed forces aerospace forces.  Like many military units produced by the Concordat during this era, the factories Pinard Protectorate Limited on Perdition and Organo would cease production by damage or lost/purged to prevent the designs falling into enemy hands, namely the [[Star League]].    
+
+
+The fighter was created as part of Alternate Universe, [[By the Horns]] written by master arminas.
+==Weapons and Equipment==
+The sturty fighter powered by a 300-Rated Fusion Engine, giving it maxmium speed of 12. The fighter is protected by 12 tons of [[Standard Armor]], which is evenally place in fronts and wing sections. The aft section is given slight less but still adequete armor protection.
+
+Engineers of Pinard Protectore Limited choose go with all energy weapons layout, mounting the long range Large Laser in the nose, while giving each wing section two Medium Lasers each. 
+
+==Game Stats Breakdown==
+Tech Rating:       Tech Rating: D/C-E-D-D<br>
+Total Cost:        2,725,625 C-Bills (BV1) / 2,724,375 C-Bills (BV2)<br>
+Battle Value:      993 (BV1) / 1175 (BV2)<br>
+Cost per BV:       2,744.84<br>
+Weapon Value:      1,532 (Ratio = 1.54)<br>
+Damage Factors:    SRV = 15;  MRV = 3;  LRV = 0;  ERV = 0<br>
+BattleForce2:      MP: 8,  Armor/Structure: 5 / 0<br>
+
+==Notes==
+The original stats for the fighter were created using Heavy Medal Aero, which does not follow current rules.  Stats listed here may vary.<br>
+
+Picture used for the Skyhawk is a generic fighter picture used for the article. There is no existing art work for the it.<br>
+
+==External Links==
+*[https://forums.spacebattles.com/threads/by-the-horns-a-battletech-alternate-universe.261450/page-187?post=80711893#post-80711893 Space Battles.com / Forum posting of the ''Skyhawk'' Medium Aerospace Fighter, with stats revamped.]
+
+==Download Links==
+*[https://drive.google.com/file/d/1JQkFXUJgXwlzc8t6Pz8r09vSjj353_Ha/view?usp=sharing Record Sheet Link - Skyhawk Aerospace Fighter (BV2)]
+*[https://drive.google.com/file/d/1dBFOmeBFOxlMczkaScfYlTRvVhG2ICre/view?usp=sharing MegaMek File Link - Skyhawk Aerospace Fighter (BV2)]
+
+==References==
+*[[BtH100|Chapter/Page 100 - Notes it being reintroduction into production]]
+<references/> 
+
+
+[[Category:AeroSpace FightersCustom|Skyhawk Aerospace Fighter]]
+[[Category:Works by master arminas]]

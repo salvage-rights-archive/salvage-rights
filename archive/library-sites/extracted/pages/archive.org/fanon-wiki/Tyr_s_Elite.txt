@@ -1,0 +1,64 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Tyr's_Elite
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-03-12T22:07:55Z)
+TITLE: Tyr's Elite
+
+{{SarnaFanon}}
+{{infoBoxMercUnit
+| image     = 
+| unitname  = Tyr's Elite
+| year      = 3081
+| commander = Lord Arryon
+| jumpships = 4
+| dropships = 16
+| aero      = 2 Wings
+| armor     = 1 Company 
+| infantry  = 2 Companies
+}}
+
+
+
+==History==
+created by the local lord [[Arcturus Arryon]] in a high class bar on [[Coventry]], the Tyr's Elite have been known to take on almost exclusivly high risk missions with a preference against their most hated enemy: [[House Liao]]. their hatred for the Great House started due to discrepancies in terms of payment and regularly being used as guards on minor and outlying bases. Tyr's Elite prefer to work with the [[Federated Suns]] especially their ruling house Davion. Tyr's Elite has acquired many various mechs of both [[Inner Sphere]], [[Clan]] and custom origin.
+
+==Officers==
+Lord Arcturus Arryon-Tyr's Elite Leader<br />
+Thorin Crow(Ex-[[Clan Snow Raven]])-First Officer<br />
+Hans Abel-Second Officer<br />
+Hermen Kröger-Third Officer<br />
+
+==Tactics==
+Tyr's Elite tend to use small lances of heavy [[Battlemech]]s to break through the walls of enemy forces. they also favor the [[Angel ECM]] in almost all of their lances and like to retrofit their mechs with them and [[Stealth Armor]], although it is a hard process to do but it helps with their operations.
+
+==Composition==
+
+== Main Lance ==
+Lord Arryon ([[Vulture]] Alt. Config. B)<br />
+Ectar Karlsonn ([[Axman]])<br />
+Harry Rehbein ([[Lao Hu]])<br />
+Ernst Gorhing ([[Ha Otoko]] 2)<br />
+
+== Second Lance ==
+Thorin Crow ([[Blood Prophet]])<br />
+Ariana Keigwin ([[Lynx]])<br />
+Davis Marks ([[Anubis]]ABS-3L)<br />
+Sem Jorgensson ([[Jagermech]])<br />
+
+== Third Lance ==
+Hans Abel ([[Maelstrom]])<br />
+Aris Norizuchi ([[Warhammer IIC]])<br />
+Cal Shen ([[Hellforge]])<br />
+Mokk Tal ([[Catapult]])<br />
+
+== Augmented Scout Lance ==
+Hermen Kröger ([[Kabuto]])<br />
+Cairn Olarthin ([[Kabuto]])<br />
+2 squads of [[Kage]] light battle armor
+
+==Notes==
+
+
+==References==
+<references />
+
+
+[[Category:Fan Mercenary COmmands|Tyr's Elite]]

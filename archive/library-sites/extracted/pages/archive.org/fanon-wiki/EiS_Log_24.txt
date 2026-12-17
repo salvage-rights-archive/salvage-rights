@@ -1,0 +1,91 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/EiS_Log_24
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-20T23:13:29Z)
+TITLE: EiS Log 24
+
+[[File:Exile_in_Syberia_(Cover).jpg|frameless|right|220px|link=Exile in Syberia]]
+<u>'''Exile in Syberia'''</u><br>
+<u>'''[[EiS Log 23|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 25|Next Chapter]]'''</u><br>
+
+----
+'''''Unit Log, Current Unit Designation WheelMech GRF-S1-1168C-J'''''<br>
+'''''<u>Date 3018-09-11 22:14:51, Log Entry 24</u>'''''
+
+It took a couple more days, but Spanner was finally able to complete the Biplaner’s reconstruction.  Looking at the diminutive AutoMech, I was struck by the similarity to the traditional ''Stinger'' at first glance, with a number of weird add-ons to incorporate its alternate form.  Two pairs of wings were folded up on the back of the ultralight Land-Air ‘Mech, with one smaller set above the other, with a pair of canard fins folded against the bottom of the ‘Mech’s torso, just above the ‘Mech’s hip rotation ring.  Instead of a set of jump jets, a large propeller was mounted on the ‘Mech’s back in a mount that appeared to be able to gimble enough to maybe give the Biplaner a limited thrust ability while in ‘Mech mode, but I couldn’t imagine how it would get the ‘Mech up off the ground.
+
+One thing different, though, between this Biplaner and the more common ones evidently flittering about the skies of Syberia is that this one was built using standard military-grade armor, rather than the cheaper commercial-grade plating occasionally used in “civilian” AutoMechs.  That also included a bigger fusion plant with three times the power output of the small engines in most Biplaners.  That meant that, while a “normal” Biplaner AutoMech could barely manage a painful 22 kph running flat out, this particular one could manage 54 kph running, significantly better, but not something that would allow it to go anywhere fast.
+
+But engine size wasn’t the only difference that Spanner had stumbled upon when putting this chassis together for Nebula Strix: there mounts for jump jets in the lower legs.  They’d certainly get the Biplaner off the ground in ‘Mech mode, much like my own paired jump jets did, matching the same 60 meters mine could manage.  With some added thrust from the giant prop, though, that might push the Biplaner another 30 meters.  On such a small AutoMech, though, there wasn’t much room for fuel or, maybe more accurately, reaction mass for the jump jets to use in aircraft mode, limiting their use to short bursts of added speed, rather than the continuous use a fusion-powered propeller would give a Biplaner.
+
+What this all meant, though, is that this Biplaner variant, while faster and tougher than others, would have a much smaller weapons payload than the more common Biplaners, with only a single ton of weaponry available, currently in the form of a single small laser in each arm.
+
+That had also been a point of discussion between Strix and I.  I’d advocated for her taking one of the pod-mounted medium lasers the ‘Mech could have also carried, which we had a couple of amongst the spare parts we’d found.<br>
+“Groundwave,” Strix argued, “this isn’t going to be a real combat unit.  Twin small lasers will be more useful, whether I’m using them in lower-power long duration mode for light welding, or if I’m standing on my current hull acting as emergency point defense.
+
+She had a point.  I still wasn’t thrilled about this, preferring that Strix take the Phoenix Hawk chassis, but I could see the logic.  And while Nebula Strix’s DropShip hull, based upon the Leopard-class DropShip, could easily house at least four AutoMechs internally without issues, many of the engineering spaces were small.  Small enough, in fact, that even the Biplaner would barely fit, and too small for even Glyph, let alone someone like Spanner, or me.  If we were going to get Nebula Strix flying again, then the odd ultra-light AutoMech would probably be required.
+
+And speaking of odd, the diminutive AutoMech had originally been painted an odd choice of colors, a mix of blues, black, greys and whites in a camouflage that looked like it would be better suited to a maritime or even urban environment than the middle of the desert, where the nearest large body of water was over a thousand kilometers away.
+
+However far this particular oddball Biplaner had previously traveled, however, it wasn’t going anywhere without an AI onboard, which in this case meant adding a copy of Strix’s AI into the AutoMech’s onboard computers.  Like everything else, this proved to be more difficult to than you might think.
+
+Spanner broke the bad news to me after my talk with Strix a couple days ago that this wasn’t going to be anything at all like when he moved me back into my newly-repaired chassis, or when Manx took over the old one I was in when they found me.  Because of course not.
+
+“The computer cores aboard Nebula Strix won’t easily transfer into an AutoMech like the a Biplaner,” Spanner explained  “If we’re going to copy her persona files to install in the Biplaner, we’ll need to do a direct connection between the two, since wireless backups to this base’s computers do not appear to be working.  I’m not certain we have the right equipment for that.”
+
+But I did have an idea. “Strix has a data port aboard, which can handle the connections on one side, right?  Does the Biplaner use the same kind of data ports that I use, or are on my old chassis Manx is using?”
+
+“It does,” Spanner confirmed.  “What are you thinking?”
+
+“I came up with a rig I used to connect to that M-4 computer core.  If we can’t do a direct cable connection between the two, we can use that as an intermediary to connect the two.”
+
+“Ah, yes, your ‘cyberdeck’, as you referred to it,” Spanner noted dryly.  “If it allows Nebula Strix to connect directly to the computer cores in the Biplaner, then I suppose that might work.”
+
+In the end, we had to drag the Biplaner to Nebula Strix and stick the empty chassis in the DropShip’s internal bay, because I couldn’t find cables long enough to set up the connection anywhere else.
+
+I carefully connected the fiber-optic cable to one of the data ports under an engineering panel aboard Strix’s hull, then ran that to my “cyberdeck” rig, running another cable to a data port on an access panel on the Biplaner’s head.  
+
+The small size of the Biplaner meant I needed to do some of the work with my own ''Nighthawk'' “Mini-Mech”, its smaller human-size hands making some of the work easier.
+
+After checking the deck again to ensure that both big and small AutoMech, DropShip-sized and ultra-light ‘Mech, were interfacing properly, I turned to the camera Strix used to track her internal bay.  “Are you ready to do this?” I asked nervously, worried about whether this would work right.
+
+“Are you?” Strix asked, amused.  “Relax, Groundwave, this is something AutoMechs do all the time.  The equipment you cobbled together isn’t that different from how we used to deploy AutoMech AIs originally.  This will be fine.”
+
+“OK, then.  Go ahead when you’re ready.  How long do you think this will take?” I asked, trying to relax.
+
+“I don’t really know.  I’ve never done this before myself,” she admitted.
+
+''Well, how this could possibly go badly?''
+
+As I write this, I don’t really know who’s going to be the one to eventually read the log entries I’m leaving in this journal.  Maybe you’re from the Earth I remember being human on, and familiar with smart phones that could easily transfer data from one for another, with status messages clearly showing you what was being transferred and how long it would take.  Maybe you’re from the Inner Sphere and have no idea what a smart phone is (think something like a [[noteputer]] or [[compad]] combined with a communicator that fit in your pocket and put all three of them to shame).  Point is, during the time period I remember being human, we had remarkable computers capable of relatively fast, easy transfer of data from one to another.
+
+This…wasn’t like that.
+
+As she worked, I didn’t have any idea of what kind of progress Strix was making, since there wasn’t exactly a status bar on my kludged-together rig showing how long until the process would be complete.  And since she was busy copying herself, Strix couldn’t exactly take breaks to let me know how she was doing, either.  So, I waited.
+
+And waited.
+
+And then waited some more.
+
+Finally, after the better part of a day, Strix finally announced, “Done.”  Moments later, the Biplaner she’d copied herself to began the process of powering up for the first time since Spanner had completed his reconstruction work.
+
+“Well,” the newly-activated AI announced, “this is different.”  She moved around experimentally, flexing her arms and fingers first, then taking a step or two.  “OK, yeah, this is odd, but I think it will work.  Hi,” she added, looking at me.
+
+“Uh, hi,” I replied.  Yeah, odd works for this.  She sounded a lot like Strix, but kind of not, at the same time, and I wasn’t sure how to explain it.  Inflections in her tone, maybe?  “So, what do I call you?”
+
+“Oh, Acronicta,” the smaller AutoMech replied.  “Nebula Acronicta if you’re being formal.”
+
+I wasn’t familiar with the name, though it sounded vaguely Latin, or maybe Greek.  “OK, I can do that.  Out of curiosity, what’s it mean?”
+
+“Greek for ‘the beginning of the night’, but also it’s the scientific name for the Terran dagger moth genus of owlet moths.”
+
+“Seems appropriate,” Strix noted, “given that Strix is a genus of owls.”
+
+“Exactly,” Acronicta agreed.
+
+Yeah, this was definitely going to be odd.
+
+------
+<u>'''[[EiS Log 23|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 25|Next Chapter]]'''</u><br>
+
+[[Category:Syberia AU]]
+[[Category:EiS Chapters|024, Log]]
+[[Category:Works by Giovanni Blasini]]

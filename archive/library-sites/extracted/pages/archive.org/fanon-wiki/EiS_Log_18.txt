@@ -1,0 +1,68 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/EiS_Log_18
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-11-10T22:52:39Z)
+TITLE: EiS Log 18
+
+[[File:Exile_in_Syberia_(Cover).jpg|frameless|right|220px|link=Exile in Syberia]]
+<u>'''Exile in Syberia'''</u><br>
+<u>'''[[EiS Log 17|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 19|Next Chapter]]'''</u><br>
+----
+
+'''''Unit Log, Current Unit Designation WheelMech GRF-1-74-0107C-J'''''<br>
+'''''<u>Date 3018-08-27 09:32:34, Log Entry 18</u>'''''<br>
+
+The problem with having a box that contains some of your old memories, when you know your current memories are altered and incomplete, is that you have a burning need to explore them, even knowing that some of them are going to hurt.  Of course, you explore them anyway, not knowing what you’re getting into.
+
+So, after sleeping on it, I’ve reconnected to the M-4 black box with my impromptu “cyberdeck”, with the intent of recording impressions here in my journal.  I’ll try to spare you the details of the more depressing memories, though.
+
+My last trip down was fresh in my mind, which is why I got a linked memory: my dad telling me that before they wheeled my mom into surgery on her elbow after the bike accident, they asked her what position she’d want, if necessary, her elbow to be fused in.  My dad said she demonstrated with her good arm, saying “Like this.  That way I can still ride a bike, but I’ll be able to type on my keyboard, too.”
+
+Yeah, my mother has her own way of viewing things.  Had her own way of viewing things?  I hate being temporally and dimensionally displaced.  Or whatever the hell I am.
+
+Most of the other memories are like that - brief snippets, good and bad, things I remember from being human.  Like, watching my soon-to-be-wife as she walked down the aisle; being the first on the scene of a rollover accident; a conversation with my dad about becoming a father; unfurling my sail to charge my [[jump drive]]; hiking in the…
+
+''Wait.  Back up.  Unfurling my what?''
+
+If you’re a native to Syberia, or another world here in the [[California Nebula]], you may be a bit confused now, so let me explain:
+
+Jump drives do exactly that: they jump a specific distance, depending upon the drive.  Yes, they’re effectively FTL: I don’t think I’m telling you anything you don’t know when I say that humanity isn’t native to the California Nebula, originating from a system over a thousand light years away, so we had to get here somehow, and slow-boating that far would’ve taken forever.
+
+And no, I wouldn’t tell you where humanity’s home world is, even if I had the star maps handy and could figure it out.  After all, you can’t tell the Star Empire’s oversized hordes of ships if you don’t know, right?
+
+I may have explained this in an earlier log, but if you’re not familiar with the Star Empire, like maybe you’re new to the Nebula and you found Syberia and my logs first, let me explain: while they’ve got a population of under 10 billion, they’ve got a ridiculously large fleet.  From what I recall, the Interstellar Expeditions mission that discovers them in a few decades finds thousands of capital-sized warships running around their system, with their “Imperial Star Destroyers” massing over 2 million tons each, bigger than the Star League’s much-vaunted ''McKenna''-class battleships.
+
+If the Star Empire ever figure out faster-than-light travel, everyone in the Nebula would be in huge trouble.  And if they ever figured out how to leave the Nebula and a route back to the Inner Sphere, everyone would be in huge trouble.  Nobody in the Inner Sphere can match that level of industrialization anymore, and even at the height of the Star League, that would have been an impressively vast fleet.  So even if I do manage to leave Syberia, I’m going to do my best to steer clear of the Star Empire.  
+
+But, avoiding the Star Empire aside, let me get back to JumpShips, and explaining their various systems.  Along with the jump drive, some ships use a large sail covered in photovoltaic and other energy collecting cells, to gather the light of a nearby star and convert it into electricity to use to charge the ship’s jump drive without need of burning extra fuel in their fusion reactors.  As I expected, the ship that brought me here used such a sail, and as I theorized, I was once the AI for that ship, but there was still more I wasn’t seeing in that memory.
+
+I cleared my mind of other thoughts, and tried to concentrate on that brief memory, the feeling of unfurling my jump sail again, calling it back up into my consciousness.  Letting the memory fill my active thoughts, I could feel the sail unfurling again, against the backdrop of a dim red dwarf.  I felt as the sail snapped into position, the light from the dim star slowly trickling in, charging my drive system.  I reached out with my sensor arrays, looking for planetary bodies, while my twin Hotfire engines, feeling like my legs and feet, sat at the ready in case I needed to move.  My forward Barracuda launchers, meanwhile...
+
+Snapping out of my brief trip down memory lane, I found myself even more confused.  The core I found was for an M-4 drone destroyer.  Those weren’t known for their fancy sensors, and while there were other ships that outgunned them, their capital laser array, inherited from the ''Baron'' hulls they were fitted into, would make other destroyers need to pay attention, and allow them to scour the space around them of aerospace fighters.
+[[File:Vincent Class Corvette (blockcade run) (by Colourbrand).jpg|thumb|''MK39 Vincent'' Class Corvette]]
+Twin Barracuda missile launchers in the bow, an extensive sensor array, Hotfire engines…had this M-4 computer core been installed into a ''Vincent'' class corvette?  What the hell was it doing there?
+
+Of the eleven M-series drone types the Star League had commissioned, they only officially automated four classes of WarShip with the advanced AIs of the Space Defense System, the AIs made in no small part from brain scans of SLDF officers, and the Vincent was not supposed to be one of them.
+
+The most famous of the drones, and the ones you hear the most about, were the [[M-5 Caspars]].  These were the drones that were mass-produced by the hundreds, possibly thousands, protecting the core of Terran Hegemony space in the event their neighbors got delusions of grandeur.   Basically massively up-gunned ''Lola'' series destroyers, the 680 thousand ton M-5s had limited ability to operate away from their fixed bases, since the cargo holds that allowed the Lola series to do extended ops nearly disappeared due their massive automation, vast increases in firepower, and emergency self-destruct and booby trap systems meant to keep them out of unfriendly hands, so one would never have the endurance to make it to the California Nebula.
+
+Before the M-5s, though, but after the shuttle and DropShip sized drones of the M-1 through M-3 series, the first proof of concept for WarShip-scale drones were the ten [https://www.sarna.net/wiki/Baron_(WarShip_class)#Variants M-4 drones].  These were converted ''Baron'' class destroyers, a class of [[WarShip]] best known for being boondoggles better suited to VIP transports than real fighting ships, though that characterization is perhaps a bit unfair.  The M-4 had only a brief service life, with the last one decommissioned by 2735, at which point their successor, the ''M-5 Caspar'', had been in production for more than two decades, and everyone was very clear that the M-4s were scrapped.  Presumably, that’s where the M-4 personality core in front of me came from.
+
+But…why put an M-4 core in a ''Vincent'' class corvette?  The first ''Vincents'' had been by the Terran Hegemony centuries earlier, but the ''Vincent'', despite its good sensors, was always a lackluster ship, with armament that of a ship half its mass, and armor thin enough that, at times, maybe "piñatas" would be a better description of the class than “WarShip”.  While hundreds of ''Vincents'' were built, going through 39 iterations by the end of the Star League, the later ''Congress'' class frigate could do its picket job better, which, in the hands of the Star League, had even better sensors than the ''Vincent'', and enough firepower and armor to stand up for itself.
+
+That said...maybe it wasn't completely nonsensical. ''Vincents'' were dirt common, and Ulsup Robotics had already made inroads fitting the ship’s sensory suite with a rudimentary artificial intelligence – stretching it to the rest of the ship wasn’t completely insane, then.  In terms of endurance, the Vincent had something like 100 thousand tons of cargo it could carry, enough to keep a crew stocked for the proverbial “five-year mission”.  Assuming only the minimal automation, and no booby trap, a ''Vincent'' would still have enough space for fuel and parts to reach the Nebula, especially since there were no crew aboard.
+
+Lastly, the ''Vincent'' hadn't just been a corvette: it had been a surveillance corvette, designed to be the eyes and ears of the [[Terran Hegemony]] fleet.  Its sophisticated sensors could serve to not only spy on the Hegemony's neighbors, but puzzle out astronomical mysteries, like why ships can't escape the California Nebula.  If you wanted an essentially-disposable ship to investigate the phenomenon, you could do worse than throwing a surplus M-4 core into a ''Vincent''.  Even if knowledge on how to automate them leaked from the Hegemony to its neighbors, again, "piñatas" - their newer, more powerful ships would make fast work of ''Vincents''.
+
+If that ''Vincent'' hull was still out there, and salvageable, it would give me a way out of the Syberia system, and maybe, with luck, out of the California Nebula.  Of course, if it was, why hadn’t I used it earlier?
+
+I probably wasn’t going to find out sitting on here in this bunker, though, and right now, the only ways I knew to get off the planet would be the busted-ass DropShip sitting in the hangar, finding another ride somewhere else, presumably from my “AutoBoP” friends, or switching out my current ground-based body for something that can fly.  While I’ve had plenty of time in flight sims and [https://en.wikipedia.org/wiki/Kerbal_Space_Program Kerbal Space Program], my only practical flight time was an hour in a prop-driven trainer, so the last option would probably require a lot of training.  That and acquiring a ‘Mech body that could fly.
+
+And then there’s the issue of the [[Interstellar Expeditions]] mission that will get stranded here in the 3090s.  I’ve got maybe 70 or 80 years to figure out how to keep them from getting stuck here, if I can.
+
+One problem at a time, Groundwave.  Let’s see about getting Manx settled into his new, and my old, body.  Then see about turning my little outpost here into either a stable base of operations or extracting everything useful I could out of it and moving elsewhere, then figuring out if I can find nav charts, get off this planet, out of this star system, and eventually home…wherever, and whenever that was.<br> 
+
+------
+<u>'''[[EiS Log 17|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 19|Next Chapter]]'''</u><br>
+
+[[Category:Syberia AU]]
+[[Category:EiS Chapters|018, Log]]
+[[Category:Works by Giovanni Blasini]]

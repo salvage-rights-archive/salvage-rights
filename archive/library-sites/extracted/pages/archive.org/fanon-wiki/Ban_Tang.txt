@@ -1,0 +1,43 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ban_Tang
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:34:24Z)
+TITLE: Ban Tang
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = 
+| name = Ban Tang
+| designer = RagTag
+| manufacturer = RagStar Military Industries
+| model = BN43-TG66/BCA
+| class = Assault
+| cost = ???
+| mass = 95t
+| chassis = Star League XT (modified)
+| armor = Starshield
+| engine = 285er Standard
+| speed = 54kp/h
+| jumpjets = none
+| armament = 
+*1x [[Autocannon/10]]
+*3x [[SRM-6]]
+*1x [[LRM-15]]
+*3x [[Medium Laser]]
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+The '''Ban Tang''' was the first [[BattleMech]] to be produced by ''RagStar Military Industries''. It was based on a modified ''[[Banshee]]'' and addressed the original's lack of weaponry. Similar to the ''[[Akuma]]'', it tries to mimic the classic ''[[Atlas]]'' at cheaper cost. It is a superior line-holder with maximum armor and a wide range of weapons, focusing on a massive short-range array. Few were ever built due to ''RagStar's'' then lack of dedicated production facilities, but a few examples of this brute turn up in smaller mercenary units. At least one 'Mech was spotted on Solaris, entertaining fans in the Reaches.
+
+==Armament==
+Equipped with three HummingBird [[SRM-6]] launchers (with a ton of ammo each) and three RagStar GlowSpike [[Medium Lasers]], the short-range firepower of the ''Ban Tang'' is fearsome. At longer ranges, an HellHammer [[AC/10]] (mounted in the left arm) and the reliable RagStar StoopingBird [[LRM-15]] rack are a force to contend with, each system supplied by two tons of ammunition. 16 single heat sinks do their best to cool down the 'Mech, but inexperienced warriors tend to overtax them regularly.
+
+==Variants==
+"BN43-TG667/BCA-50": Using 15 double heat sinks and two [[CASE]]-systems, the update also swaps the standard AC for an LB-X and adds Artemis to the long range missiles. The chassis was left untouched, however, offering a rugged monster that is very hard to bring down, even by more technologically sophisticated foes.
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

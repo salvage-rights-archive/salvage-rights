@@ -1,0 +1,62 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Rattlesnake_Tank_(BtH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-11-10T02:37:54Z)
+TITLE: Rattlesnake Tank (BtH)
+
+{{InfoBoxCombatVehicleCustom
+| image = [[File:Rattlesnake Medium Tank (Gettingcolorings.com).png|221px]]
+| name = ACAV-101 ''Rattlesnake'' Medium Tank
+| designer = 
+| manufacturer = [[Taurian Concordat]]
+| Mission = Frontline Combat Vehicle <br> Raider Vehicle <br> Armored Scout 
+| Type = Tracked
+| Cost = 1,493,000 C-Bills
+| mass = 40 tons
+| armor = [[Standard Armor]] <br> <u>Front</u>: 20<br> <u>Sides</u>: 16<br> <u>Turret</u>: 20<br> <u>Back</u>: 16
+| engine = [[Fusion Engine]] <br> Heat Sinks: 10 (Single)
+| speed = 64.8 km/h <br> 97.2 km/h (Flank)
+| Crew = 3
+| armament = '''Weapons List'''
+*1x[[PPC]]
+*2x[[LRM-5]]
+| BV (1.0) = ???
+| BV (2.0) = 663<ref>[https://bg.battletech.com/forums/fan-fiction/by-the-horns-(an-alternate-universe-fan-fiction)/msg1777666/#msg1777666 Bg.BattleTech Forums story, By the Horns - Originally published on Solaris7.com]</ref>
+}}
+
+==Description==
+Medium Class sized Scout and Trooper style vehicle, the '''Rattlesnake Combat Tank''' was originally designed and built by Taurian Concordat.
+The vehicle was originally designed during the [[Reunification War]], which was employed against the invading [[Star League]] and it's allies.  Like many of the Concordat exclusive designs, the vehicle was lost after the nation's conquest.<br>
+
+However, in later centuries and a [[misjump]] of a lost [[WarShip]], a Data Core containing the plans for the ''Rattlesnake'' were recovered in 3025. By 3026, the Vickers Memory Core and it's plans for the ''Rattlesnake'' Combat Tank were offered to potential friendly buys across the Inner Sphere, including the Lyran Commonwealth.<br>
+
+==Armament & Equipment==
+While not the heaviest of combat tanks of its weight class, its perhaps the fastest. Powered by a VOX 240-Rated Fusion Engine, the tank is able speed past many of it's weight class at 97.2 Kilometers an hour. Armor protection is modest, the Rattlesnake's 5.5 tons of armor protection strongest's is in the front and turret.
+
+Not intended to be a close-range machine, the Rattlesnake is intended to fight at range. Geared to fighting from afar from enemy and infantry, tank's main gun is a [[Particle Projector Cannon]] mounted in the turret.  Additionally mounted on the turret, is it's 5-tube Long Range Missile Launcher with 1 tons of ammunition.
+
+==Technical Information==
+*Availability;       [[Age of War Era|Age of War/Star League Era]]
+*Tech Rating:       D/C-E-D-A
+*Total Cost:        1,493,000 C-Bills
+*Battle Value:      663
+
+==Alpha Strike / BattleForce Stats==
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 7<br>
+6t         1       2       2       0      2     0   Structure:  2<br>
+Special Abilities: TUR(1/2/2)<br>
+
+==Notes==
+*Image Used is a generic, image modified showing proximate appearance of the vehicle.
+
+==Downloads==
+*[https://drive.google.com/file/d/1tIERGqqHcLkYs32ZfVMnR2R3QjXZqu17/view?usp=sharing Record Sheet for the ACAV-101 ''Rattlesnake'' Medium Tank]
+*[https://drive.google.com/file/d/1StLS137-empM_T0Eb83UE4thqL1MHVhJ/view?usp=sharing MegaMek file for the ACAV-101 ''Rattlesnake'' Medium Tank]
+
+==References==
+<references />
+
+==Bibliography==
+*[[By the Horns]]
+
+[[Category:Combat VehiclesCustom|Rattlesnake Tank (BtH)]]
+[[Category:By the Horns AU|Rattlesnake Tank (BtH)]]
+[[Category:Works by Stephen T Bynum|Rattlesnake Tank (BtH)]]

@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Walter_Vandrel
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-01-15T03:32:35Z)
+TITLE: Walter Vandrel
+
+{{InfoBoxCharacter
+|image1=[[File:Walter.jpg|300px]]
+|caption1=
+|title1=Walter Abdullahi Vandrel
+|aliases=
+|age=
+|date_of_birth=9 August 2962
+|died=15 March 3018
+|homeworld={{Sarna|Sertar}}
+|relatives=*Ryushi Vandrel <small>(father)</small>
+*Fatima Vandrel <small>(mother)</small>
+*Beverley Vandrel <small>(spouse, née Morshower)</small>
+*[[Chelsea Vandrel]] <small>(daughter)</small>
+|gender=Male
+|phenotype=
+|height=1.88 meters
+|weight=
+|eye_color=Brown
+|hair_color=Black
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations={{Sarna|Draconis_Combine|Draconis Combine}}
+|organization=*{{Sarna|Draconis_Combine_Mustered_Soldiery|Draconis Combine Mustered Soldiery}}
+**{{Sarna|Pesht_Regulars|Pesht Regulars}}
+*[[Crowe's Bloody Buccaneers|Vandrel's Buccaneers]]
+|unit={{Sarna|4th_Pesht_Regulars|4th Pesht Regulars}}
+|formation=
+|position/rank=*''Sho-sa''
+*Colonel
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle={{Sarna|Zeus|ZEU-6S ''Zeus''}} "Firelord"
+|mrbc_career_rating=Veteran
+}}
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Works by Anonymous ONI agent]]

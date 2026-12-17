@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Atacama_Primitive_Light_Tank_(NIH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-07-17T03:11:27Z)
+TITLE: Atacama Primitive Light Tank (NIH)
+
+{{InfoBoxCombatVehicleCustom
+| image = [[File:Atacama Primitive Light Tank.png|321px]]
+| name = ''Atacama'' Primitive Light Tank
+| designer = acksed
+| manufacturer = Quikcell, Mackenzie (Wynn's Roost)
+| Mission = Militia Combat Vehicle 
+| Type = Tracked
+| Cost = 253,229 C-Bills
+| mass = 25 tons
+| armor = [[Primitive Armor|Endodura IX Industrial grade Armor]] <br> <u>Front</u>: 12<br> <u>Sides</u>: 10<br> <u>Turret</u>: 11<br> <u>Back</u>: 10
+| engine = [[ICE]] <br> Heat Sinks: 1 (Single)
+| speed = 54 km/h <br> 84 km/h (Flank)
+| Crew = 3
+| armament = '''Weapons List'''
+*1x[[Rifle (Cannon)|Medium Rifle]]
+*1x[[Machine Gun]]
+| BV (1.0) = ???
+| BV (2.0) = 284<ref>[https://forums.spacebattles.com/threads/battletech-not-invented-here.813470/#post-63719417 SpaceBattles.com Forums story, Not Invented Here]</ref>
+}}
+
+==Description==
+Designed by state-operated Mackenzie company in 2965,, the ''Atacama'' is a light tank built with basic materials available on Wynn's Roost, which is a mix of standard and [[Primitive Technology]].<br>
+
+Not regarded as best of vehicles, but often compared more favorably than the Inner Sphere based Quikcell company, which is known for its lack of good quantity control.
+
+The vehicle was created for fan story, [[Not Invented Here]] by Acksed
+
+==Armament & Equipment==
+
+Made to combat the most common light tank & partially based upon captured [https://www.sarna.net/wiki/Scorpion_(Combat_Vehicle) ''Scorpion'' chassis itself], the ''Atacama'' is mostly used as intimidation: its Medium Rifle barely makes a dent in modern armour, while the industrial armour it is clad in can only hold off at most two AC/5 shots. Any pirate observing from orbit will, however, see one or two full tank [[lance]]s, and hopefully think twice. Though they were cheap to make, the price to the government was significantly higher, as each one was hand-built, due to the varying states of repair (or completeness) of the chassis. Its only advantage was the increased speed - room was found to cram in a Mackenzie V14 lifted from a tractor, which was then tuned like a sports car and given a transmission and suspension to match. Official stated top speed with tracks was 84 km/h - anecdotal evidence suggests 10 or 15 more unladen and without tracks. Rumours of ''Atacama'' racing by bored militia are unsubstantiated.<br>
+
+==Technical Information==
+*Availability;      [[Succession Wars Era|Late Succession Wars Era]]
+*Tech Rating:       D/X-F-X-A
+*Total Cost:        253,229 C-Bills
+*Battle Value:      284
+
+==Design Quirks==
+Note: Following are fan made-quirks.
+*[[Convertible Tracks]] 1
+
+==Notes==
+*Image Used was a AI generated image, it belongs to this vehicle alone.
+
+==References==
+<references />
+
+==Bibliography==
+*[[Not Invented Here]]
+
+[[Category:Combat VehiclesCustom|Atacama Primitive Light Tank]]
+[[Category:Not Invented Here AU|Atacama Primitive Light Tank]]
+[[Category:Works by acksed|Atacama Primitive Light Tank]]

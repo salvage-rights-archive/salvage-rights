@@ -1,0 +1,47 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Satoru_Ishida
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-01-12T17:34:30Z)
+TITLE: Satoru Ishida
+
+{{InfoBoxCharacter
+|image1=[[File:SatoruIshida.png]]
+|caption1=
+|title1=Satoru Ishida
+|aliases=*Tetsuji Ida <small>(birth name)</small>
+*''Ryū-bushi''
+|age=
+|date_of_birth=12 August 3103
+|died=
+|homeworld={{Sarna|Arlington}}
+|relatives=
+|gender=Male
+|phenotype=
+|height=1.81 meters
+|weight=
+|eye_color=Brown
+|hair_color=Black
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations=*{{Sarna|Draconis_Combine|Draconis Combine}}
+*House Ida <small>(3103—3138)</small>
+|organization=*{{Sarna|Galedon_Military_Academy|Galedon Military Academy}} <small>(3121—3125)</small>
+*{{Sarna|Draconis_Combine_Mustered_Soldiery|Draconis Combine Mustered Soldiery}} <small>(3125—3138)</small>
+**{{Sarna|Galedon_Regulars|Galedon Regulars}} <small>(3125—3131)</small>
+**{{Sarna|Genyosha}} <small>(3131—3138)</small>
+*[[White Ronin]] <small>(3138—)</small>
+|unit=*{{Sarna|16th_Galedon_Regulars|16th Galedon Regulars}} <small>(3125—3131)</small>
+*{{Sarna|1st_Genyosha|1st Genyosha}} <small>(3131—3138)</small>
+|formation=
+|position/rank=
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Shadow_Hawk|SHD-3K ''Shadow Hawk''}} <small>(3121—3133)</small>
+*{{Sarna|No-Dachi|NDA-2KC ''No-Dachi''}} "Ryū sēnshi" <small>(3133—3141)</small>
+*{{Sarna|Banshee_(BattleMech)|BNC-12S ''Banshee''}} "Ryū no hōkō" <small>(3141—)</small>
+*{{Sarna|Dire_Wolf_(Daishi)|''Daishi'' Prime}} "Ryū ōkami" <small>(3143—)</small>
+*{{Sarna|Mauler|MAL-4R ''Mauler''}} "Ryū-en" <small>(3144—)</small>
+|mrbc_career_rating=
+}}
+'''''Tai-sa'' Satoru Ishida''' (伊志田 哲, ''Ishida Satoru''), born '''Tetsuji Ida''' (伊田 哲志, ''Ida Tetsuji''), was a former {{Sarna|Draconis_Combine_Mustered_Soldiery|DCMS}} officer who commanded the Combine-aligned {{Sarna|Mercenary|mercenary}} unit known as the [[White Ronin]] from the late {{Sarna|BattleTech_eras#Dark_Age|Dark Age}} into the {{Sarna|BattleTech_eras#ilClan|ilClan}} era.
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

@@ -1,0 +1,53 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Repeating_Naval_Gauss_Rifle
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-11-26T16:44:27Z)
+TITLE: Repeating Naval Gauss Rifle
+
+{{Infobox_MC1_weapon|title1 = Repeating Naval Gauss Rifle|image1 = Repeating_Naval_Gauss.png|291px|caption1 = '''Associated Alternate Universe :'''  [[Alternate Timeline with Thanks (AU)]]|type = Capital Ballistic Weapon|abbreviation = NP (R)|weight_total = 7,000 tons per weapon|ammo_count = 5 Per Ton|damage = 15 (per hit) Capital|cluster_hit = 3|recycle = Unspecified|targeting = Standard Play|min_range = N/A|short_range = 45|med_range = 45|max_range = 45|ammo_type = Rail Gun Ammo|ammo_wght = 5 Per ton}}
+
+
+The '''Repeating Naval Gauss Rifle ''' (Nicknamed "The Reapers") is an Capital grade ballistic weapon which uses the Missile Chart to determine how many rounds of fire has struck a target from a [[WarShip]], Space Station, or any vehicle larger than [[DropShip]].
+
+Their intended to increase probability of a anti-warship type weapon, Capital Weapon, in hitting it's target with a metal slug.
+
+These Weapons were introduced for the Fan Story Series, [[Alternate Timeline with Thanks]].
+==History==
+Conceived by Clan Hell's Horses as a Naval version of the Hyper Assault Gauss (HAG) Rifles the original concept of the weapon was based around the Heavy Naval Gauss Rifle.  Deployed originally on the prototype vessel of the Halcyon-class this weapon turned out to be a dismal failure capable of firing just once before it rendered the weapon system completely inoperable.
+
+After nearly six months of tinkering with the weapon design and the structural limits around the vessel the Hell's Horses tested a second version of the weapon this time based around the much smaller Light Naval Gauss Rifle.  After several more tests the newest Naval-class weapon system was born. 
+
+Capable of firing three Naval Gauss slugs in a single salvo the weapons system outstrips even the dreaded Heavy Naval Gauss Rifle but at an extreme cost.  The weapon weighs as much as a standard Heavy Gauss Rifle and costs twice as much as a standard Light Naval Gauss Rifle it is also restricted to vessels over 500,000 tons.
+
+So far few have taken an interest in the weapon.  The Hell's Horses on the other hand are aiming to develop larger more capable weapons systems along the same lines.  Rumor is the Hell's Horses have already developed a planetary defense weapon system capable of firing three Heavy Naval Gauss rounds as the original ship based concept was intended. 
+
+Scientist caste had attempted create heavier hitting versions of the weapon but, have since abandoned these efforts.
+
+==Statistics==
+;'''Capital Ballistic Weapon'''
+*Rate of fire 3 possible shots 
+*Damage: 15 per shot. Maximum damage of 45 Capital Damage
+*Heat: 27
+*ExtremeRange
+*5 Shots per ton
+*7,000 tons per weapon
+*Restricted to vessels over 500,000 tons
+*40 million C-Bills unloaded
+*Introduction Date: 3088
+
+==Rules==
+<div class="gamerules">
+===Game Rules===
+*Player firing the weapon must roll on the "Missile Cluster table" on the 3 column. This is so to determine number rounds fired and hit.
+*The damage is 3x15 so three shots each of fifteen damage.  To work out if all hit target you roll on missile hits 3 column
+</div>
+
+==Notes==
+*This weapon was first conceived in 2011 by Battletech Fan Story author, DragonCat.
+
+*The weapon has appeared in other AU's since it's conception.
+
+==External Links==
+The Repeating Naval Gauss Rifle was first made for, and appears, on [https://www.ourbattletech.com/forum/index.php?topic=2214.msg31066#msg31066 DragonCat Collection's Weapon originally appearing / posted on OurBattleTech.com Forums].
+[[Category:Clan Weapon]]
+[[Category:Capital Weapons]]
+[[Category:Works by DragonCat]]
+[[Category:Dragon Cat Collection]]

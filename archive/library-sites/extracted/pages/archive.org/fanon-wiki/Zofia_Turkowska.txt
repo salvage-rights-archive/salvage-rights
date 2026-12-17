@@ -1,0 +1,55 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Zofia_Turkowska
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-07-22T03:58:56Z)
+TITLE: Zofia Turkowska
+
+{{Character infobox 
+|image       = [[File:Zofia Turkowska.png|250px]]
+|name        = Zofia Turkowska
+|alias       = Lifeline
+|age         = 32
+|birth       = 3113
+|death       =
+|home        = Odessa
+|gender      = Female
+|eyes        = Light Blue
+|hair        = Brunette
+|height      = 
+|profession  = MechWarrior, Mercenary Commander
+|mech        =  CRB-27SL ''Crab''<br/>BSW-S2 ''Bushwacker''<br/>''Linebacker'' LL
+|position    = CO, Turkowska’s Lifeguard Irregulars
+|affiliation = House Turkowska<br/>Lyran Commonwealth<br/>Mercenary (Lyran Commonwealth)
+|unit        = [[Turkowska’s Lifeguard Irregulars]]
+}}
+
+'''Zofia Turkowska''', more commonly known by her callsign '''''Lifeline''''', is the current commanding officer of [[Turkowska’s Lifeguard Irregulars]]. She inherited the position following her mother’s retirement in 3141.
+
+==Biography==
+===Early Life===
+Zofia was born on Odessa in 3113 to [[Emilia Turkowska]] and her lover Alexander Klauber and spent much of her childhood training under her maternal grandfather Johann Steimle. Unlike her ancestors, however, Zofia did not attend the Naglering and instead attended the Melissa Steiner Martial Academy of Bolan. She would graduate in 3133 with high marks and served with the 3rd Lyran Guards until 3135 when she went on to join her family’s prestigious mercenary company.
+
+===Turkowska’s Lifeguard Irregulars===
+
+
+==BattleMechs==
+Zofia piloted a CRB-27SL ''Crab'' during the early stages of her career in both the 3rd Lyran Guards and in the Lifeguard Irregulars, utilizing both its speed and jump capability as a highly mobile harasser; her time piloting the ''Crab'' would help to define her now characteristic mid-to-short range combat style. After her ''Crab'' was disabled fighting pirates on Twycross in 3138, Zofia piloted a BSW-S2 ''Bushwacker''. Zofia appreciated the improved survivability of the ''Bushwacker'' but often commented on its lack of jump jets.
+
+In 3141, Zofia took command of the Lifeguard Irregulars from her mother and began piloting a heavily customized ''Linebacker'' H. Armed with two heavy large lasers and four heavy medium lasers, the Irregulars gave Zofia’s ''Linebacker'' the designation of ‘LL’ to mirror her callsign ''Lifeline''. 
+
+==Positions==
+{| align="center" border="1" cellpadding="5" style="border-collapse:collapse; width:70%"
+|- 
+| align="center" width="220" | '''Preceded By'''<br/>[[Emilia Turkowska]]
+| align="center" width="220" | '''CO of [[Turkowska’s Lifeguard Irregulars]]'''<br/>3141 - Present
+| align="center" width="220" | '''Succeeded By'''<br/>N/A
+|-
+|}
+
+==Portrait Gallery==
+
+
+==BattleMech Gallery==
+<gallery>
+Image:Zofia’s Linebacker LL.png|Zofia’s characteristic ''Linebacker'' in Lifeguard livery.
+</gallery>
+[[Category:Characters]]
+[[Category:Articles by ChibiPotatoes]]

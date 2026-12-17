@@ -1,0 +1,77 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/BattleTech:_Instant_Action
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-16T17:28:10Z)
+TITLE: BattleTech: Instant Action
+
+[[File:Instant Action (Cover Art).png|thumb|350px]]
+{{InfoBoxProduct
+| image               = 
+| name                = BATTLETECH: Instant Action
+| type                = Sourcebook
+| author              = Rawbert413
+| development         = 
+| primarywriting      = 
+| pages               = 20
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1wY9rxaAWDBxEdx-Rnbawk9nmyzuPS9-Z/view?pli=1 Game Supplement Book Download Link]
+| year                = 2023
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Scenario Generator
+| era                 = Any
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''BATTLETECH: Instant Action''' is a Fan-Made book  (abbreviated '''BIA''') created by Battletech fan Rawbert413.
+
+This is a supplement for BattleTech intended to promote pickup games, making it easier to set up and play a game of BattleTech with a friend or even a stranger.
+
+*;'''Wiki Editor Note''': This is a [https://en.wikipedia.org/wiki/Living_document LIVING DOCUMENT] as of this writing.  Current downloadable document is version 3.  The book is being updated still. Wiki maintains copy, but downloaders should use the Author's Link due to it being updated.  Permission has been granted by the author to allow the wiki to link this project here.
+
+==<u>Downloading Link for Book</u>==
+[https://drive.google.com/file/d/1wY9rxaAWDBxEdx-Rnbawk9nmyzuPS9-Z/view?pli=1 Download Link for BattleTech: Instant Action]
+
+[https://drive.google.com/file/d/1No2hY0Pz-lJc6mJ0vGjUb2A7OtqyxPRX/view?usp=sharing Wiki Cloud download <u>Backup</u>]
+
+==<u>Contents</u>==
+* Table of Content
+* How To Use This Supplement
+**Mission Matrix
+*Agendas
+**Build A Force
+**Battlefield Setup
+**Objectives
+**Missions
+***Circle of Equals
+***Ambush
+***Running Retreat
+***Death Before Dishonor
+***Take Intact
+***King of the Hill
+***Investigation & Withdraw
+***Bombing Run
+***Convoy
+***Scout Clash
+***High Risk Extraction
+***Scan & Recover
+***Hot Potato
+***Under no Circumstances
+***Get the Goods
+
+==<u>Related Articles</u>==
+As of this writing, there three projects using the scenario pack rules / setup.  They are listed here;
+{{LezScenariosList}}
+
+==<u>External Links</u>==
+*[https://www.reddit.com/r/battletech/comments/17fw2mz/battletech_instant_action_a_classic_battletech/ Reddit Post of Battletech Instant Action]
+
+[[Category:Fan Source Books|Instant Action]]
+[[Category:Works by Rawbert413|Instant Action]]
+[[Category:Rule Books]]

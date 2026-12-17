@@ -1,0 +1,116 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WCGW_Chpt_4
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-10-06T02:08:14Z)
+TITLE: WCGW Chpt 4
+
+[[File:What Could Go Wrong (Chapter Cover Art).png|frameless|right|300px]]
+'''<u><<[[WCGW Chpt 3|Previous Chapter]]''' - '''[[What Could Go Wrong#Chapter_Links|Return to Story Index]]''' - '''[[WCGW_Chpt_5|Next Chapter]]>>'''<br></u>
+==<u>Chapter 4 - [[What Could Go Wrong]]</u>==
+----
+'''15 December 3039'''<br>
+'''Breed (Federated Commonwealth)'''<br>
+----
+
+With 7,500 pages of printed data recovered from only 2 of the drives, they had exhausted their readily available paper and ink supply before even touching the 3rd drive, the monumental task of reading thru the information was now at hand. Drive 1 currently held 280 megabytes of information, drive 2 held 438 megabytes of information and drive 3 held a whopping 3.6 gigabytes of information. With a single megabyte equaling 500 pages, they had not even scratched the surface of what the drives actually contained. They had only taken a quick glance at drive 3 and it was graphic intensive that even the command computer could not display correctly.<br>
+
+Once the duty day was over, Captain Mitchell and Corporal Davis began the task of wading thru the mountain of paper to determine exactly what they had recovered. It was not a task either of them enjoyed, not in the least. While reading, it became obvious to Captain Mitchell that all this information came from a long "lost" Mobile HQ left by the SLDF, probably one assigned to the ''18th SLDF Army''. He had found supply requisitions, unit updates, assignments and a mountain of other information no different than what his own Company generated, just much more of it.<br>
+
+He was currently flipping thru a stack of papers at random when he came to a page titled "'''Periphery Report 2766, Outworlds Alliance 18th Army Deployments'''". He paused and started digging under a small mountain of paper until he found the original 2765 handwritten report and compared them. Several items leaped off the page at him. First, the 18th Army had taken some serious losses. Second, several units were identified as destroyed with no confirmation. This really piqued his interest. These he highlighted for further study.<br>
+
+----
+
+'''''<u>18th Army Deployment</u>'''''<br>
+
+'''XLV Corps'''<br>
+
+<u>Divisions</u><br>
+287th BattleMech Division - Alpheratz - 33% Losses<br>
+292nd BattleMech Division - Jordan Wais - Destroyed<br>
+52nd Infantry Division - Brasha - Destroyed<br>
+110th Mechanized Infantry Division - Crestoblus - Destroyed<br>
+116th Mechanized Infantry Division - Tellman IV - 29% Losses<br>
+206th Royal Mechanized Infantry Division - Quartre Belle - 41% Losses<br>
+208th Mechanized Infantry Division - Ramora - Destroyed<br>
+
+<u>Independent Regiments</u><br>
+279th Light Horse Regiment - Patrol - 22% Losses<br>
+128th Hussar Regiment - Patrol - 29% Losses<br>
+150th Hussar Regiment - DOME - 19% Losses<br>
+192nd Royal Hussar Regiment - Finse - Destroyed<br>
+395th Dragoon Regiment - DOME - Destroyed<br>
+396th Dragoon Regiment - DOME - 36% Losses<br>
+199th Striker Regiment - DOME - Destroyed/No Confirmation<br>
+587th Battle Regiment - DOME - 33% Losses<br>
+247th Heavy Assault Regiment - Calish II - Disbanded<br>
+125th Independent Aero Wing - Toten - 53% Losses/Destroyed Early 2766<br>
+
+'''LXIV Corps'''<br>
+
+<u>Divisions</u><br>
+298th BattleMech Division - Cerberus - Disbanded<br>
+311th BattleMech Division - Milligan's World - Destroyed<br>
+209th Mechanized Infantry Division - Halla - 41% Losses<br>
+217th Mechanized Infantry Division - Dneiper - Destroyed<br>
+226th Royal Mechanized Infantry Division - Devil's Breath - 28% Losses<br>
+252nd Mechanized Infantry Division - Gitarama - 30% Losses<br>
+61st Royal Jump Infantry Division - Wynn's Roost - 24% Losses<br>
+
+<u>Independent Regiments</u><br>
+27th Royal CAAN Marine Regiment - Port Krin - 17% Losses<br>
+167th Light Horse Regiment - Cerberus - 22% Losses<br>
+178th Light Horse Regiment - Bannerhoft - Destroyed/No Confirmation<br>
+288th Hussar Regiment - DOME - 23% Losses<br>
+45th Dragoon Regiment - False Dawn - 43% Losses<br>
+68th Dragoon Regiment - False Dawn - 44% Losses<br>
+238th Striker Regiment - Cerberus - 39% Losses<br>
+512th Striker Regiment - DOME - 35% Losses<br>
+201st Battle Regiment - DOME - Disbanded<br>
+125th Royal Hover Armor Regiment - Raetia - 46% Losses<br>
+
+'''LXVIII Corps'''<br>
+
+<u>Divisions</u><br>
+315th BattleMech Division - Baliggora - 41% Losses<br>
+318th BattleMech Division - Valasha - Disbanded<br>
+48th Infantry Division - Braben's Frontier - 36% Losses<br>
+135th Mechanized Infantry Division - Blommestein - Destroyed<br>
+147th Mechanized Infantry Division - Puttalam - 36% Losses<br>
+149th Mechanized Infantry Division - Gaeri - Destroyed/No Confirmation<br>
+157th Royal Mechanized Infantry Division - Onverwacht - 37% Losses<br>
+
+<u>Independent Regiments</u><br>
+199th Light Horse Regiment - Thazi - 44% Losses<br>
+200th Royal Light Horse Regiment - Wokha - Destroyed/No Confirmation<br>
+205th Light Horse Regiment - Pilon - 39% Losses<br>
+258th Hussar Regiment - Carmelita - 42% Losses<br>
+74th Royal Dragoon Regiment - Joshua - 33% Losses<br>
+89th Dragoon Regiment - Rondon - 32% Losses<br>
+361st Dragoon Regiment - Sornath - 28% Losses<br>
+228th Striker Regiment - Mandeville - Destroyed/No Confirmation<br>
+231st Striker Regiment - Domeyko - 27% Losses<br>
+963rd Independent Aero Wing - Linden - 18% Losses<br>
+
+----
+
+What he really wished for is a working computer that could actually read and display the cross references like the Command Computer on that ''Battlemaster'', but short of going rogue and stealing it, he felt he was shit out of luck on that account. That would make this task so much easier.<br>
+
+"Davis, keep an eye out for anything concerning these units I have highlighted here. Or anything on the last known locations of those units." Captain David Mitchell said, tapping each unit on his list.<br>
+
+"Yes sir. What we need is someone to type all this into a computer so we can cross deck it faster. I could do it, but it would take at least a week if I did not have duty." Corporal Davis replied<br>
+
+"Well then, I am sorry to report to your platoon that you are restricted to quarters. Should not have drunk all my beer." Captain Mitchell said while handing over another beer.<br>
+
+"Gee, thanks. Me and my big mouth." Corporal Davis said taking the offered beer. "Tell me sir, what are we going to do with this information once we figure out all the ins and outs?"<br>
+
+"That Corporal Davis is a really good question. Ever heard of ''Snord's Irregulars''?" Captain Mitchell asked, taking a sip of his beer.<br>
+
+"Mercenary unit, has made a name for itself finding lots of long-lost items." Corporal Davis replied<br>
+
+"Well, why can someone like us maybe find some long-lost items too? Heck just finding any bases might turn up god knows what from the [[Star League Era]]." Captain Mitchell replied back<br>
+
+"That could cost a ton of money sir. We would need a way to get there, it's probably dangerous as hell, going to take more than just us two. That is going to cost." Corporal Davis said<br>
+
+"Yes, it is all of that you say. One thing at a time. First we have to have some good hard [[intel]] to act on, that is what we are doing now." Captain Mitchell replied<br>
+
+----
+'''<u><<[[WCGW Chpt 3|Previous Chapter]]''' - '''[[What Could Go Wrong#Chapter_Links|Return to Story Index]]''' - '''[[WCGW_Chpt_5|Next Chapter]]>>'''<br></u>
+[[Category:What Could Go Wrong Chapters|4]]

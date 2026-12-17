@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/SCMR_Chpt_2
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-08-02T13:21:24Z)
+TITLE: SCMR Chpt 2
+
+[[File:Self Configuring Modular Robot (Chapter Cover).jpg|thumb|185px]]
+<u>'''<<[[SCMR_Chpt_1|Previous Chapter]]''' - [[Self_Configuring_Modular_Robot#Chapter_Links|Return to Story Index]] - '''[[SCMR_Chpt_3|Next Chapter]]>>'''<br></u>
+==<u>Chapter 2 - [[Self Configuring Modular Robot]]</u>==
+----
+
+'''Garrett Satcom Engineering department lab 18, Dalton, [[Free Worlds League]], 3031...'''<br>
+
+''"...do we know where it came from?  Because this is more than a standard data-core."''  Phyllys Argent looked up as Mr. Lauber's voice penetrated her almost trance-like study of the find.
+
+''"Yeah, I guess."'' she shrugged, ''"The equipment is clearly from the peak of the Star League, the whole structure of the data-unit is superior in elegance and efficiency, the connections are all SLDF standard, and the power requirements are consistent with high-end networked data storage devices like the computers in some of those remnant ''Kanga'' hovercraft."'' she gestured at the far end of the bay, where a team of workers had stored the now-long-inoperable control matrix from an SLDF ''Kanga'' Hovertank, ''"but it's a hell of a lot more powerful."''<br>
+
+''"How much more?"''<br>
+
+She leaned back in her wheelchair, and mused idly.  ''"I'd say it's more powerful than you'd need to run a JumpShip.  the architecture alone suggests that, but it's even more interesting what they put inside."''<br>
+
+''"So there is data stored in it?"''<br>
+
+''"Please..."'' she rolled her eyes, ''"YES sir, there is.  heavily encrypted data, heavily encrypted, heavily compressed, it took me nearly six months to build a terminal powerful enough to read the data...and I had to be remarkably clever, which you already know sir, because you're here in my laboratory instead of just having your Assistant demand status reports."''<br>
+
+''"So...what did we find?"''<br>
+
+She placed a hand on the arm of her chair, and the waldo extended, unfolding into a three-jointed arm with five universal manipulator 'fingers' to lift a cloth off of a screen.<br>
+
+''"Nirasaki Computers Collective.  The people who made the control systems for the ''Kanga'' Jump Tank, and the people who made the [[Casper|Caspar Drone systems]]."'' She told him, ''"This is a backup database of their in-house technical library.  Millions of entries, very comprehensive, very complete."''<br>
+
+He stared.  ''"Complete?"''<br>
+
+''"Yeah, complete, including records of rejected proposals to the [[Terran Hegemony]] military and the [[Star League Defense Force]]s.  People have died and their papers gone missing over less than what your contract scavengers put on my workbench, sir...a lot of people have died over less.  Your [[lostech]] prospectors hit the damn jackpot.  not just vague references to specifications, Mister Lauber, this core has instructions to make the tools to make the components to make the products we can't even fix with the military manuals...and the instructions to make the components for the tools and the papers they based the research off of to dream those components up.  It's an industrial base in a five hundred kilogram can, just add workforce and tools."''<br>
+
+He licked his lips.  ''"You're sure?"''<br>
+
+''"I upgraded my chair."'' she told him, ''"It's not like having an unbroken spine, but I can empty my bag in the toilet without needing a helper now, and I might be able to make a frame so I can walk again instead of needing a ramp...and of course, the arms."'' she beamed up at him, ''"Which have their own attractions for a cripple like me.  Yes, it's complete."''<br>
+
+''"We're going to need a product."'' he mused.<br>
+
+''"I have found a few ideas-something we can get a march on the ****** Lyrans over, and maybe even sell to select customers."''<br>
+
+''"What kind of select customers?"''<br>
+
+''"Mining customers?"'' she shrugged, ''"Maybe some industrial uses.  The proposal was written for the Terries, to handle mining and mineral extraction in 'unfriendly' environments where you don't want to waste people, and the numbers look pretty good, but the subtext was a discussion of possible military applications."''<br>
+
+''"A new 'mining mech'?"''<br>
+
+''"Sort of."''  her extra arms reached over to tap out a few commands on a keyboard.  ''"Doesn't need more than a basic oversight in the loop-they're cheap, disposable, self-repairing, and modular."''<br>
+
+The image showed an almost bug-like shape with cutting equipment buried into it's carapace.  ''"Specs suggest it can also be used for 'active salvage' of hardened equipment."'' she added, ''"Which some of the notes suggest might be turned to a military application in site security with the seismic sensor, thermal, magnetic receptors and networked processors-the more you have, the smarter they get using a Heuristic algorithm and sharing processor space.  Drop on a moon, or asteroid, they go to work.  Come back in a few months..."''<br>
+
+''"Raw materials, already processed for shipping."'' He mused.<br>
+
+''"Yeah.  Safety for the company, lowered liability since you're not exposing large numbers of poorly trained employees to months in a space suit or environmental gear...and you don't have to pay them."''<br>
+
+''"and the military applications?"'' he asked.<br>
+
+''"Change the program at the central 'queen' node, quick and dirty area-denial system made of smart mines."'' she shrugged, ''"or something to that effect, self-cleaning-up too, or you can use them to clear minefields and dismantle unexploded ordnance."''<br>
+
+''"...and cheap?"''<br>
+
+''"After we build the first one, they can build themselves."'' she shrugged, ''"Even work in improvements to a point...are you interested, Sir?"''<br>
+
+''"Color me interested, Doc. Color me interested.  You're approved."''<br>
+
+''"Thank you, Sir."''<br>
+
+----
+<u>'''<<[[SCMR_Chpt_1|Previous Chapter]]''' - [[Self_Configuring_Modular_Robot#Chapter_Links|Return to Story Index]]''' - '''[[SCMR_Chpt_3|Next Chapter]]>>'''<br></u>
+
+[[Category:Self_Configuring_Modular_Robot Chapters|02, Chapter]]

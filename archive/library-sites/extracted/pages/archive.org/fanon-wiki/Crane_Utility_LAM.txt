@@ -1,0 +1,88 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Crane_Utility_LAM
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-04-18T21:53:25Z)
+TITLE: Crane Utility LAM
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Crane Utility LAM - In Flight (mini-modded by Dvandom).png|220px]]
+| name = <u>'''''Crane''''' Utility LAM</u>
+| designer = Gorgon
+| manufacturer = LexaTech / Draconis Combine
+| year of production = 2702
+| model = CR-UT-03
+| class = Medium
+| mass = 40 tons
+| chassis = Standard LAM
+| armor = '''Standard Armor'''<br> <u>Head</u>: 9<br> <u>CT/CTR</u>: 5/4<br> <u>LT/RT/LTR/RTR</u>: 5/4<br> <u>Arms</u>: 5<br> <u>Legs</u>: 5
+| engine = GM 160 Fusion Engine<br>Heat Sinks = 10
+| speed =  43.2 km/h (Ground Walk)<br>64 km/h (Ground Run)<br>AirMech Cruising MP: 12<br>AirMech Flanking MP: 18<br>
+| jumpjets = 120 Meters (Standard Jump)<br><u>Fighter Mode</u><br>Safe Thrust: 4 (Fighter Mode)<br>Max Thrust: 6 (Fighter Mode)
+| armament = 
+*1x [[Fluid Gun]]
+*1x [[Nail/Rivet Gun]]
+*2x Lift Hoists
+*1x Ladder (40m)
+*1x Sprayer
+*1x Cargo (1 Ton)
+*1x Paramedic Equipment
+| BV (1.0) = ???
+| BV (2.0) = 507<ref>[https://battletechfanon.fandom.com/wiki/Crane_Utility_LAM BV and Original stats for the Crane]</ref>
+}}
+
+==<u>Description</u>==
+The '''''Crane Utility LAM''''', a civilian 'Mech, built to BattleMech standards.  Not intended for combat, but requires the sturdiness of a BattleMech as a Search & Rescue Land-Air 'Mech.  Utilizing it's unique ability to transform to what ever mode transportation is needed for it's primary function as being to rescue individuals from hazard situations with flexibility only offered by a LAM.
+
+This unique design was created by Gorgon.
+
+==<u>Overview</u>==
+As the 28th century dawned, military contractors across the [[Inner Sphere]] and Shallow Periphery were faced with a truly horrific prospect: true and lasting peace across all of human space! The SLDF reigned supreme and many a soldier could hope for a whole career without any war whatsoever. Sure, a minor squabble may turn up here and there every now and then. But the secret build-up of House Amaris, the [[Periphery Uprising]] and all the job-security that came with it was many grueling decades off.
+
+But as the saying goes, a necessity to turn a profit can birth the strangest kinds of invention. And aggressive lobbying can make some chump pay for it, most of the time. Enter LexaTech, one of the industrial giants committed to make the still-new [[Land-Air Mech]] technology more than just a passing fad among buyers of military hardware. Still a young unit type by 2703, the very specialized training and high maintenance necessary to maintain a LAM force made even the armed forces of the great houses somewhat hesitant about ordering them in bulk. To improve the public image of Land-Air-Mechs and open up a new revenue stream one particularly creative junior exec of LexaTech proposed a LAM for the civilian market. If governments were unwilling to spend trillions upon trillions on weapons that may never be used, he reasoned, perhaps they could be pressured to spend those trillions on 'public safety'.
+[[File:Crane Utility LAM - In a Mechbay (mini-modded by Dvandom).png|thumb|right|200px|A ''Crane'' LAM in AIRMECH mode in a Hangar]]
+A few generous and well-placed donations to influential firefighters' unions and emergency agencies later, news outlets on all major worlds of the [[Terran Hegemony]] were flooded with opinion pieces and letters from private citizens and local politicians demanding more spending for emergency services and disaster relief. How come, they uniformly said, we are willing to equip our armed forces with all that fancy new gear (that they direly need, of course! This is not a call to cut back on military spending!), but we so readily neglect our emergency services? Why, our firefighters and paramedics still need to rely on vehicles! With wheels! Why can't they have the latest in Mech technology, as well? Just imagine how many more lives could be saved each year!
+
+Public demand for a new kind of '''emergency vehicle''' was obviously there, and the market stood ready to deliver!<br>
+
+----
+===<u>History</u>===
+The CR-UT-03 ''Crane'' Utility LAM was the third in a series of four 'utility LAMs' considered by LexaTech and the only one to be developed past the early prototype state. Early testing showed severe problems when trying to develop a shape-changing, ten meter tall machine into a flying / walking ambulance, bulldozer or excavator. Test dummies where maimed, ripped to shreds or cut in half. Excavator buckets were super-heated by exhausts past their melting point and bulldozer blades did not pass a single wind tunnel test. Only a flying crane proved somewhat possible. 
+
+And so the CR-UT-03 was developed into just such a crane. Capable of self-deploying from orbit, skimming only meters above the ground at supersonic speeds and lifting up to 20 tons, it was a true marvel of engineering! Fitting it with smaller utility equipment such as a water cannon, a 40 meter fold out ladder or medical equipment was trivial in comparison. Development went as smoothly as could be hoped for and even the catastrophic and tragic loss of a prototype during a public demonstration did little to dissuade LexaTech from pushing through to completion. Family members were condoled, money was paid, a retirement home rebuilt and fastening bolts for the crane assembly redesigned for supersonic flight.
+
+==<u>Deployment</u>==
+<br>
+When the CR-UT-03 ''Crane'' was finally revealed to the public it was met with general confusion. It was an impressive feat of engineering, so much could not be denied. But whom was it for? Even during the height of the Star League few fire departments could muster the funds to buy LAMs, let alone train the pilots and technicians necessary for operating such a highly specialized vehicle. A few were bought by eccentric nobles and gifted to their domestic emergency services (to the general dismay of said services), dozens were bought by the SLDF (after some moderate lobbying) and pushed from service to service until they ended up in several soon-forgotten storehouses. Many of these were centuries later found and restored by ComStar, but saw little use even during the most dire times of the Succession Wars.
+
+In the end, the ''Crane'' proved to be a resounding financial disaster and only rising tensions between the lords of the [[Star League]] and nationalistic rumbling in the Periphery saved LexaTech from bankruptcy.
+
+==<u>Equipment and Capacities</u>==
+Designed as first responder vehicles intended handle multiple crises, the ''Crane'' was built with a Fuel Tank to allow it extra range for it's primary mission of search/rescue and fire response.<br>
+
+Powered by a GM 160 rated Fusion Engine, the 'Mech is responsibly speedy while airborne, however it's speed while on ground average. However, it's flexibility lies in ability in [[AirMech]] mode and fighter to respond to emergencies by quickest means, which means by air.  It's hull is protected by 3.5 tons of military grade [[Standard Armor]]. 
+
+For it's primary mission, the ''Crane'' is fitted with a fluid gun, fitted in right arm actuator, with 2 tons (40 shots) of interchangeable fluid that can be loaded, typical fire suppressant foam. Left arm features a Nail/Rivet Gun with 1.5 tons of Liquid storage dedicated to put out fires. The design has pair of [[Lift Hoists]] fitted on right torso to allow carry equipment or lift debris in a disaster area. A 40m Ladder is fitted in the right leg, while paramedic equipment is stored. The heavy-duty crane and a ladder that fold into the LAM's chest during ASF mode / flight.  
+
+==<u>Variants</u>==
+*; CR-UT-02 : Test Variant, where the nail gun was given halt-ton supply of nails and additional a sprayer to the left arm supplied by 2 tons of liquid cargo. Armor is reduced by almost 50%, only the pilot is still well protected. BV (2.0):
+
+==<u>Technical Notes</u>==
+Tech Rating/Availability: D/D-E-F-F<br>
+
+Cost: 2,716,216 C-bills<br>
+
+==<u>Download Link</u>==
+[https://drive.google.com/file/d/189XVqYCS91rbjlrjmmcXt8FWaYu1KS0T/view?usp=drive_link MegaMekfile for the ''Crane'' Utility LAM]
+
+==<u>Related Articles</u>==
+*[[Record Sheets: Beyond the Frontier!]]
+
+==<u>References</u>==
+<references/>
+
+==<u>Image Notes</u>==
+*Art was of a Wasp Mech made by Dvandom<ref>[https://www.dvandom.com/kitbash/wasplam.html MW Wasp LAM Project]</ref>
+
+==<u>External Links</u>==
+*''[https://bg.battletech.com/forums/index.php?topic=84419.0;topicseen Bg.BattleTech Forum Post the ''Crane Utility LAM'' and proposed variations.]''
+
+[[Category:Works by Gorgon]]
+[[Category:BattleMechsCustom]]

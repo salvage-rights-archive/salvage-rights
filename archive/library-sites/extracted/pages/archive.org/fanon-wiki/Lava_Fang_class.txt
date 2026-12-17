@@ -1,0 +1,70 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Lava_Fang_class
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-07-17T01:43:45Z)
+TITLE: Lava Fang class
+
+{{InfoBoxWarShip
+| image = ???
+| name = Lava Fang class
+| manufacturer = Raven Alliance Yards
+| Use = Frigate
+| Tech Base = Clan
+| Cost = ??? C-bills
+| Introduced = 3077
+| Mass = 750,000
+| Length = 697 m
+| Sail Diameter = ???
+| Fuel = 2,500 tons
+| Burn Rate = 39.52
+| Safe Thrust = 1.5G
+| Top Thrust = 2.5G
+| Sail Integrity = 5
+| KF Drive Integrity = 15
+| LF Battery = Yes
+| Armament = 1 x Heavy Naval Gauss
+<br>4 x Medium NPPCs
+<br>4 x NAC 30s
+<br>8 x NL55s
+<br>6 x NL45s
+<br>12 x ER PPCs
+<br>42 x Medium Sub-Capital Lasers
+<br>64 x Heavy Large Lasers
+<br>24 x Laser Anti-Missile Systems
+| Armor = 600 tons of Lamellor Ferro-Carbide
+| DropShip Capacity = 3
+| Aerospace Fighter Capacity = 10 with 5 launch doors
+| Crew = 344
+| Elementals = 25
+| Passengers = 50
+| Grav Decks = 1
+| Escape Pods/Life Boats = 16/18
+| Heat Sinks = 4,430 Double Heat Sinks
+| Structural Integrity = 40 
+| Cargo Capacity=179,918 tons
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+
+The Lava Fang class was a frigate model designed by the shipwrights of the [[Raven Alliance]]. It was the first model of warship designed by the Alliance and was originally intended solely as a testbed for applying a number of captured technologies to a warship. The first vessel was under construction as an [[Ice Fang class]] vessel modified to support a second Star of Aerospace fighters when the decision was made to also retrofit it with a number of new laser based technologies. The Lava Fang was undergoing a shakedown cruise when a nearby Alliance world reported that it was under attack, The Lava Fang responded and its performance in the ensuing engagement so impressed Alliance Leadership that, combined with the growing numbers of Pocket Warships in service, the decision was made to put the Lava Fang class into production at a rate of two Lava Fang class vessels being constructed for every Ice Fang class ship built.
+
+
+
+==Armament==
+For Anti-warship purposes the Lava Fang class has a single heavy Naval Gauss Rifle, and a pairs of NL55s and in the nose, along with eight Medium Sub-Capital Lasers. The fore and aft left and right bays each contain a Medium Naval PPC and a NL45 with 4 Medium Sub-Capital Lasers while each broadside bay carries a pair of NAC 30s, and two NL55s backed up by five Medium Sub-Capital Lasers. Finally the aft bay contains two NL55s and two NL 45s supported by eight Medium Sub-Capital Lasers. Each bay also carries two ER PPCs, and eight Heavy Large Lasers for use against hostile fighters, along with 3 Laser Anti Missile Systems for point defense.
+
+==Cargo==
+
+Fully loaded the vessel carries two Stars of 20 aerospace fighters with 5 launch doors and 178,250 tons of cargo
+
+==Variants==
+
+==What if Warships remained active version==
+
+Much the same as the main timeline the primary differences being that the prototype responded to a call from a local defense naval star rather then the only Raven Alliance warship in the engagement and the attacking force was larger as well. Also the increased production of warships in this timeline means that many more of these ships were produced.
+
+
+==References==<br /><references />
+[[Category:WarShipsCustom]]
+[[Category:User: Roguestar]]
+[[Category:Large WarShips]]

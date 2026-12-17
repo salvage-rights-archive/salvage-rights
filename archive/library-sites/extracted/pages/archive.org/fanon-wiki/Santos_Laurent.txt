@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Santos_Laurent
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-09T02:01:37Z)
+TITLE: Santos Laurent
+
+{{InfoBoxCharacter
+|image1=[[File:SantosLaurent.jpg]]
+|caption1=
+|title1=Santos Faizan Laurent
+|aliases=Saint
+|age=
+|date_of_birth=12 March 3108
+|died=
+|homeworld={{Sarna|Kirkenlaard}}
+|relatives=
+|gender=Male
+|phenotype=
+|height=1.85 meters
+|weight=
+|eye_color=Brown
+|hair_color=Black
+|profession=*{{Sarna|MechWarrior (pilot)|MechWarrior}}<br/><small>(3127—3139, 3140—)</small>
+*{{Sarna|Mercenary}}<br/><small>(3127—3139, 3140—)</small>
+*[[wikipedia:Magi|Magus]] <small>(3139—3140)</small>
+|political_affiliations=*{{Sarna|Marik-Stewart Commonwealth}}<br/><small>(3108—3140)</small>
+|organization=*{{Sarna|Marik Protectors}}<br/><small>(3127—3139)</small>
+*[[Crowe's Bloody Buccaneers]] <small>(3140—)</small>
+|unit={{Sarna|6th Marik Protectors}}<br/><small>(3127—3139)</small>
+|formation=
+|position/rank=*Trainee <small>(3127—3129)</small>
+*MechWarrior<br/><small>(3129—3135, 3140—3142)</small>
+*Master Sergeant<br/><small>(3135—3139, 3142—3148)</small>
+*Sergeant Major <small>(3148—)</small>
+|tactical_callsign=Galleon Three
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Apollo (BattleMech)|APL-3T ''Apollo''}} <small>(3127—3133)</small>
+*{{Sarna|Archer|ARC-8M ''Archer''}}<br/><small>(3133—3139)</small>
+*{{Sarna|Trebuchet|TBT-9N ''Trebuchet''}}<br/><small>(3140—3144)</small>
+*ARC-7C ''Archer'' <small>(3144—)</small>
+*{{Sarna|Stalker|STK-9F ''Stalker''}} <small>(3145—)</small>
+|mrbc_career_rating=*Green <small>(3129—3130)</small>
+*Regular <small>(3130—3134)</small>
+*Veteran <small>(3135—3148)</small>
+*Elite <small>(3148—)</small>
+}}
+'''Sergeant Major Santos Laurent''' was a {{Sarna|Mercenary|mercenary}} {{Sarna|MechWarrior (pilot)|MechWarrior}} who served initially with the {{Sarna|6th Marik Protectors|6th}} {{Sarna|Marik Protectors}} and later on with [[Crowe's Bloody Buccaneers]]. Raised as a member of the Zoroastrian faith, in his late teenage years Santos began studying to become a [[wikipedia:Magi|magus]], during which time he learned of the [[wikipedia:Daylamites|Daylamites]], a historical culture originating from northern Iran who sold their services as mercenaries to the Sasanian Empire. Between this and an interest in military hardware, Santos made the decision to join the Marik Protectors as he continued his religious studies. Although he originally intended only to serve as support personnel, Santos ultimately managed to squeeze into the Protectors' MechWarrior training pipeline. From there he would spend the nearly the next decade serving a successful but not especially noteworthy career with the 6th Marik Protectors, until in 3139 he left the unit to return to his homeworld of {{Sarna|Kirkenlaard}} to fulfill his ultimate dream of becoming a magus.
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]
+[[Category:Crowe's Bloody Buccaneers]]

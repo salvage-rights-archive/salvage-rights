@@ -1,0 +1,158 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Indianapolis_(Heavy_Cruiser)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-12-02T01:22:02Z)
+TITLE: Indianapolis (Heavy Cruiser)
+
+{{InfoBoxWarShip
+| image = [[Image:Sovetskii Soyuz Class Heavy Cruiser - Refit (No Logo) (Matt Plog).jpg |291px]]
+| name = '''''Indianapolis-Class''''' Heavy Cruiser
+| Fan Universe Associated With = [[Alternate Timeline with Thanks (AU)]]
+| manufacturer = Star League Protectorate (ATwT) 
+| Use = General Purpose <br> Escort <br> Fighter Support Vessel
+| Tech Base = Inner Sphere Advanced
+| Cost = 15,149,204,000 C-Bills
+| Introduced = 3067
+| Mass = 830,000
+| Length = 803 Meters
+| Sail Diameter = 1,250 Meters
+| Fuel = 1,250 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 5
+| KF Drive Integrity = 17
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x26 NPPC (Heavy)
+*x8 AR-10 Capital Missile Launchers
+*x16 LRM 15s + Artemis 
+*x32 ER PPCs
+*x16 ER Large Lasers
+*x32 Streak SRM6s
+*x32 Small Lasers
+*x32 Anti-Missile System
+| Armor = Lamellor Ferro-carbide<br> <u>Fore</u>: 217<br> <u>Fore-Left/Right</u>: 195/195<br> <u>Aft-Left/Right</u>: 195/195 <br><u> Aft</u>: 176
+| DropShip Capacity = 4
+| Small Craft/<br>AeroSpace Fighters = 6 / 54 
+| Crew = 65 Officers <br> 170 Enlisted/non-rated <br> 75 Gunners <br> 24 Marines Battle Armor <br> 138 Bay Personnel
+| Grav Decks = 3 (2 - 55 meter diameter, 1 - 90 meter diameter)
+| Escape Pods/Life Boats = 40 / 40
+| Heat Sinks = 3,700 (7,400) [[Double Heat Sinks]]
+| Structural Integrity = 85
+| BV (1.0) =
+| BV (2.0) =125,609<ref>[https://bg.battletech.com/forums/aerospace/indianapolis-class-heavy-cruiser/msg164394/#msg164394 BV & Heavy Metal Aero Record Sheet]</ref>
+}}
+
+==Overview==
+The '''''Indianapolis'''''-Class Heavy Cruiser is a [[WarShip]] produced in the JA Baker's [[Outer Colonies AU]]'s. The ship is a general purpose large WarShip capable of independent actions as well as working in Task forces. 
+
+The ship was originally conceived by JA Baker.  The ship has been used in another AUs, including [[Alternate Timeline with Thanks (AU)]], in 32nd Century.  
+
+Fluff below will list both the original fluff for the Indianapolis for BA Baker's Outer Colonies and ATwT.
+
+===Indianapolis Class CA  Description - Outer Colonies AU===
+Based on the refitted SLS ''Ivanhoe'', the new ''Indianapolis'' class Heavy
+Cruiser will act as a heavy screening unit that also has the ability to
+operate independently for extended periods of time on detached duty. The price
+up above that of the South Dakota class Battleship, but that's the price pf
+having a multi-roll design.
+
+Capable of being built in the smaller satellite yards rather than the
+central core of Clarke Station itself, more ships in this class can be built
+at any one time then would otherwise be possible. This is probably for the
+best, as orders have been placed for at least ten, with plans to extend the
+run to twenty four once the new defense budget is passed.
+     
+The recent signing of a treaty granting the OCDF basing rights at the
+Alianza EspaÃLola's shipyard in the Casablanca system would seem to indicate
+that fleet units will be spending more time away from home, possibly even
+conducting operations towards the New Americas and other outlying regions, and
+the ''Indianapolis'' class would make the perfect platform for flying-the-flag
+style missions.
+
+===Indianapolis Class CA Description - Alternate Timeline with Thanks===
+[[Star League Defense Force]]’s newest WarShip the SLS ''Indianapolis'' an eight hundred and thirty thousand ton vessel of a class with the same name.  The vessel was officially classed as a Heavy Cruiser but the SLDF planned to use it and its three sister ships the SLS ''Bon Accord'', SLS ''Endurance'', and SLS ''Nathan Hale'' as training ships for the SLDF military.
+
+==Armament and Equipment==
+The main armament is made up of 26 Super-Rand Heavy Naval Particle
+Projection Cannons, supplemented by 8 Maelstrom AR-10 Missile Launchers for
+extra long-range hitting power. Behind this is an improved anti-fighter
+defence and an expanded fighter bay capable of carrying an entire regiment of
+Aerospace fighters and six small craft, including assault shuttles for the
+embarked Marines. Thick armor and a reasonable turn of speed allow the new
+ship to keep up with its larger brethren, and outrun almost anything it can't
+out-fight.
+
+A large fuel bunker, extensive cargo bays and four docking collars allow
+an increased amount of flexibility in operational parameters, something some
+take as a sign that there will be a change in deployment policy.
+
+===Weapon Placement===
+*;NOSE - : 2 x Naval PPC (Heavy), 2 x AR10 Capital Multi-Missile Launcher (20 Killer Whale, 20 White Shark, 30 Barracuda), 2 x ER Large Laser, 2 x LRM 15+ArtIV (96 rounds), 4 x ER PPC, 4 x Streak SRM 6 (120 rounds), 4 x Small lasers, 4 x AMS (480 rounds)<br>
+
+*;Front Right & Left (side) (per each firing arc) - : 2 x Naval PPC (Heavy), 2 x AR10 Capital Multi-Missile Launcher  (20 KW, 20 White Shark, 30 Barracuda), 2 x ER Large Laser, 2 x LRM 15+ArtIV (96 rounds), 4 x ER PPC, 4 x Streak SRM 6 (120 rounds), 4 x Small lasers, 4 x AMS (480 rounds)<br>
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 4 x Naval PPC (Heavy), 2 x ER Large Laser, 2 x LRM 15+ArtIV (96 rounds), 4 x ER PPC, 4 x Streak SRM 6 (120 rounds), 4 x Small lasers, 4 x AMS (480 rounds)<br>
+
+*;AFT Right & Left (per each per firing arc) - : 2 x Naval PPC (Heavy), 2 x AR10 Capital Multi-Missile Launcher (10 Killer Whale, 10 White Shark, 15 Barracuda), 2 x ER Large Laser, 2 x LRM 15+ArtIV (96 rounds), 4 x ER PPC, 4 x Streak SRM 6 (120 rounds), 4 x Small lasers, 4 x AMS (480 rounds)<br>
+
+*;AFT - : 2 x Naval PPC (Heavy), 2 x AR10 Capital Multi-Missile Launcher (20 Killer Whale, 20 White Shark, 30 Barracuda), 2 x ER Large Laser, 2 x LRM 15+ArtIV (96 rounds), 4 x ER PPC, 4 x Streak SRM 6 (120 rounds), 4 x Small lasers, 4 x AMS (480 rounds)<br>
+
+==Cargo==
+* Bay 1 - Fighters (54) / Small Craft (6)    - 6 Doors
+* Bay 2 - Cargo (27,000 Tons)                - 2 Doors
+
+==Notable Ships==
+===<u>Outer Colonies Alternate Universe</u>===
+'''Notable Vessels & Crews'''<br>
+SLS ''Indianapolis'' (Under Construction)<br>
+SLS ''Portland'' (Under Construction)<br>
+SLS ''Wisconsin'' (Under Construction)<br>
+SLS ''Missouri'' (Under Construction)<br>
+SLS ''New Jersey'' (Under Construction)<br>
+SLS ''California'' (Under Construction)<br>
+SLS ''Mississippi'' (Planned)<br>
+SLS ''Pennsylvania'' (Planned)<br>
+SLS ''Tennessee'' (Planned)<br>
+SLS ''Colorado'' (Planned)<br>
+SLS ''Oregon'' (Planned)<br>
+SLS ''Georgia'' (Planned)<br>
+SLS ''Illinois'' (Planned)<br>
+SLS ''Kentucky'' (Planned)<br>
+SLS ''Minnesota'' (Planned)<br>
+SLS ''Nevada'' (Planned)<br>
+SLS ''Louisiana'' (Planned)<br>
+SLS ''Nebraska'' (Planned)<br>
+SLS ''Oklahoma'' (Planned)<br>
+SLS ''Rhode Island'' (Planned)<br>
+SLS ''Alaska'' (Planned)<br>
+SLS ''Idaho'' (Planned)<br>
+SLS ''Michigan'' (Planned)<br>
+SLS ''New Hampshire'' (Planned)<br>
+
+===<u>Alternate Timeline with Thanks AU</u>===
+SLS ''Indianapolis'' - Stationed in Swartklip System (3114)<br>
+SLS ''Bon Accord'' - Assigned as Trainer Vessel<br>
+SLS ''Endurance'' - Assigned as Trainer Vessel<br>
+SLS ''Nathan Hale'' - Assigned as Trainer Vessel<br>
+
+==Notes==
+*'''Missing Information''' - The original program used to make the ''Indianapolis'' was Heavy Metal Aero. The program while largely obsolete and no longer updated, has issues. Its unclear if the Battle Value is correct.
+
+*'''Other AU Uses this Ship''' - While extremely similar, the ''Indianapolis''-Class has appeared in the [[Alternate Timeline with Thanks (AU)]]. The stats for the ship were originated by JA Baker, and has since given permission to ATwT's author DragonCat to use in his AU. Both writers of each respected Alternative Universe.
+
+*'''Image Note''' - Image used for this article is a substitute image. There has not been any actual art work made for this ship.
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/indianapolis-class-heavy-cruiser/msg164394/#msg164394 Bg.Battletech.com - Design Forums Indianapolis Class Heavy Cruiser, June 22, 2011]''
+
+==External Links==
+*[https://www.ourbattletech.com/forum/index.php?topic=883.msg13200msg13200 Original Post of the Ship, on OutBattletech.com forums.]
+*[https://drive.google.com/file/d/1jTP4SwNK1LmMKh7SDrhGbSmuDZTmse-o/view?usp=sharing Heavy Metal Aero File for Indianapolis Heavy Cruiser on BattleTech Fanon Wiki Cloud Drive]
+
+==References==
+<references/>
+[[Category:Large WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Alternate Timeline with Thanks AU]]
+[[Category:Outer Colonies AU]]
+[[Category:Works by JA Baker]]

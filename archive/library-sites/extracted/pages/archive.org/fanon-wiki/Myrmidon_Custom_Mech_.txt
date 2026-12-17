@@ -1,0 +1,50 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Myrmidon_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2012-02-03T23:02:10Z)
+TITLE: Myrmidon (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Myrmidon
+| designer = DragonoftheRust
+| manufacturer = Final Word Mercenary Corps
+| model = MYR-XB
+| class = light 'Mech
+| cost = ???
+| mass = 35 tons
+| chassis = [[Endo Steel]]
+| armor = [[Ferro-Fibrous]]
+| engine = [[XL fusion engine]]
+| speed = ???
+| jumpjets = Pitban 9000
+| armament = 
+*1x [[ER Large Laser]]
+*2x [[ER Medium Laser]]
+*2x [[LRM-5]]
+*1x [[Light Active Probe]]
+*1x [[CASE]]
+*1x [[ER Small Laser]]
+*1x [[Flamer]]
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+NOT FINISHED WITH PAGE YET.
+Built in 3072, by the Final Word Mercenary Corps, the '''''Myrmidon''''' was designed specifically for the leader of the Final Word, Jackson R. Dawes. Created as a command 'Mech, the ''Myrmidon'' is fast and maneuverable, and it excels at eliminating enemy scouts. As a result of Dawes eclectic leadership style (he has been known to both lead charges and command from the rear), the ''Myrmidon'' is capable of fulfilling a variety of roles when necessary. It is equipped with [[jump jet]]s to increase its mobility and allow for combat drops, as well as to allow it to rapidly seize the higher ground. The addition of triple strength myomer gives it an ace-in-the-hole, greatly increasing the power of its physical attacks and increasing its speed when the bullets are flying the thickest and the 'Mech is running the hottest. Enemies are often surprised at the effects of the TSM, a result of the ''Myrmidon'' looking distinctly Clan-like. While the small cockpit is unpleasant, it is a necessity if the 'Mech is to carry as much equipment as is does. It is fairly well armored, with fifteen five and a half tons of clan ferro-fibrous armor. It has a dozen [[double heat sink]]s to disperse its heat load, which means that it requires tight heat control if it is to avoid overheating during intense combat. While the position of two heat sinks in the legs eases this burden in wet terrain, this is not something to be relied upon too heavily. The Light Active Probe allows it to serve in a scouting capacity, as well as making it incredibly difficult to surprise.
+
+It is painted solid matte black with silver accents.
+
+==Armament==
+The ''Myrmidon'' is a well rounded 'Mech, armed with a variety of weapons that will cover almost any situation. The flamer is used as often as a tool as a weapon, used to clear forest, set fires to end pursuits, and used to create smokescreens. It also does a great deal to deter infantry attacks. The ER Small Laser serves as an effective weapon against soft targets such as infantry without the ammunition dependance of a [[Machine Gun]]. Carrying multiple tons of LRM ammunition means it can carry multiple types of ammunition; Dawes favorites are Swarm and Thunder, rounds that allow one to shape the battle directly, whether by restricting an opponents routes of attack, or by breaking up enemy formations.
+
+
+==Variants==
+One of a kind, although it has had several different load outs over the years.
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|Myrmidon (Custom 'Mech)]]

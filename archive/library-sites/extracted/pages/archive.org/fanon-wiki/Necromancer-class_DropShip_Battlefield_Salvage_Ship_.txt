@@ -1,0 +1,31 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Necromancer-class_DropShip_(Battlefield_Salvage_Ship)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-12-18T06:46:19Z)
+TITLE: Necromancer-class DropShip (Battlefield Salvage Ship)
+
+{{InfoBoxDropShipSarna|manufacturer=Kong Interstellar|production_year=3060|use=Battlefield Salvage Transport|type=Military Spheroid|tech_base=Inner Sphere|mass=1,900 tons|structural_integrity=14|length=32.6 m|width=36.4 m|height=36.4 m|safe_thrust=2 g|max_thrust=3 g|fuel_(tons)=135|fuel_(days)=73.37|armament=12x ER Large Lasers<br />20x ER Medium Lasers<br />4x AMS|armor=Ferro Tile 87 (47 tons)|crew=2 Officers<br />
+6 Crew<br />
+6 Gunners<br />
+94 Bay Personnel|escape_pods/life_boats=1/0|heat_sinks=100 [200]|drive_system=Thordan 650LI|image1=[[Necromancer.jpg|250px]]|title1=<i>Necromancer</i>-class DropShip}}
+== Description ==
+More an extensive refit of the venerable ''Confederation''-class than an entirely new ship, the ''Necromancer'' is the product of a close collaboration between the engineers of [https://www.sarna.net/wiki/Kong_Interstellar_Corporation Kong Interstellar] and the famous [https://www.sarna.net/wiki/Battle_Magic Battle Magic] mercenary command. In the aftermath of the Truce of Tukayyid and the stabilization of the [[Glossary#C|Clan]] Front, the Inner Sphere's hunger for Clan technology caused a general shift in priority towards battlefield salvage for both State and independent commands. While the [[Glossary#S|Successor States]] could draw on a ready supply of their own logistics vessels for this purpose, Kong Interstellar's business development teams saw a market opportunity for a dedicated support vessel for independent battlefield asset recovery operations, and brought in the acknowledged independent experts in that field to help them design it. The result is a relatively affordable, rugged vessel that, though a niche design, has already proven popular enough with wealthier mercenary commands that KI has reportedly been conducting feasibility studies to expand their initially limited production capacity.
+
+== Armament ==
+Kong Interstellar's team built the ''Necromancer-''class to utilize an identical heat management and armor configuration to their recent upgrade to the ''Confederation.'' In line with the new class's intended role, the weapons loadout was altered to shift the balance more toward defense than offense with the removal of two of the ER Large Lasers in favor of additional point-defense capability. Finally, the drive core was upgraded to a Light Fusion model that provides increased weight capacity in the cargo holds, while not sacrificing the speed or agility of the ''Confederation.''
+
+== Cargo ==
+The lion's share of the differences between the ''Necromancer'' and its ancestor lie in its cargo hold. The ''Necromancer'' maintains a level of the original ''Confederation''<nowiki/>'s modularity, allowing for purchasers to customize the vessel to fit the needs and equipment of their operations, but the rest of the vessel is specifically designed to support its intended role. In all configurations, cargo capacity is split across three bays:
+* Bay One is equipped with three external doors, and can accommodate any combination of up to three Mech and/or heavy vehicle cubicles, increasing or decreasing the cargo lift capacity depending on configuration. 
+* Bay Two provides dedicated cargo space for salvaged material, with a capacity of between 350 and 500 tons, depending on the configuration of Bay One. The bay has three external doors to allow for rapid loading and unloading, as well as a fairly sophisticated series of lifts and transit systems specifically designed around moving and securing large and irregularly-shaped objects. This feature has been a primary selling point, as it allows salvage and recovery crews to withdraw from their AO more quickly and safely as it eliminates much of the time-consuming packaging and securing of salvaged materiel prior to liftoff required by typical cargo carriers.
+* Bay Three provides space for quartering and deploying two mechanized salvage platoons and cubicle space for four light vehicles up to 50 tons, with two external doors.
+
+== Named Vessels ==
+
+* BMS ''Necromancer'' (Battle Magic)
+* DDS ''Bonechewer'' ([[The Dust Devils (Mercenary Command)|Dust Devils]])
+*''RHIS Forager'' (Red Hare Irregulars)
+
+== Notes ==
+The ''Confederation'' is referred to in English canon as the ''[https://www.sarna.net/wiki/Confederate Confederate]'' as a very obvious counterpart to the ''[https://www.sarna.net/wiki/Union Union]'', but as the author prefers not to glorify anything to do with the historical Confederacy, the Dust Devils AU uses the German translation instead.
+[[Category:AeroSpace]]
+[[Category:DropShipsCustom]]
+[[Category:Dust Devils AU]]

@@ -1,0 +1,46 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Phoenix_Hawk_PXH-2b
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-10-27T19:21:05Z)
+TITLE: Phoenix Hawk PXH-2b
+
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Phoenix Hawk unseen fanmade.png|226px]]
+| name = Phoenix Hawk
+| designer = 2ndAcr
+| manufacturer = Star League (Periphery)
+| year of production = 2778
+| model = PXH-2b
+| class = Medium
+| mass = 45 tons
+| chassis = Endo Steel
+| armor = Ferro-Fibrous
+| engine = Fusion 240
+| speed = 97.2 km/h
+| jumpjets =  180 meters
+| armament =
+*1x ER Large Laser
+*3x Medium Pulse Laser
+*2x Small Pulse Laser
+| BV (1.0) = ???
+| BV (2.0) = 1,364<ref>[https://bg.battletech.com/forums/battlemechs/fate-can-be-cruel-part-two-70903/msg1650092/#msg16500925 Bg.BattleTech Fan Design forms - Fate Can Be Cruel Part 1 - BattleMech designs]</ref>
+}}
+
+==Description==
+The staple in recon lances deployed by the Star League, the '''''Phoenix Hawk''''' has been used as a command vehicle and a harasser. Speed of a light Mech, firepower of a medium. The design is intended to lead from front, while conducting raids and leading recon lances.
+
+This variant was created by fan writer, 2ndAcr, for his fan book [[Fate Can Be Cruel - Book One]].
+==Armament and Equipment==
+The Terran Hegemony (in Periphery)'s branch of the [[SLDF]], reconfigured the ''Hawk'' as a Mech that could go without loading, while balancing need for fire power, with speed. With long reaching Extended Large Laser, while pressed be close to enemy, the Mech would unload with it's 5 medium from it's left torso & small pulse lasers from it's left arm.
+
+The Mech is protected by 8.5 tons of Ferro-Fibrous Armor, while hosing the original PXH-2's Electronic Counter Measures  (ECM) safely in the center torso.
+
+==Notes==
+*Introduction Year: 2778
+*Tech Rating/Availability: E/E-F(F*)-E-D
+*Cost: 8,427,690 C-bills
+*Technology Level : Inner Sphere (Standard) 
+
+==References==
+<references/>
+[[Category:Works by 2ndAcr]]
+[[Category:Hegemony AU]]

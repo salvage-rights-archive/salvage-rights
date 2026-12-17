@@ -1,0 +1,24 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Medium_Laser
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-11-19T22:50:01Z)
+TITLE: Medium Laser
+
+== Weapon Description ==
+The '''Medium Laser''' is a medium-damage energy weapon used in the BattleTech universe.
+While not most powerful of the three primary lasers, it is most common of them.
+
+It is used as secondary battery / weapon for most weapons platforms or [[unit]]s used, while acts as main battery on small combat units such as; Combat Vehicles (Tanks), Recon vehicles, Light [[BattleMechs]], Assault weight [[Battle Armor]] and so forth.
+
+It does modest damage to average modern mechs and has a medium fire recycle time
+
+== Background Information (In Game Info)==
+These weapons were baseline weapons found as secondary weapons since the game's inception and still used to day.
+Variations of the Medium Lasers have been created which have supplemented this weapon. Dependent which major faction developed the weapon, effects its performance. Star League, Inner Sphere, & Clan, with later having the most advanced version of the weapon by the same name.
+
+<u>Such various of the Medium Laser include;</u> <br> '''ER Medium Laser''' - Better Range<br> '''Medium Pulse Laser''' - Shorter range, more accurate, Clan version improves damage and range. <br> '''Heavy Medium Laser''' - [[Clan Tech]] laser, heavier damage than a ER Medium but less accurate. Shorter range potentially explosive if damaged.<br> '''Improved Heavy Medium Laser''' - Upgraded Heavy version, more accurate, same damage<br> '''Medium Re-Engineered Laser''' - Anti-Special Armor weapon, mix Clan Heavy Medium & Pulse Laser, known as Medium ReLaser <br> (Clan) '''ER Medium Laser'''<br>'''ER Medium Pulse Laser''' - A Clan Experimental/Advanced version of the pulse offering improve range, but less accuracy of the over the original Pulse Laser.
+
+==Wiki Note==
+*This is a canon reference article, '''not a fan created weapon'''.
+
+[[Category:Canon|Medium Laser]]
+[[Category:Weapons|Medium Laser]]
+[[Category:Wiki Reference|Medium Laser]]

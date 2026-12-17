@@ -1,0 +1,36 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Heavy_AC/4
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:31:48Z)
+TITLE: Heavy AC/4
+
+{{SarnaFanon}}
+{{InfoBoxWeaponCustom
+| image = 
+| name = Heavy Autocannon/4
+| Designer = Luxan
+| Type = Ballistic
+| Tech Base = Clan
+| Year Availability = c3060
+| Heat = 1
+| Damage = 4
+| Minimum Range = 4
+| Short Range = 8
+| Medium Range = 16
+| Long Range = 24
+| Tons = 6
+| Critical Slots = 4
+| Ammo Per Ton = 45
+| Cost (unloaded) = ???
+| Ammo Cost (per ton) = ???
+| BV (1.0) = 74
+| BV (2.0) = ???
+}}
+
+==Description==
+The ''Heavy Autocannon/4'' was developed by [[Clan Ghost Bear]] somewhere around 3060. It is essentially an [[autocannon]] with a stronger barrel firing shells with a stronger propellant. This allows it to do more damage than a normal autocannon, while keeping similiar range. Unfortunately, it tends to suffer from jams when fired repeatedly, and the shells are also more volatile due to the stronger propellants used.
+
+
+==References==
+[http://www.solaris7.com/Fiction/FictionInfo.asp?ID=778 www.Solaris7.com]
+
+
+[[Category:WeaponsCustom]]

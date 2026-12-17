@@ -1,0 +1,102 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Goliath_Class_Guardship_(DropShip)_(BtH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-22T19:13:43Z)
+TITLE: Goliath Class Guardship (DropShip) (BtH)
+
+[[File:Armed Behemoth DropShip (Deep Space).png|frameless|right|380x380px]]
+{{InfoBoxDropShipCustom
+| name = '''''Goliath'''''-Class Assault Transport DropShip
+| Designer = master arminas
+| manufacturer = <u>Brigadier Aerospace of MacKenzie (Original)</u>  
+| Use = Assault Ship <br> Guard Ship <br> 
+| Type = Sphereiod
+| Tech Base = [[Inner Sphere Technology]]
+| Introduced = 3000(?)
+| Mass = 25,000 tons
+| Length = 151 meters
+| Drive System = Unspecified
+| Safe Thrust = 8
+| Maximum Thrust = 12
+| Fuel = 677 tons
+| Burn Rate = 39.4
+| Armament = '''Weapon Listing'''
+*x48 Autocannon/2
+*x12 LRM 15
+*x18 Autocannon/5
+*x12 Autocannon/10
+*x12 PPC
+*x12 Large Laser
+*12 SRM 6
+*6 Autocannon/20
+*18 Medium Laser
+*30 Small Laser
+*48 Machine Gun
+| Armor = <u>Standard</u> <br> '''Nose:''' 1,111<br> '''Sides:''' 1,111(Each) <br> '''Aft:''' 915 <br> '''Structural Integrity:''' 90  
+| Crew =  14 officers <br> 34 enlisted/non-rated <br>  38 gunners <br>  26 bay personnel <br> 30 marines
+| Passengers = 8 (2nd Class)
+| Heat Sinks = 552 (single) 
+| BV (1.0) =
+| BV (2.0) =  33,692
+}}
+
+==Description==
+The '''''Goliath'' Class Guardship''' is a refit DropShip redesigned to save guard capital world of the [[Taurian Concordat]], <br>The design was conceived by fan writer master arminas for his [[:Category: By the Horns AU|By the Horns AU]].
+
+==Background History==
+Once a 100,000 ton cargo dropships, Brigadier Aerospace of MacKenzie has built for civilian cargo carriers. A pair of these former  ''Behemoth''-Class Cargo DropShips were captured by pirates operating spinward of the Inner Sphere.  However, these pirate were eventually stopped and captured by the Taurian Defense Forces.  These ships were taken into service and radically refitted into by 3025, the most powerful known spaceborne ships seen since the [[Star League Era]].
+
+Designated GuardShips, the ''Goliath'' Class ships served naval forces of the Concordat as "battleship" of their navy. 
+
+==Ships of Class==
+*TCDS ''Goliath'' : Lead vessel converted for military serve from ''Behemoth'' Cargo version. 
+*TCDS ''Titan'' : Sister ship of the Goliath, served during the Taurian Crisis of 3025, when Renegade FedSuns forces to invaded New Vallis where it was lost fighting aerospace fighters attempting launch nuclear weapons.
+*TCDS ''Titan II'' : Originally a Behemoth Class Cargo DropShip, it was converted as a replacement for the original 
+*TCDS ''Leviathan'' :
+*TCDS ''Colossus'' :
+*TCDS ''Monolith'' :
+*TCDS ''Liam Zahra'' :
+
+==Armament and Capabilities==
+The ''Goliath'' was result of a radical refitting by the shipwrights of Taurus. These orbital facilities reduced the 100,000 Behemoth to mere 25,000 tons. Gone was most it's mammoth cargo capacity and slow thrust capacity.  The refit resulted in fast and deadly assault dropship, with ability to reach speed of 12 where most ships half size rare achieve such acceleration.  However, like it's original design, it is unable to safely to land on planets without great difficulties.<br>
+
+Using the what they materials on hand from it's rich asteroid fields, the Goliath's were fitted with 324.00 tons of Standard armor. Giving astonishing damage resistance to most threats could muster.<br>
+
+In addition to it's weaponry, the ship carries eight Aerospace Fighters and a pair small craft for boarding actions as well relay equipment and personnel to the surface.<br>
+
+----
+
+The ship armed with large array of Standard Weaponry.
+
+;<u>Standard Weapons Weapons</u>: <u>Nose (Front)</u>: 8 x Class 2 Autocannons (405 Rounds), 2 x [[PPC]]s, 2x LRM15 (120 Rounds), 2 x [[Large Lasers]], 2 x [[SRM|SRM-6]]s, 2 x Class 20 Autocannons, 3 x Medium Lasers, 5 x Small Lasers, and 8 x Machine Guns (500 Rounds)<br><br> <u>Front Fight & Left Sides:</u>  8 x Class 2 Autocannons (405 Rounds), 2x LRM15 (120 Rounds), 3 x Class 5 Autocannons (180 rounds), 2 x Class 10 Autocannons (120), 2 x PPCs, 2 x [[Large Lasers]], 2 x [[SRM|SRM-6]]s, 1 x Class 20 Autocannons, 3 x Medium Lasers, 5 x Small Lasers, and 8 x Machine Guns (500 Rounds)<br><br> <u>Aft Left & Right Sides</u>: 8 x Class 2 Autocannons (405 Rounds), 2x LRM15 (120 Rounds), 3 x Class 5 Autocannons (180 rounds), 2 x Class 10 Autocannons (120), 2 x PPCs, 2 x [[Large Lasers]], 2 x [[SRM|SRM-6]]s, 1 x Class 20 Autocannons, 3 x Medium Lasers, 5 x Small Lasers, and 8 x Machine Guns (500 Rounds)<br><br> <u>Aft:</u> 8 x Class 2 Autocannons (405 Rounds), 2x LRM15 (120 Rounds), 3 x Class 5 Autocannons (180 rounds), 2 x Class 10 Autocannons (120), 2 x PPCs, 2 x [[Large Lasers]], 2 x [[SRM|SRM-6]]s, 1 x Class 20 Autocannons, 3 x Medium Lasers, 5 x Small Lasers, and 8 x Machine Guns (500 Rounds)<br>
+
+==Cargo==
+*Bay 1: Fighters (4) / Small Craft (1) with 4 doors 
+*Bay 2: Fighters (4) / Small Craft (1) with 4 doors 
+*Bay 3: Cargo (660 tons) with 2 Door
+
+==Game Stats Breakdown==
+Total Cost:               1,489,957,056 C-Bills<br>
+Battle Value:             32,401<br>
+Cost per BV:              45,984.91<br>
+Weapon Value:             30,709<br>
+Escape Pods / Life Boats  26 / 0<br>
+Structural Integrity:     90<br>
+26 Bay Personnel Quarters<br>
+Food & Water:  (360 days supply) <br>
+==Notes==
+
+==References==
+*[[BtH15|Chapter/Page 15 - By the Horn (Introduction)]]
+*[https://battletech.com/forums/index.php?topic=23406.msg522574#msg522574 Battletech.com Profile for the ship]
+<references/> 
+
+[[Category:DropShipsCustom|Goliath Class Guardship/DropShip]]
+[[Category:Works by master arminas|Goliath Class Guardship/DropShip]]
+[[Category:By the Horns AU|Goliath Class Guardship/Dropship]] 
+[[Category:Katherine-verse AU|Goliath Class Guardship/DropShip]]
+[[Category:Works by Stephen T Bynum]]
+
+[[Category:DropShipsCustom|Goliath Class Guardship/DropShip]]
+[[Category:Works by master arminas|Goliath Class Guardship/DropShip]]
+[[Category:By the Horns AU|Goliath Class Guardship/Dropship]] 
+[[Category:Katherine-verse AU|Goliath Class Guardship/DropShip]]
+[[Category:Works by Stephen T Bynum|Goliath Class Guardship/DropShip]]

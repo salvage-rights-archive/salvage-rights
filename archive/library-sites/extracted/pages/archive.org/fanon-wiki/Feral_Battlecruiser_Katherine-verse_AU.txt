@@ -1,0 +1,96 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Feral_(Battlecruiser)_Katherine-verse_AU
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-11-26T16:39:56Z)
+TITLE: Feral (Battlecruiser) Katherine-verse AU
+
+{{InfoBoxWarShip
+| image = [[File:Sovetskii_Soyuz_Class_Heavy_Cruiser_-_Refit_(No_Logo)_(Matt_Plog).jpg|291px|CCS ''Howling'']]
+| name = '''''Feral-Class''''' Battlecruiser
+| Fan Universe Associated With =  [[Katherine-verse AU]]
+| manufacturer = Clans /  Kirin Orbital Assembly Yards
+| Use = General Purpose Combatant <br> Attack Ship
+| Tech Base = Inner Sphere Advanced
+| Cost = 15,167,092,312 C-Bills
+| Introduced = 3062
+| Mass =  830,000 tons
+| Length = 808 Meters
+| Sail Diameter = 1,144 meters 
+| Fuel = 4,284 Tons 
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 17
+| LF Battery = No
+| Armament = '''Main Weaponry'''
+*8 Heavy Naval PPC 
+*10 Medium Naval PPC
+*20 NAC/30
+*24 NL55
+*10 Barracuda Capital Missile Launcher
+*18 Large Pulse Laser
+*12 LB 10-X AC
+*24 AMS
+| Armor = Grumman 900 Ferro-carbide
+| DropShip Capacity = 4
+| Small Craft/<br>AeroSpace Fighters = 10 / 20 
+| Crew = 51 Officers <br> 162 Enlisted/non-rated <br> 81 Gunners <br> 140 Bay Personnel <br> 25 Marines [[Battle Armor]] / [[Elementals]] 
+| Grav Decks = 2 (1 - 65 meter diameter, 1 - 85 meter diameter)
+| Escape Pods/Life Boats = 77 / 0
+| Heat Sinks = 2,400 (4,800)
+| Structural Integrity = 80
+| BV (1.0) =
+| BV (2.0) = 11,202<ref>[https://bg.battletech.com/forums/aerospace/the-other-war-feral-battlecruiser/?topicseen Fate Feral-Class Battlecruiser's BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of AlphaMirage, the '''''Feral'''''-Class Battlecruiser is a [[Clan]] refit of the older Sovietskii Soyuz-Class Heavy Cruiser. The ship first appeared in AlphaMirage's Fan Stories set in the [[Katherine-verse AU]], notably in [[The Other War (Katherine-verse AU)|The Other War]] set in [[Clan Space]] in the early 3060s.<ref>[[TOW43|Chapter 43 of The Other War (Katherine-verse AU) - CCS Howling first appearance]]</ref>
+
+==Class History==
+While the first upgraded Feral battlecruiser was the CCS ''Howling'' the design was first commissioned by Khan Vladimir Ward upon ascending to the Khanship of Clan (Jade) Wolf in 3058. With the lack of heavy warships under his command when the Wolf Exiles fled to the [[Inner Sphere]] with the ''McKenna''-Class Battleship ''Werewolf'', he needed more power projection for his Clan. Khan Ward along with Khans Malavai Fletcher of the Hell's Horses and Khan Sullivan Koga of the Coyotes tasked their scientists with redesigning their Sovetskii Soyuz cruisers to compete with Black Lions in a potential future war using the damaged Blood Drinker as a model to base their designs upon. Clan Wolf ultimately missed out on upgrading the Dire Wolf first choosing instead to bring the former Mongoose Flagship, the ''Du Shi Wang''-Class Battleship, SLS ''Quicksilver Mongoose'' into service first.
+
+The CCS ''Howling'' left the Kirin Orbital Assembly Yards in 3063, WIS ''Dire Wolf'' left the Tamar Orbital Yard in 3065 and CTS ''Thunderbird'' was released from Kirin in 3067 just in time for the [[Wars of Sundering]] that wrecked the Homeworlds. The ''Thunderbird'' and its sister ships protected the Homeworld Horse capital throughout the War and survived to serve as the Flagship for the new Clan Thunderbird under Khan Magnus Delvillar.
+
+==Canonity==
+This variant has never existed in canon. However, the Sovetskii Soyuz class itself is canon.
+
+==Armament and Equipment==
+The ''Feral'' Class ships which once were undergunned Heavy Cruiser from the ''Star League Era'' to a Battlecruiser with a vicious bite.
+
+As a Battlecruiser the Feral-Class ships fights at ranges that the ''Black Lion''-Class Battlecruisers are unable to match using its PPCs and lasers. As a target nears it can bring in 8 NAC/30s from most aspects. A Feral is capable of operating longer without resupply with little loss in raw firepower compared to the Black Lion due to its energy weapons although the guns are its primary firepower.
+
+Barracuda missiles, Anti-missile systems, and Anti-Aerospace weapons dot the hull providing protection from Aerospace fighters and [[dropships]] close in while Naval Lasers can fire at them from afar. A Star of hull defense tanks reinforces the guns in the event of a swarm attack, a noteworthy design although not unexpected for the Hell's Horses design ascetic. One of the ''Sovetskii Soyuz's'' docking collars had to be removed to fit weapons and provide an opening for large thruster components. Its vestigial bracket serves as a tug mounting in case the ship is damaged and needs to be pushed to a repair depot.
+
+The Feral is fitted with  1,243 tons of Ferro-carbide Armor, giving it considerable armor protection, superior the early Lola III.  The ship's armor placement has slight increase armor protection in Nose, while rest of the Battlecruiser's armor is almost evenly placed, with 10 percent reduction to the aft. 
+
+===Weapon Placement===
+*;Nose : x5 Medium NPPC <br>  x4 Naval Laser/55 <br> x1 Barracuda Capital Missile Launchers (10 Missiles) <br> x3 Large Pulse Lasers <br> 2 LB-10X Autocannons (20 Rounds) <br> x4 AMS (48 Rounds)
+
+*;Forward Right/Left Sides : x4 NAC/30 (20 rounds) <br> x5 NL/55 <br> x2 Barracuda Capital Missile Launchers (20 Missiles) <br> x3 Large Pulse Lasers <br> 2 LB-10X Autocannons (20 Rounds) <br> x4 AMS (48 Rounds) 
+
+*;Broadside Right/Left : x2 NAC/30 (20 rounds) <br> x2 NAC/30 (20 Rounds) <br>  x2 NAC/30 (20 Rounds) <br> x4 Heavy NPPCs 
+
+*;Aft (Rear) Right/Left Sides : x2 NAC/30 (100 rounds) <br> x4 NL/55 <br> x2 Barracuda Capital Missile Launchers (20 Missiles) <br> x3 Large Pulse Lasers <br> 2 LB-10X Autocannons (20 Rounds) <br> x4 AMS (48 Rounds) 
+
+*; Aft : x5 Medium NPPC <br> x4 NL/55 <br> x1 Barracuda Capital Missile Launchers (10 Missiles) <br> x4 Large Pulse Lasers <br>  x4 AMS (48 Rounds)
+
+==Cargo==
+*Bay 1:  Fighters (20)                     4 doors                                
+*Bay 2:  Small Craft (10)                  2 doors                             
+*Bay 3:  Cargo (58,423.00)                 1 door                                    
+*Bay 4:  Light Vehicles (to 50Tons) (10)   2 doors   
+
+==Notes==
+*The ''Feral''-Class Battlecruiser was originally posted on the official BattleTech Forums.<ref>[https://bg.battletech.com/forums/aerospace/the-other-war-feral-battlecruiser/?topicseen Feral Class Battlecruiser - WarShip - on Bg.Battletech Forums.]</ref>
+
+*Fan art was used due to lack of what appearance of the ship is. However, due to this being a refit of the original ship, this image is similar to enough to be a close match what it would have been.
+
+==Bibliography==
+*[[The Other War (Katherine-verse AU)|The Other War]]
+*[[TOW43|The Other War - Chapter 43]]
+
+==References==
+<references/>
+[[Category:Works by AlphaMirage]]
+[[Category:Large WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Katherine-verse AU]]

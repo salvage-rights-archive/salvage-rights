@@ -1,0 +1,88 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/LoSEiB2-17
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-29T01:26:07Z)
+TITLE: LoSEiB2-17
+
+[[File:Light of Sol (Earth in BattleTech) (Cover Art).png|right|350px|link=Light of Sol (Earth in BattleTech)]]
+='''''[[Light of Sol (Earth in BattleTech)]]'''''=
+==- Interesting Times 2.17 – <br><br>- '''''The Howls of Cerberus''''' -==
+'''<<[[LoSEiB2-16|Previous Chapter]]''' - <u>[[Light of Sol (Earth in BattleTech)#Chapter_Links|Return to Story Index]]</u> - '''[[LoSEiB2-18|Next Chapter]]>>'''<br>
+-----
+'''IATRO HEADQUARTERS, EARTH, SOL, FEBRUARY 2017/2917'''
+
+Chief Director Herold Rand stared longingly at the mug he had filled with a mix of whisky and coffee. A few years before, it would have simply been coffee, but once he accepted the title of Chief Director, he had quickly learned that a little spike, whisky, bourbon, even wine, he wasn't picky, was necessary to protect such important things as IATRO's effectiveness and his continued sanity.
+
+To Herold, It felt like an eternity ago he was approached with an offer to not simply join, but lead a brand new group dedicated to researching the advanced alien technology recovered from Omaha! Of course, he took the job with barely a second's hesitation.
+
+Two years later, and he didn't quite regret that decision, but he did regret that his job had transformed from unlocking the secrets of science fiction technology, to herding the legion of feral cats that were unlocking the secrets of science fiction technology without him.
+
+Herold to a big swig of the concoction before bringing the mug down and speaking to the woman on the other side of his desk. "No, Phillipa, you can't go on to human testing." He tried to force a note of finality into his voice.
+
+The person across from him, Phillipa Avaliar, did not take his proclamation lying down. Of course she didn't, Phillipa had been fighting tooth and nail with everyone she could trying to push Project Morpheus forward, and she wasn't likely to stop now after a single measly statement.
+
+"Chief Director." She addressed, a frantic energy in her voice that Herold had never seen her without. "All recent animal testing has shown exceptional and harmless results. There's no reason to delay testing."
+
+"Let me rephrase, Project Director Avaliar." Chief Director Rand said, his voice stern and tired in equal measures. "I am not letting you cut someone's head open and shove experimental technology into it without knowing for certain that the thing that comes out the other end of the operation won't be insane."
+
+"We're not opening a hole into the damn Warp like Project Hauhet, Chief Director. Brain-computer interfaces aren't some half-magic piece of technology we've barely wrapped our heads around, there has been research and progress towards them for a long time. The neurohelm may have been far in advance of anything we had, but we aren't stumbling through the dark." She argued, her own frustration leaking through.
+
+Herold was barely phased by Phillipa calling hyperspace 'The Warp'. Considering how much of IATRO's workforce were fans of science fiction, a lot of the culture and terminology had seeped throughout IATRO, though it mostly stayed out of official reports. Hell, if he remembered correctly, it was almost the anniversary of the time he had to send out an IATRO-wide memo explaining why they wouldn't be renaming the Voyager, then the Marik's Marauder, to the White Base, no matter how 'appropriate' it would have been.
+
+"It is still a highly experimental field, and one that could have potentially catastrophic consequences on any subjects if your implants were to fail." He told her.
+
+"But it will stay experimental forever if we don't even try to push it further." Phillipa replied. Herold wasn't even sure she heard the part of his statement about the potential human consequences; Phillipa was the kind of person who would think the societal benefits of her research far outweighed the human cost of progressing it.
+
+"My decision is final, Director Avaliar. You will continue with animal trials and will not advance to human trials for the moment." 'For the moment' in this case, meant a very long time. Herold had seen the progress reports from Project Morpheus, and while it had certainly demonstrated some interesting results, the negative consequences of messing with neurohelmet technology, both those IATRO had heard about from the Shipwrecked and the troubles they had found themselves, meant caution was the best approached, especially when some of those negative consequences could take time to form.
+
+Phillipa continued to argue for human testing, but eventually, she realized that he wouldn't budge, and left his office in a huff.
+
+Herold checked the time, and frowned. The meeting had dragged on for longer than he expected, though luckily not too long. If things were going according to schedule, and if it wasn't, it was more likely going late than early, he should be able to watch the test.
+
+Herold booted up his computer and navigated to the IATRO website. He quickly clicked on the Wayward Wanderer lifestream, and watched as a collection of space-suited astronauts worked on a large satellite.
+
+And large it was. The satellite would have rivaled some space stations of decades past. Well over a hundred tons of foamed metal and components split into three main sections.
+
+The first and smallest section jutted downwards, at least as downward as something could get in space. The central shaft was long, ending with a communications dish meant to connect it with ground based control stations which were under construction across Earth, alongside auxiliary tracking and fire control installations in a similar state. Stretching between the dish and the satellite's main body were the satellite's heat dissipation systems, a small number of advanced heat sinks capable of dealing with the heat generated by the satellite's operation even in the middle of battle. Joining them were a handful of minor secondary components.
+
+The second section of the satellite was a blocky, imposing cylinder that housed most of the satellite's vital systems, including the robust primary reaction control thrusters, which served triple duty in station keeping, maneuvering the satellite when needed, and counteracting the force of the satellite's main weapon.
+
+Another important system within the second section was the satellite's power source. What that power source would be had been a subject of rather intense debate, a debate Herold had been forced into on a number of occasions due to the number of parties outside of IATRO that had opinions on the matter.
+
+Internal combustion was out for obvious reasons, as was attempting to use one a fusion reactor, which they couldn't produce yet. Using a conventional fission reactor had been seriously considered, but that had run into many, many problems. The first was the ability to actually build enough reactors for the project's needs. The planned number of satellites like the one before him was going to at least be in the dozens, if not hundreds. Even if they were small, perhaps especially if they were small, producing that many would be difficult, let alone expensive. The second major factor was that a lot of people, both within IATRO and outside the organization, had problems with the idea of putting dozens to hundreds of nuclear reactors in Earth's orbit where getting shot at was not only a possibility, but expected. RTGs had the same problem of putting too much radioactive material in orbit where it was going to be shot, while also producing nowhere near enough power to do the job. Using beamed power was proposed, but the amount of delays trying to get the technology to work was extreme, so, while not dismissed entirely, the idea had been put to the wayside.
+
+In the end, the power source chosen for the satellite was a rather large battery paired with an impressive array of solar panels that bloomed all around the central section. The solar panels collected more than enough power to sate the energy needs of the station's normal operations, leaving the rest to slowly charge up the battery. When the satellite was needed, the battery could power all the satellite's systems for a decent amount of time, supplemented by the comparatively meager output of the solar panels. There was also a mechanism to charge the batter with an outside source if required, like the reactor of a spacecraft. It wasn't a perfect system, but it was simply and easy to produce compared to the alternatives.
+
+Resting on 'top' of the second section was the third, largest, and final piece of the satellite. It was a turret, colossal in size and built around thirty missile tubes clustered into three racks of ten, each with their own fire control systems for redundancy's sake, supported by an array of sensors. Deep magazines of twenty kilogram missiles would keep those weapons of war well fed if, when they had to be used.
+
+It was an impressive site, all wrapped in dozens of tons of the best armor IATRO could produce at industrial scales. It was the culmination of nearly two years of work, initial design ideas fashioned before the Marauders had even come down on New York in a rain of fire, leaving behind so many of the technologies that made it even possible. It was the creation of dozens, no, hundreds of IATRO's finest working around the clock trying to build something that by all rights should have taken half a decade at least to come to fruition, if not four times that, in the span of mere years.
+
+It was Cerberus I, the first defender of Earth in space built by the hands of her own people, instead of scavenged from the ruins of the Marauders, soon to be joined by countless of her sisters in protecting Earth from outside threats.
+
+It was, in Herold's eyes, a monument to one of the greatest tragedies of his lifetime.
+
+Space, for so long, had been seen as the next frontier, the final frontier, so some called it. Space was separated from the dance of nations that dominated the Earth, an untouched infinity full of possibility. Few had truly thought it would be some utopia, fearing the problems that had stalked the people of Earth for so long would follow them beyond its atmosphere, but it was still a wellspring of opportunities, opportunities for discovery, for exploration, even for the creation of new homes for humanity, where the failings of Earth could perhaps be rectified.
+
+Those dreams had not died in January two years ago, or even as the world fell to madness that June, but they had changed irrevocably. The endless void of possibility they and dreamed of when looking at the night sky had become a killing field, filled with enemies who would do nightmarish things to Earth if given the chance. One of the worst parts, in his mind, was that the killing field wasn't fashioned by some alien horror humanity could barely comprehend, but people, people who came from a world nearly identical to their own.
+
+When Herold saw the ''Cerberus I'', he saw an acknowledgment of that change, the funeral pyre for the universe of discovery they had all dreamed about, fashioned from the burning fury of rocket engines and explosive might of missiles, tools created because they had learned that the universe was not only filled with endless possibilities, but endless dangers.
+
+Herold took solace in the fact that, for all it had been harmed, that dream was not dead, not as long as they fought for it. The stars could be explored, new worlds charted and even settled, but only if there were guardians to provide shelter from monsters hiding in the black abyss of space.
+
+As the ''Cerberus'' started its weapon tests, first one, then two, then three and four and five and more and more missiles raced towards the targets prepared for it, Herold raised his cup high, and drank it dry.
+
+-----
+<br>
+
+''Production of the Cerberus Mk 1 Defense Satellites would be relatively slow in the beginning, the limited supply of advanced components like armor alloys, sensors, or high-tech batteries alongside the sheer scale of the satellites presenting major challenges. However, as Earth's production of advanced components increased, and both the satellites' effectiveness and necessity were proven, the number completed each year would grow significantly, the platforms proving a key component of Earth's defenses for years to come alongside their successors.''
+
+''In the twenty-fifties, the Cerberus Mk 1 Defense Satellites were decommissioned, as their rushed construction started to show in significant wear and their effectiveness as defensive installations compared to newer counterparts waned. Some of the satellites would be scrapped, but a number of them would live on as museum pieces, fragments of Earth's history left for future generations to admire. Cerberus I itself would rest as part of the vast collection of the International Aerospace Museum of New Annapolis, at the L4 LeGrange point of the world it was created to defend.''
+
+''Two other Cerberus Mk1 Defense Satellites of note to survive as museum pieces were the Cerberus IV, which was the first to be decommissioned due to battle damage, though it would only be restored and turned into a museum piece due to public interest nearly a decade afterwards, and Cerberus VII, which would, after changing hands a number of times, find itself as main attraction of the Artemis Station Museum in orbit of Nova Luna, a world over one hundred fifty light years from Earth.''
+
+''As for Chief Director Herold Rand, he would continue in the role of Chief Director until twenty-forty-five, after which he would retire, spending the rest of his days on Aeolus.''
+
+''Taking his place as Chief Director would be Phillipa Avaliar, who would hold the role throughout the rest of the twenty-first century.''
+
+----
+'''<<[[LoSEiB2-16|Previous Chapter]]''' - <u>[[Light of Sol (Earth in BattleTech)#Chapter_Links|Return to Story Index]]</u> - '''[[LoSEiB2-18|Next Chapter]]>>'''<br>
+
+[[Category:Light of Sol (Earth in BattleTech) Chapters|2.17]]

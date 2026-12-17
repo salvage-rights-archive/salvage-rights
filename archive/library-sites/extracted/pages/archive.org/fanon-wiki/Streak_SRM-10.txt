@@ -1,0 +1,35 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Streak_SRM-10
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:42:32Z)
+TITLE: Streak SRM-10
+
+{{SarnaFanon}}
+{{InfoBoxWeaponCustom
+| image = 
+| name = Streak SRM-10
+| Designer = Kronos_Riker
+| Type = Missile
+| Tech Base = Inner Sphere
+| Year Availability = Unknown
+| Heat = 6
+| Damage = 2/missile
+| Minimum Range = -
+| Short Range = 3
+| Medium Range = 6
+| Long Range = 9
+| Tons = 7,5
+| Critical Slots = 3
+| Ammo Per Ton = 10
+| Cost (unloaded) = 180,000
+| Ammo Cost (per ton) = 54,000
+| BV (1.0) = 148
+| BV (2.0) = ???
+}}
+
+==Description==
+A logical expansion to existing SRM launchers available. This new launcher launches more missiles at a target. This launcher, however, expends missiles faster. The Steak SRM-10 almost looks like an [[LRM-10]], confusing most people when they first see it, and allowing the pilot a nasty surprise when his opponent thinks himself within the minimum range of what he thought to be an LRM-10. 
+
+==References==
+[http://www.solaris7.com/Fiction/FictionInfo.asp?ID=785 www.Solaris7.com]
+
+
+[[Category:WeaponsCustom]]

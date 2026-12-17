@@ -1,0 +1,52 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Riverjack
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-16T02:51:34Z)
+TITLE: Riverjack
+
+
+<div style="align: center; width: 90%; padding 6px; margin-left: auto; margin-right: auto; margin-top: 10px; margin-bottom: 10px; text-align: center;">''This article, '''Riverjeck''', is a fan-made expansion to an {{Sarna|Canon#Apocrypha|apocryphal}} element of the BattleTech canon. You can read its page on the BattleTech Wiki {{Sarna|Riverjack|here}}.''</div>
+{{Clear}}
+{{InfoBoxVehicle
+|image1=
+|caption1=
+|title1=Riverjack
+|manufacturer=*{{Sarna|Arcturan_Arms|Arcturan Arms}}
+*{{Sarna|Bulldog_Enterprises|Bulldog Enterprises}}
+*{{Sarna|Earthwerks_Incorporated|Earthwerks Incorporated}}
+*{{Sarna|General_Motors|General Motors}}
+*{{Sarna|Pesht_Motors|Pesht Motors}}
+|production_year=2698
+|mission=Scout
+|type=Wheeled
+|cost=52,080 C-bills
+|mass=10 tons
+|armor=ArcShield Light
+|engine=GM 30 {{Sarna|Internal_combustion_engine|ICE}}
+|speed=86 km/h
+|crew=2
+|cargo=1.5 tons
+|communication_system=Angst Trucom
+|targeting_and_tracking=Angst QualTrack
+|armament=*1x {{Sarna|Transport_Bay#Infantry_bay/compartment|infantry compartment}}
+*1x {{Sarna|Machine_Gun|machine gun}}
+|heat_sinks=None
+|bv1=
+|bv2=106
+}}
+The '''Riverjack''' is a wheeled combat vehicle popular across the {{Sarna|Inner_Sphere|Inner Sphere}} as a multi-role, light utility combat transport. First produced by {{Sarna|General_Motors|General Motors}} in 2698, after its adoption by the {{Sarna|Star_League_Defense_Force|SLDF}} the Riverjack would then proliferate throughout the Inner Sphere, being adopted by every major House military and produced in multiple variants by dozens of manufacturers by the start of the {{Sarna|First_Succession_War|First Succession War}}.
+
+==Weapons and Equipment==
+The Riverjack possesses a single {{Sarna|Machine_Gun#Sperry_Browning|Sperry Browning}} {{Sarna|Machine_Gun|machine gun}} as its sole weapon, mounted atop the vehicle in a remotely-operated turret and fed with one ton of ammunition. The rear seats of the Riverjack can accommodate up to a half ton worth of infantry, with the trunk providing up to 1.5 tons of cargo capacity.
+
+==Variants==
+*; Cargo : Removing any and all armaments from the vehicle entirely enables the Riverjack to carry two additional tons of cargo, for a total of 3.5 tons. BV 2.0 = 98
+
+*; Small Laser : Replaces the machine gun with a {{Sarna|Small_Laser#ChisComp_32|ChisComp 32}} {{Sarna|Small_Laser|small laser}}, but sacrifices a half ton of cargo space in order to accommodate the {{Sarna|Heat_Sink|heat sink}} necessary to cool the weapon. BV 2.0 = 110
+
+*; SRM-2 : Sacrifices a half ton of cargo capacity to replace the machine gun with a {{Sarna|SRM-2#Harvester_2|Harvester}} {{Sarna|SRM-2}} launcher with one ton of ammo. BV 2.0 = 131
+
+*; SRM-4 : Replaces the machine gun with a Harvester {{Sarna|SRM-4}} launcher with one ton of ammo for a truly respectable close range punch, but sacrifices the ability to carry any significant amount of cargo in order to do so. BV 2.0 = 158
+
+*; LRM-5 : Identical to the SRM-4 variant but replaces the SRM launcher with a {{Sarna|LRM-5#Magna_Longbow-5|Magna Longbow-5}} {{Sarna|LRM-5}} launcher with one ton of reloads. BV 2.0 = 168
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]
+[[Category:Combat VehiclesCustom]]

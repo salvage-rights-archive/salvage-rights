@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/The_Diamond_Gambit_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-09-15T13:48:56Z)
+TITLE: The Diamond Gambit (Scenario Book)
+
+{{InfoBoxProduct
+| image               = The Diamond Gambit (Cover art).png
+| name                = The Diamond Gambit 
+| type                = Scenario Book
+| author              = Leevizer 
+| development         = Rawbert413 (Tracks)
+| primarywriting      = 
+| pages               = 20
+| cover               = 
+| interiorart         = 
+| illustrations       = Harebrained Schemes <br> Catalyst Game Labs
+| publisher           = (Fan-made product)
+| productioncode      =  [https://1drv.ms/b/s!AmzislEZEMXogexZ95cUplqWzyj1sA?e=hafkps Download Link]
+| year                = May 1st, 2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = [[Clan Invasion Era]]
+| timeline            = 3049
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+
+'''The Diamond Gambit ''' is a Fan-Made created scenario book written by Leevizer.  The scenario depicts a battle of survival at the dawn of the Clan Invasion.  
+Set on a minor periphery mine world fight for it's survival in face of Clan Invaders liberate the [[Inner Sphere]].
+
+The book was designed using the [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.  The book also can be used with [https://www.sarna.net/wiki/Chaos_Campaign Chaos Campaign] / [https://www.sarna.net/wiki/Warchest_Point_System Warchest Points system], the scenario is design for 3 [[points]] of Clan [[Star]] of Mechs vs [[lance]] size forces.
+
+==<u>From the Author's Description</u>==
+{{quote|''The Kola system, formerly of the infamous [[Rim Worlds Republic]], abandoned by the [[Lyran Commonwealth]] during the chaos of the [[First Succession War]] was, for all intents and purposes, forgotten by history. With seemingly little to keep the interest of the Great Houses, the system was left alone for centuries. The people of Kola-C lived a meager, simple life in the only inhabitable planet on the system.''<br><br>''This changed once the ALMC’s (Allied Lyran Mining Consortium) exploratory vessels made contact and landed in 3047. With state-of-the-art equipment (for the time, atleast), it did not take long for the company to realize the vast, untapped potential of the system.''<br><br>''It did not take long for the company to calculate the profits to be gained from mining and refining the ores found beneath the planets surface. Despite their misgivings of [[Spheroids]], the local communities agreed to work with the corporation, whether swayed by bribery, promises of work, wealth and stability or not-so-subtle threats of pirate and mercenary activities should they refuse.''<br><br>''By early 3049, preparations had been completed and the mining operation had begun, protected by a newly-hired Mercenary company. This proved to be a mutually beneficial arrangement for everyone involved.''<br><br>''...And then the [[Clan Invasion]] began.''}}
+Italic
+
+==<u>Contents</u>==
+* Conflict Background
+* The Sharktooth StarDuring
+** Character Profiles
+** Unit Profile: The Sharktooth Star
+* Unit Profile: The Carmine Company
+** Character Profiles
+** TO&E Carmine Company, 3049
+* Battle Report
+* Game Information
+* Area Operation (Map)
+** First Salvoes
+** Early Fighting
+** The Tide Turns
+** Endgame
+* End Results
+* Aftermath
+
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://1drv.ms/b/s!AmzislEZEMXogexZ95cUplqWzyj1sA?e=hafkps Author's Download Link]<br>
+*[https://drive.google.com/file/d/1k5IO68IcF28Io-rkhYm9HCGTEa8DXTqN/view?usp=sharing Wiki's Backup Copy]
+
+==References==
+*[https://comstar.home.blog/2020/12/27/era-report-3052-the-aurigan-reach/ Original Website of the The Diamond Gambit ]
+
+[[Category:Fan Source Books]]
+[[Category:Works by Leevizer]]
+[[Category:Scenario Books]]

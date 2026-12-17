@@ -1,0 +1,183 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/TEFAC_Chpt_24
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-27T01:46:24Z)
+TITLE: TEFAC Chpt 24
+
+[[File:Time Enough For A Cat (Chapter Cover Art).png|frameless|right|400px|link=Time Enough For A Cat]]
+'''[[TEFAC Chpt_23|Previous Chapter]]>>''' - <u>'''[[Time Enough For A Cat#Chapter_Links|Return to Story Index]]'''</u> - '''[[TEFAC Chpt_25|Next Chapter]]>>'''<br>
+==<u>Chapter 24 - [[Time Enough For A Cat]] -<br><br>- '''Final Exam II: Conclusion''' -</u>==
+-----
+===='''''<u>Marching Orders</u>'''''====
+'''Exercise ROLAND, Day 1'''<br>
+'''Camp Lazarus'''<br>''''''Tableau Ronde Military Exercise Area'''<br>'''
+'''New Avalon, Federated Suns'''<br>
+'''2200, June 16th, 3028'''
+
+Looking over my ''Grasshopper'' again, I rolled my neck and got into the mech's hand. My weight plus the drinks cooler slung over my shoulder was enough to trip the 'rise to cockpit level' system, letting me mount up. It was easy to step inside, stowing the cooler in the compartment behind my seat, before getting myself settled in and the side hatch closed up tight. As I stuck the master key set in, everything started powering up- including the radio.
+[[File:Grasshopper (Ruined City - Mini painted by Nardyes).png|thumb|''Grasshopper'' Heavy 'Mech]]
+"Alright everyone, we've got a job to get to," I said, focusing carefully. "Hopefully you've all gotten fixed up, loaded for bear, and are ready to do some Fun and Engaging Recon. Anyone have questions about the mission packet?"
+ 
+The mission packet had been short, sweet, and to the point: we were going to be moving through the east end of the scree slope, up where the armor and infantry had identified as a weak point that wasn't covered by the fixed gun dugouts that were turning out to be the backbone of the enemy defenses. The few that had been captured so far were embarrassingly simple: an AC/5 hooked up to a trailer, a caisson with two or three tons of ammo, and a few meters of manually moved dirt in front of them to serve as protection. Fortunately- or unfortunately, depending on how you considered surprises- we hadn't run into much in terms of enemy Battle Armor: mostly a few scattered squads of ''Nue IX'' suits using their [[LRMs]] to batter at us as we gently pushed up the slope.
+ 
+Better than how Thermopylae was going, to be honest- the enemy had decided to open up their ammunition stockpiles at some point, and massed Sniper fire was painfully good at grid square removal on the ammo trucks and cooling units that were bandied about without much artistry there. Professor Cat wasn't pulling any punches it seemed: he had guns, and was willing to use them. Normally people wouldn't target cooling trucks, too- they weren't worth the shells in common thinking.
+ 
+Then again, we were [[NAIS]]. Common thinking didn't get us very far.
+ 
+So, our plan. Advance up the slope to contact, then weasel our way through the lines calling in suppressive artillery fire on any strongpoints we saw. Ideally, we'd be able to push through, and then get eyes on that weird fort. In all likelihood, though, once we dialed in the guns on hardpoints we'd have to help the armor beat off whatever was coming and have most of our combat power expended that way. If that CONPLAN didn't trigger, though, we'd continue advancing and searching for the enemy until we hit their forts or were rendered combat-ineffective: usually defined as one armor breach.
+ 
+"Alpha platoon has one question," Panard asked. "What's with the fifty/fifty [[SRM]] loadouts?"
+ 
+"Gut feeling," I replied. "I don't think we're gonna be facing just infantry or just mechs, so I want to have a backup plan handy. I don't know what kills [[battle armor]] best, so it'll be best to be careful."
+ 
+"Bravo platoon has a question," Lieutenant Bravo- whom I still couldn't remember the name of- said. "We can't do this in the day?"
+ 
+"We've got fully active night vision systems. More importantly, most infantry units suck ass at maintaining a full round-the-clock tempo," I explained. "If there's actually an [[AC/5|ack-five]] or something up in those hills walls, I want the best chance to catch it before it starts shooting."
+   
+"Understood, sir."
+ 
+"Right, let's move then. LTs, the sniper batteries are on frequency two-eighteen. Our jump-off point is the headquarters of 5e Armor, so let's go."
+
+-----
+==='''''<u>That's a lot PPCs</u>'''''===
+'''Exercise ROLAND, Day 1'''<br>
+'''Tableau Ronde Military Exercise Area'''<br>
+'''New Avalon, Federated Suns'''<br>
+'''2312, June 16th, 3028'''
+
+Getting into and out of the 5e Armor Battalion's camp was easy as pie, trading info with them seamlessly. In terms of actual armor, the enemy so far had been scattered units of mixed ''Manticores'' and Pikes, with LRM carriers providing cheap and effective supporting arms filler. This was fairly concerning to me- Pikes were a bundle of angry class two autocannons, and the thing about those meant that it would constantly gnaw on my Bugmech friends. The ''Manticores'', meanwhile, were armed with a very good can-opener in terms of their [[PPC]], and the missile racks in addition to that meant that they could fire from en enfilade. Ton for ton, neither of them would be hideously dangerous- a Pike wouldn't be likely to score armor breaches, and a Manticore wouldn't be able to reliably tag us enough to do more than knock a few divots in my slow ass.
+ 
+The problem was, we were still operating largely in the dark as to what the actual Battlemech forces the enemy were operating entailed. Now, rumor had it that these guys had a fairly heavy main force, but I wasn't going to trust my company to RUMINT alone. I put the info request in with the battalion shop, who punched it up to regimental and the the [[regimental combat team]] [[intel]] shops, who came back with the usual clear-as-animal guts answer of "sixty five tons average, with a lot of heavy metal and light mechs creating a misleading figure"
+ 
+Thanks guys.
+ 
+Either way, moving up the slope was another nightmare. This one was done at a very slow, bounding walk. One platoon would move up, spread out, and cover; then the next and the next after that. Hours of this nonsense- move, cover, wait, scramble, move. Minutes of panic, quarter-hours of waiting. Still, nothing found us, and nothing tried to find us, so I'd count it as a success.
+ 
+"Captain, this is Alpha Platoon. We have line of sight on a small fortress."
+ 
+Looking up from my tac-map, I blinked. Already? "Mark it, but don't engage."
+ 
+"Wilco."
+ 
+"Captain, this is Bravo Platoon. I think we see movement."
+ 
+"Hold still, just keep an eye on it," I muttered. "I need to check something."
+ 
+Taking my ''Grasshopper'' out of the habitual crouch I kept it in when I had to stand still for a long period of time, I started pinging things with my laser rangefinder. "Bravo, what's the bearing to contact?"
+ 
+"Two-nine-seven, sir."
+ 
+"Thank you," I muttered. I could see it once I slewed my head around easily enough: the intermittent flares of what looked like a fairly heavy [[jump jet]] suite going off in my thermals stuck out like a sore thumb. Range… about two kilometers. My distance from battery, two and a half kilometers. Plug that into my fire control computer, manually check the deflection angles… total range to target from battery, just about five and a quarter klicks.
+ 
+"Recon commander to battery," I said, "come in artillery battery. Wakey wakey, eggs and bakkey"
+ 
+"Fuck off, Louis," the commander of the artillery battery grumbled. "This is Sovager, you prick. Get me coordinates so we can handle it."
+ 
+"Ah, Sovager, I didn't realize you hadn't dropped out to go kiss militia ass yet!" I said with false cheer. He'd been a fellow of mine in Battlemech classes, until he crashed his family's ''Quickdraw'' bad enough to fuck the legs into uselessness. That made him drop out to armor, which was good as he was fucking insufferable. "Listen, I know I'm keeping you up, but I've got a fire mission for you."
+ 
+"Piss off and start reading," he snapped.
+ 
+So I did, giving out the targets. Soon enough, the Snipers were going off: each gun throwing shells downrange and laughing all the while. First, the lance of unknowns got a good shellacking, and then the fort got hammered. As the fire mission ground into silence, I breathed deep.
+ 
+"Company, prepare to receive attack," I snapped, and started facing the direction I knew that lance would be coming from. Before they could come on over, though, Professor Cat's own artillery opened up- and when did he get artillery? Mercs usually didn't have heavy support assets like that!- and I winced as I heard the shells flying overhead. The hell were they aiming at?
+ 
+"Recon company!" I heard someone yell over broadband. "They're doing counterbattery fires!"
+ 
+"Afirm, who's on air?" I snapped, frantically signaling my company up.
+ 
+"XO to Senec, name of Jules. She's in a hardened shelter, and can't get to base commo until the refs rule we got a patch out to her bunker. We're attacking now so they can't beat us all down in the bunkers. Can you silence those guns?"
+ 
+"We're on the entire opposite side of the frontline!" I snapped. "Listen. We're going hot, that'll draw some attention. I'll try and pull their mechs off the line, just hammer fo''rward alright? If we can nail what looks like this fire support outpost and catch some ''LRM Carriers sleeping "
+[[File:LRM Carrier (In badlands - Painted by Papoose - Miniature).png|thumb|''LRM'' Carrier]]
+"That'll work, just do it quickly! We're gonna lose guns soon!"
+ 
+"Got it, got it-" I said, tying things off before a PPC bolt came screaming past my cockpit. "Company, brace!"
+ 
+That's when the enemy [[bugmechs]] were on us again. Just like the last time, it was a hailstorm of PPC fire before they moved to close- but this time, I was ready and waiting. My lasers were firing as fast as I could cycle them as I pushed in, waiting for one of them to try and engage me in melee. I didn't have to wait long. The dagger-like blade each one had been equipped with was covered in what I think was ablative crumple zone material for the exercise, but I treated each one as live anyway. To that end, I breathed in and out carefully.
+ 
+Just like before, I had one screaming down my frontal arc, trying to close in for the knife. Unfortunately for him, this time I was better than before. It was easy to put my LRMs and [[Large Laser]] to work at making him dodge, burning speed for displacement to get out of my line of fire for a solid second, while the rest of my company poured into engage. This time, they couldn't fire as they were wont: we were mixing it up, with my ''Stingers'' and ''Locusts'' pushing in. They were embroiled, now, and lashing out with knives was useless when machine guns and [[medium lasers]] were knifing them in the back every minute.
+ 
+The smartest one, and the leader of the pack I presume, tried to Jump Jet out to escape. I say tried, because whoever was doing it had never tried to jump while their mech was rigged in Battle Damage Simulator mode. On landing, they immediately locked up solid- a simulated fall, probably due to leg actuator damage. Then literally everyone shot at them, most of the lasers so far away as to do practically nothing. It was still enough, though, as the mech flagged to 'dead'. Now there were three to fight.
+ 
+I'll say this- the bastards had good discipline. Losing one mech wasn't enough to make them break, and they redoubled their attempts to kill me- likely because I had the biggest mech on the field. As a pair closed in to knife me, though, I just grinned and waited. I'd only taken scratch armor damage so far- and their PPCs were still only hitting like medium lasers, which meant I had a lot of armor left. Their charge was fast, as was befitting these super-light mechs, but I had a secret weapon for that.
+ 
+As they readied their knives to go for my face, I laughed out loud and fired my jumpjets. I might only have a hundred and twenty meters of jump, but guess what! I didn't need much more! As the enemy mystery mechs ran under me, I could almost see them start panning around to find where I went. It was a confusing dodge, I'll admit- until the rest of my company opened up hell on them, killing one outright and forcing the other to jump away.
+ 
+That's when a brace  of missiles broke free of the little fort. I had to make a snap call- we needed to handle that damn fort, but my thermals were picking up another lance of mechs coming in from long range- and this was a heavy lance, moving fast.
+ 
+"Bravo lance, get that fort silenced!" I snapped. "Alpha, Charlie, prepare to receive charge!"
+ 
+That's when we got hit again- and this time, there was no fucking about with it, we were getting hit. PPC fire- full strength PPC fire- slammed into us, backed up by multiple salvos of LRMs. As Bravo Lance breeched the fort by jumping the walls, though, that's when things got serious.
+ 
+"It's a battle armor pile in here!" one of the mechwarriors yelled, shortly before his icon went dead.
+ 
+I didn't have time to check up on him, though- I was running through the deadly rain, trying to return fire with my paltry LRM-5 and failing to do anything as the enemy closed. A ''Marauder, Warhammer, Archer'', and a- fuck that was a lot of PPC fire coming at me, looks like they'd locked me up solid. Frantically jumping to dodge a brace of missiles, I kept moving forward and about. Alpha lance was reading orange to red across the board. Bravo lance had been shredded- only two survivors, and with the amount of long lighting being thrown at them that number would fall off rapidly. Charlie Lance was still with me, though.
+ 
+"I don't think we're making it out of this one alive, Louis," Panard said softly, his Phoenix Hawk more hole than mech.
+ 
+"Oh, hell no," I replied grimly. "Recon Company to headquarters: we're going to sell ourselves dearly here."
+ 
+"Headquarters to Recon: we're getting swamped. Good luck."
+
+-----
+==='''''<u>Bets were Made, Bets were lost</u>'''''===
+'''Exercise ROLAND, Day 8'''<br>
+'''NAIS Briefing Rooms: Hotwash'''<br>
+'''New Avalon, Federated Suns'''<br>
+'''2312, June 23rd, 3028'''
+
+Sitting down in the conference room with the rest of my recon company, as well as Senec, I looked at Professor Cat and Marshal Davion expectantly. The professor, sighing, checked over a printed-out readout he had in his hands.
+ 
+"Alright, let's do this by the numbers," he said, tapping a clipboard. "Your initial reconnaissance actions and engagements on the first day make a lot of sense, but day two- what's the logic there?"
+ 
+"My initial logic was to sort out what the hell was happening across the defensive line, and ideally make a pincer maneuver that would allow us to link up with our other forces when they pushed through your line. Given our CO's rather lackluster planning, I expected to have to do a lot of work on isolating your fire support elements so the assault could be performed."
+ 
+"Thank you, Major Senec," Professor Cat said, tapping his clipboard. "You were serving as an erstaz colonel here, correct?"
+ 
+"Yes, sir."
+ 
+"Not bad work then. Everything I've read says you were making the best of a bad hand. I do have some rather pointed disagreements with some parts of your work- force structure and personal positioning mostly- but frankly speaking for general use your work was perfectly acceptable."
+ 
+Marshal Davion nodded at this. "Major Senec, your decision to combine your subordinate formations intelligence units- what prompted this?"
+ 
+"Poor information from higher echelon intelligence," Senec said frankly. "I didn't have operational information I needed, so my logic was that I could make a ghetto version to try and get some information sorted out."
+ 
+"Understandable, if unorthodox," Marshal Davion said. "What was your opinion on facing the Battle Armor and massed artillery?"
+ 
+Senec's eyes glazed over. "It was hell. Our infantry couldn't do much of anything except die, and our vehicles were fighting something that could and did consistently fight them to a standstill. Worse was the artillery: I couldn't manuver at all, and my guns were tied up with counterbattery duty before the Black Day.
+ 
+I shot her a look. "Excuse me for interrupting, but the Black Day?" I asked.
+ 
+Professor Cat chuckled mirthlessly. "The listed potential table of enemy assets included my personal company's Dropships. I own a ninety-seven thousand ton deep space colony ship turned military logistics carrier. After day four of the exercise, I owned the orbitals and could send bomber ASF down with impunity. The only person who predicted the possibility of it showing up was Major Senec here."
+ 
+"Incidentally," Marshal Davion said, "Major Senec- you're being tendered an invitation to serve on the ''Davion Heavy Guards'' staff, pending completion of your courses."
+ 
+"Excuse me?!" Senec chirped.
+ 
+"We had a bet," Marshal Davion said with a smirk. "If someone predicted that the ''Argo'' would show up, he'd take that person on staff for a tour of duty. If someone predicted the Battle Armor being able to suppress and silence enemy infantry with impunity, I'd take that person on staff for the same."
+ 
+"I don't think anyone would have predicted that," I muttered.
+ 
+That earned a laugh from both Professor Cat and from Marshal Davion.
+ 
+"Yeah, well, congratulations then on being the shining example of confidence there," Professor Cat said. "Because, much as Major Senec was the only person to guess that orbital assets exist, you were the only one to remember infantry exist. Even if, strictly speaking, I didn't bring any."
+ 
+"Huh? But we were fighting infantry?" I asked, unintelligibly.
+ 
+"A deception and a little field test of my own new unknown technologies," Professor Cat said with a smirk. "What you were actually facing were [[Power Armor|Powered Armor (Light) suits]], which realistically is just a set of BAR 10 chicken plates for infantry and the ability to hold a nice gun. It's like a ''Nighthawk'' with all the expensive bits ripped out."
+ 
+Marshal Davion shot him a side-eye at that, and I realized that he probably shouldn't have mentioned Nighthawks. Coughing, she looked at me. "Ideally, you've figured out why you're here by now."
+ 
+"Presumably because I'm getting sent with Major Senec as a package deal since I didn't manage to eat grass against whatever the hell those light mechs the Professor sent at us were?" I said, mildly questioning. "Because those things were nasty."
+ 
+"Yeah, the ''Stinger II'' program definitely proved its worth there," Professor Cat chuckled. "But no."
+ 
+"You're going to be with me," Marshal Davion said, tapping her fingers together. "We've got a mountain of new tech coming online, and I need people to play around with it."
+ 
+I gulped. That was- that was a hell of a star to put into my service jacket. "Any caveats?" I asked.
+ 
+At that, Professor Cat grinned. "How do you feel about decorative body mods?"
+ 
+At that point I should have realized: things were about to get weird.
+
+----
+'''[[TEFAC Chpt_23|Previous Chapter]]>>''' - <u>'''[[Time Enough For A Cat#Chapter_Links|Return to Story Index]]'''</u> - '''[[TEFAC Chpt_25|Next Chapter]]>>'''<br>
+[[Category:Time Enough For A Cat Chapters|24]]

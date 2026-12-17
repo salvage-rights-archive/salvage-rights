@@ -1,0 +1,84 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Marsden_II_Class_Cruiser
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-02-10T15:21:21Z)
+TITLE: Marsden II Class Cruiser
+
+{{InfoBoxWarShip
+| image = 
+| name = '''''Marsden II''''' Class Cruiser
+| Fan Universe Associated With = [[:Category:Adminstrator AU|Administrator AU]]
+| Fan Project Associated With = 
+| manufacturer = Ioto Galactic yards of Gibbs <br> [[Lyran Commonwealth]]
+| Use = Frontline Combatant <br> Task Force Leader 
+| Tech Base = Inner Sphere Advanced
+| Cost =  32,779,938,000 C-bills
+| Introduced = 3145
+| Mass = 1,000,000 tons
+| Length = ????
+| Sail Diameter = 1,200 Meters
+| Fuel = 8,000 tons (20,000)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 21
+| LF Battery = Yes
+| Armament = '''Ship Weaponry'''
+*x18 Class-20 Naval Autocannon  
+*x62 Class 55 Naval Lasers
+*x10 Barracuda (Capital missile launcher) 
+*x60 Anti-Missile System (AMS)
+| Armor = Lamellor Ferro-Carbide armor
+| DropShip Capacity = 8
+| Small Craft/<br>AeroSpace Fighters = 10 / 36
+| Crew = <u>Crew Listing</u>: 61 officers <br> 204 enlisted/non-rated <br> 100 gunners <br> 122 bay personnel <br> 300 BA marines <br> 400 Passengers	
+| Grav Decks = 2 (150 Meter diag each.)
+| Escape Pods/Life Boats = 100 / 100
+| Heat Sinks = 1,200 
+| Structural Integrity = 100
+| BV (1.0) =
+| BV (2.0) = 161,808<ref>[https://bg.battletech.com/forums/aerospace/ngoverse-the-administrator-setting-challenge-marsden-ii-class-cruiser/msg1601953/#msg1601953 Marsden II-Class Cruiser status first posted.]</ref>
+}}
+
+==Overview==
+The ''Marsden II''-Class Cruiser is a large [[WarShip]] which was constructed in at the Ioto Galactic yards of Gibbs in the [[Lyran Commonwealth]]'s Navy.<br>   
+These cruiser were originally constructed as part the Lyran Commonwealth's attempt to rebuilt its fleet. As time progressed on, the class was offered as part of tries deals to nations who has signed treaties with the Commonwealth.
+
+*'''Wiki Editor Note:''' The Ship was original created for Cannonshop's [[Ngo Megaverse]], which is multiple fan stories which have feature different tellings. The ''Marsden II'', being mid weight class of foursome of ships used a fleet ships for the Lyran Commonwealth Navy.  It first appeared in the [[Administrator AU|Administrator-Series version of the Ngoverse]], it is was also least seen ship of the warships created.  Liam's Ghost who created the stats of the ship partipated in a content see who could make best ship for Cannonshop's universe.
+
+==Armaments and Capacities==
+The primary anti-ship, anti-fighter, and bombardment systems are sixty two naval lasers oriented towards the broadsides and aft quarters. In addition to their dual purpose capability, the use of large numbers of naval lasers allows you to tailor your bombardment towards the threat level on the ground. For particularly precision work against ground targets we have two batteries of barracuda missiles in the aft quarters, with generous magazine capacity. The ship also carries extensive imaging systems for detecting and identifying ground targets, even those under concealment. For heftier opponents, the ship has batteries of naval autocannons on the forward quarters and broadsides, plus another ten missile tubes forward for delivering something more energetic to their enemies. Anti-missile systems provide heavy all around coverage from missile attacks, with enough ammunition to engage twelve hundred missiles per direction of attack before exhausting their ready magazines.<br> 
+
+As a base platform for combined arms units, the Ioto Galactic design offers additional passenger space for seven hundred personnel (up to three hundred of them marine infantry), as well as eight docking collars, two large gravity decks for crew and passenger comfort, and generous cargo capacity for stores and equipment. For aerospace support, we have two wings of fighters and ten small craft.<br>
+
+Designed fight in the thick of battle, the ship fitted with 1,980 tons of Lamellor Ferro-carbide armor. With nearly even allot of this tough armor plate, with slightly more protecting the ship's aft firing arc.
+
+Additionally the ship offers large array of surveillance advanced communication equipment to allow it spot targets in space and in support from orbit for troops on the surface.<br>
+*1 Mobile Hyperpulse Generators ([[Mobile HPG]])
+*1 Satellite Imager [Infrared Imager]
+*1 Communications Equipment (10 ton)
+*1 Satellite Imager [High-Resolution (Hi-Res) Imager]
+*1 Satellite Imager [Look-Down Radar]
+*1 Satellite Imager [Hyperspectral Imager]
+
+==Cargo==
+*Bay 1:  Fighter (36)            4 Doors   
+*Bay 2:  Small Craft (10         4 Doors   
+*Bay 3:  Cargo (82349.0 tons)    6 Door 
+
+
+==Notes==
+The Cruiser's Tech Rating/Availability:''' E/X-X-X-F'''
+
+*'''Wiki editor note:''' The ships were designed by Liam's Ghost, whom had accepted the challenged to bring the ship which fan writer Cannonshop had written to life.  Ships designation of what type of WarShip they are is fluid. They first appear in The Administrator stories, as not often seen cruiser design that appeared in 3190s, It been noted as a Heavy Cruiser in some times.  Author had stated that their designation changes depends on the faction whom sees them.  In BattleTech, [[canon]] cruisers are second third largest Warship types used. 
+
+*'''Wiki Editor Note:''' The ship unlike other ships in the Kowloon themed story alternate universes has seldom seen in action or featured as character's vessel they were either commanding or assigned to.
+
+==Also See==
+*[[The Administrator]]
+
+==References==
+<references/>
+[[Category:WarShipsCustom]]
+[[Category:Works by CannonShop]]
+[[Category:Works by Liam's Ghost]]
+[[Category:The Administrator AU]]

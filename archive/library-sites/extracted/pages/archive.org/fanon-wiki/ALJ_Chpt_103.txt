@@ -1,0 +1,179 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ALJ_Chpt_103
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-11-27T15:06:24Z)
+TITLE: ALJ Chpt 103
+
+[[File:A Long Journey (Chapter Cover Art).png |frameless|right|300px|link=A Long Journey]]
+'''<<[[ALJ Chpt 102|Previous Chapter]]''' - <u>'''[[A Long Journey#Chapter_Links|Return to Story Index]]'''</u> - '''[[ALJ Chpt 104|Next Chapter]]>>'''
+==<u>Chapter 103 - [[A Long Journey]]</u>==
+----
+'''12 December 2788'''<br>
+'''Mackolla (Federated Suns)'''
+
+Gerald Mitchell was hard at work finalizing the year for all the various divisions, plus he needed to get a very good view of what sort of income stream he could count on next year, he had serious plans that were going to cost serious amounts of money to get them operational. Lucky for him, it was just a matter of digging thru the computerized files delivered via [[HPG]] and then putting it all on paper for his records. He was being a little more detailed in what was being produced so that maybe he could spot area's where changes were needed.
+
+'''<u>Mackolla Enterprises Income and Expense 2788</u>'''
+
+'''Jan 2788'''<br><u>Start Balance</u> 1,493,000,000 (includes 2787 transfer from TechniCorp)<br>
+[[File:Mackolla (Planet).png|thumb|200px|Mackolla]]
+<u>TechniCorp (Panpour)</u>
+ 
+Item               Quantity       Revenue          Profit Margin     Total Profit        Profit Transfer<br>
+
+-Manticore Tank    81,760         196,224,000,000      13%           25,509,120,000      20,407,296,000<br>
+-Goblin Med Tank   52,480         28,864,000,000       12%           3,463,680,000       2,597,760,000  Royalty Payment 259,776,000<br>
+-Hvy APC Track     35,000         4,200,000,000        16%           672,000,000         504,000,000<br>  
+-Hvy APC Wheel     35,000         3,850,000,000        18%           693,000,000         519,750,000<br>
+-Hvy APC Hover     35,000         5,950,000,000        13%           773,500,000         580,125,000
+
+<u>Mackolla Special Metals (Profits to Expansion) (Mackolla)</u>
+
+-Standard Armor     18,000         180,000,000<br>
+-FF Armor           9,600          192,000,000<br>
+-FA Armor           12,000         360,000,000<br>
+-Improved FA        4,800          192,000,000<br>
+-FC Armor           1,200          60,000,000<br>
+-Gauss Ammo         280,320        5,606,400,000      45%            2,522,880,000
+
+<u>Froy Industries (Profits to Expansion/Upgrade) (Mackolla)</u>
+
+-Standard HS        36,000         72,000,000         24%            17,280,000<br>
+-DH Sink            24,000         144,000,000        22%            31,680,000<br>
+-M7 Gauss Rifle     360<br>           
+-Ail Arrow IV       180<br>
+-Blanken 25         288<br>
+-Holly Mk II        216<br>
+-Defiance P5M       504<br>
+-Defiance P5S       240<br>
+-Thumper Art        48<br>
+-Blanken LPL        144<br>
+-Large Laser        120<br>
+-Med Laser          120<br>
+-Small Laser        120<br>
+-LRM Ammo           81,000         2,430,000,000       21%           510,300,000<br>
+-LRM Swarm Ammo     24,000         1,440,000,000       21%           302,400,000<br>
+-LRM Thunder Ammo   12,000         720,000,000         21%           151,200,000<br>
+-LRM Art IV Ammo    36,000         2,160,000,000       21%           453,600,000<br>
+-LRM Smoke Ammo     12,000         180,000,000         21%           37,800,000<br>
+-SRM Ammo           81,000         2,187,000,000       20%           537,400,000<br>
+-Streak SRM2 Ammo   21,600         1,166,400,000       41%           478,224,000<br>
+-Thumper HE         24,200         108,900,000         26%           28,314,000<br>
+-Thumper Illum      8,600          37,700,000          21%           8,127,000<br>
+-Thumper Smoke      8,600          37,700,000          21%           8,127,000<br>
+-Thumper Cluster    8,600          37,700,000          21%           8,127,000<br>
+-Thumper Cop Head   8,600          129,000,000         22%           28,380,000<br>
+-Thumper FASCAM     17,200         116,100,000         24%           27,864,000<br>
+-Grenade (Hand)     66,000         1,056,000           31%           327,360
+
+<u>Marley Munitions (Profits to Expansion/Upgrade) (Sparrevohn)</u>
+
+-AC/2 Ammo          45,600            45,000,000        12%            5,400,000<br>     
+-AC/5 Ammo          45,600           202,500,000        13%           26,325,000<br>
+-AC/10 Ammo         45,600           273,600,000        12%           32,832,000<br>
+-AC/20 Ammo         45,600           456,000,000        11%           50,160,000<br>
+-LRM Ammo           73,000         2,190,000,000        16%          350,400,000<br>
+-SRM Ammo           73,000         1,971,000,000        16%          315,360,000
+
+<u>Yeffters Weapons (Profits to Expansion/Upgrade) (Gulkana)</u>
+
+-Mydron D AC/2      39,522         2,964,150,000        12%            335,698,000<br>       
+-Mydron C AC/5      39,522         4,940,250,000        12%            592,830,000       592,830,000<br>
+-Mydron B AC/10     39,522         7,904,400,000        12%            948,528,000       948,528,000<br>
+-Mydron A AC/20     39,522        11,856,600,000        12%          1,422,792,000     1,422,792,000<br>
+-Mydron MG          52,624           263,120,000        16%             42,099,200<br>
+-LRM-5              22,100           663,000,000        19%            125,970,000<br>
+-LRM-10             22,100         2,210,000,000        19%            419,900,000       419,900,000<br>
+-LRM-15             22,100         3,867,500,000        19%            734,825,000       734,825,000<br>
+-LRM-20             22,100         5,525,000,000        19%          1,049,750,000     1,049,750,000<br>
+-SRM-2              22,100           210,000,000        19%             39,900,000<br>
+-SRM-4              22,100         1,326,000,000        19%            251,940,000<br>
+-SRM-6              22,100         1,768,000,000        19%            335,920,000
+
+<u>Exostar Laser Tech (Profits to Expansion/Upgrade) (Devalan)</u>
+
+-Exostar ER LL      36,000        7,200,000,000       21%          1,512,000,000     1,512,000,000<br>
+-Exostar LL         48,000         4,800,000,000      21%          1,008,000,000     1,008,000,000<br>
+-Martell ML         48,000         1,920,000,000      21%            403,200,000<br>
+-Martell MPL        24,000        1,440,000,000       21%            302,400,000<br>
+-Exostar SL         12,000           135,000,000      21%             28,350,000
+
+<u>Newhart Battlemech Factory (Mackolla)</u>
+
+-Spider, SDR-5Vb       144        720,000,000        16%            115,200,000<br>
+-Hussar, HSR-200-Db    144        792,000,000        16%            126,720,000<br>
+-Guillotine, GLT-3N    144        864,000,000        11%            95,040,000<br>
+-Crab, CRB-27          240        960,000,000        16%            153,600,000  Royalty Payment  15,360,000<br>
+-Crab, CRB-27b         240        1,072,800,000      11%            118,008,000  Royalty Payment  11,800,800
+
+<u>Newhart Aerospace Factory (Mackolla)</u>
+
+-Trident, TRN-3Tb2     288       691,200,000        14%             96,768,000<br> 
+-Samurai, SL-25        120       288,000,000        14%             40,320,000  Royalty Payment   4,000,000<br>
+-Samurai, SL-26        120       720,000,000        14%            100,800,000  Royalty Payment  10,000,000<br>
+-Hellcat, HCT-213N     108       367,200,000        14%             51,408,000  Royalty Payment   5,000,000<br>
+-Ironside, IRN-SD1X    18        64,800,000         5%               3,240,000  Royalty Payment     320,400<br>
+-Hammerhead, HMR-HE    18        82,800,000         5%               4,140,000  Royalty Payment     414,000
+
+<u>Blow/Hookson Technologies (Mackolla)</u>
+
+-Zero, ZRO-116b     - Three Lines - Monthly Production 54 Total<br>
+-Ironside, IRN-SD1X - Two Lines planned - Estimated Production 20 Total<br>
+-Hammerhead, HMR-HE - Two Lines planned - Estimated Production 12 Total
+
+<u>Blow/Hookson Technologies (Profit to Expansion) (Mackolla)</u>
+
+-Zero, ZRO-116b          324         1,101,600,000        17%            187,272,000<br>
+-Ironside, IRN-SD1X (Jan 2789)<br>
+-Hammerhead, HMR-HE (Mar 2789)<br>
+
+<u>Buhallin Military Products (Profit to Expansion) (Mackolla)</u>
+
+-Turhan APC             450           585,000,000        12%              70,200,000<br> 
+-Goblin (SLDF)          300           450,000,000        12%              54,000,000  Royalty Payment  5,400,000<br>
+-PF Barr 14             600            36,000,000         9%               3,240,000<br>
+-PF Barr 28           1,400            98,000,000         9%               8,820,000<br>
+-PF Admin               300             6,000,000         9%                 540,000<br>
+-PF Din Fac 120         800            64,000,000         9%               5,760,000<br>
+-PF Din Fac 360         600            60,000,000         9%               5,400,000<br>
+-PF Mech 4              200            30,000,000         9%               2,700,000<br>
+-PF Mech 12             300           135,000,000         9%              12,150,000<br>
+-PF Aero 6              400            80,000,000         9%               7,200,000<br>
+-PF Veh 12              400           120,000,000         9%              10,800,000<br>
+-PF Ware Small          400            32,000,000         9%               2,880,000<br>
+-PF Ware Med            500            50,000,000         9%               4,500,000<br>  
+-PF Ware Large          300            45,000,000         9%               4,050,000<br>
+-SLDF Reg Mech          800            12,000,000         8%                 960,000<br>   
+-SLDF Reg Aero          600             9,000,000         8%                 720,000<br>
+-SLDF Reg Armor      12,000            12,000,000         8%                 960,000<br>
+-SLDF Reg Inf         3,000            15,000,000        12%               1,800,000<br>
+-SLDF Reg Tech        5,000             5,000,000        15%                 750,000<br>
+-SLDF Enlist Navy     2,000            10,000,000        12%               1,200,000<br>
+-SLDF Eng Navy        1,500            22,500,000         8%               1,800,000<br>
+-SLDF Reg Neu Mech      200            20,000,000         5%               1,000,000<br>
+-SLDF Reg Neu Aero      300            30,000,000         5%               1,500,000<br>
+-SLDF Reg Neu Arm       600            30,000,000         8%               2,400,000<br>
+-SLDF Reg Inf Hem     1,200            30,000,000        10%               3,000,000
+
+<u>Ulston Armor (Profit to Expansion) (Mackolla)</u>
+
+Thor Art Tank          600         1,200,000,000        17%             204,000,000<br>
+Rotunda                400           176,146,800        24%              42,275,232<br>
+Thumper Artillery    1,000           187,500,000        28%              52,500,000
+
+<u>Lockheed Galactic (Profit to Expansion) (Mackolla)</u>
+
+-Davion II Destroyer (Repair)          245,000,000       64%             156,800,000<br>
+-Davion II Destroyer (Repair)          308,750,000       61%             188,337,500<br>
+-Congress D Frigate  (Repair)          675,000,000       62%             418,500,000
+
+Total Revenue of Mackolla Enterprises - 341,063,972,800<br>
+Total Profit of Mackolla Enterprises - 48,961,169,092<br>
+Total Royalty Payments - 312,071,200<br>
+Total Profit Transfer to Mackolla Enterprises - 32,609,627,200
+
+Once he was finished, he reached over picked up the sealed envelope from his little army of accountants, opened it up and extracted the several pages inside. He compared his own numbers to those the accountants had put together and smiled, he was only off by several hundred million. The amount of money flowing in and out was astounding and he felt that he should be able to understand the vast numbers at work. Luckily each entity had it's own accountants and handled all the payroll and thousands of other items they needed to handle. His immediate staff only comprised of 83 people and he had a dedicated accountant to handle their payroll. The amazing thing was that not everything was even at full tilt and 2789 was shaping up to be one hell of a year as everything reached full production. 
+
+TechniCorp was the largest employer on Panpour with 220,000 employees. Mackolla Enterprises here on Mackolla, including all the subsidiaries, was also the largest employer with over 165,000 direct employees and another 215,000 employed by subcontractors making various things, from the cloth for uniforms to everything else and yet they still needed even more skilled workers. Lockheed Galactic had finished the second repair slip around October and were just starting two more repair slips to handle the never ending arrival of damaged AFFS ships. There seemed to be an unending supply of skilled ship builders applying for jobs as shipyard complexes were destroyed inside the former Terran Hegemony.
+
+----
+'''<<[[ALJ Chpt 102|Previous Chapter]]''' - <u>'''[[A Long Journey#Chapter_Links|Return to Story Index]]'''</u> - '''[[ALJ Chpt 104|Next Chapter]]>>'''
+[[Category:A Long Journey Chapters|103]]

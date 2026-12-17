@@ -1,0 +1,83 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Merchant_Surveillance_Ship
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-03-04T21:28:58Z)
+TITLE: Merchant Surveillance Ship
+
+{{InfoBoxWarShip
+| image = [[File:Merchant Surveillance Ship (FCBC).jpg|291px]]
+| name = '''''Merchant'''''-Class Surveillance Ship
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 1]]
+| manufacturer = Star League
+| Use = Spy Vessel <br> Q-Ship / Armed Merchant <br> Special Ops
+| Tech Base = Inner Sphere Advanced
+| Cost = 14,089,162,000 C-bills
+| Introduced = 2780
+| Mass = 120,000 tons
+| Length = 320 meters
+| Sail Diameter = 950 meters
+| Fuel = 7,000 tons (35,000)
+| Burn Rate = 39.52
+| Safe Thrust = 5
+| Top Thrust = 8
+| Sail Integrity = 3
+| KF Drive Integrity = 5
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x4 NL/55s
+*x48 ER Large Lasers
+*x48 Large Pulse Lasers
+*x48 Small Pulse Lasers
+| Armor =  improved ferro-aluminum armor
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 4 <br> 6 
+| Crew = 18 officers <br> 61 enlisted/non-rated <br> 28 gunners <br> 32 bay personnel <br> 30 passengers <br> 28 marines    
+| Grav Decks = 1 (1 = 40 meter diameter)
+| Escape Pods/Life Boats = 18 / 18
+| Heat Sinks = 313 (626) [[Double Heat Sinks]]
+| Structural Integrity = 30
+| BV (1.0) =
+| BV (2.0) = 17,125<ref>[https://bg.battletech.com/forums/index.php?topic=70851.msg1648753#msg1648753 Fate Can Be Cruel Part 2 - 2nd Post- BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of 2ndAcr, the '''''Merchant'''''-Class Surveillance Ship is a [[WarShip]] design produced in the [[Fate Can Be Cruel]]/[[Hegemony AU]]'s Star League. The ship is a extremely modification of the original Merchant [[JumpShip]].
+Intended to blend into JumpShip merchant traffic with opponents unaware of it's true nature and observe unnoticed. This Merchant variant if resembles the original ship, DropShip collar capacity, and so forth, but fitted out with latest Star League technologies to spy of potential problem while pretending to be civilian JumpShip. 
+ 
+The ship was built in 2780 near the end of the [[Star League Civil War]]. The ship continued to be used after the secret migration of the people of the [[Terran Hegemony]] to remote location in the [[Deep Periphery]] where extension of the Hegemony was established. 
+
+==Armament and Equipment==
+The ship unlike other civilian JumpShips, has it's own interplanetary engines, usually not used while blending into mercantile traffic, however allows the ship move into position when to survey regions far from a system jump points.  
+However, when press the ship can move at impressive speed of 8 for it's maximum flank, giving run for any pursuer's money.
+
+While the regular Merchant JumpShip is unarmed, this is not the case for this spy vessel. While not intended for direct combat, it has been armed with large compliment of laser based weaponry to allow it to defend itself and fend off small craft that may seek it.   
+
+Each of the Merchant's firing arcs has trio of 6 Extended Range and Pulse Large lasers, Small Pulse Lasers.  ER Lasers handling long range intruders attempting attack, while the Large and small pulse lasers add their firepower when they're too close.  The Small Pulse Lasers also server in the Point Defense role as well.
+
+Rearward houses the ship only capital grade weapons. This comes in the form of four Class 55 Naval Lasers mounted in its Capital Laser Bay in the aft firing arch complimented with regular trio of six Lasers found in other firing arcs.
+
+The Merchant's hull has been fitted with by 72 tons of ferro-aluminum armor. With 20% more armor on it's nose, and front side arcs, while 10% percent less  armor protection to cover the rest of ship's hull with a even proportion of armor.
+
+For it's intended specialized mission, the ship has been fitted with;
+*1 Mobile Hyperpulse Generators (Mobile HPG)
+*1 Satellite Imager [Infrared Imager]
+*1 Satellite Imager [High-Resolution (Hi-Res) Imager]
+*1 Satellite Imager [Look-Down Radar]
+*1 Naval Comm-Scanner Suite (Large)
+ 
+==Cargo==
+* Bay 1 - Small Craft (4)                    - 2 Doors
+* Bay 2 - Fighter (6)                        - 2 Doors
+* Bay 3 - Cargo (5735.5 tons)                - 2 Doors
+
+==Notes==
+*The ''Merchant'' Surveillance Ship was originally posted on the official BattleTech Forums as part of the Fate Can Be Cruel - Part I fan story series. It continued to be used in second part of the book series, [[Fate Can Be Cruel - Book Two]].
+*Tech Rating/Availability: E/X-X-F-F
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648742/#msg1648742 Bg.BattleTech Forums - AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part I]''
+*''[[Fate Can Be Cruel - Book One]]
+
+==References==
+<references/>
+[[Category:Works by 2ndAcr]]
+[[Category:Small WarShips]]
+[[Category:Hegemony AU]]

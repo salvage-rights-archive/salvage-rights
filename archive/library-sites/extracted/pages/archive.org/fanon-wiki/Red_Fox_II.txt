@@ -1,0 +1,39 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Red_Fox_II
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2015-02-02T17:39:23Z)
+TITLE: Red Fox II
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:Rf2-o.jpg|191px]]
+| name = Red Fox II
+| designer = [[User:prdarkfox|Project Dark Fox]]
+| manufacturer = Luthien Armor Works
+| model = RF2-O
+| class = Medium
+| mass = 45 Tons
+| chassis = Red Fox Zero-Standard
+| armor = Standard
+| engine = Fusion XL 270
+| speed =
+64 km/h Walking
+96 km/h Running
+| jumpjets = 4 Standard
+| armament =
+*x1 [[Medium Laser]]
+* 14 tons of Pod Space Available
+| BV (1.0) = (Prime) 1209
+
+}}
+
+==Overview==
+The '''''Red Fox II''''' is something of a enigma to [http://sarna.net/wiki/MechWarrior MechWarriors].  It is a quad design, yet it is also an [http://sarna.net/wiki/OmniMech OmniMech].  Unsure exactly of what specific role it needs to detail, the Quad Omni resembling that of its more organic namesake only has one thing going for it.  That, just like the fox, is its ability to be unpredictable.
+
+==Capabilities==
+The ''Red Fox II'' was constructed with an [http://sarna.net/wiki/XL_Engine XL engine] to both give the medium 'Mech substantial speed and extra mass devoted to pod space, however it also left the [http://www.sarna.net/wiki/Battlemech 'Mech] vulnerable to critical damage and put the price tag on it at nearly 10 million [http://www.sarna.net/wiki/C-Bills C-Bills]. The single Medium Laser, which the canine-like head is built around, is the only fixed weapon on the OmniMech. The forward legs and the entire torso is easy to disassemble and put together with different pieces of equipment and weapons, with the tail section of the 'Mech looking a bit more permanent and also very canine.
+The primary configuration is a sniper design, sporting two [http://sarna.net/wiki/ER_Large_Laser Extended-Range Large Lasers] and the [http://sarna.net/wiki/Heat_Sink heat sinks] to use them. While the fixed Medium Laser allows the ''Red Fox II'' to close in (or the target to do so), the small amount of damage it can do makes that ill-advised without other back-up weapons.
+The rest of the configurations all look like "weapon spam" configurations, with Alternate A mounting 18 SRMs, a couple [http://www.sarna.net/wiki/Small_Laser Small Lasers], and grief from the MechWarrior for lacking any range. Alternate B also seems weak at first, mounting only an [http://www.sarna.net/wiki/LB-X_Autocannon/10 LB-X Autocannon/10] and an extra Medium Laser, however it would do well to be supported when using its shotgun rounds. Two versions came up on the Charlie variant: one with two [http://www.sarna.net/wiki/LRM-10 LRM-10s] with ammo to last forever, or another with half the ammo and two extra Medium Lasers; the latter of which seems to do better for smaller units. The Delta variant is an infantryman's worst nightmare, mounting [http://www.sarna.net/wiki/Flamer Flamer] in the forward legs, four [http://www.sarna.net/wiki/Machine_Gun Machine Guns], two [http://www.sarna.net/wiki/A-Pod A-Pods], and two Small Lasers, with an [http://www.sarna.net/wiki/ER_PPC ER PPC] providing the 'Mech with its only anti-'Mech weapon. The Echo configuration is the only non-specialized configuration, providing the unit with an additional Medium Laser, an ER Large Laser, a [http://www.sarna.net/wiki/Streak_SRM-6 Streak SRM-6], and a pair of Machine Guns.
+
+==Deployment==
+Despite the fact that other designs may be more efficient or cost-effective, the ''Red Fox II'' is the flagship BattleMech of the small, unnamed mercenary group headed by a Jake Pryde.  The [[Draconis Combine]], its main factory on [[Luthien]] having acquired the license of the blueprint, also use the unit on rare occasion against the [[Clan]] front.  Aside from the primary and echo configurations, they no doubt use their own.
+
+[[Category:BattleMechsCustom]]

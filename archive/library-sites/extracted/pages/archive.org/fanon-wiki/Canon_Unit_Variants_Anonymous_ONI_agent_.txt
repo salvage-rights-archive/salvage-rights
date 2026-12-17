@@ -1,0 +1,800 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Canon_Unit_Variants_(Anonymous_ONI_agent)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-13T15:47:20Z)
+TITLE: Canon Unit Variants (Anonymous ONI agent)
+
+A page for fanon variants of canon units created by [[User:Anonymous ONI agent|Anonymous ONI agent]].
+
+==BattleMechs==
+{{Clear}}
+===''{{Sarna|Banshee_(BattleMech)|Banshee}}''===
+====BNC-12E====
+{{InfoBoxBattleMechV2
+|name=BNC-12E ''Banshee''
+|image=
+|caption=
+|manufacturer={{Sarna|Defiance_Industries|Defiance Industries}}
+|productionyear=3140
+|basemodel=
+|weightclass={{Sarna|BattleMech#Assault|Assault}}
+|cost=40,290,640 C-Bills
+|type=Mixed-tech {{Sarna|BattleMech}}
+|mass=95 tons
+|chassis=Star League EXT Plus {{Sarna|Endo_Steel|Endo Steel}}
+|armor={{Sarna|Armor_(BattleMechs_%26_Combat_Vehicles)#Manufacturing|Starshield}} with Clan {{Sarna|CASE_II|CASE II}}
+|engine=Defiance Clan-Grade 380 {{Sarna|Extralight_fusion_engine|XL}}
+|comms={{Sarna|Communications_System#D|Dalban Comline}}
+|targeting={{Sarna|Targeting-tracking_system#D|Dalban HiRez-B}}
+|heatsinks=13 {{Sarna|Double_Heat_Sink|double}}
+|topspeed=64.8 km/h (108 km/h with {{Sarna|Myomer_Accelerator_Signal_Circuitry|MASC}} and {{Sarna|Supercharger}})
+|jumpjets=
+|armament=*1x {{Sarna|Improved_Heavy_Gauss_Rifle|Improved Heavy Gauss Rifle}}
+*1x {{Sarna|Snub-Nose_PPC|Snub-Nose PPC}}
+*3x Clan {{Sarna|Extended-Range_Medium_Laser|ER Medium Lasers}}
+*1x Clan {{Sarna|Laser_Anti-Missile_System|Laser Anti-Missile System}}
+|bv1=
+|bv2=3,090
+}}
+Following off of the success of their mixed-tech ''Banshee'' 12S, {{Sarna|Defiance_Industries|Defiance Industries'}} next project with the chassis would depart from now well-established S-series, instead opting for a 32nd century mixed-tech reimagining of the oft-maligned BNC-3E. Built around a {{Sarna|Clans|Clan}}-grade 380 {{Sarna|Extralight_fusion_engine|XL engine}} and an {{Sarna|Endo_Steel|endo steel}} frame, unlike its inspiration the BNC-12E is able to devote significant tonnage to its armament, which consists of three {{Sarna|Extended-Range_Medium_Laser#Defiance_C9M|Defiance C9M}} Clan-spec {{Sarna|Extended-Range_Medium_Laser|ER medium lasers}}, a {{Sarna|Snub-Nose_PPC#Hound's_Tooth|Hound's-tooth}} {{Sarna|Snub-Nose_PPC|snub-nose PPC}}, and a {{Sarna|Improved_Heavy_Gauss_Rifle#Defiance_Annihilator|Defiance Annihilator}} {{Sarna|Improved_Heavy_Gauss_Rifle|Improved Heavy Gauss Rifle}}, affording it respectable offensive capability for its weight class at a variety of ranges. A {{Sarna|Compact_Gyro|compact}} {{Sarna|Gyro|gyro}} affords some degree of increased survivability, while more importantly allowing the Improved Heavy Gauss Rifle to be split between the left and center torsos while still leaving room for the weapon to be protected by Clan-grade {{Sarna|CASE_II|CASE II}}, as well as leaving space for a [[Baal Defense Solutions|Baal Defense]] Inferno Shield 2000CX Clan-spec {{Sarna|Laser_Anti-Missile_System|Laser AMS}} in the center torso specifically. Not content to merely just match the speed of the 3E, in addition to the massive engine Defiance engineers equipped the BNC-12E with ''both'' a {{Sarna|Myomer_Accelerator_Signal_Circuitry|MASC}} system ''and'' a {{Sarna|Supercharger|supercharger}}, allowing the 95-ton machine to achieve bursts of speed up to a blistering 108 kph, enough to outpace some light reconnaissance 'Mechs. Lastly, thirteen {{Sarna|Inner_Sphere|Inner Sphere}} {{Sarna|Double_Heat_Sink|double heat sinks}}, all of which are directly integrated into the massive fusion engine, keep the 'Mech heat neutral under most conditions, while the BNC-12E's armor configuration matches that of the 3E exactly.
+
+Overall, in the eyes of many the ''Banshee'' 12E successfully improves and modernizes many of the core design concepts of the often ill-regarded BNC-3E, not only maintaining but enhancing the considerable speed of the design while also greatly enhancing its offensive capability. Despite this, however, an eye-watering price tag has kept the 12E from seeing widespread commercial success.
+
+=====Technical Readout=====
+<pre>
+                 BattleMech Technical Readout
+
+Name/Model:         Banshee BNC-12E
+Designer:           Anonymous ONI agent
+Source(s):          Anonymous ONI agent's units
+Technology:         Inner Sphere (Mixed)
+Technology Rating:  F
+Tonnage:            95
+Role:               Brawler
+Configuration:      Biped BattleMech
+Era/Year:           Dark Age / 3140
+Rules (Current):    Standard
+Rules (Era):        Standard
+Rules (Year):       Advanced
+Total Cost:         40,290,640 C-Bills
+Battle Value:       3,090
+
+Chassis:              Star League EXT Plus Endo Steel
+Power Plant:          Defiance Clan-Grade 380 XL
+Walking Speed:        43.2 kph  
+Maximum Speed:        64.8 kph  [108 kph] 
+Jump Jets:            None
+    Jump Capacity:    None
+Armor:                Starshield with CASE II
+Armament:             
+    1 Defiance Annihilator Improved Heavy Gauss Rifle
+    1 Hound's-tooth Snub-Nose PPC
+    3 Defiance C9M ER Medium Lasers (C)
+    1 Baal Defense Inferno Shield 2000CX Laser Anti-Missile System (C)
+Manufacturer:         Defiance Industries
+    Primary Factory:  Kwangjong-ni
+Communications:       Dalban Comline
+Targeting & Tracking: Dalban HiRez-B
+
+================================================================================================
+Equipment                                                             Mass                      
+------------------------------------------------------------------------------------------------
+Internal Structure:                         Endo Steel                 5.00                     
+Engine:                                     380 XL (C)                20.50                     
+    Walking MP:                                 4                                               
+    Running MP:                               6 [10]                                            
+    Jumping MP:                                 0                                               
+Heat Sinks (Double):                         13 [26]                   3.00                     
+Gyro:                                        Compact                   6.00                     
+Cockpit:                                     Standard                  3.00                     
+Armor Factor:                                  240                    15.00                     
+    Type:                                    Standard                                           
+
+                                    Internal         Armor     
+                                    Structure        Value     
+    Head:                               3              9       
+    Center Torso:                      30             40       
+    Center Torso (rear):                              17       
+    R/L Torso:                         20             30       
+    R/L Torso (rear):                                 10       
+    R/L Arm:                           16             21       
+    R/L Leg:                           20             26       
+
+================================================================================================
+Weapons and Ammo                                       Location          Critical     Tonnage   
+------------------------------------------------------------------------------------------------
+ER Medium Laser (C)                                       H                 1          1.00             
+CASE II (C)                                               CT                1          0.50             
+Improved Heavy Gauss Rifle                              CT/RT               11        20.00             
+Laser Anti-Missile System (C)                             CT                1          1.00             
+CASE II (C)                                               RT                1          0.50             
+2 ER Medium Lasers (C)                                    LT                2          2.00             
+MASC                                                      LT                5          5.00             
+Snub-Nose PPC                                             LT                2          6.00             
+Supercharger                                              LT                1          2.50             
+Improved Heavy Gauss Rifle (Ammo 8)                       RL                2          2.00             
+Improved Heavy Gauss Rifle (Ammo 8)                       LL                2          2.00             
+
+================================================================================================
+Alpha Strike Statistics                                             
+------------------------------------------------------------------------------------------------
+Point Value (PV): 53
+TP: BM,  SZ: 4,  TMM: 2,  MV: 12"
+Damage: (S) 5 / (M) 5 / (L) 3,  OV: 0
+Armor (A): 8,  Structure (S): 5
+Specials: AMS, CASEII
+</pre>
+
+=====Faction Availability=====
+======Dark Age (3131—3150)======
+*{{Sarna|Lyran_Commonwealth|Lyran Commonwealth}}
+
+======ilClan (3151—9999)======
+*{{Sarna|Lyran_Commonwealth|Lyran Commonwealth}}
+*{{Sarna|Tamar_Pact|Tamar Pact}}
+*{{Sarna|Vesper_Marches|Vesper Marches}}
+
+=====Google Drive Links=====
+*<span class="plainlinks">[https://drive.google.com/file/d/1t1E8xeEJRWKvAlh1YOnwCIRTWgzeYBIB/view?usp=sharing Record Sheet]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1yP8mLYs-kwm21cXC-LZf99Ub8HNik9cj/view?usp=sharing Alpha Strike Cards]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/14L92OubAdZ6tIywpbB0srxolv63KST76/view?usp=sharing MegaMek .mtf]</span>
+----
+
+===''{{Sarna|Champion}}''===
+====CHP-5N====
+{{InfoBoxBattleMechV2
+|name=CHP-5N ''Champion''
+|image=
+|caption=
+|manufacturer={{Sarna|Bergan_Industries|Bergan Industries}}
+|productionyear=3107
+|basemodel=
+|weightclass={{Sarna|BattleMech#Heavy|Heavy}}
+|cost=12,251,200 C-Bills
+|type={{Sarna|Inner_Sphere|Inner Sphere}} {{Sarna|BattleMech}}
+|mass=60 tons
+|chassis=Bergan XVI {{Sarna|Endo_Steel|Endo Steel}}
+|armor={{Sarna|Ferro-fibrous_armor#Manufacturing|StarSlab/2 ferro-fibrous}} with {{Sarna|CASE_II|CASE II}}
+|engine={{Sarna|Extralight_fusion_engine|Vlar 300 XL}}
+|comms={{Sarna|Communications_System#G|Garret T11-C}}
+|targeting={{Sarna|Targeting-tracking_system#M|Mercury-IV}}
+|heatsinks=12 {{Sarna|Double_Heat_Sink|double}}
+|topspeed=86.4 km/h
+|jumpjets=
+|armament=*1x {{Sarna|Silver_Bullet_Gauss_Rifle|Silver Bullet Gauss Rifle}}
+*1x {{Sarna|Streak_SRM-6|Streak SRM-6}}
+*4x {{Sarna|Medium_X-Pulse_Laser|Medium X-Pulse Lasers}}
+|bv1=
+|bv2=1,548
+}}
+
+=====Technical Readout=====
+<pre>
+                 BattleMech Technical Readout
+
+Name/Model:         Champion CHP-5N
+Designer:           Anonymous ONI agent
+Source(s):          Anonymous ONI agent's units
+Technology:         Inner Sphere
+Technology Rating:  E
+Tonnage:            60
+Role:               Skirmisher
+Configuration:      Biped BattleMech
+Era/Year:           Dark Age / 3107
+Rules (Current):    Standard
+Rules (Era):        Standard
+Rules (Year):       Standard
+Total Cost:         12,251,200 C-Bills
+Battle Value:       1,548
+
+Chassis:              Bergan XVI Endo Steel
+Power Plant:          Vlar 300 XL
+Walking Speed:        54 kph    
+Maximum Speed:        86.4 kph  
+Jump Jets:            None
+    Jump Capacity:    None
+Armor:                StarSlab/2 Ferro-Fibrous with CASE II
+Armament:             
+    1 Poland Main Model X Silver Bullet Gauss Rifle
+    1 Harpoon-6S Streak SRM 6
+    4 Martell-X Medium X-Pulse Lasers
+Manufacturer:         Bergan Industries
+    Primary Factory:  New Earth
+Communications:       Garret T11-C
+Targeting & Tracking: Mercury-IV
+
+================================================================================================
+Equipment                                                             Mass                      
+------------------------------------------------------------------------------------------------
+Internal Structure:                         Endo Steel                 3.00                     
+Engine:                                       300 XL                   9.50                     
+    Walking MP:                                 5                                               
+    Running MP:                                 8                                               
+    Jumping MP:                                 0                                               
+Heat Sinks (Double):                         12 [24]                   2.00                     
+Gyro:                                        Standard                  3.00                     
+Cockpit:                                     Standard                  3.00                     
+Armor Factor:                                  143                     8.00                     
+    Type:                                 Ferro-Fibrous                                         
+
+                                    Internal         Armor     
+                                    Structure        Value     
+    Head:                               3              9       
+    Center Torso:                      20             24       
+    Center Torso (rear):                               8       
+    R/L Torso:                         14             18       
+    R/L Torso (rear):                                  6       
+    R/L Arm:                           10             12       
+    R/L Leg:                           14             15       
+
+================================================================================================
+Weapons and Ammo                                       Location          Critical     Tonnage   
+------------------------------------------------------------------------------------------------
+2 Medium X-Pulse Lasers                                   CT                2          4.00             
+CASE II                                                   RT                1          1.00             
+Silver Bullet Gauss Rifle                                 RT                7         15.00             
+Streak SRM 6 (Ammo 15)                                    RT                1          1.00             
+2 Medium X-Pulse Lasers                                   LT                2          4.00             
+Streak SRM 6                                              LT                2          4.50             
+Silver Bullet Gauss Rifle (Ammo 16)                       RA                2          2.00             
+
+================================================================================================
+Alpha Strike Statistics                                             
+------------------------------------------------------------------------------------------------
+Point Value (PV): 39
+TP: BM,  SZ: 3,  TMM: 2,  MV: 10"
+Damage: (S) 5 / (M) 5 / (L) 1,  OV: 0
+Armor (A): 5,  Structure (S): 3
+Specials: CASEII, FLK1/1/1
+</pre>
+
+=====Faction Availability=====
+======Late Republic (3101—3130)======
+*{{Sarna|Federated_Suns|Federated Suns}}
+*{{Sarna|Mercenary|Mercenaries}}
+*{{Sarna|Republic_of_the_Sphere|Republic of the Sphere}}
+
+======Dark Age (3131—3150)======
+*{{Sarna|Federated_Suns|Federated Suns}}
+*{{Sarna|Mercenary|Mercenaries}}
+*{{Sarna|Republic_of_the_Sphere|Republic of the Sphere}}
+
+======ilClan (3151—9999)======
+*{{Sarna|Federated_Suns|Federated Suns}}
+*{{Sarna|Mercenary|Mercenaries}}
+
+=====Google Drive Links=====
+----
+
+===''{{Sarna|Hatamoto-Chi}}''===
+====HTM-29K====
+{{InfoBoxBattleMechV2
+|name=HTM-29K ''Hatamoto-Ken''
+|image=
+|caption=
+|manufacturer=*{{Sarna|Independence_Weaponry|Independence Weaponry}}
+*{{Sarna|Yori_'Mech_Works|Yori 'Mech Works}}
+|productionyear=3088
+|basemodel=
+|weightclass={{Sarna|BattleMech#Assault|Assault}}
+|cost=19,138,320 C-Bills
+|type={{Sarna|Inner_Sphere|Inner Sphere}} {{Sarna|BattleMech}}
+|mass=80 tons
+|chassis=Earthwerks VOL {{Sarna|Endo_Steel|Endo Steel}}
+|armor={{Sarna|Armor_(BattleMechs_%26_Combat_Vehicles)#Manufacturing|Mitchell Argon}} with {{Sarna|Cellular_Ammunition_Storage_Equipment|CASE}}
+|engine={{Sarna|Light_fusion_engine|Pitban 320 Light Fusion}}
+|comms={{Sarna|Communications_System#C|Colmax 90}}
+|targeting={{Sarna|Targeting-tracking_system#G|Garret D2j}}
+|heatsinks=13 {{Sarna|Double_Heat_Sink|double}}
+|topspeed=64.8 km/h (86.4 km/h with {{Sarna|Triple_Strength_Myomer|Triple Strength Myomer}})
+|jumpjets=
+|armament=*1x {{Sarna|Heavy_PPC|Heavy PPC}}
+*1x {{Sarna|Large_X-Pulse_Laser|Large X-Pulse Laser}}
+*2x {{Sarna|SRM-6}} w/ {{Sarna|Artemis_IV_FCS|Artemis IV}}
+*1x {{Sarna|Sword_(weapon)|Sword}}
+|bv1=
+|bv2=2,083
+}}
+
+=====Technical Readout=====
+<pre>
+                 BattleMech Technical Readout
+
+Name/Model:         Hatamoto-Ken HTM-29K
+Designer:           Anonymous ONI agent
+Source(s):          Anonymous ONI agent's units
+Technology:         Inner Sphere
+Technology Rating:  E
+Tonnage:            80
+Role:               Brawler
+Configuration:      Biped BattleMech
+Era/Year:           Dark Age / 3088
+Rules (Current):    Standard
+Rules (Era):        Standard
+Rules (Year):       Standard
+Total Cost:         19,138,320 C-Bills
+Battle Value:       2,083
+
+Chassis:              Earthwerks VOL Endo Steel
+Power Plant:          Pitban 320 Light Fusion
+Walking Speed:        43.2 kph  
+Maximum Speed:        64.8 kph  [86.4 kph]
+Jump Jets:            None
+    Jump Capacity:    None
+Armor:                Mitchell Argon with CASE
+Armament:             
+    1 Lord's Light 3 Heavy PPC
+    1 Diverse Optics Type 35PX Large X-Pulse Laser
+    2 Bical-6 SRM 6 w/ Artemis IV FCS
+Manufacturer:         Independence Weaponry, Yori MechWorks
+    Primary Factory:  Quentin (IW), Al Na'ir (YMW)
+Communications:       Colmax 90
+Targeting & Tracking: Garret D2j
+
+================================================================================================
+Equipment                                                             Mass                      
+------------------------------------------------------------------------------------------------
+Internal Structure:                         Endo Steel                 4.00                     
+Engine:                                  320 Light Fusion             17.00                     
+    Walking MP:                                 4                                               
+    Running MP:                               6 [8]                                             
+    Jumping MP:                                 0                                               
+Heat Sinks (Double):                         13 [26]                   3.00                     
+Gyro:                                        Compact                   6.00                     
+Cockpit:                                     Standard                  3.00                     
+Armor Factor:                                  247                    15.50                     
+    Type:                                    Standard                                           
+
+                                    Internal         Armor     
+                                    Structure        Value     
+    Head:                               3              9       
+    Center Torso:                      25             34       
+    Center Torso (rear):                              16       
+    R/L Torso:                         17             25       
+    R/L Torso (rear):                                  9       
+    R/L Arm:                           13             26       
+    R/L Leg:                           17             34       
+
+================================================================================================
+Weapons and Ammo                                       Location          Critical     Tonnage   
+------------------------------------------------------------------------------------------------
+CASE                                                      RT                1          0.50             
+SRM 6 w/ Artemis IV FCS                                   RT                2          3.00             
+SRM 6 (Ammo 30) [Artemis IV]                              RT                2          2.00             
+SRM 6 w/ Artemis IV FCS                                   LT                2          3.00             
+Sword                                                     RA                6          4.00             
+Heavy PPC                                                 LA                4         10.00             
+Large X-Pulse Laser                                       LA                2          7.00             
+Triple-Strength Myomer                                    --                6          0.00             
+
+================================================================================================
+Alpha Strike Statistics                                             
+------------------------------------------------------------------------------------------------
+Point Value (PV): 42
+TP: BM,  SZ: 4,  TMM: 1,  MV: 8"
+Damage: (S) 4 / (M) 4 / (L) 2,  OV: 1
+Armor (A): 8,  Structure (S): 4
+Specials: CASE, MEL, TSM
+</pre>
+
+=====Faction Availability=====
+======Early Republic (3081—3100)======
+*{{Sarna|Draconis_Combine|Draconis Combine}}
+
+======Late Republic (3101—3130)======
+*{{Sarna|Draconis_Combine|Draconis Combine}}
+
+======Dark Age (3131—3150)======
+*{{Sarna|Draconis_Combine|Draconis Combine}}
+
+======ilClan (3151—9999)======
+*{{Sarna|Draconis_Combine|Draconis Combine}}
+
+=====Google Drive Links=====
+----
+
+===''{{Sarna|Rampage}}''===
+====''Rampage'' C====
+{{InfoBoxBattleMechV2
+|name=''Rampage'' C
+|image=
+|caption=
+|manufacturer=[[Baal Defense Solutions]]
+|productionyear=3110
+|basemodel=
+|weightclass={{Sarna|BattleMech#Assault|Assault}}
+|cost=23,397,813 C-Bills (typically sold at 18,000,000 C-Bills)
+|type={{Sarna|Clan}}-tech {{Sarna|BattleMech}}
+|mass=85 tons
+|chassis=Baal Defence Pandora's Box ES57CX {{Sarna|Endo_Steel|Endo Steel}}
+|armor={{Sarna|Ferro-fibrous_armor#Manufacturing|Forging AM15 Ferro-Fibrous}}
+|engine=340 {{Sarna|Extralight_fusion_engine|XL}}
+|comms=Baal Defense Demontongue 83C
+|targeting=Baal Defense Masterfire CX
+|heatsinks=13 {{Sarna|Double_Heat_Sink|double}}
+|topspeed=64.8 km/h (86.4 km/h with {{Sarna|Myomer_Accelerator_Signal_Circuitry|MASC}})
+|jumpjets=
+|armament=*1x {{Sarna|Hyper-Assault_Gauss_Rifle_30|HAG 30}}
+*1x {{Sarna|Large_Pulse_Laser|Large Pulse Laser}}
+*1x {{Sarna|LRM-10}} w/ {{Sarna|Artemis_IV_FCS|Artemis IV}}
+*1x {{Sarna|Streak_SRM-6|Streak SRM-6}}
+*2x {{Sarna|Medium_Pulse_Laser|Medium Pulse Lasers}}
+*1x {{Sarna|Laser_Anti-Missile_System|Laser Anti-Missile System}}
+*1x {{Sarna|Extended_Range_Flamer|ER Flamer}}
+|bv1=
+|bv2=3,311
+}}
+A ClanTech reproduction of the {{Sarna|Rim_Worlds_Republic|Rim Worlds Republic's}} signature assault 'Mech, the ''Rampage'' C was produced by [[Baal Defense Solutions]] using components primarily sourced from the company's bitter business rival, {{Sarna|Clan_Sea_Fox|Clan Sea Fox}}. The ''Rampage'' C is a monument to House Holloman's bottomless spite, existing almost solely as a grave insult to BDS' Clanner competitors, marketed primarily to {{Sarna|Mercenary|mercenaries}} and often sold well below cost as an added affront to the Sea Foxes' pride.
+
+=====Technical Readout=====
+<pre>
+                 BattleMech Technical Readout
+
+Name/Model:         Rampage C
+Designer:           Anonymous ONI agent
+Source(s):          Anonymous ONI agent's units
+Technology:         Clan
+Technology Rating:  F
+Tonnage:            85
+Role:               Skirmisher
+Configuration:      Biped BattleMech
+Era/Year:           Dark Age / 3110
+Rules (Current):    Standard
+Rules (Era):        Standard
+Rules (Year):       Advanced
+Total Cost:         23,397,813 C-Bills
+Battle Value:       3,311
+
+Chassis:              Baal Defence Pandora's Box ES57CX Endo Steel
+Power Plant:          340 XL
+Walking Speed:        43.2 kph  
+Maximum Speed:        64.8 kph  [86.4 kph]
+Jump Jets:            None
+    Jump Capacity:    None
+Armor:                Forging AM15 Ferro-Fibrous
+Armament:             
+    1 Type 0 Hyper-Assault Gauss 30
+    1 Series 44h Large Pulse Laser
+    1 Type X "Short Bow" LRM 10 w/ Artemis IV FCS
+    1 Type VI Streak SRM 6
+    2 Series 14NC Medium Pulse Lasers
+    1 Beamsplitter Laser Anti-Missile System
+    1 Echo IV ER Flamer
+Manufacturer:         Baal Defense Solutions
+    Primary Factory:  Lodestone
+Communications:       Baal Defense Demontongue 83C
+Targeting & Tracking: Baal Defense MasterFire CX with Advanced Targeting Computer
+
+================================================================================================
+Equipment                                                             Mass                      
+------------------------------------------------------------------------------------------------
+Internal Structure:                       Endo Steel                   4.50                     
+Engine:                                     340 XL                    13.50                     
+    Walking MP:                                 4                                               
+    Running MP:                               6 [8]                                             
+    Jumping MP:                                 0                                               
+Heat Sinks (Double):                       13 [26]                     3.00                     
+Gyro:                                        Standard                  4.00                     
+Cockpit:                                     Standard                  3.00                     
+Armor Factor:                                  259                    13.50                     
+    Type:                               Ferro-Fibrous                                           
+
+                                    Internal         Armor     
+                                    Structure        Value     
+    Head:                               3              9       
+    Center Torso:                      27             40       
+    Center Torso (rear):                              10       
+    R/L Torso:                         18             29       
+    R/L Torso (rear):                                  7       
+    R/L Arm:                           14             28       
+    R/L Leg:                           18             36       
+
+================================================================================================
+Weapons and Ammo                                       Location          Critical     Tonnage   
+------------------------------------------------------------------------------------------------
+Large Pulse Laser                                         CT                2          6.00             
+Hyper-Assault Gauss 30 (Ammo 8)                           RT                2          2.00             
+Laser Anti-Missile System                                 RT                1          1.00             
+MASC                                                      RT                3          3.00             
+Medium Pulse Laser                                        RT                1          2.00             
+ER Flamer                                                 LT                1          1.00             
+Medium Pulse Laser                                        LT                1          2.00             
+Streak SRM 6                                              LT                2          3.00             
+Streak SRM 6 (Ammo 15)                                    LT                1          1.00             
+Targeting Computer                                        LT                5          5.00             
+Hyper-Assault Gauss 30                                    RA                8         13.00             
+LRM 10 w/ Artemis IV FCS                                  LA                1          2.50             
+LRM 10 (Ammo 12) [Artemis IV]                             LA                1          1.00             
+
+================================================================================================
+Alpha Strike Statistics                                             
+------------------------------------------------------------------------------------------------
+Point Value (PV): 58
+TP: BM,  SZ: 4,  TMM: 2,  MV: 10"
+Damage: (S) 5 / (M) 5 / (L) 4,  OV: 2
+Armor (A): 9,  Structure (S): 5
+Specials: AMS, CASE, FLK1/1/2, IF1
+</pre>
+
+=====Faction Availability=====
+======Late Republic (3101—3130)======
+*{{Sarna|Magistracy_of_Canopus|Magistracy of Canopus}}
+*{{Sarna|Mercenary|Mercenaries}}
+
+======Dark Age (3131—3150)======
+*{{Sarna|Magistracy_of_Canopus|Magistracy of Canopus}}
+*{{Sarna|Mercenary|Mercenaries}}
+
+======ilClan (3151—9999)======
+*{{Sarna|Magistracy_of_Canopus|Magistracy of Canopus}}
+*{{Sarna|Mercenary|Mercenaries}}
+
+=====Google Drive Links=====
+*<span class="plainlinks">[https://drive.google.com/file/d/1x8iqXTQmjWTM6RM2ATIH-ZUXJgKZgkyd/view?usp=sharing Record Sheet]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1mXGs3qLzGmMgYz7ZZJVasgCs7uJGUjRd/view?usp=sharing Alpha Strike Cards]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1X0TDOjc3oAR3VdKyJO7g0lgVhviHNJ_W/view?usp=sharing MegaMek .mtf]</span>
+----
+
+===''{{Sarna|Stalker}}''===
+====STK-9H====
+{{InfoBoxBattleMechV2
+|name=STK-9H ''Stalker''
+|image=
+|caption=
+|manufacturer={{Sarna|Irian_Technologies|Irian BattleMechs Unlimited}}
+|productionyear=3142
+|basemodel=
+|weightclass={{Sarna|BattleMech#Assault|Assault}}
+|cost=15,405,875 C-Bills
+|type=Mixed-tech {{Sarna|BattleMech}}
+|mass=85 tons
+|chassis=Titan N1 {{Sarna|Endo_Steel|Endo Steel}}
+|armor={{Sarna|Hardened_Armor#Manufacturing|Riese 675 Hardened}} with {{Sarna|CASE_II|CASE II}}
+|engine={{Sarna|Light_fusion_engine|Strand Class B 255 Light Fusion}}
+|comms={{Sarna|Communications_System#C|Cronol PR}}
+|targeting={{Sarna|Targeting-tracking_system#S|Spar 3c Tight Band}}
+|heatsinks=10 {{Sarna|Double_Heat_Sink|double}}
+|topspeed=43.2 km/h
+|jumpjets=
+|armament=*4x Clan {{Sarna|LRM-20}}
+*4x {{Sarna|Medium_Laser|Medium Lasers}}
+*1x Clan {{Sarna|Beagle_Active_Probe|Active Probe}}
+*1x {{Sarna|Anti-missile_system|Anti-Missile System}}
+|bv1=
+|bv2=2,620
+}}
+Just as the ''Stalker'' 3H was to the classic ''Stalker'' 3F, the STK-9H ''Stalker'' is a dedicated indirect fire support offshoot of {{Sarna|Irian_Technologies|Irian BattleMechs Unlimited's}} more general-purpose STK-9F. Hitting the market concurrently with its more mainstream counterpart, the STK-9H retains most of the same major upgrades from the 9F model, namely the {{Sarna|Endo_Steel|endo steel}} chassis, nearly 30 tons of {{Sarna|Hardened_Armor|hardened armor}} protection with {{Sarna|CASE_II|CASE II}}, and {{Sarna|Clan}}-spec missile launchers, and like the 3H drops the {{Sarna|LRM-10}} launcher and {{Sarna|Large_Laser|large-class lasers}} (specifically Clan {{Sarna|Large_Pulse_Laser|large pulse lasers}} in the 9F/9H's case) of the mainline version in exchange for a pair of {{Sarna|LRM-20|LRM-20s}}. Unlike the 3H, however, the 9H also drops the mainline model's twin {{Sarna|SRM-6}} launchers for an additional pair of Clan LRM-20s. Also removed are the 9F's {{Sarna|Targeting_Computer|targeting computer}}, {{Sarna|Light_Active_Probe|light active probe}}, and three {{Sarna|Double_Heat_Sink|double heat sinks}}, exchanged for a standard Clan {{Sarna|Beagle_Active_Probe|active probe}}, an additional ton of armor protection, a total of eight tons of {{Sarna|Long-Range_Missile|long-range missile}} ammunition, and a {{Sarna|Anti-missile_system#Deprus_Swarmshot_Anti-Missile_System|Deprus Swarmshot}} {{Sarna|Anti-missile_system|anti-missile system}} with one ton of ammo to help protect the relatively slow 'Mech from counterbattery fire.
+=====Technical Readout=====
+<pre>
+                 BattleMech Technical Readout
+
+Name/Model:         Stalker STK-9H
+Designer:           Anonymous ONI agent
+Source(s):          Anonymous ONI agent's units
+Technology:         Inner Sphere (Mixed)
+Technology Rating:  F
+Tonnage:            85
+Role:               Missile Boat
+Configuration:      Biped BattleMech
+Era/Year:           Dark Age / 3142
+Rules (Current):    Advanced
+Rules (Era):        Advanced
+Rules (Year):       Advanced
+Total Cost:         15,405,875 C-Bills
+Battle Value:       2,620
+
+Chassis:              Titan N1 Endo Steel
+Power Plant:          Strand Class B 255 Light Fusion
+Walking Speed:        32.4 kph  
+Maximum Speed:        43.2 kph  
+Jump Jets:            None
+    Jump Capacity:    None
+Armor:                Riese-675 Hardened with CASE II
+Armament:             
+    4 Type XX "Great Bow" LRM 20s (C)
+    4 Magna Mark II Medium Lasers
+    1 Deprus Swarmshot Anti-Missile System
+Manufacturer:         Irian BattleMechs Unlimited
+    Primary Factory:  Shiro III
+Communications:       Cronol PR
+Targeting & Tracking: Spar 3c Tight Band with Active Probe
+
+================================================================================================
+Equipment                                                             Mass                      
+------------------------------------------------------------------------------------------------
+Internal Structure:                         Endo Steel                 4.50                     
+Engine:                                  255 Light Fusion             10.00                     
+    Walking MP:                                 3                                               
+    Running MP:                                 4                                               
+    Jumping MP:                                 0                                               
+Heat Sinks (Double):                         10 [20]                   0.00                     
+Gyro:                                        Standard                  3.00                     
+Cockpit:                                     Standard                  3.00                     
+Armor Factor:                                  224                    28.00                     
+    Type:                                    Hardened                                           
+
+                                    Internal         Armor     
+                                    Structure        Value     
+    Head:                               3              9       
+    Center Torso:                      27             36       
+    Center Torso (rear):                              11       
+    R/L Torso:                         18             26       
+    R/L Torso (rear):                                  7       
+    R/L Arm:                           14             25       
+    R/L Leg:                           18             26       
+
+================================================================================================
+Weapons and Ammo                                       Location          Critical     Tonnage   
+------------------------------------------------------------------------------------------------
+Active Probe (C)                                          CT                1          1.00             
+Anti-Missile System                                       RT                1          0.50             
+Anti-Missile System (Ammo 12)                             RT                1          1.00             
+CASE II                                                   RT                1          1.00             
+LRM 20 (C)                                                RT                4          5.00             
+LRM 20 (Ammo 18) (C)                                      RT                3          3.00             
+CASE II                                                   LT                1          1.00             
+LRM 20 (C)                                                LT                4          5.00             
+LRM 20 (Ammo 30) (C)                                      LT                5          5.00             
+LRM 20 (C)                                                RA                4          5.00             
+2 Medium Lasers                                           RA                2          2.00             
+LRM 20 (C)                                                LA                4          5.00             
+2 Medium Lasers                                           LA                2          2.00             
+
+================================================================================================
+Alpha Strike Statistics                                             
+------------------------------------------------------------------------------------------------
+Point Value (PV): 65
+TP: BM,  SZ: 4,  TMM: 0,  MV: 4"
+Damage: (S) 4 / (M) 4 / (L) 5,  OV: 3
+Armor (A): 15,  Structure (S): 5
+Specials: AMS, CASEII, CR, IF4, LRM3/3/4, PRB, RCN
+</pre>
+
+=====Faction Availability=====
+======Dark Age (3131—3150)======
+*{{Sarna|Capellan_Confederation|Capellan Confederation}}
+*{{Sarna|Clan_Sea_Fox|Clan Sea Fox}}
+*{{Sarna|Free_Worlds_League|Free Worlds League}}
+*{{Sarna|Duchy_of_Andurien|Free Worlds League (Duchy of Andurien)}}
+*{{Sarna|Magistracy_of_Canopus|Magistracy of Canopus}}
+*{{Sarna|Wolf's_Dragoons|Wolf's Dragoons}}
+
+======ilClan (3151—9999)======
+*{{Sarna|Capellan_Confederation|Capellan Confederation}}
+*{{Sarna|Clan_Sea_Fox|Clan Sea Fox}}
+*{{Sarna|Free_Worlds_League|Free Worlds League}}
+*{{Sarna|Duchy_of_Andurien|Free Worlds League (Duchy of Andurien)}}
+*{{Sarna|Magistracy_of_Canopus|Magistracy of Canopus}}
+*{{Sarna|Wolf's_Dragoons|Wolf's Dragoons}}
+
+=====Google Drive Links=====
+*<span class="plainlinks">[https://drive.google.com/file/d/1LRxKwevhBF028yX3W6WCr_rb-mnDjn9a/view?usp=sharing Record Sheet]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1vD37fDFz5SgGvAWMzJPPk-uogrVkcgIv/view?usp=sharing Alpha Strike Cards]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1Afv4qICo0ufqgLPeeToCwXWXSg0pNauU/view?usp=sharing MegaMek .mtf]</span>
+----
+
+===''{{Sarna|Trebuchet}}''===
+====TBT-10K====
+{{InfoBoxBattleMechV2
+|name=TBT-10K ''Trebuchet''
+|image=
+|caption=
+|manufacturer={{Sarna|Independence_Weaponry|Independence Weaponry}}
+|productionyear=3141
+|basemodel=
+|weightclass={{Sarna|BattleMech#Medium|Medium}}
+|cost=10,170,750 C-Bills
+|type=Mixed-tech {{Sarna|BattleMech}}
+|mass=50 tons
+|chassis=Corean Model 9CL {{Sarna|Endo_Steel|Endo Steel}}
+|armor={{Sarna|Light_Ferro-Fibrous_Armor#Models|Krupp 205 Light Ferro-Fibrous}} with {{Sarna|CASE_II|CASE II}}
+|engine=Nissan 300 {{Sarna|Extralight_fusion_engine|XL}}
+|comms={{Sarna|Communications_System#C|Corean Transband-39}}
+|targeting={{Sarna|Targeting-tracking_system#C|Corean B-Tech}}
+|heatsinks=10 {{Sarna|Double_Heat_Sink|double}}
+|topspeed=97.2 km/h
+|jumpjets=
+|armament=*1x {{Sarna|Extended-Range_Particle_Projector_Cannon|ER PPC}}
+*1x {{Sarna|Ultra_AC/5|Ultra Autocannon/5}}
+*1x Clan {{Sarna|Extended-Range_Medium_Laser|ER Medium Laser}}
+*1x Clan {{Sarna|Streak_SRM-4|Streak SRM-4}}
+*1x {{Sarna|Anti-missile_system|Anti-Missile System}}
+|bv1=
+|bv2=1,485
+}}
+=====Technical Readout=====
+<pre>
+                 BattleMech Technical Readout
+
+Name/Model:         Trebuchet TBT-10K
+Designer:           Anonymous ONI agent
+Source(s):          Anonymous ONI agent's units
+Technology:         Inner Sphere (Mixed)
+Technology Rating:  F
+Tonnage:            50
+Role:               Sniper
+Configuration:      Biped BattleMech
+Era/Year:           Dark Age / 3141
+Rules (Current):    Standard
+Rules (Era):        Standard
+Rules (Year):       Standard
+Total Cost:         10,170,750 C-Bills
+Battle Value:       1,485
+
+Chassis:              Corean Model 9CL Endo Steel
+Power Plant:          Nissan 300 XL
+Walking Speed:        64.8 kph  
+Maximum Speed:        97.2 kph  
+Jump Jets:            None
+    Jump Capacity:    None
+Armor:                Krupp 205 Light Ferro-Fibrous with CASE II
+Armament:             
+    1 Lord's Light 2 ER PPC
+    1 Imperator Ultra-5A Ultra AC/5
+    1 Series 2b ER Medium Laser (C)
+    1 Type IV Streak SRM 4 (C)
+    1 Chosatsugai no Kunai Anti-Missile System
+Manufacturer:         Independence Weaponry
+    Primary Factory:  New Samarkand
+Communications:       Corean Transband-J9
+Targeting & Tracking: Corean B-Tech
+
+================================================================================================
+Equipment                                                             Mass                      
+------------------------------------------------------------------------------------------------
+Internal Structure:                         Endo Steel                 2.50                     
+Engine:                                       300 XL                   9.50                     
+    Walking MP:                                 6                                               
+    Running MP:                                 9                                               
+    Jumping MP:                                 0                                               
+Heat Sinks (Double):                         10 [20]                   0.00                     
+Gyro:                                        Standard                  3.00                     
+Cockpit:                                     Standard                  3.00                     
+Armor Factor:                                  127                     7.50                     
+    Type:                              Light Ferro-Fibrous                                      
+
+                                    Internal         Armor     
+                                    Structure        Value     
+    Head:                               3              9       
+    Center Torso:                      16             20       
+    Center Torso (rear):                               6       
+    R/L Torso:                         12             14       
+    R/L Torso (rear):                                  6       
+    R/L Arm:                            8             11       
+    R/L Leg:                           12             15       
+
+================================================================================================
+Weapons and Ammo                                       Location          Critical     Tonnage   
+------------------------------------------------------------------------------------------------
+Anti-Missile System                                       RT                1          0.50             
+Anti-Missile System (Ammo 12)                             RT                1          1.00             
+CASE II                                                   RT                1          1.00             
+ER Medium Laser (C)                                       RT                1          1.00             
+ER PPC                                                    RT                3          7.00             
+Ultra AC/5 (Ammo 20)                                      RT                1          1.00             
+Ultra AC/5                                                LT                5          9.00             
+CASE II                                                   RA                1          1.00             
+Streak SRM 4 (C)                                          RA                1          2.00             
+Streak SRM 4 (Ammo 25) (C)                                RA                1          1.00             
+
+================================================================================================
+Alpha Strike Statistics                                             
+------------------------------------------------------------------------------------------------
+Point Value (PV): 31
+TP: BM,  SZ: 2,  TMM: 2,  MV: 12"
+Damage: (S) 3 / (M) 3 / (L) 2,  OV: 1
+Armor (A): 4,  Structure (S): 2
+Specials: AMS, CASEII
+</pre>
+
+=====Faction Availability=====
+======Dark Age (3131—3150)======
+*{{Sarna|Draconis_Combine|Draconis Combine}}
+
+======ilClan (3151—9999)======
+*{{Sarna|Draconis_Combine|Draconis Combine}}
+
+=====Google Drive Links=====
+*<span class="plainlinks">[https://drive.google.com/file/d/1pEwWPpYACOA6H8NgG2NQzu5QCrOrQBp4/view?usp=sharing Record Sheet]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1jp9b1x6D6IKCwNx5wHhhYIoay8r-yPbU/view?usp=sharing Alpha Strike Cards]</span>
+*<span class="plainlinks">[https://drive.google.com/file/d/1BoLxaLYt9vVqN69SSu0bTyMxMl4QE4k_/view?usp=sharing MegaMek .mtf]</span>
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

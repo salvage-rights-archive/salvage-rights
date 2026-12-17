@@ -1,0 +1,110 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Battleship_Yamato_(Zhukov_AU)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-30T00:15:29Z)
+TITLE: Battleship Yamato (Zhukov AU)
+
+{{InfoBoxWarShip
+| image = [[FILE:DCS Yamato Battleship (Zhukov AU - By Matt Plog).jpeg|frameless|right|400px]]
+| name = '''''Yamato'''''-Class Battleship<ref>[https://battletech.com/forums/index.php?topic=81884.msg2094666#msg20946665 Steve Cross posting on Forums for the stats for the Yamato]</ref>
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Draconis Combine<br> New Samarkand (Location)
+| Use = Frontline Combatant <br> Command Ship <br> Fire Support
+| Tech Base = Inner Sphere Advanced
+| Cost = 32,075,194,000 C-bills
+| Introduced = 3061
+| Mass = 1,800,000 tons
+| Length = 1,578 meters Meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 8,000 tons Tons (20,000 Points)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 7
+| KF Drive Integrity = 35
+| LF Battery = Yes
+| Armament = '''<u>Main Weaponry</u>'''
+*12 Heavy Naval Gauss Rifles
+*8x Heavy Naval Autocannons (NAC-35s)
+*16x Heavy Naval Autocannons (NAC-30s)
+*24x Heavy Naval Particle Cannons
+*27x Class 55 Naval Lasers
+*16x Teleoperated<br>Kraken Capital Missile Launchers
+*80x Extended-Range<br>Particle Projector Cannons
+*80x Anti-Missile System
+| Armor = <u>'''Lamellor Ferro-Carbide armor'''</u><br> <u>Fore</u>: 817<br><u>Fore-Left/Right</u>: 715/715<br><u>Aft-Left/Right</u>: 715/715<br><u>Aft</u>: 715
+| DropShip Capacity = 6
+| Small Craft/<br>AeroSpace Fighters = 12 / 48
+| Crew = 89 Officers <br> 316  Enlisted/non-rated <br> 124 Gunners <br> 156 Bay Personnel<br> 192 Battle Armor marines <br> 200 Marines <br> 200 Passengers
+| Grav Decks = 3 (200 Meters diameters)
+| Escape Pods/Life Boats = 85 / 85
+| Heat Sinks = 7218 (14,436) [[Double Heat Sinks]]
+| Structural Integrity = 120
+| BV (1.0) =
+| BV (2.0) = 410,201
+}}
+
+==<u>Overview</u>==
+The '''''Yamato'''''-Class Battleship built by Draconis Combine in 3060s, set in the Zhukov AU. 
+
+===<u>History</u>===
+The DCS ''Yamato'' and her half sister the DCS ''Kaga'' are the single most expensive investments made by the Draconis Combine in its military since the period leading up to the [[First Succession War|1st Succession War]]. Although the Combine was starting to produce the ''Kirishima'' and ''Kyushu'' class ships, the DCA wanted a flagship and vessel that could challenge any other nations WarShips or anything fielded by the Clans. The ''Yamato'' was the result. 
+
+Unfortunately building such a massive WarShip involved a massive expansion of the shipyards to produce such ships as well as the docks to fit and maintain them. The sheer cost was staggering and caused a significant argument in the halls of leadership within the Combine. It was feared that the resources and money being consumed by the two battleships and the expansion of shipyards would imperil 'Mech and tank construction and production, and this was partially correct as resources were diverted from 'mech production and the expansion of works at LAW's factories on Luthien to help produce the two ships.
+
+Whilst the DCA was able to complete the ''Yamato'' as designed and converted the ''Kaga'' into a heavy fleet carrier, no further construction is planned at the moment, instead the DCA has moved on to produce the Block II versions of the ''Kirishima'' and ''Kyushu'' as well as new destroyers and corvettes.
+
+*; Wiki Editor's Note : The [[canon]] Yamato Battleship has never received stats that have been publicly released. This is a unique creation by Steve Cross, as is the image unique his.
+
+----
+===<u>Weapons and Capacities</u>===
+Kuritan Naval engineers layout the ''Yamato'' as all range combatant.  The ship's array of Heavy Naval Gauss Rifles, Tele-Operated Kraken Capital Missiles and Naval Lasers give reach at nearly all ranges, while the ship closes into it's target, it's Naval Autocannons will add on to target's misery. 
+
+The ship comes with modest set Extended Range Partical Projection Cannons and anti-missile systems handle aerospace fighter and incoming capital missile threats.
+
+The ships is protected by 4,320 tons of Lamellor Ferro-Carbide, even applied all her side except for the bow/nose where extra armor layer is added. 
+
+Aside from it's formidable weaponry and armor, the ship has accomdations for 200 Marines and 192 Battle Armor for boarding arties and other special operations. It's bays carry reinforced wing of aerospace fighters and dozen small craft whicle can be used ferry it's troops. 
+
+====<u>Weapon Placement</u>====
+*;NOSE - : 2 x NAC/35 (100 Rounds)<br> 2 x NAC/35 (100 Rounds) <br> 4 x Naval Gauss Rifle (Heavy) (100 Shots)<br> 4 x Naval Gauss Rifle (Heavy) (100 Rounds) <br> 7 x NL/55s <br> 10 x ER PPCs<br> 10 x Anti-Missile System (504 Rounds)
+
+*;Front Right & Left (side) (per each firing arc) - : 2 x NAC/30 (100 Rounds)<br>3 x Kraken T (30 Missiles)<br>5 x NL/55s<br> 10 x ER PPCs<br> 10 x Anti-Missile System (504 Rounds)
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 2 x NAC/30 (200 Rounds) <br> 2 x NAC/30 (100 Rounds)<br>4 x Naval Gauss Rifle (Heavy) (100 Shots) <br>4 x Naval PPC (Heavy) <br>4 x Naval PPC (Heavy)<br> 4 x Naval PPC (Heavy)<br>2 x Kraken T (20 Missiles)<br>10 x ER PPCs<br>10 x Anti-Missile System (504 Shots) 
+
+*;AFT Right & Left (per each per firing arc) - : 2 x NAC/30 (100 Rounds)<br> 3 x Kraken T (30 Missiles)<br> 5 x NL/55s<br>10 x ER PPCs<br>10 x Anti-Missile System (504 Shots) 
+
+*;AFT - : 2 x NAC/35 (100 Rounds)<br> 2 x NAC/35 (100 Rounds) <br> 4 x Naval Gauss Rifle (Heavy) (100 Shots)<br> 4 x Naval Gauss Rifle (Heavy) (100 Rounds) <br> 7 x NL/55s <br> 10 x ER PPCs<br> 10 x Anti-Missile System (504 Rounds)
+----
+
+====<u>Additional Equipment</u>====
+*[[LF Battery]] - Allows for second jump when charged.
+
+==<u>Cargo</u>==
+*Bay 1: Fighters (48) with 12 doors        
+*Bay 2: Small Craft (12) with 4 doors        
+*Bay 3: Cargo (80,782.5 tons Cargo Capacity) with 4 doors
+----
+==<u>Technical Information</u>==
+Tech Rating / Availability: F/X-X-E-X
+Total Cost: 32,075,194,000 C-bills<br>
+Battle Value: 410,201<br>
+PV (Alpha Strike) : 2961<br>
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1hg97UYfho9djsuBIiJp0EleROQh_QB45/view?usp=drive_link Yamato Class Battleship - MegaMek File]
+*[https://drive.google.com/file/d/1MxE9ukArvZlkXx5RZLMafgbD6LmTGvZ1/view?usp=drive_link Yamato Class Battleship - Record Sheet]
+*[https://drive.google.com/file/d/1ljFc2HkaViu96U8InO2WpBj4BG46ZoYb/view?usp=drive_link Yamato Class Battleship - Alpha Strike Data Card]
+
+==<u>Notes</u>==
+*'''Origin''' - Originally announced on Battletech.org/forums by marauder648 in September 2025.  The ship itself featured here has yet to appear in any project of Steve Cross. 
+
+*'''Image Note''' - The ''Yamato'' was commissioned by Steve Cross to canon freelance artist Matt Plog
+
+*'''Wiki Note 2''' - The original MegaMek file was not available to upload, the MegaMek file made available and stats match the original ship, however battlevalue is less than the original.
+
+==<u>References</u>==
+<references/>
+[[Category:Zhukov AU|Yamato Class Battleship]]
+[[Category:Works by Steve Cross|Yamato Class Battleship]]
+[[Category:Large WarShips|Yamato Class Battleship]]
+[[Category:WarShipsCustom|Yamato Class Battleship]]

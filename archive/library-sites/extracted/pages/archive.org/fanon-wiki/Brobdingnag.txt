@@ -1,0 +1,50 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Brobdingnag
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T08:53:31Z)
+TITLE: Brobdingnag
+
+{{SarnaFanon}}
+{{InfoBoxDropShipCustom
+| image = [[Image:*.***|191px]]
+| name = Brobdingnag
+| Designer = O'Reilly Design
+| manufacturer = Boeing Interstellar
+| Use = Bulk Freighter
+| Type = Civilian Spheroid
+| Tech Base = Star League
+| Introduced = 2698
+| Mass = 48,500 tons
+| Length = 100 meters
+| Drive System = Star League V450
+| Armament = 15 x [[Medium Laser]]s <br> 4 x [[Large Laser]]s <br> 3 x [[LRM 20]]s
+| Armor = Ferro-Aluminum
+| Crew = 60
+| Heat Sinks = 75}}
+
+
+==Description==
+The Brobdingnag was the first - and last - commercial dropship designed by O'Reilly Design. Although moderately successful in designing exclusive, one-of-a-kind private yachts for the wealthy, O'Reilly Design decided to attempt an ill-advised foray into the commercial market after a dinner party where its CEO was convinced that the [[Star League]] Navy desperately needed a ''huge'' bulk freighter.
+
+Although rather under-armed for a military transport, the Brobdingnag made up for it with cargo - it would be the largest dropship capable of landing on a planetary surface until the introduction of the [[Mammoth]] in [[2808]].
+
+While it proved to be a reliable and durable design, the Brobdingnag's major flaw became apparent as early as [[2700]], when engineers at the [[Federated-Boeing Interstellar]] plant at [[Galax]] began complaining that the design was badly flawed, since any major engine overhaul would require large sections of the hull - including some structural members - to be removed. When the SLDF investigated, they immediately tried to halt production.
+
+However, it quickly became aarent that the CEO, Jason O'Reilly, had an extaordinarily-capable legal team, who had gotten a "guaranteed build" clause slipped into the contract, that was upheld in court. The SLDF was thus forced to take delivery of three hundred vessels which - until they required major maintenance - performed their design function flawlessly.
+
+No Brobdingnag's are known to have survived the [[First Succession War]].
+
+==Armament==
+* 15 x [[Medium Laser]]s 
+*  4 x [[Large Laser]]s
+*  3 x [[LRM 20]]s
+
+==Cargo==
+37,850.00 tons
+
+==Variants==
+None.
+
+==References==
+[["Drake's Demon's, Book 1"]]
+
+
+[[Category:DropShipsCustom]]

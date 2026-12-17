@@ -1,0 +1,41 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Kitsune_Turbo
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T19:45:03Z)
+TITLE: Kitsune Turbo
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Kitsune Turbo
+| designer = DCMS
+| manufacturer = DCMS
+| model = 1
+| class = Assault
+| cost = 85,453,501
+| mass = 80 tons
+| chassis = [[Endosteel]]
+| armor = 11.5 tons standard
+| engine = 400 XXL
+| speed = 5/8/7
+| jumpjets = 7 Improved
+| armament = 
+*2 [[Large Pulse Laser]]s
+*2 [[ER Medium Laser]]s
+*1 [[Targeting Computer]]
+| BV (1.0) = 1568
+}}
+
+==Description==
+
+Created for the elite Sword of Light, Genyosha, Otomo, Izanagi Warriors, and Ryuken regiments to serve alongside the ''[[Kitsune Hyper]]'', this [[Skirmish]] version is much better armored and armed, with Large Pulse Lasers and ER Medium Lasers to give it more of a long-range punch and does almost twice as much damage. The extremely large jump for its size gives this Assault 'Mech a +4 to hit profile, while the Targeting Computer and Pulse Lasers give it the -3 [[Pulse Laser Boat]] effect.  The ER Medium Lasers give it slightly longer range and more firepower, however pilots are cautioned not to overheat their 'Mechs as it could slow them down and make them more vulnerable. 
+
+
+==Armament==
+
+2 Large Pulse Lasers linked to a targeting computer are the primary weapons. 
+
+2 ER Medium Lasers serve as secondary support weapons. 
+
+1 C3 slave keeps it in a [[Draconis Combo]] Network. 
+
+
+
+[[Category:BattleMechsCustom]]

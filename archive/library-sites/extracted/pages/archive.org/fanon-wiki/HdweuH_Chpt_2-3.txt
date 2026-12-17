@@ -1,0 +1,425 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/HdweuH_Chpt_2-3
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-11-23T23:09:04Z)
+TITLE: HdweuH Chpt 2-3
+
+[[File:How did we end up here (Chapter Art) v2.png|frameless|right|400px|link=How did we end up here?]]
+'''<<[[HdweuH_Chpt_2-2|Previous Chapter]]''' - <u>'''[[How did we end up here?‎‎ #Chapter_Links|Return to Story Index]]'''</u> - '''[[HdweuH_Chpt_2-4|Next Chapter]]>>'''<br>
+==''[[How did we end up here?]]''<br>'''Version 2'''<br><br>- Chapter 3 -==
+----
+==='''''<u>Sending a Message</u>'''''===
+'''Hilton's Head Island'''<br>'''North America, Terra'''<br>'''ComStar Space'''
+
+The new ID chip still felt like a lie when it pinged the console.
+ 
+'''ACOLYTE SARRAH MCKENNA – ALPHA OPERATIONS TRAINEE – HILTON HEAD A-STATION'''
+
+The letters floated politely at the edge of my vision, projected off the console's status strip. Neat. Official. Very "blessed order of Blake, please hold."
+[[File:ComStar (Insignia).png|thumb|Insignia of ComStar]]
+Under the console, elbow-deep in wiring, I wrinkled my nose.
+ 
+"Sarah McKenna," I muttered, tightening a mag-clamp. "Like that fixes anything."
+
+"Did you say something, Acolyte?" Adept Ishikawa's voice drifted over the hum of the equipment. Flat, bored Terran accent, the kind you got if you spent your entire life in sealed compounds and never saw the sky without a dome between you and it.
+ 
+"Just blessing the circuit, Adept," I said. "As Blake intended."
+ 
+"Mm." He didn't believe me, but he also didn't care enough to press.
+ 
+Which was fine. I didn't want to explain that my biggest miracle this week hadn't been getting a Class-A hyperpulse console back to green status; it had been getting the bureaucracy of Terra to agree that I was someone else.
+
+Someone else with the same last name.
+ 
+The first time I'd sat in front of a Terran Affairs terminal and pulled up the McKenna family trust, I had to stop myself from laughing out loud. A three-hundred-year-old legal structure, patched and gnawed on and requisitioned a dozen times over, still clinging to life in the guts of the financial system like a very stubborn parasite. Most of the original entries were marked '''CONFISCATED or TRANSFERRED TO SLDF EXPEDITIONARY COMMAND'''.
+ 
+[[Stefan Amaris]] had seized what he could during the coup. Kerensky's people had burned through almost everything else bankrolling the Exodus—military trillionaires of the Hegemony volunteering their fortunes to help the fleet bleed itself out of known space. What survived all that, plus a few centuries of fees, taxes, and opportunistic "management expenses," was… not much.
+ 
+Not much by their standards.
+ 
+By mine, it was a few hundred thousand C-bills. About five years of upper-middle-class living in Geneva if the matrix on the holo-terminal was honest—decent apartment, private school for the kids, vacations in domed resorts where the air didn't smell like old war crimes. Not "buy a dropship" money. But breathing room money.
+ 
+Enough that the system had insisted I prove I was a McKenna before it let me touch it.
+
+Hence the name.
+ 
+-----
+==='''''<u>Bribes and Trouble Shooting</u>'''''===
+<br>
+"Try the diagnostic again," Ishikawa said.
+ 
+I shuffled backward on my shoulders, bumped my head on the underside of the panel, and managed not to swear. Much. The maintenance bay smelled like ozone, hot metal, and too many years of recycled air. Outside these walls, Hilton Head was still technically an island in South Carolina. Inside, it was a layered maze of marble, ferrosteel, and fusion shielding, ComStar's primary headquarters and Terra's post–Star League HPG hub rolled into one.
+ 
+I pushed myself upright and slid into the operator's chair. The console in front of me was one of the dozens that ringed the Hilton Head control floor: Star League guts under a ComStar interface, all soft curves and tasteful colors overlaying physics that could spit terabytes of supercompressed data fifty light-years in a single pulse.
+ 
+I keyed the test sequence. The board flicked through self-checks: power, timing, field alignment, buffer integrity. All green. The maintenance log registered the panel reseat. Somewhere deeper in the complex, near the massive dish, the HPG's core systems acknowledged with a soft, subsonic thrum I felt through my boots more than heard.
+ 
+"Diagnostic nominal," I reported. "No more jitter on the uplink queue."
+ 
+Ishikawa nodded once, robe whispering as he leaned over my shoulder. He wore the white, of course—everyone did in here—but he had the tool harness over it, pockets full of fiber taps and calibration wands instead of prayer beads. The Greek letter stitched in gray thread at his collar marked him Alpha: HPG operations.
+ 
+My own robe collar was still blank. Acolyte, Grade I. Bottom of the food chain.
+ 
+"Good," he said. "Remember, any noise in that line and the First Circuit starts asking questions."
+ 
+"Wouldn't want to upset the First Circuit," I said, doing my best to sound pious instead of tired.
+ 
+Hilton Head's A-class HPG didn't just talk to a few neighboring worlds. It was the hub. The Prime node for Terra's network, coordinating bursts to a couple dozen other A-stations and the swarm of B-class nodes that dangled off them like beads. Messages came in from everywhere—the Draconis front, the Capellan March, Periphery states—and got batched, logged, and fired off in pulses every twelve to twenty-four hours, depending on load and priority.
+ 
+A one-millisecond sliver of transmission time—enough for a couple of pages of text—cost one C-bill per station it crossed. More if you demanded priority: then you were paying on the order of a thousand C-bills per node, plus a five-thousand C-bill "up front" for the privilege of shoving everyone else's messages back in the queue.
+
+''In practice?''
+
+It meant that, back at the front desk in the Geneva compound, the only people I saw using the HPG were nobles, corporation representatives, government staffers, or independent traders with serious muscle behind their letterhead. Everyone else sent mail on dropships, or not at all. If your cousin emigrated to New Avalon, you didn't ping them every week to see how the weather was. You saved half a year's wages and sent one message when someone died.
+ 
+Decent wages, by the way. ComStar paid its people enough that "join the blessed order" was the default answer to "how do I get off this rock" or "how do I not starve" in a lot of places. Terra was different; Terra had options. But even here, in Geneva or Hilton Head, a ComStar posting meant food, housing, and a steady stream of currency that, by definition, held its value. The C-bill was literally pegged to communication time. One millisecond of text-only transmission per C-bill. As long as the HPGs worked, so did the money.
+ 
+I just wished the system would've let me ditch the name that came with the money.
+ 
+"Your chip seems to be stable now," Ishikawa said, glancing at his own display. "Identity lock propagated to the internal net. No conflicts."
+ 
+"Glad it's taken," I said lightly. "I'd hate to be two different people on the same payroll."
+ 
+He gave me a look that might have been amusement, or indigestion. With Adepts, it was hard to tell.
+ 
+"Take ten," he said. "Then we'll go over the black box logs from last cycle."
+
+"Yes, Adept."
+ 
+He drifted off toward another console, robe whispering, leaving me with my thoughts and the muted heartbeat of the station's fusion reactor rumbling somewhere below. Hilton Head had been designed as a model Star League community before everything went to hell—parks, museums, even a zoo wrapped around the central HPG complex—and Blake's people had finished it into something halfway between a research campus and a fortified monastery. Castle Brian levels of bunkers, ferrocrete walls, independent life support, enough supplies in the tunnels to seal off from the world for over a year if the Successor States ever got froggy.
+ 
+From certain angles, it was almost pretty.
+ 
+From others, it was just another bunker full of secrets.
+ 
+I leaned back in the chair and let my head rest against the console, watching the scrolling feed of low-priority messages in idle mode. Transaction records. Shipping manifests. A lot of internal ComStar traffic, all wrapped in layers of encryption I wasn't about to mess with.
+ 
+The chip in my wrist pinged again, quietly. Internal housekeeping: a reminder that, as far as the system was concerned, I was born in Geneva, raised in a series of private academies, did a short stint at a business school before "discovering my calling" in ComStar. Generic rich kid arc. Acceptable grades, no political affiliations, no criminal record, no trace of "crashed a ''Warhammer ''at Sandhurst and got thrown out on my ass."
+ 
+Getting there had taken… effort.
+ 
+First had been the bribe. Not the crude kind—walk into Terran Affairs with a duffel bag of hard currency and hope the clerk was corrupt and stupid. Terra under ComStar didn't work like that. They had people whose entire job was making sure the system stayed clean enough not to embarrass the Order.
+
+No, this had been the subtle kind. A "donation" to a [[First Circuit]]–adjacent cultural foundation that happened to oversee digitization grants for old Hegemony records. A "consulting fee" for a data-forensics specialist who had the right clearances to untangle McKenna genealogical chains and slot a new branch into the least dangerous gap. A sequence of small, boring transactions that ended with my chip matching up to a long-dead cousin whose line had gone conveniently blurry during the -[[Second Succession War]].
+ 
+Money talks. Old money whispers. Three hundred years of interest and creative accounting shrunk the McKenna fortune from "military trillionaire" to "nice apartment and an indulgent drug habit," but it still carried weight in certain offices. Amaris had taken his bite, Kerensky his, the great Lords their share. The crumbs left over were a joke by their standards.
+
+By mine, they were leverage.
+ 
+The last step had been ComStar's own records.
+
+-----
+==='''''<u>New Assignment</u>'''''===
+"McKenna, are you listening?"
+ 
+I blinked and realized Ishikawa was standing in front of me again, a reader in his hand. The console's idle feed had shifted to a queued test script; somewhere in the back of my head I'd started counting the ticks of the Geiger monitors out of habit.
+ 
+"Sorry, Adept," I said. "Woolgathering."
+ 
+"Gather later." He handed me the reader. "These are yesterday's black-box summaries. Cross-check the power draw spikes against the maintenance schedule. Mark anything out of tolerance."
+ 
+"Yes, Adept."
+ 
+The HPG's "black box" was a physical log module, updated every cycle with records of power usage, pulse timing, destinations, the bones of the traffic that made the Inner Sphere function. You could pull them from the core and analyze them offline if you suspected someone had… fiddled with things.
+
+Today it was just routine. Hilton Head had run clean for decades. Nobody was stupid enough to mess with Terra's prime node.
+ 
+Except maybe me, but I was trying very hard to keep my sabotage impulses strictly metaphorical.
+ 
+"Before you start," Ishikawa added, "tell me again: what's the difference in scheduling between an A-class station and a B-class relay?"
+ 
+He was one of those teachers. The kind who made you say it out loud until it stuck.
+ 
+"A-class stations like Hilton Head are hubs," I recited. "They broadcast to all B-stations in range on a regular cycle, typically every twelve to twenty-four hours. B-stations are nodes—lower power, shorter range, usually sending less frequently. In the Star League days, twice a day. Now it can be every few days, depending on traffic and maintenance, unless someone pays for priority."
+ 
+"And priority costs?"
+ 
+"A thousand C-bills per station for one millisecond of message, plus a five-thousand C-bill disruption fee at origin," I said. "Which means if you want to tell your mistress on Tharkad you're running late from Terra and you want her to know today, you'd better really, really want to stay married."
+ 
+He snorted, just once. "Good enough. Get to work."
+ 
+He moved off again. I opened the log files, let columns of numbers spill across the reader's surface, and let my hands do the boring part while my brain wandered.
+ 
+Changing my name inside ComStar had been easier than changing it in the civilian net. The Order already had my biometric profile on file from Sandhurst days, my aptitude tests, the little notes about "promising candidate for ROM/Com Guard track" that had never gone anywhere. Wiping the black marks and sliding the record sideways into a new file had taken one conversation with the Precentor of the Geneva compound.
+
+Okay. One conversation and one very carefully calibrated performance.
+ 
+Decades of peace and routine had made him soft. Not physically—he still had the wiry look of a former field tech—but mentally. Terra was quiet. The Succession Wars were fought out there, on other people's worlds. Here, ComStar ran HPGs, hosted diplomats, and made money off bandwidth.
+ 
+I'd turned up with a cleaned-up file, a believable story about youthful stupidity and redemption, and the right last name. I'd talked about wanting to "rededicate myself to Blake's vision" and "support the work of the blessed Order" and "apply my talents to preserving the network."
+ 
+I'd also casually dropped the fact that my reactivated trust account was slated to make a modest "donation" to ComStar's science and research division.
+ 
+He hadn't even made me finish the speech.
+ 
+Technician positions didn't require ivory-tower degrees; they required hands that could turn the right bolts without shorting out a fusion tap, and minds that wouldn't panic when the big dish started throwing error codes. Officially, all I needed was a secondary education and three letters of recommendation. Unofficially, the Precentor's nod did the trick.
+ 
+So now, on paper, Alexia McKenna had never existed. Sarah McKenna had gone to a perfectly respectable private lyceum, done a stint at a Geneva business program, then joined ComStar as a humble Terran Affairs acolyte, front-of-house at the Geneva HPG. One more robed clerk behind a polished counter, explaining message rates to people who couldn't really afford them.
+
+And, thanks to some judicious lobbying, that same Sarah was currently on a temporary internship rotation at Hilton Head, shadowing Adept First Class Ishikawa on HPG maintenance.
+
+It was, as the Precentor had put it, "a chance for a promising young acolyte to broaden her understanding of the network."
+ 
+It was also a chance for me to sit a few dozen meters from the beating heart of interstellar communication and remind myself why selling my salvage on Terra was a terrible idea.
+ 
+Terra wasn't the rest of the Inner Sphere. Out there, Star League tech was mystical: lostech, holy relics, things you fought wars over. Here, under ComStar's cloak, they had vaults full of it. Hilton Head's storerooms held more pristine Mauser 960s and SLDF infantry armor kits than most House regiments would see in a lifetime.
+ 
+Sure, a pulse laser rifle from the Amaris era was still interesting on Terra. Historically significant, even. You could get a museum to nod respectfully at it. But it wasn't going to fetch the kind of insane premium it would on some Davion world where the most advanced thing their infantry carried was a refitted chemical rifle with a new paint job.
+ 
+And even if I found a buyer offworld, getting the hardware off Terra without attracting the wrong sort of attention was its own heist movie.
+ 
+So the Mauser 960, the pulse pistol, the old Sunbeam sidearm, the SLDF cooling suits and helmets—they stayed in a rented storage unit under another borrowed name in Tacoma, wrapped in leaded fabric and hope. My emergency get-the-hell-out kit. My training aids, when I could find a range that wasn't under ComStar's cameras.
+ 
+Terra could manufacture Star League-grade small arms if it really wanted to. ComStar had the blueprints and the factories. The only thing making my haul special was its provenance, and provenance didn't pay rent if you couldn't show it to anyone.
+ 
+"McKenna," Ishikawa said again, closer this time. "You see this?" He tapped a spike on the current log with a callused finger.
+ 
+I focused, dragging my mind back to the numbers. There—a sharp, narrow surge in the power curve, neatly labeled '''PRIORITY OVERRIDE – ORIGIN: NEW AVALON'''. The timestamp matched what I knew from the newsfeeds: the AFFS was gearing up for Galahad, and high-priority traffic between New Avalon and Terra had been spiking for weeks.
+ 
+"Priority burst," I said. "Looks like standard duration, no extended payload. Within tolerance."
+
+"Correct. Next?"
+ 
+I scanned down, marked anything outside the shaded band with a stylus. Most of it was boring. That was good. You wanted boring from the machine that held the Inner Sphere's nervous system together.
+ 
+As we worked, the low-grade rumble of the HPG complex wrapped around us. The fusion reactor's steady thump radiated up through the deck. Somewhere far above, the main antenna dish angled infinitesimally, fine-tuning to keep its imaginary line on some other station half the galaxy away. ComStar liked to put marble facades and tasteful gardens on top of their compounds, but underneath, it was all blast shielding, dampers, and emergency tunnels big enough for 'Mechs to jog through.
+ 
+Safe. Controlled. Predictable.
+
+Exactly the opposite of where I'd started.
+ 
+"Looks good," Ishikawa said at last, taking the reader back. "You're learning."
+ 
+"Trying," I said.
+ 
+"Keep trying. Technician certification isn't a blessing; it's a test."
+ 
+He moved off again, leaving me with the console and the gently blinking status lights.
+ 
+Alex, the person I'd been before all this, would've made some crack about sysadmin work being the same in every universe: sit in the chilly room, watch the blinking lights, pray nothing breaks, get yelled at when it does.
+ 
+Sarah McKenna, Acolyte Grade I, Alpha-track trainee, just sat quietly and watched the status board.
+ 
+On the far side of the thick observation glass, past the layers of shielding and filters, a thin slice of sky was visible above the curve of the primary dish. Blue, for now. Calm. Dropships rose and fell in the distance, bright scratches against the atmosphere.
+ 
+Somewhere beyond them were the muddy graves of old 'Mechs in Puget Sound, the skeletons of Unity City, and a storage unit full of relics that could change my fortunes if I was stupid enough to use them.
+ 
+For the moment, I wasn't.
+ 
+For the moment, I was Sarah McKenna, generic rich-girl-turned-acolyte, learning how to keep the universe's mail server from crashing.
+
+It wasn't glorious.
+ 
+It wasn't heroic.
+ 
+…but it paid in C-bills, came with a roof over my head, and—if I played it exactly right—might one day give me access to the tickets I needed to get off Terra with my skin, my guns, and whatever was left of my name.
+
+First, though, I had to put on lipstick for God.
+ 
+"Shift rotation," the console chimed, all neutral and helpful. "Acolyte McKenna: front-of-house, Terran Affairs. Report to Lobby One."
+ 
+I sighed. "Blessed be the customer service."
+ 
+Hilton Head's guts were all dim light and machined steel. The public-facing bits sat up top, wrapped in marble and tasteful greenery so visiting nobles didn't have to look at anything as vulgar as reactor shielding. I rode the lift up with a handful of other techs, all of us smelling faintly of ozone and coolant. At Level Three they peeled off toward the dorms; I kept going.
+
+The locker room outside Lobby One was a study in controlled chaos. Robes hung in neat rows. Makeup and hair ties absolutely didn't.
+ 
+"Sarah, babe, you're late," Tamsin said around a lipstick tube. She was a fellow acolyte, Grade II, born somewhere in the Marik backwaters if the accent was anything to go by. She had the kind of smile ComStar's training sims loved: bright, open, just a suggestion of piety at the corners.
+ 
+"Was elbows-deep in an A-station," I said, shrugging out of my tool harness. "I come bearing the scent of sacred circuitry."
+ 
+"Yeah, well, scrub it off," Imani added from the mirror. "Rich people like their acolytes smelling like incense and money, not like they crawled out of a fusion tap."
+ 
+I did as ordered. Technician underlayer off, fresh robe on: the front-desk cut was a little sharper, the fabric a hair nicer, the cowl just so. The same white everyone wore, but these came with better tailoring and a quiet expectation you'd upsell a duke without making it look like a shakedown.
+ 
+Somewhere, decades ago, someone in ComStar's accounting department had done the math and discovered a simple truth: a smiling, well-presented acolyte at the front desk could squeeze a lot of extra C-bills out of nervous nobles and corporate flacks. Add-on services. Encryption tiers. Priority routing. Archival guarantees. All "optional," all "recommended," all pure margin.
+ 
+So the Order leaned into it.
+ 
+We learned our scripts alongside Blake's sayings. ''"Offer Secure-Seal Gamma with any message mentioning proprietary contracts." "Recommend duplicate archival to ComStar's Terra vault for any legal or estate-related traffic." "Gently remind clients that priority bursts bypass the standard A-to-B queue."'' ™
+
+Smile. Nod. Quote the rate sheet with just enough sympathy that they feel like you're on their side as you take their money.
+ 
+I tied my hair back—silver-white, stubborn, traitorously McKenna—and checked my chip against the mirror terminal. The holo floated up:
+ 
+'''ACOLYTE SARAH MCKENNA – TERRAN AFFAIRS, LOBBY ONE – 9 AUGUST 3026'''
+ 
+Same date as the news feeds screaming about Operation Galahad. New Avalon announcing war games on the far side of the Federated Suns, ten regiments getting ready to LARP the opening act of a real war.
+ 
+Out there, future history was revving its engines.
+ 
+In here, I had to make sure some Lyran importer paid for double encryption on a contract amendment.
+ 
+"Ready?" Tamsin asked, smoothing her robes.
+ 
+"As I'll ever be," I said.
+ 
+Lobby One looked like a cathedral that had mated with a bank. High ceilings. Soft light. Murals of stylized JumpShips and HPG dishes instead of saints. Rows of plush chairs for clients, discreet security cams tucked where the average eye wouldn't see them. The far wall was a bank of counters, each with its little holo privacy field and status strip.
+ 
+Behind us, set back just enough to feel important, a ComStar logo in polished metal caught the light: the stylized flare of a transmission burst.
+
+I slid into my station. The console recognized my chip, shifted its interface from "maintenance" to "customer-facing." The rate tables and script prompts appeared in my peripheral vision.
+ 
+"Terran Affairs," I said as the privacy field shimmered up. "How may the blessed Order assist you today?"
+ 
+The morning was the usual run of petty privilege.
+ 
+A Liao trade rep wanting to send a routine shipment manifest to Capella, complaining about the surcharge for cross-border traffic. A Davion noble's aide double-checking delivery confirmation on something headed for New Avalon. I upsold where I could—extra encryption here, archival there, "for your Excellency's peace of mind"—and let the boredom wrap around me like a familiar blanket.
+ 
+The truth was, most people didn't touch the HPGs. A single low-priority burst through an A-class like Hilton Head to a destination halfway across the Inner Sphere—Terra to New Avalon, say—meant dozens of stations stepping the message along in a chain of fifty-light-year hops, each with its own surcharge.
+ 
+You paid per station, per millisecond slice. You wanted priority? That was a thousand C-bills per relay node, plus a fat disruption fee up front.
+ 
+On a good ComStar wage, you could maybe afford one such message a year before your budget screamed. Most people never sent one in their lives.
+ 
+Which is why it was always the same kinds of faces at the counter: rich, uniformed, or both.
+ 
+About an hour into the shift, he walked in.
+ 
+Mercenary, if I had to guess. The cut of the jacket was cheap but functional, the kind you saw on officers who expected to spend half their life in vacuum. The posture was straight in that very specific way military people have: like someone had swapped their spine for a steel rod and then welded a backpack to it. He had a ComStar-issued visitor badge on his chest and a scuffed data case under one arm.
+ 
+"Acolyte," he said when he reached my station. "I need to transmit a message off-world."
+
+"Of course," I said, smile toggling on. "Welcome to Terra, sir. Are you registered with the Mercenary Review Board?"
+
+He blinked, then nodded. "Captain Darius Hall. Irregulars registered out of Galatea. Contracted to Davion-affiliated concerns." He said it like a man who'd memorized the wording for ComStar forms.
+ 
+"Wonderful," I said, and my console obligingly pulled up his MRB file as I keyed the name. Small command, C-rated, a couple of lances of mixed 'Mechs and support. No black marks. No outstanding arbitration cases. Professional enough to still be alive in 3026.
+ 
+"And your destination?" I asked.
+ 
+"New Aragon," he said. "Draconis March."
+ 
+I nodded as if my brain wasn't already pulling up a mental map of the Inner Sphere. Terra to New Aragon would be, what, four, five jumps along the Davion trunk line, via New Earth and some other hubs. All class A or B stations, all firmly under ComStar control.
+ 
+"Very good. This will route from Hilton Head to New Earth's A-station, then via regional B-nodes to your destination. Standard delay is twelve to twenty-four hours per leg, depending on queue priority. Is this routine traffic, or will you require expediting?"
+
+His jaw flexed. "How much for priority?"
+ 
+I quoted the number. He winced.
+ 
+"Standard is fine," he said. "As long as it gets there within a week."
+ 
+"Then we'll classify it as business confidential, no priority override." I gestured to the case. "Is your message in text form?"
+ 
+He hesitated, then nodded and slid the case across. "Encrypted, but I can give you a clear-text summary for the log."
+ 
+Of course you can, I thought. Because that's how the Order keeps its books straight and totally not how our in-house secret police finds interesting things.
+ 
+"Whenever you're ready," I said aloud.
+ 
+He cleared his throat, eyes flicking up to the holo privacy field and then back to me, weighing how much he trusted ComStar's neutrality.
+ 
+Poor bastard.
+
+"Message to XO, First Triarii Irregulars," he began. "Re: new contract prospects. Found… ah… found significant materiel opportunity here on Terra."
+ 
+Materiel opportunity. Not exactly subtle.
+ 
+"And the nature of that opportunity?" I asked, keeping my voice in the bland, helpful register.
+ 
+"Our last op took us near an old Star League site," he said, lowering his voice anyway. "Out in the boondocks. Construction looks like late Hegemony. Half buried, but the sensors lit up like Christmas. I think it's an SLDF depot that never got fully tapped before the Amaris fighting hit."
+
+Every word was a red flag with jet engines.
+ 
+I felt the tiny twitch in my console as the system tagged the audio. ComStar was neutral. ROM wasn't. They had a whole branch—Information and Analysis—whose job it was to screen every message that went through an HPG for exactly this kind of political, technical, or military nugget. Lostech. Caches. Leverage.
+ 
+I could've just let the algorithm do its thing. Pretended I'd heard nothing, taken his money, moved on.
+
+Instead, training kicked in.
+ 
+Not ComStar training. Mine.
+ 
+"Apologies, Captain," I said. "For our logs, I need to be more specific. Is this materiel Star League Defense Force pattern? Weapons? 'Mech frames? That affects how we classify the declaration for customs on the receiving end."
+ 
+It was just close enough to the truth to sound like policy.
+ 
+He frowned, thinking, then leaned in a fraction.
+ 
+"We didn't crack it fully," he said. "But the outer bays were holding armor crates, small arms in SLDF markings, loaders. Heat signatures deeper in suggest heavier stuff. Maybe full 'Mech support, maybe vehicles. I want my XO to bring the rest of the unit here. If we punch through the inner doors, we could refit the whole command."
+ 
+My fingers moved in a practiced pattern, flagging the transaction with a little internal code: OMEGA-3 / TECHNICAL / SITE-DISCOVERY. A pulse of that tag went up the local net, straight to a nameless coordinator in a room somewhere below us.
+ 
+Two counters down, Acolyte Lian Cho glanced up.
+ 
+From the outside, Lian was just another front-desk girlie: mid-twenties, compact, pretty in a sharp way, with eyes that didn't miss much. She did everything by the book, always had the right script pedal-ready. Clients loved her.
+ 
+People inside the Order whispered that she never actually slept on-site, just disappeared into some internal level at the end of shift.
+ 
+We'd never said ROM out loud to each other.
+ 
+We didn't have to.
+ 
+Lian touched her console, murmured something to the client in front of her, and handed them off to Imani with an apologetic smile. Then she made her way down the line to my station, robes whispering.
+
+"McKenna," she said smoothly. "I'll take over here. You're needed in the back for a moment."
+ 
+Translation: You tripped a wire. Now I'm here to see how much I can milk it for before the men with guns get involved.
+ 
+"Of course, Acolyte Cho," I said. "Captain Hall, Adept Cho specializes in high-value commercial traffic. She can ensure your message is handled with maximum discretion."
+ 
+Hall looked relieved. Idiot.
+ 
+"Thank you," he said. "Didn't mean to cause trouble, just… this could change the unit's fortunes. We've been running shoestring contracts for years. If I can bring the XO proof there's Star League hardware just sitting in some Terra cave—"
+
+Lian's smile softened, just enough. "Of course, Captain. The Order understands the importance of your work. If you'll permit, I'd like to add a discretionary encryption layer to your message—no extra charge." She lowered her voice conspiratorially. "Given the… nature… of what you've mentioned."
+
+Hook. Line.
+ 
+"That'd… yeah. That'd be great," he said, shoulders relaxing.
+
+I stepped back, out of the privacy field, and let my station's console hand off to hers. From the other side of the counter, it would look seamless: one acolyte swapping out for another, no drama.
+ 
+From here, I could hear enough through the field's dampening to catch the cadence if not every word.
+ 
+"—need coordinates for customs documentation… just approximate will do…"
+ 
+"—north of the old continental divide… buried complex… heat signatures in—"
+ 
+"—any idea on access tunnels… defenders… environmental hazards…"
+
+She wasn't just logging his message. She was interrogating him with silk gloves on.
+ 
+ROM's job, back when Jerome Blake wrote it down, had been simple: keep ComStar's people loyal, keep their tech out of House hands, and quietly strangle any attempt to drag the Inner Sphere back up to Star League levels without ComStar's blessing. That had turned into assassinating scientists, sabotaging research, and disappearing anyone who looked like they might have stumbled over a lost monofilament of real knowledge.
+ 
+Finding a functioning SLDF cache on Terra?
+ 
+That was the kind of thing that got entire ROM teams spun up and dropships prepped.
+ 
+Eventually Hall signed off on the final transcript. Lian walked him through the rate sheet, somehow convincing him to spring for a slightly higher-priority slot "to ensure minimal delays on the New Earth leg." He paid, wincing, and left with a little square of ComStar-embossed paper that said his message was in the blessed hands of the Order.
+
+The moment the lobby doors hissed shut behind him, Lian's whole posture changed. The warmth dropped out of her face like someone flipped a switch.
+ 
+"Imani," she said. "Cover Sarah's station."
+ 
+Imani slid over without comment. Business as usual.
+ 
+Lian keyed a sequence on my console. A wafer popped out of a hidden slot, barely bigger than my thumbnail, matte black with no markings. She took it between two fingers like it might explode and slid it into an innocuous-seeming envelope folder stamped with a departmental sigil I didn't recognize.
+ 
+"Internal transmission," she said. "McKenna, walk this down to Section Mu. Hand it to whoever answers the door and say, 'For analysis, courtesy of Information & Analysis, Hilton Head.' Then leave. Don't linger."
+ 
+Mu/Mu. Information and Analysis. The branch of ROM that screened messages, compiled dossiers, and decided who needed to have an accident.
+ 
+"Understood," I said.
+ 
+The walk down to Section Mu was short and cold. Less marble, more raw ferrocrete. The door was unmarked, just a security panel and a recessed camera. I presented the envelope; the panel pinged my chip, thought about it, then slid open to reveal a nondescript clerk in gray.
+ 
+He took the envelope without a word. Our eyes met for half a heartbeat. Then the door closed.
+ 
+On the way back up, past murals of JumpShips and carefully neutral devotional sayings, I let out a breath I didn't know I'd been holding.
+ 
+Somewhere out there on Terra, Captain Hall had stumbled onto the edge of a Star League corpse that never made it into ComStar's official inventory. He'd come to the HPG, trusting the Order's centuries-old reputation for neutrality, and told them all about it.
+ 
+You really shouldn't confess to the wrong church.
+ 
+Back at the counter, the line had grown again. Tamsin caught my eye and rolled hers in a universal "can you believe these people" gesture before turning back to her own complaining client.
+ 
+I settled into my seat, the script prompts flickering gently in my peripheral vision.
+ 
+"Terran Affairs," I said to the next rich idiot in line, smile sliding back into place. "How may the blessed Order assist you today?"
+
+----
+=='''''<u>Chapter Note</u>'''''==
+*; Author's Chapter Comment : ''I hope you guys enjoy this chapter of a poor poor man who trusted Comstar abit too much and lack a lot of self preservation''
+
+-----
+'''<<[[HdweuH_Chpt_2-2|Previous Chapter]]''' - <u>'''[[How did we end up here?‎‎ #Chapter_Links|Return to Story Index]]'''</u> - '''[[HdweuH_Chpt_2-4|Next Chapter]]>>'''<br>
+[[Category:How did we end up here?|2-03]]

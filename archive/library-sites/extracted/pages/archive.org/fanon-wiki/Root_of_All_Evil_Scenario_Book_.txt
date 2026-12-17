@@ -1,0 +1,70 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Root_of_All_Evil_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-10-13T01:36:09Z)
+TITLE: Root of All Evil (Scenario Book)
+
+[[File:Root of All Evil (Cover Art).PNG|frameless|right|300px]]
+{{InfoBoxProduct
+| image               = 
+| name                = '''Root of All Evil : A BattleTech Scenario'''
+| type                = Scenario Book
+| author              = Leevizer 
+| development         = 
+| primarywriting      = 
+| pages               = 8
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1fsQ_io5rN68BtDqCzsefUyPGk1UQx2m5/view?usp=drive_link Download Link]
+| year                = October 12th, 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = [[Star League Era|Star League]]
+| timeline            = 2764
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Root of All Evil: A BattleTech Scenario''' is a short Fan-Made horror-themed created scenario book written by Leevizer. This a tabletop playable which is meant to be played with multiple players against a gamemaster at a game day, Halloween party, etc.  The scenario intended to work with [https://www.sarna.net/wiki/BattleTech_Continuum BattleTech Continuum's] [https://www.sarna.net/wiki/BattleTech:_Gothic Battletech: Gothic] box set with it's unique features, the Abominations,  mech scale sized monsters which typical found fighting against 'Mechs.
+
+<u>Summary</u>: ''It details a disastrous experiment into FTL technology and it’s aftermath, putting the very existence of the Inner Sphere at risk. The players will need to drop their ‘Mechs into a monster infested city in the hopes of locating a dimensional gateway and destroying it.''  
+
+The book was designed using the [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.
+
+==<u>Contents</u>==
+* Scenario Information
+** Briefing & Requirements
+* '''''For All Mankind'''''
+** Timeline - 2764
+* Game Information
+** Game Information<br>(Select Map & Scenario Rules)
+*** Force Building
+*** Alternative Force Building / Rules: Heroes of the Sphere
+*** Victory Conditions
+*** Competitive Victory Conditions
+*** Maps Sheet Recommendations
+*** Deployment
+*** Placement of Portal/Locations/Scanning/Destruction
+*** Reinforcements
+* Recommended Special Rules - [https://www.sarna.net/wiki/Tactical_Operations:_Advanced_Rules Tactical Operations: Advanced Rules]
+
+----
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/1fsQ_io5rN68BtDqCzsefUyPGk1UQx2m5/view?usp=drive_link Author's Download Link]<br>
+*[https://drive.google.com/file/d/1sUnSXQZhGT2bcFUmRk2eScGfH8P8fwb_/view?usp=drive_link Wiki's Backup Copy]
+*[https://drive.google.com/file/d/1_hyY7yQMvpBGEq_opHyRsKRbI_Y4BSJ_/view?usp=drive_link Download Link for the MegaMek file for the Maxim - Experimental Stealth Variant]
+*[https://drive.google.com/file/d/1gsBG3LpRbh8ayxIHFlHqudO08H6kUq6T/view?usp=drive_link Download link for the Record Sheet for the Maxim - Experimental Stealth Variant] 
+
+==References==
+*[https://www.reddit.com/r/battletech/comments/1fobgee/carving_their_own_destiny_a_battletech_report/ Root of All Evil posting on Reddit]
+
+[[Category:Fan Source Books|Root of All Evil]]
+[[Category:Works by Leevizer|Root of All Evil]]
+[[Category:Scenario Books|Root of All Evil]]

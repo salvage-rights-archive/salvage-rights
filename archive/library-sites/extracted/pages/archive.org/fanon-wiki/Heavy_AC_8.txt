@@ -1,0 +1,35 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Heavy_AC/8
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:32:34Z)
+TITLE: Heavy AC/8
+
+{{SarnaFanon}}
+{{InfoBoxWeaponCustom
+| image = 
+| name = Heavy Autocannon/8
+| Designer = Luxan
+| Type = Ballistic
+| Tech Base = Clan
+| Year Availability = c3060
+| Heat = 2
+| Damage = 8
+| Minimum Range = 3
+| Short Range = 6
+| Medium Range = 12
+| Long Range = 18
+| Tons = 8
+| Critical Slots = 5
+| Ammo Per Ton = 20
+| Cost (unloaded) = ???
+| Ammo Cost (per ton) = ???
+| BV (1.0) = 113
+| BV (2.0) = ???
+}}
+
+==Description==
+The ''Heavy Autocannon/8'' was developed by [[Clan Ghost Bear]] somewhere around 3060. It is essentially an [[autocannon/5]] with a stronger barrel firing shells with a stronger propellant. This allows it to do more damage than a normal autocannon, while keeping similiar range. Unfortunately, it tends to suffer from jams when fired repeatedly, and the shells are also more volatile due to the stronger propellants used. 
+
+==References==
+[http://www.solaris7.com/Fiction/FictionInfo.asp?ID=778 www.Solaris7.com]
+
+
+[[Category:WeaponsCustom]]

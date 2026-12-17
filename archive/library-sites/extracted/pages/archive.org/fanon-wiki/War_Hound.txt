@@ -1,0 +1,32 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/War_Hound
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T20:40:01Z)
+TITLE: War Hound
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| name = War Hound
+| manufacturer = "Dogs of War" merc unit
+| Mission = Base Defense
+| Type = Tracked
+| mass = 100
+| armor = Ferro Fiberous 'Mech armor
+| engine = GM 270 [[Fusion Engine - XL|ExtraLight]]
+| speed = 42
+| Crew = 3
+| armament = Primary Configuration
+*2 Clan LBX20
+*2 LCPPC
+*LAMS
+*ECM
+*Heat vision}}
+
+
+==Description==
+The War Hound tank is designed to defend the Dogs of War base of opperations, 12 are also deployed by the Nadin before landing to secure the landing area. War Hound tanks are almost impossible to evade due to their ECM and heat sensors.
+
+==Armament==
+Two Clan LBX 20's give the War Hound a devastating close range punch while its two Linked Capacitor PPC's which are mounted on a seperate turret give it a fast firing long range punch.
+[[Category:Combat VehiclesCustom]]
+[[Category:Assault Combat Vehicles]]
+[[Category:90 ton Combat Vehicles]]
+[[Category:Tracked Combat Vehicles]]

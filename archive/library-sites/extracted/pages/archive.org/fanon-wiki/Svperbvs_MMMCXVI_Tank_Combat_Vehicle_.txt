@@ -1,0 +1,74 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Svperbvs_MMMCXVI_Tank_(Combat_Vehicle)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-06-11T02:36:07Z)
+TITLE: Svperbvs MMMCXVI Tank (Combat Vehicle)
+
+[[File:Svperbvs Combat Vehicle (Drawn by AsbestosFlamingo).png|frameless|right|450px]]
+{{InfoBoxCombatVehicleCustom
+| image = 
+| name = <u>'''''Svperbvs Maior MMMCXVI'' Combat Vehicle'''</u>
+| designer = AsbestosFlamingo
+| manufacturer = Marian Arms Incorporated <br> Horatius (Planet), [[Marian Hegemony]]
+| Mission = General Purpose Combat Vehicle <br> Infantry Fire Support Vehicle
+| Type = Tracked
+| Cost = 5,560,625 C-bills
+| mass = 75 tons
+| armor = [[Ferro-Fibrous armor]] w/ [[CASE]] <br> <u>Front</u>: 32<br> <u>Sides</u>: 22<br> <u>Back</u>: 21<br> <u>Turret</u>: 31
+| engine = [[Fuel Cell|Omni 225-Rated Fuel Cell]] 
+| speed = 32.4 kph (Cruise) <br> 54 kph (Flank)
+| Crew = 3
+| armament = <u>'''Weapons List'''</u>
+*2 x [[LB 10-X AC|LB 10-X Class 10 Autocannon]]
+*4 x [[Machine Guns]]
+*1 x [[Rocket Launcher|Rocket Launcher 10s]]
+| BV (1.0) = ???
+| BV (2.0) = 918
+}}
+
+==<u>Description</u>==
+'''''Svperbvs Maior MMMCXVI''''' Combat Vehicle is general purpose combat vehicle designed for the Marian Hegemony.  Design strongly resembles the ancient [https://en.wikipedia.org/wiki/British_heavy_tanks_of_the_First_World_War Mark Series of British Heavy Tanks] of First Terran World War. 
+
+First manufactured somewhere in the late 3116, the ''Superbus'' is Marian Arms Incorporated attempt at providing a baseline heavy tank. Two models are manufactured using the same chassi: a rudimentary Minor and a more advanced Maior model.
+
+----
+''Svperbvs's'' art and was designed by AsbestosFlamingo and posted on Reddit. He has been given permission to post the tank on the wiki.
+
+*; Wiki Editor Note : The vehicle name is generally in Latin, ''Svperbvs'', but translates into English Superbus. Maior is Major
+
+----
+===<u>Reaction to the Deployment of the Svperbvs</u>===
+''"When we deployed for the first time an entire Canopian lance stopped in their tracks and stood there! IN SILENCE!" - Legionary Johnus Smallus, Marian Hegemony Armed Forces''<br><br>''"I... Don't.. Even..." - Anonymous Canopian MechWarrior''<br><br>''"I'm... Impressed by the spirit, but... WHY?!" - Quickscell Sales Representative''<br><br>''"Funniest part of fightin in the Periphery is watching all the stupid sh*t them locals come up with." - Stompy MacGunface, Mercenary MechWarrior''
+
+==<u>Armament & Equipment</u>==
+[[File:Svperbvs Combat Vehicle - Stats.png|thumb|Technical Specs for the ''Svperbvs MMMCXVI'' Combat Tank and it's variant]]
+The feature model in this article is the ''Svperbvs Maior MMMCXVI'' which is intended as general purpose tank.  The vehicle main guns are mounted in [[sponson turrets]] to allow guns on guns on any firing arc. Main guns are paired of Class 10 LB-X Autocannons, with 2 ton ammo for 20 rounds of fire feeding them. Coaxial with with the autocannons is one of four machine guns found both side mounted turrets and fixed front and one to the rear with half ton ammo.  Mounted in top turret, is 4 one-shot Ten-Tubed Rocket Launchers. The ''Maior'' model of the ''Svperbvs'' is powered by 225-rated Omni Fuel Cell Engine, while slow but able move it's chassis modest speed to keep up with infantry troops carriers.  The vehicle's hull is fitted with 7.5 tons of Ferrous-Fibrous Armor. Most advanced piece technology in other wise slightly inexpensive vehicle is a Armored Motive System and CASE protecting it's ammunition in the hull. 
+
+==<U>Variants</u>==
+*; ''Svperbvs Minor MMMCXVI'' : Low cost variant, as alternate to the slightly more advanced the Major model. The ''Minor'' features a pair of [[AC/5|Class 5 Autocannon]] in place of LB-Xs with single ton of ammo (20 rounds).  Additionally, it's Fuel Cell engine is replaced by a more common [[ICE]] powered motor, but retains the speed of the more advanced ''Maior''.  Other weapons as such rocket launchers and machine guns remain unchanged.  Armor protection is slightly reduced due to switching to 7.5 tons of standard armor.  The vehicle however retains the Armored Motive System and the CASE. '''BV2 ''': 709, Cost of 3,529,313 C-bills
+
+==<u>Technical Information</u>==
+*Availability: [[Dark Age Era|Early Dark Age Era]]
+*Tech Rating: E/X-X-F-E (Both Models)
+*Total Cost: 5,560,625 C-bills
+*Battle Value: 918 (Maior)
+*Technology Level: Advanced Technology (IS) 3116
+
+==<u>Design Quirks</u>==
+Note: These Quirks apply to all variants<br>
+*Gas Hog
+*Poor Performance
+
+==<u>Notes</u>==
+*; Design Note : ''Svperbvs MMMCXVI'' Combat Vehicle was originally posed on Reddit.
+
+==<u>Download Linkss</u>==
+*[https://drive.google.com/file/d/1gwXKjCG1AbgAEMQ6DDkReW5sVuPl8wSh/view?usp=drive_link MegaMek File for the Svperbvs MMMCXVI Maior Combat Vehicle]
+*[https://drive.google.com/file/d/19oBglUPN0BdAfxqtaEyrk_P0hS8Bpdeb/view?usp=drive_link Record Sheet for the Svperbvs MMMCXVI Maior Combat Vehicle]
+
+*[https://drive.google.com/file/d/19oBglUPN0BdAfxqtaEyrk_P0hS8Bpdeb/view?usp=drive_link MegaMek File for the Svperbvs MMMCXVI Minor Combat Vehicle]
+*[https://drive.google.com/file/d/1c3spaecIotkSr0R8ptOCL-y3jMAF_Vc-/view?usp=drive_link Record Sheet for the Svperbvs MMMCXVI Minor Combat Vehicle]
+
+==<u>External Link</u>==
+*[https://www.reddit.com/r/battletech/comments/1u15o2j/yeah_i_really_went_there_non_canon_of_course/ Reddit Page for the Svperbvs]
+
+[[Category:Combat VehiclesCustom|Svperbvs MMMCXVI]]
+[[Category:Works by AsbestosFlamingo|Svperbvs MMMCXVI]]

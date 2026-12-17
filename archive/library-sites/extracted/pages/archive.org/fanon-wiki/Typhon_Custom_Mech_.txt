@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Typhon_(Custom_'Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T15:01:43Z)
+TITLE: Typhon (Custom 'Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[File:TyphonMech.png|225px]]
+| name = Typhon
+| designer = Eriance
+| manufacturer = [[Clan]]
+| model = none
+| class = Assault
+| mass = 100 tons
+| chassis = Standard
+| armor = Standard
+| engine = Fusion 300 XL
+| speed = 54 km/h
+| jumpjets = None
+| armament =
+*1x[[Gauss Rifle]]
+*1x[[Ultra AC/20]]
+*1x[[LRM-20]] w/ Artemis IV
+*1x[[Heavy Large Laser]]
+*2x[[Medium Pulse Laser]]s
+| BV (1.0) = ???
+| BV (2.0) = 2,776
+}}
+
+==Description==
+Like the '''''Goryo''''' Before it, the ''Typhon'' was originally an assault 'Mech designed by [[Clan Star Adder]]. After some small modifications, it spread to the other clans, such as [[Clan Ghost Bear]] and [[Clan Jade Falcon]]. The DCMS and Lyran alliance had the misfortune of confronting the ''Typhon'' in [[3068]] in battles against the clans.
+
+The '''''Typhon''''' is in many ways the bigger version of the older '''''Goryo''''', built on the same basic shape. And like its predecessor, the ''Typhon''s defining feature is massive firepower capable of hitting an opponent at any range. With sufficient armor to weather lengthy battles, and enough speed to keep up with most assault 'Mechs, the ''Typhon'' is a force to be reckoned with on the battlefield. However, this firepower comes at a high cost. The ''Typhon'' is notorious for being a pricey machine.
+
+==Armament==
+The ''Typhon''s primary weapons are a Gauss Rifle and an Ultra Autocannon 20. For long range fire support, a single LRM-20 with [[Artemis IV]] FCS can unleash a barrage of missiles from long ranges with great accuracy. A single Heavy Large Laser and a pair of turret-mounted Medium Pulse Lasers allow the ''Typhon'' to engage opponents up close with lethal force. Two tons of ammunition supports each of the ballistic and missile weapons, while 18 double heat sinks keeps the machine within acceptable temperatures.
+
+==Variants==
+* ''Typhon B'' - Clan Hell's Horses fields a modified version of the ''Typhon''. This version of the 'Mech boasts a pair of arm-mounted [[HAG-40]]s and five Medium Pulse Lasers. Six tons of ammo keep the HAG-40 firing for extended battles. The heat sinks has been dropped to 15 to allow for more ammunition. In some conditions, this version of the ''Typhon'' is even deadlier than its predecessor, however, only a couple of these have ever been spotted. BV (1.0) = ???, BV (2.0) = 3,239
+
+==References==
+A Fan Made BattleMech.
+[[Category:BattleMechsCustom]]

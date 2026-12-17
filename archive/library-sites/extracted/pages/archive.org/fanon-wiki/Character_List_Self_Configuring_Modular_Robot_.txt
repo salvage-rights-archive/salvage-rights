@@ -1,0 +1,522 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Character_List_(Self_Configuring_Modular_Robot)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-08-02T12:11:13Z)
+TITLE: Character List (Self Configuring Modular Robot)
+
+{{InfoBoxProduct
+| image               = 
+| name                = Character List (Self Configuring Modular Robot) 
+| type                = Online Reference Guide
+| author              = Cannonshop<br>Daryk
+| development         = 
+| primarywriting      = 
+| pages               = 
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  
+| year                = 2022
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Character Profiles
+| era                 = [[Succession Wars Era|Alternate Succession Wars Era]] <br> [[Clan Invasion Era|Alternate Clan Invasion Era]]
+| timeline            = 3042
+| series              = [[Self Configuring Modular Robot]]
+| precededby          = 
+| followedby          = 
+}}
+
+----
+This is a character RPG listing with stats and brief character information for the featured characters in the fan story [[Self Configuring Modular Robot]] written by Cannonshop, with stats created by Daryk.<br>
+
+Stats listed in this article are accordance to the [https://www.sarna.net/wiki/A_Time_of_War A Time of War RPG] for BattleTech.
+
+==<u>Character List</u>==
+----
+===<u>Jesse Harper</u>===
+{{Character infobox 
+|image       = 
+|name        = Jess Harper
+|alias       = Jess
+|age         = 8
+|birth       = 
+|death       = 
+|home        = Arluna 
+|gender      = Male
+|eyes        = Hazel
+|hair        = Black
+|height      = 
+|profession  = Genius
+|mech        =  
+|position    = Student
+|affiliation = House Steiner 
+|unit        = 
+}}
+
+====<u>Character Brief</u>====
+Arluna son of a rock-miner in the Hill Country who got noticed for tinkering with a trashed motorized bicycle recovered from a landfill.  His mother's a widow, living on a starvation pension paid by the mine owner. Jess's mother Katty Harper gave that starved look at you when she gave half her own food to her son and would go hungry while working day-work.<br>
+
+Not only was he smart enough to get the bike running again, he was strong and determined enough to fish it out of the landfill and get it home himself. He's not as tall as Arthur, but he's athletic enough to keep up now that he's getting enough good food regularly.  He had known his mother was forgoing her share, and always tried to give some back to her.  Some days he had more success than others.
+
+Jess is middle of the pack in height (125cm), but built quite solidly for an eight year old (30kg).
+
+Government officials having spotted Jess as part of special project to collect geniuses for [[FedCom]]<br>
+
+====<u>Stats/Traits</u>====
+STR 4<br>
+BOD 4<br>
+DEX 4<br>
+RFL 3<br>
+INT 7<br>
+WIL 4<br>
+CHA 4<br>
+EDG 1<br>
+
+<u>Traits</u>:<br>
+Fit: 200<br>
+Illiterate: Bought off for 100<br>
+Glass Jaw: Bought off for 300<br>
+Compulsion/Hatred of Clans: Bought off for 100 since they don't exist yet<br>
+In For Life: -300<br>
+Only 8 years old: baseline of 3,700 XP<br>
+
+<u>Skills</u>:<br>
+Technician/Mechanical: 4 (TN 4)<br>
+Perception: 3 (TN 3)<br>
+Language/Spanish: 2 (TN 5)<br>
+Language/English: 2 (TN 5)<br>
+Technician/Electronic: 2 (TN 6)<br>
+Running: 1 (TN 7)<br>
+Survival/Woods: 1 (TN 7)<br>
+Tracking/Wilds: 1 (TN 6)<br>
+Protocol/Lyran: 0 (TN 9)<br>
+Computers: 0 (TN 7)<br>
+Martial Arts: 0 (TN 8)<br>
+MedTech: 0 (TN 6)<br>
+Small Arms: 0 (TN 7)<br>
+Negotiation: 0 (TN 8)<br>
+Navigation/Ground: 0 (TN 6)<br>
+Melee Weapons: 0 (TN 7)<br>
+Streetwise/Lyran: 0 (TN 8)<br>
+Communications/Conventional: 0 (TN 6)<br>
+Swimming: 0 (TN 7)<br>
+Language/German: 0 (TN 7)<br>
+Appraisal: 0 (TN 7)<br>
+
+----
+===<u>Sierra Lowry</u>===
+{{Character infobox 
+|image       = 
+|name        = Sierra Lowry
+|alias       = the "I'm NOT mean!" girl
+|age         = 8
+|birth       = 
+|death       = 
+|home        = Filtvelt, FedSuns
+|gender      = Female
+|eyes        = 
+|hair        = 
+|height      = 
+|profession  = Genius
+|mech        =  
+|position    = Student
+|affiliation = House Davion
+}}
+
+====<u>Character Brief</u>====
+Sierra Lowry is from Filtvelt.  Her father and mother both died in the [[War of 3039]].<br> 
+She was a gift to the Orphan House-she figured out how to make the broken toys work.<br> 
+
+She watched the toddlers (She's EIGHT! she'll tell you), and she read books to try and make something of herself and stand out for better shares on Friday's desert.
+
+Sierra got MIIO's attention when she picked a man's pocket in town, and stole his ground car.  She could JUST see over the dash if she sat on her left leg, and used a stick to push the brake and gas pedal.
+
+She was tested by the police when they caught her, and the local constable contacted MIIO with the results.
+
+She took extremely well to state sponsored counseling (such as it was) on Filtvelt, to the point she's actively Gregarious (aka, overcompensating).
+
+====<u>Stats/Traits</u>====
+STR 3
+BOD 3
+DEX 4
+RFL 4
+INT 7
+WIL 7
+CHA 4
+EDG 2
+
+<u>Traits</u>:<br>
+Gregarious: 100<br>
+Introvert: Bought off for 100<br>
+Compulsion/Traumatic Memories: Bought off for 100<br>
+Wealth: -100<br>
+Reputation: -100 (still from the Outback)<br>
+Illiterate: -100, but bought off with language skill<br>
+In For Life: -300<br>
+
+<u>Skills</u>:
+Language/English: 4 (TN: 3)<br>
+Perception: 3 (TN: 3)<br>
+Prestidigitation/Pick Pocket: 3 (TN: 4)<br> 
+Security Systems/Mechanical: 3 (TN: 6)<br>
+Security Systems/Electronic: 3 (TN: 6)<br>
+Technician/Mechanical: 2 (TN: 6)<br>
+Technician/Electronic: 2 (TN: 6)<br>
+Leadership: 1 (TN: 6)<br>
+Language/Spanish: 1 (TN: 6)<br>
+Language/French: 0 (TN: 7)<br>
+Survival/Urban: 0 (TN: 9)<br>
+Administration: 0 (TN: 6)<br>
+Streetwise/Federated Suns: 0 (TN: 8)<br> 
+Computers: 0 (TN: 7)<br>
+Driving/Ground: 0 (TN: 8)<br>
+Protocol/Federated Suns: 0 (TN: 8)<br>
+Stealth: 0 (TN: 7)<br>
+Interest/Economics: 0 (TN: 7)<br>
+Zero-G Operations: 0 (TN: 7)<br>
+Negotiation: 0 (TN: 8)<br>
+Art/Music: 0 (TN: 8)<br>
+Swimming: 0 (TN: 8)<br>
+----
+===<u>Penelope Doons</u>===
+{{Character infobox 
+|image       = 
+|name        = Penelope Doons
+|alias       = Maggie 
+|age         = 
+|birth       = 
+|death       = 
+|home        = 
+|gender      = Female
+|eyes        = 
+|hair        = Black
+|height      = 
+|profession  = Genius
+|mech        =  
+|position    = Heir-Apparent to Duchess of Doons<br>Student
+|affiliation = House Ngo <br> House Steiner 
+|unit        = 
+}}
+
+====<u>Character Brief</u>====
+
+Penelope Doons blew up her room and a couple of servants.<br>  
+She did it with a home chemistry kit meant for someone twice her age and labeled 'safe for all ages'.<br>  
+The company of course didn't account for children who like to watch things burn.<br>
+
+The purple wall of silence that appears when Nobles are bad parents?  Did not apply this time.  
+Permission from her Grandmother, Duchess Margaret Doons, took a short conversation with the Archon.  
+Unlike the others, this isn't a fosterage situation in the fullest sense, she's being 'loaned' to the royal family as a noble hostage and mark of fealty-with the stipulation that Maggie can, at any time, demand the girl be brought back to her.<br>
+
+Social Class has some importance, even if you're the smallest among Arthur's small circle of friends.<br>
+
+Penelope "Penny" Doons (the "(Fire is so) PRETTY!" girl)<br>
+
+====<u>Stats/Traits</u>====
+STR 2<br>
+BOD 2<br>
+DEX 4<br>
+RFL 2<br>
+INT 7<br>
+WIL 4<br>
+CHA 7<br>
+EDG 1<br>
+
+<u>Traits</u>:<br>
+Wealth: 5 (the minimum for a Noble)<br>
+Attractive: 2<br>
+Equipped: 2 (she knows what to ask for)<br>
+Reputation: 1<br>
+Compulsion/Greedy: -1 (Donegaller)<br>
+Compulsion/Pyromania: -1 (undiagnosed, yet)<br>
+Enemy: -2 (servants blown up at home)<br>
+Glass Jaw: -3<br>
+
+<u>Skills</u>:<br>
+Science/Chemistry: 4 (TN: 4)<br>
+Perception: 3 (TN: 3)<br>
+Demolitions: 3 (TN: 5)<br>
+Language/English: 2 (TN: 4)<br>
+Protocol/Lyran: 1 (TN: 7)<br>
+Interest/Colorful Reagents: 1 (TN: 6)<br>
+Language/German: 1 (TN: 5)<br>
+Computers: 0 (TN: 7)<br>
+Art/Singing: 0 (TN: 8)<br>
+Negotiation: 0 (TN: 7)<br>
+Appraisal: 0 (TN: 7)<br>
+
+----
+
+===<u>Terry Warden</u>===
+{{Character infobox 
+|image       = 
+|name        = Terry Warden
+|alias       = 
+|age         = 
+|birth       = 
+|death       = 
+|home        = 
+|gender      = Male
+|eyes        = 
+|hair        = 
+|height      = 
+|profession  = Genius
+|mech        =  
+|position    = Student
+|affiliation = House Ngo <br> House Davion
+|unit        = 
+}}
+
+====<u>Character Brief</u>====
+
+Terry Warden was seven when he was last beaten.  His father's a Tech with the ''Syrtis Fusiliers'', and he got noticed because he tore apart his father's expensive laser pistol, then put it back together in working condition... with twice the output and half the battery life.  This unwanted modification got him a beating that was witnessed and stopped by officers inspecting the Enlisted Housing.  Social Services were deployed, and lawyers, and a simple investigation showed the boy had a habit of taking things apart to see how they work, with maybe a fifty percent chance of putting them back together again-hence the beating.<br>
+
+Like most children from abusive homes, Terry is quiet.  But his sense of how things (especially weapons) work is nothing short of amazing.  He hasn't yet worked up the nerve to tell Sierra he can understand her swearing in Spanish when she gets frustrated, mostly because that involves the way his mother would talk to him when she was... yeah.  Besides, Sierra is so intimidating!<br>
+
+He also hasn't worked up the nerve to even speak to Dr. Banzai unless asked a direct question.  His collection of ''<u>Buckaroo Banzai</u>'' comic books is one of his most prized possessions, and he virtually worships the ground the good Doctor walks on.<br>
+
+One thing living on base gave the boy was good food, and plenty of it.  He's second only to Arthur in height at 135cm, but isn't as strong.  He learned from an early age not to fight back.<br>
+
+====<u>Stats/Traits</u>====
+STR 3<br>
+BOD 4<br>
+DEX 4<br>
+RFL 4<br>
+INT 7<br>
+WIL 4<br>
+CHA 4<br>
+EDG 2<br>
+
+<u>Traits</u>:<br>
+Tech Empathy: 3<br>
+Compulsion/Hatred of [[Capellan Confederation]]: -1<br>
+In For Life: -3<br>
+
+<u>Skills</u>:<br>
+Technician/Weapons: 4 (TN: 4)<br>
+Language/English: 2 (TN: 5)<br>
+Interest/''The Adventures of Buckaroo Banzai:'' 2 (TN: 5)<br>
+Technician/Electronic: 2 (TN: 6)<br>
+Language/Spanish: 2 (TN: 5)<br>
+Computers: 2 (TN: 5)<br>
+Perception: 1 (TN: 4)<br>
+Protocol/Federated Suns: 0 (TN: 9)<br>
+Career/Soldier: 0 (TN: 6)<br>
+Language/Russian: 0 (TN: 7)<br>
+Interest/Military History: 0 (TN: 7)<br>
+Interest/Federated Suns History: 0 (TN: 7)<br>
+Streetwise/Federated Suns: 0 (TN: 8)<br>
+Driving/Ground: 0 (TN: 8)<br>
+Stealth: 0 (TN: 7<br>
+Swimming: 0 (TN: 8)<br>
+----
+
+----
+
+===<u>Elizabeth Ngo</u>===
+
+{{Character infobox 
+|image       = 
+|name        = Elizabeth Anne Ngo
+|alias       = Lizzie
+|age         = 
+|birth       = February 19, 3037
+|death       = 
+|home        = Kowloon 
+|gender      = Female
+|eyes        = Hazel
+|hair        = Black
+|height      = 
+|profession  = Genius
+|mech        =  
+|position    = Heir-Apparent to Duchess of Kowloon
+|affiliation = House Ngo <br> House Steiner 
+|unit        = 
+}}
+
+====<u>Character Brief</u>====
+Young '''Elizabeth Anne Ngo''', child of a Lyran noble woman & politician. She is the future Duchess of Kowloon in the [[Lyran Commonwealth]].<br> 
+
+Elizabeth Ngo had already been noticed. It was an honour, and one that her parents didn't object to.  Little Lizzie taught "Hermann", a remote miniature 'mech, to speak almost well enough to fool an adult's ear, and she spends hours playing with the code.  She was seven when she left Kowloon, and made the most of the journey to New Avalon by making the JumpShip crew "show me how!" the whole way.  Given another three months, she would either have achieved Able Spacer or been shoved out the air lock (probably with a suit, but no guarantees).  She used her 'toy 'mech' as an extension of her hands playing out in the Folly, and it was the terror of the local wildlife... or maybe the girl was.<br>
+
+Elizabeth "Lizzie" Ngo (the "always right" girl)<br>
+
+====<u>Physical Description</u>====
+Mix Vietnamese descent, having "Asian" oval eyes. She in some version of the story her story has dark skin.<br>
+[[File:House of Ngo Crest - Red Background.jpg|thumb|Royal Crest of House of Ngo]]
+
+====<u>Stats/Traits</u>====
+STR 3<br>
+BOD 3<br>
+DEX 4<br>
+RFL 4<br>
+INT 7<br>
+WIL 4<br>
+CHA 4<br>
+EDG 1<br>
+
+<u>Traits</u>:<br>
+Fast Learner: 3<br>
+Wealth: 3 (minimum for White Collar)<br>
+Equipped: 1<br>
+Extra Income: 1<br>
+Enemy: -1 (a JumpShip XO who will NOT ship with her aboard again)<br>
+Compulsion/Hatred of Pirates: -1<br>
+Glass Jaw: -3<br>
+In For Life: -3<br>
+
+<u>Skills</u>:
+Science/Physics: 3 (TN: 5)<br>
+Perception: 3 (TN: 3)<br>
+Language/English: 3 (TN: 4)<br>
+Computers: 3 (TN: 4)<br>
+Language/Vietnamese: 3 (TN: 4)<br>
+Negotiation: 2 (TN: 6)<br>
+Martial Arts: 2 (TN: 5)<br>
+Language/German: 2 (TN: 5)<br>
+Survival/Woods: 1 (TN: 8)<br>
+Interest/Interstellar Exploration: 1 (TN: 6)<br>
+Protocol/Lyran: 1 (TN: 8)<br>
+Zero-G Operations: 1 (TN: 6)<br>
+Appraisal: 1 (TN: 6)<br>
+Administration: 1 (TN: 6)<br>
+Communications/Conventional: 1 (TN: 5)<br>
+Swimming: 1 (TN: 7)<br>
+Art/Drawing: 0 (TN: 8)<br>
+Navigation/Space: 0 (TN: 6)<br>
+Navigation/K-F: 0 (TN: 6)<br>
+Technician/Electronic: 0 (TN: 8)<br>
+
+====Character Notes====
+This profile is only specific to Self Reconfigurating Modular Robots<br>
+
+
+----
+
+===<u>Arthur Steiner-Davion</u>===
+{{Character infobox 
+|image       = 
+|name        = Arthur Steiner-Davion
+|alias       = Arthur
+|age         = 8
+|birth       = 
+|death       = 
+|home        = New Avalon
+|gender      = Male
+|eyes        = 
+|hair        = Blonde
+|height      = 
+|profession  = Genius
+|mech        =  
+|position    = 4th to throne of [[Federated Commonwealth]]
+|affiliation = House Davion <br> House Steiner 
+|unit        = 
+}}
+
+====<u>Character Brief</u>====
+Arthur Steiner-Davion is the fourth child of Hanse Davion and Melissa Steiner-Davion.  This brings with it many things, but the first is expectations.  His insight into and fascination with computers concerned his father to an unreasonable degree, prompting this entire experiment in social/academic engineering.  Even his father Hanse has caught himself wondering if it was something he should have done, even though he could.  At the very least, the friends his son is making are literally the best minds the Federated Commonwealth could find amongst the trillions.  The only thing scaring his father more at this point is what his security services DIDN'T find...<br>
+
+Arthur is the tallest of the group, having both genetics and a lifetime of literally perfect nutrition on his side (140 cm, 35 kg at 8 years of age).<br>
+
+Arthur Steiner-Davion (the "reason" kid)<br>
+
+====<u>Stats/Traits</u>====
+STR 4<br>
+BOD 4<br>
+DEX 4<br>
+RFL 4<br>
+INT 7<br>
+WIL 4<br>
+CHA 4<br>
+EDG 0(!)<br>
+
+<u>Traits</u>:<br>
+Fast Learner: 3<br>
+Title: 3<br>
+Wealth: 2<br>
+Reputation: 1<br>
+Equipped: 1<br>
+Enemy: -2 (Peter?)<br>
+Glass Jaw: -3<br>
+In For Life: -3 (Davion Family Values)<br>
+
+<u>Skills</u>:<br>
+Computers: 4 (TN: 4)<br>
+Language/English: 3 (TN: 4)<br>
+Perception: 2 (TN: 4)<br>
+Language/German: 2 (TN: 5)<br> 
+Leadership: 1 (TN: 7)<br>
+Technician/Electronic: 1 (TN: 7)<br>
+Interest/Federated Suns History: 1 (TN: 6)<br>
+Protocol/Federated Suns: 1 (TN: 8) <br>
+Martial Arts: 0 (TN: 7)<br>
+Appraisal: 0 (TN: 7)<br>
+Art/Music: 0 (TN: 8)<br>
+Swimming: 0 (TN: 7)<br>
+
+----
+===<u>Yvonne Steiner-Davion</u>===
+{{Character infobox 
+|image       = 
+|name        = Yvonne Steiner-Davion
+|alias       = 
+|age         = 6
+|birth       = 
+|death       = 
+|home        = New Avalon
+|gender      = Female
+|eyes        = 
+|hair        = Red/Blonde
+|height      = 
+|profession  = Noisy Little Sister
+|mech        =  
+|position    = 5th to the throne to the Federated Commonwealth
+|affiliation = House Davion <br> House Steiner 
+|unit        = 
+}}
+
+====<u>Character Brief</u>====
+
+Like her brothers and sister, Yvonne bears the heavy burden of expectations.  Of course, being six, she doesn't really feel it yet.  What she does feel is the sheer injustice of the world against people her age, not that "injustice" is how she would put it.  To her, it's just NOT FAIR.  Her siblings get to do all kinds of exciting and fun things she doesn't.  And her daddy acts... just like a KING!  The last time she pointed that out, he laughed and sent her to her room.  Instead of just fuming about it though, Yvonne has put her mind to figuring out how to get her way.  Right now, that's making sure her parents know every UNFAIR thing her siblings do, even if they aren't done to her.  They all hope she'll grow out of that, and SOON.<br>
+
+Like her siblings, she's tall for her age, taller than Penny AND Lizzie even (all of 125 cm)!  Her weight is spot on for her height at 25 kg.<br>
+
+Yvonne "I'm SIX, not LITTLE!" Steiner-Davion<br>
+
+
+====<u>Stats/Traits</u>====
+STR 2<br>
+BOD 2<br>
+DEX 4<br>
+RFL 3<br>
+INT 4<br>
+WIL 7<br>
+CHA 4<br>
+EDG 2<br>
+
+<u>''Traits''</u>:<br>
+Natural Aptitude/Protocol/Federated Suns: 5<br>
+Wealth: 3<br>
+Title: 2<br>
+Reputation: 1<br>
+Equipped: 1<br>
+Enemy: -2 (Siblings)<br>
+Glass Jaw: -3<br>
+In For Life: -3 (Davion Family Values)<br>
+
+<u>Skills</u>:<br>
+Language/English: 3 (TN: 5)<br>
+Protocol/Federated Suns: 3 (TN: 5) and takes the best two of three rolled dice<br>
+Perception: 2 (TN: 5)<br>
+Language/German: 1 (TN: 7)<br>
+Computers: 0 (TN: 8)<br>
+Interest/Federated Suns History: 0 (TN: 8)<br>
+Art/Music: 0 (TN: 8)<br>
+----
+
+==References==
+[[Category:Characters|Self Configuring Modular Robots]]
+[[Category:Works by CannonShop|Self Configuring Modular Robots List]]
+[[Category:Works by Daryk|Self Configuring Modular Robots Character List]]
+[[Category:Ngo-Megaverse|Self Configuring Modular Robots]]

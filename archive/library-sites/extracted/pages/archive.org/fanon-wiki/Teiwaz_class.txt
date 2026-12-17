@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Teiwaz_class
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-12-14T16:10:07Z)
+TITLE: Teiwaz class
+
+{{InfoBoxWarShip
+| image = [[File:Fox Class Corvette (Delranes Fighting Ships 3061).jpg|Thumb|300px]]
+| name = ''Teiwaz'' class
+| manufacturer = Lyran Alliance
+| Use = Frigate
+| Tech Base = Star League
+| Cost = ??? C-bills
+| Introduced = 3068
+| Mass = 625,000
+| Length = 640 m
+| Sail Diameter = ???
+| Fuel = 10,000 tons
+| Burn Rate = 39.52
+| Safe Thrust = 2G
+| Top Thrust = 3G
+| Sail Integrity = 4
+| KF Drive Integrity = 13
+| LF Battery = Yes
+| Armament =1 x Heavy Naval Gauss Rifle
+<br>27 x Light NPPCs
+<br>12 x NL55s
+<br> 4 x NL45s
+<br> 12 x NL35s
+<br>16 x ER PPCs
+<br>24 x ER Large Lasers
+<br>48 x Medium Pulse Lasers
+<br>24 x Large Pulse Lasers
+<br>40 x Anti-Missile Systems
+|Armor = 1000 tons of Ferro-Carbide
+| DropShip Capacity = 2
+| Aerospace Fighter Capacity = 12 with 6 launch doors
+| Crew = 280
+| Marines = 100
+| Passengers = 40
+| Grav Decks = 1
+| Escape Pods/Life Boats = 15/20
+| Heat Sinks = 3,144 Double Heat Sinks
+| Structural Integrity = 80
+| Cargo Capacity = 58,903 tons
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+
+==Description==
+
+The Teiwaz class was born from the division of the [[Federated Commonwealth]]. Originally intended to counter frigates and destroyers being created by traditional enemies of the Commonwealth after the Lyran Alliance split off from the Commenwealth the goal of having a warship to counter the [[Fox class]] Corvette until a new Lyran Corvette design could be produced was added. Delays caused by relocating the team, and the Federated Commonwealth's Civil war prevented the launch of the first ships of the class until 3068
+
+==Armament==
+Unlike its [[Federated Suns]] counterpart, the [[Pendragon class]], The Twiwaz class is intended for close quarters brawling and is armed accordingly. The nose bay has 4 Light Naval PPCs, 1 Heavy Naval Gauss Rifle, and 2 class 55 Naval Lasers while the aft bay replaces the Naval Gauss and one Naval PPC with class 55 Naval Lasers. The four angle bays each contain 1 class 45, 1 class 55, and 3 class 35 Naval Lasers as well as 3 light Naval PPCs while the broadside bays each contain 4 Light Naval PPCs, 1 class 55, and 2 class 35 Naval Lasers. The point defense bays each have 5 Anti-missile systems, 2 ER PPCs, 3 Large Pulse Lasers, 6 Medium Pulse Lasers, and 3 ER Large Lasers.
+
+
+==Cargo==
+The Teiwaz class supports 2 dropships, and carries 12 Aerospace fighters along with 58,903 tons of cargo.
+
+
+==Variants==
+
+==What if Warships remained active verision==
+
+In this timeline the Teiwaz class came online in the late 3050s. While ships of the class served on both sides of the Fedcom Civil War they were most common in fleets of Kathrine Steiner Loyalists.
+
+==Wiki Note==
+*Image of the Teiwaz is fan-made Fox Class Corvette, the image was used so this article would have the similar enough image showcasing the fan designer's ship.
+[[Category:WarShipsCustom]]
+[[Category:User: Roguestar]]
+[[Category:Small WarShips]]

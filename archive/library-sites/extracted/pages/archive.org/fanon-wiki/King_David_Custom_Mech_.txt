@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/King_David_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:47:59Z)
+TITLE: King David (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = King David
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan 'Mech Works
+| model = KDV 2.0
+| class = Medium
+| cost = 23,561,710
+| mass = 55 tons
+| chassis = [[Endo Steel]]
+| armor = [[Ferro-Fibrous]]
+| engine = [[XL engine|275 XL]]
+| speed =
+Walk: 54.0 km/h
+Max: 86.4 km/h
+| jumpjets = 5
+| armament = 
+*2x [[Small Pulse Laser]]s
+*1x [[ER Small Laser]]
+*1x [[Medium Pulse Laser]]
+*1x [[Gauss Rifle]]
+*1x [[ER Large Laser]]
+| BV (1.0) = 
+| BV (2.0) = 
+}}
+
+==Description==
+
+An attempt by Nuvo Spartan scientists to create a bigger version of the ''[[David]]'' that was just as dangerous as the original.  To do this the increased the weight by 20 tons and added weaponry.
+
+However, the '''''King David''''' did not do nearly as well as its predecessor when it came time to the trials.  Not to say that the machine did not do well, just it was not its predecessor.  Still the 'Mech is used by Nuvo Spartan forces.
+
+==Armament==
+The weaponry added was an ER Large Laser, Medium Pulse Laser, and Small Pulse Laser.
+
+==Variants==
+The KDV 1.0 variant of the King David removes the Small Pulse Lasers, ER large laser, and Two tons of Gauss ammo and replaces them with a Medium and Large Pulse Laser.
+
+The KDV 2.5 is a short range variant that removes all of the weapons and replaces them with an Ultra AC/20, ER Medium Laser, Medium Pulse Laser, SRM 6, and a SRM 4.
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

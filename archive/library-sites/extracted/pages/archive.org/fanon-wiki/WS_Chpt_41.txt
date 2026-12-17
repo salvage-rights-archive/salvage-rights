@@ -1,0 +1,289 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WS_Chpt_41
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-09T02:13:58Z)
+TITLE: WS Chpt 41
+
+[[File:This is the way world ends (Chapter art).png|frameless|right|250 px|link=This is the Way the World Ends - Wolf Skinners (3024)]]
+'''<u><<[[WS Chpt 40|Next Chapter]]''' - '''[[This is the Way the World Ends - Wolf Skinners (3024)#Chapter_Links|Return to Story Index]]''' - '''[[WS Chpt 42|Next Chapter]]>>'''<br></u>
+==<u>Chapter 41 - [[This is the Way the World Ends - Wolf Skinners (3024)]]</u>==
+----
+'''Wolf Skinner bivouac around WSDS ''Mondez's'' impact site'''<br>
+'''Astrokaszy, Periphery'''<br>
+'''06 September, 3024'''<br>
+'''0900 Local Time'''
+
+After a full night's sleep, and a brief all-officer meeting, the Major was once again standing on a stage of crates in front of the assembled unit.
+
+"As I'm sure you've all heard by now, our latest contract was a resounding success.  It has, however, come with some pretty significant strings.  The new Emir is holding to his father's plan to ask us to repair a satellite.  I believe he's provided us with all the parts and tools necessary to do the job, to include a somewhat functional engine for the hangar queen at the OLF.  I told him it would take us at least six months to even make an attempt at it, and he didn't blink.  I'm going to ask Commander Fury and Lieutenant Jackson to accompany me to the OLF to discuss the feasibility of this plan with the crew from the Mondez.  Any others with applicable skills will also go with us.  That means at least Lieutenant Ranjeet and Staff Sergeants Furimed and Jenson for their 'mechs' hands.  And yes, before you ask, Commander Fury, you can bring your daughter..."
+
+A small voice shouted "Yay!" at that, followed by grumbling from the rest of the unit.
+
+The Major continued: "The convoy leaves at 1200.  If you're not on it, your chain of command will detail you light duties today.  We've all been working hard, and this is a decent excuse for what passes for a holiday here.  Any questions for the group?"<br>
+
+----
+<br>
+Smoke will ask "So Sam, everything came up good with Kat's sensors?  Cause it looks like I'm going out on the range again."
+
+----
+<br>
+"How are our ammunition stores and our ability to resupply? Should we implement a limited ammunition usage for our 'mechs and combat vehicles if this could become a problem until such time as the unit can leave here?" Tse asked.
+
+----
+<BR>
+Smoke answers "I'm all good on Ammo supply"
+
+----
+'''0900 Local Time'''
+
+Warrant Cushman answered Lieutenant Tse's question: "Aside from what the 'mechs had loaded, we only had room for four tons of mixed ammo.  We haven't used much, fortunately."
+
+By 1000, Sam had a full diagnostic report worked up for Smoke.  "Everything checks out, Smoke.  The diagnostics are green across the board."
+
+-----
+<br>
+"Thanks Sam" says Smoke
+
+Climbing up and into Kat"Kat is ready and waiting for walkabout" says Smoke
+
+----
+<br>
+"Thank you Warrant Cushman. Do we know whether or not there is a market where we can purchase ammunition?
+
+"I suspect it is unlikely so hopefully we can minimize use when we get in to conflict. Where we can, of course, we will need to salvage where we can."
+
+Tse looks around, "Where we can, we should try to learn what we can about all the various factions on planet as I suspect we are going to need to navigate a few of them and their leaders.
+
+"Reviewing what we do know in our data banks would be a good start."
+
+----
+<br>
+“Smoke, I wouldn’t mind stretching my legs a bit. If you’re up for running a live contact drill, we train like we fight—pending lance leader approval,” Overclock offered over his morning cup of coffee.
+
+----
+'''1005 Local Time'''
+
+Lieutenant Jerry "Shaky" Stevenson looked at Overclock and said, "Like I'm going to overrule the boss.  Ask the Captain!"
+
+Smoke, of course, was in Captain Harris' [[lance]]...
+
+----
+<br>
+Well Overclock let me ask the Big Bug" says Smoke
+
+Turning to Captain Harris, "Hey Boss before we go out into the Badland mind if Overclock and I go play a game of Bo-Peep.  I need to see make sure my targeting system will lock on.  We'll do it in training mode."
+
+----
+<br>
+Tse began flipping through the papers to see what light duties he was assigned to. The day was young and yet he was feeling it, a little drained, so the idea of having a day to recoup was welcome.
+
+----
+'''1010 Local Time'''
+
+Captain Harris looked up from the data pad he was reading.  Deciding, he said, "Fine, just be ready to move when the Major's mounted up."
+
+----
+'''Overclock Over Breakfast'''
+
+The mess tent still smelled faintly of burnt coffee when Overclock leaned across the makeshift table, datapad in hand.  Morning sunlight slanted through the hole in the roof, glinting off the grease stains on his jacket.  He spoke between mouthfuls, as if they were discussing the weather instead of weapons systems.
+
+“Here’s what I’m thinking for your gunnery calibration run,” he said, thumbing the pad to life.  “We’ll start at maximum effective range.  I’ll stand still, make it easy on you at first.  Once you register a clean hit, I’ll advance at a walking pace, then pick it up to a run.”
+
+He passes a pad to both interested parties.
+
+He swiped to the next page, and schematics of a targeting HUD flickered in the glow.  “After that, we make it interesting.  I’ll start actively trying not to get hit, evasive patterns, cover transitions, variable heading.  Have your tech plug this monitor into your FCS,” he added, (meaning the Fire Control System).  “That way they can log and monitor: acquisition speed, lead compensation, target drift, and correction latency.”
+
+He paused long enough to sip his coffee, then set the mug down with a dull clink.  “It’ll also give them readouts on servo-tracking error, gyro feedback stability, predictive aim algorithms, basically the whole sensor fusion package.  If anything’s out of spec, you’ll see it in the numbers before it bites you in combat.”
+
+The gadget that I would like you to plug into your FCS, monitors the following parameters.<br>
+•   Acquisition speed – How fast the FCS can lock on a new target.<br>
+•   Lead compensation – Calculating where to aim based on target velocity.<br>
+•   Correction latency – Delay between pilot input and weapon alignment.<br>
+•   Servo-tracking error – Difference between intended and actual gun alignment.<br>
+•   Predictive aim algorithms – Software that anticipates target movement.<br>
+•   Gyro feedback stability – Ensures aim holds steady during movement.<br>
+•   Sensor fusion – Combining multiple sensors (radar, thermal, optical) for tracking.<br>
+•   Target drift – Gradual aim deviation over time.<br>
+•   Impact dispersion – Spread of impacts on the target.
+
+-----
+'''1015 Local Time'''<br>
+
+
+The mess "hall" was more of a tent lashed together out of drop chutes from the surviving escape pods.  The Star League rations had long lost their attraction, save for the fact they had coffee packets.  No one was sure where the one panel of clear plastic had come from that made the lone "window", but it was popular early in the day.  The MechWarriors had no trouble finding seats, though.  The makeshift benches and tables were made from salvaged bits of the Mondez supported by sand filled ration boxes wrapped with wire reinforcement.  While not particularly comfortable, they were functional.
+
+Off to the side, Sam Horn was squinting at the pad being passed between his MechWarrior and Overclock.
+
+-----
+<br>
+In my mercenary contract, I’d been guaranteed a certain standard of living.  Technically, this fell short, but only technically.  I see the space as a techno geek would see a place fitting to discuss Fire Control Systems.  The sooner I understood what we were working with, the sooner I could start fixing it.
+
+Overclock saw everything that way: a problem waiting for a solution, a machine that could be tuned back into spec. The background noise—the flapping of fabric, the grit in the air, the smell of scorched wiring—was just another input. You noted it, you factored it, and you moved on.
+
+Sam Horn had finally arrived, and I handed him his copy of the proposal. Never leave a tech wondering what you’re about to do to his machine; that’s how trust gets stripped faster than a bad gearbox.
+
+Overclock had the whole proposal memorized anyway.
+
+----
+<br>
+"Sam" says Smoke
+"Does this make sense to you?"
+
+----
+'''Wolf Skinner bivouac around WSDS ''Mondez's'' impact site'''<br>
+'''1200 Local Time'''
+
+Overclock's test program was thorough, and showed everything within spec.  That meant the targeting system's performance was down to Smoke's own.  Despite how long it took, it was wrapped up and reported out well before departure, leaving everyone time for lunch.
+
+The meal was sadly typical, and only half the "cooks" were on duty to clean up, the self-heating SLDF rations not requiring any actual "cooking".  Unsurprisingly, the pair of Privates that had used young Fury's daughter as a guinea pig were detailed to the job.
+
+By 1145, those heading to the OLF were mounted up and making final preparations for a by now routine journey.  That didn't stop the younger Fury from being excited to see her favorite "uncle".  Sergeant Ludak was making good progress from having his legs crushed, but it would still be some time before he could walk unassisted again, though the visits from his "niece" seemed to be helping the healing process.
+
+----
+'''Under the Parachute Canopy'''<br>
+
+(While the exercise went well.  In Overclock's mind, he was worried, seeing what a [[PPC]] hit would do to Byteburners armor.)
+
+The parachute tarp sagged overhead like a tired canopy, its once-white silk stained with smoke and dust, a patchwork testament to improvisation born of necessity.  Wind tugged at the edges with relentless persistence, snapping the guy-lines against their makeshift anchors—ammo crates and scavenged rebar that had been pressed into service far from their intended purpose.  Beneath its meager shade, the air hung thick and oppressive with the acrid tang of scorched earth and superheated desert like sand, a far cry from the pristine, climate-controlled bays of a proper dropship hangar.
+[[File:Javelin (In front of waterfalls - Alex Iglesias MWO version).png|thumb|''Javelin'' Light 'Mech]]
+Mozzie was performing some maintenance before the command traveled back to the OLF.  Breakfast was the same SLDF self-heated rations, so he felt his time was better served here.  Byteburner, his JVN-10F ''Fire Javelin'', squatted on her haunches like a mechanical predator at rest, her armor pitted and blackened with abstract patterns of near-death.  The jump jet housings sat ready for action.  
+
+Around her massive frame, tools were spread across a canvas sheet in organized chaos, whatever Mozzie had been able to haul from their increasingly depleted field kit.  No diagnostic banks gleamed under proper lighting, no powered lifts waited to ease the burden of maintenance.  Just wrenches worn smooth by countless repairs, grit that found its way into every mechanism, and the stubborn will of two men who refused to let circumstances dictate their fate.
+
+Mozzie knelt on the left thruster cowling, his coveralls transformed into a canvas of professional dedication—streaked with hydraulic fluid, engine coolant, and the honest grime that spoke of hands-on expertise.  Sweat dripped steadily from his temple, each drop carrying the salt of concentration and the metallic taste of dust-filled air.  The tech's voice echoed with tinny resonance from inside the jump jet housing as he worked, the sound muffled by layers of armor plating and the constant flutter of the parachute tarp overhead.
+
+"Tell me you didn't redline her again in the simulation," Mozzie barked without emerging from his mechanical cave, the sharp clang of a spanner punctuating his accusation like an exclamation mark. "You stress these coils any further and you'll be hoofing it across the battlefield with nothing but a sidearm and good intentions."
+
+Devon leaned against Byteburner's scarred shin armor, portable computer in one hand (still running simulations), and his helmet cradled in one arm like a talisman of battles yet to come.  "Simulation's one thing," Devon said, his voice carrying the easy confidence of a pilot who had learned to mask fear with bravado.  "PPCs are another entirely.  I need more out of those jets, Moz.  I don't care how you manage it—shorter burst cycles, faster heat venting, higher attack angles—the method doesn't matter.  Just give me something I can use."
+
+Mozzie slid out from the housing like a mechanic emerging from the belly of a steel beast, wiping accumulated sweat and grime from his brow with the back of a gloved hand that had seen too many emergency repairs.  His eyes narrowed as he studied Devon's face, reading the subtext written in the pilot's expression.
+
+"You want 'something'?" Mozzie's voice carried the edge of a professional pushed beyond reasonable limits. "Here's something for you—these thrusters were already tuned past factory specifications when you first climbed into that cockpit.  The Van Graff injectors are rated for three seconds of sustained burn under optimal conditions.  You've been pushing them to five or six seconds in combat situations.  Push them any further and you're one failed pressure seal away from cooking alive in your own cockpit."
+
+The makeshift repair bay filled with the low mechanical hum of a coolant line purging somewhere in the distance, venting pressurized vapor with a sharp hiss that spoke of systems operating at their maximum tolerances.  
+
+Devon crossed his arms, his jaw tightening with the kind of determination that had carried him through a dozen campaigns. "The simulation proved one thing,  I can't win a straight slugging match.  Smoke had superior firepower and knew it.  Every time I engaged him head-to-head, that PPC tore chunks off my armor.  But when I managed to jump behind him, get into his blind spot where those big weapons couldn't track fast enough..."  Devon's eyes lit up with the memory of tactical success.  "That's when I owned him, Mozzie.  Three solid hits to his rear armor before he could turn around.  That's my advantage—mobility, positioning, the ability to dictate the terms of engagement."
+
+He gestured toward Byteburner's [[jump jets]] with conviction. "I don't need to stay in the air longer. I need to get airborne faster, land harder, and be ready for the next jump before my opponent realizes where I went. Speed of repositioning—that's what wins fights.  If I can cut the cycle time between jumps, I can stay in his rear arc, keep hitting weak points while he's still trying to figure out where I am."
+
+He paused, watching Mozzie's expression for signs of understanding or capitulation. "If you can't give me more raw thrust, then give me faster cycling times. Shave precious seconds off the coolant recovery interval. Hell, reroute power from non-essential systems during combat operations if that's what it takes. Environmental controls, secondary sensors, anything that doesn't directly contribute to getting me behind the bastard before he knows I've moved."
+
+Mozzie exhaled slowly, the sound carrying the weight of a dozen impossible requests that had somehow been made possible through ingenuity and desperation.  For a long moment, he simply stared at the ground, listening to the parachute tarp when it snapped overhead with sudden violence as the wind shifted, rattling the anchor crates and sending a shower of dust motes dancing through the sunlight.
+
+Finally, Mozzie nodded once, the gesture carrying the resigned acceptance of a professional who understood that perfect safety was a luxury they couldn't afford.  "All right. I see what you're getting at—rapid repositioning rather than sustained flight.  Maybe I can jury-rig the coolant manifold for faster heat dissipation, bleed excess thermal energy into the secondary exchangers in rapid pulses instead of slow, steady venting.  It won't give you longer jumps, but it might cut your reset time by thirty, maybe forty percent.  You could be launching again while your opponent's still spinning around looking for you."
+
+He gestured toward the thruster assembly with a tool-stained hand. "I can also adjust the nozzle vanes for quicker throttle response—less inherent stability, more twitchy responsiveness.  You'll be riding a bronco instead of a warhorse, but the reaction time will be significantly improved."  
+
+Mozzie's voice dropped into something closer to a plea, the tone of a friend who had seen too many good pilots push their luck one time too many.  "But Devon... you ride her that hard, you're gambling every single time you hit those jets.  I can make her meaner, more responsive, potentially more survivable, but I can't make her immortal.  The laws of physics still apply, even when we bend them to our will."
+
+He paused, wiping his hands on his coveralls in a gesture that had become automatic after years of maintenance work.  "Let me run some simulations first, determine the actual impact and risk factors before making any of these modifications.  I'd rather know what we're getting into before we start playing with fire."
+
+Devon let the words hang in the superheated air between them, heavy with unspoken truths and the weight of decisions that would determine whether he walked away from the next engagement.  He didn't want immortality—that was a fantasy for stories and dreams. 
+
+What he wanted was survival, the ability to stay alive long enough to win the next fight, long enough to transform tactical theory into battlefield reality, long enough to see another sunset through something other than a targeting reticle.
+
+The wind gusted again, tugging at the parachute canopy with renewed force and sending the guy-lines singing against their improvised anchors. Dust devils danced across the compound's open spaces, carrying the scent of hot metal.  
+
+"Do it," Devon said at last, his voice carrying the steady confidence of a decision made and accepted. "Let's check out the simulation impacts first. Thanks, Mozzie."
+
+Mozzie groaned theatrically, muttering creative curses under his breath as he slid back into the thruster housing, his tools clanging like muted gunfire against the interior components.  The sound echoed in the confined space, amplified by the parachute tarp that served as their improvised roof, creating a percussive rhythm that spoke of expertise applied under impossible conditions.
+
+Devon stood there a moment longer, feeling the accumulated heat of the day rising through the soles of his boots, the acrid smell of scorched insulation and overheated electronics biting at his nose like a reminder of battles fought and battles yet to come.  
+
+Under its meager shade, two friends did what soldiers had always done throughout human history—they made do with less, because tomorrow would inevitably demand more.  They transformed inadequate resources into adequate solutions through the alchemy of skill, determination, and the unbreakable bond between pilot and tech, between the man who flew and the man who made flight possible.
+
+He could almost hear the PPC's distinctive whine again, that rising crescendo of charged particles seeking their target.  Almost feel the impact slamming through Byteburner's frame like the fist of an angry god, transmitted through every bolt and rivet into his bones.  Next time, it wouldn't be a simulation with its safety protocols and emergency shutdowns.  Next time, the only scoreboard that mattered would be whether he climbed out of the cockpit under his own power, whether the makeshift repairs and desperate modifications had bought him the precious seconds needed to survive another day in a universe that seemed determined to prove the fragility of human ambition.
+
+-----
+<br>
+Tse sat quietly off to one side in the corner eating his "lunch" but not really tasting it. The light duties were mostly cataloguing what remained and making certain counts were accurate. Oddly, he was looking forward to the mundane task staying behind as he was while others traveled to the OLF. In part, he was there to act as a guard and deterrent but it would give him time to think.
+
+Tse had no regrets about the decisions he made but the reality of those choices were hitting hard today and as he had reset his life and in many ways this was a new beginning, he felt it best to scrub the slate clean. One of those decisions was what to name his ''Marauder'' and he had decided to forego his old callsign but he still wanted the new one to reflect his choice and yet...
+
+Still pondering, it was some time before he realized he had finished the [[MRE]] and had just been playing with the container.
+
+----
+'''OLF Skinner'''<br>
+'''1530 Local Time'''
+
+The Major once again stood atop a pile of boxes to address the rather smaller number of crew at the OLF.  The crew of the ''Mondez'' made up for the lack of numbers with their enthusiasm though.  Lieutenant Jackson's trepidation about the unit's ability to get him back in a cockpit slowly started to melt.  Lieutenant Commander Fury was still skeptical, but kept that to herself.  She well understood the critical role morale would play in the effort, and any chance of getting off this rock was inextricably linked to getting that satellite working.
+
+That settled, the Major headed for the "bridge" while a working party (including the Mechwarriors and their 'mechs) set about unloading the recovery vehicle and maneuvering the ancient ''Saber'' into position to have its engine reinstalled.  The younger Fury, of course, headed straight for medical.  Warrant Cushman was adamant that no work on the ''Saber'' be undertaken for the rest of the day, and Warrant Bowman supported that decision wholeheartedly. 
+
+-----
+<br>
+Doc Oozora was reviewing some datapads while sipping on a cup of coffee in the medical bay. A pair of temporary prosthesis on the table, awaiting fitting and further use. His eyes glance up as Athena entered the bay. 
+
+"Not quite visiting hours, but I suppose exceptions can be made." Doc swipes a hand through his hair. "The sergeant's started more intense physical therapy this week, so he's a bit worn out, though I'm sure he'll be glad for another face and especially yours."
+
+-----
+<br>
+"Thanks, Doc!" Athena said not actually slowing down on her way to Sergeant Ludak's room.
+
+-----
+'''OLF Skinner, The Bridge'''<br>
+'''1630 Local Time'''
+
+The "Bridge" of the OLF was buzzing in the wake of the Major's speech.  He'd made a solid case to the experienced spacers, and the support of Lieutenant Commander Fury and Lieutenant Jackson had been key.  For his part, Jackson had been matter of fact about his decade out of the cockpit, but his confidence in his ability to get back on that horse was real, even tempered by the admittedly long road ahead.  Fury's proposal of a "ground school" phase had been met with a murmur of approval, though the Major quietly noted to himself it gave her, Jackson and Athena an excuse to be at the OLF full time.  Lieutenant Summers and Warrant Tomlinson insisted on a thorough check out of the satellite systems, while Warrant Bowman was quite skeptical of the defective Sabre engine, not to speak of the necessary work to turn the Sabre into a makeshift shuttle.
+
+'''Medical Wing'''
+Sergeant Ludak was delighted to see Athena, and the feeling was mutual.  He'd conned the Doc into letting him have one crushed leg of his exoskeleton brought up so initial repairs could at least begin while he was otherwise bedridden.  With a second pair of hands, those repairs could advance MUCH faster!
+
+-----
+'''Wolf Skinner bivouac around WSDS ''Mondez's'' impact site<br>Recently renamed "The Ranch"'''<br>
+'''1630 Local Time'''
+
+While the Major was at the OLF, the rest of the unit enjoyed their "light duties" for the day.  3D had a rather larger number of people lined up to give his makeshift archery range a go, and a number of the infantry troopers were making a go of a rugby match in an area mostly cleared of rocks.  The medics seemed to be enjoying watching the game despite having their kits ready to roll.  Fires were still banned until after nightfall, but Top had been convinced the smoke would dissipate before sunrise, so there would be a few once the sun went down.  To his credit, Captain Harris took a double shift on the perimeter to help spell the MechWarriors.  Lieutenant Stevenson was still banished to the midwatch, but even he seemed to relax for a time while the Captain was on rotation.
+
+Later, as the sun went down, the remaining crates of date liqueur were broken out and prepared for the handful of authorized campfires.  Fuel was relatively limited, but rationed properly it would last until taps at 2200.
+
+----
+<br>
+After finishing some technical updates to '''''Byteburner'''''. 
+
+Devon and Mozzie waited until the technical team bystanders cleared the immediate zone before approaching.  The wind hummed low across the scaffolding, rattling loose panels on the satellite gantry as Lieutenant Summers and Warrant Officer Tomlinson worked through another diagnostic cycle.  The satellite’s comm dish glowed faintly in the cold morning light, its servo motors whirring in slow, methodical sweeps.   Devon inquired if they needed any assistance.
+
+No one had said anything to Devon about traveling to space, not directly, not even in a sideways hint.  He took that as a sign he was safe. For now.
+[[File:Sabre Aerospace Fighter (In Flight - 3D Miniature).png|thumb|''Sabre'' Light Aerospace Fighter]]
+Mozzie crouched beside the open engine cowl of the ''Sabre'' aerospace fighter, its gutted interior spread like some unfortunate mechanical cadaver.  The defective fusion manifold flickered with sickly red status lights, and the jury-rigged bypass cables looked more like a dare than a repair.  Beyond that loomed an even greater absurdity—turning the Sabre into a makeshift shuttle capable of breaching low orbit.
+
+Mozzie stared into the half-disassembled nightmare, quietly muttered “Bless their poor soul…,” and performed the sign of the cross with the solemn gravity of a man paying respects to the already doomed; he hoped Devon was not part of that mission.
+
+They continued their slow walk beneath the skeletal framework of the hangar roof, air thick with the smell of coolant and ionized metal. Devon thumbed on his [[noteputer]], its screen blooming to life with a soft blue glow.
+
+“If we took the jump jets off the Stinger,”  he said, tapping rapidly as he calculated,  “how many Medium Lasers do you think we could cram into the frame?  We could make it a Fire Stinger, right?  Strip out the jets, mount the heat sinks here, maybe reroute the power coupling”
+
+Mozzie slowed his pace.  The tone in Devon’s voice was too familiar, too dangerous, the tone of ideas that became projects, and projects that became volunteer assignments.  He wasn’t about to get dragged into that.
+
+With expert timing, he cut in. “So… about the Major’s speech.”
+
+Devon froze mid-stride, blinking. “What speech?”
+
+Mozzie sighed, the kind of long-suffering exhale that carried equal parts patience, dread, and resignation.  The wind groaned through the overhead, like the hangar itself bracing for whatever chaos Devon would inevitably cause next.
+
+----
+<br>
+3D was glad to get some archery practice in. He and the techs hadn't found anything wrong with the systems of ''Ladon'', so he chalked the poor battle performance up to being rusty. A poor showing against locals was one thing, but if it had been an outfit like the 'Goons, things would have been much worse. Training with his fellow 'Skinners was the best way to knock off the rust and be ready for whatever this dustball planet would throw at them.     
+
+----
+<br>
+The afternoon remained quiet. There was a controlled tension in the background as the situation was far from optimal but all things considered when was it ever. Tse continued to take spots to spell others and have time to think and perhaps for the first time since these escapades began with that decision figure out what life would like going forward. It was still a ways from becoming a complete picture but Tse was beginning to grasp a handle on it.
+
+Though he was beginning to realize he was not a fan of sand. It got into everything, making things itchy and scratching, and just plain uncomfortable. Maybe once they got off this rock they could go to a water planet but no, that would be bad. No one wants to deal with breaching after all. Tse chuckled wryly and tossed a bit of rubble outside the perimeter watching some little creature he could not identify scurry way.
+
+As supper approached and he was spelled from this watch, Tse stood making his way toward the next round to see which MRE he was graced with this time.
+
+-----
+==<u>''Chapter Notes''</u>==
+Primary chapters and narration, Main character, NPCs writtene by main Author/GM, Daryk<br>
+Section spoken by Smoke was written by DOC_Agren<br>
+Section spoken by Lieutenant Ranjeet was written by SANSd20<br>
+Section spoken by Blu was written by truetanker<br>
+Section spoken by SSGT Demetrius "3D" Drakos was written by Deathstalker<br>
+Section spoken by Drew Kane, call sign "Sweep" was written by Shark_bone<br> 
+Section spoken by Tse Haitao, was written by Horsemen<br> 
+Section spoken by Devon Furimed, was written Gareth Lott<br>
+Section spoken by Doc Oozora was written by Tinyozora, <br>
+<references/>
+
+-------
+'''<u><<[[WS Chpt 40|Next Chapter]]''' - '''[[This is the Way the World Ends - Wolf Skinners (3024)#Chapter_Links|Return to Story Index]]''' - '''[[WS Chpt 42|Next Chapter]]>>'''<br></u>
+[[Category:This is the Way the World Ends - Wolf Skinners (3024) Chapters|41]]

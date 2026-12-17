@@ -1,0 +1,115 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/InfoboxTemplate:InfoBoxManufacturerExpanded
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-01-30T02:12:59Z)
+TITLE: InfoboxTemplate:InfoBoxManufacturerExpanded
+
+<includeonly>
+<infobox>
+  <title source="Name_of_Company"/>
+  <group>
+    <header source="manufacturer_info">Manufacturer Info</header>
+    <data source="name_of_company-mfg">
+      <label>Name of Company-MFG</label>
+    </data>
+    <data source="founded_year">
+      <label>Founded </label>
+    </data>
+    <data source="affiliation_nation/faction/independent">
+      <label>Affiliation </label>
+    </data>
+    <data source="headquarters_planet">
+      <label>Headquarters</label>
+    </data>
+  </group>
+  <group>
+    <header source="product_statistics_">Product Statistics </header>
+    <data source="products_what_they_build">
+      <label>Products</label>
+    </data>
+    <data source="plants_locations_factory_planets">
+      <label>Plants</label>
+    </data>
+    <data source="status_defunct?operational?destroyed?">
+      <label>Status</label>
+    </data>
+  </group>
+</infobox>
+</includeonly>
+<noinclude>
+Example usage:
+{{InfoboxTemplate:InfoBoxManufacturerExpanded
+  | title1=Name
+  | image1=
+  | caption-image1=
+  | name of manufacture=
+  | founded_year=
+  | affiliation_nation/faction/independent=
+  | headquarters_planet=
+  | products_what_they_build=
+  | plants_locations_factory_planets=
+  | status_defunct?operational?destroyed?=
+  |}}
+<pre>
+{{InfoboxTemplate:InfoBoxManufacturerExpanded
+  | title1=Manufacture Name
+  | image1=Example.jpg
+  | caption-image1=
+  | name_of_company-mfg=
+  | founded_year=Example
+  | affiliation_nation/faction/independent=
+  | headquarters_planet=
+  | products_what_they_build=
+  | plants_locations_factory_planets=
+  | status_defunct?operational?destroyed?=
+  |}}
+</pre>
+<templatedata>
+{
+	"params": {
+		"image1": {
+			"suggested": true
+		},
+		"caption-image1": {
+			"suggested": true
+		},
+		"founded_year": {
+			"suggested": true
+		},
+		"affiliation_nation/faction/independent": {
+			"suggested": true
+		},
+		"headquarters_planet": {
+			"suggested": true
+		},
+		"products_what_they_build": {
+			"suggested": true
+		},
+		"plants_locations_factory_planets": {
+			"suggested": true
+		},
+		"status_defunct?operational?destroyed?": {
+			"suggested": true
+		},
+		"Name of Company": {
+			"aliases": [
+				"MFG_Name",
+				"Company_name",
+				"Manufacturer_name"
+			],
+			"suggested": true
+		}
+	},
+	"sets": [],
+	"paramOrder": [
+		"Name of Company",
+		"image1",
+		"caption-image1",
+		"founded_year",
+		"affiliation_nation/faction/independent",
+		"headquarters_planet",
+		"products_what_they_build",
+		"plants_locations_factory_planets",
+		"status_defunct?operational?destroyed?"
+	]
+}
+</templatedata>
+</noinclude>

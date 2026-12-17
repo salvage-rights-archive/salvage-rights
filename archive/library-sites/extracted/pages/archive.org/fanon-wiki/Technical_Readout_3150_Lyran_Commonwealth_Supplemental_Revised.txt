@@ -1,0 +1,88 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_3150_Lyran_Commonwealth_Supplemental_Revised
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-08-01T01:10:15Z)
+TITLE: Technical Readout: 3150 Lyran Commonwealth Supplemental Revised
+
+{{InfoBoxProduct
+| image               = TRO3150LCRevised (Cover).jpg
+| name                = Technical Readout: 3150 Lyran Commonwealth Supplemental Revised
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = Robert Weichert
+| pages               = 185
+| cover               = Anthony Scroggins
+| interiorart         = 
+| illustrations       = Rudy Valle <br> Matt Plog
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/1zixzImLPDvoK7xMtxkOotwLjZ0Vq1no1/view?usp=sharing Download Link]
+| year                = April 26th, 2016
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = General 
+| era                 = Dark Age Era
+| timeline            = 3145-3150
+| series              = TRO:3145-3150 Lyran Commonwealth
+| precededby          = 
+| followedby          = 
+}}
+
+==Description==
+'''Technical Readout: 3150 Lyran Commonwealth Supplemental Revised''' (abbreviated '''TRO:3150LCR'''), was a fan project to produced by Robert Weichert. The book was originated first published on Facebook and later other sources..  The book lists a wide range of units, such as; Battle Armor, BattleMechs, Combat Vehicles, Aerospace Fighters, Smallcraft, Spacestations, and Warships. 
+
+Included in the publication are Record Sheets for each featured unit.
+While the Zipfile used to download these files includes [https://www.megamek.org/ MegaMek] files to add to players using this 2D game of Battletech. 
+
+Robert Weichert produced a early version of this book named [https://drive.google.com/file/d/10eMLBUBml80JY3EWUzmYOZwWJBy0fe9e/view?usp=sharing Technical Readout: 3145 Lyran Commonwealth Supplemental.]
+
+==Canonicity==
+This book is purely fan-based, however the features some artists whom have created canon images of units found in Battletech canon products.
+
+==Contents==
+*Cover
+*Yggdrasil (Assault BattleMech)
+*Nibelung (Assault BattleMech)
+*Rakshasa II (Assault OmniMech)
+*Devastator NTNU (Assault BattleMech)
+*Thunder Hawk NTNU (Assault BattleMech)
+*Xanthos NTNU (Assault BattleMech)
+*Fafnir NTNU (Assault BattleMech)
+*King Crab NTNU (Assault BattleMech)
+*Marauder II NTNU (Assault BattleMech)
+*Ymir NTNU (Assault BattleMech)
+*Zeus X NTNU (Assault BattleMech)
+*Götterdämmerung (Heavy BattleMech)
+*Gassenhauer (Heavy BattleMech)
+*Terror (Medium BattleMech)
+*Uziel NTNU (Medium BattleMech)
+*Managarm (Medium BattleMech)
+*Spector NTNU (Light BattleMech)
+*Pest (Light OmniMech)
+*Schanze Fortress Trailer (100 Ton Combat OmniTrailer)
+*Draupnir J Mortar Carrier (Assault Combat Vehicle)
+*Demolisher II NTNU (Assault Combat Vehicle)
+*Gürteltier J Main Battle Tank NTNU (Assault Combat Vehicle)
+*Fortune J Wheeled Assault Vehicle NTNU (Assault Combat Vehicle)
+*Eisenblitz Assault Hover Tank (Hovercraft)
+*DI Multipurpose NTNU (VTOL)
+*Cŵn Annwn (Assault Battle Armor)
+*Fenrir (Assault Battle Armor)
+*Cuchulainn (Heavy Battle Armor)
+*Gray Death Space Marine Armor (Heavy Battle Armor)
+*Bastions System-Defense Station NTNU (Space Station)
+*Rheingold Pocket Warship (DropShip)
+*Ares X Attack Craft (Small Craft)
+*Sturmwind (Aerospace Fighter)
+*Old Omni is the New New Omni (New Configurations to Canon OmniMechs)
+*Gungnir-Class Battleship (Warship) [Proposed] 
+*Archon-Class Gigaplex Main Station (Space Station)
+
+==External Links==
+*[https://drive.google.com/file/d/10eMLBUBml80JY3EWUzmYOZwWJBy0fe9e/view?usp=sharing Old TRO: 3145 Lyran Commonwealth Supplemental Download Link]
+*[http://www.mediafire.com/download/80lm2c9qexapfu3/Fan-TRO_3150_Lyran_Commonwealth_Supplemental_Revised.zip Old TRO: 3150 Lyran Commonwealth Supplemental Download Link]
+
+==Notes==
+* Artworks aside, this PDF was created and funded solely by the author Robert Weichert himself, with the exception of two fluff texts (for the Schanze Trailer and parts of the Fenrir "Shortshot"), provided by "Red Pins". Previous claims that this Fan-TRO was a group effort, creatively and financially, are incorrect. 
+==References==
+<references />
+[[Category:Fan Technical Readouts]]

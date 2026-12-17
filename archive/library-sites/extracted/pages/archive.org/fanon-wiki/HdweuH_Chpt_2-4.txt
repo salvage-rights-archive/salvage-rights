@@ -1,0 +1,436 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/HdweuH_Chpt_2-4
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-27T20:14:36Z)
+TITLE: HdweuH Chpt 2-4
+
+[[File:How did we end up here (Chapter Art) v2.png|frameless|right|400px|link=How did we end up here?]]
+'''<<[[HdweuH_Chpt_2-3|Previous Chapter]]''' - <u>'''[[How did we end up here?‎‎ #Chapter_Links|Return to Story Index]]'''</u> - '''[[HdweuH_Chpt_2-5|Next Chapter]]>>'''<br>
+==''[[How did we end up here?]]''<br>'''Version 2'''<br><br>- Chapter 4 -==
+----
+==='''''<u>Trucking out the Goods</u>'''''===
+'''Ruins of Unity City'''<br>'''North America, Terra'''<br>'''ComStar Space'''
+
+I really needed to stop feeling bad for dead idiots.
+
+Especially dead idiots who talked to the wrong church.
+
+I sighed and watched my breath fog in the stale, cold air of the access tunnel. The coordinates Hall had rattled off in Lobby One were etched into the stone a couple of meters over my head now, in the form of a Terran Hegemony facility marker half-buried in rock dust.
+
+He hadn't been wrong about it being in the boondocks. We were somewhere in the spine of old North America, far enough from any city that the nearest HPG was a low-traffic B-station whose staff probably thought "terrorism" was something that happened in badly written holodramas.
+
+"Materiel opportunity," I muttered. "Yeah. For somebody."
+
+Not for him. Hall was almost certainly a body in a ditch by now, a "tragic accident" on some Davion world. I'd seen the original wording of his message while it was still clean—before ROM's filters chewed it and spat out the sanitized version.
+
+That had been my first mistake. Curiosity, fingers twitching on the console, using a diagnostic override Adept Ishikawa had shown me to peek at the raw payload while it sat in the queue.
+
+My second mistake had been copying the coordinates to my own chip.
+
+Hall had done the hard part. He'd stumbled over the edge of an SLDF depot that somehow never made it onto Blake's little shopping list when he carved up the Hegemony. Bastion infrastructure, SLDF markings, buried heat signatures. Classic "this will get you killed" stuff.
+
+ROM had done what ROM did. Flag the message. Forward the details to someone with a budget and a shuttle. Edit the content before it left Hilton Head so that, if anyone ever audited the burst, it would look like Hall had just found some "interesting ruins" and wanted to drag his unit to Terra on a nostalgia tour.
+
+I'd watched the log diff later. Coordinates gone. Technical description gone. Just enough personal chatter left that it still sounded like him.
+
+Now here I was. At the coordinates he'd trusted ComStar with.
+
+I tugged the hood of my robe down over my newly blonde hair and tried to look like I belonged.
+
+The dye job itched. I'd gone from silver-white to a warm honey color that made me look like some generic Terran baseline out of a recruitment pamphlet. The ID chip in my wrist insisted I was Adept Mirielle Tanaka, Alpha-grade tech out of New Earth with an impeccable record in systems analysis and no connection whatsoever to one Sarah McKenna of Geneva.
+
+It was a shit cover. Sloppy, fast work, put together with backdoor access and bribes rather than proper ROM-level artistry.
+
+It had worked anyway.
+
+Decades of complacency on Terra will do that. When you've spent two centuries as the untouchable neutral priesthood, you start assuming the only threats are external. Not that some mid-tier acolyte will slide sideways through your paperwork.
+
+The tunnel widened into a staging chamber. ComStar had already ripped the place open. The sealed inner doors Hall's sensors had pinged were now stacked in pieces against one wall, ferrosteel cut with fusion torches. Cables ran in improvised looms along the ceiling, feeding portable lights and analyzers. The air smelled like decon foam, lubricant, and a faint bitter tang of old propellant.
+
+And crates.
+
+So many crates.
+
+Standardized Star League Defense Force storage units, stamped with old serials and hazard glyphs, lined up in neat rows. Most were open, lids leaned against them, contents tagged in modern ComStar script on flimsy plastic. Pallets of spare parts. Racks of rifles in oil wrappers. Power packs, field rations turned to dust, coolant drums long since bled dry.
+
+ROM was all over the place. Robes instead of uniforms, but you could see it in the way they moved. Small-arms holsters at hips. Clipboard terminals in hand. A couple of obvious security types in gray coveralls, more watching the approaches outside.
+
+The stupid part was how light they were running.
+
+No battle armor. No platoon of Com Guard heavies. This was Terra, after all—what was going to shoot at them? The perimeter sensors were keyed to wildlife and wayward hikers; the local airspace had been scrubbed when the dropships came in.
+
+No one expected trouble at a site ComStar had already locked down.
+
+Except the dead men who built it.
+
+I kept my head down and my gait measured as I crossed the chamber. The fake credentials—courtesy of some very creative editing in the Hilton Head personnel net—had slotted me onto the manifest as "analysis support." When the shuttle touched down in a forest clearing eight klicks away that morning, no one had given me more than a cursory scan.
+
+Trust the chip. Trust the robe. That's what two centuries of power buys you.
+
+"Tanaka!" someone called. "You're late."
+
+I turned. The speaker was a middle-aged Adept with lines at the corners of his eyes and the kind of permanent squint you got from staring at schematics in bad light. He had the quiet, dangerous stillness of ROM about him.
+
+"Apol— sorry, Adept," I said, letting my accent slide toward the neutral Acturan-Common my file claimed. "Shuttle downwash tore up one of the sensor trees. Security insisted we detour."
+
+He grunted. "Fine. We're almost done with the inner inventory. Precentor wants the technicals triple-checked before we start moving the high-priority stuff off-planet."
+
+"Understood," I said. "where do you need me?"
+
+"Security by the core." He jabbed a thumb toward a deeper corridor. "We've cleared the automated defenses, but I want a second pair of eyes on the grid before we start cutting into the secondary vault."
+
+Cleared. Sure you did.
+
+"Of course," I said, and followed him.
+
+The corridor sloped down. The walls here were still clean Star League ferrocrete, edges softened by time but not yet cracked. SLDF facility designers had loved their smooth lines and overbuilt redundancies. This place felt like a cousin of Hilton Head's hidden levels—same design language, different purpose. The "core" turned out to be a control room just off a wide junction. Consoles lined one wall. The other three sides were mostly armored glass, looking out into adjacent corridors. Mounted along the ceilings outside, half-hidden by bulkheads, were cylinder shapes that would have looked decorative if I hadn't spent my evenings reading field manuals. Or also because Comstar system was based on SLDF system just abit more optimized for the worthship of Blake.
+
+Turret housings. Close-in defense projectors.
+
+"Original automated system was tied into the local SDS," the Adept said, gesturing toward one of the dead consoles. "Some ground-mounted turrets, probably lasers and MGs. Everything wired through a central command here."
+
+On the board, a wireframe schematic of the base glowed in ghostly lines. The outer ring—where the crates were—was highlighted in green. Deeper levels winked in orange and red.
+
+"We cut power at the junction panel," he went on. "Turrets are cold. We've had people walking the corridors all morning; no accidents. But I want you to verify the routings before I sign off."
+
+"Absolutely," I said, and leaned over the main console.
+
+Star League UI design hadn't been built for ease-of-use by panicked infiltrators, but some principles stayed universal. Power busses. Safety interlocks. Priority lines.
+
+I traced the virtual wiring with my eyes, cross-checking with the physical. Outside the glass, I could see two ROM analysts walking along the cross-corridor, gestures animated as they argued about some datapad. Above them, the nearest turret housing hung like a waiting insect.
+
+All cold. All safe.
+
+It would stay that way as long as the upstream feeds stayed open and the "MASTER SAFE" flag sat where the Adept had left it.
+
+I let my fingers hover over the controls for just a second.
+
+They killed Hall, I thought. Maybe not these exact people. Maybe not on purpose. But the machine they served had.
+
+The Adept watched me. "Problem?"
+
+"Just… verifying the isolation," I said. "Old systems like this sometimes have undocumented shunts. Last thing we need is a stray capacitance spike waking up the wrong relay."
+
+"Fair," he said. "Make it quick."
+
+I nodded, and opened a diagnostics pane instead of the one I wanted. Numbers scrolled, neat and meaningless. Behind it, one level down, I slipped in the command sequence.
+
+The SLDF had trusted in their automated defenses the way the Successor States trusted in 'Mechs. Base turrets weren't intended for subtlety; they were meant to turn infantry assaults into clouds of meat. A typical arrangement for an installation this size would be linked medium laser and machine gun clusters in overlapping arcs, tied into IFFs keyed to SLDF transponders.
+
+Kerensky's Exodus had taken most of the active IFF keys with it.
+
+Blake's people, when they first found bases like this, had had to brute-force their way into the systems. Some they reprogrammed. Some they just gutted. This one, according to the internal notes I'd skimmed on the shuttle down, had been classified "inert." The turrets were physically intact but cut off from power, their logic unlinked.
+
+All it would take to prove that wrong was to flip a couple of bits back the other way. I sank a test command into one of the red-marked sublevels. Power-up, standalone mode, local threat assessment only.
+
+Outside the glass, the nearest turret housing gave a tiny, almost imperceptible twitch.
+
+"Hmm," I said.
+
+"What?" the Adept asked sharply.
+
+"Residual power on bus three," I said, tapping a readout. "Someone missed a line when they cut it. I'll… re-route."
+
+While he leaned in to glare at the numbers, I sent the real command.
+ 
+'''MASTER SAFE → LOCAL CONTROL'''<br>
+'''IFF TABLE → EMPTY'''<br>
+'''HOSTILE-ON-MOTION → TRUE'''
+
+It felt like tripping a breaker in my own skull.
+
+Nothing happened.
+
+Then, in the junction outside, one of the analysts gestured a little too broadly, stepping under the turret's field.
+
+The medium laser fired with that peculiar, flat whump you never forget once you've heard it.
+
+For a heartbeat it was just light, a tight bar of green-white that painted the air. Then it intersected with soft targets.
+
+Organs are mostly water. Water boils.
+
+The analyst came apart mid-shout. One second a man in a robe, the next a collapsing red smear and a spatter pattern on the opposite wall. The other analyst had time to turn, eyes wide, before a second pulse took him across the torso. Robe, ribs, everything from sternum to spine went incandescent.
+
+Someone screamed. Not from the junction—there wasn't enough left there with lungs—but further down the corridor, where a pair of guards had jerked around at the sound.
+
+The turrets on that side woke up too. Beams stabbed down. A man's arm flew one way, the rest of him another. Flesh sizzled. The glass in front of me fogged slightly at the edges as something hot and wet hit it and slid.
+
+The Adept beside me flinched back. "What the hell—"
+
+"Power bleed," I said, as calmly as I could with my heart trying to sprint out my throat. "The safeties failed when you cut the upstream feed. The system's in autonomous fallback."
+
+I killed the room lights and slammed the door controls closed as if in reflex, cutting off his view of the corridor. Panic buzzed on the intercom channels. People shouting over each other. Someone yelling for a shutdown that wasn't going to come fast enough.
+
+Decades of peace on Terra had taught ComStar to expect clean operations. Controlled excavations. The worst hazards you worried about in a site like this were structural collapses or legacy radiation, not your own base defenses turning on you.
+
+"You'd better—" the Adept started.
+
+The turret above the glass gave a soft whine as its capacitor charged.
+
+He didn't even realize.
+
+I stepped sideways, just enough, and hit the manual override to open the inner observation door.
+
+"MOVE!" I shouted, as if warning someone outside.
+
+He spun toward the window.
+
+The turret fired.
+
+Glass isn't supposed to be a primary structural material in a military installation. SLDF observation panes were layered composites, rated to take small arms fire and shrapnel. They weren't rated for a point-blank medium laser shot hitting just off-center.
+
+The pane crazed, then blew inward in a storm of molten shards. The beam punched through the Adept's chest and carved a glowing line across the far console bank. He staggered, tried to yell, fell in two directions at once.
+
+I dropped, using the console as cover, and rode out the storm.
+
+It went on for maybe twenty seconds in total. Long enough for half a dozen turrets to cycle through their first shots, reassess, and sweep the corridors in a tidy, murderous search pattern. Anyone moving, shouting, or breathing too loud got painted.
+
+When it was done, the only sounds were the cooling ticks of overheated components and the distant groan of a base that had just taken a lot of unexpected heat load.
+
+I stood up slowly.
+
+The junction outside was… quiet. Smoke. Scorch marks. An arm here, a leg there. The smell of cooked flesh and insulation made my stomach clench.
+
+"Blake preserve us," I whispered, because someone should say something for them, even if it was a lie.
+
+Then I went to work.
+
+The first priority was making this look like an accident.
+
+I pulled the logs. The base's ancient internal recorder had dutifully noted the change in configuration, the override commands, the IFF table wipes. All tied to a local service user account that, in theory, traced back to an SLDF tech who'd been dead for three centuries.
+
+I rerouted them. Pushed the blame up into a corrupted buffer where a modern ComStar patch had been applied. When someone, someday, pulled the data apart, it would look like the turrets had glitched when their power feeds were cut—a race condition between ancient standby routines and new safeties.
+
+Tragic, but understandable. Nobody's fault.
+
+Certainly not one Adept Mirielle Tanaka's.
+
+The second priority was the heist.
+
+Back in the staging chamber, the crates were lined up in three neat ranks by the main access hatch. Slapped on the side of one group, in fading stencils, were the words:
+
+'''PA(L) – NIGHTHAWK MK XXI – 20 SUITS – SPECIAL FORCES COMMAND'''
+[[File:Nighthawk PAL (In a machine space - Ian Gibney (Powerr Armor Art).png|thumb|''Nighthawk'' Power Armor (Light)]]
+Nighthawk Power Armor. The progenitor of Clan battle armor, built for SLDF black ops units as a form-fitting exoskeleton that could lug a [https://www.sarna.net/wiki/Mauser_960_Assault_System Mauser 960 assault system] and still move like a human. Used sparingly, quietly, in the last century of the Star League. Then vanished into the same memory hole everything else had.
+
+I popped the latch on the nearest crate and eased the lid up.
+
+Twenty dark shapes rested in foam cradles. Humanoid. Smooth armor plates designed to look like bulky fatigues at a distance. Gloved hands with reinforced fingers. Harness points for heavy weapons.
+
+My fingers itched.
+
+I re-checked the manifest. Three identical crates, all logged in the ComStar inventory system with tidy entries. One had a note: "To be shipped to Hilton Head for detailed reverse-engineering." The other two were marked for "secure long-term storage."
+
+I changed the note.
+
+Crate One: contents consolidated into Crates Two and Three for decontamination. Crate One: to be incinerated on-site after contamination flagged during radiation sweep.
+
+Then I deleted the detailed rad log, leaving just a single truncated error.
+
+Anyone trying to reconcile the records later would see "dangerous contamination, destroyed per protocol" and move on. Who argues with decon?
+
+I flagged one of the BFFL "Buffalo" hovertrucks in the yard as contaminated too, on paper. Big, slab-sided logistic support vehicle, a hundred tons of hover chassis built by New Earth Trading Company in the days when the Hegemony needed to move equipment between bases fast.
+
+Its cargo bay swallowed Crate One and another twenty-odd tons of small arms, power packs, and Nighthawk spare parts without complaint. I left the other two Nighthawk crates where they were. ComStar would still get forty suits to poke at.
+
+I'd get twenty.
+
+More than enough for one very nervous [https://en.wikipedia.org/wiki/Isekai isekai'd] sysadmin.
+
+Getting the Buffalo out was a matter of timing. The chaos from the "accident" helped. While what was left of the ROM team scrambled to account for their dead and evacuate the critically injured, I was just another robed figure running around with a datapad, slotting myself into the frantic motion.
+
+The access ramp sloped up through the mountain. Halfway, a blast door hung on its tracks where ComStar had forced it open. Beyond it, sunlight washed in, harsh and bright after the underground gloom.
+
+The [https://www.sarna.net/wiki/Buffalo ''Buffalo's'' grav-sled] hummed under my boots as I climbed into the cab. The controls were old, but I'd spent enough time skimming ''Buffalo'' specs on Sarna to fake familiarity. [[Fuel cell]] read full. Drive fans spun up with a rising whine.
+
+I keyed the external speakers. "This truck's contaminated," I yelled to no one in particular. "Taking it down to the forward decon station!"
+
+Someone waved vaguely without looking. Someone else shouted something about logging it properly. Weirdly no one stop me but that is what century of complacency does to a super spy squad I guess.
+
+I smiled, nodded, and pointed the nose down the access road.
+
+The ''Buffalo'' slid out of the hidden valley like it had been doing this run for centuries, skirts hissing over gravel. Trees closed in around us. The signal from the base's local net dropped off behind me, replaced by the distant, clean silence of Terra's wilderness.
+
+Only then, when the last glimpse of Star League ferrocrete vanished behind a curve, did I let myself breathe properly.
+
+In the rearview, a smear of smoke was rising from the direction of the base. To the people who wrote the report, it would be the exhaust from the emergency shutdown venting waste heat and smoke from burned-out turrets.
+
+"Hall," I said, hands tight on the controls. "You dumb bastard. You really shouldn't have trusted us."
+
+The Buffalo purred under me, full of stolen ghosts. In the cargo bay, twenty Nighthawk suits lay in their cradles, waiting. Now I just had to make the hundred-ton hovertruck they were riding in legal. Or at least legal enough no one shot me over it.
+
+"Step one," I muttered, watching the terrain radar paint low hills and ravines ahead. "Figure out how to explain you to the nice men with clipboards."
+
+The ''Buffalo'' was never meant to sneak. It was a BFFL hovertruck—Behind Friendly-lines, Fixed Logistics—built to haul forty tons of cargo quietly and efficiently, not creep around like a spy car. Big slab sides, wide skirt, fuel-cell hum that was almost silent on smooth ground and a rattling complaint on anything else. Terran Hegemony workhorse, later turned into New Earth Trading's idea of a commercial hauler. Half the Inner Sphere used them for freight.
+
+ROM, being ROM, had scrubbed the one I was driving. No ComStar emblem on the hull, no obvious service stencil. The serials etched into the frame still went back to a NETC production run, like any other Buffalo that had rolled off the line in the late Star League era, then been quietly "retired" into ComStar service. On paper, it was just another civilian logistics truck.
+
+Good for plausible deniability.
+
+Better for theft.
+
+The terrain outside shifted from scrubby forest to the kind of rugged slopes old maps used to label with words like Cascades. Somewhere to the west, past more hills and the remains of Unity City, lay Puget Sound. Past that, the coast. Past that, nothing but ocean until Europe, where my crappy little apartment in Geneva and my day job waited.
+
+I eyed the nav display.
+
+"Not swimming that," I told the truck.
+
+The ''Buffalo'' was hover, sure, but it was a skimmer, not a proper naval WIGE. It could skim lakes and rivers, maybe sheltered inlets, but an Atlantic crossing meant a cargo ship or a DropShip. Both required paperwork and scrutiny from exactly the people I'd just robbed.
+
+''And even if I could somehow get it to Europe, then what?'' Drive a hundred-ton hovertruck through Geneva traffic and hope no one noticed?
+
+''No.'' The ''Buffalo'' was going to live on this side of the water. Which meant Tacoma.
+
+-----
+==='''''<u>Driving Casual</u>'''''===
+'''Tacoma, Washington (State)'''<br>'''North America, Terra'''<br>'''ComStar Space'''
+
+Tacoma Castle Brian had taken a pounding during Amaris and Kerensky's little disagreement—orbital strikes, heavy fighting, all the fun toys. The fallout and the destruction of the Castle were part of what turned Unity City into the radioactive ruin I'd been picking through for scrap. But ComStar had moved into what was left. Terra was their holy relic and fortress both; they'd grabbed every useful bunker and [[Castle Brian]] they could when Blake cut his deal with the Successor States. Hilton Head was the throne, but places like Tacoma were the bones and blood.
+
+And in Tacoma, tucked up against the ruins and the port and the old Hegemony infrastructure, ComStar maintained a "small outpost."
+
+Which was a nice, polite way of saying: bunker, warehouse, some admin offices, a shrine or two, and people whose job titles had a lot of "Logistics" and "Support Services" in them. People who signed registration forms.
+
+"Step two," I muttered. "Get the church to bless my stolen truck."
+
+The ID chip in my wrist pulsed a quiet reminder against my skin every time I checked it. It didn't say Sarah McKenna right now. It said Adept Helena M. Tanaka, Support Services, Sol System Logistics Branch.
+
+Helena. Mirielle. Tanaka. I'd stacked the names like armor plates, hoping at least one of them would deflect a data audit.
+
+Being an Adept—on paper—opened doors. Especially on Terra. ComStar's internal hierarchy was a mess of robes and titles, but one constant was that if your chip pegged you as an Adept assigned to something boring, everyone assumed you were exactly as boring as the file said. The Buffalo ate distance, skirts whispering over old asphalt and crushed gravel. Low-level radiation warnings pinged faintly from the hull sensors as we skirted the zones that had been too hot to reclaim properly after the Castle Brian got turned into modern art. Levels were safe now, at least by 31st-century standards; ComStar had done their sacred duty and made sure Terra was livable, if not exactly whole.
+
+Hours later, the ruins gave way to something approaching civilization.
+
+Tacoma's skyline wasn't pretty. It was functional. Low domes, vertical towers, cranes marching along the waterfront where cargo ships still shuttled goods along Earth's coasts. ComStar's outpost sat back from the port proper, a cluster of ferrocrete and armored glass where an old Hegemony service complex had once fed the Castle Brian and, by extension, Unity City.
+
+A good chunk of the Castle itself was still off-limits, sealed and watched by sensors and patrols. On the horizon, the scorched scars of old craters and collapsed underground chambers broke the tree line. No one went in without authorization and a rad badge.
+
+Fine by me. I wanted the spreadsheets, not the ghosts.
+
+I eased the Buffalo toward the outpost's outer gate. The transponder pinged a challenge; I flipped the ID to my Helena persona and sent a polite handshake.
+
+The gate guard gave me a once-over when I rolled up—robes, blonde hair tied back, Adept-level chip, Buffalo that looked like it had come straight out of a tech manual illustration for "civilian support hovertruck."
+
+"Afternoon, Adept," he said, stepping up onto the running board. "Didn't have a Buffalo scheduled today."
+
+"Field recovery from an SLDF-aligned depot marked for reclamation," I said, keeping my tone in that bored-professional register I'd heard ROM people use. "Hilton Head sent a team. I drew the short straw for bringing the support vehicle home."
+
+He made a sympathetic face. "ROM job?"
+
+"Information & Analysis." I let just enough distaste bleed into my voice. "They've already left. Wanted the cache contents on a fast shuttle. Support got to drive."
+
+That got a knowing snort. No one liked being the one left to clean up after ROM.
+
+He scanned my chip, then the Buffalo's hull tag. The terminal on his wrist flickered, searching for a record.
+
+"''Buffalo BFFL''," he read aloud. "Civilian pattern, Terran Hegemony origin, later NETC manufacture. No active liens, no outstanding recalls. Last registered use… blank. That's odd."
+
+"Probably spent the last fifty years in a cave," I said. "Local records didn't survive Amaris."
+
+He shrugged. Terraforming radiation and multiple wars made missing paperwork a daily fact of life on [[Terra]].
+
+"Right. Take her to Bay Three. Support Services there can process it into the system." He thumbed the control. The gate slid open. "Welcome to Tacoma, Adept Tanaka."
+
+"Bless Blake," I said automatically, and drove through.
+
+Bay Three was a wide, low building that still smelled faintly of lubricant and ozone even before the doors opened. Inside, ranks of support vehicles sat in varying stages of use and disrepair. Hover sedans, cargo skimmers, a couple of humble J-27 ammo haulers, a battered Lewis Skimmer Bus. A Karnov UR transport VTOL squatted on its struts in the far corner, rotors folded, its six-ton bay doors open for inspection—half the Successor States and every half-competent merc unit used Karnovs to sling infantry and supplies around.. or the occasional King Karnov but those are rare.
+
+A thin woman in Support Services gray—robes were optional in the bays—walked over, wiping her hands on a rag. Her chip readout tagged her as Adept-Quartermaster Elisabeta Rocha.
+
+"Buffalo from the reclamation run?" she asked.
+
+"That's me," I said, hopping down from the cab and offering my chip for a tap. "Adept Helena M. Tanaka, Sol Logistics. The ROM… ah, analysis team wanted the chassis routed through Tacoma for disposition."
+
+"Of course they did," Rocha muttered, already walking around the truck, eyes on the hull tags and undercarriage. "They always do. Use the rest of us like a bloody warehouse and then complain when inventory doesn't match their fairy tales."
+
+I liked her immediately.
+
+She finished her walk-around, then waved me inside toward a terminal.
+
+"All right, Helena," she said, keying in her credentials. "Let's get your toy into the system. You bringing it in as ComStar property, or is this one of those 'civilian cover asset' cases?"
+
+My heart did a little double pulse.
+
+[[ROM]] paranoia again, doing me a favor.
+
+"Cover asset," I said. "Field ops requested it be kept off the primary ComStar asset list. Plausible deniability. You know how they get."
+
+Rocha rolled her eyes. "Oh, I know. All right, civilian registry it is. That means I route it through the Terran Civil Traffic node first. Who's the end user?"
+
+There it was. The ownership question.
+
+I slid the datachip I'd prepped on the way here out of my sleeve and palmed it onto the terminal's input slot.
+
+"McKenna Coastal Holdings," I said, trying not to flinch at my own name. "Tacoma-registered salvage and transport concern. They've been handling non-sensitive bulk move for the Order in this region—junk, rubble, reclamation from Unity City and the Puget Sound exclusion zones. Figure having an actual hovertruck instead of contracting per load will save us money."
+
+That part wasn't even a lie. If anything, ComStar's bean counters would applaud.
+
+Rocha glanced at the file as it loaded. The shell company existed courtesy of a week's worth of careful hacking and a few bribes in the Terran civil registry: small operation, good record, no criminal flags, owned by a Sarah McKenna who definitely wasn't the same Sarah who worked front desk at Hilton Head and did tech rotations when nobody was looking.
+
+"Yeah, I've seen their invoices," Rocha said. "They're cheap. Surprised we hadn't just rolled them into a captive contractor already."
+
+I shrugged. "Politics. Local Precentor likes having deniability on the books."
+
+"Don't we all." She snorted, then began filling in the fields. "Buffalo BFFL hovertruck, one hundred tons, forty-ton cargo capacity, civilian pattern. Condition: serviceable. Prior use: field logistics, reclamation. Transfer from SLDF legacy depot via ComStar custody to civilian contractor McKenna Coastal Holdings under restricted-support MOU."
+
+Her fingers flew over the keys. Somewhere out in the datasphere, my stolen truck got its first official civilian identity.
+
+"Registration ID assigned," Rocha said finally. "Transponder codes updated. You'll need to swing by a civil depot within the week to have the hull marked with the new ID and the IFF synced to the planetary traffic grid, but that's a formality."
+
+"Appreciated," I said.
+
+She leaned back, stretching. "ROM mark this chassis for any special tracking?"
+
+"Not that they told me," I said carefully. "Their priority was getting the depot's contents moving. Vehicle was an afterthought."
+
+"Figures." She hit one more key and grimaced. "All right, final question: your end. This thing show up on our internal lists as an asset, or do I treat it like any other civilian truck coming through the gate from now on?"
+
+That was the beauty of ROM's paranoia. Half their toys were set up so that if anyone ever grabbed them, ComStar could plausibly shrug and say, who, us?
+
+"Treat it as civilian," I said. "We don't want it tied to Hilton Head on paper. If anyone audits the depot, we don't want the same serial number bouncing between 'secret ops' and 'oh look, ComStar has a truck in Tacoma.'"
+
+Rocha barked a laugh. "You really are from Sol Logistics. You talk like the idiots in Blake Tower."
+
+I gave her a sheepish smile. "Occupational hazard."
+
+"Fine." She signed off with a flourish. "As far as my system's concerned, Adept Tanaka, this was a one-time custody assist. The Buffalo belongs to McKenna Coastal now. If they park it in a warehouse and forget about it, that's between them and their creditors."
+
+"That's usually how it goes," I said.
+
+She glanced past me at the truck. "Hell of a score for a salvage outfit, though. Those old Buffaloes may be ugly, but they'll run forever if you treat 'em right. Quiet, efficient, forty tons in the bay. You can build an entire business on one of those."
+
+"I'm counting on it," I said before I could stop myself.
+
+Rocha arched an eyebrow but let it pass.
+
+Paperwork done, I drove the Buffalo out through the opposite gate, this time broadcasting its new, squeaky-clean civilian registry. Planetary traffic control accepted it without a murmur. Just one more support hovertruck trundling around the ruins of the old Hegemony.
+
+My leased warehouse was three blocks off the port, in a district that still smelled like salt and ancient oil. The building had been a fish cannery once. Now it was just empty space and opportunity.
+
+I slid the Buffalo through the big rolling door and killed the drive.
+
+Silence fell, thick and sudden.
+
+For a long moment I just sat there in the cab, staring at the dim light filtering in from the grimy skylights.
+
+On paper, the truck behind me belonged to a nobody salvage company in Tacoma.
+
+In ComStar's own internal logs, it was a contaminated asset written off in a tragic accident in a forgotten bunker.
+
+In reality, it was full of twenty Nighthawk suits, their support gear, crates of SLDF small arms, and enough spare parts to make my inner nerd weep.
+
+"Congratulations, Sarah," I said to the empty warehouse. "You just pulled a heist on the closest thing this universe has to God, using their own paranoia and paperwork."
+
+I leaned my forehead against the steering wheel and laughed quietly until the hysteria burned off.
+[[File:Karnov VTOL (Liftoff-take off - MW Living Legends version).png|thumb|''Karnov'' Utility VTOL]]
+Getting the ''Buffalo'' across oceans would be a problem for future me. Heavy-lift VTOLs like ''Karnovs'' were great for hopping cargo around a continent, but even they couldn't fly from North America to Europe without a chain of refueling stops and way too many questions. But also transporting this much would require either a Dropship or a Dropshuttle of one of the rare ''[https://www.sarna.net/wiki/KC-9_King_Karnov King Karnov]'' in system. And DropShip space to move a single support truck? That was the kind of extravagance even a McKenna trust fund would notice.
+
+For now, this was enough. Truck on one continent, hovercraft in the Puget Sound swamps, a warehouse that no one cared about, and twenty suits of power armor no one was supposed to remember existed.
+
+Now I just had to survive long enough to use it.
+
+----
+=='''''<u>Chapter Note</u>'''''==
+*; Author's Chapter Comment : ''Hope you guys enjoy this as a CYOA this is all the stuff she got… the rest must be earn or salvage brought or though capitalistic means… and yes I posted this to the previous one by accident oopsie.''
+
+-----
+'''<<[[HdweuH_Chpt_2-3|Previous Chapter]]''' - <u>'''[[How did we end up here?‎‎ #Chapter_Links|Return to Story Index]]'''</u> - '''[[HdweuH_Chpt_2-5|Next Chapter]]>>'''<br>
+[[Category:How did we end up here?|2-04]]

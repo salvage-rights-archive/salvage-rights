@@ -1,0 +1,176 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Field_Manual_Clans_(Kapteyn_Universe)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-03-16T22:32:20Z)
+TITLE: Field Manual Clans (Kapteyn Universe)
+
+[[File:Field Manual Clans (Cover).jpeg|frameless|right|350px]]
+{{InfoBoxProduct
+| image               = 
+| name                = Field Reports: Clans (KUA)
+| type                = Sourcebook
+| author              = Matthew "Blacknova" Alexander
+| development         = 
+| primarywriting      = 
+| pages               = 126
+| cover               = Anthony Scroggins
+| interiorart         = 
+| illustrations       = Ray Arrastia <br> Alex Iglesias <br> Anthony Scroggins <br> Justin Adams <br> Doug Chaffee <br> Duane Loose <br> SU-SMD <br> Jarrod Owen <br> Kieran Yanner <br> Gregory Bridges <br> Klaus_Scherwinski <br> Fred Gambino <br> Victor Manuel Leza Moreno <br> Steve Venters <br> Les Dorscheid <br> Matthew "Blacknova" Alexander (Maps)
+| publisher           = (Fan-made product)
+| productioncode      =  [https://www.dropbox.com/scl/fo/68p8roygnszkdw4s83rtb/h/KU_03_Field_Manual_Clans_Final.pdf?rlkey=hqj6s2oeu8faa4g6ejzilzkpc&dl=0 KU-03 - FM:Clans Download Link]
+| year                = 2013/2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = 
+| era                 = Succession War Era
+| timeline            = 3035
+| series              = [[Kapteyn Universe AU]]
+| precededby          = [[Inner Sphere Supplemental 3032 (Kapteyn Universe)|Inner Sphere Supplemental]]
+| followedby          = [[Field Report: HAF (Kapteyn Universe)|Field Report: HAF]]
+}}
+
+==<u>Description</u>==
+
+'''Field Manual Clans''' is a Fan-Made book part of '''The Kapteyn Universe''' (abbreviated '''TKU''') created by Battletech Fan Matthew "Blacknova" Alexander. Set in the future of the Kapteyn Universe, where the union the [[Federated Commonwealth]] was countered by [[House Marik]], [[House Liao]], and [[House Kurita]] with aid of [[ComStar]]. However, further in the future a new Terra Hegemony was created, which gotten the attention of the Clans of Kerensky. Split on how to handle new Hegemony forming in their absence. This book describes the events in the Clan home world after the Star League Defense Forces arrived in the distant Periphery destination. Like the Inner Sphere, things didn't not quite turn out same as they should have in [[canon]].
+
+The book acts as a guide to Clans of the Kapteyn universe, where players may choose create force or roleplaying characters based in this setting. 
+
+*<u>Wiki Note</u>: This is Revised Edition, the content differs greatly from the original book published/downloadable on [[Our Battletech (Website)|OurBattleTech.com]]
+
+==<u>From the back cover</u>==
+''{{quote|The arrival of the Great Destiny over Terra in early 3032 stunned the Terran
+Hegemony. Becoming ever more comfortable in their ability to control events in the Inner Sphere, the Hegemony is now faced with the coming of the Clans.<br><br>Led by the Loyalist faction, the Loremasters of the Clans to the Terran Hegemony have shared much of their people’s history as they seek to fathom out the reality of the Terran Hegemony for themselves and determine if the reborn Hegemony is worthy of its ancient name.<br><br>Field Manual: Clans provides the history and social structures of the Clans of the Kapteyn Universe, ones that though similar to those of canon BattleTech vary in several notable ways – most importantly, the survival of all twenty Clans.<br><br>The Kapteyn Universe is a FanFiction alternate setting for the BattleTech Universe,
+crafted by many hands across 13 years.}}''
+[[File:The Kapteyn Universe (AU Cover Art).PNG|thumb|200px|<u>Part of the Kapteyn Universe AU</u>|link=The Kapteyn Universe]]
+
+==<u>Contents</u>==
+* Credits
+* Introduction
+* Clan History 2821-3035
+** Klondike’s Fire and Supplication’s Peace
+** Pain and Healing
+** Growth and Expansion
+** Exeter’s Curse
+** Close of the Golden Century
+** The Crusaders Rise
+** The Great Debate
+** Dragoon Compromise
+** Alarming News
+** Lead Up to War
+** Preparations for War
+* The Clans - Society
+* Clan Society
+** Preparations for War
+** The Castes
+** Warriors
+** Scientists
+** Merchants
+** Technicians
+** Labourers
+** The Dark Caste
+* The Eugenics Program 
+** Bloodnames
+** Scientist Labnames
+** Number of Bloodnames
+** Earning a Bloodname
+** Bloodheritages and Bloodrights
+* Clan Trials
+** Surkai
+** Trial of Grievance
+** Trial of Possession
+** Trial of Refusal
+** Trial of Bloodright
+** Trial of Blood Founding
+** Trial of Supplication
+** Trial of Absorption
+** Trial of Abjuration
+** Trial of Annihilation
+* The Clans - Government 
+* Clan Government
+** Inter-Clan Government 
+*** The ilKhan
+*** The Loremaster
+*** The Grand Council
+*** The Hall of Khans
+*** The Free Guilds
+** Individual Clan Government
+*** Clan Councils
+*** Clan Halls
+*** Khans
+*** Loremaster
+*** Oathmaster
+*** Other Senior Positions
+*** Bloodname Houses
+*** House Leaders
+*** The Keepers
+*** The Genetic Repositories
+*** Civilian Government
+*** Clan Administration
+* The Clan Military - Tactic
+** The Military
+*** Military Practices
+*** Bidding
+*** Safcon
+*** Deployment
+*** Combat Philosophy
+*** Hegira and Isorla
+** Force Types 
+*** OmniMechs
+*** OmniFighters
+*** Elementals – Battle Armored Infantry
+*** Conventional Forces
+*** Naval Forces
+** The Basics of Clan Military Organization
+*** Points
+*** Stars
+*** Binaries and Trinaries
+*** Clusters
+*** Galaxies
+*** Toumans
+** The ilKhan’s Keshiks
+*** Ebon Keshik
+*** Strana Mechty Keshik
+*** Katyusha Keshik
+*** ilKhan’s Naval Reserve
+** Frontline and Second Line Forces
+*** A Short History of Clan Military Development
+*** Clan Military Development
+*** Line Forces
+*** Garrison Forces
+*** Paramilitary Forces
+** Onmi Designs and Conventions 
+*** OM-Series
+*** O-Series OmniMechs
+*** O2-Series
+*** An Example of the OmniMech: The ''Wolverine''
+* Clan Naval Power - History and Vessels
+** Clan Naval Strength
+*** Clan Naval Upgrades
+*** Clan Naval Evolution
+*** Effects of the Clan’s Naval Arms Race – 3025 to 3032
+** New WarShip Classes
+*** ''Leviathan'' Class Battleship
+*** ''Nightlord'' Class Battleship
+*** ''Conqueror'' Class Battlecruiser
+*** ''Liberator'' Class Cruiser
+*** ''Splendid'' Class Cruiser
+*** ''York'' Class Light Carrier
+*** ''Hatakaze'' Class Destroyer
+*** ''Drake'' Class Destroyer Escort
+*** ''Fredasa'' Class Corvette
+*** ''Carrack'' Class Transport
+* The Clans and their Ambassadors - Overviews and Biographies
+** The Clans and Their Representatives
+*** The Conclave of Loremasters
+* Clan Homeworlds (Map) January 3035
+
+==<u>Notes</u>==
+*The Field Guide was originally published 2013, In February 2024, the book was revised by Matthew "Blacknova" Alexander. This was part of his effort of refreshing the AU and it's completion which stalled decade before.
+
+===<u>Download Links</u>===
+[https://drive.google.com/file/d/1VrEn2TpaYIUc0tgNL35P3wp-9I282ajp/view?usp=drive_link Wiki Backup Copy - Download Link for Field Manual: Clans]
+
+*The book is greatly changed from it's original publication, as index is gone (the one here is close representation of the content without getting into sub articles.
+
+[[Category:Fan Source Books]]
+[[Category:Kapteyn Universe]]
+[[Category:Works by Matt Alexander]]

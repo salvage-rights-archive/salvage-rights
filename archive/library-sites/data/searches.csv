@@ -1,0 +1,114 @@
+site,query,kind,result_count,note
+archive.org,battletech,advancedsearch (metadata+text fields),2716,"http 200, 200 rows read"
+archive.org,mechwarrior,advancedsearch (metadata+text fields),1947,"http 200, 200 rows read"
+archive.org,btech,advancedsearch (metadata+text fields),400,"http 200, 200 rows read"
+archive.org,battlemech,advancedsearch (metadata+text fields),364,"http 200, 200 rows read"
+archive.org,"""custom mech""",advancedsearch (metadata+text fields),12,"http 200, 12 rows read"
+archive.org,"""technical readout"" fan",advancedsearch (metadata+text fields),2,"http 200, 2 rows read"
+archive.org,"""inner sphere"" mech",advancedsearch (metadata+text fields),50,"http 200, 50 rows read"
+archive.org,"""mech design""",advancedsearch (metadata+text fields),28,"http 200, 28 rows read"
+archive.org,"""house rules"" battletech",advancedsearch (metadata+text fields),0,"http 200, 0 rows read"
+archive.org,"""classic battletech""",advancedsearch (metadata+text fields),18,"http 200, 18 rows read"
+archive.org,"""alpha strike""",advancedsearch (metadata+text fields),187,"http 200, 187 rows read"
+archive.org,"""a time of war""",advancedsearch (metadata+text fields),429,"http 200, 200 rows read"
+archive.org,battleforce,advancedsearch (metadata+text fields),31,"http 200, 31 rows read"
+archive.org,aerotech,advancedsearch (metadata+text fields),138,"http 200, 138 rows read"
+archive.org,"""clan invasion""",advancedsearch (metadata+text fields),29,"http 200, 29 rows read"
+archive.org,"""blk"" battletech",advancedsearch (metadata+text fields),0,"http 200, 0 rows read"
+archive.org,"""mtf"" battlemech",advancedsearch (metadata+text fields),0,"http 200, 0 rows read"
+archive.org,heavymetal pro,advancedsearch (metadata+text fields),9,"http 200, 9 rows read"
+archive.org,megamek,advancedsearch (metadata+text fields),2,"http 200, 2 rows read"
+archive.org,"""battletech"" newsletter",advancedsearch (metadata+text fields),5,"http 200, 5 rows read"
+archive.org,"""battletech"" zine",advancedsearch (metadata+text fields),7,"http 200, 7 rows read"
+archive.org,"""battletech"" fanzine",advancedsearch (metadata+text fields),0,"http 200, 0 rows read"
+archive.org,"""rec.games.mecha""",advancedsearch (metadata+text fields),2,"http 200, 2 rows read"
+archive.org,"""fasa"" fan",advancedsearch (metadata+text fields),13,"http 200, 13 rows read"
+archive.org,"""battlespace"" fasa",advancedsearch (metadata+text fields),1,"http 200, 1 rows read"
+archive.org,"""mechwarrior"" rpg adventure",advancedsearch (metadata+text fields),17,"http 200, 17 rows read"
+archive.org,"""battletech"" scenario campaign",advancedsearch (metadata+text fields),4,"http 200, 4 rows read"
+archive.org,"""battletech"" custom unit",advancedsearch (metadata+text fields),18,"http 200, 18 rows read"
+archive.org,"""btech"" design",advancedsearch (metadata+text fields),33,"http 200, 33 rows read"
+zenodo,battletech,api records,0,http 200
+zenodo,mechwarrior,api records,0,http 200
+zenodo,btech,api records,408,http 200
+zenodo,battlemech,api records,0,http 200
+zenodo,custom mech,api records,21507,http 200
+zenodo,inner sphere,api records,126985,http 200
+zenodo,technical readout,api records,197440,http 200
+zenodo,house rules battletech,api records,117490,http 200
+zenodo,megamek,api records,0,http 200
+commons.wikimedia.org,battletech,api search ns=6 (files),-1,http 200
+commons.wikimedia.org,battletech,api search ns=0 (pages),0,http 200
+commons.wikimedia.org,mechwarrior,api search ns=6 (files),-1,http 200
+commons.wikimedia.org,mechwarrior,api search ns=0 (pages),1,http 200
+commons.wikimedia.org,btech,api search ns=6 (files),214,http 200
+commons.wikimedia.org,btech,api search ns=0 (pages),0,http 200
+commons.wikimedia.org,battlemech,api search ns=6 (files),-1,http 200
+commons.wikimedia.org,battlemech,api search ns=0 (pages),0,http 200
+commons.wikimedia.org,custom mech,api search ns=6 (files),1875,http 200
+commons.wikimedia.org,custom mech,api search ns=0 (pages),0,http 200
+commons.wikimedia.org,inner sphere,api search ns=6 (files),24327,http 200
+commons.wikimedia.org,inner sphere,api search ns=0 (pages),30,http 200
+commons.wikimedia.org,technical readout,api search ns=6 (files),-1,http 200
+commons.wikimedia.org,technical readout,api search ns=0 (pages),0,http 200
+commons.wikimedia.org,house rules battletech,api search ns=6 (files),-1,http 200
+commons.wikimedia.org,house rules battletech,api search ns=0 (pages),0,http 200
+commons.wikimedia.org,megamek,api search ns=6 (files),-1,http 200
+commons.wikimedia.org,megamek,api search ns=0 (pages),0,http 200
+arquivo.pt,battletech,textsearch api (full text),340128,"http 200, 73 items read"
+arquivo.pt,mechwarrior,textsearch api (full text),334753,"http 200, 72 items read"
+arquivo.pt,btech,textsearch api (full text),262854,"http 200, 75 items read"
+arquivo.pt,battlemech,textsearch api (full text),10748,"http 200, 58 items read"
+arquivo.pt,custom mech,textsearch api (full text),394815,"http 200, 69 items read"
+arquivo.pt,inner sphere,textsearch api (full text),1436855,"http 200, 58 items read"
+arquivo.pt,technical readout,textsearch api (full text),299156,"http 200, 55 items read"
+arquivo.pt,house rules battletech,textsearch api (full text),27407,"http 200, 60 items read"
+arquivo.pt,megamek,textsearch api (full text),2514,"http 200, 70 items read"
+arquivo.pt,battletech custom mech designs,textsearch api (full text),2767,"http 200, 119 items read"
+arquivo.pt,battletech fan designs mtf,textsearch api (full text),372,"http 200, 112 items read"
+arquivo.pt,battletech house rules,textsearch api (full text),27407,"http 200, 125 items read"
+arquivo.pt,battletech record sheets fan made,textsearch api (full text),4612,"http 200, 118 items read"
+arquivo.pt,mechwarrior rpg fan adventure,textsearch api (full text),36616,"http 200, 142 items read"
+arquivo.pt,battletech campaign fan scenarios,textsearch api (full text),3607,"http 200, 134 items read"
+arquivo.pt,battletech newsletter club,textsearch api (full text),5490,"http 200, 126 items read"
+arquivo.pt,btech homebrew mech,textsearch api (full text),1325,"http 200, 105 items read"
+arquivo.pt,battletech heavymetal pro files,textsearch api (full text),117,"http 200, 102 items read"
+arquivo.pt,battletech blk unit files,textsearch api (full text),1442,"http 200, 107 items read"
+arquivo.pt,battletech aerotech custom fighters,textsearch api (full text),180,"http 200, 123 items read"
+arquivo.pt,battletech fan fiction mech designs,textsearch api (full text),2442,"http 200, 120 items read"
+arquivo.pt,classic battletech homebrew rules,textsearch api (full text),4055,"http 200, 110 items read"
+arquivo.pt,battletech tournament scenario pack,textsearch api (full text),4503,"http 200, 130 items read"
+arquivo.pt,mechwarrior 3rd edition fan,textsearch api (full text),7997,"http 200, 142 items read"
+web.archive.org,members.aol.com/btech*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,members.aol.com/battletech*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,members.aol.com/mechwarrior*,CDX prefix,73,73 not already archived by other agent
+web.archive.org,members.aol.com/mechs*,CDX prefix,2,2 not already archived by other agent
+web.archive.org,members.aol.com/btmech*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,members.aol.com/mechwar*,CDX prefix,86,86 not already archived by other agent
+web.archive.org,members.aol.com/btcustom*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,members.aol.com/bt*,CDX prefix,300,300 not already archived by other agent
+web.archive.org,olenegorsk.murman.ru/bt/*,CDX prefix,211,211 not already archived by other agent
+web.archive.org,battletechlive.wordpress.com/*,CDX prefix,300,300 not already archived by other agent
+web.archive.org,blog.firedrake.org/tags/battletech/*,CDX prefix,2,2 not already archived by other agent
+web.archive.org,www.angelfire.com/*/btech*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,angelfire.com/ca/btech*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,www.tripod.com/btech*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,btech.tripod.com/*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,battletech.tripod.com/*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,mechwarrior.tripod.com/*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,btech.freeservers.com/*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,battletech.freeservers.com/*,CDX prefix,3,3 not already archived by other agent
+web.archive.org,btech.fortunecity.com/*,CDX prefix,0,0 not already archived by other agent
+web.archive.org,battletech.fortunecity.com/*,CDX prefix,0,0 not already archived by other agent
+loc.gov,battletech,national library / archive check,29,http 200
+loc.gov,mechwarrior,national library / archive check,0,http 200
+chroniclingamerica.loc.gov,battletech (1836-1963 newspapers),national library / archive check,-1,http 200; page is JS-rendered or needs an API key (not countable)
+archive.softwareheritage.org,battletech (origin search),national library / archive check,-1,http 200; page is JS-rendered or needs an API key (not countable)
+archive.softwareheritage.org,megamek (origin search),national library / archive check,-1,http 200; page is JS-rendered or needs an API key (not countable)
+gallica.bnf.fr,battletech (SRU),national library / archive check,-1,http 403; page is JS-rendered or needs an API key (not countable)
+catalog.hathitrust.org,battletech (catalog),national library / archive check,-1,http 403; page is JS-rendered or needs an API key (not countable)
+en.wikisource.org,battletech,national library / archive check,0,http 200
+commons.wikimedia.org,"battletech (ns=6, fixed parse)",national library / archive check,-1,http 200; page is JS-rendered or needs an API key (not countable)
+commons.wikimedia.org,"btech (ns=6, fixed parse)",national library / archive check,-1,http 200; page is JS-rendered or needs an API key (not countable)
+api.osf.io,battletech (title),national library / archive check,0,http 200
+trove.nla.gov.au,battletech,national library / archive check,-1,http 200; page is JS-rendered or needs an API key (not countable)

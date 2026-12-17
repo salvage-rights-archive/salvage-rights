@@ -1,0 +1,54 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Emerson_Howe
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-06-01T22:21:59Z)
+TITLE: Emerson Howe
+
+
+{{InfoBoxCharacter
+|image1=[[File:EmersonHowe.png]]
+|caption1=
+|title1=
+|aliases=
+|age=
+|date_of_birth=4 March 3123
+|died=
+|homeworld={{Sarna|Quatre_Belle|Quatre Belle}}
+|relatives=
+|gender=Male
+|phenotype={{Sarna|Trueborn}} MechWarrior<br/><small>(Seigel-Howe lineage)</small>
+|height=1.85 meters
+|weight=
+|eye_color=Brown
+|hair_color=Brown
+|profession=Clan {{Sarna|MechWarrior_(pilot)|MechWarrior}}
+|political_affiliations=*{{Sarna|Raven_Alliance|Raven Alliance}}
+**{{Sarna|Clans|Clan}} {{Sarna|Clan_Snow_Raven|Snow Raven}}
+***{{Sarna|Howe_(Bloodname)|Howe}} {{Sarna|Bloodhouse}}
+*{{Sarna|Star_League_(3151—)|Star League}} <small>(3151—)</small>
+|organization=*Gamma Three {{Sarna|Sibko|''Sibko''}}<br/><small>(3133—3141)</small>
+*{{Sarna|Clan_Snow_Raven_Touman|Clan Snow Raven ''touman''}} <small>(3141—)</small>
+|unit=*{{Sarna|Beta_Galaxy_(Clan_Snow_Raven)|Beta Galaxy}}
+**12th Raven Striker Cluster
+|formation=Bravo {{Sarna|Trinary}}
+|position/rank=*Sibcadet <small>(3133—3141)</small>
+*{{Sarna|Star_Commander|Star Commander}}<br><small>(3141—3146)</small>
+*{{Sarna|Star_Captain|Star Captain}} <small>(3146—)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Vapor_Eagle_(Goshawk)|''Vapor Eagle''}} 3 <small>(3138—3141)</small>
+*''{{Sarna|Linebacker}}'' E <small>(3141—3144)</small>
+*{{Sarna|Black_Python_(Viper)|''White Raven''}} "Razorbeak" <small>(3144—)</small>
+|mrbc_career_rating=
+}}
+'''Star Captain Emerson Howe''' was a {{Sarna|Trueborn}} {{Sarna|MechWarrior_(pilot)|MechWarrior}} of {{Sarna|Clans|Clan}} {{Sarna|Clan_Snow_Raven|Snow Raven}} and the {{Sarna|Raven_Alliance|Raven Alliance}} during the mid-32nd century, and the commander of Bravo {{Sarna|Trinary}} of Clan Snow Raven {{Sarna|Beta_Galaxy_(Clan_Snow_Raven)|Beta}} {{Sarna|Galaxy|Galaxy's}} Twelfth Raven Striker {{Sarna|Cluster}} from 3146 onward. A hardline traditionalist, Emerson viewed his Clan's modest treatment of their Outworlder allies as a regrettable but at one point necessary weakness which had long since outlived that previous necessity. As such, upon earning his {{Sarna|Bloodname}} in 3145 he would almost immediately become an outspoken supporter of the agenda of the {{Sarna|Sukhanov_(Bloodname)|Sukhanov}} {{Sarna|Bloodhouse}} with regards to the Snow Ravens' internal political affairs, with that agenda being centered around a plan to fully subjugate the people of the former {{Sarna|Outworlds_Alliance|Outworlds Alliance}} and remold the entire nation to adhere to the framework of Clan society.
+
+==BattleMechs==
+During his tenure as a ''{{Sarna|sibko}}'' cadet, Emerson was assigned to a {{Sarna|Vapor_Eagle_(Goshawk)|''Vapor Eagle''}} 3, the mobility characteristics of which he became extremely fond of over time. However, following his {{Sarna|Trial_of_Position|Trial of Position}} and the 12th Raven Strikers' successful {{Sarna|Ransom|ransoming}} of Emerson into their ranks, he found himself assigned to a ''{{Sarna|Linebacker}}'' {{Sarna|OmniMech}}, which he would come to typically equip in the E configuration. While Emerson appreciated the speed characteristics of this machine as well as the privilege of having been granted an OmniMech directly out of ''sibko'' training, he disliked the ''Linebacker's'' lack of jump capability and oft-maligned pod space limitations.
+
+In 3144, when Beta Galaxy received resupply following their capture of {{Sarna|Sterlington}} and {{Sarna|Kirbyville}} for the Raven Alliance, Emerson won the right to pilot a freshly-delivered {{Sarna|Black_Python_(Viper)|''White Raven''}} BattleMech. Despite this machine's lack of OmniTechnology and a slight decrease in top speed compared to the ''Linebacker'', Emerson quickly found himself enamored with the ''White Raven's'' potent laser-centric loadout and agile handling characteristics, and proved himself to be deadly proficient in its usage in a number of trials and operations in the years following his acquiring of it, even winning himself the Howe Bloodname and the rank of Star Captain while at its controls.
+
+Given his potent piloting prowess at the ''White Raven's'' helm, it was assumed that Emerson was sure to be offered a chance to pilot a {{Sarna|War_Crow|''War Crow''}} after the Snow Ravens unveiled it in 3145. Intended to become the new premier heavy OmniMech of the Snow Raven ''touman''. the ''War Crow'' was based heavily upon the ''White Raven'', sharing a similar armor profile and roughly identical speed and jump performance to Emerson's beloved machine. However, in light of Emerson's opposition to the political agenda of Snow Raven {{Sarna|Khan}} {{Sarna|Sterling_McKenna|Sterling McKenna}} since earning his Bloodname, it was hoped by Beta Galaxy {{Sarna|Galaxy_Commander|Commander}} {{Sarna|Grady_Magnus|Grady Magnus}}, a fervent supporter of Khan McKenna, that withholding the new OmniMech from Emerson would motivate him to fall in line. Unfortunately for Magnus, Emerson was in truth entirely content to continue piloting his trusty ''White Raven'', feeling little need nor desire to exchange it.
+
+[[Category:Characters]]
+[[Category:Clan Warriors]]
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

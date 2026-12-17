@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Starseeker_Heavy_ASF_(WoW:TFM)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-09-20T14:28:21Z)
+TITLE: Starseeker Heavy ASF (WoW:TFM)
+
+[[File:Starstreaker Heavy Aerospace Fighter (Craiyon AI).png|thumb|300px]]
+{{InfoBoxASFCustom
+| image = 
+| name = '''''Starseeker'''''
+| designer = monbvol
+| manufacturer = Ulsop Robotics, [[Terra]]
+| model = Mk 39-007
+| Class = Heavy
+| Tech Base = Inner Sphere (Dark Age Era)
+| Introduced = 3134
+| mass = 75 tons
+| structural integrity = SI: 7<br><br><u>Armor Layout</u> (Ferro-Aluminum):<br><br><u>Nose</u>: 81<br><u>Wings (L/R)</u>: 62/62<br><u>Aft</u>: 54 
+| frame = ???
+| power plant = 300 XLFE
+| Fuel = 480, 5 tons
+| armament = 
+*2x [[ER Large Laser]]s 
+*5x [[Medium Pulse Laser]]s
+*2x [[Anti-Missile System]]s
+| communications system = Unknown
+| tracking & targeting system = Unknown
+| heat sinks = 22 [[Double Heat Sink]]s
+| BV (1.0) = ???
+| BV (2.0) = 1,777
+}}
+
+
+==<u>Description</u>==
+
+The '''Starseeker''' is Heavy Aerospace Fighter built for Director-General Helena Cameron, for her AI-driven fleet. Unlike many assets, the ''Starseeker'' is a human-manned fighter.
+All-purpose spacecraft, designed the Star League-In-Exile.
+
+==<u>Weapons and Equipment</u>==
+
+Principally designed as a front line aerospace fighter duration, the manned craft powered by a 300-rated Extra-Light Fusion engine, giving it the thrust to keep up with many of the fleet assets and their enemies. Protecting it's airfame in course of battle, the ''Starseeker'' is laden with 14.50 tons of Ferro-Aluminum, with on the nose.
+
+The fighter craft's primary long range weaponry comes from a pair nose mounted Extend-Range Large Lasers, with five Medium Pulse Lasers once the fighter get into [https://en.wikipedia.org/wiki/Dogfight dogfighting range]. With pair of pulse lasers in each wing, with a single rear laser pointed aft.  
+
+Other equipment includes; Ballistic Anti-Missile System, mounted in main fuselage, with Guardian ECM Suite disrupting advance tracking on targeting and sensors, while the fighter houses [[Active Probe]] detect hidden enemy units on ground and in space.
+
+==<u>Game Stats Breakdown</u>==
+Tech Rating:       Tech Rating: E/X-X-X-D<br>
+Total Cost:        11,692,656 C-Bills (BV2)<br>
+Battle Value:      1,777 (BV2)<br>
+
+==Notes==
+*Fighter was conceived as part of number of assets for the fan story [[Weapons of War Saga: The Final March]], which was [https://bg.battletech.com/forums/index.php/topic,80855.msg1960183.html#msg1960183 posted on official BattleTech forums for fan created Aerospace Fighters]
+
+==References==
+<references/> 
+
+[[Category:AeroSpace FightersCustom|Starseeker Aerospace Fighter]]
+[[Category:Works by monbvol]]

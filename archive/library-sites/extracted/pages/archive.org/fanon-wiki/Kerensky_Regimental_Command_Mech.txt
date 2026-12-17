@@ -1,0 +1,65 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Kerensky_Regimental_Command_Mech
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-07-02T01:24:30Z)
+TITLE: Kerensky Regimental Command Mech
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Kerensky Regimental Command Mech (by Igalimax).jpeg|320px]]
+| name = <u>'''''Kerensky''''' Command Assault BattleMech</u>
+| designer = DraconisKnight567
+| manufacturer = Custom Build
+| year of production = 3050
+| model = KRE-N5Y
+| class = Assault
+| mass = 100 tons
+| chassis = Endo-Steel Chassis
+| armor = '''Standard Armor''' w/CASE<br> <u>Head</u>: 9<br> <u>CT/CTR</u>: 47/15<br> <u>LT/RT/LTR/RTR</u>: 32/10<br> <u>Arms</u>: 34<br> <u>Legs</u>: 42
+| engine = Rated 300 Fusion Engine<br>Double Heat Sinks: 10 
+| speed = Cruising Speed: 32.4 kph <br> Maximum Speed: 54 km/h
+| jumpjets = Custom Jump Jets <br> Range = 90 Meters
+| armament =
+*1x [[Gauss Rifle]]
+*1x [[ER PPC]]
+*2x [[SRM-4]] 
+*1x [[TAG]]
+| BV (1.0) = ???
+| BV (2.0) = 2,353
+}}
+
+==Description==
+The '''KRE-N5Y "''Kerensky''" Regimental Command Mech''' is unique Assault weight BattleMech, designed specified by Mercenary MechWarrior Arthur Branstetter of the ''7th Martian Fusiliers'', he designed this custom machine as Regiment Command BattleMech. Intended guide troops and direct artillery fire from this unique command 'mech. With years study and planning, Arthur had made a 'mech with SLDF specifications, to be the end all be all of command mechs. A Battlemech that even a novice tactician could pilot and still out compete the competition. This was the result.
+
+This is a late Succession Wars era's Renaissance period design which was built with recovered [[lostech]]. It was created by DraconisKnight567, for his RPG Group's Campaign, ''7th Martian Fusiliers''. He has granted permission to have the mech and it's stats posted on the wiki.
+
+==History==
+===<u>Background</u>===
+Arthur Branstetter had always idolize [[General Kerensky|Aleksandr Kerensky]] since childhood, he would join a bunch of [[SLDF]] descendant Inner sphere mercenaries. After hearing stories about the SLDF, about their mission and about Kerensky, Arthur would decide that he wanted to emulate the man. For all the good and bad that would do him, impressionable child he was at the time. So he honed his mind for command, he sought to learn as much as he could about mechs so he could be part of the design process for new ones, he trained as a [[Mechwarrior]] to be the best he could possibly be.  He would commission the construction of the Kerensky.<br>
+
+==<u>Armament and Equipment</u>==
+Long range direct fire support weapons to keep it in the back lines, it utilizes best fire support weapons afforded. In it's left arm is mounted Gauss Rifle with tons of ammo in side torso and fitted to the right arm ER PPC.  The design has twin 4-tubed SRMs, one mounted each side torso to help deal with things up close if needed. Two tons of ammunition is allotted to the launcher to allow optional ammo load outs, while ammunition is protected by [[CASE]].
+
+The design is protected 19.5 tons of Standard Armor, while additional protection comes in the form of it's ECM running on ECCM mode to keep comms lines open. In concert with with it's Command Console, the mech is tied in 7 tons of communication equipment and a battle computer to run a two man battlefield head quarters. [[TAG]] to provide fire support from artillery as needed, Jump jets for some mobility, an Active probe to help keep them maximally aware of what's going on the battlefield around them.
+
+==<u>Design Quirks</u>==
+*Battle Computer
+*Multi-Trac
+*Improved Communications
+*Difficult to Maintain
+*Difficult to Eject
+*Hard to Pilot
+*Cramped Cockpit
+
+==<u>Notes</u>==
+*Cost: 12,263,000 C-bills
+*Tech Rating: E/X-X-E-D
+*Role: Command Mech
+
+==Download Links==
+*[https://drive.google.com/file/d/1W-N_g5H6YMsS7NmtOkZDVyndQCK49ydl/view?usp=drive_link MegaMek File for the KRE-N5Y Kerensky]
+*[https://drive.google.com/file/d/1JFxi2DL7GEN0CVlVeFJnh0jF-P9tUZIN/view?usp=drive_link Record Sheet for the KRE-N5Y Kerensky]
+==External Links==
+*[https://www.reddit.com/r/battletech/comments/1locn8t/the_kren5y_kerensky_regimental_command_mech/ Reddit Profile for the Kerensky]
+
+==References==
+<references/>
+[[Category:Works by DraconisKnight567|Kerensky]]
+[[Category:BattleMechsCustom|Kerensky]]

@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Drake's_Renegades
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-07T02:42:20Z)
+TITLE: Drake's Renegades
+
+{{SarnaFanon}}
+[[Image:DrakesRenegadesInsig.jpg|thumb|right|380x380 px|Insignia of Drake's Renegades]]
+{{infoBoxMercUnit
+| image        = 
+| unitname     = Drake's Renegades
+| year         = <nowiki>3087 (??)</nowiki>
+| commander    = Lieutenant Drake Martin
+| jumpships    = No
+| dropships    = No
+| aero         = No
+| armor        = Yes
+| infantry     = Yes
+| subunitname1 = The Renegades
+| subunitloc1  = Wasat
+| subunitexp1  = Green
+}}
+
+== Unit History ==
+The genesis of the '''the Renegades''' lies with its commander Drake Martin.
+
+===Wasat===
+The chaos of the collapse of the [[Free Worlds League]] has allowed a lot of chaos across border worlds like Wasat.<br>
+ 
+Serving as the assault lance of [[Branson's Irregulars]], they are assisting the ''Wasat Militia'' in stabilizing the planet.
+
+==Unit Notes==
+the unit is a [[Lance|lance-sized]] unit of [[BattleMech]]s:
+
+<u>Unit Composition</u><br> 
+*Warhammer
+*Jagermech
+*Hatchetman
+*Legionnaire, LGN-3X
+
+----
+*; Unit note : Original creator of this unit was sarna.net User Dielgore - 19:07, 10 July 2009 (UTC)
+[[Category:Fan Mercenary Commands|Drake's Renegades]]
+[[Category:Works by Dielgore|Drake's Renegades]]

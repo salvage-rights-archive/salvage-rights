@@ -1,0 +1,64 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Victoria_Mors_Judicium_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-04-10T20:48:33Z)
+TITLE: Victoria Mors Judicium (Scenario Book)
+
+[[File:Victoria Mors Judicium (Cover Art).PNG|frameless|right|300px]]
+{{InfoBoxProduct
+| image               = 
+| name                = '''Victoria Mors Judicium'''
+| type                = Scenario Book
+| author              = Leevizer 
+| development         = 
+| primarywriting      = 
+| pages               = 17
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/15j3CmE3-Q5EYoUcHnDIiEH9Gi2GbAs3R/view?usp=drive_link Download Link]
+| year                = March, 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = [[Clan Invasion Era|Late Clan Invasion]]
+| timeline            = 3054
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Victoria Mors Judicium''' is a Fan-Made created scenario book written by Leevizer. This a tabletop playable scenario that shows player lances which fought one another. While the results of original scenario are published, players are encouraged game out this scenario for themselves and enjoy battle for themselves
+
+<u>Summary</u>: After the [[Battle of Tukayyid]] with a Inner Sphere victory, the [[Great Houses]] began preparing for resumption of [[Clan Invasion]].  However, its not to say there are not other "minor issues" causing problems.  In 3054, one such these "minor issues" emerged became issue for the [[Capellan Confederation]].  A pirate band lead by ''Victoria Mors'', whom had been taking advantage of focus of the invasion to wreck havoc between Confederation to the [[Magistracy of Canopus]].  CCAF has contracted a minor Mercenary company route out the troublesome pirates.
+
+The book was designed using the [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.  The book also can be used with [https://www.sarna.net/wiki/Chaos_Campaign Chaos Campaign] / [https://www.sarna.net/wiki/Warchest_Point_System Warchest Points system], the scenario is design for [[lance]] size forces.
+
+==<u>Contents</u>==
+* Conflict Background
+* Combatants
+** Victoria's Pirate Band / Character Profiles
+** Cyrus's Suppressors / Character Profiles
+* Game Information<br>(Select Map & Scenario Rules)
+** Battle Report
+*** Splitting Up
+*** To the Victor, The Poils
+*** Desperation on Both Sides
+*** A Running Retreat and the Pirates Revenge
+* End Results
+* Aftermath
+
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/1cmDW1bHL02XX803KaI-m2Yf0S25pRlTq/view?usp=drive_link Author's Download Link]<br>
+*[https://drive.google.com/file/d/1J0U2dK0vDrVJaGhpgQp37B1OqzkWgTFm/view?usp=drive_link Wiki's Backup Copy]
+
+==References==
+*[https://www.reddit.com/r/battletech/comments/1j5n48a/my_newest_battle_report_featuring_an/ Original Reddit post of Victoria Mors Judicium ]
+
+[[Category:Fan Source Books|Through the Jaws of Defeat]]
+[[Category:Works by Leevizer|Through the Jaws of Defeat]]
+[[Category:Scenario Books|Through the Jaws of Defeat]]

@@ -1,0 +1,54 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Xavier_Mikhailov
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-10-30T15:17:50Z)
+TITLE: Xavier Mikhailov
+
+{{InfoBoxCharacter
+|image1=[[File:Mikhailov.png|300px]]
+|caption1=
+|title1=Xavier Santiagovich Mikhailov
+|aliases=
+|age=
+|date_of_birth=11 February 2985
+|died=4 August 3039
+|homeworld={{Sarna|Menkalinan}}
+|relatives=*Santiago Mikhailov <small>(father)</small>
+*Frederica Mikhailova <small>(mother)</small>
+*Yǎzhù Wǔ-Mikhailova <small>(spouse)</small>
+*[[Xīfēng Mikhailova-Zhuāng]] <small>(daughter)</small>
+|gender=Male
+|phenotype=
+|height=1.86 meters
+|weight=
+|eye_color=Hazel
+|hair_color=Brown
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}} <small>(3023—3039)</small>
+|political_affiliations={{Sarna|Capellan_Confederation|Capellan Confederation}} <small>(openly from 2995—3023, covertly from 3023—3039)</small>
+|organization=*{{Sarna|Warrior_House_Orders|Warrior House Orders}} <small>(2995—3015)</small>
+**{{Sarna|Warrior_House_Dai_Da_Chi|Warrior House Dai Da Chi}} <small>(2995—3015)</small>
+*{{Sarna|Capellan_Confederation_Armed_Forces|Capellan Confederation Armed Forces}} <small>(3015—3023)</small>
+**{{Sarna|Death_Commandos|Death Commandos}} <small>(3015—3023)</small>
+*{{Sarna|Maskirovka|Maskirovka Directorate}} <small>(3023—3039)</small>
+**Capellan Operations Branch <small>(3023—3039)</small>
+***Covert Operations Department <small>(3023—3039)</small>
+*[[Mikhailov's Musketeers]] <small>(3023—3039)</small>
+|unit=
+|formation=
+|position/rank=
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Vindicator|VND-1R ''Vindicator''}} <small>(3001—3005)</small>
+*{{Sarna|Warhammer|WHM-6L ''Warhammer''}} <small>(3005—3023)</small>
+*{{Sarna|Marauder|MAD-2R ''Marauder''}} "Bái Sùzhēn" <small>(3023—3039)</small>
+|mrbc_career_rating=Elite
+}}
+'''Xavier Mikhailov''' was a veteran {{Sarna|MechWarrior_(pilot)|MechWarrior}} and {{Sarna|Mercenary|mercenary}} hailing from the {{Sarna|Capellan_Confederation|Capellan Confederation}}, and the founder of the [[Mikhailov's Musketeers]] mercenary company. Raised in the {{Sarna|Warrior_House_Orders|warrior}} traditions of {{Sarna|Warrior_House_Dai_Da_Chi|House Dai Da Chi}}, Mikhailov had served in some of the most prestigious units in the entire Confederation, until a supposed falling out with one of his commanders in 3023 led to his apparent unceremonious discharge from the elite {{Sarna|Death_Commandos|Death Commandos}}, after which he and a few loyal comrades founded Mikhailov's Musketeers as a way to continue putting their martial prowess to use with fewer restrictions. In truth, Mikhailov had been recruited by the {{Sarna|Maskirovka}}, and the Musketeers were nothing more than a means to exert the will of the Capellan state in regions far abroad across the {{Sarna|Inner_Sphere|Inner Sphere}}.
+
+==BattleMechs==
+==="Bái Sùzhēn"===
+[[File:BaiSuzhen.png|thumb|250px|left|"Bái Sùzhēn" deployed against the LCAF during the Fourth Succession War in 3027.]]
+"Bái Sùzhēn" (Traditional Chinese: 白素貞), named for the [[wikipedia:Bai Suzhen|titular snake spirit]] from the Chinese fable [[wikipedia:Legend of the White Snake|''Legend of the White Snake'']], was the MAD-2R ''Marauder'' piloted by Mikhailov during his tenure as the commander of the Mikhailov's Musketeers mercenary outfit. Only the MechTechs of the Musketeers were permitted with the knowledge of the machine's true capabilities; to outsiders, the 'Mech was presented as simply a standard MAD-3R model that Mikhailov had supposedly purchased off of the open market after his discharge from the CCAF. Yet there was in fact a small grain of truth to this: "Bái Sùzhēn" was indeed originally a MAD-3R ''Marauder'', purchased from {{Sarna|McCarron's_Armored_Cavalry|McCarron's Armored Cavalry}} by the Maskirovka, before being upgraded at great expense into a close analogue of the {{Sarna|Star_League|Star League}}-era MAD-2R. Done as one of a series of moves made to ensure the combat superiority of the Musketeers, the upgrade made use of some of the most valuable {{Sarna|LosTech|LosTech}} still present in the arsenals of the Capellan state at the time, including a pair of coveted {{Sarna|Extended-Range_Particle_Projector_Cannon#Kinslaughter_H-Class|Kinslaughter H-Class}} {{Sarna|Extended-Range_Particle_Projector_Cannon|ER PPCs}}.
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Mikhailov's Musketeers]]
+[[Category:Works by Anonymous ONI agent]]

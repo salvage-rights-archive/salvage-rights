@@ -1,0 +1,31 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Tsar
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-11-14T04:29:00Z)
+TITLE: Tsar
+
+
+  {{InfoBoxBattleMechCustom
+     |name = Tsar
+ |designer = Jokebox1996Advanced
+ |manufacturer = Kesco Heavy Industries
+ |model = TSR-1A
+ |class = Assault
+ |cost = 20,500,000
+ |mass = 100 Tons
+ |chassis = Endo Steel
+ |armor = Ferro Fiberous
+ |engine = 26-Ton XL Fusion Engine
+ |speed = 60 KM/H
+ |jumpjets = None
+ |armament =  2x Light PPC
+  4x Medium Pulse Laser
+  1x Heavy Guass Rifle
+  2x Clan LRM-20
+ |BV (2.0) = 2,500}}
+  Hello Im Jokebox1996Advanced if you have any questions please tell me about it in the talk page.
+==Description==
+The Tsar is an Inner-Sphere 100 ton Assault Battlemech developed during the Clan Invasion. The mech' is notable for its use of Clan Technology. Its apperance is quite odd, being slender and very tall and wide. Despite its odd apperance it manages to pack 20 tons of Ferro-Fiberous Armor onto its slender frame. Inside it has 16 Double heat sinks to keep it cool. It also mounts a 26 ton XL Fusion Engine that gives it a moderate top speed of 60 KM/H. This fierce mech was known to be able to fight toe to toe with even the strongest clan Mech's.
+==Armament==
+The Tsar mounts a blistering array of weapons, the designers goal was to give the mech power at any range. For long range engagements it has 2x Light PPC's in its Left arm and 2x Clan LRM-20's in its upper torso , For medium range engagements it has a single Heavy guass Rifle in its right arm that is Murderous at 500km or less,and for a close range punch it has 4x Medium Pulse Lasers on its lower torso which melt infrantry and mechs alike. Although not equiped with Jump Jets it has provisions for after market installation.
+==Refrences==
+Fan Made Mech
+[[Category:BattleMechsCustom]]

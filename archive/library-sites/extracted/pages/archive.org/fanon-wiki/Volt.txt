@@ -1,0 +1,43 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Volt
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-02-16T00:36:46Z)
+TITLE: Volt
+
+{{InfoBoxBattleMech
+|image=
+|name=Volt
+|manufacturer=[[Shockers|Shockers Merc. Co.]]
+|model= Prime
+|class= Colossal
+|cost= 35,416,750 C-bills
+|mass= 135
+|chassis=
+|armor= Experimental Carbon Endo Steel
+|engine= Dual [http://www.sarna.net/wiki/Consolidated_360_XL Consolidated 360 XL] Fusion
+|speed=65
+|jumpjets= Dual 3 JF Standard
+|armament=
+*4x [http://www.sarna.net/wiki/Gauss_Rifle Gauss Rifle]
+*2x [http://www.sarna.net/wiki/Heavy_Gauss_Rifle Heavy Gauss Rifle]
+*2x [http://www.sarna.net/wiki/Heavy_Large_Laser Heavy Large Laser]
+*2x [http://www.sarna.net/wiki/Large_Pulse_Laser Large Pulse Laser]
+*2x [http://www.sarna.net/wiki/Hypervelocity_Autocannon/10 Hypervelocity Autocannon/10]
+*2x [http://www.sarna.net/wiki/Heavy_PPC Heavy PPC]
+*6x [http://www.sarna.net/wiki/Machine_Gun Gatling Gun 20mm]
+*1x [http://www.sarna.net/wiki/Streak_SRM-6 Streak SRM-6]
+*1x [http://www.sarna.net/wiki/LRM-10 LRM-10]}}
+
+==Description==
+
+The Volt was intended to become the main 'Mech of the [[Shockers|Shockers Mercenaries]]. The slower assault design serves as a excellent platform large weapons. The Volt is built on a lightweight Foundation Type 220 [http://www.sarna.net/wiki/Endo_Steel Endo Steel] chassis that is capable of supporting the Volt's massive weapons payload and armor while weighing half as much as a standard chassis. To power this massive 'Mech, Dual [http://www.sarna.net/wiki/Consolidated_360_XL Consolidated 360 XL Fusion Engines] give the Volt a top speed of 65 km/h. The Volt is protected by twenty-two and a half tons of Experimental Carbon Endo Steel, giving it almost as much armor as the entire mass of some light 'Mechs. The Volt has [http://www.sarna.net/wiki/CASE CASE] in both of its side torsos to protect it from secondary damage if one of the [http://www.sarna.net/wiki/Heavy_Gauss_Rifle Heavy Gauss Rifles] are damaged. Finally, for protection from enemy electronic warfare systems, the Volt has an [http://www.sarna.net/wiki/Angel_ECM_Suite Angel ECM Suite]. For ease of commanding, the Volt has a [http://www.sarna.net/wiki/C3_Command_Unit C3 Command Unit].
+
+==Armament==
+
+Made on the heaviest chassis available, the ''Volt'' sports two of what was the [http://www.sarna.net/wiki/Lyran_Alliance Lyran Alliance]'s newest weapon in the early 3060s, the [http://www.sarna.net/wiki/Heavy_Gauss_Rifle Heavy Gauss Rifle]. The largest non-artillery weapon in existence, also four smaller [http://www.sarna.net/wiki/Gauss Rifle Gauss Rifle] that can strip off a ton of armor at the range of six hundred and sixty meters, though they do not have a lot of ammunition, so [http://www.sarna.net/wiki/MechWarrior (pilot) MechWarrior] must be sparing with their shots.
+The [http://www.sarna.net/wiki/Hypervelocity_Autocannon/10 Hypervelocity Autocannon/10] can deal an immense amount of damage very quickly. Eight tons of ammunition for each keep the weapons in good supply.
+These are backed up by two [http://www.sarna.net/wiki/Heavy_Large_Laser Heavy Large Laser], a pair of [http://www.sarna.net/wiki/Large_Pulse_Lasers Large Pulse Lasers], and a [http://www.sarna.net/wiki/Streak_SRM-6 Streak SRM-6] for close-range work. An additional pair of [http://www.sarna.net/wiki/Heavy_PPC Heavy PPC] add to the already huge arsenal. Also six [http://www.sarna.net/wiki/Machine_Gun Gatling Gun 20mm] can take out infantry in no time.
+To aid in heat dissipation, the primary configuration incorporates four additional clan heat sinks.
+A [http://www.sarna.net/wiki/Bloodhound_Active_Probe Bloodhound Active Probe] helps is hard battle situations.
+
+==Alternate Configurations==
+[[Category:BattleMechsCustom]]
+[[Category:Works by Shockeray]]

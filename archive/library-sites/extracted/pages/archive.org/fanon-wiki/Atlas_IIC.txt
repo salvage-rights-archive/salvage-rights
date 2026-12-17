@@ -1,0 +1,25 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Atlas_IIC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2018-07-16T03:34:27Z)
+TITLE: Atlas IIC
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom|image = [[Image:Atlas-IIC.jpg|191px]]|name = Atlas IIC|designer = Unknown|manufacturer = Unknown|model = AS7-IIC|class = Assault|mass = 100 tons|chassis = Foundation Type 10X|armor = Ferro Fibrous|engine = Clan XL-400|speed = 64.8 km/h|jumpjets = None|armament =*1x Clan [http://www.sarna.net/wiki/Ultra_AC/20 Ultra AC/20]
+*2x Clan [http://www.sarna.net/wiki/LRM-10 LRM-10]
+*1x Clan [http://www.sarna.net/wiki/Streak_SRM-6 Streak SRM-6]
+*4x Clan [http://www.sarna.net/wiki/ER_Medium_Laser ER Medium Laser]|BV (1.0) = ???|BV (2.0) = 2,270}}
+
+==Description==
+Like many of the other platforms assimilated by the [http://www.sarna.net/wiki/Clans Clans], the ''[http://www.sarna.net/wiki/Atlas_(Battlemech) Atlas]'' was a proven weapons platform that had performed its role on the battle field admirably. But much more than this, it was truly iconic of the Inner Sphere. It was for this cause [http://www.sarna.net/wiki/Clan_Ghost_Bear Clan Ghost Bear] scientists were put to the task of assimilating this icon into their arsenal.
+
+While most of the enhancements were weapons upgrades, the reduced size and weight of clan weapons and armor made it possible to install a larger [http://www.sarna.net/wiki/Fusion_Engine_-_XL XL-400] power plant. This has made the ''Atlas IIC'' a bit faster, giving it the ability to keep up with the majority of other BattleMechs.
+
+==Armament==
+<br />The first order of business in assimilating the ''Atlas'' was to replace its dated weapons systems. The [http://www.sarna.net/wiki/Clans Clans] replaced the [http://www.sarna.net/wiki/AC-20 AC/20] with an [http://www.sarna.net/wiki/Ultra_AC-20 Ultra AC/20], the [http://www.sarna.net/wiki/Medium_ Laser Medium Lasers] were replaced with [http://www.sarna.net/wiki/ER_Medium_Laser their Extended-Range counterparts], and the [http://www.sarna.net/wiki/SRM-6 SRM-6] was replaced with a [http://www.sarna.net/wiki/Streak_SRM-6 Streak SRM-6]. The [http://www.sarna.net/wiki/LRM-20 LRM-20] was replaced with a pair of Clan-spec [http://www.sarna.net/wiki/LRM-10 LRM-10 Missile systems].
+
+The design is now protected with 15.5 tons of [http://www.sarna.net/wiki/Ferro-Fibrous Ferro-Fibrous] armor. To deal with heat, the clans installed twenty three [http://www.sarna.net/wiki/Double_Heat_Sink double heat sinks].
+
+==Variants==
+<br />Configurations<br />* AS7-IIC-2 - This variant of the ''Atlas IIC'' was designed in cooperation between [http://www.sarna.net/wiki/Clan_Ghost_Bear Clan Ghost Bear] and [http://www.sarna.net/wiki/Clan_Coyote Clan Coyote]. It was an attempt to give the BattleMech more punch at longer ranges, without giving up fire power at closer ranges. The design met its goal with the installation of two Gauss Rifles and two ATM 6's firing ER ammunition. This mach-2 design however lacks the same fire power of the Prime model. The Mach-2 armed with a pair of [http://www.sarna.net/wiki/Clans Clan]-tech [http://www.sarna.net/wiki/Gauss_Rifle Gauss Rifles] and two tons of ammo. 2x [http://www.sarna.net/wiki/ATM-6 ATM 6's], each loaded with a ton each of Standard, ER, and HE missiles, replace the [http://www.sarna.net/wiki/LRM-10 LRM-10's]. Only two of the [http://www.sarna.net/wiki/ER_Medium_Laser ER Medium Lasers] are retained.
+[[Category: Clan BattleMechs]]
+[[Category:BattleMechsCustom]]
+[[Category:Pages with broken file links]]

@@ -1,0 +1,75 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Pendragon_class
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-12-15T02:57:05Z)
+TITLE: Pendragon class
+
+
+{{InfoBoxWarShip
+| image = ???
+| name = Pendragon class
+| manufacturer =
+| Use = Frigate
+| Tech Base = Star League
+| Cost = ??? C-bills
+| Introduced = 3066
+| Mass = 625,000
+| Length = 640 m
+| Sail Diameter = ???
+| Fuel = 11,000 tons
+| Burn Rate = 39.52
+| Safe Thrust = 2G
+| Top Thrust = 3G
+| Sail Integrity = 4
+| KF Drive Integrity = 13
+| LF Battery = Yes
+| Armament = '''Weapons List'''<br>
+*8 x Heavy NPPC
+*4 x Medium NPPCs
+*12 x NL55s
+*12 x AAR10 Launchers
+*2 x Screen Launchers
+*6 x NL45s
+*32 x ER PPCs
+*64 x ER Large Lasers
+*32 x Anti-Missile Systems
+|Armor = Ferro-Aluminum (625 tons)
+| DropShip Capacity = 3
+| Aerospace Fighter Capacity = 24 with 8 launch doors
+| Crew = 280
+| Marines = 100
+| Passengers = 60
+| Grav Decks = 1
+| Escape Pods/Life Boats = 15/20
+| Heat Sinks = 2,892 Double Heat Sinks
+| Structural Integrity = 50
+| Cargo Capacity = 46,315 tons
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+
+==Description==
+
+The ''Pendragon'' class started life as a [[Federated Commonwealth]] project whose goal was to develop a warship that could counter rumored frigate and destroyer classes under development in the [[Capellan Confederation]], [[Draconis Combine]], and [[Free Worlds League]]. With the succession of the Lyran Alliance the design team was split in two with the Lyran members going on to create the rival [[Teiwaz class]]. The ''Pendragon'' is intended for long range warfare carrying 1,000 capital grade missiles along with long range Naval energy weapons, and numerous aerospace fighters. The first ships were commissioned in the last days of the Fedcom Civil War, and for over a decade in its aftermath they were the heaviest [[Federated Suns]] warship class in production.
+
+
+
+
+==Armament==
+Given that the ''Pendragon'' is intended for long range combat, and controlling the range is vital to combat tactics for the class the designers decided to have the aft angle, and aft capital weapons bays mirror their forward counterparts. The nose and aft bays each have 2 AAR10 missile launchers, 2 Heavy Naval PPCs, and 1 class 55 Naval Laser while the angle bays each have 1 AAR 10 launcher, 1 Heavy Naval PPC, 2 class 55 Naval Lasers. The broadside bays each contain 2 AAR10 launchers, 2 Medium Naval PPcs, 1 class 55, and 3 class 45 Naval Lasers. The point defense bays each have 4 Anti-missile systems, 4 ER PPCs and 8 ER Large Lasers while the nose and aft bays each add a single Screen Launcher with 10 screens.
+
+
+==Cargo==
+The ''Pendragon'' class supports 3 dropships, and carries 24 Aerospace fighters along with 46,315 tons of cargo.
+
+
+==Variants==
+
+There is a [[Pendragon II class|''Pendragon II'' Class]] frigate which changes the ER Lasers to Pulse Lasers while reducing the AMS mounts to 3 per bay but changing them to laser based systems as well.
+
+==What if Warships remained active verision==
+
+In this timeline the ''Pendragon'' was developed in the mid 28th century but the ''Pendragon II'' would not be developed until the 3050s as a counterpart to the ''Teiwaz'' class of that era.
+[[Category:WarShipsCustom]]
+[[Category:User: Roguestar]]
+[[Category:Small WarShips]]

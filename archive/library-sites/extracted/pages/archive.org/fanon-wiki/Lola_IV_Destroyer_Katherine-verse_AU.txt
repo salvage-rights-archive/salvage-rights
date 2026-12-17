@@ -1,0 +1,119 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Lola_IV_(Destroyer)_Katherine-verse_AU
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-11-16T03:15:49Z)
+TITLE: Lola IV (Destroyer) Katherine-verse AU
+
+{{InfoBoxWarShip
+| image = [[File:Lola IV Class Destroyer (Space Background).jpg|291px|CFM ''Trial by Fire'']]
+| name = '''''Lola IV-Class''''' Destroyer
+| Fan Universe Associated With =  [[Katherine-verse AU]]
+| manufacturer = Clans / Newgrange Yardship - SLS ''Shanghai''
+| Use = General Purpose Combatant <br> Escort Vessel
+| Tech Base = Inner Sphere Experimental
+| Cost = 4,891,022,600 C-Bills C-bills
+| Introduced = 3061
+| Mass = 680,000 tons
+| Length = 653 Meters
+| Sail Diameter = 1,100 meters 
+| Fuel = 4,284 Tons 
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 14
+| LF Battery = No
+| Armament = '''Main Weaponry'''
+*x2 NAC/20
+*x8 Luxor-10 NAC/10
+*x8 Medium NPPC
+*x4 Hellion-55 Class Naval Lasers
+*x6 White Shark Class Medium Capital Launchers
+*x9 Barracuda Light Capital Missile Launchers
+*x16 Large Pulse Lasers
+*x24 Medium Pulse Lasers
+*x2 LB-20X Class Autocannons
+*24 Anti-Missile Systems (AMS)    
+| Armor = Boeing D-Span Ferro-carbide
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 10 / 20 
+| Crew = 44 Officers <br> 138 Enlisted/non-rated <br> 70 Gunners <br> 90 Bay Personnel <br> 25 Marines [[Battle Armor]] / [[Elementals]] <br> 70 Steerage Passengers
+| Grav Decks = 1 (1 = 60 meter diameter)
+| Escape Pods/Life Boats = 73 / 0
+| Heat Sinks = 1,384 (2,768)
+| Structural Integrity = 53
+| BV (1.0) =
+| BV (2.0) = 11,202<ref>[https://bg.battletech.com/forums/index.php?topic=70851.msg1648753#msg1648753 Fate Can Be Cruel Part 2 - 2nd Post- BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of AlphaMirage, the '''''Lola IV'''''-Class Destroyer is [[Clan]] refit of the older Lola III-Class. The ship  first appeared in AlphaMirage's Fan Stories set in the [[Katherine-verse AU]], notably in [[The Other War (Katherine-verse AU)|The Other War]] set in [[Clan Space]] in the early 3060s.<ref>[[TOW36|Chapter 36 of The Other War (Katherine-verse AU) - Trial By Fire first appearance]]</ref>
+
+==Class History==
+The ''Lola IV'' Class WarShip CFM ''Trial by Fire'' was once the SLS ''Muraca'', one of
+the many ''Lola III'' destroyers that fled with Aleksandr Kerensky during his Exodus.
+It served in the fleet of Clan Mongoose known for its cruiser heavy fleet and
+advanced Aerospace tactics as well as their aggression. The ''Muraca'' like the rest of
+the Mongoose Fleet was mostly destroyed during the absorption by Clan Smoke Jaguar.
+
+In 3061 a salvage crew from Clan Fire Mandrill working with [[Dark Caste]] Technicians
+recovered it. Nina Tanaga negotiated with members of the SLS ''Shanghai'', a former Mongoose
+''Newgrange'' Yardship integrated into Clan Cloud Cobra and served as a minor shipyard.
+
+The ''Shanghai'' had recovered advanced schematics commissioned by Clan Snow Raven in
+preparation for the return to the Inner Sphere. These significantly shortened the time
+necessary to outfit the vessel. Nina Tanaga first used it in combat against the CFM ''Rancor''
+the outgunned and less armored vessel didn't stand a chance.
+
+Additional modifications from the base model included a higher tankerage for reaction mass,
+more guns with the same level of ammunition, heavier armor on sensitive components, 
+double fighter and shuttle complement. The only disadvantage is a lack of endurance 
+on longer independent operation. As a fleet destroyer rather than a patrol vessel 
+this was deemed an acceptable compromise.
+
+Khan Xander Drake of the Hellions immediately sought to upgrade his Clan's ''Lola IIIs'' to
+this standard for his independent invasion of the Inner Sphere. There they would perform
+well against the FEDCOM Fifth Fleet under [[First Prince]] Peter Steiner-Davion. Ultimately
+the last ''Lola IV''s in the [[Inner Sphere]] were lost during the Hellions' final assault against
+Venus during Operation:Blackout and the Liberation of Terra from the [[Word of Blake]].
+
+==Canonity==
+This variant has never existed in canon. However, the class itself is based on the canon original.
+
+==Armament and Equipment==
+Tech of the ''Shanghai'' would upgrade the ship's ancient Rolls LeFay Standard interplanetary drives, allowing the Lola IVs are still able outpaces larger WarShips, while keep up with newer Clan WarShips.
+
+The Lola IV is fitted with 665 tons of Ferro-carbide Armor, giving it considerable armor protection, superior the early Lola III.  It's armor is concentrated in forward and broadside, while it's armor is considerately weaker in aft. 
+
+The alterations for the ship would includes an significant upgrade in her armaments in capital weapons as well her conventional weapons load outs allowing outgun most older [[Star League Era]] [[Warships]] of her weight class.
+
+===Weapon Placement===
+*;Nose : x4 Medium NPPC <br>  x2 White Shark Capital Missile Launchers (20 Missiles) <br> x4 Large Pulse Lasers <br> 2 LB-20X Autocannons (20 Rounds) <br> x4 AMS (48 Rounds)
+
+*;Forward Right/Left Sides : x5 NL/55 <br> x2 White Shark Capital Missile Launchers (20 Missiles) <br> x4 Large Pulse Lasers <br> 2 LB-20X Autocannons (20 Rounds) <br> x4 AMS (48 Rounds) 
+
+*;Broadside Right/Left : x4 NAC/10 (100 rounds) + 1 NAC/20 (25 Rounds) <br>  x2 Medium NPPCs <br> x3 Barracuda Capital Missile Launchers (30 Missiles) <br> x6 Medium Pulse Lasers <br> x4 AMS (48 Rounds)
+
+*;Aft (Rear) Right/Left Sides : x4 NAC/10 (100 rounds) <br> x1 NL/55 <br> x6 Medium Pulse Lasers <br> x4 AMS (48 Rounds)
+
+*; Aft : x4 NL/55 <br> x3 Barracuda Capital Missile Launchers (30 Missiles) <br> x4 Large Pulse Lasers <br>  x4 AMS (48 Rounds)
+
+*; Ammunition : 400 rounds of NAC/10 ammunition <br> 50 rounds of NAC/20 Ammunition <br> 60 Missiles of White Shark Capital Missiles <br> 120 Missile of Barracuda Capital Missiles <br> 60 rounds of LB20-X Autocannon ammunition <br> 384 rounds of Anti-Missile System (AMS) ammunition 
+
+==Cargo==
+*Bay 1:  Fighters (20)              4 doors                                
+*Bay 2:  Small Craft (10)           2 doors                             
+*Bay 3:  Cargo (7,595.50 Tons)      2 doors     
+
+==Notes==
+*The ''Lola IV'' Destroyer was originally posted on the official BattleTech Forums.<ref>[https://bg.battletech.com/forums/aerospace/the-other-war-lola-iv/ Lola IV Class Destroyer - WarShip - on Bg.Battletech Forums.]</ref>
+
+*Fan art was used due to lack of what appearance of the ship is. This fan art was added for sake of having art on the page.
+
+==Bibliography==
+*[[The Other War (Katherine-verse AU)|The Other War]]
+
+==References==
+<references/>
+[[Category:Small WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Katherine-verse AU]]
+[[Category:Works by AlphaMirage]]

@@ -1,0 +1,77 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/MechWarrior:_Living_Legend_(PC_Game)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-03-20T21:07:07Z)
+TITLE: MechWarrior: Living Legend (PC Game)
+
+[[File:MWLL - Logo.PNG|right|380px]]
+{{InfoBoxProduct
+| image               = 
+| Series Name         = '''MechWarrior: Living Legends'''
+| type                = Computer Game <br>Multi-Player PC Computer 
+| author(s)           = 
+| primarywriting      = ''Various Volunteers'' <br> ''Wandering Samurai Studios'' (Original)
+| Fan Sourcebooks     = 
+| No# Books in series = 
+| Fan Stories         = 
+| Source Hyper Link   = [https://mechlivinglegends.net/ Game Download Site]
+| First Published     = 2007
+| content             = CryEngine 2 Modified Engine Game for Personal Computer
+
+| era                 = [[Clan Invasion Era]]
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Overview</u>==
+'''MechWarrior: Living Legends''' (MMLL) is a Free [[BattleTech]] Multi-player PC Game.  This is an award-winning total conversion mod made in [https://en.wikipedia.org/wiki/CryEngine#CryEngine_2 CryEngine 2], continuously updated by a team of over 40 dedicated community developers and testers across the globe. MWLL aims to bring the BattleTech universe to life, featuring a multiplayer combined-arms experience including Infantry, Tank, and Air combat along with the titular Mechs.
+
+[[File:MWLL-Combined Arms-2.png|thumb|Combined Arms grouping of units appearing in the game]]
+
+The game was originally developed by '''[https://www.moddb.com/company/wandering-samurai-studios Wandering Samurai Studios]'''  before the project was shut down in 2013. The community of volunteers had joined to continue the project, thus game continues as of this writing in March, 2024.
+
+=='''''<u>Download Link</u>'''''==
+
+''[https://mechlivinglegends.net/download/MWLL-Installer.exe MWLL + Crysis Wars Demo Installer for the Game - Download Site]''
+
+----
+==<u>Gameplay</u>==
+Based on previous [https://en.wikipedia.org/wiki/MechWarrior MechWarrior series of PC Games],  Unlike these most these previous games, Living Legends allows players to use range [[units]] which they can operate. These include BattleMechs, Combat Vehicles, Battle Armor, and uniquely Aerospace Fighters!
+
+----
+==<u>How it Works and Game Play</u>==
+The follow is a basic instructions on how to join and play, it's recommended to go to the website - [https://wiki.mechlivinglegends.net/index.php?title=MWLL_Basics_Guide HERE]. Some information is taken from this website.
+
+*; 1) Joining a Server: There are number to choose from. Click "Multiplayer" then "Internet Game" - It's encourage for beginners choose Practice Server.
+
+*; 2) Spawning : The you choose a Team to join.  After releasing [tab], click on the team you wish to join, preferably the team with the fewest players or the team that is currently losing if the player numbers are the same. Choose spawning pointed depending on unit you wish to use in the game.
+
+*; 3) Purchasing Equipment :After joining a team, the strategic map representation of the current map should be on the screen. If not, press [m] to bring up the strategic map. Click on the base or "Spawn Point" you wish to spawn/enter the game at. Only friendly blue bases may be selected to spawn at. Click the [Done] button or anywhere else on the screen to spawn at that location. If you were successful, a timer will appear on the screen and you will spawn once it reaches 0. Bases with a mech icon typically indicate that weapons, mechs, and other assets may be purchased there. Bases with an airplane icon typically indicate that BA Weapons and aircraft may be purchased there.<br><br>A Player automatically placed in a Battle Armor, where they can walk about a base. To purchase items, you click on [,] which allows you access to various weapons from Battle Armor, weapons, BattleMechs and so forth.<br>Players must earn via experience points/C-Bills to purchase higher/more expensive weapons.
+
+*;4) Deployment : Once unit purchase, you will go to the hangar where unit has been spawned.  Follow the icon on you're personal radar to find it. Example a BattleMech is chosen, thus you go to the hangar get that Battlemech.  Once you find it, you will jump jet [Spacebar] on to it and enter it click on the [F] key. Once entering the unit immediate start up.  Radar screens will appear.   
+
+*;5) Main directional controls is the WSPD directional controls.  
+
+----
+==<u>Videos</u>==
+
+[[File:MWLL- Basic Tutorial 01|center|thumb|480x480px|Current Video Tutorial for the game]]
+
+----
+
+[[File:How to Play the Mechwarrior- Living Legends Beta (Part 1)|center|thumb|480x480px|Original Video Tutorial for the game ]]
+
+==<u>Gallery</u>==
+<gallery orientation="square" widths="185" columns="4">
+MMLL - Cockpit View (Owens OmniMech).png|thumb|''Example of Cockpit of ''Owens'' Light OmniMech''
+MMLL - User Control Map.png|thumb|''Keyboard Control''
+</gallery>
+
+==External Links==
+*[https://mechlivinglegends.net MechWarrior: Living Legends - Main Page]
+*[https://wiki.mechlivinglegends.net/index.php?title=Main_Page MechWarrior: Living Legends - Wiki Page]
+*[https://drive.google.com/file/d/14h8gebNJLYquSN-SYMC9a7kIi246DQQD/view?usp=drive_link Press Pack PDF]
+
+[[Category:Fan Computer Game Groups]]
+[[Category:Video Games]]
+[[Category:Fan Video Games]]

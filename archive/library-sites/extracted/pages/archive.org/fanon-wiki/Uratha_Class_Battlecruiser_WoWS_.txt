@@ -1,0 +1,114 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Uratha_Class_Battlecruiser_(WoWS)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-04T14:17:46Z)
+TITLE: Uratha Class Battlecruiser (WoWS)
+
+{{InfoBoxWarShip
+| image = [[File:Mjolnir Battlecruiser (Side).png|thumb|left|300px]]
+| name = '''''Uratha'''''- Class Battlecruiser
+| Fan Universe Associated With =  [[Revenants of the Star League AU]]
+| manufacturer = Bolan Shipyards<br>Wolf Empire
+| Use = Frontline Combatant<br>Command Ship
+| Tech Base = Clan Advanced Technology
+| Cost = 23,672,254,000 C-Bills
+| Introduced = January 3145
+| Mass = 1,350,000 tons
+| Length = 960 meters
+| Sail Diameter = 1,150 meters
+| Fuel = 3,000 tons (7,500)
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 6
+| KF Drive Integrity = 27
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x8 Light Naval Gauss Rifles
+*x12 Class 30 Naval Autocannons
+*x24 Heavy Naval PPC 
+*x12 AR10 Capital Missile Launchers
+*x32 ER Large Lasers
+*x16 Streak LRM 20
+*x12 Laser Anti-Missile Systems
+| Armor = '''Lamellor Ferro-Carbide''' <br> Nose: 506 <br> Fore Side: 481/481 <br> Aft Sides: 481/481 <br> 474
+| DropShip Capacity = 4
+| Small Craft/<br>AeroSpace Fighters = 10 / 50 
+| Crew = 65 officer <br> 250 enlisted/non-rated <br> 64 gunners <br> 150 bay personnel <br> 50 [[Battle Armor|BA marines]]    
+| Grav Decks = 1 (1 - 135 meter diameter)
+| Escape Pods/Life Boats = 35 / 10
+| Heat Sinks = 3,000 (6,000)
+| Structural Integrity = 140
+| BV (1.0) =
+| BV (2.0) = 229,868<ref>[https://bg.battletech.com/forums/index.php/topic,80855.msg1920003.html#msg1920003 M5.1 Class Destroyer - BV and Stats]</ref>
+}}
+
+==<u>Overview</u>==
+The '''''Uratha'''''-Class Battlecruiser is Clan tech version of the Lyran titan, the ''Mjolnir''.  Implemented by Wolf Khan Clan Alaric Ward in 3143 to reinforce his naval capital fleet whom had conquered portions of the Lyran Commonwealth and it's bordering neighbors in Free Worlds League including the Marik-Steward Commonwealth.  Posed push for the Clan Wolf's manifest destiny of becoming ilClan, Wolf Scientists taken the plans of the battlecruiser and created purely Clan variant of it.
+
+The ship was conceived by monbvol for his fan book, [[Weapons of War Saga: The Director-General and her Knights]].
+
+==<u>Class History</u>==
+
+Construction of the class began in 3144, as Bolan and it's surrounding system were integrated into the growing Wolf Empire.  It's citizenry more willing to contribute to Wolf's growing fleet having hands off approach handling Empire worlds, were able to build the shipyard itself in 3144 and began construction in time for Clan Wolf's push into former Republic of the Sphere space.  The lead ship of the Class, would accompany the revered ''McKenna'' Class Battleship, SLS ''McKenna's Pride'' into battle in May of 3145 as it's escort.<br>The first ship of class, CWS ''Luna’s Fury'' would be designated as ''Task Force Werewolf'' flagship.
+
+==Canonity==
+This variant has never existed in canon. However, the ''Mjolnir'' Warship itself is [[canon]].
+
+==Armament and Equipment==
+The ''Uratha'' are a Clan upgrade of the original ''Mjolnir'', where all entirety is made with Clan technology.  Retaining same power plant as the original ship including it's speed, the lighter weapons and slight increase of armor allow for better protection.    
+
+The design differs from it's ''Mjolnir'' sisterships with shift from large array of Naval Autocannons & heavy mix of Mid-ranged Naval PPCs to mix of Light Gauss Rifles and heavier dependence on AR launch Capital Missile launchers and it's remaining NAC/30 & Heavy Naval PPCs.  It's unclear the decisions of Science & warrior castes chose reduction in it's fire power.  However, the ship would gain 50 Aerospace Fighter capacity, long with more fuel for the engines.
+
+*x1 lithium-fusion battery system
+
+===<u>Weapon Placement</u>===
+*;Nose : x4 Naval Gauss (Light), Light N-Gauss Ammo (100 shots)<br>x2 AR10 Capital Missile Launcher (Killer Whales (20 Missiles), White Shark Ammo (20 shots) & Barracuda (20 Missiles) <br> x4 ER Large Lasers <br>x2 Streak LRM (48 Shots)<br>x2 Laser AMS
+
+*;Forward Right/Left Sides : x2 Naval Autocannon (NAC/30), NAC/30 Ammo (50 shots) <br> x4 Naval PPCs <br>x2 AR10 Capital Missile Launcher (Killer Whales (20 Missiles), White Shark Ammo (20 shots) & Barracuda (20 Missiles) <br> x4 ER Large Lasers <br>x2 Streak LRM (24 Shots)<br>x2 Laser AMS
+
+*;Broadside Right/Left :  x2 Naval Autocannon (NAC/30), NAC/30 Ammo (50 shots) <br> x2 Naval Autocannon (NAC/30), NAC/30 Ammo (50 shots) <br> x4 Naval PPCs <br>x2 AR10 Capital Missile Launcher (Killer Whales (20 Missiles), White Shark Ammo (20 shots) & Barracuda (20 Missiles) <br> x4 ER Large Lasers <br>x2 Streak LRM (24 Shots)<br>x2 Laser AMS
+
+*;Aft (Rear) Right/Left Sides : x3 Heavy NPPC <br> x2 Naval Laser 55<br> x1 AR10 Capital Missile Launcher (Killer Whales (10 Missiles) & Barracuda (20 Missiles) <br> x3 AMS (180 Rounds)  
+
+*; Aft : x4 Naval Gauss (Light), Light N-Gauss Ammo (100 shots)<br>x2 AR10 Capital Missile Launcher (Killer Whales (20 Missiles), White Shark Ammo (20 shots) & Barracuda (20 Missiles) <br> x4 ER Large Lasers <br>x2 Streak LRM (48 Shots)<br>x2 Laser AMS
+
+<u>Ammunition</u>:<br>
+-240 rounds of Streak LRM 20 ammunition (40 tons)<br>
+-120 rounds of AR10 Killer Whale ammunition (6,000 tons)<br> 
+-120 rounds of AR10 Barracuda ammunition (3,600 tons)<br>
+-120 rounds of AR10 Killer Whale ammunition (6,000 tons)<br> 
+-200 rounds of Light N-Gauss ammunition (40 tons)<br>
+-300 rounds of NAC/30 ammunition (240 tons)<br>
+
+==Cargo==
+*Bay 1:  Fighter (25)             10 Doors                                 
+*Bay 2:  Fighter (25)             10 Doors    
+*Bay 3:  Small Craft (10)         1 Door
+*Bay 4:  Cargo (16333.0 tons)     1 Doors 
+
+==<u>Production Notes</u>==
+
+* CWS ''Luna's Fury'' - Launched from the Bolan Shipyards in January 3145 and lead ship of the class, fought the Battle of Terra's Naval Battle leading the ''Task Force Werewolf'' in May.  The ship's condition is unknown, however there were no reports of it being lost.<br><br>The second ship of the class was reported to been launched in June 3145, however it is not known it sister ship under early construction due to launch January 3146 were survived the raid by SLDF Forces in May.  Ultimately projected in Launch of the ''Luna's Fury'', there would be five ships scheduled to be launched in six month windows.
+
+==<u>Uratha - Game Stats Breakdown</u>==
+Marines:           Clan Battle Armor 100 Marine Points<br>
+Tech Rating:       Tech Rating: F/F-X-X-X<br>
+Total Cost:        23,672,254,000 C-bills (BV2)<br>
+Battle Value:      229,868 (BV2)<br>
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1p2Te-Vf0HShZaAgmQKubx2OTpMy7i9k9/view?usp=drive_link Uratha Class Battlecruiser- MegaMek File]
+*[https://drive.google.com/file/d/14e9z97b_ezG4A6Mn-pDSiHPqqkd29YVv/view?usp=drive_link Uratha Class Battlecruiser- Record Sheet] 
+*[https://drive.google.com/file/d/1Rib9YytqUsysIp_WiQLJPqe1T4V0j84e/view?usp=drive_link Uratha Class Battlecruiser- Alpha Strike] 
+
+
+==Bibliography==
+*[https://bg.battletech.com/forums/index.php/topic,80855.msg1966866.html#msg1966866 Original posting of the Uratha Class Warship]
+*[[Weapons of War Saga: The Final March]]
+*[[Revenants of the Star League]]
+
+==References==
+<references/>
+[[Category:Works by monbvol|Uratha]]
+[[Category:Small WarShips|Uratha]]
+[[Category:WarShipsCustom|Uratha]]
+[[Category:Revenants of the Star League AU|Uratha]]

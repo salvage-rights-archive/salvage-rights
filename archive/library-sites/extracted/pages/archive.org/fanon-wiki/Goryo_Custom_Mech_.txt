@@ -1,0 +1,37 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Goryo_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-10-02T13:11:32Z)
+TITLE: Goryo (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[File:GoryoMech.png|225px]]
+| name = Goryo
+| designer = Eriance
+| manufacturer = [[Clan]]
+| model = none
+| class = Medium
+| mass = 50 tons
+| chassis = Endo Steel
+| armor = Clan Ferro-Fibrous
+| engine = Fusion 300 XL
+| speed = 97 km/h
+| jumpjets = None
+| armament =
+*2x[[ER PPC]]s
+*2x[[LRM-5]]s
+*4x[[ER Medium Laser]]s
+| BV (1.0) = ???
+| BV (2.0) = 2,460
+}}
+
+==Description==
+The ''Goryo'', or "Hellknight" being the official clan designation, first made its appearance against the [[Draconis Combine]] in 3052. Although the design originated from [[Clan Star Adder]], it was later spread to several other clans, including [[Clan Nova Cat]], who utilized small numbers of it against the DCMS. The Goryo features modest speed and armor protection for a [[battlemech]] of it's weight class, but its most outstanding feature is the hefty punch it packs. This firepower comes at a cost, however, as the ER-PPCs forces the pilot to keep an eye on the heat build up.
+
+The Basic designs of the Goryo will later be used as a base and inspiration for the [[Typhon (Custom 'Mech)|Typhon]] and [[Yurei (Custom 'Mech)|Yurei]] battlemechs.
+
+==Armament==
+The Goryo's primary weapons are a pair of arm-mounted [[ER PPC]]s. Typical of clan weaponry, these weapons packs a long range and power in exchange for massive heat build up. Supporting the ER PCs are a pair of [[LRM-5]]s with 24 salvos of ammunition. At shorter ranges, the Goryo can bring up it's array of 4 [[ER Medium Laser]]s to keep the enemies at bay. 15 double heat sinks help keep the 'mech cool, but not when all it's weapons are fired at once.
+
+==References==
+A Fan Made BattleMech.
+[[Category:BattleMechsCustom]]

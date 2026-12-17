@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Suppon
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T15:57:31Z)
+TITLE: Suppon
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Suppon (Turtle)
+| designer = ???
+| manufacturer = ???
+| model = ???
+| class = Assault
+| cost = 14,358,498
+| mass = 85 tons
+| chassis = Standard
+| armor = Standard
+| engine = 255
+| speed = 3/5/5
+| jumpjets = Improved
+| armament = 
+*5 ER small lasers
+*2 ER Medium Lasers
+*1 SRM-6 with 2 tons of torpedo ammo
+*1 SRM-20 with 3 tons of ammo
+| BV (1.0) = 1769
+| BV (2.0) = ???}}
+
+Just as I said, a water combat Mech based around small lasers for melee type combat (via Pulse Laser Boat. )
+
+==Description==
+
+A versatile water combat Mech. It can glide easily and swiftly through the water via the Improved Underwater Thrusters, and poke a lot of holes in enemy Mechs, causing breaches, from short-medium-long range. It is likewise built to survive breaches with four-legs, heavy armor, and standard engine/gyro.
+
+
+==Armament==
+
+5 ER Small Lasers
+2 ER Medium Lasers
+1SRM6-2 tons of torpedo ammo
+1LRM20- 3 tons of ammo
+
+All ammo is protected by CASE 2.
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

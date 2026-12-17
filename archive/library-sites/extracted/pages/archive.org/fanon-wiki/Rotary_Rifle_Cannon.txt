@@ -1,0 +1,32 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Rotary_Rifle_Cannon
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-04-24T03:34:29Z)
+TITLE: Rotary Rifle Cannon
+
+[[File:Rotary Rifle Cannon.png|thumb|300px]]
+{{Infobox_MC1_weapon|title1 = Rotary Rifle Cannon|image1 = **.jpg|caption1 = Custom Weapon Equipment|type = Ballistic Weapon|abbreviation = RRC|weight_total = Light Rotary Rifle: 6 tons<br>Medium Rotary Rifle: 8<br>Heavy Rotary Rifle: 10|ammo_count = Light RR Ammo per ton: 18<br>Medium RR Ammo per ton: 9<br>Heavy RR Ammo per ton: 6|damage = Light Rotary Rifle: 3/shot(0/shot vs BAR8+)<br>Medium Rotary Rifle: 6/shot (3/shot vs BAR8+)<br>Heavy Rotary Rifle: 9/shot(6/shot vs BAR8+)|cluster_hit = 0|recycle = 1|targeting = Equipment of [[BattleMech]] used|min_range = (All types) 0|short_range = Light Rotary Rifle: 4<br>Medium Rotary Rifle: 5<br>Heavy Rotary Rifle: 6|med_range = Light Rotary Rifle: 9<br>Medium Rotary Rifle: 5<br>Heavy Rotary Rifle: 6|max_range = Light Rotary Rifle: 12<br>Medium Rotary Rifle: 15<br>Heavy Rotary Rifle: 18|ammo_type = Standard Rifle/Cannon|ammo_wght = 1 ton}}
+
+The '''Rotary Rifle Cannons''' (abbreviated as the '''RRC''') is a [[Primitive Technology|Primitive]] type weapon system intended to be mounted on Combat Vehicles/'Mechs/Aerospace Vehicles and associated units that standard Rifle/Cannon. This weapon was devised by Izzy193
+
+Unlike the standard Rifle / Cannon and autocannons, these weapons can fire multiple ballistic shots, but due to natute the technology is prone high probability of jammimg.
+
+==History==
+
+Now this is more of a [[Age of War era]] development while regular autocannons were in development as a stop gap until [[Rotary Autocannon]] started to becoming available. After all stop gaps are fine as long a they eventually go extinct. Showing signs of decline in usage after the RAC is introduced.
+
+==<u>Construction Rules</u>==
+These weapons intended to mounted like standard autocannon or standard Rifle/cannon.
+
+===<u>Rules</u>===
+<div class="gamerules">
+----
+<u>Rules</u>:
+
+These still suffer per shot from the -3 damage vs BAR 8-10 Armor types, but you have up to six chances to hit them with these. <br>
+</div>
+==<u>References</u>==
+*[https://bg.battletech.com/forums/index.php?topic=84485.msg1999681#msg1999681 Original Thread illustrating the Rotary Rifle / Cannon (All classes) by Izzy193]
+
+[[Category:Works by Izzy193]]
+[[Category:Weapons]]
+[[Category:Fan Weapons]]
+[[Category:Technology]]

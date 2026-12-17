@@ -1,0 +1,35 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Dog_of_War
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T16:20:37Z)
+TITLE: Dog of War
+
+{{SarnaFanon}}
+{{InfoBoxBattleArmorCustom
+| Name = Dog of War
+| Designer = "Dogs of War" merc unit
+| Manufacturer = "Dogs of War" merc unit
+| Use = Internal Dropship defence
+| Weight Class = assault
+| Tech Base = Periphery
+| Mass = 2000kg
+| Top Speed = 26.3 km/h
+| Armament =
+* Heat Sensor
+*ECM
+*2 Battle Claws
+*4 BA support lass
+*Jump Jets
+}}
+
+==Description==
+Like all Dogs of War equipment, the Dog of War BA is custom made. Used only for building raids and defense of the dropship "Nadin" should hostiles get inside.
+
+==Armament==
+Dual extra large battle claws give this battle armor unprecedented melee destructive power while four BA support lasers, two shoulder mounted and two underslung arm mounted means the Dog of War BA has long range, high damage, low recycle firepower.
+
+==Variants==
+Due to its unique manufacture, there are no variants but if the rumoured backup Nadin2 exists, it probably houses its own set of 12 just like the Nadin.
+
+==References==
+
+
+[[Category:Battle ArmorCustom|{{PAGENAME}}]]

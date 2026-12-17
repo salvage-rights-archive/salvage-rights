@@ -1,0 +1,26 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ichi
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T16:50:43Z)
+TITLE: Ichi
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| name = Ichi
+| designer = DCMS
+| manufacturer = DCMS
+| Mission = Skirmisher
+| Type = Hover
+| Cost = 504,000 C-Bills
+| mass = 20 tons
+| armor = 3.5 tons standard
+| engine = 75 XL
+| speed = 8/12
+| Crew = 2
+| armament = 1 LB2-X AC w/2 tons of ammo
+1 ER Medium Laser
+| BV (1.0) = 896
+}}
+
+
+==Description==
+
+Basically a cheap, fast harassment unit, the Ichi specifically targets enemies that cannot match its range and has some Anti-Air capability.

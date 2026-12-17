@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Combat_Shadow
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T14:50:41Z)
+TITLE: Combat Shadow
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| image = [[Image:*.***|191px]]
+| name = Combat Shadow
+| designer = [[User:Porty1119|Porty1119]]
+| manufacturer = OPFOR Aerospace Ltd.
+| Model = MC-969J
+| Mission = Special Operations Transport
+| Type = [[VTOL]]
+| Cost = 3,957,000 C-Bills
+| Introduced = 3058
+| mass = 100
+| armor = Skyshield
+| engine = Fuel Cell
+| speed = 150 km/h
+| Crew = 4
+| armament = 2x [[SRM-6]],[[Beagle Active Probe]]
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+==Description==
+
+Based on the OPFOR [[Hercules]] tactical transport [[VTOL]], the Combat Shadow is designed for LALO low-altitude parachute jumps by commandos. It is used by many different mercenary groups, as well as in small quantities by military forces of the [[Inner Sphere]].   
+
+
+==Armament==
+
+Designed primarily as a transport, the Shadow carries only a pair of rear-firing [[SRM-6]] launchers in each wing, linked to a weapons officer's targeting computer. Despite lacking significant 'punch' against heavy 'Mechs, the SRMs are lethal against infantry and lighter combat vehicles. The aircraft also boasts a [[Beagle Active Probe]] to identify and deal with hostile light units before it drops its infantry or battle armor into combat. 
+
+==Variants==
+
+MC-969K- With a single [[wing]] in service with the [[DCMS]] of the [[Draconis Combine]], the Shadow-K is refitted with four [[Machine Guns]] in place of one of the SRM launchers. 
+
+==References==
+<references />
+
+
+[[Category:Support VehiclesCustom]]

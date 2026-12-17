@@ -1,0 +1,539 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/HdweuH_Chpt_2-5
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-27T21:44:21Z)
+TITLE: HdweuH Chpt 2-5
+
+[[File:How did we end up here (Chapter Art) v2.png|frameless|right|400px|link=How did we end up here?]]
+'''<<[[HdweuH_Chpt_2-4|Previous Chapter]]''' - <u>'''[[How did we end up here?‎‎ #Chapter_Links|Return to Story Index]]'''</u> - '''[[HdweuH_Chpt_2-6|Next Chapter]]>>'''<br>
+==''[[How did we end up here?]]''<br>'''Version 2'''<br><br>- Chapter 5 -==
+----
+==='''''<u>Turns out I did not get away with it</u>'''''===
+'''Comstar HQ - Hilton's Head Island'''<br>'''North America, Terra'''<br>'''ComStar Space'''
+
+The room was small, rectangular, and aggressively beige. No windows. One door. A table bolted to the floor. Two chairs. The lighting was that particular soft, shadowless wash you only got in high-end compounds and interrogation cells. My wrists weren't cuffed and that somehow made it worse. Across from me, the man in white robes folded his hands on the table and regarded me like I was a mildly interesting spreadsheet.
+
+"[[Acolyte]] McKenna," he said. "You know why you're here."
+
+His accent was Terra-neutral, smoothed to nothing. His collar marking was Alpha, but the stitching was just a shade darker than standard. You had to know what you were looking at to see it. I did.
+
+I swallowed, mouth dry. "You summoned me, [[Adept]]. No one told me the topic of this… interview."
+
+He smiled, thin and polite. "We don't summon. We invite and this isn't an interview."
+
+He let the word hang, then swapped it out.
+
+"This is an assessment."
+
+The door behind me stayed shut. I hadn't heard it lock when they brought me in, but I also hadn't seen a handle on the inside.
+
+"I'm not aware of any irregularities in my work," I said, which was the biggest lie I'd told since I'd woken up female on Terra.
+
+"Mmm." He tapped the tabletop with one finger. A holo bloomed between us: lines of text, blue on black, hanging in the air.
+
+I knew that layout. Internal audit format.
+
+"Let us test that."
+
+He flicked his eyes to one side; the holo scrolled.
+
+"Two weeks ago," he said, "a message was routed through Hilton Head's A-station, origin Hilton Head, destination New Aragon. One Captain Darius Hall, mercenary, MRB-registered. You were the acolyte who processed it."
+
+My throat went tight. "I process many messages, Adept. Mercenaries, nobles—"
+
+He cut me off with a small, almost lazy gesture.
+
+"Do not waste both our time, Acolyte."
+
+The holo zoomed in on the transaction line. There was my operator code. There was Hall's name. There was the little internal tag I'd attached:
+
+'''OMEGA-3 / TECHNICAL / SITE-DISCOVERY.'''
+
+My own handwriting in the margin of history.
+
+"Standard procedure," I said, because it was. "Any message containing potential lostech or site discovery is tagged for… internal review."
+
+He inclined his head. "Correct. You did exactly what you were trained to do. You flagged something interesting for people whose job it is to be interested."
+
+He flicked to another pane. A planetary map, my mental geography lessons writ large: North America, then the zoom down, then the red pin of the depot.
+
+"Those people acted," he went on. "They located the site Captain Hall alluded to. They found an SLDF logistics node that had escaped prior reclamation. They secured it. There was… an incident."
+
+His tone didn't change, but the air seemed to get colder.
+
+"Turret malfunction," I said quietly. "I read the summary. It was on the internal net."
+
+"A tragic loss of personnel," he agreed. "But tolerable, given the yield."
+
+Yield. Like people were biomass.
+
+His eyes didn't waver.
+
+"The incident," he continued, "is not why you are here. It has been investigated, explained, and closed."
+
+A delicate pause.
+
+"I mention it only because it created an… opportunity. For others."
+
+The holo shifted again.
+
+A ''Buffalo''. My ''Buffalo''. Side profile, then schematics, then registry lines.
+
+'''UNIT: BFFL "BUFFALO" HOVERTRUCK'''<br>
+'''ORIGIN: TH-SLDF/DEPOT-17B'''<br>
+'''DESTINATION: MCKENNA COASTAL HOLDINGS'''
+
+"That's a civilian contractor," he said mildly. "One we have used on occasion for reclamation work around Tacoma. Efficient, discreet."
+
+The holo zoomed in on the corporate listing. McKenna Coastal Holdings. Registered owner: SARAH MCKENNA.
+
+Oh. Good. They'd gone straight to the part where I was stupid.
+
+"Remarkably similar name to yours," he observed. "Of course, McKenna is not unique on Terra. Old Hegemony families spread their seed widely before they imploded. But when our Terran Affairs office picked up the Buffalo's transfer paperwork, one of our junior analysts indulged his curiosity and ran a correlation."
+
+The next pane showed a pattern of dots and lines. Hilton Head. Tacoma. Geneva. Dates. Access logs.
+
+"Biometric match between Acolyte Sarah McKenna of Hilton Head," he said, "and Ms. Sarah McKenna of Tacoma. Subtle, but present. That would be one irregularity."
+
+He flicked to another.
+
+"A second: the timing of McKenna Coastal's incorporation. The company, on paper, appears to have existed for some months. In reality, most of its transactional activity begins in the week before the depot operation. Conveniently, just in time to accept transfer of a hovertruck from a classified site."
+
+Another pane.
+
+"A third: a small sequence of unauthorized queries in the Hilton Head internal net. Access from an Alpha-training console to pre-processed message buffers. A manual peek at Captain Hall's payload, before automated filters redacted it."
+
+His gaze sharpened. "The operator code for those queries is identical to the one on Hall's transaction."
+
+It took effort to keep my hands still on the table.
+
+"You are very good at making things look routine," he said. "The shell company, the salvage work in Tacoma, the way the Buffalo's manifest labels its cargo as 'light infantry equipment' and 'industrial assist frames.' Nothing that would raise alarms on its own. Taken together, however…"
+
+He let the sentence run out.
+
+"Opportunistic," I said hoarsely, because pretending ignorance was done. "Not planned. I didn't engineer the turret failure. I didn't know they were going to—"
+
+"We know," he said. "If we believed you had compromised the depot itself, this conversation would be shorter. And conducted in a different room."
+
+That shut me up.
+
+He steepled his fingers.
+
+"What you did do," he continued, "was see an opening and wedge yourself into it. You read what you should not have read. You copied coordinates you had no sanctioned need for. You manipulated internal manifests to divert a support vehicle and at least one crate's worth of classified matériel into your own custody."
+
+He smiled again. It didn't reach his eyes.
+
+"Amateur work, in some respects. Did you truly think no one would notice a Buffalo reappearing in Tacoma with a new civilian registry and cargo mass figures that do not quite match the declared contents?"
+
+I felt heat creep up my neck. "The mass variance is within—"
+
+"Within the tolerance that Civil Traffic will ignore," he said. "Not within the tolerance that we ignore."
+
+He tapped the air. Numbers floated. The Buffalo's intake weight, the crate's mass, the decon logs from the depot, all dancing around a gap just wide enough to fit twenty Nighthawk suits.
+
+"You are not the dumbest we've seen," he allowed. "Not even close. But not as clever as you imagined yourself to be."
+
+He let that sit, the way a cat lets a toy twitch.
+
+I swallowed. "If you think I took more than the manifest says, search the truck," I said. "Search the warehouse. I didn't touch the high-value assets. I don't have a death wish."
+
+"Don't you?" he asked softly.
+
+I shut my mouth again.
+
+The truth was ugly. I had taken more than any sane person should. Twenty Nighthawks in their crates. Spare parts. Weapons. Enough loot to put me on a dozen death lists if anyone connected the dots.
+
+But ROM's own assessment—whatever it said—clearly didn't put that together. They had a missing crate, scrambled sensors, messy logs. They'd made a reasonable assumption: I'd filched something valuable, but not the crown jewels. And they were right about one thing: I was not as clever as I thought. Yet as he studied my face for a moment longer, then sat back. "Understand, Acolyte," he said, "that we do not care, in the way you think, about the… smaller… items you took. Mauser rifles. Advanced body armor. Compact exoskeletons. In the grand calculus of the Inner Sphere, such things are sparks in a forest fire."
+
+He flicked the holo off. The room dimmed, leaving just his eyes and the hum of hidden machinery.
+
+"What we care about is the pattern."
+
+He ticked points off on his fingers.
+
+"You violated traffic handling protocols for an HPG node of primary strategic importance. You accessed classified data without authorization. You falsified internal records. You constructed a shell identity to receive diverted assets. You used knowledge gained in the course of your duties for personal gain."
+
+He lowered his hand.
+
+"That constellation of habits," he said, "interests us."
+
+My laugh came out thin. "Because Blake always needs more string?"
+
+Something like amusement flickered across his face. "Not a phrase I would commit to a report," he said. "But… yes. The blessed Order has uses for people who can pull at threads without being noticed."
+
+He leaned forward slightly.
+
+"You have, by our count, three realistic futures."
+
+There it was. The fork.
+
+"Option one," he said. "This matter is escalated through the secular hierarchies. To Hilton Head's Precentor. To Terran Affairs. To the secular courts that deal with theft from ComStar and misappropriation of strategic property." His tone stayed calm. "You will, in that case, be escorted from this room to another, smaller one. There will be a priest to hear your confession. There will not be a lawyer. You will not return to Geneva. You will not see Tacoma again."
+
+I imagined the smaller room. Imagined the sound a compact slug-thrower made in close quarters.
+
+My palms were slick against the cheap composite of the tabletop.
+
+"Option two," he said. "We do nothing. You return to work. You continue as you have. You perhaps even think you have fooled us."
+
+He tilted his head.
+
+"In that scenario, of course, we keep watching. We tug at your surroundings. We see who pulls back. We see what else you attempt. Eventually, you do something we must act on."
+
+He shrugged once.
+
+"Functionally, this converges on option one. It simply takes longer. And wastes my time."
+
+His eyes didn't leave mine.
+
+"Option three," he said quietly. "You become… useful."
+
+My mouth was dry. "I'm already useful. I'm an Alpha-track tech—"
+
+"Acolyte," he corrected, gentle as a slap. "You are an Acolyte playing at being ten different things, most of them badly."
+
+He waved a hand.
+
+"Front office clerk. Trainee technician. Amateur salvager. Petty thief. None of those are what I mean."
+
+He folded his hands again.
+
+"You have access where we do not. You have identities we did not give you, but now understand. You have a demonstrated willingness to bend rules when it suits you. You think laterally. You are, for all your inexperience, a better liar than most."
+
+He let that sit for a heartbeat.
+
+"We can shape that," he said. "Or we can kill it. Those are the choices."
+
+I stared at him.
+
+"You're recruiting me," I said, incredulous. "As what? ROM?"
+
+He didn't flinch at the word, but there was a fractional tightening around his eyes.
+
+"We do not say that name in unsecured rooms," he said. "And this room, while very secure compared to most things in your life, is not secure enough for you to start playing with labels."
+
+He let the silence stretch until it was just short of unbearable.
+
+"You will not," he said, voice soft but edged, "ever mention my department outside of spaces we tell you are appropriate. You will not write it. You will not think it in connection with your day-to-day routines. If you must give it a name in that chatty little brain of yours, call it 'the Office.' Or 'the other side of the corridor.' Or, if you absolutely must be dramatic, 'the people in the gray rooms.'"
+
+He smiled without warmth.
+
+"But you will not say it. Do you understand me, Acolyte?"
+
+"Yes," I said, because the only alternative was no and a trip to the small room.
+
+He nodded once.
+
+"In return," he said, "we will not call you anything other than Acolyte. Not yet. Your promotion, as it were, will be… informal."
+
+Asset. Auxiliary. String.
+
+"What exactly are you asking?" I managed.
+
+"Nothing, yet," he said. "We begin with something simple. You go back to your duties. You continue to be diligent, unremarkable, appropriately devout. You do not go near the Tacoma warehouse for a time. You do not attempt to move or sell the items you misappropriated. You do nothing that smells like another heist."
+
+He flicked a glance at the door, then back.
+
+"At some point, you will receive instructions. A message phrased in a way you will recognize. It will ask you for a small thing. A copy of a file. A note about a visitor. A pattern in HPG traffic that seems… curious."
+
+His gaze sharpened.
+
+"You will do this without improvising. You will report what is asked for and nothing more. You will not attempt to be clever. You will not use this as an opportunity for another side project. If you perform adequately, you will receive further tasks."
+
+"And if I don't?" I asked.
+
+The edges of his eyes crinkled, like we were sharing a joke.
+
+"Then we revisit options one and two," he said. "In some order."
+
+I sat there for a long moment, listening to the quiet hum of the ventilation.
+
+Work for us or die.
+
+That was the core of it. Dress it up in as many words as you liked.
+
+"You're giving me a lot of rope," I said finally.
+
+"Blake always needs more string," he replied calmly. "Some of it we pull. Some of it we let people hang themselves with. Which this will be is, for the moment, your decision."
+
+I thought of the Buffalo sitting in the dim light of the Tacoma warehouse. The twenty Nighthawk suits in their crates. The Mauser 960s and cooling suits and helmets. The way my heart had thudded in my chest when the turrets came online and turned a corridor into a slaughterhouse.
+
+I thought about Hall, trusting ComStar because the brochure said neutral.
+
+I thought about the smaller room.
+
+"…What about the people who died at the depot?" I asked, before I could stop myself. "The acolytes. The Adepts. Don't they matter to your… Office?"
+
+His expression didn't change.
+
+"They matter to their families," he said. "They matter to the Order's ceremonies. They matter to the logistics officer who must reassign their duties."
+
+He held my gaze.
+
+"Insofar as their deaths intersect with my remit, they are a factor already accounted for. The incident has been filed, explained, and its losses deemed acceptable relative to what was gained."
+
+He let that hang there until my stomach clenched.
+
+"Do you want to be filed, explained, and deemed acceptable, Acolyte?" he asked softly.
+
+"No," I said.
+
+"Good." He stood, the holo winking out. "Then you will be… unnecessary paperwork for someone else, in some other life."
+
+He walked to the door, laid a hand on the panel. It cycled open with a soft hiss.
+
+At the threshold, he paused and looked back.
+
+"One more thing," he said. "You are not to speak of this conversation. Not to your fellow acolytes. Not to your technician mentor. Not to whatever friends you have in Tacoma. If anyone asks where you were this afternoon, you were in an extended doctrinal review with a visiting Precentor."
+
+A beat.
+
+"You did poorly."
+
+I almost laughed. "More truth than lie," I said.
+
+His smile, this time, was almost human.
+
+"Welcome to the gray rooms, Acolyte McKenna," he said. "Try not to embarrass us."
+
+Then he was gone, and the door sighed shut behind him.
+
+For a long moment I sat there, pulse loud in my ears, staring at the empty air where the holo had been.
+
+Work for us or die.
+
+I'd chosen….. Whether that was the smart move, or just the least stupid, was something future me would have to live long enough to find out. When I stood, my knees did that charming thing where they stopped remembering how bones worked. The beige walls wobbled. For a second I genuinely thought I was going to faint, which would've been a very on-brand way to celebrate not being shot.
+
+I got a hand on the table, breathed in, counted to four, breathed out. Old therapist trick from a life that didn't exist here.
+
+You are not dead, I told myself. The small room has not happened. There was no priest. Your brains are still inside your skull. ''Therefore, statistically, this is a good day.''
+
+It didn't help much. The door sighed open anyway.
+
+The corridor outside looked like every other corridor in Hilton Head's innards: clean lines, soft lighting, no sharp corners for the faithful to bang their heads on. Someone had even put a little framed Blake quote on the wall opposite the interrogation room.
+
+"Truth is the highest signal."
+
+I snorted. "Sure," I muttered. "Right after 'utility' and 'leverage.'"
+
+My legs carried me on autopilot. Down one hall, around a corner, through a security arch that pinged my chip and flashed CLEAR in reassuring green. The same chip that now had a little invisible flag in some gray-room registry: asset, ''conditional, do not discard without paperwork.''
+
+"How the fuck am I still alive," I breathed, very quietly.
+
+Back in my old life—other universe, other body, other set of terrible decisions—I'd thought I understood fear. Final exams. Debt collectors. One particularly bad night in a hospital waiting room. On paper, none of those measured up to "being told by the resident spook that you have three options, two of which end with a bullet."
+
+My brain did not care about paper.
+
+When he'd gone through the "smaller room, priest, no lawyer" routine, I'd actually felt it. That clichéd "life flashing before your eyes" thing. Except mine was a jump-cut mess.
+
+Crashing the Warhammer in training. That had been a good one. A full sim-ride in a 6R, supposedly idiot-proofed for Sandhurst cadets… right up until my supposedly idiot-proofed hand misjudged the terrain and stuck 70 tons of metal into a ferrocrete obstacle at a speed the instructors hadn't thought to cap. Heat spiked, safeties tripped, gyro screamed. By the time they got the hatch open I was upside-down, puking in my neurohelmet and trying not to cry. Considering it was one of the last test before i reach the end of the first year it was a massive shame… a future ruin because of an idiotic decision of mine.
+
+I hadn't ''meant'' to wreck it. But intent didn't fix stripped actuators and a fused hip joint.
+
+The expulsion board later had been cold, but not like this. That had just been failure. This had been standing on a trapdoor, listening for the bolt.
+
+I wasn't made for spy shit.
+
+For sysadmin shit, sure. For front-desk smiles and gentle upselling, sure. For salvaging in muddy swamps, cursing at hovercraft engines. For screwing up my life in ways that mostly only ruined my prospects.
+
+But "asset of the people in the gray rooms, do crimes for the church or get erased"?
+
+No.
+
+Clearly the universe disagreed.
+
+I hit a junction and stopped, because for a second I couldn't remember which way the dorms were. My brain was busy composing a neat little list titled Ways I Have Fucked Up, In Order.
+
+'''– Crashed a ''Warhammer'' in training, destroyed any chance of a normal Sandhurst career.'''
+'''– Got myself expelled instead of taking the hint and disappearing quietly.'''
+'''– Woke up in a new universe in the body of a disgraced ComStar acolyte and thought, yeah, I can handle this.'''
+'''– Salvaged from radioactive mud on Terra like that wasn't going to put me on anyone's radar.'''
+'''– Robbed a black depot. From ComStar. With Star League tech in it.'''
+'''– Let the Office see all of that and somehow not shoot me.'''
+
+Now I'd added "semi-voluntarily agree to be a string on Blake's grand conspiracy corkboard."
+
+Going Blakist might actually be the rational choice at this point.
+
+Not Word of Blake—that charming little apocalypse cult didn't exist yet. But the seeds were here: doctrinal hardliners, people who thought Blake's words were less "guidance" and more "firmware." The ones who whispered that Primus Tiepolo was old and soft, that he didn't do enough with the power the HPGs gave ComStar. The ones who looked to Dieron and saw a different approach a very fanatic one if I remember it correctly.."
+
+I'd heard them called "Blakists" in the refectory once, half-joking, like you might call someone a "true believer" when they lectured you about recycling.
+
+The joke would be less funny when they started shooting people over doctrine.
+
+I shook myself and picked a direction. The refectory was as good a destination as any; my stomach was a knot, but coffee sounded like a plan. Something hot, bitter, and not laced with sedatives.
+
+Hilton Head's main mess for junior staff wasn't the big ceremonial hall they used when First Circuit members were on-site. It was just a wide, bright space with long tables, a pair of serving lines, and a blessedly normal mix of voices. Acolytes in plain robes. Adepts with tool belts. A couple of serious-looking Beta-scientific types arguing over some abstract data set.
+
+The noise helped. It made the interrogation room feel like a weird hallucination.
+
+I got a tray, let muscle memory handle the motions. Nutrient bar, tea, something that might be stew if you were charitable. My hands still shook as I moved down the line.
+
+Turned, stepped away.
+
+Walked directly into someone.
+
+My tray lurched, my tea sloshed, and a cookie—actual baked good, not nutrient brick—went airborne in slow motion.
+
+"Sh— sorry," I blurted, trying to juggle everything and failing. The cookie hit the floor, scattering crumbs like a tiny, tragic explosion.
+
+"Blake's beard," the other person said, more annoyed than angry. "That was the last chocolate one."
+
+We both crouched at the same time. My knee cracked. She hissed as her tray tilted.
+
+We froze like that, two robed idiots over a fallen pastry.
+
+Then we both started laughing.
+
+"Great," I said. "First the Founder tests me, now I've offended the Cookie."
+
+"Sacrilege," she agreed gravely. "We'll both be reassigned to dishwashing duty for a month."
+
+We straightened. She was about my height, maybe a centimeter less. Dark hair in a neat bob, straight and glossy in a way mine never managed, cut to frame a face that would've been soft if not for the sharpness in the eyes. Those eyes did a quick once-over: robe, collar (blank), tray, chip.
+
+"Acolyte," she said. "You okay? You look like you just got out of doctrinal review with a First Circuit auntie."
+
+I managed a weak smile. "Something like that."
+
+Her own collar had a Greek letter stitched in pale thread. Delta, if I was reading it right—intelligence, non-ROM. The secular spooks, the ones who did analysis and political work without the full gray-room treatment. "Adept Michelle," she said, shifting her tray to free a hand. "Delta. And you are…?"
+
+I considered lying, just on principle.
+
+My chip pinged the overhead sensors as I opened my mouth.
+
+"Sarah," I said. "Sarah McKenna. Alpha-track. Mostly front desk."
+
+Her eyebrows went up a millimeter. "McKenna," she repeated, tasting it. "As in James McKenna? Founder of the Terran Hegemony navy, first Lord of the Admiralty, all that old history?"
+
+"Very, very distant branch," I said quickly. "The kind that got stuck with the minor trusts and none of the power."
+
+"Mm." Her eyes flicked—just for a second—to the side of the room where a wall terminal displayed a scrolling list of "Notable Historical Lines Serving Blake." A couple of old Cameron offshoots. Some Hegemony industrial dynasties. One "McKenna (cadet line, Terra-based)" buried halfway down.
+
+Of course they kept track. ComStar loved the symbolism of dragging Star League ghosts into their priesthood.
+
+"Well," she said, "that makes sense."
+
+I blinked. "What does?"
+
+"That the Office would have you in for a chat," she said lightly, and popped a fresh cookie from her own tray into my empty dessert slot before I could react.
+
+My heart stuttered. "I… I don't know what you mean."
+
+"Relax." She smiled, just enough to show it was technically a kindness and not a threat. "I didn't say which office. Could be Financial Control. Could be Public Relations. Could be… any number of gray-painted rooms under Blake Tower."
+
+Spy talk. Say nothing, imply everything.
+
+She gestured with her head toward a quieter corner. "Sit with me? You look like you're about to fall over, and I hate to see good pastries wasted on the infirm."
+
+My legs were still jelly. Sitting sounded nice. Getting away from the press of people sounded nicer.
+
+"Sure," I said.
+
+We took a corner table, half-screened by a pillar. Not a privacy booth—ComStar did those for actual classified talk—but the kind of tucked-away spot where gossip felt safer.
+
+Michelle bit into her own bar, chewed, swallowed. Watched me not quite manage to drink my tea without shaking.
+
+"You really do look like doctrinal review," she said finally. "Let me guess: they talked about the Founder's vision, then about duty, then about consequences, and then gave you a choice that wasn't."
+
+I stared at her. "You… have experience?"
+
+"Everyone my age with a Greek letter and an opinion has experience," she said dryly. "That, or knows someone who does." She wiped a crumb from the corner of her mouth. "Relax. I'm not here to report you. I'm here because I saw your name cross three different lists this week and thought, 'ah, that one is interesting.' Then I saw you nearly faint in the corridor."
+
+I hated that I was interesting to anyone.
+
+"Why?" I asked.
+
+"Because you're a McKenna on Terra," she said. "Because you work Alpha, which means you see traffic even when they think you're just a pretty face upselling encryption. Because you have a shell company in Tacoma that's suddenly become the proud owner of a Buffalo hovertruck and some very boring crates."
+
+Her smile sharpened.
+
+"And because some people in gray rooms decided you were more useful bent than broken."
+
+I set my tea down before I dropped it.
+
+"You're very… informed," I said carefully.
+
+She shrugged. "Delta's job is to be informed. We read the summaries the Office doesn't want to bother the First Circuit with. We also read the lists of people they don't quite know what to do with yet."
+
+"And that's me," I said. "A problem to be filed under 'miscellaneous'."
+
+"A resource," she corrected. "Unrefined. Hazardous. But a resource."
+
+She leaned forward, elbows on the table.
+
+"You know of my cousin?" she asked.
+
+"Precentor Dieron?" I said, before my common sense could say shut up. "Myndo Waterly? The one who keeps starting fights with Primus Tiepolo on the First Circuit transcripts?" Even if Comstar redacted most of the transcript you can still read the small part or more entertaining ones though leaks or the press release in the internal documents board for it member to read…
+
+Her grin was quick and sharp. "The very one."
+
+Great. I'd run headlong into a Waterly. There went my blood pressure.
+
+"Some people," Michelle went on, "think she's too… enthusiastic. Too willing to use the tools Blake gave us. Too impatient with the way things are."
+
+Her eyes searched my face.
+
+"Other people think she is… necessary."
+
+I picked at the edge of my bar. "And you?"
+
+"I think she needs more allies who understand that the Inner Sphere is not going to politely enlighten itself," Michelle said. "That ComStar cannot stand aside forever and hope the Successor Lords don't burn down the last working parts of the Star League out of spite." She shrugged, almost self-mocking. "But that's doctrinal talk, and I promised myself I wouldn't try to convert anyone before dessert."
+
+"Convert?" I echoed. "That sounds very… Blakist of you."
+
+Her laugh startled a real smile out of me.
+
+"Oh, we're doing that label, are we?" she said. "Fine. Yes. If by 'Blakist' you mean 'someone who thinks Blake intended us to do something with all this power besides sell message time and play neutral.' Guilty as charged."
+
+She reached into her sleeve and produced another cookie, wrapped in a napkin. Where was she getting these? Was there a secret Adept bakery somewhere?
+
+"Here," she said, pushing it across the table. "Bribe."
+
+"For what?" I asked, eyeing it like it might explode.
+
+"For coming to a little study circle I host," she said. "Nothing formal. Just some young acolytes and adepts talking about doctrine, about the Founder's writings, about what the Order could be if it stopped pretending we're just glorified postmen with funny robes."
+
+"Is this the part where you swear me to Blake's true path and make me tattoo a secret symbol somewhere unfortunate?" I asked.
+
+"Not on the first cookie," Michelle said gravely. "We have standards."
+
+I snorted despite myself.
+
+She sobered slightly.
+
+"Look," she said. "You're already on the chessboard. The gray rooms have your file. You can't go back to being just the girl who sells encryption to jumpy nobles."
+
+She tapped the table.
+
+"You can, however, decide who else knows your name. You can decide whether you're just a tool the Office pulls off a shelf when they need something deniable… or whether someone higher up the column has a reason to care if you vanish."
+
+My stomach did an uncomfortable flip.
+
+"You're offering me… what? Patronage?" I asked. "Protection?"
+
+"Mutual usefulness," she said. "My cousin is building something in Dieron. She will need people on Terra who understand both the technical side and the… messy… side of things. Coming from an old Hegemony name doesn't hurt, either. Blake loves his symbolism."
+
+"And what do I get?" I asked, because apparently I'd decided to keep arguing with the universe.
+
+"Better odds of living long enough to regret your choices," Michelle said promptly. "A path out of the lowest tier of Alpha drudgery. Maybe even an Adept's collar that reflects what you actually do. Eventually."
+
+She pushed the cookie a little closer with one finger.
+
+"Or," she added lightly, "you can say no. Walk away. Go back to Geneva and hope the gray rooms never ask you to do something you can't stomach. Eat ration bars instead of proper baked goods. Entirely your call."
+
+''Don't join the Blakists,'' the tiny rational part of my brain whispered. ''Do not sign up with the faction that eventually births a doomsday cult. Do not let the woman related to Myndo "let's break the Inner Sphere so ComStar can fix it" Waterly put a collar on you. Do not take the obviously recruitment cookie… but god that cookie look delicious… The rest of me thought about bullets. About gray rooms. About twenty Nighthawk suits in a warehouse that I very much wanted to survive long enough to use.''
+
+I picked up the cookie.
+
+"You realize," I said, "this is the worst recruitment pitch I've ever heard."
+
+Michelle's smile was slow and satisfied.
+
+"And yet," she said, "you took the cookie."
+
+"Yeah," I sighed. "Add that to the list of my terrible life choices."
+
+I bit into it anyway.
+
+It was really, really good.
+
+-----
+'''<<[[HdweuH_Chpt_2-4|Previous Chapter]]''' - <u>'''[[How did we end up here?‎‎ #Chapter_Links|Return to Story Index]]'''</u> - '''[[HdweuH_Chpt_2-6|Next Chapter]]>>'''<br>
+[[Category:How did we end up here?|2-05]]

@@ -1,0 +1,80 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Worker_Crab
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-05T04:05:08Z)
+TITLE: Worker Crab
+
+{{InfoboxIndustrialMech
+| image1=File:Worker Crab IndustrialMech (Red - Mechbay - by Blackstargate).png
+| caption-image1=
+| title1= 
+| designer= Blackstargate
+| manufacturer= Schnucks Heavy Industry
+| model= Standard
+| class= LoaderMech 
+| year_introduction=Clan Invasion / 3053 
+| technical_specifications_= E
+| 'mech_type_=LoaderMech
+| Weight_of_Mech= 50 Tons
+| armor_commercial_or_industrial_or_bar-rating= FenceWire Heavy Industrial
+| engine= GM 200 Fuel Cell
+| speeds= Walk : 43.2 kph><br>Maximum : 64.8 kph 
+| heat_sinks= None 
+| equipment_and_weapons= 
+*Searchlight, Mounted 
+*Cargo, Standard (1 ton)
+*Cargo, Standard (1 ton)
+*Cargo Container 
+*Tracks   
+*Industrial Triple-Strength Myomer
+| communications_system= 
+| targeting_tracking_system_= 
+| bv_1_or_2= 499
+}}
+
+==<u>Description</u>==
+<br>
+Developed primarily as a loadermech, especially for heavy cargo, the '''''Worker Crab''''' was Schnucks Heavy Industries' break-out design. The company's ingenious mech was seen as a new boon for logistics, especially in the wake of the devastating clan invasion. Causing many Lyran worlds to order this mech in bulk to better aid in loading and unloading essential goods.
+
+==<u>Deployment</u>==
+<br>
+The Worker Crab is often found throughout the [[Federated Commonwealth]], but especially in the Lyran half. Due in part to the strong demand among Lyran worlds for such a mech and the fact that the primary industrial base, the planet Dekalb, is located in Lyran Space.
+[[File:Worker Crab IndustrialMech (Working at Drop Port - by Blackstargate) .png|thumb|''Worker Crab'' LoaderMech on spaceport handling cargo containers.]]
+==<u>Capabilities</u>==
+<br>
+Excellent in transporting cargo, this mech saw proliferation on ports, both terrestrial and in space, due to its crab like hand actuators aided by the [[industrial triple strength myomer]]. Though faster than many of its peers, due to its fuel cell, the ''Worker Crab'' is able to in a pinch transport time-sensitive cargo.
+
+==<u>Variants</u>==
+<br>
+*; Worker Crab Firefighter : In 3056, a fire broke out in the Schamberg spaceport damning its workers to certain death. Until a ''Worker Crab'' was used to remove the burning debris, allowing the workers to escape the burning port. These heroic events made their way across the Federated Commonwealth, inspiring Schnucks to make a dedicated firefighter variant that saw large success,     especially in worlds that wanted to make their fire departments cost-effective.<br><br>Features such as the heatsink present in its fuel cell help the mech to stay cool in the heart of a fire. While its tracks allow it to move on paved roads without the risk of damaging them. Finally, its crab like hand actuators allow it to be able to remove debris like in the infamous Schamberg fire. Of course, the newly installed four sprayers, two in its claws allow it to quickly dispense of the fire. Also installed are pair of Paramedic Equipment pods for first responders access help the injure.<ref>[https://www.mordel.net/tro.php?a=vt&ut=im&id=368&fltr=ff.000.Designer~Equals~Blackstargate~ff.000.Source~Equals~Custom%20Mordel.Net%20Units~ff.000.Name%2FModel~Contains~worker Mordel Website link of the Fire Fighter variant.]</ref>
+
+*; Worker Crab MOD: Militarized variant of the 'Mech, the design was optimized for short range/close quarters combat. Sporting single [[SRM-6]] launcher with twos of ammo, split between the side torsos. In place of the sprayers, four [[Small Lasers]] are split between the crab-like hand actuators. Six [[Heat Sinks]] has been fitted with seven tons of Heavy Industrial Armor round out the modifications to the design, giving it similar fighting profile to the ''Commando'' Light 'Mech, but much slower.<ref>[https://www.mordel.net/tro.php?a=vt&ut=im&id=366&fltr=ff.000.Designer~Equals~Blackstargate~ff.000.Source~Equals~Custom%20Mordel.Net%20Units~ff.000.Name%2FModel~Contains~worker Mordel Website link of the MOD variant.]</ref>
+
+*; Worker Crab MOD (MG): A variant of the standard MOD, replacing the Small Lasers with four [[Machine Guns|20mm Machine Guns]] in hand actuators and reducing the heat sinks to a single, while retaining the seven tons of Heavy Industrial Armor. The machine guns are over stocked with two tons ammo split between the side torso. Overall, this weapons configuration effectively make it anti-infantry fighter.<ref>[https://www.mordel.net/tro.php?a=vt&ut=im&id=367&fltr=ff.000.Designer~Equals~Blackstargate~ff.000.Source~Equals~Custom%20Mordel.Net%20Units~ff.000.Name%2FModel~Contains~worker Mordel Website link of the MOD variant.]</ref>
+
+*; Worker Crab Astro : The only variant not officially made by Schnucks Heavy Industries. This came about from a licensing agreement between the Astro Mining Corporation and Schnucks as the Astro Corporation saw the potential of the Working Crab as being a loader and transporter in its asteroid mining stations. The only difference between the standard Worker Crab and the ''Astro'' variant is the installation of an [[environmental sealing]].
+
+==<u>Technical Notes</u>==
+Total Cost: 2,396,625 C-Bills<br>
+Battle Value: 499<br>
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1fPLBIILG8w6vE8SL95g42ykSDm9MAuj0/view?usp=drive_link Downloadable PDF Record Sheet for the standard ''Worker Crab''] 
+
+[https://drive.google.com/file/d/12WxL16EIy0X529x7DDQCK9LVQhXB8C9L/view?usp=drive_link Downloadable MegaMek File for the ''Worker Crab'' Standard Mech]<br>
+
+[https://drive.google.com/file/d/1Zd_PlAwXtP5lBbG_ZGeg9DYvpLOYI7aV/view?usp=drive_link Downloadable MegaMek File for the ''Worker Crab'' Firefighter variant]<br>
+
+[https://drive.google.com/file/d/1ut1x8r-NDaFpSOFKlPQLnvC5lOXpZf3M/view?usp=drive_link Downloadable MegaMek File for the ''Worker Crab'' MOD variant]<br>
+
+[https://drive.google.com/file/d/1Yrl5ZPRxVSxfwDWYL2Sk6ygND3op867p/view?usp=drive_link Downloadable MegaMek File for the ''Worker Crab'' MOD (MG) variant]<br>
+
+[https://drive.google.com/file/d/1eI3568TqnHPN6s19ACxD4sCl_Fn7zOfi/view?usp=drive_link Downloadable MegaMek File for the ''Worker Crab'' Astro variant]<br>
+
+==<u>Notes</u>==
+*The ''Worker Crab'' was conceived by Blackstargate, using the [https://community.ttcombat.com/2023/02/08/wip-wednesday-attila-trackwalker-stamping-into-battle/ ''Attila'' Trackwalker] from the Drop Commander miniature. 
+
+==<u>References</u>==
+<references/>
+
+[[Category:Works by Blackstargate|Worker Crab]]
+[[Category:BattleMechsCustom|Worker Crab]]
+[[Category:IndustrialMechs|Worker Crab]]

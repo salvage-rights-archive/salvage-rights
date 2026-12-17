@@ -1,0 +1,233 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/TRBT_Chpt_3
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-26T00:30:08Z)
+TITLE: TRBT Chpt 3
+
+[[File:Turbulations (Cover Art).png|frameless|right|350px|link=Turbulations]]
+='''''[[Turbulations]]'''''=
+==- Chapter 3 -==
+'''<<[[TRBT Chpt 2|Previous Chapter]]''' - <u>[[Turbulations#Chapter_Links|Return to Story Index]]</u> - '''[[TRBT Chpt 4|Next Chapter]]>>'''<br>
+----
+'''The Wall facility, Antarctica'''<br>
+'''Terra, Sol System'''<br>
+'''April 8th, 3153'''
+
+Both Tucker Harwell and Ramus the guide were air lifted to Antarctica.  There they found an ill maintained facility.  Rust and ice encrusted machinery met them.  The facility was heated just enough to keep it running.  Why they didn't know.
+
+Corridors were slicked with dried and frozen blood where the Word had purged the ilClan.  Any Clanners they captured were of no help as they didn't fully understand the facility at all.  The original techs and operators were all dead or no where to be found.  Calls had been put out but no one had come forward.  It was left too Tucker and Ramus.  Zombie Riddick lead them to the control room.  Ramus took a seat at the main control station and looked over the bits and pieces.
+
+“Seems simple enough.  The system has a main on and off here.  The other stuff seems to give read out status on the in system drive cores.  This though is new to me.  This panel apparently is a jump detector?  Its scribbled in marker.  So why do we need to be here when it seems obvious what is what?”
+
+“You are here to confirm what we suspect.  If you two go thru the hatch there.  It goes down.  We already cleared it of booby traps and Clanners that could be hiding.”
+
+Riddick made a gesture and Tucker went to he hatch.  It was on the floor and he pulled the heavy cover open.
+
+“This weights a ton.”
+
+“We think it is made of lead.”
+
+Tucker went down first.  Ramus and Riddick then followed down.  It took awhile to get to the lower floor of the dark basement.  At the bottom Riddick threw a lever somewhere and the entire basement lit up with clicks here and there.  It was massive and already amazement was met.  Ramus broke the silence.
+
+“This place is huge!  Everything down here points to a underground HPG.  It doesn't make any sense.  Why would an HPG be part of a wall?”
+
+Tucker spoke.
+
+“No, there is something different here.  I see things that allow communication, but here and here on the outside panels...”
+
+“Yeah those shouldn't be on this?”
+
+“Riddick, you don't need to be here.”
+
+“What, go up, sit, and be bored.  Nah I will assist where I can.”
+
+Riddick put down his Mauser 1200 near the ladder.
+
+“Where do we start.”
+
+-----
+<br>
+Days went by.  They had taken panels off various bits and pieces.  Scaled sides of the inner basement structure.  Looked at every detail they could.  Riddick had been invaluable moving some of the heavier pieces of equipment down or to the side.
+
+After awhile they met back in the control room and the two talked.  Riddick went back to report to Zagagel then returned with Mot with everyone's surprise.  Upon his arrival they presented him their findings upon a hand drawn piece of paper.  Mot looked at it and scratched his metallic head.
+
+“Ok, so what is what here?”
+
+Tucker spoke up first.
+
+“There is some new stuff here.  The Wall consists of a modified class B HPG here in the basement.  It is able to send messages, but it appears it is acting as a some kind of detector.”
+
+“What?  How in the Blake's name can it send a message without frying?”
+
+“The system is completely different from any [[HPG]] I have seen.  From what I could gather is that it uses a different targeting system the virus couldn't infect.  Thus it worked temporarily.  Regarding the hyperspace disturbances sphere wide.  This HPG only sends a millisecond burst with a XYZ code.  A small burst to not be open to the elements.  But the disturbances were getting worse over time.  So the Wall had to be retractedy.  I believe Stone knew this and had to plan for The Wall's eventual retraction due to the black out noise.”
+
+“So the retraction of The Wall was inevitable despite the number of cores left.”
+
+“Yes.  It works fine in system as it is a short distance and the hyperspace disturbances can't affect it in that distance.  The other aspect of the HPG is the detector.  And this is the new part.”
+
+Ramus turned on The Wall.  Down in the basement sounds came and the HPG fired up.  Ramus pointed to certain dials and spoke.
+
+“We all know you can not physically intercept a KF drive in transit.  Though you can detect the end point aka the [[emergence wave]].  It is looking for low frequency signals as opposed to high frequency.  The modified HPG here is always 'on' and trying to detect that end point that crosses the set distance on this dial.  How that is doing it I don't know.  Many think [[KF drive]] is bending of space to tear a hole thru it.  The bend a piece of paper and poke a hole theory, but it is actually an artificial hole creation system.  So The Wall detects that end point then collapses the tunnel.”
+
+“A HPG can't do that and everyone knows this.”
+
+“Correct.  It is the jump cores out in the array out there that are doing it.  The HPG here simply detects the emergence wave that is crossing the set distance.  Fires off an HPG signal to the array...  The array does have a HPG right?”
+
+“Yes, it does.”
+
+“So the array gets a signal.  Then either it is jumping one of the cores to the KF emergence location OR it uses the cores to disrupt the emergence door.  Thus the tunnel collapses and results in catastrophic failure.  If not, shunts it back if rarely.”
+
+“You two have done a marvelous job.  You will not have to stay here any longer.”
+
+“Hey, you didn't tell us how the array is doing it.”
+
+“Correct, it is classified.”
+
+Tucker spoke up.  “I already know Mot.  So called hyperspace bombs, KF drive torpedoes, there are many different names.  I read many classified files Stone provided me.  O'Neil Shipyards said they needed a core to power such a thing and The Word considered it a dead end.  We are seeing that research applied here are we not?  The cores out there are powering a pseudo directed KF emergence wave without jumping themselves are they.  They send a KF pulse, damage themselves stopping their own departure, but collapse the emergence door.”
+
+“THAT makes sense!”  Yelled Ramus the guide.
+
+Mot remained quiet then spoke.
+
+“You two are magnificent.  The Word is blessed to have you.”
+
+Tucker scoffed.  Ramus just smiled as usual.
+
+“Based on what you just told me.  Could we make this system completely portable?  Could we make it work despite the interference with your HPG fix?”
+
+Tucker stayed quiet while Ramus brain mulled over the request.  “We could.  The only problem is the excessive heat.  The system below is putting out some major btus and being based in Antarctica here keeps it in check.  Also hides it I might add.  In space we would have to figure out the heat issue, but also keep the two systems separate.  I don't see a JumpShip mounted HPG working...  Oh oh oh!  You could mount it on a meteorite, then park it somewhere.  Though jumping that many cores would get noticed and would also have to be separated by some distance.”
+
+“Since The Wall is confined to Terra.  Can we get it going further out again like previous?”
+
+“No, the hyperspace interference is to great as we stated.  We would have invest resources into it to make it work trying apply the HPG fix.”
+
+“So in your opinion?  Does The Wall present a threat too Terra?”
+
+“No.  The system is nothing like what Turbline's phenomena.  The two can interact completely independent from each other.”
+
+“That is enough for now, Ramus.  You need not look into this until further notice but I know you Ramus.  It is time for you two to go home.”
+
+Tucker spoke.  “Home?  You mean...”
+
+“Turbline.  We are done here.”
+
+-----
+'''Terra, Unity City'''<br>
+'''June 14th, 3153'''
+
+Zagagel had the area completely cleared in Unity City.  Today was their day.  The [[Manei Domini]].  Many had been rewarded for their sacrifices, but yet there were a few that had been instrumental.  One he knew would be rewarded.  There was something else he had to do also.  Mourn for the dead.
+
+He had taken in the sites of Terra.  Different places that looked liked Turbline, but without having to look over his shoulder for an apex predator.  He had seen many different things here.  Now he stood at a podium before all the Manei Domini on Terra.
+
+“Hic convenimus pro mortuis et pro vivis!”<br>
+We are gathered here for the dead and for the living.<br>
+“Mementote eorum qui vitam suam pro Terra dederunt”<br>
+Remember those who gave their lives for Terra.
+
+The crowd responded...<br>
+“Memento mortuorum. Memento vivorum”<br>
+Remember the dead.  Remember the living.
+
+Zagagel followed...<br>
+“We are gathered here to mourn for our dead.  My filii.  Many paid the price for restoration of the vision and Blake's vision.  Other's lost frail fresh and now are blessed to further The Master's vision. Despite being brothers and sisters.  We must remember those who we cherished and those who we hated.  For we are none other than the saviors of mankind.  Let us remember.”<br>
+“Spector Precentor Omnicron Zaphkiel, Heres Domini.”<br>
+“Phantom Adept Tau Urmak.”<br>
+“Phantom Beta Tau Michaels.”
+
+On and on Zagagel went listing the dead.  Then he got to the bottom of the list.  The ones reserved for honors due to their actions.
+
+“Phantom Adept Omega Frela ...”  Zagagel choked for a moment and pressed on.”
+“And Phantom Adept Tau Lucas.”
+
+“Remember the dead!!!”  The crowd responded.
+
+“Now we remember the living.  There is one amongst us that I want us to approach.  Wraith Adept Tau Atechok.”
+
+Atechok approached surprised.  It took him a minute to approach due to how many people were there.
+
+Blake eleison!"
+
+"BLAKE ELESION!"
+
+"Terra elesion!  Mea Culpa Terra!  We are gathered here to honor one who has proven himself time and time again.  He was instrumental in many different things while on Terra.  Disrobe Atechok."
+
+Atechok did so.  Zagagel saw the fresh new blessings on Atechok.  His legs had been upgraded to MASC and he looked magnificent.
+
+"Behold Atechoks blessings.  The price he has paid to be here.  Even his remaining flesh pales in comparison to his blessings.  Go to them Atechok, show them up close the price that many of us have not paid."
+
+Atechok went down into the front ranks of the named Manei Domini.  They all looked at him acknowledging him and his sacrifice.
+
+"Benedictus Blake.  Benedictus Nomen Sanctum eius."<br>
+Blessed be Blake.  Blessed be his holy name.<br>
+"Benedictus Toyama Conrad, verus hom, et in Sanctis."<br>
+Blessed be Conrad Toyama, true man and saint.<br>
+"Benedictus Terra, homo canabula."<br>
+Blessed be Terra, cradle of man.<br>
+"Benedictus technologies, homo artifiosus."<br>
+Blessed be technology, the works of man.<br>
+"Benedictus Manei, prausel presul Terra."<br>
+Blessed be the Hands, protectors of Terra.
+"Benedictus sanctus Apollyon, The Master, Berith, Corden, Zaphkiel.'<br>
+Blessed be Apollyon, The Master, Berith, Corden, Zaphkiel.<br>
+"Benedictus Heres Domini.  Magister Cor eius Decretum."<br>
+Blessed be Heres Domini.  Master of the sacred order.
+
+"What is your purpose, Atechok!"
+
+"I am Manei Domini."
+
+"Why are you here!"
+
+"To bring light to mankind.  To bring the word of Blake to everyone.  To uplift mankind into the destiny foretold by Blake and the Blessed Saints!"
+
+"Frail is the flesh.  An imitation of sin.  Up kept by blessings of technology where flesh fails.  We have seen his blessings.  Now gaze upon his fraility.  His blessings made undone.  Remember the Atechok.  Remember!"
+
+Zagagel engaged the shutdown protocol.  Atechok fell to the ground.  He would bear bruises hitting the concrete as his legs failed him.  He would live.
+
+"Blake eleison!  Blake eleison!  Confiteor confireor filii!"
+Blake have pity!  Blake have pity!  Confess confess to your brothers!
+
+Atechok looked pitiful.  A mass of dead weight myomer attached to frail flesh.  They... no we needed to be reminded of this thought Zagagel.  Suffering for mankind in order to save it.  But something on Atechok's face betrayed something else.
+
+"I am sinful!  I have been lacking in my own faith!  I have failed you my Heres Domini!  I saved  someone you that was decreed to be annihilated!  I was commanded and saved the abomination itself.  IlKhan Alaric Ward!”
+
+Zagagel froze and starred at Atechok.  He was surprised at the level of guilt Atechok displayed.  He had read the report that he had submitted.  Saving the ilKhan's life thru assassination of the head of the watch.
+
+“Be at peace Atechok.  I know you saved Alaric Ward's life while you were on Terra.  Taking Spurloc Conners life in place of the ilKhan's life was following Zaphkiel's orders to the letter.  I read the report.  You are...”
+
+“NO!!!  I confess!  I CONFESS!  I saved his life yet again as commanded!  Alaric Ward still lives!”
+
+The room went into full shock with bunches of gasps.
+
+“Who commanded you, Phantom Atechok!  WHO!!!”
+
+“The Iron Father.” he whispered.
+
+All the shocked faces of the present Manei Domini looked to Corden.  He looked upon all and defied their gazes.  Zagagel looked dumb struck at his mentor.  Shock overwhelming him with confused anger.  He couldn't comprehend why this would happen.  He looked at Mot and instead of shock.  Saw something else.  The silence was broken by intense wailing from Atechok.
+
+“Mea culpa!  Mea maximua cupla Dominus!!!  Where are you!  Where are you!  WHERE ARE YOU!!!!  Ubi es Magister?  I...”
+
+Zagagel silenced Atechok by reactivating his cybernetics.  His voice got cut off from them re-engaging and in pain.  The room was at tension point of breaking.  Zagagel pushed thru his confusion and anger.  Traditions must be observed.
+
+"Misereatur tui Blake, et, dismissis peccastis tuis, preducat te ad vitam aeternam.  Ego Domine Domine, ignosce tibi quod scio me facturum esse!"<br>
+May Blake have mercy on you, and, having forgiven your sins, lead you to eternal life. I, Lord, forgive you for what I know I will do!
+
+Atechok's eyes opened and looked dead pan into Zagagel's eyes.  The look was still of shame and of betrayal.
+
+"Rise, Atechok.  You shall be known as Wraith Tau Haaiah, angel of spying.<br>
+"Benedictus Wraith Tau Haaiah, thee angel, spy of god."
+
+“Blessed be Wraith Tau Haaiah, thee angel, spy of god.”
+
+"Benedictus."  Responded the the crowd in a halting response.
+
+Haaiah put robes on.  But the room now was looking at Corden.  Zagagel had this pressing manner to deal with and had to change the decorum.  A question and the defiance must be addressed.  He momentarily looked at the self destruct protocols for Corden's suicide charges.  They were entirely blocked off.  Untouchable, as per Zaphkiel's own hand had engaged and would never be undone.  His anger boiled again and was about to be unleashed.  Zagagel turned to Corden.
+
+“WHY!”
+
+Corden stood there quietly then approached the pedestal Zagagel was on.  He gently moved him to the side so he could address everyone.  Very few could have done it to Heres Domini.  Zagagel moved aside and waited for a statement not knowing what to expect.  Corden then looked at Zagagel in his true and frail eye.
+
+“It is simple Heres Domini.  For [[The Master]] himself WILLED it!”
+
+----
+'''<<[[TRBT Chpt 2|Previous Chapter]]''' - <u>[[Turbulations#Chapter_Links|Return to Story Index]]</u> - '''[[TRBT Chpt 4|Next Chapter]]>>'''<br>
+
+[[Category:Turbulations Chapters|Chapter 3]]

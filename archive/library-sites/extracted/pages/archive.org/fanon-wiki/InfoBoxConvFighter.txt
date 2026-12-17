@@ -1,0 +1,24 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/InfoBoxConvFighter
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-03-05T02:28:21Z)
+TITLE: InfoBoxConvFighter
+
+<nowiki>{{</nowiki>InfoBoxConvFighter
+<nowiki>| image = [[Image:Saroyan.jpg|191px]]</nowiki>
+| Name = Saroyan Jump Bomber
+<nowiki>| Manufacturer = [[Saroyan Special Productions]]<ref name="TRO:3145CCp48+">''Technical Readout: 3145 Capellan Confederation'', p. 48-49, "Saroyan Jump Bomber"</ref></nowiki>
+<nowiki>| Use = Bomber<ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>| Tech Base = [[Inner Sphere]]<ref name="TRO:3145CCp48+"/></nowiki>
+| Cost = 
+<nowiki>| Introduced = [[3096]]<ref>[http://masterunitlist.info/Unit/Details/6472/saroyan-jump-bomber-standard MUL Profile for Saroyan Jump Bomber - Including BV2 and Introduction Date.]</ref></nowiki>
+<nowiki>| Mass = 25<ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>|</nowiki> Engine (Type) = <nowiki>[[Rawlings 200]] (Fusion)<ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>| Fuel = 4 tons<ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>| comsys = [[Ceres MaserCom 8]] with [[Guardian ECM Suite]]<ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>| T&T = [[Dwyerson Mark XI]] with [[Target Acquisition Gear|TAG]]<ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>|</nowiki> Armament = External hardpoints only<nowiki><ref name="TRO:3145CCp48+"/></nowiki>
+<nowiki>| Armor = [[Vehicular Stealth Armor|Hellespont Aerolite Stealth]]<ref name="TRO:3145CCp48+"/></nowiki>
+| Crew =  
+| BV (1.0) = 
+<nowiki>| BV (2.0) = 192<ref name="TRO:3145CCp48+"/><ref>''Record Sheets: 3145 Unabridged'', p. 105</ref></nowiki>
+<nowiki>}}</nowiki>
+[[Category:Infobox Templates]]

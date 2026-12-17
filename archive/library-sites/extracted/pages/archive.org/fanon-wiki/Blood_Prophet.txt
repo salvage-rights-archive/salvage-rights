@@ -1,0 +1,41 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Blood_Prophet
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T13:08:50Z)
+TITLE: Blood Prophet
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Blood Prophet
+| designer = [[User:Tyrselite|the only weapon designed for the sole purpose of war, therefore it is the only weapon to give a person honor when they have been slain by it]] 17:16, 13 August 2010 (UTC)
+| manufacturer = [[Coventry Metal Works]]
+| model = BPA-015
+| class = Assault
+| cost = 30,555,333
+| mass = 100
+| chassis = Blood Prophet CGGS
+| armor = 16 tons of Krupp 200 Ferro-Fibrous
+| engine = LTV400 XL
+| speed = 54Km/h
+| jumpjets = Anderson 398
+| armament = 
+*x2 Hatchet
+*x2 Ultra AC/10
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+Mainly a city Brawler, this 'Mech was created in secret for [[Tyr's Elite]] by [[Coventry Metal Works]] for payment of a contract for the guarding of their factory whenever needed, also whenever needed the factory can call upon Tyr's Elite to send them a lance of 'Mechs to defend them. The '''''Blood Prophet''''' utilizes its jump jets and hatchets to destroy enemy 'Mechs in close urban combat. When on the open battlefield it uses its Ultra Autocannon 10s to keep the enemy away until it can weaken them enough for it to use its hatchets. The ''Blood Prophet'' was designed to inspire terror among its enemies through look and weaponry alike. 
+
+==Armament==
+The ''Blood Prophet'' uses two Coventry Starblade [[hatchet]]s when in close combat to destroy its opponents, it also utilizes its weight and jump jets to create the devastating [[Death from Above]] maneuvers, it utilizes it generous 16 tons of ferro-fibrous armor to its advantage to get up close to its enemies, but at medium ranges it uses its Mydron Excel [[Ultra AC/10]]s to soften armor.
+
+==Variants==
+
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

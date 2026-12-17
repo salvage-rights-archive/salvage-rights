@@ -1,0 +1,441 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WoWS3_Chpt_61
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-04-17T19:04:22Z)
+TITLE: WoWS3 Chpt 61
+
+[[File:WoWS3 Chapter Cover Art.png|thumb|400px|link=Weapons of War Saga: The Final March]]
+'''<<[[WoWS3 Chpt 60|Previous Chapter]]''' - <u>'''[[Weapons_of_War_Saga:_The_Final_March#Chapter_Links|Return to Story Index]]'''</u> - '''[[WoWS3 Chpt 62|Next Chapter]]>>'''<br>
+==<u>''[[Weapons of War Saga: The Final March]]</u>''<br><br>- Chapter 61 - ==
+----
+===<u>'''''Order of Battle'''''</u>===
+;<u>Wiki Note</u>: This written as a playable Tabletop game scenario. Game stats for unique units including Record Sheets, Alpha Strike Datacards, and MegaMek ship files for them are linked to the unique vessels.<br>Treat M5 Caspers as normal ships when using [[MegaMek]], as of this writing there is no AI functionality for those units.  
+
+----
+===='''''<u>Naval Battle for Terra</u>'''''====
+'''Combat Operations as of 7 May 3145'''<br>
+
+<u>'''Attackers'''</u>: '''Clan Wolf'''<br>
+<u>'''Target'''</u>: [[Terra]]<br>
+
+'''''Task Force Homecoming'''''<br>
+Flagship-''McKenna'' Class Battleship ''McKenna’s Pride''
+''Cameron'' Class Battlecruiser ''Kerensky’s Spear''-Formerly ''Turkina’s Pride''<br>
+''Cameron'' Class Battlecruiser ''Bloody Fang''<br>
+''Liberator'' Class Cruiser ''Victoria Ward''<br>
+''Lola III''-Clan Class Destroyer ''Fenrir''<br>
+
+Aerospace Fighters: 130 Clan [[OmniFighters]] (Roll on [https://www.sarna.net/wiki/Field_Manual:_3145 FM:3145 Front Line Clan Wolf RATs as desired])<br>
+
+<u>Reserve formation</u> (Regular/Fanatical)*
+Flagship-''Liberator'' Class Cruiser ''Jerome Winson''<br>
+''Congress'' Class Frigate ''Rogue''<br>
+''Lola III'' Class (Clan) Destroyer ''Space Wolf''<br>
+
+Aerospace Fighters: 50 Clan Omnifighters
+
+----
+<u>'''Defenders'''</u>: '''[[Republic of the Sphere]]'''
+[[File:Luxor Class Heavy Cruiser (Side View Underway - Space - Miniature).png|thumb|300px|''Luxor'' Class Heavy Cruiser]][[File:Quixote Class Frigate (painted by Matt Edwards 2013).png|thumb|''Quixote'' Class Frigate, ''Redemption'' ]]
+'''''RAF Main Fleet(Veteran/Fanatical)'''''<br>
+Flagship-''Essex II'' Class Destroyer ''Abundantia''<br>
+''Lola III'' Class Destroyer ''Triumphus''<br>
+''Luxor'' Class Cruiser ''Gladius Terrae''<br>
+''Essex II'' Class Destroyer ''Glory of the Republic''<br>
+''Essex II'' Class Destroyer ''Fire of the Republic''<br>
+''Essex II'' Class Destroyer ''Shield of the Republic''<br>
+''Dreadnought'' Class Battleship ''Dolabra''<br>
+''Monsoon'' Class Battleship ''Ciaravella''<br>
+''Aegis'' Class Cruiser ''Auspicium''<br>
+''Quixote'' Class Frigate ''Redemption''<br>
+
+Aerospace Fighters: 90 ASF (Roll on RotS RAT FM:3145)<br>
+
+'''''Screening force''''' (Regular/Fanatical)<br>
+8 Castrum Class Pocket Warships<br>
+8 Tiamat Class Pocket Warships<br>
+
+*:The intention is the reserve force is to be deployed as one fighting force, not split between the two operations.
+
+-----
+
+====<u>'''''Operation Hephaestus'''''</u>====
+
+<u>'''Target'''</u>: '''Titan Shipyards'''
+[[File:Mjolnir Battlecruiser (Side).png|thumb|300px|''Uratha'' Class Battlecruiser, CWS ''Luna Fury'']]
+'''''Task Force Werewolf'''''<br>
+Flagship-[[Uratha Class Battlecruiser (WoWS)|''Uratha ''Class Battleship ''Luna’s Fury'']]<br>
+''Black Lion II'' Class Battleship ''Canis Lycan'' - Formerly ''Jade Aerie''<br>
+''Aegis'' Class Cruiser ''Canis Rufus'' - Formerly ''Red Talon''<br>
+''Sovetsky Soyuz'' Class Cruiser ''Dire Wolf''<br>
+
+Aerospace Fighters: 110 Clan Omnifighters<br>
+
+<u>Reserve formation</u> (Regular/Fanatical)*
+Flagship-''Liberator'' Class Cruiser ''Jerome Winson''<br>
+''Congress'' Class Frigate ''Rogue''<br>
+''Lola III'' Class (Clan) Destroyer ''Space Wolf''<br>
+
+Aerospace Fighters: Aerospace Fighters: 50 Clan Omnifighters
+
+'''''RAF Reserve Fleet''''' (Green/Questionable)
+Flagship-''Farragut'' Class Battleship-Modified ''Gaia''-Formerly SLS ''Larry Nichols''<br>
+Congress Class (Modified) Frigate ''Anzio'' - Formerly SLS ''Olivia Hazard Perry''<br>
+Type 51-Predreadnought Gunboat ''Fire Ant''<br>
+''Cruiser'' Class Cruiser ''Sao Paulo''<br>
+''Essex I'' Destroyer ''Earnest P. Wainwright''
+''Essex III''** Prototype Destroyer ''Test Article 1''<br>
+''Lola II''*** Prototype(salvaged) ''Caspar Cadmus''<br>
+''Riga'' Block 1 Destroyer/Carrier ''Woody Guthrie''<br>
+
+Aerospace Fighters: 78 ASF(Garrison)<br>
+
+<u>Supplemental Force</u> (Regular/Reliable)<br> 
+4 ''Castrum'' Class Pocket Warships<br>
+4 ''Tiamat'' Class Pocket Warships<br>
+6 ''Bastion'' Class SDS<br>
+
+Aerospace Fighters: 144 ASF (Garrison)Aerospace Fighters:<br> 
+
+<nowiki>*:</nowiki> Trade cargo to get 36 ASF<br>
+<nowiki>**:</nowiki>Just to make it quick and easy grab the stats of the [[M5.2 Class Drone Destroyer (WoWS)|M-5.2]].<br>
+
+<u>Moral rules</u>:
+
+The RAF reserve Fleet upon the First Round of Fire, Third Round, and Fifth Round or any time they take a [[CiC]] critical hit make a moral check.  On a critical failure(an unmodified 2 on 2d6) results in the vessel making for the farthest edge of the map from combat, plotting a course to avoid other pockets of combat as best as possible, or if using on map jump points and the vessel has a drive charge the nearest jump point.  On a 12 on the Moral check for the next turn calculate Gunnery and Piloting/Control as if two better.<br>
+
+While retreating the Reserve vessel may make a check to recover morale.  Results of 2 or 12 result as above.  Target number to act normally though is based on the distance to the nearest enemy unit with a base target number of 6.<br>
+
+<u>If the nearest enemy is within</u>:<br>
+
+Short Capital Range +6<br>
+Medium Capital Range: +4<br>
+Long Capital Range: +2<br>
+Extreme: +0<br>
+Out of Range: -2<br>
+
+If the enemy is:<br>
+
+Capital Warship: -0<br>
+Assault Dropship: -1<br>
+Star of Clan ASF: -2<br>
+Use the least favorable modifier if there are multiple units that are equidistant<br>
++1 for each unit within Extreme Capital Range or less<br>
+
+-----
+====<u>'''''Operation Gumdrop'''''</u>====
+
+<u>Attackers</u>: Helena Cameron’s SLDF in Exile<br>
+<u>Target</u>: Bolan orbital/deep space facilities<br>
+
+'''''Cherry Group''''' (Regular/Reliable)<br>
+Flagship-''Arcadia''-Export Class Cruiser, SLS ''Ghoul''<br>
+[[Arcadia Class Cruiser/Carrier (WoWS)|Arcadia-Export Class Cruiser]], SLS ''Ghast''<br>
+
+'''''Lime Group''''' (Regular/Reliable)<br>
+Flagship-[[Flower Class Corvette (WoWS)|''Flower'' Class Corvette]], SLS ''Rose''<br>
+''Flower ''Class Corvette SLS ''Columbine''<br>
+''Flower'' Class Corvette SLS ''Daisy''<br>
+''Flower'' Class Corvette SLS ''Dragonsnap''<br>
+''Flower'' Class Corvette SLS ''Pansy''<br>
+
+Aerospace Fighters: 174 [[Starseeker Heavy ASF (WoW:TFM)|''Star Seeker'' ASF]] (Veteran/Reliable)
+
+'''Task Force Notes''': ''Lime Group'' is to provide recon/screening to ''Cherry Group''.
+
+<u>Defender</u>: Clan Wolf and Native Bolan Forces
+
+'''''Bolan Garrison Cluster''''' (Veteran/Fanatical)
+5 ''Isegrim'' Class Assault Dropships
+Aerospace Fighters: 50 Clan Omnifighters (Roll on Secondline/Garrison FM:3145 Clan Wolf RATs)
+
+'''''Native Bolan Forces''''' (IS Veteran/Reliable)
+2 ''Vengeance'' Class Dropship Carriers
+4 ''Achilles'' Class Assault Dropships
+6 ''Bastion'' Class SDS
+
+Aerospace Fighters: 72 ASF (Roll on Garrison FM:3145 Lyran Commonwealth RATS)
+
+<u>Target</u>:
+4 Large Unpressurized Shipyard stations
+
+
+===='''''<u>Operation Jellybean</u>'''''====
+
+'''<u>Attacker</u>: Helena Cameron’s SLDF in Exile'''<br>
+'''<u>Target</u>: Orbitals infrastructure of the Dieron system'''<br>
+
+'''''Group Grape''''' (Veteran/Fanatical)
+Flagship-''M-5.4'' Class CASPAR Destroyer/Carrier SLS ''Haida''<br>
+''M-5.4'' Class CASPAR Destroyer/Carrier SLS ''Cossack''<br>
+
+'''''Group Lemon'''''
+Flagship-[[Hazard Class Corvette (WoWS)|''Pinto-Hazard'' Class Corvette]], SLS ''Daffodil''<br>
+Pinto-Hazard Class Corvette SLS ''Lily''<br>
+Pinto-Hazard Class Corvette SLS ''Tulip''<br>
+
+4 [[Arsenal Class Aerospace Carrier Dropship (WoWS)|''Arsenal''-Carrier Class Drophips]]<br>
+
+36 ''Void Seeker'' Drone ASF<br>
+90 ''Star Seeker'' Heavy ASF<br>
+
+'''''Dieron Defense Force '''''(Veteran/Fanatical)<br>
+''Fredassa'' Class Corvette/Raider ''War Wolf'' - Formerly ''Jade Tornado''<br>
+Aerospace Fighters: 20 Omnifighters (Frontline Clan Jade Falcon)<br>
+
+10 ''Isegrim'' Class Assault Dropships (Veteran/Reliable)<br>
+50 Omnifighters (Garrison/Secondline Clan Wolf)<br>
+
+-----
+===<u>'''''Operation Little Red Riding Hood'''''</u>===
+'''''Hazard'' Class Corvette, SLS ''Orchid'''''<br>
+'''Ross 248, Unhabited System - Republic of the Sphere'''<br>
+'''8th May, 3145'''<br>
+
+The mission was a convoy escort across potentially hostile space.  Six merchant ships, escorted by the ''Orchid''.  The convoy were ships loaded with trade goods and diplomats.<br>
+[[File:Anh Cu'ong 102.png|thumb|Anh Lee Cu'ong-Fowler]]
+At least the demands of the service let her have a honeymoon.  Lt. Commander Anh Lee Cu'ong-Fowler had experience before she joined the SLDF in Exile.  She also spoke a variant of the Lingua Franca of Ross 248, and she knew the Wolf Empire's habits.<br>  
+[[File:Pinto Corvette - (Front view underway at full thrust - Ironwinds Metal Miniature).png|thumb|''Hazard'' Class Corvette, SLS ''Orchid'']]
+So far, all this meant doing a bunch of hand-holding for the diplomats and other officials riding with the trade convoy, or coordinating the small groups of fighters assigned to each commercial jumpship in 'alert drills' as they paused in empty systems to let the cargo ships recharge their drives.<br>
+
+“Well at least with the [[Fortress Wall]] down this is a shorter trip than it would be otherwise.”  Sears commented from her post.<br>
+
+"Yeah.  Shorter trip…"<br>
+
+“You think the Wolves are up to something.  I’d be lying if I said the hairs on the back of my neck weren’t standing on end too.  Something just seems… off.”<br>
+
+Anh studied the empty sweep while their charges were recharging before speaking.  "I think they're going for the big prize, Lea." she said, "I think they're already moving to hit Sol, and that's why it's been quiet."<br>
+
+“And here we are running a diplomacy mission.  Honestly I’ll take it over some of those big battlewagons staring us down and having to pray they shoot someone else instead.  Even depressurized I’m pretty sure some of those Wolf ships could tear us in half with one volley.”<br>
+
+"In our context, Lea, we're the someone else for six Merchants."  Anh noted, "At least WE can shoot back."<br>
+
+“True.  And I know I have my key ready.”<br>
+
+"Ever seen a live nuke detonation, Lea?" Anh asked, "Not in training, but live?"
+
+“No.  Just what they had us go through in training.”<br>
+
+"Let's keep it that way.  Pray to god that the Wolves are too interested in Sol to have outrangers lurking near Ross."<br>
+
+“Agreed.”  Lea nodded.<br>
+
+''Sometimes you don't get what you want.''<br>
+
+"Contact! [[Emergence Wave]] at the Zenith!!" Sensor Ops Tech reported<br>
+
+"Size?" Anh demanded.
+
+"Class Alpha, mum, under a half million tons estimated."<br>
+
+"Telescope, get a bead on whatever is out there right ****** now, it's almost four Light Hours out, they could be in a burn and the merchies won't know!  [[XO]], get the fighters assigned to the fleet scrambled and out of their barns, then send our dropship out to coordinate that perimeter!"<br>
+
+“Roger that.  Checking War Book.  Either Clan Wolf has something new to play with, their Fredassa has left Dieron, or it’s someone else.”
+
+"Confirmed, ''Fredasa'' class!"<br>
+
+"Get a visual!"
+[[File:Fredasa class Corvette (Delranes Fighting Ships 3061 - Matt Plog).png|thumb|300px|''Fredessa'' Class Corvette (variant shown)]]
+Minutes streamed by like seconds, then dragged as the corvette's computers recomposited light-adjusted imagery from the dropship's telescopes and the scopes of the rest of the convoy.
+
+"Clan Wolf markings, but it's not the one on the intel sheets.  Hull number's different."<br>
+
+Well, ******.  30 Astronomical Units out.  Two weeks at a hard burn, or one jump if they're using batteries and know where to look.
+
+"Tightbeam comms only, He might not have seen the convoy."<br>
+
+"You're not going to attack?"<br>
+
+"He's Four Light Hours out." Anh turned to her friend, "That's thirty astronomical units, which at one gee is how many days under thrust if he's the distraction and we have to get back to our convoy?"
+
+Lea Sears-Brighton understood immediately when Anh put it in that context, "We spotted him because he tripped a 'squeaker' on his emergence…"
+
+"Yep.  if this is a planned move, then he's the distraction. If it's just a random stop, he's still got HPG commo to call in friends to hit our convoy if we get his attention…but space is big, so he'd need to already be looking, and if he already saw us, he can call in friends to hit us."
+
+"Passives only?"
+
+"Passives only."
+
+“Convoy has confirmed.”
+
+“Okay, Lea, pop quiz time.  If it comes to a fight?”
+
+“Honestly it is their fight to lose.  We match thrust profiles but that’d mean driving us away from the Convoy and if they did that, well even if we’re really good on coming back around they can chew up the Convoy before we can really do much to them…”
+
+On the telescope, other forms resolved from hyperspace into normal space-clan make transports.
+
+"He's doing what we're doing…that's a transport convoy."
+
+“Alaric’s main fleet base is Dieron, which is one jump from Terra.  Okay that changes the tactical calculus.  We still can't beat him in a ship duel, but we can observe him for a while, and mark this system as on their convoy route to their main holdings in the Wolf Empire."
+
+----
+
+For the next seventy two hours, Anh felt like she was holding her breath, the Wolf corvette held position guarding its convoy, patrolling among them in their formation, not straying more than a few light-seconds from its charges.
+
+The last cargo vessel in her convoy signaled their drive was charged, it was time to go.
+
+"By the numbers, Bury, Gleason, Lamplighter, Korra, Davineu and Liesse.  We go last." she ordered.
+
+“Aye ma’am.  You know this means Alaric’s going, and soon if we’re seeing convoys like this.”  Lea observed.
+
+"Yeah, they're running convoys, they're on the offensive." Anh agreed, "Comms, send by HPG, everything we've observed for the last three days, if they pick it up, they'll be picking it up after we've left."
+
+"Aye, Captain."
+
+Observe, and Report…and hope someone can follow up.  "Message sent."
+
+"Is the convoy cleared?"
+
+"Aye."
+
+"Drive, are we charged?"
+
+"Primary and secondary, Captain."
+
+"[[CAG]], pull our fighters and dropship in, Engineer, be ready for the signal, I've already uploaded the next coordinate set, acknowledge."
+
+“Engineering, we’re ready to go as soon as everything is docked.”
+
+"Lea, verify it, make sure our outriders aren't being left behind, then inform me over the O1C sound powered."
+
+"Aye ma'am."  Lea got up and headed for the docking ring.
+
+"Incoming on the HPG, emergence point six light seconds port."  Her comms officer spoke up.
+
+"Put it on."
+
+<<"This is Kyle Fetladral of the Clan Wolf vessel ''Red Pack'' to SLDF Corvette.  I will catch you next time.  Message End.">>
+
+"******" cursed Anh.
+
+“Permission to taunt back, Ma’am, before we jump?”<br>
+
+"Make it good." Anh said.  "You notice he sent video through that?  Nice chin, makes me want to punch it..."
+
+”All you can catch are fleas Fluffy Puppy.”
+
+"All smallcraft are secured, docking lights are green on our dropship."
+
+"All hands, all hands, we are initiating jump in three, two…one…"
+
+'''///////////Discontinuity\\\\\\\\'''<br>
+
+----
+
+[[Star Commodore]] Kyle Fetladral chuckled as the enemy corvette replied to his message.  "Drives, how many hours left to recharge?"
+
+"Ninety one hours, ovkhan, for both LF battery and main drive."
+
+He sighed, "I will catch them next time.  Maintain double [[CAP]] among the convoy, they have to have spent at least some of the last few days watching us."
+
+-----
+
+"...still don't understand, why ''Amusing Anecdote''? Why not something…historic or powerful?" 
+
+"I liked the name."  The [[AI]] for the independent cruiser ''Amusing Anecdote'' answered.  "Ooh, look, there's a wolf convoy, all by themselves in the big black empty.  You know what Amanda would say, right?"
+
+Samuel ran a finger around his collar.  "She'd say 'hit it', and then 'yo ho ho'."
+
+"She would indeed.  Arnold, we're shadowing OUR convoy operations, should we disrupt Alaric's?"
+
+"We are at war, let's go to war." ''Amusing Anecdote's'' AI answered, "as for why the name? As I said, because I like it."
+
+"Secure for jump everyone!!"
+
+'''///////////Discontinuity\\\\\\\\'''<br>
+
+-----
+
+"Jump point emergence!!"
+
+"Where?" Kyle demanded.
+
+Alarms sounded as the pulse hit almost loudly enough to cause brown-outs.  "Right on top of us?"
+
+Kyle spun in his command chair, "Range!"
+
+"Two hundred Kilometers and closing, estimate a Cruiser level vessel, no [[IFF]]!"
+
+''Forty eight hours from being able to leave this system.''
+
+“Bring us around.  Scramble fighters.  We will buy our convoy every second possible.”
+
+Visual came up on several targeting screens.  She was definitely cruiser-sized, with almost organic curves to the outer plating, curves that were calculated to present an angled facing to incoming fire.
+
+The firefly like sparks of fighters streaming from recessed bay doors declared more intent than the flat-haze-gray of the hull, which sported only a single roundel.  A seven pointed star in the center of an eye.
+
+"[[Warbook]] confirms no known force uses that roundel!!"
+
+“I don’t care if we risk burning out our mobile [[HPG]], I want it sending constant logs and imagery.  Every scrap of data possible must be transmitted to the Clans.”
+
+"Incoming Transmission!"
+
+<<"Stand down and heave to or be destroyed.  You have five minutes.">>
+
+"Warbook's got confirmation!!"
+
+"On the ship?"
+[[File:Arcadia Cruiser-Carrier WarShip (Launch Fighters).png|thumb|300px|Arcadia Class Cruiser/Carrier (Kolossus type), ''Amusing Anecdote' ]]
+"No, the fighters! They are ''Voidseeker'' automatic Fighter drones!!"
+
+“[[Savashri]]!  Jamming to maximum.”
+
+This was when the consoles started humming.
+
+"They are jamming US!!"
+
+“All batteries fire!”<br>
+
+Pinpricks showed a few hits on the oncoming foe…
+
+And then…damage alarms sounded as pressure decks ruptured.
+
+Kyle found himself spinning across his own CIC, the anchors of his command couch were broken.  His vision spun as his flight suit switched to onboard air., and he saw a rent in the wall, where Gunnery Station three had been, and starlight beyond, dirtied with loose items tumbling out into space.
+
+''They didn't even give us a chance!!  it felt so…unfair!!''
+
+He saw the bulkheads ripple, tearing wider, and then, he was outside.
+
+''Unfair!!''
+
+His ship, his command was burning from a dozen holes punched raggedly through the outer armor, a broken, spinning, burning pinwheel of death.
+
+They didn't even give us a chance…  Mercifully, he blacked out.
+
+----
+
+"...nicer than being on the other end." Mister Samuel clarified.  "I think he's waking up."
+
+"Star Commodore Kyle Fetladral, Clan Wolf Naval Warship reserve, you are a prisoner of war. Do you understand?"
+
+Their prisoner groaned and nodded, then strained at his restraints.  
+[[File:DCU Spider Drone.png|thumb|''Spider'' Drone]]
+"Please don't do that, you suffered spinal injuries, anoxia, and thermal injuries before being recovered."  the spider-like robot that was speaking, loomed, "you and the other survivors are to be treated in accordance with SLDF Regulation 189A-1/212b, subsection eleven, as amended by the mutual conference on Tharkad in 3145."
+
+"There were other survivors?" he asked.
+
+"We recovered ten members of your crew, and one hundred forty personnel from the convoy you were escorting.  Nod if you understand."
+
+Kyle meekly nodded. "Who……are you?"
+
+"You have been taken by the Independent Contract Warship ''Amusing Anecdote'', you will be delivered to a designated Prisoner of War Holding facility under the authority of the Star League in Exile.  Nod if you understand."
+
+Kyle nodded again, still slowly and weakly.  “How…long?”
+
+"You were out for forty hours, we engaged in search and rescue after your remaining fighter pilots were neutralized."
+
+“You should also regain limited mobility, enough to walk in three days.”  Doctor Pittman added.
+
+"You did not give us a fair chance…"
+
+"That's war."  Samuel told him, "Fairness is for games."
+
+"We got a message out." Kyle snarled.
+
+"Yes, and they will find the debris field, along with marker buoys.  Unlike you, we still had a reserve charge on our [[LF batteries]] and left as soon as the SAR missions completed.  Anyone we missed, will be found by your reinforcements."
+
+Kyle tried to look away from his captors but winced in pain as he tried to turn his head.
+
+"At least let the stitches close before you try that, son." Dr. Pittman said kindly, "Escape attempts in your condition just means I have to put more pieces back together to keep you from dying.  Healthy men are the only men who manage to successfully escape from anyone's holding, and you've no where to run out here.
+
+----
+'''<<[[WoWS3 Chpt 60|Previous Chapter]]''' - <u>'''[[Weapons_of_War_Saga:_The_Final_March#Chapter_Links|Return to Story Index]]'''</u> - '''[[WoWS3 Chpt 62|Next Chapter]]>>'''<br>
+[[Category:Weapons of War Saga: The Final March Chapters|61]]

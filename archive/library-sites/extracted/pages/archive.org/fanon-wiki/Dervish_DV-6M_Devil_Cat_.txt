@@ -1,0 +1,59 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Dervish_DV-6M_"Devil_Cat"
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-18T18:29:51Z)
+TITLE: Dervish DV-6M "Devil Cat"
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Dervish - Devil Cat (Custom).png |226px]]
+| name = <u>Custom '''''Dervish''''' Medium  BattleMech</u>
+| designer = Colonel deFraug
+| manufacturer = House Marik
+| year of production = 3015
+| model = DV-6M ""Devil Cat"
+| class = Medium
+| mass = 55 tons
+| chassis = Standard Chassis
+| armor = '''Standard Armor''' <br> <u>Head</u>: 9<br><u>CT/CTR</u>: 19/5 <br> <u>LT/RT/LTR/RTR</u>: 15/4 <br> <u>Arms</u>: R 12/L 10 <br> <u>Legs</u>: 14
+| engine = Core Tek 275
+| speed = Cruising Speed: 54 kph<br>Maximum Speed: 86.4 kph<br>Heat Sinks: 11<br>
+| jumpjets =  Swingline X-100<br>Jump Range: 150 Meters
+| armament =
+*1x Medium Laser
+*1x SRM-4
+*1x PPC
+*1x LRM-10
+| BV (1.0) = ???
+| BV (2.0) = 1,232
+}}
+
+==Description==
+In 3015, during the Marik Civil War better known as [[Anton's Revolt]], a freelance MechWarrior Natan Zingaris.   A cowboy hailing from Cerillos who during border raid was captured by Lyrans forces.
+
+During his escape, he befriended Tech and his daughter, took them with him back to Marik space. With tech's assistance the former ''Commando'' pilot, would salvage a wrecked Dervish.  "Acquiring" salvage in form of a ''Panther'' Light 'Mech's [[PPC]] and SRM launcher, they would rebuild the 'Mech into a unique [[FrankenMech]].
+
+The custom variant was created Colonel deFraug for his fan story, [[Winged Praxis (Battletech 3015 CYOA)]].
+
+==Armament and Equipment==
+Retaining most of the features of the generalist Medium Mech, retaining speed and firepower. Armor protection would slightly adjusted, shifting some armor 7.5 armor plate, adding additional armor to the new Arm.
+
+While still a generalist, the "Devil Cat" as Natan had nicknamed the machine, mounts a ''Panther's'' right Arm [[actuator]] and hand. In this arm, a powerful [[PPC]] adds to the long range fire power of the surviving left torso mounted 10-Tubed [[LRM|Long Range Missile Launcher]]. For close-range combat, the 'Mech 2-tube SRM launchers has been removed in favor of 4-tube [[Short Range Missile]] launcher in the left arm. Single ton of ammo for each of the launchers both fitted in the Left Torso.  Due to weapons change outs, MechWarrior must [[Bracket Fire]] their shots due to steep heat curve.  During the reconstuction, a additional single [[heat sink]] was added try cope with additional heat.
+
+==Notes==
+*Cost: 5,066,537 C-bills
+*Tech Rating: D/C-E-D-D
+
+
+==Wiki Note==
+*Outsider7724 received permission to post the ''Devil Cat'' custom variant.
+
+==<u>Download Link</u>==
+*[https://drive.google.com/file/d/1BUjAl1GCzjaTq9Nq69QPv2FOFExkkKx6/view?usp=drive_link PDF Record Sheet for the Devil Cat custom Dervish from Wiki Cloud Storage]
+*[https://drive.google.com/file/d/11t-w1MnTnGWMqrocjMcwLICP4qCD0qa7/view?usp=sharing MegaMek file for Devil Cat custom Dervish from Wiki Cloud Storage]<br>
+
+==External Links==
+*[https://forums.spacebattles.com/threads/winged-praxis-battletech-3015-cyoa-inspired-fic.1006276/page-23#post-91021851 SpaceBattle.com post on the Devil Cat]
+
+==References==
+<references/>
+[[Category:Works by Colonel deFraug|Devil Cat]]
+[[Category:BattleMechsCustom|Devil Cat]]
+[[Category:Winged Praxis AU]]

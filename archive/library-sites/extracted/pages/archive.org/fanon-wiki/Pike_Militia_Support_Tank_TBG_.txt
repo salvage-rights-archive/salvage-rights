@@ -1,0 +1,64 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Pike_Militia_Support_Tank_(TBG)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-12-16T04:19:24Z)
+TITLE: Pike Militia Support Tank (TBG)
+
+{{InfoBoxCombatVehicleCustom
+| image = [[File:Pike Militia Support Tank (Image).jpg|221px]]
+| name = ''Pike'' Militia Support Tank
+| designer = Fabius Maximus
+| manufacturer = Taurian Territorial Industries<br>[[Taurian Concordat]]
+| Mission = Second-Line Combat Vehicle <br>Militia Vehicle <br> Light Infantry Vehicle 
+| Type = Tracked
+| Cost = 1,781,600 C-Bills
+| mass = 60 tons
+| armor = [[Standard Armor]] <br> <u>Front</u>: 48<br> <u>Sides</u>: 38<br> <u>Turret</u>: 38<br> <u>Back</u>: 30
+| engine = [[Fuel Cell Engine]] <br> Heat Sinks: 10 (Single)
+| speed = 34.8 km/h <br> 57.2 km/h (Flank)
+| Crew = 3
+| armament = '''Weapons List'''
+*3 x [[AC/2]]s
+*1 x [[LRM-10]]
+| BV (1.0) = ???
+| BV (2.0) = 830<ref>[https://forums.spacebattles.com/threads/battletech-the-bull-and-the-genie.717907/page-87#post-88777458 SpaceBattles Forums story, The Bull and the Genie]</ref>
+}}
+
+==<u>Description</u>==
+The '''Pike Militia Support Tank''' is a variant of the Magistracy of Canopus's own Pike Support Tank. Rebuilt using recovered technology, the [[Taurian Concordat]]'s [https://www.sarna.net/wiki/Taurus_Territorial_Industries Taurus Territorial Industries] for export.<br>
+
+The first model of the Pike Militia tank was at first glance, was underwhelming. Especially given the focus on things like [[powered armor]], but the ''Pike'' was an example of the kind of cheap firepower many militia groups obtained, especially when TTI and its [[Lyran]] associates took over the marketing.<br>
+
+Compared to the original ''Pike'', the militia ''Pike'' lost any pretense at short ranged firepower, with three AC2s and a LRM providing long-ranged punch. Short range firepower, in a typically Taurian move, was provided by an infantry compartment. Rather than adding inadequate SRM racks, the TTI engineers argued that dug in infantry, which could be moved around by the ''Pike'' would provide more of a deterrent to most enemies, as well as giving them a choice--shoot at the infantry or the pike. The fact that no enemy could be certain what type of infantry, if any, any ''Pike'' [[lance]] might carry with it, added a bit of hesitation on the part of pilots who might not want to suddenly meet the business in of SRM infantry units.<br>
+
+==<u>Armament & Equipment</u>==
+The Militia variant of the Pike features a 180-Rated Fuel Cell engine, giving it modest flank speed.  It's hull is protected by 13 tons of standard armor, with almost even protection around it's entire side of the vehicle and turret.  More akin to a Infantry Support Vehicle, the Tank has 1-ton Infantry Bay to allow modest size squad of troops to be embarked in combat. 
+
+Firepower comes from it's three long reaching Class-2 Autocannons mounted in the turret with two tons ammunition in the main body. Additional long-range firepower comes it's 10-tubed Long-Range Missile launcher, also mounted in the turret.  Two tons of ammunition is fitted in the hull, giving it 24 volleys of fire. 
+
+==<u>Variants</u>==
+; <u>Pike Artillery Support Vehicle</u> : The Artillery variant of the vehicle introduced just prior to the [[Clan Invasion]], was not as successful as it's Militia variant. Poorly trained Militia personnel were not able properly employ it's Sniper Artillery piece effectively against oncoming [[Clan]] troops. The tank increases it's armor protection to 16 tons, while Sniper Artillery piece is feed with three tons ammunition. Retained is it's Infantry Bay to support the vehicle should personnel close in, as well as single use A-Pod anti-personnel weapon. BV2: 873. C-Bill: 1,733,600
+
+==<u>Technical Information</u>==
+*Availability:      [[Succession Wars Era|Late Succession Wars Era]]
+*Tech Rating:       E/X-D-D-D
+*Total Cost:        1,493,000 C-Bills
+*Battle Value:      830
+
+==Notes==
+*Image Used is a AI Drawn pictured altered, image was modified showing proximate appearance of the vehicle.
+*Infantry 
+
+==Downloads==
+*[https://drive.google.com/file/d/1yE-WkbWyTX4d9MAg6QfYSIgSKQMj6oj_/view?usp=share_link Record Sheet for the ''Pike'' Militia Support Tank]
+*[https://drive.google.com/file/d/1bdvQfP94-3upUZrGzr0qWs2UbZb2MLMk/view?usp=share_link MegaMek file for the ''Pike'' Militia Support Tank]
+*[https://drive.google.com/file/d/1JjD51qjbAGDu_ya1fwBqbW_nwdnaibBV/view?usp=share_link Record Sheet for the ''Pike'' Artillery Support Vehicle]
+*[https://drive.google.com/file/d/1CNj27Kg6i6PnbmH8HfsQvw2aMpQVJzsA/view?usp=sharing MegaMek file for the ''Pike'' Artillery Support Vehicle]
+
+==References==
+<references />
+
+==Bibliography==
+*[[The Bull and the Genie]]
+
+[[Category:Combat VehiclesCustom|Pike Militia Support Tank (TBG)]]
+[[Category:The Bull and the Genie AU|Pike Militia Support Tank (TBG)]]
+[[Category:Works by Fabius Maximus|Pike Militia Support Tank (TBG)]]

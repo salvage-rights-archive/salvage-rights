@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/LB_15-X_AC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:38:19Z)
+TITLE: LB 15-X AC
+
+{{SarnaFanon}}
+{{InfoBoxWeaponCustom
+| image =
+| name = LB 15-X Autocannon
+| Designer = Kronos_Riker
+| Type = Ballistic
+| Tech Base = Inner Sphere
+| Year Availability = Unknown
+| Heat = 4
+| Damage = 15
+| Minimum Range = -
+| Short Range = 5
+| Medium Range = 10
+| Long Range = 15
+| Tons = 12,5
+| Critical Slots = 9
+| Ammo Per Ton = 7
+| Cost (unloaded) = 500,000
+| Ammo Cost (per ton) = 
+* Standard 8,000
+* Cluster 27,000
+| BV (1.0) = 222
+| BV (2.0) = ???
+}}
+
+==Description==
+A logical expansion to the lists of autocannons available, these
+autocannons are a compromise of the Class 10 and Class 20 units. These
+units have better range than the Class 20 units, but are more powerfull
+than the class 10 units.
+
+==References==
+[http://www.solaris7.com/Fiction/FictionInfo.asp?ID=784 www.Solaris7.com]
+
+
+[[Category:WeaponsCustom]]

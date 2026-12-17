@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/T-9_Doberman_Battle_Armor_(Drone)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-07T18:26:46Z)
+TITLE: T-9 Doberman Battle Armor (Drone)
+
+[[File:Doberman Autosuit-Quad Robot.png|thumb|280x280px]]
+{{InfoBoxBattleArmorCustom
+| Name = <u>'''''T-9 Doberman Battle Armor (Drone)'''''</u>
+| Designer = Dragon Cat
+| Manufacturer = Kolossus Station
+| Use = Anti-Infantry Machine<br>Artillery Spotter<br>Sniper Unit<br>Recon Unit
+| Weight Class = Assault Quad
+| Tech Base = [[Inner Sphere Technology]]
+| Cost = Unpublished
+| Introduced = 31
+| Mass = 400 kg
+| Top Speed = 32 km/h
+| Armament = '''''Weapons & Equipment'''''
+*x1 David Light Gauss Rifle
+*x2 Firedrake Needler Anti-Infantry Weapon
+*x1 [[TAG|Light TAG]]
+*x1 [[Active Probe|Active Probe (BA)]]
+*x1 Search Light (Handheld)
+| Armor Type = Mimetic (7 points)
+| BV (1.0) = ???
+| BV (2.0) = 39 (202 for [[Squad]] of 4)
+}}
+
+
+==Description==
+The '''''T-9 Doberman Battle Armor''''', a hyper advanced quadruped robotic drone using a Battle Armor type chassis.  
+
+This exoskeleton was created by Dragon Cat for Cannonshop & monbvol collaboration stories, [[Revenants of the Star League]].
+
+===<u>Overview</u>===
+The T-9s are 4-legged limited SI driven drones which light resemble as very large dogs, which have limited autonomy when cut off from control signals from the base station, a set of basic decision trees and a fuzzy logic processor along with identification software. Intended to be guided by human operators (dog-bot wranglers), which are intended for surface recon and artillery spotter roles for close combat<ref>[[WoWS3_Chpt_14#Gifts_for_Training|Chapter 14 of Weapons of Wars Saga: The Final March, Books 3, Chapter 14 - Gifts for Training - Doberman Dog Drone introduction fluff.]]</ref>
+
+===<u>Deployment</u>===
+First of these Drones were early production units to aid the [[Director-General]] of the SLDF in Exile, Helena Cameron's forces to help disrupt Clan Jade Falcon & Wolf forces in 3142. 
+
+In a secretive deep dark cover operation, where other early units were deployed under the command of the cybernetic enhanced Human Envoy, Atrocity, with her custom WarShip operating in occupation zone space.  disrupting supply lines and collecting intelligence for the SLDF.
+
+A custom model was produce with it's own individual AI profile not unlike a guard dog and companion was created for the child AI, Alice as she left her space station inhabitant of Port Orphan to become a ship captain.
+
+==<u>Armament and Capabilities</u>==
+Using a quadruped chassis, the T-9, which is fairly quick Assault 2 ton suit.  Still referred to by observers as Battle Armor, but within the suit there is a semi-independent thinking [[AI]].  
+Intended lurk the battlefield, staying still taking advantage of it's 0.55 tons of Mimetic Armor stealthy abilities. The bulk of the quad's weapons and equipment is found in the Configurable Turret Mount/Modular Turret Mount.
+
+Part of it's sensor package is Battle Armor scale Active Probe and artillery Light TAG system. Nominally, a small searchlight is added.
+ 
+Known primary's weapons payload is found in the turret is a Battle Armor scale, David Light Gauss Rifle for it's anti-vehicular and infantry weapon.  Supplemental the "main gun" is its pair of Firedrake [[Needler]] anti-infantry weapon in the Modular Turret.   
+
+Special feature, that Quad armor has that other do not is has a mouth/face not unlike a wolf/dog canine.  This unusual feature acts as a basic manipulator or salvage armor to move small objects like a real canine.
+
+===<u>Technical</u>===
+*Tech Rating: E/X-X-X-E
+*Cost: 3,384,000 C-bills
+*Tech Level: Experimental (Custom Unique)
+
+==<u>Notes</u>==
+*Technology of Semi-Robotic Control & Artificial Intelligence fitted into a Battle Armor size chassis is fluff. There are no rules to allow this to operate, however player may treat them as normal battle armor.  Destruction of the "Trooper" in the armor, is consider robotic AI's destruction.  The mouth manipulator needs to treated as a unique Design Quirk which current rules do not allow any kind manipulator or salvage arm to be mounted.  This should allow for biting attacks not unlike real canine.  This can not be duplicated in MegaMek.
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1N5T1hOjwdXpWflNPtTZHzRVPGcU9Bsdy/view?usp=drive_link Download Link for MegaMek file for the Doberman Drone Battle Armor]<br>
+[https://drive.google.com/file/d/1AuTugJrimcEgZ6lCorpkof3TT77dLHP0/view?usp=drive_link Download Link for the Record Sheet file the Doberman Drone Battle Armor Squad]<br> 
+
+==External Links==
+*[https://bg.battletech.com/forums/index.php/topic,82512.msg1959475.html#msg1959475 External Link for posting of the T-9 ''Doberman'' Battle Armor]
+
+[[Category:Revenants of the Star League AU|Doberman]]
+[[Category:Battle ArmorCustom|Doberman]]
+[[Category:Works by DragonCat|Doberman]]

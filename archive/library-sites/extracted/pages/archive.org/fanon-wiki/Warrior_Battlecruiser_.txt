@@ -1,0 +1,81 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Warrior_(Battlecruiser)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-11-30T15:43:49Z)
+TITLE: Warrior (Battlecruiser)
+
+{{InfoBoxWarShip
+| image = [[Image:*.***|191px]]
+| name = '''''Warrior-Class''''' Battlecruiser
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Unspecified
+| Use = General Purpose <br> Raider
+| Tech Base = Clan Advanced
+| Cost =17,196,321,000.00
+| Introduced = 3114
+| Mass = 920,000
+| Length = 718 Meters
+| Sail Diameter = ???? Meters
+| Fuel = 10,000 Tons
+| Burn Rate = 253.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 19
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x24 NAC/35s
+*x24 Naval Laser/55
+*x8 AR-10 Capital Missile Launchers
+*x24 LRM 20s (Clan)
+*x24 ER Large Lasers (Clan)
+*x24 Anti-Missile System (Clan)
+*x8 Screen Launcher
+| Armor = Lamellor Ferro-Carbine
+| DropShip Capacity = 8
+| Small Craft/<br>AeroSpace Fighters = 10 / 120 
+| Crew = 60 Officers <br> 169 Enlisted/non-rated <br> 121 Gunners <br> 24 First Class Passengers <br> 100 Steerage Passengers <br> 290 Bay Personnel
+| Grav Decks = 2 (250 meter diameter)
+| Escape Pods/Life Boats = 70 / 70
+| Heat Sinks = 2,500 (4,000) [[Double Heat Sinks]]
+| Structural Integrity = 110.
+| BV (1.0) =
+| BV (2.0) =52,482<ref>[https://bg.battletech.com/forums/index.php?topic=69991.0 DragonCat posting on Forums of PDF stats for the Warrior-Class Battle Cruiser (ATnT)]</ref>
+}}
+
+==Overview==
+The '''''Warrior'''''-Class Battlecruiser is a [[Clan]] warship produced in the [[Alternate Timeline with Thanks]] (ATwT) AU and designed by player James Tanaga in June, 28th, 2020. The class was first introduced in the AU's universe year of 3114. The design was intended handle Warships size of Battleships or smaller.
+
+==Known Ship History==
+The ''Warrior''-Class was produced for the Clans which govern the periphery nation, the [[Rim Collection]]. One such unit, the RCS ''Rim Collection'', was deployed as part a three planet strike against the [[Circinus Federation]] in February 14th, 3114.  This operation was part of This entire operation against the Circinus Federation was designed to hit the former Erdvynn Province systems still held by the Circinus Federation with overwhelming power. With few defenses, merely Innersphere built [[Dropship]]s and [[Aerospace Fighter]]s as primary orbital defenses, the aerospace superiority was achived by the Battlecruiser and others ships of the Rim Collection task force. <ref>[https://bg.battletech.com/forums/index.php?topic=52013.msg1613638#msg1613638 Bg.BattleTech forum Alternate Timeline with Thanks, Part 2 - Valentines Day strike against the Circinus Federation - Feb 14th, 3114]</ref>
+
+==Armament and Equipment==
+Warship's main engines produces enough thrust of maximum 5.  The ship's hull is protected by 2,024 tons of Clan produced Lamellor Ferro-Carbide Armor.  The armor was evenly spread out on all six of the ship's firing arcs.
+
+The ship's main anti-Warship weapons are centers around the twenty-four Class 35 Naval AutoCannons, handles mid-range/medium engagements with 720 rounds of ammunition. While an additional twenty-four Class 35 Naval Lasers and eight AR-10 Capital Missile Launchers hand extreme to close ranges. The ship is outfitted with also Clan LRM-20s and ER Large Lasers for the ship's anti-aerospace defenses.  
+
+==Cargo==
+* Bay 1 - Fighters (60)                      - 6 Doors
+* Bay 2 - Fighters (60)                      - 6 Doors
+* Bay 3 - Small Craft (10)                   - 4 Doors
+* Bay 4 - Cargo (18,400 Tons)                - 1 Doors*
+* Bay 5 - Cargo (525 Tons)                   - 0 Doors
+* Bay 6 - Cargo (30,821.5 Tons)              - 1 Doors
+
+*Note: Cargo Bay 2 is weight of the KF Battery II - which could be manually added to the Warship Calculator Spread Sheet.
+
+==Known Ships of the Class==
+*RCS ''Warrior'' - Station at All Dawn as of 3114<ref>[https://bg.battletech.com/forums/fan-fiction/alternate-timeline-with-thanks-full-part-2/msg1673792/#msg1673792 3114 Update on Armies and Warships of the ATwT AU]</ref>
+*RCS ''Rim Collection'' - Station at Ender's Cluster as of 3114.
+
+==Notes==
+*'''Missing Information''' - The field report which Warrior-Class ships were created originally using a spread sheet calculator. It was published without length of both the Solar Sail. The  Weapons bays placement of weapons were not assigned as well.
+
+*'''Unique Technology''' - The Warrior is utilizes new technology not used in the canon BattleTech Universe.  Bay 4 is infact for a MKII LF Battery.
+
+==Bibliography==
+* ''[[Alternate Timeline with Thanks]]'' (AU)
+
+==References==
+<references/>
+[[Category:Alternate Timeline with Thanks AU]]
+[[Category:Large WarShips]]
+[[Category:Dragon Cat Collection]]

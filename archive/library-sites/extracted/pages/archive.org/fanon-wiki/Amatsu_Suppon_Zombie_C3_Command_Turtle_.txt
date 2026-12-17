@@ -1,0 +1,47 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Amatsu_Suppon_(Zombie_C3+Command_Turtle)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T16:08:14Z)
+TITLE: Amatsu Suppon (Zombie C3+Command Turtle)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Amatsu Suppon (Imperial Snapping Turtle)
+| designer = 
+| manufacturer = ???
+| model = Quad
+| class = Assault
+| cost = 21,554,000
+| mass = 100 tons
+| chassis = Endosteel
+| armor = Hardened 34 tons
+| engine = 300 Fusion
+| speed = 3/4/0
+| jumpjets = None
+| armament = 
+*3 C3 Master Computers
+*1 Guardian ECM Suit
+*1 ER PPC 
+*1 Large Pulse Laser
+| BV (1.0) = 2238
+| BV (2.0) = ???
+}}
+
+==Description==
+
+The core part of the [[Draconis Combo]]. 
+
+Created as a Zombie-Turtle-Command Mech, the '''''Amatsu Suppon''''' can lead an entire company with three C3 Computers linked to a Command Console (this gives not only range advantages, but also artillery and +1 to initiative. )
+
+The Command 'Mech is made on a sort of "dare" Model. The enemy can take it out, but at what cost? The 'Mech sports 34 tons of Hardened armor, a Quad Design, Guardian ECM and will likely have ''[[Shikoku]]'', ''[[Kitsune]]'', and ''[[Kuma]]'' Guards. Indeed the ''Amatsu Suppon'' can be said to be at the very heart of the Combo 'Mech strategy. 
+
+Likewise the ''Amatsu'' is not defenseless. As the Company Commander focuses on battle, the MechWarrior can fully utilize the ER PPC for longer-ranged 'Mechs, and the Large Pulse Laser for any 'Mech that gets too close.
+
+==Armament==
+
+3 C3 Command Computers
+1 Command Console Cockpit
+1 Guardian ECM
+1 ER PPC
+1 Large Pulse Laser
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

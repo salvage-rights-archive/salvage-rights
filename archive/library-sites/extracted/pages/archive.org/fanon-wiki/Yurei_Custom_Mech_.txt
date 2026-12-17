@@ -1,0 +1,43 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Yurei_(Custom_'Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T19:43:43Z)
+TITLE: Yurei (Custom 'Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[File:YureiMech.png|225px]]
+| name = Yurei
+| designer = Eriance
+| manufacturer = [[Clan]]
+| model = none
+| class = Light
+| mass = 25 tons
+| chassis = Endo Steel
+| armor = Clan Ferro-Fibrous
+| engine = Fusion 225 XL
+| speed = 151 km/h, w/MASC 194 km/h
+| jumpjets = None
+| armament =
+*2x[[ER Medium Laser]]s
+*2x[[Micro Pulse Laser]]s
+*1x[[Heavy Medium Laser]]
+*1x[[TAG]]
+*1x[[ECM Suite]]
+*1x [[Active Probe]]
+| BV (1.0) = ???
+| BV (2.0) = 1,428
+}}
+
+==Description==
+The '''''Yurei''''' (Satyr) is the newest of the ''Goryo''-family of Clan machines. Built as a light scout and spotter, the ''Yurei'' has remarkable speed and stealth thanks to an [[ECM suite]] and XL engine. An array of assorted laser weapons can fend off any 'Mech of the same size, while the [[MASC]] allows the ''Yurei'' to run away from anything it can't take. As a spotter, the ''Yurei'' mounts [[Active Probe]] and [[TAG]] equipment to acquire targets for friendly [[Arrow_IV_Artillery|Arrow-IV]] systems.
+
+Unlike the two preceding machines, ''[[Goryo (Custom 'Mech)|Goryo]]'' and ''[[Typhon (Custom 'Mech)|Typhon]]'', the ''Yurei'' never saw combat against the [[DCMS]]. Instead it was used against the [[Word of Blake]] in 3072 during their attack on the [[Draconis Combine]].
+
+==Armament==
+The ''Yurei'' is armed with a pair of [[ER Medium Lasers]], a pair of [[Micro Pulse Lasers]], and a hard-hitting [[Medium Heavy Laser]]. These weapons offer the 25-toner adequate fire-power for it's intended role. Most ''Inner Sphere'' 'Mechs of the same weight-class will have a hard time taking down the ''Yurei'' one-on-one.
+
+==Variants==
+There are currently no variants of the ''Yurei''. The production facility is limited, and only small number of 'Mechs roll out of the plant.
+
+==References==
+A Fan Made BattleMech.
+[[Category:BattleMechsCustom]]

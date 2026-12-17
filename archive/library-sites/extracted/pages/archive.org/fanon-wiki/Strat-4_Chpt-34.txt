@@ -1,0 +1,197 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Strat-4_Chpt-34
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-06-29T19:07:39Z)
+TITLE: Strat-4 Chpt-34
+
+[[File:Strategos (Cover Art).png|thumb|250px]]
+'''<<[[Strat-4 Chpt-33|Previous Chapter]]''' - <u>'''[[Strategos_(A_Great_Captain_Roberts_Tale!!)#Chapter_Links|Return to Story Index]]'''</u> - '''[[Strat-4 Chpt-35|Next Chapter]]>>'''<br>
+==<u>[[Strategos (A Great Captain Roberts Tale!!)]] - Part 4 - <br><br>Chapter 34 - Do you Know Me?</u>==
+----
+==='''''<u>Wet Ops Against the Vulnerable</u>'''''===
+----
+'''Six Months ago.'''<br>
+
+“The mission is simple, but that does not make it easy.  We have successfully identified our priority target, received supplemental psychological profile analysis, and where she is thus weakest.”<br>
+
+A projector displayed a picture of Amanda Roberts on the wall of the briefing room.<br>
+
+“You all know who this is by now.  Conventional traps haven’t been able to secure or eliminate her.  So we’re trying a different way.  This is her brother, Daryl Roberts.  Latest information has him taking a political office for Sevon V.  So we should expect him to have some sort of security detail, and spending much of his time on Alpheratz.  These are his children, his mother, and his wife.  Amanda Roberts has another brother, but we do not believe Jeffrey to be on Sevon V in a realistic time frame.”  The projector switched images with each prompt.<br>
+
+The image changed again to a satellite view of the Roberts family farm.<br>
+
+“This is the family’s primary residence.  As you can see, it’s quite close to an enemy militia base.  We will be stealth inserting Alpha and Beta teams.  Alpha team, your mission is simple.  Secure as much of the Roberts family as you can, emphasis on Daryl’s children.  They’ll be our bait, and leverage to draw Amanda Roberts into a trap that will finally capture or kill her.  Let me be clear: while it’s preferable to capture Amanda Roberts to prevent her becoming a martyr, the only people considered critical to keep alive in this operation is Daryl Roberts’ children, and only until the Roberts girl has been captured or killed.  After that, if possible, their inclusion into a proper training program and gifting to a suitable house is considered sufficiently desirable to not kill them needlessly.  If Daryl Roberts or Jeffery Roberts happen to appear for a visit home, secure them as well.  Your hostages should ensure you have a clear ride out, and the trap for Amanda Roberts will be set.”<br>
+
+The image switched to the militia base.<br>
+
+“Beta team, you know what is being asked of you, and thus why you’ve been supplemented with carefully selected members from other Commando teams.  When the time comes, you’ll launch a diversionary raid on the militia base to ensure they cannot respond to Alpha team’s operation and departure.  With the reallocation of the M5s to different areas of operation, we’re confident there will be a more than sufficient window where major naval opposition will not be present, and thus all that is needed is delaying the garrison for as long as possible.”<br>
+
+The projector switched to the Cameron Star and Sons of Plunder logo with crossed black tridents added behind it.<br>
+
+“Alpha team, we’re giving you the best stealth suits we can.  Surprise and speed will be essential to your mission, so full Battle Armor would be ill-advised.  Beta team, we cannot equip you with more than a Lance of mechs and still achieve stealth insertion, so to supplement your forces we are also allocating some of our limited supply of Purifier battle armor adapted for these sorts of missions.  Gentlemen and ladies, give ‘em hell, and good hunting.”<br>
+
+-----
+<nowiki>======================================================================================================</nowiki><br>
+'''Operation: Cross Guard'''<br>
+
+Maps: Something that has an airstrip and Dropship landing ports and nearby buildings in one corner (recommended a 2x2 setup) with the other three maps should be fairly open with very little if any terrain at all(it is a militia airbase)<br>
+
+<u>Attacker</u>: Beta Team, Special Operations Command Commando Team<br>
+
+x4 - EXT-6CS Exterminator Heavy BattleMechs - Elite/Fanatical<br>
+x4 - squads of 6 Purifier Battle Armor (24 total) modified with magnetic clamps for mechanization-Elite Fanatical<br>
+
+<u>Objectives</u>:<br>
+Get to enemy hangers and grounded Dropships, disable or destroy as many Aerospace fighters, Small Craft, and Dropships as possible<br>
+
+Keep the fight going as long as possible to give Alpha team the best chance of getting away with their hostages<br>
+
+<u>Defenders</u>:<br>
+
+Mixed Trinary<br>
+1 Star mechs<br>
+-MLN-1C ''Merlin''-Veteran / Fanatical<br>
+-''Shadow Hawk C'' Medium BattleMech -Regular / Reliable<br>
+-''Clint IIC'' Medium BattleMech -Regular / Reliable<br>
+-''Dasher II'' Medium BattleMech -Regular / Reliable<br>
+-''Goshawk 3'' Medium Battlemech -Regular / Reliable<br>
+x1 [[Star]] Elemental Battle Armor-Veteran Fanatical<br>
+x1 Aerospace Fighter Star (10 Tyre ASFs)-Veteran Fanatical<br>
+x1 Mixed Vehicle Star(6 Hachiman AAA, 4 Ares)-Regular Reliable<br>
+x2 ''Sassinid'' Dropships<br>
+
+<u>Objectives</u>:<br>
+Destroy Beta team in as few turns as possible<br>
+
+<u>Special rules</u>:<br>
+Defender must designate 1 hanger each for Aerospace and Battlearmor and an additional 5 hangers for the [[Small Craft]], all Aerospace(including Small Craft) units and Battle Armor deploy adjacent to their hangers.  Aerospace hangers should be adjacent to the designated airstrip, or reasonably close by. Defender vehicles are deployed around the air strip.<br>
+
+The Aero star starts the scenario grounded and can be made ready for take off and combat operations starting turn 6 Beta team will not withdraw under any circumstances and will fight to the last unit<br>
+
+Dropships should be placed/marked around the airfield and will be in a semi-ready state.  Weapons will come online after turn 6, engines for Small Craft after turn 12 but Dropships will be grounded for the duration of the fight<br>
+
+Attacker may not deploy on the same map as the militia base/airfield but has first choice of deployment edge, defender automatically deploys their mechs to the opposite edge(this is to represent the surprise advantage that the Chameleon LPS, NullSig, and Mimetic armor give Beta team)<br>
+
+Defender may deploy their [[Elementals]] at the start of their turn on any turn starting in the second round.<br>
+
+Defender is operating under standard forced withdrawal rules.<br>
+
+<u>Optional</u>: 
+
+- '''''Reinforcements!'''''<br>
+
+Starting turn 12 defender may deploy an additional Elemental Battle Armor point from the designated hanger, and do so again turn 36 and one more time on turn 60 if the game goes on that long<br>
+
+- '''''Night attack!'''''<br>
+Apply the rules for fighting at night from Tac Ops.<br>
+
+------
+==='''''<u>Commandos on the Move</u>'''''===
+----
+'''Present day'''<br>
+
+The targets had moved to another Roberts house and it was difficult to get close enough to observe without being detected.  And based off the luggage they carried inside they were intending to stay a few days.<br>
+
+“Warrant Officer Nune, that ground vehicle of theirs… You think you could hotwire it?” Captain Michael Skorzeny said quietly to the woman on his left in a stealth suit.<br>
+
+“Should be no problem, sir.”<br>
+
+“Then the recon is a wrap.  Time to plan this thing.”  He was keeping something else he’d observed underwraps that he knew Nune hadn’t put together yet.<br>
+
+The two carefully stalked back to their base.  There had been no signs of particularly sophisticated detection devices.  But on an operation such as this, it was really the less sophisticated ones that were the main worry.<br>
+
+Keeping such a large force concealed from the local garrison and their patrol flights was no easy task these past few days either.  But they needed those couple of days to recover from coasting in as long as they had for their stealth insertion.<br>
+
+“Confirmed we have the mother, the father, sister-in-law, the children, and two guests at the in laws.  Not where we studied but this should make it a little easier.  No intel on one of the guests.”  He produced a ComPad with a picture of Maori he’d taken earlier in the day.<br>
+
+“She’s not on our list, so she goes in the ground.  We’re already going to be crowding the ground vehicle we observed.”<br>
+
+He flicked the ComPad to another picture.<br>
+
+“This one is another target of opportunity.  That’s right, history majors, we got a real bonus prize.  If we can nab her too, we’ll be getting all sorts of shinies and landholds.  Not to mention never paying for our drinks ever again.”<br>
+
+He let the laughter of his Commandos settle down.<br>
+
+“For the non-history majors, that’s Elizabeth Cameron.”<br>
+
+He saw the recognition wash over the faces of a few of his Commandos.<br>
+
+“With this many people to secure, we’ll time our attack on the house for shortly after dusk tomorrow night so we can also have the cover of night on our extract.”<br>
+
+-----
+==='''''<u>Home Invasion</u>'''''===
+----
+'''Natalie…'''
+
+…was working in the kitchen humming quietly.<br>
+
+The children were playing with Jane as Samantha was taking her evening bath.
+Maori was monitoring Amanda’s father, checking his vitals.<br>
+
+He was gently rocking in his chair staring off into nothingness.<br>
+
+Maori suddenly stood up.<br>
+
+“Jane, take the kids to the cellar.  Natalie, dinner is going to have to wait.”  Maori started moving her head back and forth.<br>
+
+“What’s going on, Maori?” Natalie asked.<br>
+
+“The proximity sensors I placed outside are sending contact reports.” Maori answered.<br>
+
+Samantha came out of the bathroom fully clothed but with wet hair, sensing the commotion.<br>
+
+“Sure it isn’t a wild animal?” Natalie pleaded.
+
+“Definitely not.” Maori said as a grenade came in through the front window.<br>
+
+Instead of shrapnel and explosives the grenade emitted a loud noise and a bright flash.<br>
+
+Four figures stormed into the main room, weapons leveled.<br>
+
+Maori was already down on the ground behind the couch.<br>
+
+Natalie shrieked as she collapsed.<br>
+
+<'''''Alert condition one.'''  Roberts homestead under attack by stealth suit equipped commandos.  Count 4 for sure.''> Maori sent to the nearby militia base.<br>
+
+<''We’re under attack as well.  Help is at best 5 minutes away.''><br>
+
+<''Acknowledged.  I’ll buy you as much time as possible, then.''><br>
+
+One of the attackers was over Natalie, another moving toward Samantha as she was still recovering, and one was moving to her.<br>
+
+Samantha started struggling with her attacker as they were trying to secure her.<br>
+
+“Children?”  A male voice demanded of Natalie.<br>
+
+“B..b..ba…base…basement…” Natalie panted out.<br>
+
+The Commando standing over Maori clearly bought Maori’s playing opossum.<br>
+
+She snapped their shin with a short sharp kick.<br>
+
+Bounding up on her feet, Maori crossed the main room and smashed the commando standing over Natalie into the refrigerator, the door bending in ever so slightly under the impact of their combined body weights.<br>
+[[File:Revenants of the Star League (Maori).png|thumb|Human-Like Robotic remote of the AI, Maori]]
+Maori moved to help Samantha when a fifth attacker entered the main room.  As Maori pulled the Commando off Samantha, tossing him across the room the new attacker leveled their weapon not at Maori but at Samantha.<br>
+
+Maori had no choice but to put her remote between the new attacker and Samantha.<br>
+
+Her remote was tough, but not tough enough to withstand a launched micro grenade with a burst of laser fire.<br>
+
+Samantha took only minor cuts from splinters.<br>
+
+“My earring.  Take it.” Maori said as her remote collapsed.<br>
+
+Samantha grabbed Maori’s earring and hid it before the Commando crossed the room.<br>
+
+“Get up, Bushavov.  You’re a smart woman, Samantha Roberts.  Your protector is well dead.  Huh.  Machine person.  Should’ve figured.  Your guest and your children are cornered, we can just roll down some flashbangs and tear gas and secure them at our leisure.  So time to stop resisting.”  The commando standing over her was clearly their leader.<br>
+
+A sixth commando came into the main room and began checking the two downed Commandos, then Natalie and Amanda’s father.<br>
+
+“The parents are dead, sir.  Hong has some busted ribs.  Massa has a shattered shin.  They’re ****** and not going anywhere fast.” the feminine voice from the new arrival said.<br>
+
+“Make them functional.  They can hold here to further delay militia response.  Call in Nune as well.  We need to roll some flashbangs and tear gas into the basement.”<br>
+
+The one identified as Bushavov staggered over and bound Samantha who just stared at the leader silently, eyes full of rage.<br>
+
+----
+'''<<[[Strat-4 Chpt-33|Previous Chapter]]''' - <u>'''[[Strategos_(A_Great_Captain_Roberts_Tale!!)#Chapter_Links|Return to Story Index]]'''</u> - '''[[Strat-4 Chpt-35|Next Chapter]]>>'''<br>
+[[Category:Strategos_(A Great Captain Roberts Tale!!) Chapters|4-34]]

@@ -1,0 +1,38 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/SRM-8
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:39:59Z)
+TITLE: SRM-8
+
+{{SarnaFanon}}
+{{InfoBoxWeaponCustom
+| image = 
+| name = Short Range Missile-8
+| Designer = Kronos_Riker
+| Type = Missile
+| Tech Base = Inner Sphere
+| Year Availability = Unknown
+| Heat = 5
+| Damage = 2/missile
+| Minimum Range = -
+| Short Range = 3
+| Medium Range = 6
+| Long Range = 9
+| Tons = 4
+| Critical Slots = 2
+| Ammo Per Ton = 12
+| Cost (unloaded) = 100,000
+| Ammo Cost (per ton) = 27,000
+| BV (1.0) = 53
+| BV (2.0) = ???
+}}
+
+==Description==
+A logical expansion to existing SRM launchers available. This new
+launcher launches more missiles at a target. This launcher, however,
+expend missiles at a faster rate. It looks like two 4-pack systems merged
+together, and is also available in One-Shot versions.
+
+==References==
+[http://www.solaris7.com/Fiction/FictionInfo.asp?ID=785 www.Solaris7.com]
+
+
+[[Category:WeaponsCustom]]

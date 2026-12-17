@@ -1,0 +1,89 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Valkyrie_Light_OmniMech_(TFSR)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-06-28T11:53:35Z)
+TITLE: Valkyrie Light OmniMech (TFSR)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Valkyrie (TRO 3028 version - Battlefield).jpg|250 px]]
+| name = <u>''Valkyrie'' Light OmniMech</u>
+| designer = Outsider7724
+| manufacturer =  Corean Enterprises (New Avalon)
+| year of production = 3070<br>Alternate Dark Age Era
+| model = VLK-O
+| class = Light OmniMech
+| mass = 35 tons
+| chassis = OmniMech-[[Endo Steel]]
+| armor = <br>Riese-470  Standard Armor<br><u>'''Armor Layout'''</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 13/4<br> <u>R/L Torso (Rear)</u> 10/2<br> <u>R/L Arm</u>: 8<br> <u>R/L Leg</u>: 11<br>
+| engine = <br>[[Fusion Engine|245 Fusion Engine]]<br>10 [[Double Heat Sinks]]
+| speed = 118.8 kph
+| jumpjets = 
+| armament = <u>Prime Configuration</u>
+*x1 [[LRM-10]] w/ [[Artemis IV]]
+*x2 [[Medium Laser]]s
+| BV (1.0) = 
+| BV (2.0) = 887 (Prime Config)
+}}
+
+==<u>Description</u>==
+The modern variant of the venerable standard design,the  ''Valkyrie'' Light [[OmniMech]] began production in 3070 May 3062 as a continuation of [[First Prince]] Victor Steiner-Davion of the Federated Suns initiative to modernized storied Davion designs.
+
+Better known by it's nickname, ''Valkyrie-O'', the OmniMech is intended primarily as a light weight fire support 'mech for [[Lance]] formations or larger. Not seen as successful of a conversion as its heavier armored counterpart, the ''[[Javelin Light OmniMech (TFSR)|Javelin-O]]'', the designer argue the its is meant to stay at range rather closing in on it's target and use it's superior speed to counter act it's opponents.
+
+-----
+*<u>Wiki Note</u>:  The ''Valkyrie-O'' was reworked from the Standard BattleMech with it fix weapons layout. This version the 'Mech came into being for a fan story. The design was conceived originally by [[:category:Works by Billy Boy Mark II|Billy Boy Mark II]] for his fan story ''[[The Federated Suns Reborn]]'' in it's unique Alternate Universe. The ''Valkyrie-O'' was stated out by Outsider7724 based on Billy Boy Mark II's design aspirations.
+
+==<u>Deployment</u>==
+The ''Valkyrie-O'' was built as part efforts to bolster the ranks of the army of the reborn [[Federated Suns]]. It was first deployed during 3071, while the Operation Harvest was still underway fighting the [[Word of Blake Protectorate]]. 
+
+-----
+
+==<u>Armament and Equipment</u>==
+Designed 10 tons larger than the original, ''Valkyrie-O'' comes with 10.5 ton [[OmniPod]] capacity. However, unlike its originator, the ''Valkyrie-O'' designers traded it's Jump Jets for extra tonnage.  To make up the difference, engineers up scaled it's power plant to a Omni 245-rated Fusion Engine giving the design extra speed over the original, while it's frame is strengthened with Endo Steel. This gave the ''Valkyrie-O'' increase speed not unlike faster lights half its size.  The design is protected by 5.5 tons of standard armor, with center torso able handle a direct from a [[Gauss Rifle]].  While some critics found the low armor & lack of Jump Jets on what was consider a sturdy design disturbing. For tonnage for weapons, speed, and equipment gained from trade off of armor was found to being questionable choice by designers.<br>
+
+;Primary Configuration : Intended as long range support, the Prime features pair of Artemis IV guided 10-Tube Long Range Missile Launchers in the right torso.  Backing up these weapons is pair of [[Medium Laser]]s found in the right arm. The design carriers eleven Double Sinks to round out the 'Mech heat management system.
+
+<u>Ammunition</u>: The Prime carries 1 ton of Artemis IV LRM reloads in the Right Torso, with ammo in a [[CASE]] OmniPod.<br>
+
+===<u>Alternate Configurations</u>===
+*;Alternate Configuration A : The Alpha is a generalist configuration, with four 3-Tube [[Multi-Missile Launcher]]s split evenly wit pair of launchers in each side torso. A single Extended Range Medium laser is fitted in the right arm. The Alpha has two tons of CASE protected ammunition, which give pilot choices of SRM & LRM ammunition or other specialized missiles. BV (2.0) = 843, Cost: 7,029,225 C-bills<br>
+
+*;Alternate Configuration B : More seen as light weight version of the A Config, this version features only two Multi-Missile Launchers, with single ton of ammunition. In place of the A's laser is Light PPC. Cautionary design, which the unprotected single 40 volley missile bin is only able one type ammunition verse the former's two ammo bins. BV (2.0) = 883,  Cost: 7,152,834<br>
+
+*;Alternate Configuration C : Intended as body guard configuration from Battle Armor, this close-range design sport pair of Six-Tubed [[SRM]] launchers with single CASE protected ammunition bin. Backing design is pair of Extended Range Medium Lasers.(2.0) = 954 Cost: 7,074,788 C-bills<br>
+
+----
+
+==<u>Technical Notes</u>==
+*Total Cost: 6,404,850 C-bills (Base Line Chassis) - 7,012,350 C-bills C-bills (Prime) 
+*Battle Value: 516 (Base Line - No Weapons) 887 (Prime) BV2<br>
+*Tech Rating: E/X-X-E-D
+
+==Notes==
+*
+
+----
+==External Links==
+
+*[https://drive.google.com/file/d/12qNBby2eKckMkiJEPxLNUUZbf1Lx6H3r/view?usp=sharing PDF Record Sheet for ''Valkyrie-O Prime'']
+*[https://drive.google.com/file/d/1FpM7DKu5h5ue4jWD4C86XZCpy_o6a3U5/view?usp=sharing MegaMek File for the ''Valkyrie-O Prime'']
+----
+*[https://drive.google.com/file/d/1j2mwtRlXEjp2WPfuIF0yQGzinpNREG_P/view?usp=sharing PDF Record Sheet for ''Valkyrie-O A'']
+*[https://drive.google.com/file/d/1zD9mNe1rBrO6FOKxcE2CL0Je9LWQ1tdO/view?usp=sharing MegaMek File for the ''Valkyrie-O A'']
+----
+*[https://drive.google.com/file/d/1ESMiO4sVQD8878Yw0s6nXVL6X5wnS_gQ/view?usp=sharing PDF Record Sheet for ''Valkyrie-O B'']
+*[https://drive.google.com/file/d/1yB-1uO0sAhtijSPie8F67T1t8HabLpa4/view?usp=sharing MegaMek File for the ''Valkyrie-O B'']
+----
+*[https://drive.google.com/file/d/1jOkdglRHLKTIZdkExiYYNS-23LJZMoIy/view?usp=sharing PDF Record Sheet for ''Valkyrie-O C'']
+*[https://drive.google.com/file/d/1ccTC-k6TPntRIIc56umS6TxhQNBT0_az/view?usp=sharing MegaMek File for the ''Valkyrie-O C'']
+----
+
+==References==
+<references/>
+
+== Bibliography ==
+* ''[[The Federated Suns Reborn]]''
+
+[[Category:Works by Billy Boy Mark II|Valkyrie, VLK-O]]
+[[Category:Works by Outsider7724|Valkyrie, VLK-O]]
+[[Category:BattleMechsCustom|Valkyrie, VLK-O]]
+[[Category:The Federated Suns Reborn AU|Valkyrie, VLK-O]]
+[[Category:OmniMechs|Valkyrie, VLK-O]]

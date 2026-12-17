@@ -1,0 +1,123 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WS_Chpt_42
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-10T02:24:32Z)
+TITLE: WS Chpt 42
+
+[[File:This is the way world ends (Chapter art).png|frameless|right|250 px|link=This is the Way the World Ends - Wolf Skinners (3024)]]
+'''<u><<[[WS Chpt 41|Next Chapter]]''' - '''[[This is the Way the World Ends - Wolf Skinners (3024)#Chapter_Links|Return to Story Index]]''' - '''[[WS Chpt 43|Next Chapter]]>>'''<br></u>
+==<u>Chapter 42 - [[This is the Way the World Ends - Wolf Skinners (3024)]]</u>==
+----
+'''OLF Skinner, Conference Room'''<br>
+'''Astrokaszy, Periphery'''<br>
+'''07 September, 3024'''<br>
+'''0800 Local Time'''
+
+The conference room of the OLF was packed.  The table was arranged with the Major, Lieutenant Commander Fury, Lieutenant Senior Grade Jackson, Lieutenant Summers and Lieutenant Ranjeet on one side and Warrants Bowman, Tomlinson, and Cushman along with Chief Jackson and Staff Sergeant Furimed on the other.  Techs, AsTechs, crew members and other hangers on were in the chairs around the edge of the room.
+
+The ghostly image of side number 666 hovered over the middle of the table, with engine schematics exploded toward the foot.  The head of the table had a basic orbital projection of Astrokaszy and the target satellite.
+
+The Major looked around as the last person through the door closed it quietly behind them.  "All right Team, I'm tentatively calling this operation 'Escape from Astrokaszy'.  I'm sure the geniuses of TOOL may come up with something snappier, but I reserve the right to make any official changes."  After the chuckles subsided, the Major continued, "There are several lines of effort that will run in parallel to make this happen.  The order we discuss them in doesn't reflect their priority.  Without any one of them, none of us are going anywhere.  That said, I'm going to turn it over to Warrant Bowman to first go over the restoration of the ''Sabre'', Laura?"
+
+Warrant Bowman nodded and set the image of the ''Sabre'' in the middle of the table slowly rotating with a tapped control on the table in front of her.  "The Star League deliberately left side number 666 here when they pulled off world five centuries ago.  The technical notes we've reviewed so far are a long list of gripes mostly centering on the engine.  The maintenance officer here actually put in writing he intended to shove the engine in question up a particular company executive's fourth point of contact.  Unfortunately, that appears to be the engine our friends in Rabigh have given to us.  The good news is that engine seems to actually work, just sluggish responding to throttle control and very inefficient.  Our approach to this maintenance nightmare is going to be throwing as much manpower and time at it as possible.  I expect a full week to pull the airframe out of mothballs, then another week to reinstall the engine.  We will check and recheck everything we do.  I will lead the overall effort with the engineering crew from the ''Mondez'' as the primary tech team.  Warrant Cushman will lead the second team, and Sergeant Garrick will lead the third.  Those first two weeks should provide Lieutenant Ranjeet sufficient time to work out converting the laser weapon bays to cargo capacity.  Before we make those conversions, however, we'll need to do some functional check flights.  Assuming Lieutenant Jackson is ready to fly by then, Commander?"
+
+Lieutenant Command Fury nodded and said, "We're putting together a CAT V syllabus for him.  He's been out of the cockpit for a decade, and was certified in the ''Stingray'', not the ''Sabre''.  Fortunately, the base's computer system has full CAT I through IV syllabi for the ''Sabre'', so that should simplify the process.  Lieutenant Summers will help us with development in an 'instructor' role, and the Major will have final approval authority.  We figure two weeks to put the syllabus together, and best estimate is four months to complete it.  We'll refine that number throughout the process.  As far as functional check flights, I wouldn't expect readiness for those before a month from now.  We'll need access to the cockpit for both ground school and simulator training."
+
+Warrant Bowan replied, "I'm sure we can arrange cockpit access after the first week, even if we have to do alternating shifts.  I'm sure we can all agree midnight maintenance is to be avoided..."
+
+"I'm good with night school!" Lieutenant Jackson interjected with a grin.
+
+"We'll likely need dummy loads for those initial check flights, but that shouldn't be difficult," Warrant Bowman continued.  "And of course, we'll need another series of check flights after the cargo bays are installed, both with and without cargo loaded."  She turned to look at Lieutenant Ranjeet.
+
+----
+'''Satellite Maintenance Briefing (the next brief)'''
+
+The overhead lights hum their monotonous drone as Staff Sergeant Furimed (Overclock) approaches the briefing table, his boots echoing against the floor of the command area.  He carried three folders pressed against his chest, their edges worn from countless reviews during sleepless nights spent preparing for this moment.
+
+His hands tremble slightly as he sets the materials down.  The spacewalk looms in his mind like a vast, dark ocean, infinite and unforgiving.  But as he opens the first folder and his eyes trace the familiar diagrams of circuit architectures and signal pathways, the fear dissolves into something steadier: competence born from preparation.
+
+He clears his throat. The command staff waits.
+
+"Sir, I've organized this part of the mission into multiple distinct phases," Overclock begins, his voice finding its rhythm.  "Phase One remains ground-based.  Subsequent phases will require Extravehicular Activity—EVA operations in a hostile environment."
+
+He activates the tactical display.  Telemetry data cascades across the screen in amber and red—a constellation of failures.
+
+"We've already established Phase One protocols."  His finger traced the capability.  "Telemetry diagnostics, commanded subsystem resets, software reconfiguration, routing table rewrites, antenna calibration sequences, sensor realignment commands, every remote intervention in our playbook may become available later in the mission window if we execute to requirements. "  
+
+He turns to the next page, where EVA checklists sprawl in dense technical shorthand.
+
+"Phase Two constitutes our initial orbital approach and damage assessment."   The projector clicks, displaying a three-dimensional rendering of the satellite rotating slowly against the star field.   "The Emir has shared intelligence that the satellite was deliberately attacked.   We should be prepared for what we might find."
+
+Overclock's expression grows somber.  "When we arrive on station, we expect to see catastrophic damage—>5cm puncture holes, missing and destroyed solar panels, structural compromise.   The diagnostic approach will focus on structural compromises, power storage and power generation capabilities.  There's no point in risking EVA crew on an asset that's beyond field repair capability if we can’t stabilize those systems first."
+
+There are numerous critical systems in this area to check, besides power generation, such as solar panels, recharging of the fusion reactor, and electrical storage.  The batteries we are also concerned about are the data/power bus to all the other systems in the Satellite.   As he points to a particular part on the schematic, the staff sergeant says, “This is the Versa Modula Europa, or VME, which is a standard widely used in industrial, military, and aerospace applications due to its reliability, scalability, and flexibility.  If this board is still intact, it will greatly decrease repair time; if not, additional trips may be required.  We can’t be sure until we have inspected the Satellite.  
+
+He pauses, letting that reality settle over the room.  "Assuming the damage is repairable, we proceed to re-establish power systems.  Then the general diagnostic EVA.  Primary objectives: verify power bus integrity, validate computer core functionality, assess communications subsystem health, and confirm antenna alignment mechanisms meet operational specifications."
+
+In short, we need to identify anything that still works or identify items that need to be replaced on later missions.
+
+He slides the first document across the table towards the Major.  In his peripheral vision, he catches the approving nods from his two T.O.O.L. advisors.  Overclock states that “Sergeants Garrick and Horn, whose expertise in mechanics and electrical engineering has shaped every line of that plan.”
+
+"I've logged forty-seven hours in simulation," Overclock continues, meeting his gaze.  "I've achieved required proficiency benchmarks across all diagnostic protocols."  He pauses, weighing his next words carefully.   "However, before we commit to the primary repair mission, I'm requesting authorization for additional training EVAs.  We need to establish crew proficiency in the operational environment—not just simulation.  These preliminary EVAs will validate our procedures, identify unforeseen challenges, and ensure our team is genuinely ready for the complexity of satellite repair."
+
+He produces the second form; three names are already circled in blue ink. "These are personnel who meet the technical prerequisites.  I've highlighted candidates to streamline your selection process, sir. Multiple EVAs mean multiple crew members gain experience, building our capability and redundancy."
+
+The room settles into an attentive silence, broken only by the soft whir of the projector's cooling fan.
+
+A quick technical recap and outline of all the maintenance procedures we are talking about.
+
+His hand moves to the power distribution schematic.  "If diagnostics reveal a power fault, we prioritize the first.   After replacement or repair, we verify the solar array and battery assemblies are generating the required voltages across all buses.  Then we trace downstream through the Electrical Power Subsystem—the EPS—confirming proper distribution to critical systems."
+
+"The diagnostic sequence begins with the CDHS—Command and Data Handling System."  He pulls up the block diagram, its complexity a beautiful maze of interconnected processes.  "Some call it the onboard computer or OBC.   If we can establish a handshake and download its event logs, we're looking at a goldmine.   This system collects telemetry from every subsystem, monitors sensor values and status flags, detects anomalies, generates error codes, executes fault-protection routines—safe mode initiations—and logs every event for downlink analysis."
+
+Sergeant Horn shifts in his seat, the leather creaking softly.
+
+"If payload margins allow," Overclock adds, "I'd like to bring a portable power unit to the satellite.  It would give us diagnostic independence.  But worst case, we can draw umbilical power from the aerospace asset to complete the evaluation.  We're working within a three-ton internal cargo capacity—external stores get us to orbit but won't survive reentry, so we need to plan carefully what we bring and what stays."
+
+He pauses, scanning the faces around the table. What he is about to propose will raise eyebrows.
+
+"With your permission, sir, one critical action during the diagnostic phase—assuming we achieve system access—is to rotate all security credentials.  Every access code, every authentication token, every password in the system."   His voice hardens.  "The Emir's technical team will receive the updated credentials for the primary control authority.   Per our agreement, they graciously grant us secondary access for operational coordination.   However," he emphasizes the word, "—our access will be appropriately limited.   We will not have the capability to monitor Rabigh or other sensitive areas under the Emir's purview.   This is their asset.  We're the repair crew."
+
+He lets that sink in, watching for reactions.  A few heads nod.  The Major makes a note.
+
+"Subsequent phases involve component replacement—the actual hardware repair missions."  He advances to the next slide, showing modular satellite components highlighted for potential replacement.   "We should carefully consider crew selection for those evolutions.   Different skill sets—less diagnostic finesse, more mechanical precision.  The training EVAs I mentioned will help us identify who excels at what."
+
+The lights flicker briefly as a power surge ripples through the facility, a reminder of the fragile infrastructure supporting their operations.
+
+"Timing becomes critical at this juncture,"  Overclock warns, his tone grave.  "The moment we restore functionality, the satellite goes active.  Its signature blooms across every monitoring network.  We may have company—curious or hostile—very quickly."
+
+He pulls up the final schematic, a custom design that has consumed three nights of collaborative engineering.   Sergeant Horn leans forward slightly, pride evident in his expression.
+
+"We've designed a solution," Overclock explains, highlighting the elegant antenna assembly.  "A controlled, narrow-beam, line-of-sight directional antenna.  If we install this on the satellite, we minimize the communications footprint, essentially making the bird invisible to wide-area surveillance. The Emir maintains command authority and can execute operations remotely without broadcasting presence to every actor in the theater.  We maintain our secondary access through the same secure channel."
+
+He pauses, his finger resting on the component specifications.  "The engineering challenge is that it requires one of our existing ground antennas, hardware not rated for the space environment.  We'll need to ruggedize it, pressure-test the seals, and radiation-harden the components.  It's feasible, but it's not trivial.  And it has to fit within our three-ton cargo limit for trip considerations, though this particular component will remain on orbit."
+
+Overclock straightens, his briefing nearly complete.  The folders lie open on the table, battle plans for a war fought in the silence of orbit.  His heart still hammers against his ribs, but it is no longer fear. It is readiness.
+
+"That's my assessment, sir," he concludes.  "We have the expertise.  We have a plan.  We need authorization to proceed—starting with the training EVAs to build proficiency, then the assessment flight, and if the damage is repairable, the full repair mission."
+
+"Questions?" he asks the room.
+
+The room seems to hold its breath, then several hands raise with clarifying questions about mission phases, crew rotation, and equipment requirements.  The discussion that follows is technical, detailed, and thorough.  By the end, everyone understands: this is a complex, dangerous mission that will push their capabilities to the limit—but it's achievable.
+
+-----
+'''OLF Skinner, Conference Room'''<br>
+'''0830 Local Time'''
+
+"Excellent presentation, Sergeant Furimed.  I'm sure BM2 Venters will be more than happy to conduct EVA training.  While Sergeant Ludak would make a fine addition to the EVA crew, I don't believe his injuries will be healed by the time we're ready for that, but I could be wrong.  The only major missing piece I see is getting the satellite under control if it's spinning.  That might take both Bosun's Mates before a tech gets close.  We'll have Lieutenant Jackson give it a fly by before we take anybody else up.  Consider that the first operational exo-atmospheric flight.  The idea for a more directional antenna is a much later phase item that we should discuss with the Emir before spending any of our limited resources on it.  Perhaps he could be convinced to donate the necessary hardware.  Any other questions for Sergeant Furimed?" the Major said approvingly.
+
+
+-----
+==<u>''Chapter Notes''</u>==
+Primary chapters and narration, Main character, NPCs writtene by main Author/GM, Daryk<br>
+Section spoken by Smoke was written by DOC_Agren<br>
+Section spoken by Lieutenant Ranjeet was written by SANSd20<br>
+Section spoken by Blu was written by truetanker<br>
+Section spoken by SSGT Demetrius "3D" Drakos was written by Deathstalker<br>
+Section spoken by Drew Kane, call sign "Sweep" was written by Shark_bone<br> 
+Section spoken by Tse Haitao, was written by Horsemen<br> 
+Section spoken by Devon Furimed, was written Gareth Lott<br>
+Section spoken by Doc Oozora was written by Tinyozora, <br>
+<references/>
+
+-------
+'''<u><<[[WS Chpt 41|Next Chapter]]''' - '''[[This is the Way the World Ends - Wolf Skinners (3024)#Chapter_Links|Return to Story Index]]''' - '''[[WS Chpt 43|Next Chapter]]>>'''<br></u>
+[[Category:This is the Way the World Ends - Wolf Skinners (3024) Chapters|42]]

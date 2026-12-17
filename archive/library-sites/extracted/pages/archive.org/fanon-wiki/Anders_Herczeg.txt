@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Anders_Herczeg
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-06-01T22:25:04Z)
+TITLE: Anders Herczeg
+
+{{InfoBoxCharacter
+|image1=[[File:AndersHerczeg.png]]
+|caption1=
+|title1=Anders Laszlo Herczeg
+|aliases=
+|age=
+|date_of_birth=16 May 3122
+|died=28 August 3148
+|homeworld={{Sarna|Suetonius}}
+|relatives=*Tibor Herczeg<br/><small>(father)</small>
+*Helena Maddock-Herczeg <small>(mother)</small>
+*Titusz Herczeg<br/><small>(brother)</small>
+*Melinda Herczeg<br/><small>(sister)</small>
+*[[Annika Tomaszewski]]<br/><small>(half-sister)</small>
+|gender=Male
+|phenotype=
+|height=1.8 meters
+|weight=
+|eye_color=Brown
+|hair_color=Brown
+|profession=*{{Sarna|Nobility|Nobleman}}
+*{{Sarna|Mercenary}} <small>(3148)</small>
+|political_affiliations=*{{Sarna|Marian_Hegemony|Marian Hegemony}}
+*House Herczeg
+|organization=''[[Cohors Catēnae]]'' <small>(3148)</small>
+|unit=
+|formation=
+|position/rank=MechWarrior <small>(3148)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Marshal (BattleMech)|MHL-2L ''Marshal''}}<br/><small>(3139—3143)</small>
+*{{Sarna|Thunderbolt|TDR-10SE ''Thunderbolt''}} <small>(3145—)</small>
+|mrbc_career_rating=Veteran
+}}
+A {{Sarna|Marian_Hegemony|Marian}} {{Sarna|Nobility|nobleman}} during the first half of the 32nd century, '''Anders Herczeg''' was born into House Herczeg, a noble house whose wealth and influence was in slow decline during the middle years of the {{Sarna|BattleTech_eras#Dark_Age|Dark Age}}. A mild-mannered boy during his youth, during his teenage years his father Tibor would begin to become emotionally unstable as their family's waning political power weighed increasingly upon his mind. Tibor would unleash this anger upon others beneath him, mostly upon the family's slaves, but also upon Anders's little sister [[Annika Tomaszewski|Annika]]. Anders took pity upon his sister, and did his best to treat her kindly, and would even at times try to discreetly remove her from their father's presence when he noticed him becoming agitated. Beyond this however and in spite of his family's declining social status, Anders's youth and early adulthood was nevertheless relatively comfortable.
+
+Alongside his older brother Titusz, Anders would be taught in the disciplines of {{Sarna|BattleMech}} combat, mostly as a tradition and sign of their social status rather than out of any kind of practical necessity. Their father enlisted the help of [[Javier Rojas]], a slave who turned out to have been a former {{Sarna|MechWarrior_(pilot)|MechWarrior}} of the {{Sarna|Marik_Protectors|Marik Protectors}} {{Sarna|Mercenary|mercenary}} command prior to his enslavement, to act as an instructor for his sons. However, this would turn out to be a poor choice as Rojas deliberately instructed the boys in faulty tactics and erroneous piloting techniques.
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]
+[[Category:Characters]]

@@ -1,0 +1,112 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Anna_Rosse_(Battlecruiser)_ATwT
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-13T21:12:53Z)
+TITLE: Anna Rosse (Battlecruiser) ATwT
+
+{{InfoBoxWarShip
+| image = [[File:Liberator Class Cruiser (Delranes Fighting Ships 3061).jpg|thumb|300px]]
+| name = '''''Anna Rosse-Class''''' Battlecruiser<ref>[https://bg.battletech.com/forums/index.php/topic,2126.msg46036.html#msg46036 DragonCat posting on Forums of PDF stats for the Anna Rosse-Class Battlecruiser (ATnT)]</ref>
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Varnay Anchorage, Nova Cat's Den<br>Clan Nova Cat, ''Rosslare'' (Movable Yard)<br>
+| Use = Frontline Combatant / Flagship Ship 
+| Tech Base = Clan Advanced
+| Cost = 20,110,970,720 C-bills
+| Introduced = 3059
+| Mass = 830,000 tons
+| Length = 883 Meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 4,590 tons (11,475)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 18
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x16 Naval Heavy NPPC 
+*x8 Class 55 Naval Lasers
+*x8 Class 35 Naval Lasers
+*x3 AR10 Capital Missile Launchers
+*x36 ER PPCs
+*x60 Small Lasers
+| Armor = Ferro Carbide<br> <u>Fore</u>: 200<br><u>Fore-Left/Right</u>: 210/210<br><u>Aft</u>: 205 
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 12 / 36
+| Crew = 60 Officers <br> 135 Enlisted/non-rated <br> 116 Gunners <br> 12 Second Class Passengers <br> 65 Marine <br> 132 Bay Personnel
+| Grav Decks = 2 (145 Meters diameters)
+| Escape Pods/Life Boats = 25 / 25
+| Heat Sinks = 2591 (5182) [[Double Heat Sinks]]
+| Structural Integrity = 85
+| BV (1.0) =
+| BV (2.0) = 178,907
+}}
+
+==<u>Overview</u>==
+The '''''Anna Rosse'''''-Class Battlecruiser is a Clan Warship devised by Clan Nova Cat. A refit of existing [[SLDF]] Avatar Class Heavy Cruisers into much complicated design, featured in the fan story, [[Alternate Timeline with Thanks]] written by Dragon Cat.
+
+==<u>History & Deployment</u>==
+In light of the loss of the ''York''-class Destroyer/Carrier ''Anna Rosse'' over Barcella to Clan Smoke Jaguar's CJS ''Jaguar's Rage'', a ''Texas''-class Battleship, in 3058.  The Nova Cat Khans decided that another vessel was required to honor Clan's founder, although they had a new escort destroyer on the design boards this type of vessel hardly seemed worthy of the Anna Rosse name.  Negotiating in  secret with Clans Snow Raven and Diamond Shark, two of the Cat's  closest allies the Nova Cats were able to acquire three ancient ''Avatar''-class Cruisers from one of the oldest [[Brian Cache]]s in the [[Clan Homeworlds]].<br>
+
+When the Nova Cats acquired the three ''Avatars'', they knew that a cruiser would not be enough to constitute a command ship, they already had nine ''Aegis''-class Heavy Cruisers and a ''Black Lion''-class Battlecruiser in their navy.  The Khans demanded a class that would surpass the current vessels available, the Anna Rosse was what the scientists came up with and Khan Santin West immediately classed the vessel as a Battlecruiser and the vessel that would lead the Nova Cats into their future.
+
+===<u>Notable Vessels</u>===
+*LCS ''Severn Lervoux'' - Flagship of Clan Nova's Fleet
+
+----
+===<u>Weapons and Capacities</u>===
+Design from Khan's direction, the former Avatar Class Heavy Cruiser was transformed into Battlecruiser, which improve the ship's old armor protection and up it's fighter capacities to two [[Star]]s.  The ship features additional accommodations  
+ 
+====<u>Weapon Placement</u>====
+*;'''NOSE''' - : 4 x Naval PPC (Heavy), 6 x NL/35s, 5 x ER Medium Lasers, 3 x ATM 9, Standard ATM/9 Ammo (189 shots)<br>
+
+*;'''Front Right & Left (side)''' (per each firing arc) - : 1 x AR10 Capital Missile Launcher (x50 Killer Whales, 50 White Shark, x50 Barracudas), 2 x Naval PPC (Heavy), 4 x NL/55s, 6 x ER Medium Lasers, 3 x 
+ATM 9, Extended-Range ATM/9 Ammo (196 shots), 2 x LB 10-X AC, LB 10-X Cluster Ammo (100 shots)<br>
+
+*;'''BROADSIDE (side) Right & Left''' (per each firing arc) - : 4 x NL/55s, 2 x Naval Autocannon (NAC/35) - (200 shots), 2 x Naval Autocannon (NAC/35) - (200 shots), 3 x Naval PPC (Heavy), 3 x 
+6 x ATM 9, High-Explosive ATM/9 Ammo (77 shots), Standard ATM/9 Ammo (301 shots), 2 x LB 10-X AC, LB 10-X Cluster Ammo (100 shots)<br>
+
+*;'''AFT Right & Left (per each per firing arc)''' - :  1 x Naval PPC (Heavy), 3 x NL/35s, 2 x Naval Autocannon (NAC/35) - (200 shots), 5 x ER Medium Lasers, 3 x ATM 9, Extended-Range ATM/9 Ammo (196 shots), 2 LB 10-X AC, LB 10-X Cluster Ammo (100 shots)<br>
+
+*;'''AFT''' - : 2 x Naval PPC (Heavy), 6 x Small Lasers (Point Defense)<br>
+----
+====<u>Additional Equipment</u>====
+*[[LF Battery]] - Allows for second jump when charged.
+*[[HPG|Mobile HPG]] - Faster Than Light Communications.
+
+==<u>Cargo</u>==
+*Bay 1: Fighters (25) with 4 doors        
+*Bay 2: Fighters (25) with 4 doors  
+*Bay 2: Small Craft (12) with 2 doors        
+*Bay 3: Cargo (44651.5 tons Cargo Capacity) with 1 door
+----
+*<u>Wiki Note:</u>: This ship was originally designed using Heavy Metal Aero (HMA) [Aerospace2 Rules / Old Equipment - Level 3], which <u>was</u> the official BattleTech record sheet design program. Ship here is updated version using MegaMek Lab, which is benchmark currently for the BattleTech Tabletop game and MegaMek, the virtual.
+----
+===<u>Refit 3080</u>===
+A simple refit of the Class, the ship's anti-aerospace fighter LB10-Xs are exchanged for Class 20 Hyper Assault Gaussrifles with same ammunition and numbers as old weapon.
+
+==<u>Technical Information</u>==
+Tech Rating / Availability: E/X-X-E-F<br>
+Total Cost:     20,110,970,720 C-bills<br>
+Battle Value:   178,907<br>
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1YsxyucLcHn_Sah4vJHFyME5MKhiZxON8/view?usp=drive_link Anna Rosse Class Battlecruiser - MegaMek File]
+*[https://drive.google.com/file/d/10SfHQmD5Sj_qUuQVJKER5v0QminSPkNx/view?usp=drive_link Anna Rosse Class Battlecruiser - Record Sheet]
+*[https://drive.google.com/file/d/1I7_TMw5eEMOe5AFgO8PWRG6zKmycl28o/view?usp=drive_link Anna Rosse Class Battlecruiser - Alpha Strike Data Card]
+*[https://drive.google.com/file/d/1q71VUvgMIvOfgnIQVbzWXtuxS90jjWxS/view?usp=drive_link Anna Rosse Class Battlecruiser 3080 - MegaMek File]
+*[https://drive.google.com/file/d/1xQJCVMlHODRWMYnBURAS1VC9DAK5TZt7/view?usp=drive_link Anna Rosse Class Battlecruiser 3080 - Record Sheet]
+*[https://drive.google.com/file/d/1_QHTdFEB7-0Wc5SYXI_3JSf3lJLMJSLt/view?usp=drive_link Anna Rosse Class Battlecruiser 3080 - Alpha Strike Data Card]
+
+==Notes==
+*'''Missing Information''' - Since the use of the HMA was missing information. Battle Value was not included in the original posting of the ship.
+
+*'''Image Note''' - The image use not necessary intended appearance of the ''Anna Rosse''-Class Battlecruiser. The image of the ''Dreadnought''-Class Battlecruiser, but the image non-canon rendition of the ship.  This is a temporary image until one more suitable is found.
+
+==Bibliography==
+* ''[[Alternate Timeline with Thanks]]'' (AU)
+
+==References==
+<references/>
+[[Category:Works by Dragon Cat|Anna Rosse Class Battlecruiser]]
+[[Category:Alternate Timeline with Thanks AU|Anna Rosse Class Battlecruiser]]
+[[Category:Large WarShips|Anna Rosse Class Battlecruiser]]
+[[Category:WarShipsCustom|Anna Rosse Class Battlecruiser]]

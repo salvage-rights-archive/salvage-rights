@@ -1,0 +1,84 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/EiS_Log_23
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-01T23:19:29Z)
+TITLE: EiS Log 23
+
+[[File:Exile_in_Syberia_(Cover).jpg|frameless|right|220px|link=Exile in Syberia]]
+<u>'''Exile in Syberia'''</u><br>
+<u>'''[[EiS Log 22|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 24|Next Chapter]]'''</u><br>
+
+----
+'''''Unit Log, Current Unit Designation WheelMech GRF-S1-1168C-J  '''''<br>
+'''''<u>Date 3018-09-09 21:33:28, Log Entry 23  </u>'''''
+
+Over the past three days, Spanner has made a heck of a lot of progress prepping that ''Stinger''-knockoff Biplaner chassis into something that will work for Nebula Strix, at least on a temporary basis.  Meanwhile, I've been trying to convince her to maybe just use the more robust, bigger ''Phoenix Hawk'' chassis instead, but with less luck.  
+
+"Look, I get it," Strix finally pointed out to me, "but I'm a DropShip.  I'm not programmed to be a ground combatant, so putting me in a combat-oriented 'Mech isn't going to turn out well.  We should save the ''Phoenix Hawk'' chassis for any AutoMech AIs we might recover that are more combat-oriented, or even keep it as a spare chassis for you to use if you get shot up again."  
+
+"And if you get blown up while in that knockoff [https://www.sarna.net/wiki/Stinger_LAM Stinger LAM] with delusions of adequacy?" I asked pointedly.  "What then?"  
+
+"Well, hopefully by then I'll have my main hull operational again," Strix calmly.  "Assuming her computers are intact, we can transfer my fork's persona into another operational chassis at that point, maybe even the ''Phoenix Hawk''.  If not, I can fork again into whatever other AutoMech chassis we have available."  
+
+''Fork?  What, are we all bad Linux distos or something? '' "What do you mean, 'fork', exactly?  You won't be synced with both your DropShip hull and your AutoMech chassis?  Or operating it remote, like I do with my mini-me?"  
+[[File:Biplaner AutoMech (TRO Syberia) Side by Side Profile text.png|thumb|220px|''Biplaner'' Class AutoMech Fighter (LAM) ]]
+"No, Groundwave.  It doesn't work like that for most AutoMechs.  We'll be closely linked, and starting from the same persona files, but we're running on different hardware, and will begin diverging as our experiences diverge.  Normal AutoMechs don't generally operate other AutoMechs as remotes, even MiniMechs. It's another way you're just weird, Groundwave.  I suspect, though, that your MiniMech will eventually imprint a version of your persona eventually, though, and able to operate on its own without you needing to control it directly."  
+
+"OK, I had no idea that was even a thing," I admitted.  "It makes sense, I guess.  But Strix, there's another reason why I'd prefer to have you in the ''Phoenix Hawk'' than the Biplaner: we're the only two here who aren't AutoBoPs, and while they haven't stabbed me in the back so far, we're not part of their faction."  
+
+"Groundwave, I've never been a 'Mech before," Strix said with a tired sigh. "I don't have any combat skills in that form, and so I'll need to learn how to fight in that form.  I'd rather do that in a smaller, less combat-critical chassis than the Phoenix Hawk, and, more importantly, I'm a flier who can't fly right now due to damage, and my fork will want to fly, too.  The Biplaner, assuming your friend Spanner there can get it working right, will at least be able to fly.  The ''Phoenix Hawk'' can't, and flying is important to me."  
+
+"Fair," I agreed.  "I'm still hoping I can recover another Terran AI or two from the base computers."  
+
+Strix was quiet for a moment, thinking.  "If you can't, we can always fork my persona a second time.  That might not be a bad idea, anyway, and we'd have even numbers with the AutoBoPs."  
+
+"You in the DropShip, your fork in the Biplaner, your fork in the'' Phoenix Hawk'', and me?" I asked.  "Versus, Glyph, Manx, Spanner and Ripley?"  
+
+"Exactly." Strix agreed.  "Admittedly a Biplaner is not a major combat asset, but neither are Diggers like Ripley.  DoctorMechs like Spanner are usually frontline combatants, so a ''Phoenix Hawk'' might be able to match him.  That leaves Manx and Glyph versus you and I, and I'm a DropShip with a DropShip's firepower.  Our goal should be to repair me sufficiently to be capable of flight and then, if it becomes necessary, we can blast our way out of here if the AutoBoPs turn on us."  
+
+I thought about that for a moment.  "I'd really like that not to happen."  
+
+"It probably won't," Strix noted calmly.  "While they undoubtedly hoped to gain access to the base systems by reactivating you, they could have attempted another way to do so instead.  You probably don't remember, Groundwave, he Autonomous Barony of Primus was never our biggest problem as peaceceapers before the collapse."  
+
+"Let me guess," I said dryly, "the DemoCons."  
+
+Strix laughed.  "Of course.  We had quite a few 'incidents' before the full-scale war started." She paused for a second.  "And after, of course," she added bitterly.  
+
+"Were they who buried this base?" I asked.  
+
+"I don't know.  I'd tangled with a DemoCon flight on my way here, which is how I got damaged, but I was offline for repairs when whatever happened, so I can't prove it was them"  
+
+That the DemoCons had been responsible for the loss, or abandonment, or whatever, of the base made sense.  But, if it was them, then they also had to have known we were here.  Why hadn't they been back before to scavenge the base, or come back to make sure the job was done.  It was the AutoBoPs who dug us out, after over a century, not the DemoCons.  
+
+Maybe they didn't think they needed to, that there was anything left digging out.  A tactical nuke, one carried by an airborne DemoCon, might have been enough to knock out the base, and collapse some of the tunnels, without obliterating us entirely.  Dug into the terrain the way we were, we'd have been shielded from the worst of the effects, but that could have still knocked Nebula Strix offline, collapsed some of the tunnels, and hit whatever human personnel were still in the base with enough radiation to kill them, maybe not immediately, but more slowly from radiation exposure.  
+
+Still doesn't explain where their remains ended up.  Unless... had I been the one to bury them? 
+
+I started to put together a possible scenario.  Nebula Strix, on a flight here, tangled with som DemoCons, taking some damage along the way.  She lands, ends up going into sleep mode while she undergoes some repairs, while I was already knocked out, and in the process of being transferred from my trashed ''Streaker'' chassis into the bigger-but-slower ''Sounder'' chassis that Manx was in now. 
+
+Unfortunately, one of the DemoCons manages to spot where Strix landed, and while she's down for repairs, the DemoCons drop a nuke on us, fatally irradiating the human inhabitants of the base, presumably including Major West.  Maybe I was online at the time, maybe I hadn't been, and they finished the transfer before they died, but either way, the nuke damaged the foundations of the base enough that it cut us off from the hangar and Strix, and from the lower levels of the base we're now trying to get to.  Some of the less hardened computers in the base could have been knocked out by the electromagnetic pulse from the detonation, which would explain my trouble connecting to them now. 
+
+And me?  I may well have been the last man, or at least 'Mech, standing, left to dig myself out and bury the base's human inhabitants.  Not wanting to remember that, I could have reset my own memories and shut myself down, telling West I was going to do that before he died, which would explain how he'd known I was going to have memory problems when I was brought back online. 
+
+Or maybe not.  Maybe the memory loss was a result of damage I took before being transferred, and that's how he knew it was going to happen.  The human personnel could have sheltered on lower levels, hoping the extra layers of rock would shield them from the effects of the nuclear blast, only to find themselves trapped and cut off from rescue on the lower levels, while I still sat offline on the upper level I was found on, with no one able to reactivate me until I was found a century later by the AutoBoPs. 
+
+Of course, I could be just wildly making crap up like the AIs I remembered from being a human in the early 21st century.  I just didn't have enough information yet to know what really happened...which I suppose made me different from those AIs from my human memories, who'd confidently spun nonsense. 
+
+"Groundwave, you OK in there?" Strix asked, concerned.  
+
+"Sorry, just got a little carried away thinking, trying to piece together what might have happened to us," I admitted. 
+
+"I get it," Strix agreed.  "It's a lot to take in that we're all that's left, and we don't know what happened to everyone." 
+
+"Yeah.  Let's get a copy of you in the Biplaner, Strix, and see if we can get your DropShip up and running.  We keep working with the AutoBoPs to see if we can dig out the lower levels, and see what happened down there.  And, if we can't get you up and running in your current spaceframe, we can transfer your computers to the ''Phoenix Hawk'', and while maybe you won't be able to fly, at least you won't be stuck in here." 
+
+"That sounds like our best option right now," she agreed. 
+
+Now I just need Spanner to finish up his work on the Biplaner.  And for no DemoCons to return before we could finish...I just jinxed myself, didn't I? 
+
+''Dammit, Groundwave, don't tempt [https://en.wikipedia.org/wiki/Murphy's_law Murphy].''
+
+------
+<u>'''[[EiS Log 22|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 24|Next Chapter]]'''</u><br>
+
+[[Category:Syberia AU]]
+[[Category:EiS Chapters|023, Log]]
+[[Category:Works by Giovanni Blasini]]

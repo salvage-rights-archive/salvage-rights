@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Igor
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-09T22:38:55Z)
+TITLE: Igor
+
+<div style="align: center; width: 90%; padding 6px; margin-left: auto; margin-right: auto; margin-top: 10px; margin-bottom: 10px; text-align: center;">''This article, '''Igor''', is a fan-made expansion to an {{Sarna|Canon#Apocrypha|apocryphal}} element of the BattleTech canon. You can read its page on the BattleTech Wiki {{Sarna|Igor|here}}.''</div>
+{{Clear}}
+{{InfoBoxVehicle
+|image1=[[File:Igor transparent.png]]
+|caption1=
+|title1=UAC-77 ''Igor''
+|manufacturer={{Sarna|Lockheed-CBM_Corporation|Lockheed-CBM Corporation}}
+|production_year=2836
+|mission=Support
+|type={{Sarna|VTOL}}
+|cost=1,749,600 C-bills
+|mass=51 tons
+|armor=ProtecTech 5
+|engine=Edasich 100 {{Sarna|Fusion_engine|fusion}}
+|speed=97 km/h
+|crew=4
+|cargo=26 tons
+|communication_system=Xilex-1900
+|targeting_and_tracking=N&D Easylook
+|armament=None by default
+|heat_sinks=None
+|bv1=
+|bv2=161
+}}
+The '''UAC-77 ''Igor''''' was 51-ton superheavy cargo {{Sarna|VTOL}}, introduced in 2836 by the {{Sarna|Lockheed-CBM_Corporation|Lockheed-CBM Corporation}}. While designed first and foremost for cargo hauling, the ''Igor'' was intended to carry out this duty in active conflict zones, and as such was relatively heavily armored. Furthermore, a small assortment of weapon pods were available which could be secured via the ''Igor's'' underbelly cargo clamps, allowing the ''Igor'' to become an active participant on the battlefield.
+
+==Design Quirks==
+The ''Igor'' has the following {{Sarna|Design_Quirks|Design Quirk}}:
+*{{Sarna|Design_Quirks#Ubiquitous|Ubiquitous}}
+*{{Sarna|Design_Quirks#VTOL_Rotor_Arrangement|VTOL Rotor Arrangement (Dual Fusionjets)}}
+
+When mounting weapons, the ''Igor'' also gains the following additional Design Quirk:
+*{{Sarna|Design_Quirks#Exposed_Weapon_Linkage|Exposed Weapon Linkage (Gunpod)}}
+[[Category:Vehicles]]
+[[Category:VTOLs]]
+[[Category:Anonymous ONI agent]]
+[[Category:Combat VehiclesCustom]]
+[[Category:Works by Anonymous ONI agent]]

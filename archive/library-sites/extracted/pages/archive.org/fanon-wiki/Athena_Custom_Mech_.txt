@@ -1,0 +1,47 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Athena_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:41:39Z)
+TITLE: Athena (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Athena
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan Mech Works
+| model = ATH 1.0
+| class = Assault
+| cost = 24,282,000 C-Bills
+| mass = 100 tons
+| chassis = Standard
+| armor = Standard
+| engine = 300 XL Fusion
+| speed =
+Walk: 32.4 km/h
+Max: 54.0 km/h
+| jumpjets = 3
+| armament = 
+*8 [[LRM-15]]s
+| BV (1.0) = 2,905
+| BV (2.0) = 3,073
+}}
+
+==Description==
+
+One of the two Nuvo Spartan support 'Mechs.  This assault 'Mech was made for the sole purpose to put up as many missiles as possible.  Surprisingly, this 'Mech can take the heat that it produces relatively well, however, it does need to either stay in water or stop shooting half of its armaments every other round if it wants to stay cool.
+
+Like the other big 'Mechs of the Lost clans, and Nuvo Sparta, this 'Mech is actually slightly lighter than it's weight class, or structure, will allow.
+
+==Armament==
+
+The ''Athena's'' only weaponry, its eight LRM-15s, have a very powerful punch.  However, due to the limits in space, it only carries eight tons of ammo total. 
+
+==Variants==
+
+No known variants
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

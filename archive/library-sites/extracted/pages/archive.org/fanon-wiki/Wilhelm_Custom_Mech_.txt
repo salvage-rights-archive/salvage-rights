@@ -1,0 +1,37 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Wilhelm_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:45:03Z)
+TITLE: Wilhelm (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Wilhelm
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan 'Mech works
+| model = WHM 1
+| class = Medium
+| mass = 45 tons
+| chassis = [[Endo Steel]]
+| armor = [[Ferro-Fibrous]]
+| engine = 225 XL
+| speed = 
+Walk 54.0 km/h
+Max 86.4 km/h
+| jumpjets = 5 [[jump jet]]s
+| armament = 
+* 5x [[LRM-10]]
+* 1x [[ER Small Laser]]
+| BV (1.0) = 1,840
+| BV (2.0) = 1,852
+}}
+
+==Description==
+One of the Nuvo Spartan fire Support support 'Mechs.  This is the little brother of the ''[[Athena (Custom Mech)|Athena]]'' fire support 'Mech.
+
+==Armament==
+Unlike the ''Athena'', the '''''Wilhelm''''' has the ability to continuously fire its launchers without the need to cool.  However, much like the ''Athena'', it only carries one ton of ammo per launcher.
+
+==Variants==
+The short range variant of the ''Wilhelm'' replaces the armaments with five [[SRM-6]]'s, a [[Medium Pulse Laser]], a [[Small Pulse Laser]], and two [[double heat sink]]s.
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

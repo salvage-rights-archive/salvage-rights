@@ -1,0 +1,64 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Davion_III_(WarShip)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-10-14T11:40:40Z)
+TITLE: Davion III (WarShip)
+
+{{InfoBoxWarShip
+| image = [[Image:Whirlwind Class Destroyer (Matt Plog).jpg|291px]]
+| name = '''''Davion III-Class''''' Destroyer
+| Fan Universe Associated With = [[The Kapteyn Universe]]
+| manufacturer = Federated Suns
+| Use = General Purpose <br> Escort <br> Picket Duty
+| Tech Base = Inner Sphere Advanced
+| Cost =
+| Introduced = 3028
+| Mass = 580,000
+| Length = 685 Meters
+| Sail Diameter = 1,120 Meters
+| Fuel = 5,000 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 12
+| LF Battery = None
+| Armament = Main Weaponry
+*x16 NAC/30s
+*x15 LRM 20s
+*x32 Large Lasers
+*x18 Medium Lasers
+| Armor = Standard Armor
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 4 / 20 
+| Crew = 49 Officers <br> 21 Enlisted/non-rated <br> 41 Gunners <br> 24 First Class Passengers <br> 30 Secondary Passengers <br> 56 Marines <br> 60 Bay Personnel
+| Grav Decks = 2 (65 meter diameter)
+| Escape Pods/Life Boats = 60 / 48
+| Heat Sinks = 1,000 (2,000) [[Double Heat Sinks]]
+| Structural Integrity = 82.
+| BV (1.0) =
+| BV (2.0) =146,839<ref>[https://www.ourbattletech.com/blog/wp-content/uploads/2018/04/FR_AFFS.pdf FR: AFFS (TKU) - pg 32 - BV]</ref>
+}}
+
+==Overview==
+The '''''Davion III'''''-Class Destroyer is a warship produced in the [[The Kapteyn Universe]]'s [[Federated Suns]] faction. Based on the original Davion II-Class Destroyers once built in 26th Century and lost in the early Succession Wars. The ''Davion III''s was master mind of Prince Hanse Davion, whom in aftermath of the Fourth Succession War, needed bolster's his navy, order production completely new design based on original ships. 
+
+By 3032, there were dozen of these Warships produced in five Shipyards capable of [[JumpShip]] & [[WarShip]] production.
+
+==Armament and Equipment==
+The ship's main anti-ship weapons are centers around the Class 30 Naval AutoCannons, placed pair of the cannons in each capital weapon bays, with pair bays forward and aft, while single set of NAC Bays found all ship's firing arcs. While the ship's secondary weapons consist of Laser Bays of four Medium Lasers and pair of Large lasers round out it's anti-aerospace defenses.
+
+==Cargo==
+* Bay 1 - Fighters (20) / Small Craft (4)    - 6 Doors
+* Bay 2 - Cargo (67,000 Tons)                - 2 Doors
+==Notes==
+*'''Missing Information''' - The field report which Davion III-Class ships were created originally, was published without  type of Armor used (assumed it was Standard Plate Armor) and how many slots the ship's structural integrity is. These have later added to this wiki, but the source book stats are missing them.
+
+*'''Other AU Uses this Ship''' - While extremely similar, the Davion III-Class has appeared in the [[Davion & Davion (Deceased)]] AU, as slightly more advanced ship using ferro-carbide Armor verse standard armor. The stats for the ship were originated by same designer and were both shared between two writers of each respected Alternative Universe.
+
+==Bibliography==
+* ''[[Field Report: AFFS (Kapteyn Universe)]]''
+
+==References==
+<references/>
+[[Category:WarShipsCustom]]
+[[Category:Small WarShips]]
+[[Category:Kapteyn Universe]]

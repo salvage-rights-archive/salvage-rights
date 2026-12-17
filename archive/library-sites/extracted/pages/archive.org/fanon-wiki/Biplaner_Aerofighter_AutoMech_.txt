@@ -1,0 +1,75 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Biplaner_(Aerofighter_AutoMech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-03-10T01:55:06Z)
+TITLE: Biplaner (Aerofighter AutoMech)
+
+[[File:BiPlane AutoMech (TRO Syberia).png |thumb|right|300px]]
+{{InfoBoxBattleMech
+|image=
+|name=Biplaner (Aerofighter AutoMech)
+|manufacturer=Syberia
+|model=BiPlaner
+|production year=2800
+|year reference=
+|Tech Base=[[Experimental Technology|Inner Sphere Experimental]]<br>
+|mech type=AutoMech
+|feet=LAM
+|mass=15
+|chassis=Ultralight LAM Chassis 
+|armor= <u>''Commercial'' Armor Layout</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 6/4<br> <u>R/L Torso (Rear)</u> 5/3<br> <u>R/L Arm</u>: 4<br> <u>R/L Leg</u>: 6<br>
+|engine=15-Rated Fusion Engine 
+|comsys=Unknown
+|T&T=Unknown
+|heat sinks=10
+|speed=Walk 10.8 kph<br>Run 21.6 kph<br>Jump 10 km/h<br>Safe Thrust (Flying) 10<br>Max Thrust 20 
+|jumpjets=Unknown<br>Range: 30 Meters
+|armament= <u>Weapons Layout (Dog Fighter</u><br>2x Small Lasers <br> 2x Machine Gun <br> 2x Recon Cameras
+|BV (1.0)=
+|BV (2.0)=129
+}}
+
+==Description==
+The '''''Biplaner (Aerofighter AutoMech)''''' is a Bi-Modal LAM, advanced [[AI]] piloted form ultra-light flying BattleMech which operates exclusively on the lost colony of Syberia in the California Nebula. The ''Biplaner'' Class has a mysterious origin, due to the Human extinction on the planet.  Automated armies in Syberia system operate modern versions of Inner Sphere & Clan human piloted machines, the Syberians had for some reason desired a Self-piloted machine which can fly not unlike aircraft seen in during [[Terra]]'s First World War. Slow, agile, largely out-classed by anything on Syberia or in rest of human occupied space.  Human explorers whom revisited the hyper advanced and dead world, suspected the Biplaner was created by it's human designers more for reasons hobby than out of actual practical purposes. The self-ware Automechs of the class are often referred to as the "Old Aces", however picked on by their more modern brevin as obsolete design. These remarks causes the Biplaners to be upset and grumpy. 
+
+The design was created by Fan FedCom Girl, later adapted into Herbert A. Beas II for his fan project, [[Technical Readout: Syberia]].<br>  
+
+----
+==<u>Weapons and Equipment</u>==
+===<u>Basic Equipment</u>===
+Built on a ultra light 'Mech chassis, the ''Biplaner'' is lightest 'Mech scales machines that fly.  Slow and but nimble, powered by a small 15-Rated Fusion engine, which powers Turbo-Propeller.<br>
+Due to it's nature, the vehicle is only protected by 2 tons of [[Commercial Armor|Commercial grade Armor]], making highly vulnerable to modern weaponry. The Propeller driving engine can act as a form of [[Jump Jet]] allowing it to hop and assist on take off.<br>As would be expected, the Artificial Intelligence module occupies where the human cockpit is normally located on such a vehicle.
+[[File:North American A2 Thunderbird (Crimskies BiPlane).png|thumb|''BiPlaner'' AeroFighter AutoMech LAM in Fighter Mode]]
+
+All ''BiPlaners'' have Avionics, Landing Gear, single Jump Jet (Turbo-Prop), and 10 single Heat Sinks.<br>
+
+While all AutoMechs do not have a standard basis design, the BiPlaner Fighter AutoMech has two common configurations (These can't be changed out like OmniMech's [[OmniPods]].)
+
+===<u>Known Configurations</u>===
+*;Bomber Configuration : Dedicated ground attack model, the Bombers have pair of 2-Ton Bomb Bays located in each in a side torso.
+
+*;Dogfighter Configuration : "Air Superiority" and "Recon Vehicle", armed with pair of Small Lasers and pair of Machine gun. With laser and gun are mounted in each of the 'Mech arms. The Recon Cameras are placed one in each of its side torsos.  The two tons Machine Guns' ammunition is split and housed in each of the arms with it's respective machine gun.
+
+*;Switcher Configuration : A Multi-Mission model, which retains the Dogfighter's weaponry, but drops 1 ton of machine gun ammunition and moves it to the left torso. Right torso Recon Camera is retained, while two Vehicular Grenade Launcher are placed in each of the side torsos.
+
+*;Zapper Configuration : Long Range attack vehicle, the design uses all laser weapons. For it's long range attacks, it relies on a singular right arm mounted [[Light PPC]], while pair of Small Lasers are mounted in the left arm actuator. 
+
+*;Dusty Crophopper : Intended for firefighting duties, this unusual design used migrate fires. Initially believed to have been civilian agricultural intended vehicle. Designed with two liquid Sprayers, one mounted in each arm actuator. The system uses pair Fluid Suction System per sprayer in the side torsos, giving the sprayers water from limited Syberia water sources to fill it's pair of 1 ton Liquid Storage tanks mounted in the side torsos while landed in bodies of water.
+
+==Technical Notes==
+Tech Rating/Availability: D/X-X-E-E<br>
+Cost: 765,785 C-bills<br>
+
+==Design Quirks==
+*<u>Design Quirks</u>: Illegal (Syberian Robotics AI, Turbo-Prop “Jump Jet”)<br>Atmospheric Flyer<br>Water-Lander<br>Bad Reputation<br>Difficult to Maintain<br>Distracting (Archaic Appearance)<br>Water-Lander<br>Non-Standard Parts<br>Prop-Flyer<br>Obsolete (From the Start!)
+
+==Related Articles==
+*[[Technical Readout: Syberia]]
+*[[Exile in Syberia]]
+
+==References==
+<references/>
+
+==External Links==
+*''[https://bg.battletech.com/forums/battlemechs/gryphon-mirage-class-wheeled-syberian-automechs-looking-for-some-help/msg1916201/#msg1916201 Bg.BattleTech Forum Post the ''BiPlaner'' and it's variants configurations.]''
+
+[[Category:Works by Herbert A. Beas II|BiPlaner]]
+[[Category:Works by Giovanni Blasini|BiPlaner]]

@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Andrei_Chekhov
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-19T09:21:56Z)
+TITLE: Andrei Chekhov
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3021={{{1|[[File:Andrei3021.jpg|300px]]}}}
+{{!}}-{{!}}
+3028={{{2|[[File:Andrei3028.jpg|300px]]}}}
+{{!}}-{{!}}
+3049={{{3|[[File:Andrei3049.jpg|300px]]}}}
+{{!}}-{{!}}
+Pilot Suit={{{4|[[File:Andrei suit.png|300px]]}}}
+}}
+|caption1=
+|title1=Andrei Andreievich Chekhov VI
+|aliases=*Prince
+*Princess
+|age=
+|date_of_birth=2 July 2992
+|died=
+|homeworld=Rybinsk
+|gender=Male
+|pronouns=
+|phenotype=
+|height=1.9 meters
+|weight=
+|eye_color=Blue
+|hair_color=Blond
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations=*{{Sarna|Free_Worlds_League|Free Worlds League}}
+**{{Sarna|Duchy_of_Oriente|Duchy of Oriente}}
+***Countship of Rybinsk
+*House Chekhov
+|organization=*{{Sarna|Princefield_Military_Academy|Princefield Military Academy}} <small>(3008—3014)</small>
+*Porter's Pillagers <small>(3020—3021)</small>
+*[[Crowe's Bloody Buccaneers]] <small>(3021—3065)</small>
+|unit=
+|formation=
+|position/rank=*MechWarrior <small>(3021—3024)</small>
+*Master Sergeant <small>(3024−3036)</small>
+*Sergeant Major <small>(3036—3065)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Catapult|CPLT-C1 ''Catapult''}} "Hailfire"
+*{{Sarna|Stalker|STK-3F ''Stalker''}} "Killdozer"
+|mrbc_career_rating=Elite
+}}
+Heir apparent to a countship on the backwater world of Rybinsk in the {{Sarna|Duchy_of_Oriente|Duchy of Oriente}}, '''Andrei Chekhov''' rejected the sheltered noble lifestyle to instead pursue a dream of rugged adventure and daring-do as a {{Sarna|Mercenary|hired gun}}. Spending his first few years unsuccessfully attempting to build his reputation as an independent contractor in the {{Sarna|Galactic_Directions|rimward}} {{Sarna|Periphery}}, in 3020 Chekhov fell in with a relatively influential band of {{Sarna|Pirates|pirates}} known as Porter's Pillagers. However, despite the boon this provided to his reputation, Andrei quickly became disenfranchised by the group's lack of discipline and camaraderie, and in February 3021 when the group was targeted by a group of {{Sarna|Inner_Sphere|Inner Sphere}} mercenaries known as [[Crowe's Bloody Buccaneers]], he hardly hesitated to sell the Pillagers out, even aiding the Buccaneers in the engineering of their destruction.
+
+Impressed by his skills as a {{Sarna|MechWarrior_(pilot)|MechWarrior}}, the Buccaneers' leader, [[Bayard Crowe]], offered Andrei a place in his personal {{Sarna|Inner_Sphere_Military_Structure#Lance|lance}}. Andrei, himself suitably impressed by the Bloody Buccaneers, accepted. Andrei would go on to have a storied career with the Buccaneers, stretching until 3065, being the last to retire out of Bayard and his lancemates, despite being second-eldest.
+
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Works by Anonymous ONI agent]]

@@ -1,0 +1,33 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/SCMR_Chpt_5
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-06-29T00:28:26Z)
+TITLE: SCMR Chpt 5
+
+[[File:Self Configuring Modular Robot (Chapter Cover).jpg|thumb|185px]]
+<u>'''<<[[SCMR_Chpt_4|Next Chapter]]''' - [[Self_Configuring_Modular_Robot#Chapter_Links|Return to Story Index]]''' - '''[[SCMR_Chpt_6|Next Chapter]]>>'''<br></u>
+==<u>Chapter 5 - [[Self Configuring Modular Robot]]</u>==
+----
+'''Garrett systems Testing area, airless moon [classified]'''<br>
+
+Mick Kavosopoulos, Benji Ayerman, and Tara Dreeson had been here for eight months, three people with roughly 100 cubic meters of pressurized habitat, infrequent supply shipments, and several hundred robots the size of a schnauzer dog.<br>
+
+Well, the robots were the size of a schnauzer, most of the time.  Lately, the robots have been getting a little smaller, more compact.<br>
+
+Outside the pressurized hab, stockpiles of processed mineral ores were accumulating at the shuttle pad, roughly 30% of what the robots were pulling out of the crust of this moon, but still quite comparable and competitive with surface mining on an inhabited planet with human workers.<br>
+
+...and it's deadly dull.  The robots initially would send alerts frequently, requiring the tech team to don suits, hop in an electric rover, and go fix, or help un-stuck the damned things.
+
+but then, that was when there were only a few dozen.  Now the robots send a distress, it's logged, and before anyone's put on a suit, other robots show up and free or repair the damaged units.<br>
+
+Like I said, deadly dull stuff.  The machines have also been adjusting their own configurations, something that is part of the testing here.<br>
+
+several thousand machines are working, they find the materials, bring them to a central point, where those materials get processed, a portion goes to repairs and a portion goes to the shuttle pad.  The shuttle lands, and collects the materials.<br>
+
+Simple and dull.<br>
+
+The things haven't tried to dismantle the equipment since month two's software bug, which was 'cured' by placing directives in the loop on the learning processors.<br>
+
+Still, it's creepy when the crew bother to really consider what might happen if someone jailbreaks the control codes.<br>
+
+----
+<u>'''<<[[SCMR_Chpt_4|Next Chapter]]''' - [[Self_Configuring_Modular_Robot#Chapter_Links|Return to Story Index]]''' - '''[[SCMR_Chpt_6|Next Chapter]]>>'''<br></u>
+[[Category:Self_Configuring_Modular_Robot Chapters|05, Chapter]]

@@ -1,0 +1,51 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Tarawa
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T15:38:46Z)
+TITLE: Tarawa
+
+{{SarnaFanon}}
+{{InfoBoxDropShipCustom
+| image = [[Image:*.***|191px]]
+| name = Tarawa
+| Designer = [[User:Porty1119|Porty1119]]
+| manufacturer = OPFOR Aerospace Ltd.
+| Use = Assault Transport
+| Type = Military Aerodyne
+| Tech Base = Inner Sphere
+| Introduced = 3051
+| Mass = 1,903 Tons
+| Structural Integrity = 8
+| Length = 79 meters
+| Width = 73.2 meters
+| Height = 28.1 meters
+| Drive System = Star League V95
+| Safe Thrust = 4
+| Maximum Thrust = 6
+| Fuel = 250 tons
+| Burn Rate = 
+| Armament = 2x [[Rotary AC/5]] <br> 10x [[Medium Pulse Lasers]] <br> 4x [[Anti-missile system]] <br> [[LRM-20]] 
+| Armor = ???
+| Crew = 4 officers, 10 enlisted, 4 bay personnel 
+| Passengers = 30
+| Heat Sinks = 70
+| BV (1.0) = ???
+| BV (2.0) = 2406}}
+
+
+==Description==
+Effectively a variant of the [[Gazelle]] DropShip, the Tarawa revises the ship's weapons. In response to the large numbers of Gazelles lost while landed, the Tarawa fits large numbers of short-range weapons for close-in defense. It is primarily used by [[Free Rasalhague Republic]] units, as well as the [[FWLM]].  
+
+==Armament==
+With two [[Rotary AC/5|Rotary AC/5s]], two [[Medium Pulse Laser|Medium Pulse Lasers]] and an [[LRM-20]] in its nose bays, as well as two pulse lasers and two [[Anti-Missile System]]s in each wing, and three more lasers in tail mounts, the Gazelle is suited for short- to medium-range engagements. It has proven useful against [[AeroSpace Fighter|AeroSpace fighters]] due to the high accuracy of the [[Pulse Laser|Pulse Lasers]].
+
+==Cargo==
+Exchanging 41 tons of cargo for additional fuel, the Tarawa still features 909 tons of bay space optimized for lighter vehicles such as [[VTOLs]] and light tanks. Accordingly, it has proven popular with units specializing in fast-attack operations.
+
+==Variants==
+
+Tarawa CV-The Tarawa's carrier variant removes all but 20 tons of cargo to accommodate a [[Squadron]] of six fighters, two additional aircraft, and all their associated maintenance equipment and ground crew. 
+
+==References==
+<references />
+
+
+[[Category:DropShipsCustom]]

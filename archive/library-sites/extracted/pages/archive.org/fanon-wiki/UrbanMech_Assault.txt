@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/UrbanMech_Assault
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-10-31T03:16:11Z)
+TITLE: UrbanMech Assault
+
+
+
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Urban Mech Assault (by JolleboiJack).png|220px]]
+| name = <u>'''''UrbanMech Assault'''''</u>
+| designer = JolleboiJack
+| manufacturer = Orguss Industries
+| year of production = 
+| model = UMA-101
+| class = Assault
+| mass = 100 tons
+| chassis = Standard
+| armor = '''Durallex Medium'''<br> <u>Head</u>: 9<br> <u>CT/CTR</u>: 40/13<br> <u>LT/RT/LTR/RTR</u>: 29/8<br> <u>Arms</u>: 29<br> <u>Legs</u>: 35
+| engine = Nisson 200 Fusion Engine <br> 12 Head Sinks
+| speed = 23 km/h (Walk) 32.4 km/h (Run)
+| jumpjets = 60 Meters
+| armament =
+*3x [[Class 10 Autocannon]]s
+*3x [[Large Laser]]s
+| BV (1.0) = ???
+| BV (2.0) = 1,656
+}}
+
+==Description==
+The '''''UrbanMech Assault''''' is a Assault weight BattleMech built originally by Orguss Industries during the last years of the [[Star League Era]].  The design is a based on the original canon light 'mech by the same name, the ''UrbanMech''. 
+
+The ''UMA'' was created & drawn by fan artist, JolleboiJack.
+
+==Armament and Equipment==
+Similar in appearance to it's light weight originator. This 100 ton version of the light weight mech is assault weight combatant designed for city combat. While restricted to a 200-Rated Fusion Engine, the hull's has considerable amount of protection with 16.5 tons of armor handle close quarters combat.
+
+''UMA'' has all range weaponry, in form of 3 Class 10 Autocannons with three tons of ammunition feeding it's greedy weapons. Backing up three long reaching Large Lasers mounted in mainly left torso and center
+
+==Variants==
+*UMA-102 - Close Range version of the UMA-101, swapping out large lasers and Class 10 autocannons for three Class 20 Autocannons, three medium lasers. BV (2.0) 1,665 (8,07,667 C-bills)<br>
+
+*UMA-103 - Updated 101, with modern [[Star League Technology|Star League Tech]] weapons, namely replacing the autocannons with [[Gauss Rifle]]s with 3 tons of ammunition. Cost: 8,096,667 C-bills, BV: 2,169<br>
+
+*UMA-101-DS - Updated 101, retaining all the original large lasers & autocannons but changing out the single heat sinks for 12 double heat sinks. Cost: 7,896,667 C-bills, BV: 1,759<br>
+
+*UMA-101-XA - Upgrade Kit for the stock UrbanMech Assault 101 Model, armed with LB-X 10 Autocannons in place of the standard model, 2 of the original left arm Large Lasers and adding two medium lasers in center torso and in the head. It's engine has been upgraded to a [[XL Fusion]] engine, increasing the 'mech's speed. The 3 tons of LB-X Ammunition is split between 2 side torso. Cost: 23,274,00 C-bills, BV: 2,300<br>
+
+*UMA-101-XB - A variant of XA Upgrade Kit. Retaining [[XL Fusion]] engine and retains 'mech's newer higher 54 km/p speed. XB gains additional ammunition BV (2.0) 2,201 (23,268,277 C-bills)<br>
+
+==Notes==
+*Tech Rating: D/X-E-D-D 
+*Cost: 7,760,667 C-bills
+
+==External Links==
+*[https://drive.google.com/file/d/1OelkAdHnO4i1_VWti9BN4E8SzeJ7X-LS/view?usp=sharing MegaMek File for the UMA-101] 
+*[https://drive.google.com/file/d/1FREF3RkrnjSmLqONJ6EG_HYQdUP5SQSp/view?usp=sharing MegaMek File for the UMA-102]
+*[https://drive.google.com/file/d/1LIas9nC3AXJO484GVtkjZhA_cfDAHwVT/view?usp=sharing Record Sheet for the UMA-103]
+*[https://drive.google.com/file/d/1edfgVYIvLVg3PmUbs_2EfajnI1cX_HNn/view?usp=sharing MegaMek File for the UMA-101-DS]
+*[https://drive.google.com/file/d/1CRKNqxHM_WJSJZxU03LtM4bf7RvN-BGg/view?usp=sharing Record Sheet for the UMA-101-XA]
+*[https://drive.google.com/file/d/1edfgVYIvLVg3PmUbs_2EfajnI1cX_HNn/view?usp=sharing MegaMek File for the UMA-101-XB]
+
+==Wiki Note==
+*JolleboiJack created the MegaMek files for this mech so anyone may use it for game play.
+
+==External Links==
+[https://drive.google.com/drive/u/2/folders/1K4t5rPaZGP1ETecLqBbYR_BUpbYi1-UH Author's download link for UrbanMech Assault files]
+
+==References==
+<references/>
+[[Category:Works by JolleboiJack|UrbanMech Assault]]
+[[Category:BattleMechsCustom|UrbanMech Assault]]

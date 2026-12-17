@@ -1,0 +1,209 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ROM_Dossier:_SLDF_WarShips_2765
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-12T14:05:01Z)
+TITLE: ROM Dossier: SLDF WarShips 2765
+
+[[File:ROM Dossier SLDF 2765 (Cover Art).png|frameless|right|450px]]
+{{InfoBoxProduct
+| image               = 
+| name                = ROM Dossier: SLDF WarShips 2765
+| type                = Technical Readout / Sourcebook
+| author              = Steve Cross
+| development         = Will Teal (PDF Editing)<br>Nicolas Hausler (Proof Reader)<br>Willis
+| primarywriting      = Steve Cross
+| pages               = 398
+| cover               = Colourbrand
+| interiorart         = Colourbrand (Ship Side Profiles)
+| illustrations       = punakettu (Star of Cameron)
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/16uljU80H1ZaMicMPV2_dns6LxJ9YoacF/view?usp=sharing Google Drive Download Link for TRO]<br>[https://drive.google.com/drive/folders/1b97LZxsiDs675FZi9FWvEQg7BuANXE3m?usp=drive_link Google Drive Download Link for MegaMek Files]
+| year                = October 17th, 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = WarShips
+| era                 = Civil War Era
+| timeline            = 2950
+| series              = [[:Category:Zhukov AU|Zhukov AU]]
+| precededby          = [[Delranes Military Equipment 3059]]
+| followedby          = [[ROM Dossier: WarShips of the Great Houses 2765]] 
+}}
+
+==<u>Description</u>==
+'''ROM Dossier: SLDF WarShips 2765''' (abbreviated '''RDSLDF2765'''), is two-part duology referred as Fleet 2800 sub-series which is a fan produced [[TRO]] created by Battletech fan Steve "marauder648" Cross.  This book is written as a historical military essay on original Star League and Star League Member State's Naval Force as of 2765 by ComStar. 
+
+The book features expansive look at the WarShip Navy of the SLDF. 
+
+A continuation of Steve Cross's passion project which is a self-funded PDF. The book is set in the Zhukov Alternative Universe written by Steve Cross.  
+
+Additionally, a separate zip file of MegaMek Files have been published so players may use these units physical tabletop & MegaMek games.  Note, files can be used to generate Record Sheets
+
+----
+==<u>Author's Description</u>==
+
+''A long running project between myself and my good friend Daniel that started when we was discussing the WarShips of the Great Houses and SLDF that exist in canon. To us, both the Houses and SLDF had very unbalanced fleets, lacking in support ships, escorts, logistics vessels and more. And so we started talking about expanding the fleets of the SLDF and Houses in about 2020/2021.''<br><br>''And now it is my great pleasure to present to you The Fleet 2800 Program, a pair of books that expand on the WarShips of the setting as written by a ComStar historian writing in 2950 about the fleets as they were at the fall of the Star League and the start of the 1st Succession War.''
+
+
+-----
+==<u>Canonicity</u>==
+This book is not a canon product, the book covers new designs not introduced to the Battletech Universe, but does feature modified canon ships variants.
+
+==<u>Contents</u>==
+* Forward / Credits
+* ComStar Summary
+* Table of Content
+* Credits
+* The Star League Navy - Reformers vs The Old Guard
+* The Future Weapon Development of the Star League Navy (SLN)
+* Destroyers, Frigates and Escorts of the Star League Navy (SLN) 
+** - Knox-class Destroyer Escort
+** - Vincent Mk.40-classCorvette
+** - Defiant-class Corvette
+** - Shackleton-class Patrol Corvette
+** - Argus-class System Picket
+** - Flower-class Corvette
+** - Boxer-class Destroyer
+** - Gearing-class Destroyer
+** - Fletcher-class Pursuit Destroyer
+** - Weapon-class Fleet Destroyer
+** - Constellation-class Frigate
+** - Island-class Frigate
+** - Mountain-class Frigate
+* Light Cruisers,Heavy Cruisers and Battlecruisers
+** - Belfast Light Cruiser
+** - Courageous-class Strike Cruiser
+** - Predator-class Light Cruiser
+** - Prydwen-class HeavyCruiser
+** - Horizon-class Guided Missile Cruiser
+** - Sovremenny-class HeavyCruiser
+** - Sverdlov-class Heavy Cruiser
+** - Minotaur-class Battlecruiser
+** - Tiger-class Battlecruiser
+** - Heliopolis-class Heavy Cruiser
+** - Duquesne-class Heavy Cruiser
+** - Liberator-class Heavy Cruiser
+** - Hood-class Battlecruiser
+** - Lützow-class Fast Battle cruiser
+** - Kongō-class Pursuit Cruiser
+** - Hawke-class Armoured Cruiser
+*Carriers
+** - Independence-class Light Carrier
+** - Audacity-class Escort Carrier
+** - Solomon-class Battle Carrier
+** - Ark Royal-class Fleet Carrier (Block II)
+*Battleships and other heavy vessels
+** - Legacy-class Light Battleship
+** - Chieftain-class Battleship
+** - Terminator-class Battleship
+** - Tegetthoff-class Battleship
+** - Ticonderoga-class Arsenal Ship
+** - Iowa-class Battleship
+** - Jean Bart-class Battleship
+** - Nelson-class Battleship
+** - Iron Duke-class Battleship
+** - Royal Sovereign-class Battleship
+*Support and Transport Vessels
+** - Orion-class Fast Support Ship
+** - Nova-class Fleet Refueler
+** - Fluyt-class Transport
+** - East Indiaman-class Armed Transport
+** - Galleon-class Heavy Transport
+** - Amur-class Transport
+** - Bayfield-class Attack Transport
+** - Zhukov-class Transport Cruiser
+** - Obelisk-class Super-Heavy Transport
+** - Dolemen-class Yardship
+** - Stonehenge-class Yardship
+*Intermediate Upgrades
+** - Vinc e ntMk.39a-class Corvette
+** - EssexII Block IA-class Destroyer
+** - Lola III Block IA-class Destroyer
+** - Congress Block IA-class Frigate
+** - Aegis-classBlock IA-cla ssHeavy Cruiser
+** - Sovetskii SoyuzBlock IA-class Heavy Cruiser
+** - Avatar Block IA-class Heavy Cruiser
+** - Black Lion-cla ssBlock IA-class Battlecruiser
+** - Potemkin Block IA-class Troop Cruiser
+** - Texas Block IA-class Battleship
+** - McKenna Block IA-class Battleship
+*Other Upgraded Vessels
+** - Vigilant-class Corvette Block IA
+** - Baron-class Destroyer Block II
+** - Carson-class Destroyer Block II
+** - EssexI-class Destroyer Block II
+** - Dart-class Light Cruiser Block IA
+** - Black Lion I-class Battlecruiser Block II
+*Other Ships of the Star League Navy
+** - Dauntless-classDestroyer Escort
+** - Endeavor-class Exploration Ship
+** - Antares-class Fleet Tender
+** - Fearless-class AssaultShip
+** - Liparius-class Mobile Dock
+*Unbuilt Ships and Prototypes
+** - Gryphon-cla ssPocketW arShip
+** - Mogador-cla ssCorvette/Raider
+** - Brooke-class Gunboat
+** - Monaghan-class Destroyer
+** - Lola IV-class Fleet Destroyer
+** - Eclipse-class Heavy Cruiser
+** - Haruna-class Battlecruiser
+** - Kaga-class Battlecarrier
+** - XR-22 Weapons Test Platform
+** - Geneva-class Battleship
+** - Rodney-class Battleship
+** - Kirov-class Battleship
+** - Ajax-class Heavy Battleship
+*DropShips
+** - Dromedary-class Heavy Cargo Shuttle
+** - Centaur-class PocketWarShip
+** - Juneau-class PocketWarShip
+** - Titan-class FighterCarrier
+** - Lee-class PocketWarShip
+** - Model96 “Elephant”-class Tug
+** - Provider-class Replenishment Vessel
+** - Sampson-class Bulk Freighter
+** - Polaris-class Pocket WarShip
+*SDS Automated Drones
+** - M-4 “Devil”-class Destroyer
+** - M-5“Caspar”-class Destroyer
+** - M-6 “Rampart”-class Battleship
+** - M-7 “Scutum”-class SDS Control Station
+** - M-8 “Rond a che ”-class SDS Control Station
+** - M-9 “Pavise ”-class SDS Control Station
+** - M-10 “Themis”-class Fighter Carrier
+** - M-11 “Erinyes”-class YardShip
+** - M-12 “Golem ”-class Heavy Cruiser
+** - M-13 “Matryoshka ”-class Destroyer
+** - M-14 “Cornucopia ”-class Support Vessel
+** - M-15 “Wight”-class Battleship
+** - M-16 “Puppeteer”-class Corvette
+** - M-17 “Phalanx”-class Fleet Control Ship
+*Space Stations
+** - Bastion-class System defense Station
+** - Gibraltar-class Fleet Base
+** - Grissom-class Heavy Orbital Habitat
+** - Homestead -class Military Space Dock
+** - Malta-class Warpoint Station
+** - Norfolk-class Naval Base
+** - Sing apore-class Fleet Station
+** - Peterson-class Naval Station
+*Classes and Sub-Classes
+*Slaying A Monster - Phalanx Battle Story
+
+-----
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1GcLxKTfCM06UFNfUljiiDcHm0CIs1kxH/view?usp=drive_link Wiki Download Link for the Dossier PDF]
+*[https://drive.google.com/file/d/1T3pHvP5Va3n1CGmsH4rEe0Gv7C0z1qj8/view?usp=drive_link Wiki Download Link for the MegaMek Zip Files]
+----
+==<u>Notes</u>==
+*Like his earlier books, the Author self-paid for this artwork found this product, which is equal in quality to the art found in later [[canon]] Battletech books.
+*First Release of his book was October 2025.  With it, MegaMek files, Record Sheets, and the main book self.
+*Interior Art is at minimum, but ship side profiles are unaccredited, but done by Colourbrand.
+
+==External Links==
+*[https://bg.battletech.com/forums/index.php?topic=82080.0;topicseen Webpage for the Zhukov AU - ROM Dossier: SLDF WarShips 2765] 
+
+==References==
+<references />
+[[Category:Fan Technical Readouts|ROM Dossier: SLDF WarShips 2765]]
+[[Category:Works by Steve Cross|ROM Dossier: SLDF WarShips 2765]]
+[[Category:Zhukov AU|ROM Dossier: SLDF WarShips 2765]]

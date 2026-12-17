@@ -1,0 +1,43 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Charger_CGR-1WC_(FuH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-11-24T02:07:23Z)
+TITLE: Charger CGR-1WC (FuH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Charger (by forest stream).png|226px]]
+| name = Charger
+| designer = evilauthor
+| manufacturer = General Motors
+| year of production = 
+| model = CGR-1WS
+| class = Assault
+| mass = 80 tons
+| chassis = GM Marauder Standard
+| armor = <u>Harden Armor - Armor Layout</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 37/12<br> <u>R/L Torso (Rear)</u> 26/8<br> <u>R/L Arm</u>: 26<br> <u>R/L Leg</u>: 27<br>
+| engine = 320 Light Fusion Engine
+| speed = 64.8 km/h<br>[[TSM]] (75.6 km/h)
+| jumpjets = Improved Jumps<br>180 Meters Range
+| armament =
+*3x[[ER Medium Laser]]s
+*1xHatchet
+| BV (1.0) = 
+| BV (2.0) = 2,315<ref>[https://forums.spacebattles.com/threads/battletech-fighting-uphill.956044/post-77808484 SpaceBattles.com - BattleTech Thread -  Charger CGR-1WC (Fighting Up AU) - BattleMech design]</ref>
+}}
+
+==Description==
+A custom refit of the less popular, the ''Charger'', sometimes referred to a oversize scout 'mech. Advanced technology found in this alternate 31st Century would reimaged deadly close range killing machine.<br> The CGR-1WS was a custom refit done for son of Roger Waco, colonel of the mercenary unit, ''Waco's Rangers''.  The machine was refitted so to keep his son safe in midst of battle. However, being killed after taking down of by lance mate of the Wolf's Dragoons after taking down two of their Assault Mechs.<br> 
+
+This [[advanced technology]] variant of the canon design was created by [[category:Works by evilauthor|evilauthor]] for his fan story ''[[Fighting Uphill]]''. His setting would allow higher technologies to be developed during the brutal [[Succession Wars Era]].
+
+==Armament and Equipment==
+Powered by 320-Rated Light Fusion Engine and fitted out with [[TSM]] with 10 Double Heat Sinks. The TSM was added so to make up for loss of it's 85 km/h speed. Smaller engine, allows for the additional 29 tons of advanced [[Harden Armor]]. Being able take double the punishment normal armor would take in a fight.  Weight of the armor, slowing the machine down, a MechWarrior must rely on firing all their weapons contentiously to active and sustain the Triple Strength Mymor to power the big assault mech close to its original speed. Additional changes include Extra Light Gyro, and for added mobility six Improved Jump Jets.<br>
+
+Intended for close in combat, the CGR-1WS is fitted out with three advanced Extended Range Medium Lasers, one per side torso and in the left arm. In place of the pistol-like small laser that once was signature of the Charger, a six ton Hatchet now is fitted in the right arm.<br>
+
+==Notes==
+*In Fighting UpHill, ''Waco's Ranger's'' MechWarrior John Waco, who father Wayne Waco purchase the kit to refit modified ''Charger'' and it's outfittings to keep his son safe. However, in deadly with the ''Wolf's Dragoons'' would be too much for the reinforced Charge to keep the young warrior safe.
+
+==References==
+<references/>
+[[Category:Works by evilauthor|Charger CGR-1WC]]
+[[Category:BattleMechsCustom|Charger]]
+[[Category:Fighting Uphill AU|Charger]]

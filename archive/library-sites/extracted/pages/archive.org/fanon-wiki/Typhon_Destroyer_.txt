@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Typhon_(Destroyer)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-11-17T20:08:56Z)
+TITLE: Typhon (Destroyer)
+
+{{InfoBoxWarShip
+| image = [[Image:Typhon Destroyer.PNG|350px]]
+| name = '''''Typhon''''' Class Destroyer
+| Fan Universe Associated With =
+| Fan Project Associated With = Project: Nelson 
+| manufacturer = Clan Snow Raven
+| Use = General Pupose 
+| Tech Base = Clan
+| Cost =
+| Introduced = 3067
+| Mass = 620,000
+| Length = 682 meters
+| Sail Diameter = 1,068 Meters
+| Fuel = 6,000 (15,000)
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 13
+| LF Battery = Yes
+| Armament = '''Ship Weaponry'''
+*x2 Naval Auto Cannon-Class 30 (NAC/30)
+*x4 Medium Naval-Gauss Rifles
+*x10 Medium Naval PPCs
+*x4 Naval Laser/55 (NL55)
+*4 Naval Laser/45 (NL45)
+*x6 Naval Laser/35 (NL35)
+*x10 AR10 (Capital missile launcher) 
+*x16 ER PPCs
+*x23 LRM 20+Artemis IV
+*x24 Large Pulse Lasers
+*x28 Anti-Missile System (AMS)
+| Armor = [[Lamellor Ferro-carbide]]
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 20/4
+| Crew = 45 Officers <br> 126 Enlisted/Non-Rated <br> 75 Gunners <br> 25 Marines/Battle Armor/Elementals <br> 60 Bay Personnel
+| Grav Decks = 1 (90 Meter diag.)
+| Escape Pods/Life Boats = 25 / 25
+| Heat Sinks = 2,000 (4,000)
+| Structural Integrity = 70
+| BV (1.0) =
+| BV (2.0) =
+}}
+
+==Overview==
+The ''Typhon''-Class Destroyer is a [[WarShip]] produced as replacement [[SLDF]] era ''Essex II'' and ''Lola III'''-Class Destroyers that remain in service of the Clans. Designed at the end of the [[Civil War Era]], the ship was designed by Scientist of Clan Snow Raven for their New WarShip Program, while the class was named by their [[Khan]].
+
+==Armaments and Capacities==
+Protecting the hull is 868 tons Lamellor Ferro-carbide armor, with nearly even protection. It's engines are create enough thrust to move the ship at speeds that of a speedy cruiser.
+
+Designed as a generalist in nature, the destroyer focus most of it's Capital grade firepower to it's forward and front side arc, with four NAC/30 autocannons, with six Class 35 Naval Lasers which also provides long range firepower to the 30s close range damage. Each of the ship's forward side arcs have three Capital Missile Launchers, able fire full range of Killer Whale, White Shark, and Barracuda missiles with foursome of Class-45 Naval Lasers.  The broadsides has three Medium Naval PPCs and Class 35 Naval Lasers, with pair of Medium Naval Gauss Rifles per arc. 
+
+The ship's aft sides, Have a brace of four Class 45 Naval Lasers, with pair of AR10 Multi-Capital Missile Launchers. While the aft of the ship is protected by two pairs of Class 55 Naval Laser for long range fire support with additional four Medium Naval PPCs.
+
+==Cargo==
+*Bay 1: Fighters (20)              10 Doors
+*Bay 2: Small Craft (4)            2 Doors
+*Bay 3: Cargo (30,613 tons)        3 Doors
+
+==Notes==
+Designed by Steve Cross for his PDF Book, commissioning the art by Matt Plog. The ship is part of the [[Zhukov AU]]
+
+==Also See==
+*[[Technical Readout: Project Zhuhov]]
+[[Category:Works by Steve Cross]]
+[[Category:Zhukov AU]]
+[[Category:Small WarShips]]
+[[Category:WarShipsCustom]]

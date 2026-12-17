@@ -1,0 +1,97 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Swayback_Medium_OmniMech_(OP)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-28T03:33:22Z)
+TITLE: Swayback Medium OmniMech (OP)
+
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Swayback Medium OmniMech (OP).png|frameless|center|280px]]
+| name = <u>''Swayback''</u>
+| designer = Drakensis
+| manufacturer = KaliYama Weapons Industries (Primary)<br>Kalidasa (Location)
+| year of production = 3058
+| model = SWB-O
+| class = Medium
+| mass = 55 tons
+| chassis = Crucis Type VI Endo-Steel
+| armor = <u>Starshield Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 26/5<br> <u>R/L Torso (Rear)</u> 22/4<br> <u>R/L Arm</u>: 17<br> <u>R/L Leg</u>: 21<br>
+| engine = Core Tek 275 Fusion Engine<br>Heat Sinks = 11 [22] (Base)
+| speed = Cruise Speed: 54.0 km/h<br>Flank Speed: 86.4 km/h
+| jumpjets = None
+| armament = '''<u>Prime Configuration</u>'''
+*2x[[ER PPC]]
+*2x[[Medium Laser]] (Fixed)
+| BV (1.0) = 
+| BV (2.0) = 1,557
+}}
+
+==<u>Description</u>==
+In the face of flexibly modular 'Mechs of fielded by the Clans, rose the '''''Swayback''''' Medium [[OmniMech]]. 
+
+While omnitechnology isn’t the first priority for the Inner Sphere’s efforts to catch up with Clans, it is high on the list and there are at least a dozen
+projects across the Inner Sphere making the attempt to replicate omnimechs.
+
+Without the strain of fighting an active war against the Clans, the Free Worlds League had the financial reserves to put into its major corporations’ efforts, as well as the leverage to obtain samples of Clan equipment from their neighbors so it was no great surprise that the key breakthroughs were made in the League.
+
+The Inner Sphere's first production omnimech is based heavily on the Hunchback and despite several attempts at a ‘more marketable name’ it was so inevitably referred to as the ''Swayback'' Omni that KaliYama execs yielded to the inevitable. In order to cope with recoil problems found in previous attempts to fit a Gauss Rifle and to adapt the advanced chassis technologies circulated in the form of the ''[[Hippogriff Medium BattleMech (OP)|Hippogriff]]'', the ''Hunchback'' chassis was scaled up by five tons but it is otherwise easy to mistake for the original design.
+
+===<u>Deployment</u>===
+
+The ''Swayback'' arrived in production just in time to miss contracts (if not demands) from the other Successor States, and thus is mostly found in the FWLM. The ''Wolf Dragoons’ ''technical assistance has been repaid with some access, and in some cases they have made orders on behalf of associated mercenary units. This timing hasn’t endeared KaliYama and by extension the rest of the Free Worlds League to the rest of the Star League and only the commitment of numerous ''Swaybacks'' to the FWLM regiments being sent to fight the Clans is keeping the inevitable espionage efforts from causing havoc as the other Great Houses seek to obtain the technology behind the ''Swayback'' for themselves.
+
+-----
+
+The Mech design was created by [[:category:Works by Drakensis|Drakensis]] for his fan story ''[[Opalescent Reflections]]''. 
+
+----
+
+==<u>Armaments and Equipment</u>==
+
+The ''Swayback'' manages what is considered minimum speed for the modern medium 'mech, adequate armor and impressive firepower. Almost all the [[omnipods]] fit entirely into the side torsos, primarily the right torso, and the arm lasers are fixed in place. Armor protection is only slightly improved over the original, but since the ''Hunchback'' was already quite sturdy there have been no complaints about the durability of the ''Swayback''.  
+
+The [[Double Heat Sinks|advanced heatsinks]] can dissipate the heat of most of the standard configurations. Sometimes it’s far more than is needed, although the '''Prime Configuration''' is a noted exception with the pair of Extended Range PPCs fitted into the torso. The Prime needing additional cooling, would be fitted out 3 additional Double Heat Sinks fitted in the pods, to compliment the 11 Double Heat Sinks nominally mounted in the Cortek 275 Rated Fusion Engine. 
+
+Most of the other configurations are based on known ''Hunchback'' variants and designated as such rather than purely sequential. This has left gaps in the list that may be filled at a later date, depending on KaliYama’s marketing department, or possibly mechwarrior feedback.
+
+==<u>Alternate Configurations</u>==
+*; SWB-OA : The A Configuration is a sniper, right torso carries a [[Gauss Rifle]] in the place of the original Hunchback’s autocannon. Left torso is fitted with 2 tons of Gauss Rifle Ammunition.  BV2: 1509
+
+*; SWB-OG : Intended as a close combat machine like classic ''Hunchback'', The G Configuration is armed with a standard Class 20 Autocannon. The autocannon has 3 tons of ammunition in the left torso Pod mounted ammo bin. BV2: 1,236.
+
+*; SWB-OH : Mid-Range Brawler, the H Config is fitted with a Class 10 Autocannon with three additional Medium Lasers in it's right torso, while ammunition is feed from it's left torso ammo bin. BV2: 1,320
+
+*; SWB-OJ : Fire Support Configuration, with LRM 20 with Artemis IV Fire Control to give additional accuracy. Additional 3 Medium Lasers are also fitted in the right torso with the launcher. The launcher's 3 tons of ammunition placed in it's left torso ammo bins. BV2: 1,483
+
+*; SWB-OP : Call back the Hunchback's all energy load of it's "swayback" variant, the HBK-4P, the P Configuration is fitted with Six Medium Pulse Lasers in the right torso to compliment it's Fixed arm mounted lasers. To help manage the heat load, 5 additional Double Heat Sinks fitted in arms and the side torsos in the OmniPods nearly keep the 'Mech moderately cool. BV2: 1,355
+
+*; SWB-OSP : Close-range brawler, it's fitted with SRM 6 Launcher, with 3 tons of NARC guided ammunition. The NARC launcher is fitted in the right torso pod space with five additional Medium Lasers. Six rounds of NARC homing pods ammo is placed in the left torso pod mounted ammo bin. BV2: 1,421
+
+==<u>Technical Notes</u>==
+'''Prime Prime Configuration'''
+Tech Rating: E/X-X-E-D<br>
+Total Cost: 6,605,196 C-bills<br>
+Battle Value: 1,557<br>
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1CNJa_QPB4RkVxQMV3MDm2pV_dfjxEsNM/view?usp=drive_link Downloadable PDF Record Sheet for the SWB-Prime ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1HaFcPK2FzNtbAfWqQEzcTVDJs7mOTx3A/view?usp=sharing Downloadable MegaMek File for the SWB-Prime ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1TQ3o2VgokuYrCG_JXGpjgoNGqvnOfNZC/view?usp=drive_link Downloadable PDF Record Sheet for the SWB-OA ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1c3E_oAAghVc_-Ou8lHllFnBu5nLD67l0/view?usp=sharing Downloadable MegaMek File for the SWB-OA ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1HxA647u18Yy-OKKKiyjgFCBZPhWLc9i-/view?usp=sharing Downloadable PDF Record Sheet for the SWB-OG ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1DhJROCPUJwcJeUrJ5aN8Ihccp0YZUHWu/view?usp=sharing Downloadable MegaMek File for the SWB-OG ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1TQ3o2VgokuYrCG_JXGpjgoNGqvnOfNZC/view?usp=drive_link Downloadable PDF Record Sheet for the SWB-OH ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1znycnrWnPIGNkC1AwRsJTx3JCeiWmBRd/view?usp=sharing Downloadable MegaMek File for the SWB-OH ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1M2c3HyrX8_SunVEo0vLgmu7kx8sgBO4k/view?usp=drive_link Downloadable PDF Record Sheet for the SWB-OJ ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1O3ZYDQU8pnMss-ZZL0ssQ4MQsF78gHBo/view?usp=sharing Downloadable MegaMek File for the SWB-OJ ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1Db38vDbE4CtMXtew7SIMefr1NsLkScJz/view?usp=drive_link Downloadable PDF Record Sheet for the SWB-OP ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/13iNLyrImp7OhhetX5Fb5m35qNYr3OgMA/view?usp=sharing Downloadable MegaMek File for the SWB-OP ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1_eO0_zhCpYyFcfRzvbYaHOd_3EJQ7drE/view?usp=drive_link Downloadable PDF Record Sheet for the SWB-OSP ''Swayback'' Mech]<br>
+[https://drive.google.com/file/d/1_eO0_zhCpYyFcfRzvbYaHOd_3EJQ7drE/view?usp=sharing Downloadable MegaMek File for the SWB-OSP ''Swayback'' Mech]<br>
+
+==<u>Notes</u>==
+*The Swayback was conceived by Drakensis. Configurations were conceived originally by drakensis, but were additional expanded by Wrangler 
+
+==References==
+<references/>
+[[Category:Works by Drakensis|Swayback, SWB-1O]]
+[[Category:BattleMechsCustom|Swayback, SWB-1O]]
+[[Category:Opalescent Reflections AU|Swayback, SWB-1O]]

@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Turner_Roshak
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-20T09:13:34Z)
+TITLE: Turner Roshak
+
+{{InfoBoxCharacter
+|image1=[[File:Turner Roshak.png]]
+|caption1=
+|title1=
+|aliases=
+|age=
+|date_of_birth=23 September 3121
+|died=
+|homeworld={{Sarna|Sudeten}}
+|relatives=
+|gender=Male
+|phenotype={{Sarna|Trueborn}} MechWarrior<br/><small>(Malthus-Roshak lineage)</small>
+|height=1.88 meters
+|weight=
+|eye_color=Blue
+|hair_color=Brown
+|profession=Clan {{Sarna|MechWarrior_(pilot)|MechWarrior}}
+|political_affiliations=*{{Sarna|Clans|Clan}} {{Sarna|Clan_Jade_Falcon|Jade Falcon}}
+**{{Sarna|Roshak_(Bloodname)|Roshak}} {{Sarna|Bloodhouse}}
+*{{Sarna|Star_League_(3151–)|Star League}} <small>(3151—)</small>
+|organization=*Beta Twelve ''{{Sarna|Sibko}}'' <small>(3131—3139)</small>
+*{{Sarna|Clan_Jade_Falcon_Touman|Clan Jade Falcon ''touman''}} <small>(3139—)</small> 
+|unit=*{{Sarna|Epsilon_Galaxy_(Clan_Jade_Falcon)|Epsilon Galaxy}}
+**{{Sarna|8th_Falcon_Velites_(Clan_Jade_Falcon)|8th Falcon Velites}}
+|formation=*Bravo {{Sarna|Trinary}} (E8VB)
+**Eyrie 1
+|position/rank={{Sarna|Star_Captain|Star Captain}}
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Shadow_Cat_II|''Shadow Cat II''}} <small>(3136—3139)</small> 
+*{{Sarna|Night_Gyr|''Night Gyr'' Prime}} "Skinner" <small>(3139—)</small>
+|mrbc_career_rating=
+}}
+A fervent supporter of {{Sarna|Khan}} {{Sarna|Malvina_Hazen|Malvina Hazen's}} brutal implementation of the {{Sarna|Mongol_Doctrine|Mongol Doctrine}}, '''Star Captain Turner Roshak''' was a {{Sarna|Trueborn}} {{Sarna|MechWarrior_(pilot)|MechWarrior}} of {{Sarna|Clans|Clan}} {{Sarna|Clan_Jade_Falcon|Jade Falcon}} who commanded Bravo {{Sarna|Trinary}} of  {{Sarna|Epsilon_Galaxy_(Clan_Jade_Falcon)|Epsilon}} {{Sarna|Galaxy|Galaxy's}} {{Sarna|8th_Falcon_Velites_(Clan_Jade_Falcon)|Eighth Falcon Velites}} {{Sarna|Cluster}} during the late {{Sarna|BattleTech_eras#Dark_Age|Dark Age}} and early {{Sarna|BattleTech_eras#ilClan|ilClan}} eras.
+[[Category:Characters]]
+[[Category:Works by Anonymous ONI agent]]
+[[Category:Anonymous ONI agent]]
+[[Category:Clan Warriors]]

@@ -1,0 +1,39 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ragnarok
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T09:36:43Z)
+TITLE: Ragnarok
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:Ragnorok.JPG|191px]]
+| name = Ragnorok
+| designer = Mayes
+| manufacturer = Star League 
+| class = Assault
+| mass = 100 Tons
+| armor = Standard  296  H. 9 CT. 46/15  RT/LT. 30/10
+RA/LA. 33 RL/LL. 40
+| tech base = Star League
+| cost = 23,254,000
+| introduced = ???
+| speed = 3/5
+| jumpjets = None
+| armament = 
+*4x ER Medium Laser
+| BV (1.0) = 3000 (BattleMech Designer)
+| BV (2.0) = ???
+}}
+
+== Description ==
+A long lost Star League design recently discovered by a small mercenary unit. The experimental 'Mech works was hidden on Triton, in the Sol system. There are currently ten in existence, but now that they have been seen, both Kallon Industries and Nimakachi Fusion Products Lmtd. are tooling up to place them into production.
+
+
+== Armament ==
+Designed to stay to the rear of the battle line as a last defense for non combat units, the '''''Ragnorok''''' uses its long range weaponry to take out advancing enemy before they reach firing range.
+
+== Variants ==
+none
+
+
+== References ==
+custom
+[[Category:BattleMechsCustom]]

@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Mjolnir_Pod
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-07-14T23:59:13Z)
+TITLE: Mjolnir Pod
+
+=<u>Weapons Info</u>=
+* image = 
+* name = Mjolnir Pod
+* Type = Missile 2D6
+* Tech Base = [[Star League Technology]] 
+* Year Availability = 2916 [[Outer Colonies]]
+* Year Introduced =  2916
+* Year Extinction =  N/A
+* Year Reintroduced = N/A
+*; Tech Rating : '''List Availability & Levels''' <br> (Overall Rating) Availability Rating = F <br> Age of War Era / Star League Era = X  <br> Succession Wars Era = F (Outer Colonies), X (Inner Sphere)  <br>  Clan Invasion Era – Present = F (Outer Colonies), X (Inner Sphere)
+* Legality Rating = Unknown
+* Heat = 0
+* No. Missiles Fire = 1 (per firing)
+* Damage = 4 (per missile)
+* Minimum Range = 0
+* Short Range = 4
+* Medium Range = 9
+* Long Range = 15
+* Tons = 3
+* Critical Slots = 2
+* Ammo Per Ton = 5
+* Cost (unloaded) = 100,000 C-Bills
+* Ammo Cost (per ton) = N/A
+* BV (1.0) =  
+* BV (2.0) = 75<ref>[https://www.ourbattletech.com/forum/index.php?topic=883.msg11782#msg11782 ''Mjolnir Pod'', Reply #28 "The Outer Colonies Region"]</ref>
+
+==<u>Description</u>==
+An offshoot of the NARC missile beacon, the [[Mjolnir Pod]] fires a missile containing a high-voltage capacitor rather than an explosive warhead. When it hits its target it acts like a massive Taser, shorting out or overloading systems within the target. This can lead to disabled limbs, inoperative weapons, of in the case of the pod connecting with the cockpit, an electrocuted pilot.
+
+The Mjolnir Pod is a favorite weapon of the Colonial Marshals Service as it allows them to disable Mech's and vehicles with ease.
+
+<div class="gamerules">
+==Game Rules==
+===Game Effects===
+*Weapon explodes when hit, doing 5 damage<br>
+*Ammo explodes when hit<br>
+*Works with Targeting CPU: No<br>
+*On a roll of 2: Does Nothing<br>
+*To-hit modifier: 0<br>
+*Does not work with Artemis IV SRM<br>
+*Does not work with Artemis IV LRM<br>
+</div>
+==See Also==
+*[https://www.sarna.net/wiki/Narc_Missile_Beacon Narc Missile Pod - Original Weapon it's based on.]
+
+==References==
+<references/>
+
+==Bibliography==
+*[https://www.ourbattletech.com/forum/index.php?topic=883.msg11782#msg11782 OurBattleTech.com posting of the Weapon]
+[[Category:Weapons]]
+[[Category:Works by JA Baker]]
+[[Category:Outer Colonies AU]]

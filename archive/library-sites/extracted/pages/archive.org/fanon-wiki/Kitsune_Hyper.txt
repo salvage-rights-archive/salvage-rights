@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Kitsune_Hyper
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T17:49:11Z)
+TITLE: Kitsune Hyper
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Kitsune Hyper
+| designer = DCMS
+| manufacturer = DCMS
+| model = 1
+| class = Light
+| cost = 26,398,687 C-Bills
+| mass = 35 tons
+| chassis = [[Endosteel]]
+| armor = Light [[Ferro-Fibrous]] 5.5 tons 93 pts
+| engine = 350 XXL
+| speed = 10/15/10
+| jumpjets = 10 Standard
+| armament = 
+*2 [[Medium Pulse Laser]]s
+*1 [[ER Small Laser]]
+*1 [[Targeting Computer]]
+| BV (1.0) = 723
+}}
+
+==Description==
+
+The ''Kitsune Hyper'' is the elite Sword of Light, Genyosha, Otomo, Izanagi Warriors, and Ryuken. 
+
+It is nearly invincible as a Striker and has limited anti-infantry abilities. Simply put when it jumps it gets +5 to hit, while itself getting a -3 to hit against opponents from the Pulse Laser plus Targeting Computer effect. This allows it to simply dance around larger 'Mechs and even engage and beat [[Skirmisher]]s.
+
+==Armament==
+
+2 Medium Pulse Lasers linked to a Targeting Computer allow the ''Kitsune Hyper'' to engage enemies while moving at top speed and delivering super-accurate shots. 
+
+1 ER Small Laser allows it to deal with infantry. 
+
+A [[C3 Slave]] allows it to link to the [[Draconis Combo]]
+
+[[Category:BattleMechsCustom]]

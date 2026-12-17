@@ -1,0 +1,117 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Bayard_Crowe
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-25T02:41:36Z)
+TITLE: Bayard Crowe
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3018={{{1|[[File:Bayard3018.jpeg|300px]]}}}
+{{!}}-{{!}}
+3025={{{2|[[File:Bayard3025.jpeg|300px]]}}}
+{{!}}-{{!}}
+3049={{{3|[[File:Bayard3049.jpeg|300px]]}}}
+{{!}}-{{!}}
+Pilot Suit={{{4|[[File:Bayard suit.png|300px]]}}}
+}}
+|caption1=
+|title1=Bayard Wallace Crowe
+|aliases=*Skipper
+*Skip
+*Big Skipper
+|age=
+|date_of_birth=12 October 2996
+|died=5 December 3067
+|homeworld={{Sarna|Rowe}}
+|relatives=*Bertrom Crowe <small>(father)</small>
+*Adalie Crowe <small>(mother)</small>
+*[[Ainsley Toussaint-Crowe]] <small>(spouse)</small>
+*[[Halvorson Crowe]] <small>(son)</small>
+*[[Greyson Crowe]] <small>(grandson)</small>
+*[[Blakely Crowe-Gavrilyuk]] <small>(granddaughter)</small>
+*[[Adam Crowe]] <small>(great-grandson)</small>
+|gender=Male
+|phenotype=
+|height=1.83 meters
+|weight=
+|eye_color=Blue
+|hair_color=Brown
+|profession=*{{Sarna|MechWarrior (pilot)|MechWarrior}}
+*{{Sarna|Mercenary}} <small>(3018—3052)</small>
+|political affiliations=*{{Sarna|Federated Suns}} <small>(3013—3018)</small>
+*[[House Crowe]] <small>(3021—)</small>
+|organization=*{{Sarna|Melcher Food Corporation|Melcher Meat and Animals Limited}} <small>(3010—3013)</small>
+*{{Sarna|Sakhara Academy}} <small>(3013—3017)</small>
+*{{Sarna|Armed Forces of the Federated Suns}} <small>(3017—3018)</small>
+**{{Sarna|Avalon Hussars}} <small>(3017—3018)</small>
+*[[Crowe's Bloody Buccaneers]] <small>(3018—3052)</small>
+*{{Sarna|New Avalon Institute of Science}} <small>(3055—3067)</small>
+**{{Sarna|NAIS College of Military Science}} <small>(3055—3067)</small>
+|unit={{Sarna|22nd Avalon Hussars|22nd Avalon Hussars RCT}} <small>(3017—3018)</small>
+|formation=
+|position/rank=*{{Sarna|Cadet#Armed Forces of the Federated Suns|Cadet}} <small>(3013—3017)</small>
+*{{Sarna|Subaltern}} <small>(3017)</small>
+*{{Sarna|Lieutenant#Armed Forces of the Federated Suns|Leftenant}} <small>(3017—3018)</small>
+*{{Sarna|Colonel}} <small>(3018—3052)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Buster|''Buster XV''}} <small>(3010—3013)</small>
+*{{Sarna|Centurion (BattleMech)|CN9-A ''Centurion''}} <small>(3014—3018)</small>
+*{{Sarna|Thunderbolt|TDR-5S ''Thunderbolt''}} <small>(3018)</small>
+*{{Sarna|BattleMaster|BLR-1G ''BattleMaster''}} "Hellhammer" <small>(3018—3049, 3052)</small>
+*{{Sarna|Atlas|AS7-D ''Atlas''}} "Deathblow" <small>(3020—3052)</small>
+*{{Sarna|Black Knight|BL-6-KNT ''Black Knight''}} "Mordhau" <small>(3020—3052)</small>
+*{{Sarna|Black Knight|BL-7-KNT ''Black Knight''}} <small>(3055—3067)</small>
+|mrbc_career_rating=Elite
+}}
+'''Colonel Bayard Crowe''' was a renowned {{Sarna|MechWarrior (pilot)|MechWarrior}} of the {{Sarna|Inner Sphere}} and most famously the commander of the {{Sarna|Mercenary|mercenary}} company known as [[Crowe's Bloody Buccaneers]] from the tail end of the {{Sarna|Third Succession War}} all the way through to the end of the {{Sarna|Clan Invasion}} in 3052.
+
+==Biography==
+===Early life===
+Born to a pair of corporate middle managers on the {{Sarna|Federated Suns}} world of {{Sarna|Rowe}} in 2996, like many young boys living under the rule of {{Sarna|House Davion}}, Bayard grew up with an infatuation for the military. Of particular interest to Bayard were the MechWarriors and their hulking {{Sarna|BattleMech|BattleMechs}}, feared and respected by all on the battlefield and whose tales of legendary bravery and valor were countless. Learning all he could find about every known 'Mech in the Inner Sphere and spending his days playing make-believe MechWarrior out in the local parks with his schoolmates, it seemed inevitable that Bayard would eventually join the ranks of the {{Sarna|Armed Forces of the Federated Suns|AFFS}}.
+
+However, this did not sit well with Bayard's parents. Not keen to see Bayard involve himself in the endless warring of the {{Sarna|Successor States|Great Houses}}, his parents urged him to instead follow in their footsteps and pursue a quieter and more comfortable life of gainful employment with {{Sarna|Melcher Food Corporation|Melcher Meat and Animals Limited}}. When Bayard turned 14 and was eligible to sign up with the company's young workers program, they encouraged him to meet with a company recruiter and apply for a clerk position at one of the corporate offices. When Bayard agreed to meet the representative, they were thrilled, but their excitement soon turned to anger when they learned that he had instead applied to be a heavy machinery operator at a meat packing plant. Incensed, they gave their son an ultimatum: go back and change his application, or leave the family home and live in the packing plant's dilapidated on-site housing. For Bayard it was an easy decision; and so, he packed his things and left.
+
+Despite being assigned to operate an automated meat packaging machine, Bayard made it a point to befriend the small group of pilots of the {{Sarna|Buster|''Buster''}} {{Sarna|IndustrialMech|HaulerMechs}} that were used to load enormous packages of freshly processed meat onto transport trucks. This quickly paid off, as in only a few weeks time he had one of the pilots agree to stay behind after work hours to teach him how to operate the 'Mechs. A naturally adept pilot, Bayard learned quickly, and in only a few more weeks he could load and unload pallets faster than anyone else at the plant. When he was eventually caught practicing by management, rather than reprimand him, they were impressed by his skills and he was reassigned as a HaulerMech operator.
+
+Now making a decent sum of money as a 'Mech operator, Bayard was able to save up a considerable amount of money in a relatively short amount of time. After only three years working at the plant, Bayard had successfully saved enough to send himself to {{Sarna|Sakhara Academy}} for formal training as a MechWarrior.
+
+===Sakhara Academy===
+
+==Personality & traits==
+Like many young MechWarriors in the Federated Suns, Bayard was fiercely patriotic as a young man. However, unlike many of his noble-blooded peers, this patriotism was backed up by a combination of burning ambition and fiery will. This ultimately served to make him unfit for traditional military service in the AFFS. He proved too strong-willed and independent to follow orders to stand down in the face of a foe and objective he felt strongly about taking on, defying orders to fall back during the Battle of Ensirion in order to come to the aid of the battered Vandrel's Buccaneers. However, this brashness was backed up by a rare degree of skill in 'Mech piloting, and was tempered by a keen tactical mind. And, as the surviving Buccaneers would correctly assess when they agreed to offer him a spot as their new leader, these traits would help to make him excel as a mercenary commander.
+
+But pursuing life as a mercenary would prove to be a double-edged sword. On the one hand, Bayard would achieve success beyond his wildest imagination while serving as the commander of the Bloody Buccaneers, but on the other hand, he was now exposed to cruelty, inequity, and corruption of the Inner Sphere as never before, especially in his homeland of the Federated Suns. While he would never stop identifying with the values espoused by the Federated Suns, it did not take long for Bayard to see them for what they truly were: deeply nepotistic, hopelessly unequal, and violently imperialist. This would for a time drive Bayard into the arms of another supposedly democratically-minded Successor State, the Free Worlds League, until he realized that they too only practiced their values selectively at best. Meanwhile Bayard's humanistic outlook would be gradually ground down over the course of over three decades of constantly bearing witness to man's cruelty toward his fellow man. All of this combined would slowly drive Bayard deep into alcoholism. By the late 3030s Bayard had all but stopped personally interacting with most of his clients except when absolutely necessary, partially out of disgust for them and partially because he found himself increasingly unable to maintain his sobriety when outside of the cockpit. Bayard's absence as a father due to his drinking during his son Halvorson's troubled adolescence would also come to be a source of tension in their later adult relationship.
+
+Yet his skills as a MechWarrior and a leader would never falter. The Bloody Buccaneers would see ever greater success and renown under his shrewd leadership, gradually increasing in size and strength. Bayard would even successfully lead the Bloody Buccaneers through the initial Clan Invasion, harrowed but mostly intact despite several direct engagements with the technologically superior forces of the Clans. Bayard and his personal lancemates would all receive Elite status with the {{Sarna|Mercenary Review and Bonding Commission|MRB}} in the wake of the {{Sarna|Fourth Succession War|Fourth Succession War}}, and would maintain it all the way through to their respective retirements. Even after 15 years of retirement from real combat, in his final battle Bayard would manage to fell a number of state-of-the-art {{Sarna|Word of Blake}} BattleMechs in an obsolescent BL-7-KNT ''Black Knight'' before finally being killed.
+
+==Relationships==
+{{Clear}}
+==BattleMechs==
+Bayard piloted countless 'Mechs throughout the course of his long career, but a favorite three would ultimately gain both fame and infamy: the ''BattleMaster'' "Hellhammer", the ''Atlas'' "Deathblow", and the ''Black Knight'' "Mordhau". These 'Mechs would eventually be passed on to each successive Crowe who took command of the Buccaneers, with all three still in use by [[Adam Crowe]] at the dawn of the {{Sarna|IlClan (Era)|ilClan era}}, albeit extensively modified from their original forms.
+
+==="Hellhammer"===
+
+[[File:Hellhammer.png|180px|right|thumb|"Hellhammer" in 3044, during an engagement with {{Sarna|Pirates|pirate}} forces in the {{Sarna|Periphery March (Federated Commonwealth)|Periphery March}}.]]
+The wrecked BLR-1G ''BattleMaster'' that would become "Hellhammer" was originally salvaged by the newly-rechristened Bloody Buccaneers in the aftermath of the Battle of Ensirion, having previously served as a command 'Mech in the 22nd Avalon Hussars RCT. For the first few months of his tenure as the Buccaneer's commander, Bayard would pilot an old {{Sarna|Thunderbolt|TDR-5S ''Thunderbolt''}} until the wounded ''BattleMaster'' was restored. Once it was, the now-named "Hellhammer" would immediately begin serving as Bayard's personal 'Mech.
+
+In 3045, Bayard would have "Hellhammer" refit with various improvements, specifically {{Sarna|Cellular Ammunition Storage Equipment|CASE}}, {{Sarna|Double Heat Sink|double heat sinks}}, and a {{Sarna|Extended Range Particle Projector Cannon#Kinslaughter H-Class|Kinslaughter H-class}} {{Sarna|Extended Range Particle Projector Cannon|ER PPC}} salvaged from the cored-out wreckage of [[Xavier Mikhailov|Xavier Mikhailov's]] {{Sarna|Marauder|MAD-2R ''Marauder''}}, as well as adding an additional half-ton of {{Sarna|Machine Gun|machine gun}} ammo and an {{Sarna|Artemis IV FCS|Artemis IV fire control system}} to the {{Sarna|SRM-6}} launcher. Eventually Bayard would pass the venerable 'Mech onto his 18-year-old son [[Halvorson Crowe|Halvorson]] in 3049, and "Hellhammer" would go on to serve as Halvorson's personal 'Mech throughout the Clan Invasion, with one notable exception: in March of 3052, Bayard took control of "Hellhammer" one last time for his fateful final duel with [[Charos Ikeda]].
+{{Clear}}
+
+==="Deathblow"===
+[[File:Deathblow.png|180px|right|thumb|"Deathblow" deployed against Capellan forces on {{Sarna|Sakhalin}} in 3029.]]
+One of several BattleMechs taken by the Bloody Buccaneers from the private collection of turncoat {{Sarna|Lyran Commonwealth|Lyran}} noble [[Otto Steiner-Braunschweig]] in 3020, Bayard jumped at the opportunity to claim an example of the fearsome ''Atlas'' as his own. Equipped with nearly twenty tons of armor and enough firepower to single-handedly level a small city, the appropriately-titled "Deathblow" would be Bayard's 'Mech of choice for particularly tough jobs as well as for getting up close and personal with the enemy.
+
+Like "Hellhammer", "Deathblow" would be refitted with several improvements in 3045, replacing the two rear-mounted {{Sarna|Medium Laser#Defiance B3M|Defiance B3M}} {{Sarna|Medium Laser|medium lasers}} with {{Sarna|Medium Pulse Laser#Defiance P5M|Defiance P5M}} {{Sarna|Medium Pulse Laser|medium pulse lasers}} and adding Artemis IV fire control systems to the SRM-6 and {{Sarna|LRM-20}} launchers, alongside adding double heat sinks and CASE. "Deathblow" would serve as Bayard's primary 'Mech throughout the course of the Clan Invasion, and when Bayard retired shortly after its conclusion he would pass "Deathblow" down to his son Halvorson.
+{{Clear}}
+
+==="Mordhau"===
+[[File:Mordhau.png|180px|right|thumb|"Mordhau" strides into battle against Kuritan forces during the {{Sarna|War of 3039|War of 3039}}.]]
+Just like the ''Atlas'' that would become "Deathblow", the 'Mech that would become "Mordhau" was originally a pristine BL-6-KNT ''Black Knight'' found in the private collection of the very same traitorous Lyran noble. Named for a [[wikipedia:Mordhau (weaponry)|German word]] meaning "murder-stroke" and referring to an old medieval {{Sarna|Terra|Terran}} technique of holding a sword by its blade and striking with the hilt and crossguard to better deal with foes wearing armor, "Mordhau" was a particularly deadly BattleMech indeed. With its {{Sarna|lostech|LosTech}} intact, "Mordhau" was undoubtedly one of the last fully-functional and intact examples of the BL-6-KNT operating in the Inner Sphere in the first half of the 31st Century, outside of the Star League-era arsenals of the {{Sarna|Com Guards}}.
+
+The rarity of the {{Sarna|Endo Steel|endo steel}} used in the construction of the ''Black Knight's'' Technicron 1L {{Sarna|Chassis|chassis}} necessitated thrifty and creative repairs on the part of the Bloody Buccaneers' MechTechs, with salvaged endo steel scrap being custom machined and welded when it was available, and conventional steel being grafted to the frame when it wasn't. Between this and managing to avoid any significant damage to the 'Mech's irreplaceable {{Sarna|Beagle Active Probe}}, the Buccaneers would manage to avoid ever having to fully downgrade "Mordhau" to BL-7-KNT spec, but by the early 3040s the 'Mech's frame was a veritable Frankenstein's monster of metal, as well as a monument to the technical ingenuity of the Bloody Buccaneers' support techs.
+
+In 3045 "Mordhau" would be refit alongside its sister 'Mechs, not only restoring the chassis to its factory state thanks to new-production endo steel, but also upgrading it with double heat sinks and a Kinslaughter H-class ER PPC (again stripped from the wreckage of Xavier Mikhailov's ''Marauder'', which "Mordhau" had in fact felled), additionally using the saved weight to upgrade the arm-mounted Maxell DT medium lasers to a pair of Defiance P5M medium pulse lasers. Like "Hellhammer" and "Deathblow", Bayard would pass "Mordhau" down to his son after his retirement. However, after being offered a job as a BattleMech instructor at the NAIS College of Military Science, he would purchase a now-obsolescent BL-7-KNT, painting it in a similar scheme to "Mordhau" and upgrading it with double heat sinks and a {{Sarna|Extended Range Particle Projector Cannon#Fusigon Longtooth|Fusigon Longtooth}} ER PPC. This downgraded "Mordhau" lookalike would serve as Bayard's trainer mech during his tenure at the NAIS, and it would ultimately be the 'Mech in which Bayard would meet his end while fighting {{Sarna|Word of Blake|Blakist}} invaders at the outset of the {{Sarna|Jihad}}.
+[[Category:Characters]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Anonymous ONI agent]]
+[[Category:House Crowe]]
+[[Category:Works by Anonymous ONI agent]]

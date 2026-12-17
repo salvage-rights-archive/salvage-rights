@@ -1,0 +1,80 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Brandt_(Corvette)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-02-27T10:56:17Z)
+TITLE: Brandt (Corvette) FCBC
+
+{{InfoBoxWarShip
+| image = [[File:Vincent Class Corvette (Matt Plog) V1.jpg|200px]]
+| name = '''''Brandt-Class''''' Corvette
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 2]]
+| manufacturer = Hegemony
+| Use = Picket <br> Escort <br> Raider <br> Scout
+| Tech Base = Inner Sphere Advanced
+| Cost = 9,935,244,000 C-bills
+| Introduced = 2790
+| Mass = 240,000 
+| Length = 685 Meters
+| Sail Diameter = 1,120 Meters
+| Fuel = 3,000 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 7
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x22 NL/55s
+*x6 Naval PPC (Medium)
+*x34 Large Pulse Lasers
+*x34 Medium Pulse Lasers
+*x64 Small Pulse Lasers
+| Armor = improved ferro-aluminum armor
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 4 / 12 
+| Crew = 40 Officers <br> 129 Enlisted/non-rated <br> 68 Gunners <br> 44 Bay Personnel
+| Grav Decks = 2 (1 = 55, 1 = 65 meter diameter)
+| Escape Pods/Life Boats = 12 / 12
+| Heat Sinks = 1,000 (2,000) [[Double Heat Sinks]]
+| Structural Integrity = 60
+| BV (1.0) =
+| BV (2.0) = 71,846<ref>[https://bg.battletech.com/forums/index.php?topic=70854.msg1648832#msg1648832 Fate Can Be Cruel Part 2 - 2nd Post- BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of 2ndAcr, the '''''Brandt'''''-Class Corvette is a [[WarShip]] design produced in the [[Fate Can Be Cruel]]/[[Hegemony AU]]'s Hegemony faction.  While not the fastest design of it's size produced since the [[Terran Hegemony]], it weaponry in comparison can be considered to be the heaviest of all [[Canon]] corvettes.
+
+The Class was named for Terran Hegemony Fleet Admiral Joan Brandi, whom died while fighting save guard aboard her flag ship ''Thunderer''. 
+
+The initial prototype had left it's berth in 2792 and was tested extensively by the Hegemony Navy before being accepted for full production in 2794. The first Division of 6 had been completed in 2796 and the 2nd Division of 6 in 2797 and the final Division of 6 was completed in 2799. The class was named in her honor, Brandt Corvette.<ref>[[FCBR-2 Chpt 1|Fate Can Be Cruel Book 2, Chapter 1]]</ref>
+
+==Armament and Equipment==
+Like most new designs built by the Hegemony, the ship has all energy armament arrangement for it's firepower.
+While not as fast as other Corvettes, the ship has long reach firepower in form of 22 Naval Lasers, fitted in quad of NL/55s in Capital Bays in each of the ship's firing arcs with except of the aft/rear where only 2 of theses lasers are mounted. It's anti-warship firepower is further enhanced by trio of Medium sized Naval PPCs fitted in each of it's broadside arcs.
+
+Standard weapons are utilize pulse laser designs, with smallest being used as point defense weapons, while larger medium and large pulse lasers used for anti-fighter defense.
+
+Brandt's hull has been fitted with by 287.5 tons of improved ferro-aluminum armor. Mostly even in it's protection with slightly more in nose of the ship and right and left front facing arcs.
+
+To act the role as scout ship, the ship has been fitted with Mobile Hyperpulse Generator (Mobile HPG) and a Naval Comm-Scanner Suite (Large).  Mobile Hyperspace Generator can allow for vehicles to contact other similar HPG fitted stations across the universe if their location is known. The Naval Comm-Scanner can link to others using this device for better firing solutions to hit targeted vessel or object.
+
+==Cargo==
+* Bay 1 - Fighters (6)                       - 2 Doors
+* Bay 2 - Small Craft (2)                    - 2 Doors
+* Bay 2 - Cargo (11955.5 Tons)               - 2 Doors
+
+==Variants==
+*''Brandt''-Class Corvette (SS) - Variant of the standard design, this features [[Slip Stream]] drive and extra [[LF Battery|LF Batteries]] to allow for longer Jumps than standard 30 Lightyears range normal ships do. Like all Slip Stream equipped ships, it also features [[ATAC computer]] which is AI that calculates the jumps.
+
+==Notes==
+*The ''Brandt'' was originally posted on the official BattleTech Forums as part of the Fate Can Be Cruel - Part II fanstory series.
+*Custom Technology: The Brandt uses custom technology only found in the Fate Can Be Cruel / Hegemony alternative universe. It is based on early canon [[Clans|Clan]] development of technology.
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/index.php?topic=70854.msg1648832#msg1648832 Bg.BattleTech Forums - AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part II]''
+*''[[Fate Can Be Cruel - Book Two]]
+
+==References==
+<references/>
+[[Category:Small WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Hegemony AU]]
+[[Category:Works by 2ndAcr]]

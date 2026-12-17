@@ -1,0 +1,83 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Titan_II_Class_Dropship
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-03-04T23:24:26Z)
+TITLE: Titan II Class Dropship
+
+[[File:Titan II DropShip (TRO Project Nelson).jpg|thumb|right|300px]]
+{{InfoBoxDropShipCustom
+| name = '''Titan II'''-Class Assault DropShip
+| Designer = Steven Cross
+| manufacturer = [[Clan Snow Raven]]  
+| Use = Fighter Carrier 
+| Type = Military Aerodyne
+| Tech Base = Clan (Standard) 
+| Introduced = 3027
+| Mass =  12,000 tons
+| Structural Integrity = 20
+| Length = 250 meters
+| Width = 162 meters
+| Height = 47.2 meters
+| Drive System = GM 750-A12 Standard
+| Safe Thrust = 4
+| Maximum Thrust = 6
+| Fuel =  500 tons (15,000)
+| Burn Rate = 1.84 per burn day
+| Armament = 
+*14 x LRM-20s + Artemis IV Fire Control
+*3 x Gauss Rifles 
+*8 x Extended Range Large Lasers
+*4 x Large Pulse Lasers 
+*16 x Medium Pulse Lasers
+*18 x Anti-Missile System
+| Armor = 66 tons ferro-aluminum  <br> '''Fore:''' 343 <br> '''Sides:''' 297 (Each) <br> '''Aft:''' 251
+| Crew = 7 officers <br> 23 enlisted/non-rated <br> 8 gunners <br> 56 bay personnel <br> 25 Marines
+| Passengers = None
+| Heat Sinks = 236 [472] (Double Heatsink)
+| BV (1.0) = ???
+| BV (2.0) = 14,028
+}}
+
+
+==Description==
+The ''Titan II''-Class Fighter Carrier DropShip a [[Clan]] Refit version [[Star League]]'s ancient ''Titan''-Class Fighter Carrier. An significant upgrade from the original vessel, with it focus on pure fighter carrier verse assault ship used to attack other vessels along side it's fighters.  Originally a refit of existing ''Titan IIs'' produced by [[Clan Snow Raven]], ship design would enter into new production to compliment existing [[SLDF]] ''Titans'' among the other Clans [[Toumans]]. The ship first appeared in 3027 among the [[Clan Homeworlds]] where it would become popular many of it's Clans.<br>
+
+This vessel was created by Steve Cross, which it first appeared in book of his series of source books in his fan universe, the [[Zhukov AU]]. 
+
+==Weapons and Equipment==
+Ferro-Aluminium plating, and the hangar bays were re-oriented to a side-by-side arrangement it's [[Aerospace Fighter]] compliment no longer launching from forwards of the ship. The ships weaponry would be refitted with lighter and more effective Clan tech weaponry.  The ship fighter compliment would be increase from mere 12 to 30 fighters spread between three fighter bays. 
+
+===Weapon Placement===
+*;Nose : 4 - LRM-20 Launcher + Artemis IV FC (144 rounds), 4 - ER Large Laser, 3 - Gauss Rifle (96 rounds)
+
+*;Right Wing/Left Wing Arcs :  4 - LRM-20 Launcher + Artemis IV FC (144 rounds), 2 Large & 4 Medium Pulse Lasers, 3 - Anti-Missile Systems (216 rounds)
+
+*;Right Wing /Left Wing Aft : 3 [[AMS|Anti-Missile System]] (216 rounds)
+
+*;Aft : 4 - LRM-20 Launcher + Artemis IV FC (144 rounds), 4 - ER Large Laser, 8 - Medium Pulse Lasers, 3 - Anti-Missile Systems (216 Rounds)
+
+*;Ammunition : 66 rounds of LRM 20 ammunition (11 tons) <br> 80 rounds of AC/20 ammunition (16 tons)
+
+==Cargo==
+*Bay 1:  Fight Bay (10)           3 Doors   
+*Bay 2:  Fight Bay (10)           2 Doors   
+*Bay 3:  Fight Bay (10)           2 Doors   
+*Bay 4:  Small Craft (1)          1 Door   
+*Bay 5:  Cargo (465.0 tons)       0 Door 
+*Bay 6:  Cargo (465.0 tons)       0 Door 
+*Bay 7:  Cargo (465.0 tons)       0 Door 
+
+==Notes==
+*Tech Rating/Availability: F/X-F-E-E
+*Total Cost Per Ship : 791,493,120 C-bills
+
+==Image Note==
+Drawn by Matt Plog, well known BattleTech Artist as commission. This image was created specifically for this ship, commissioned by Steve Cross for his fan made Technical Readout.
+
+==References==
+<references />
+
+==links==
+*[[Technical Readout: Project Neptune]]
+
+[[Category:Zhukov AU]]
+[[Category:Works by Steve Cross]]
+[[Category:DropShipsCustom]]

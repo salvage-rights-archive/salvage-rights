@@ -1,0 +1,109 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Arsenal_Class_Combined_Arms_Transport_(WoWS)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-28T22:42:56Z)
+TITLE: Arsenal Class Combined Arms Transport (WoWS)
+
+[[File:Arsenal Class Dropship (Under thrust).png|thumb|380x380px]]
+{{InfoBoxDropShipCustom
+| name = '''''Arsenal '''''-Class Combined Arms Transport DropShip
+| Designer = monbvol
+| manufacturer = New Lazarus Shipyard <br>(Star League in Exile)
+| Use =''<u>Ship Roles</u>'':<br>  Multi-Vehicle Transport<br> Mobile HQ <br> Combined Arms Transport <br> Ground Artillery Battery
+| Type = Military Spheroid 
+| Tech Base = [[Technology|Inner Sphere Advanced]]
+| Introduced = 3137
+| Mass = 50,000 tons
+| Length = 320 meters <br> Height = 200<br> Width = 200
+| Drive System = Fusion
+| Safe Thrust = 4
+| Maximum Thrust = 6
+| Fuel = 30000 (3000.0 tons)
+| Burn Rate = 1.84
+| Armament = '''Weapon Listing'''
+*x4 - Long Tom Artillery Pieces
+*x34 - LRM 20+Artemis IV
+*x44 - Extended Range PPCs
+*x34 - Anti-Missile Systems (AMS)
+| Armor = '''Ferro-Aluminum''' <br> Nose: 1651 <br> Left/Right Side: 1651/1651 <br> Aft: 1573
+| Crew =  6 Officers <br> 14 Crew <br> 9 Gunners <br> 580 Bay Personnel <br> 20 Marines (Battle Armor) 
+| Heat Sinks = 311 (double) 
+| BV (1.0) =
+| BV (2.0) =  25,002
+}}
+
+==<u>Description</u>==
+Built for war for control of the Inner Sphere, the '''''Arsenal'' Class Dropship''' was designed to flexible design that could be modified for roles.
+The design's Combined Arms transport being one it's key vessels to fight the Clans whom restarted their ancestor's invasion of the [[Inner Sphere]]. 
+
+Built for the Star League in Exile, the last fragment of the original Star League in secret in 3137.  
+A collaborative effort between Truk and the Spacers that only really started after Helena Cameron eased restrictions on trade after the Wars of Plunder to help stabilize her own economy. The ship was manufactured at Old Lazarus and later in yards of New Lazarus. 
+
+The Combined Arms transport, among largest of it kind in the Inner Sphere, would carry the war to the Clans with [[company]] of [[BattleMechs]], two squadrons of Aerospace Fighters, three companies of [[Combat Vehicles]], and Infantry.
+
+The ship was designed be ground fire support battery as well as mobile base on the ground.
+
+The ship was conceived by fan writer Monbvol for his fan story, [[Weapons of War Saga: The Final March]]. 
+
+==<u>Armament and Capabilities</u>==
+Easily the largest Combined Arms transport laid down by any Inner Sphere or Clan power, the staggering 50,000 ship. 
+The ships hull is protected 648 tons of [[ferro-aluminum armor]], giving it remarkable damage resistance as it's fusion thrusters plows the enemy aerospace forces and providing sturdy landing zone base.
+Its near 4000 ton cargo space allows for adequate source of supplies for itself and it's ground forces.
+
+The ship is armed with modest armaments, focused more at range fire support.  Each of it's all of its firing arcs/flanks are covered from missile attacks with pair of ballistic based anti-missile systems. 
+
+While planet side, the ship can provide it's ground force with fire support in form four Long Tom artillery pieces mount on it's spheroid nose.
+
+===<u>Weapon Placement</u>===
+*;Nose : x4 Long Tom Artillery, Long Tom Ammo (80 shots) <br> x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots) 
+
+*;Forward Right/Left Sides : x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots) 
+
+*;Aft (Rear Facing) Right/Left Sides :x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots) 
+
+*; Aft : x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots)  
+
+<u>Ammunition</u>:<br>
+-80 rounds of Long Tom ammunition (16 tons)<br>
+-144 rounds of LRM 20 Artemis-capable ammunition (24 tons)<br>
+-240 rounds of Anti-Missile System [IS] ammunition (20 tons)<br>
+
+===<u>Other Equipment</u>===
+The ship can act as a surveillance platform for ground forces while in orbit using array of Satellite Imagers.
+Additionally, the design was also fitted with Naval Comm-Scanner, to allow to interconnect with other such fitted ships to be able coordinate attacks against enemy vessels.
+
+*x1 Satellite Imager (High-Resolution Imager)
+*x1 Satellite Imager (Hyperspectral Imager) 
+*x1 Satellite Imager (Infrared Imager)
+*x1 Satellite Imager (Look-Down Radar)
+*x1 Naval Comm-Scanner Suite (Small)  
+
+==<u>Variants</u>==
+
+*; [[Arsenal Class Gunship DropShip (WoWS)|Gunship]] : Pure weapons platform, intended as assault ship.
+
+*; [[Arsenal Class Aerospace Carrier Dropship (WoWS)|Carrier]] : Dedicated Aerospace Carrier
+
+==<u>Cargo</u>==
+*Bay 1:  Fighter (12)            2 Doors   
+*Bay 2:  Mech (12)               1 Door    
+*Bay 3:  Light Vehicle (12)      1 Door    
+*Bay 4:  Heavy Vehicle (24)      2 Doors   
+*Bay 5:  Infantry (Foot) (50)    1 Door    
+*Bay 6:  Cargo (3768.0 tons)     1 Door    
+
+==<u>Game Stats Breakdown</u>==
+Total Cost: 3,348,184,000 C-Bills<br>
+Battle Value 2: 25,002<br>
+Tech Rating/Availability: E/X-X-X-E
+
+==<u>Notes</u>==
+*The Arsenal dropship was designed by monbvol, whom wanted flexible design that could be reworked for different roles.  He has given permission to have this ship's published on the wiki.
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/18KUSsxJS5RTRATIPZ8mMTurX-NCoHT_I/view?usp=share_link Arsenal Class Combined Arms Transport - MegaMek File]
+*[https://drive.google.com/file/d/1OiAWrRIM4Z8AMSINqFo385WiVyhnTFEm/view?usp=sharing Arsenal Class Combined Arms Transport - Record Sheet]
+*[https://drive.google.com/file/d/1vHUHaRmpGqWNMzH1_f__rSDl-cplQEE0/view?usp=drive_link Arsenal Class Combined Arms Transport - Alpha Strike Data Card]
+
+==References==
+[[Category:DropShipsCustom|Arsenal Combined]]
+[[Category:Works by monbvol|Arsenal Combined]]
+[[Category:Revenants of the Star League AU|Arsenal Combined]]

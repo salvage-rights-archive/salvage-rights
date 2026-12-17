@@ -1,0 +1,26 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Clan_Targeting_Railgun
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-07-15T00:01:32Z)
+TITLE: Clan Targeting Railgun
+
+{{Infobox_MC1_weapon|title1 = Clan Targeting Railgun|image1 = C Target Railgun Desc.png|caption1 = Icon and description from [[NimoStar's Lostech Mod]]|type = 'Mech Ballistics weapon|abbreviation = C TG/Rail Gun|weight_total = 32.5 (27.5 ammo-less)|ammo_count = 15|damage = 19|cluster_hit = 1|recycle = 8.50s|targeting = Streak-type direct fire|min_range = 51|short_range = 76|med_range = 148|max_range = 224|ammo_type = Rail Gun Ammo|ammo_wght = 5}}The '''Clan Targeting Railgun '''is an assault-category weapon developed from recovered Star League tech in the Clan homeworlds, operating from 3064 onwards.
+==History==
+[[Star Colonel]] Markus Kotare of the [[Smoke Jaguars]] recovered a [[Star League]] weapons cache on [[Cermak]]. Though he was utterly defeated by Davion forces, his efforts did uncover examples of the [[Rail Gun]] that the Clan scientist caste could re-engineer back in the Clan home worlds.
+
+The [[Jade Falcons]] won a [[Trial of Possession]] for Railgun tech, and subsequently developed the Clan Targeting Railgun.
+<div class="gamerules">
+==Properties==
+
+This redevelopment includes an onboard Targeting Computer uniquely dedicated to ensure that the weapon only fires when certain to hit, thus maximizing opportunities and saving valuable and heavy ammo.
+
+The railgun is long-ranged and deals 19 upfront damage in a single hit location, being the bane of light and poorly armored 'mechs and vehicles alike. Even Assault mechs are vulnerable against a single hit from a critical angle such as the back.
+
+The Clan Targeting Railgun does have weaknesses, though. It's weight means that mounting it is a big compromise on other weapon systems. It requires an energy source to fire much as a Gauss Rifle, making it unable to be used with unamplified Internal Combustion Engines. Last but not least, it has a noticeable blind spot on short ranges combined with a long recharge period, meaning that in the unlikely case an enemy survives the barrage, they can carefully position themselves to prevent further shots. To compensate this, mounting 'mechs and vehicles have to ensure they have either high mobility (something hard with such a weight), Jump Jets, short range weaponry, or all of those.
+</div>
+==Notes==
+The Clan Targeting Railgun was made for, and appears, on [https://www.moddb.com/mods/mechcommander-lostech-mod NimoStar's Lostech Mod for the original MechCommander]. It is mounted by default on the Nova Cat-W.
+
+[[Category:Lostech Mod|Targeting Railgun]]
+[[Category:Fanon|Targeting Railgun]]
+[[Category:Weapons|Targeting Railgun]]
+[[Category:Fan Weapons|Targeting Railgun]]
+[[Category:Fan Video Games|Targeting Railgun]]

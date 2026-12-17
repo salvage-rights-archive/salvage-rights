@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/David_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:30:11Z)
+TITLE: David (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = David
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan 'Mech works
+| model = Dvd-1
+| class = Light
+| mass = 35 Tons
+| chassis = [[Endo Steel]]
+| armor = [[Ferro-Fibrous]]
+| engine = 175 XL
+| speed = 
+Walk 54.0 km/h
+Max 86.4 km/h
+| jumpjets = five [[jump jet]]s
+| armament = 
+*1x [[Gauss Rifle]]
+*1x [[Small Pulse Laser]]
+*1x [[ER Small Laser]]
+| BV (1.0) = 1,359
+| BV (2.0) = 1,357
+}}
+
+==Description==
+
+One of the few 'Mechs that assault pilots of the Lost Clans fear.  This 'Mech got its nick name as the Pocket Assault because of the incredible accuracy of its main cannon when up against assault 'Mechs.  
+
+During its testing, it blew away three opponents in one shot. These included a twenty ton scout, a forty five ton fire support 'Mech, and a hundred ton front line assault 'Mech.
+
+==Armament==
+
+The Main Weapon, a specially built Gauss Rifle, known as the Sling Shot, which is encased in the right torso makes this 'Mech look fairly oddball.  However, it can stay in the fight for a long engagement due to its two tons of ammo.  To back up the rifle for close range support the ''David'' carries both a Small Pulse Laser and an ER Small Laser. 
+
+==Variants==
+The Dvd-2 is a small adjustment in the ''David'' in which a ton of Gauss ammo and the Small Pulse Laser are exchanged for a Medium Pulse Laser.
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

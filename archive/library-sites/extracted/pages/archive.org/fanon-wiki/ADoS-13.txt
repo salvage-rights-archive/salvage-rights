@@ -1,0 +1,208 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ADoS-13
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-28T22:50:07Z)
+TITLE: ADoS-13
+
+[[File:A Degree of Separation (Cover Art).png‎‎|frameless|right|330px|link=A Degree of Separation]]
+==<u>Chapter 13 - [[A Degree of Separation]]</u>==
+'''<<[[ADoS-12|Previous Chapter]]''' - '''[[A Degree of Separation#Chapter_Links|Return to Story Index]]''' - '''[[ADoS-14|Next Chapter]]>>'''<br>
+-----
+'''Boojum Shipyard'''<br>
+'''Kowloon System, Federated Commonwealth'''<br>
+'''May 15th, 3054'''
+
+"Careful, Adept, this is still a work area."  Giao Pham was playing tour-guide today for foreigners.
+
+They were on the structures assembly frame for slips eight through sixteen, a row of unpressurized yard frames linked to a central corridor in microgravity, orbiting just a few hundred kilometers positive zed axis over Boojum's rings.
+[[File:Blue Gas Giant Planet with Sun (View ringed Purple from moon).jpg|thumb|280x280px|The view of the Gas Giant Boojum from the Spider Moon.]]
+Adept VII-θ Grace Ornelaz felt her stomach trying to flip looking out the airlock at the structures yard ahead of them.  Three years ago, Grace had been pulling training duty at Titan Yards, a much more centralized, stabilized, arrangement than this place.
+
+In the distance, the pulses of low-powered ion thrusters were moving heavy loads into alignment.
+
+Grace was here to have a look at Comstar's purchases as they're being built, and it was entirely not like doing QC at Titan.
+
+A shadow passed over them as they approached their goal: Slip 7 North.
+
+"Wouldn't this be easier if you were using something else?" she asked.
+
+"What?" her host shrugged without disrupting the course of the 'broomstick' supplementary thrust EMU.  "This is actually pretty easy.  When we need to press it up we'll just use a Mylar bag."
+
+Thrusters reversed as they approached the gantries, and the scale of them finally sank in.
+
+"How are you keeping these aligned?" she asked as they approached a matrix of structure you could park a tank on and have room to walk around it doing PMCS.
+
+"Laser reflectors and vac-rated hydraulics, mostly.  It's kind of a brute-force approach, but hydraulics are easier to repair than myomers.  And a hell of a lot cheaper to manufacture than the industrial myomer needed to do the same job."
+
+Vacuum suited crew and null gee machinery swarmed on the unfinished structure just below her feet.  Back home, they'd be doing this in a pressurized cylinder, in shirtsleeves…
+
+"How are you keeping the welds temperature controlled?"
+
+"See those sled-rigs?  Those have gas canisters and dampening thrusters.  They spray the weld line with noble gasses at the right pressure rate, while the arc's working, and follow up with liquefied gasses where necessary," Giao explained.  "The alloy formula we're using reacts pretty well for that, being as it's just ordinary titanium-aluminum-shipsteel."
+
+"Endosteel?"
+
+"Yah.  It's cheaper to make it out here than it is to have the stuff brought in.  And it's more durable than some of the mixes they use at Gibbs or Alarion for the same job."
+
+"Well yeah, but Endosteel's expensive!"
+
+"Only when you get your iron and bauxite from planetary sources," Giao said.  "We're not supplyied with surface-scratch mining out here.  It would cost wayyy too much to just haul the stuff in…  Grab your hardness tester, let's have a look at these welds…"
+
+Grace angled and brought her testing gear into contact with a finished rib segment just behind the 'sled', and started running the test cycle.
+
+The hardness was within spec, as was conductivity and thermal response.  The resonance cycle showed it passing the same spec Titan had with high-nickel steel alloys used in the same role, and the jet of liquid hydrogen showed resistance to cracking surpassed standard acceptance tolerances for the Dante class frigate program.
+
+"One down, six hundred to go today," Giao said cheerfully.  "Listen, I have six more inspection teams to check in with, you gonna be okay working by yourself mum?"
+
+"I'll be fine," Grace said.  She took a sample from the rib itself, and began a chemical breakdown of the alloy in her testing kit.
+
+''It's more expensive than ours…  The metal state was similar to the product from Ross 248's yard complex, and those ships were considered to be VERY expensive builds.''
+
+Grace kept working, but mentally, she was already preparing her report: the rumor was true.
+
+They weren't revamping salvaged hulks, or converting some existing stockpile.
+
+These were new-build compact core hulls, being built with high-quality materials, far from the chosen centers of Blake's great plan.
+
+What is worse, though, is that the very layout of this shipyard means that the traditional means of ending production?
+
+Would be impossible without direct, open, military action.  And the location meant even a very deep strike from a credible enemy, would not be sufficiently subtle.  Comstar, or The Word of Blake, would be implicated in no time, and Bandit operations?  Could not apply enough distributed force to do the job.
+
+''[[The Master]] would not be pleased unless another operation was in place to make this an asset for [[The Word of Blake]].''
+
+-----
+'''Kowloon HPG Site'''<br>
+'''Kowloon, Federated Commonwealth'''<br>
+
+"Operations have to be kept compartmentalized."  Wendy Goldstein sat in her office with the 'minder' for the ComGuard's acceptance and QA teams, Adept Neil Rolfssen.  "That's boilerplate in our business, but it means that sometimes our operations end up running at cross purposes."
+
+"How bad?" Neil asked.
+
+"It could be worse," she allowed.  "Right now I'm pretty sure I've got a double agent under my supervision, someone working with the breakaway Word of Blake faction."
+
+"That's BAD."
+
+She nodded.  "Yeah, it would be if that agent was here, and I didn't know who it is."
+
+"You do?" he looked intrigued.
+
+"I have at least four suspects," she stated.  "You, however, have a problem.  I know one of your 'inspectors' is a plant from the other side."
+
+"Which one?" he asked.
+
+"This one," she slid a file across the desk.  "I would prefer it if you delayed taking action on this matter until you're not in the Kowloon system.  You might be able to flip a Titaner back to the true path, or you can use her to funnel altered and false reports.  Or at least, control what she CAN report to her handler.  You know, making her useful instead of a body that has to be explained?"
+
+He nodded, "I understand.  How did you…"
+
+"Trade secret and you're not cleared for it at your level.  But you ARE cleared to know you've got a cuckoo."
+
+"Does Higher know?"
+
+She inclined her head.  "Is that a silly question I hear?" she inquired.
+
+"Ah… okay."
+
+"And these are your orders from Precentor ROM."  She slid a datachit across.  "As given to me, by courier, to give to you on a different matter.  Don't worry, I didn’t read your mail.  I rather like having my head continue to be attached and unpenetrated by silenced projectiles."
+
+He left, and her official duty done, Wendy shed her robes for civilian attire and left the site in a civilian automobile.
+
+Important people, don't do field work.  She made no effort to shake the tail as she visited dead-drops in Kowloon's capital city.
+
+Routines can be used as camouflage.  Boredom, after all, is the most crippling way to shed surveillance.
+
+At Madame Vinh's House of Noodles at Kowloon's spaceport, she met with an expected person.  One of the 'known contacts' and local sources that were in the literal mountain of reports Wendy had submitted over the last forty years.
+
+Trau Cy was on Comstar ROM's files as an asset, a local source cultivated back when Wendy had been subordinate to another station chief here.
+
+The older gentleman had dignified, silvered hair and a deeply creased face.  They spoke for a few minutes, he handed her a data stick in a clumsy pass likely to hold the attention of the team keeping an eye on her (the ones from Loki, at least), while she slid his orders in compact form right back.
+
+They ate lunch, conversed about neutral topics, exchanged smiles and she left before he did, collecting his REAL report with the bill and receipt.
+
+She didn't bother to look for the LIC agents that were even now tailing her contact and the ROM agents she wasn't supposed to know about, checking her dead-drops.
+She had accomplished her self-given mission, and Der Bankier would make a move in a few days against the Morrison cartel.
+
+She and Truk had started it years ago, when they were both young.  Just a rumor slipped into the datastream of a few hundred worlds, something of a pricey favor to help move things along.
+
+Der Bankier began as a fiction.  A favor designed by a ROM agent who took her orders to gain a lever on Ngo Enterprises quite a bit more seriously than the LIC agents who had helped imprison Truk's brother for an internal matter.
+
+Since then, of course, they'd used it sparingly.  Just enough to keep the legend going, just enough to keep Lyran domestic intelligence from identifying what she didn't want them to identify.
+
+She turned southeast at the intersection with Highway 15, and sped toward the Comstar compound at a moderate 120 Kilometers an Hour in mid-day traffic…
+
+Elijah's efforts were going to make things uncomfortable on Kowloon.  Wendy knew it had to happen, but she had no intention of letting the world that had been her home for fifty years become yet another 'unfortunate casualty'.
+
+Even if it meant burning a ROM operation that had been going for almost a decade now.  Der Bankier would lead Lohengrin to Hopper Morrison's fences and suppliers as they chased the ghost she and Truk had invented.  And that would burn the ROM operation and end The Order's ability to support them with Star League equipment and advance intelligence.
+
+She didn't feel the slightest bit bad about that now.  Of course, she would greet word of it with appropriate shock and upset…  But she didn't really care for such missions.  Not anymore, not since Truk.
+
+Kowloon, after all, was more of a home for her than Kilkenny Ireland ever was.
+
+-----
+'''Kassie's Gasthaus, Ah-Khon Village'''<br>
+'''Iron Hills region east of Hue'''<br>
+'''Kowloon, Federated Commonwealth'''<br>
+
+"It's that foreigner, she's poisoned the Duke's mind!  Now they're going to start logging the Strivens cut to supply the spacers at less price!"
+
+"That's a sensitive Ecology!"  Tara Liang was horrified.  "Isn't that the area we were lobbying to have set aside as a wilderness Retreat??"  She was the daughter of Siam Liang, the Social Democrat representative from Downtown 2nd District in Hue itself.  
+
+"It is.  What can we do?  That land is technically Ducal land!"
+
+"They have to cut the trees down, to turn them into logs…" someone suggested.
+
+"I have an idea."  Todd Heinst was another young member of the Hue County Ecological Preservation Society.
+
+"What kind of idea?"
+
+"The saws have to cut wood, they probably can't cut steel.  But the trees won't hardly NOTICE steel driven into them.  Saw hits the steel, blade breaks.  They have to stop and check every tree in the area before they can continue.  So, let's put steel in the trees to stop the loggers."
+
+"That's just a delay," Antonia Von Howe noted.  "What do we do if the politicians can't get His Grace to see reason?"
+
+The young activists exchanged looks, and then, Tara said, "He'll see reason if we can slow it down enough!!  He's young!  He's OUR age!  We just need to get him to listen!"
+
+"Yeah, if they're slowed down enough, it won't be profitable to harvest in that area!  They'll have to do it somewhere that isn't a critical ecological landscape!"
+
+"We should also organize some peaceful protests…"
+
+They started batting around other ideas for how to get the Duke and his government to listen to their well-reasoned concerns.
+
+-----
+'''ComStar Compound, Senior Official's housing'''<br>
+'''Coventry, Lyran Commonwealth'''<br>
+'''May 15th, 3054'''
+
+"...so Henry's leading this guy, he must've been two of my brother, not just taller, but heavier, from Gallery around the ring and it's getting close to the end of the third round.  My brother's got him on points alone, but the referee's pressuring him.  Getting in Hank's way while pretending to NOT have two hundred Kroner on the Sanglamore Junior Prep's champion."  Elijah was telling 'family stories' over an after-dinner dessert with drinks.
+
+"So what happened?"
+
+"It's getting pretty late in the bout, and the big guy lands a blow on Hank's head-gear protection that knocks him halfway across the ring.  The ref starts the count before Henry's even hitting the canvas.  My brother pulls a roll to his feet and comes in mid-syllable, takes the big guy off his feet and down for the count to the disbelieving eyes of the judges.  A TKO in the last fifteen seconds of the bout.  They tried to rook him for technicalities!"
+
+"Tried?"
+
+"And failed.  The Groningen coaches insisted on instant replay and everyone in the hall saw it over-and-over-and-over again.  Meanwhile my Brother was helping his opponent to his feet!  He embarrassed the lot of them so hard even the other guy said he won the bout!  It was awesome."
+
+"Henry is…"
+
+"He's the one we lost on Blackjack," Elijah said quietly.  
+
+"Ah."
+
+"Anyway, I've bored you enough with stories about MY family," Elijah commented.  Mia gripped his hand firmly under the table.
+
+"Must hurt, knowing what you know about-" Mister Calibarso began.
+
+"It does," Elijah said.  "For a while, I thought it would stay a secret.  But then Morgan Kell's son wound up with the Wolves, and the Jade Falcons didn't exactly try to hide my brother's involvement at Tukayyid."
+
+"He fought for the Clans there?"
+
+Eli nodded, "Yah. Callsign 'Stravagon Six'.  Not quite the Horatius at the Bridge that [https://www.sarna.net/wiki/Aidan_Pryde Pryde] fella pulled off, but he did his bit for the enemy, just like he always did.  Someday, I'm going to put together a team and get my brother back, get him deprogrammed from that cult…  But I’m not ready yet.  We don't even know where they're keeping him."
+
+"Do you think he can be…'deprogrammed'?" Mia's Father asked.
+
+"I have to believe it's possible.  My family isn't exactly large, sir.  And I can't imagine they got him to fight for them without dry-cleaning his brains first."
+
+"What would you do, if you could?" Calibarso asked him.
+
+"I would save my brother, get him fixed.  And then, I’d make the ****** who brainwashed him scream before they die, sir."  Elijah's eyes hardened.  "I know a thing or two, about pain and suffering.  I wouldn't mind teaching them."
+
+----
+'''<<[[ADoS-12|Previous Chapter]]''' - '''[[A Degree of Separation#Chapter_Links|Return to Story Index]]''' - '''[[ADoS-14|Next Chapter]]>>'''<br>
+[[Category:A Degree of Separation Chapters|13]]

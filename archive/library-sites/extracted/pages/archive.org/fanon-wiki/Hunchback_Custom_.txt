@@ -1,0 +1,34 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hunchback_(Custom)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-04-01T02:51:51Z)
+TITLE: Hunchback (Custom)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+|image=[[File:Hunchback (MechCommander).jpg|thumb]]
+|name=Hunchback
+|designer = Muddball
+|manufacturer=[[Kali Yama Weapons Industries]]
+|model=HBK-4K
+|class=Medium
+|mass=50
+|chassis=Komiyaba Type VIII
+|armor=Starshield
+|engine=Nissan 200
+|speed=64.8
+|armament= 
+*1x[[Autocannon/20]]
+*2x[[Medium Pulse Laser]]s
+|BV (1.0)= 1009 (1105 C3)
+|BV (2.0)=???
+}}
+
+==Description==
+One of the 'Field Modification Packages' employed by Theodore Kurita after the [[Outreach]] Conference to supply his forces with new technology that didn't require extensive technician training and a full refit/repair bay, this variant added new bite to an already feared 'Mech: the ''Hunchback''. 
+
+==Armament==
+Keeping the original 'Mechkiller' [[Autocannon/20|assault autocannon]] but vastly increasing the size of the ammo bay, the HBK-4K uses that space to double the size of the shells that the ''Hunchback'' can carry. This allows it to carry custom shells that either have vast Armor-Piercing qualities or allow for limited guidance Precision ammunition. Both Medium Lasers have been upgraded to the [[Medium Pulse Lasers|pulse]] variety, while the newly installed [[double heat sink]]s give the design the weight savings and heat dispensing capabilities that it needs. The original's head mounted [[Small Laser]] has been removed in favor of armoring the ammo bays with [[Cellular Ammunition Storage Equipment|CASE]]
+
+==Designer Talk==
+The goal of the design is to give the massive AC/20 custom ammo rather than using an LB-X or ultra version. It also comes with the free [[double heat sink|DHS]] upgrade that so many good designs need to make them that much better.
+
+[[Category:BattleMechsCustom|Hunchback]]

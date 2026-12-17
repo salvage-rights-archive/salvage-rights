@@ -1,0 +1,105 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Arsenal_Class_Gunship_DropShip_(WoWS)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-28T22:41:39Z)
+TITLE: Arsenal Class Gunship DropShip (WoWS)
+
+[[File:Arsenal Class Dropship (Gunship variant under fire).png|thumb|380x380px]]
+{{InfoBoxDropShipCustom
+| name = '''''Arsenal '''''-Class Gunship DropShip
+| Designer = monbvol
+| manufacturer = New Lazarus Shipyard <br>(Star League in Exile)
+| Use = ''<u>Ship Roles</u>'':<br> Attack Ship<br> Pocket WarShip <br> Assault Ship <br> Escort Vessel <br> Orbital Surveillance 
+| Type = Military Spheroid 
+| Tech Base = [[Technology|Inner Sphere Advanced]]
+| Introduced = 3137
+| Mass = 50,000 tons
+| Length = 320 meters <br> Height = 200<br> Width = 200
+| Drive System = Fusion
+| Safe Thrust = 4
+| Maximum Thrust = 6
+| Fuel = 30000 (3000.0 tons)
+| Burn Rate = 1.84
+| Armament = '''Weapon Listing'''
+*x8 - Barracuda Capital Launchers
+*x16 - Sub-Capital Laser /1s
+*x34 - LRM 20+Artemis IV
+*x44 - Extended Range PPCs
+*x34 - Anti-Missile Systems (AMS)<br><br>Small Craft/Fighters = 4/0
+| Armor = '''Ferro-Aluminum''' <br> Nose: 1651 <br> Left/Right Side: 1651/1651 <br> Aft: 1573
+| Crew =  10 Officers <br> 10 Crew <br> 30 Gunners <br> 44 Bay Personnel <br> 20 Marines (Battle Armor)<br><br>Lifeboats / Escape Pods = 20/20  
+| Heat Sinks = 311 (double) 
+| BV (1.0) =
+| BV (2.0) =  30,499
+}}
+
+==<u>Description</u>==
+Built for war for control of the Inner Sphere, the '''''Arsenal'' Class Dropship''' was designed to flexible design that could be modified for roles.
+The design's Gunship variant was intended to provide long range firepower in both Capital & standard weaponry against aerospace forces.
+
+Built for the Star League in Exile, the last fragment of the original Star League in secret in 3137.  
+A collaborative effort between Truk and the Spacers that only really started after Helena Cameron eased restrictions on trade after the Wars of Plunder to help stabilize her own economy. The ship was manufactured at the shipyards of Old and New Lazarus. 
+
+The Gunship is intended to take on both the assault & pocket warship roles, providing fire support and protection for allied dropship & other aerospace forces.
+Additionally, the ship been fitted out with small craft bays to launch boarding parties to capture hostile vessels.
+
+The ship was conceived by fan writer Monbvol for his fan story, [[Weapons of War Saga: The Final March]]. 
+
+==<u>Armament and Capabilities</u>==
+A 50,000 vessel, this while not heaviest armed dropships placed in combined roles of Assault Ship & [[Pocket Warship]], is effected range escort vessel.
+
+The ships hull is protected 648 tons of [[ferro-aluminum armor]], giving it remarkable damage resistance as it's fusion thrusters plows the enemy aerospace forces and providing sturdy landing zone base.
+Its near 4000 ton cargo space allows for adequate source of supplies for itself and it's ground forces.
+
+Designed with it's fitted out weaponry to provide long range fires support in form of quad of Capital Missile Launchers and long-ranging Class 1 Sub Capital Lasers.  It's standard weaponry includes also a modest array of long range missiles and Extended Range PPCs adding to it's host of weapony.  Each of it's all of its firing arcs/flanks are covered from missile attacks with pair of ballistic based anti-missile systems. 
+
+===<u>Weapon Placement</u>===
+*;Nose : x4 Capital Missile Launcher (Barracuda) - [Barracuda Ammo (40 shots)] <br> x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots) 
+
+*;Forward Right/Left Sides : x4 Sub-Capital Laser /1 <br> x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots) 
+
+*;Aft (Rear Facing) Right/Left Sides : x4 Sub-Capital Laser /1 <br> x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots) 
+
+*; Aft : x4 Capital Missile Launcher (Barracuda) - [Barracuda Ammo (40 shots)] <br> x2 LRM 20+Artemis IV, LRM 20 Artemis-capable Ammo (24 shots) <br> x4 ER PPC <br> x2 AMS (48 shots)  
+
+<u>Ammunition</u>:<br>
+-80 rounds of Barracuda ammunition (2,400 tons)<br>
+-144 rounds of LRM 20 Artemis-capable ammunition (24 tons)<br>
+-240 rounds of Anti-Missile System [IS] ammunition (20 tons)<br>
+
+===<u>Other Equipment</u>===
+While strictly anti-aerospace vessel, the ship can provide surveillance for ground forces while in orbit using array of Satellite Imagers.
+Additionally, the design was also fitted with Naval Comm-Scanner, to allow to interconnect with other such fitted ships to be able coordinate firepower against targeted vessels.
+
+*x1 Satellite Imager (High-Resolution Imager)
+*x1 Satellite Imager (Hyperspectral Imager) 
+*x1 Satellite Imager (Infrared Imager)
+*x1 Satellite Imager (Look-Down Radar)
+*x1 Naval Comm-Scanner Suite (Small)  
+
+==<u>Variants</u>==
+
+*; [[Arsenal Class Combined Arms Transport (WoWS)|Combined Arms Transport]] : Designed haul combination of Mechs/Infantry/Combat Vehicles and Aerospace Fighters to any battlefield needed.
+
+*; [[Arsenal Class Aerospace Carrier Dropship (WoWS)|Carrier]] : Dedicated Aerospace Carrier
+
+==<u>Cargo</u>==
+*Small Craft      (1 door) - 4 units (2 recovery open)  
+*Battle Armor Bay (1 door) - 4 Squads  
+*Cargo Space      (1 door) - 7,023 tons  
+
+==<u>Game Stats Breakdown</u>==
+Total Cost: 3,316,432,000 C-Bills<br>
+Battle Value 2:    30,499<br>
+Tech Rating/Availability: E/X-X-X-E
+
+==<u>Notes</u>==
+*The Arsenal dropship was designed by monbvol, whom wanted flexible design that could be reworked for different roles.  He has given permission to have this ship's published on the wiki.
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/18KUSsxJS5RTRATIPZ8mMTurX-NCoHT_I/view?usp=share_link Arsenal Class Gunship - MegaMek File]
+*[https://drive.google.com/file/d/1OiAWrRIM4Z8AMSINqFo385WiVyhnTFEm/view?usp=sharing Arsenal Class Gunship - Record Sheet]
+*[https://drive.google.com/file/d/1vHUHaRmpGqWNMzH1_f__rSDl-cplQEE0/view?usp=drive_link Arsenal Class Gunship - Alpha Strike Data Card]
+
+==References==
+[[Category:DropShipsCustom|Arsenal Gunship]]
+[[Category:Works by monbvol|Arsenal Gunship]]
+[[Category:Revenants of the Star League AU|Arsenal Gunship]]

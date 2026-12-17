@@ -1,0 +1,104 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/EiS_Log_21
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-01T22:10:53Z)
+TITLE: EiS Log 21
+
+[[File:Exile_in_Syberia_(Cover).jpg|frameless|right|220px|link=Exile in Syberia]]
+<u>'''Exile in Syberia'''</u><br>
+<u>'''[[EiS Log 20|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 22|Next Chapter]]'''</u><br>
+----
+
+'''''Unit Log, Current Unit Designation WheelMech GRF-S1-1168C-J'''''<br>
+'''''<u>Date 3018-09-04 09:32:07, Log Entry 21</u>'''''
+
+After finding out exactly how much of a hell it was for the AutoMechs here on Syberia, Glyph still had some…opinions that she needed to share, though, about our most recent practice fight.
+
+"I once again need to address your weaponry", she announced, "It continues to make no sense, and something needs to be done if you are to be combat-effective against DemoCon units."
+
+"What, the [[snub-nose PPC]]?" I asked.  "I mean, we've talked about it before, but..."
+
+"We have,” Glyph interrupted, “and practice drills continue to show that you do not have the heat dissipation to use it effectively.  Also, your accuracy continues to lag, forcing you to stop to make aimed shots in order to hit, which is sub-optimal with a snub-nose PPC, a weapon optimized for mid-to-close range combat.  Your melee combat skills are significantly better, however, so why the creators did not provide you with better-suited weapons is beyond my understanding."
+
+She had a point.  I had ten standard-grade "single" heat sinks.  Under normal circumstances, on planet with a more reasonable average temperature, I could fire that snub-nose particle projector cannon and those ten heat sinks could handle the spike in temperature without issue, taking an average of ten seconds to dissipate the heat from my PPC.  Maneuvering would cause me to heat up a bit more, but I could manage that by occasionally holding my fire for a few seconds.
+
+But Syberia had an equatorial temperature of a balmy 48 degrees Celsius, and daytime here in the desert could sometimes get even hotter, which meant my heat sinks were never working at their full efficiency.  Combine high ambient temperature, older technology heat sinks, and a weapon that already pushed them to their limits under optimum conditions, and I really couldn't make the most of it.
+
+This wasn't an issue Glyph, or even Spanner suffered, presumably because they were later, more developed models, using more advanced "double" heat sinks that, while bulkier, were twice as efficient at dissipating heat for the same mass.  Those had long-since become standard on AutoMechs that were meant to see combat, and presumably only old relics like myself or obviously non-combat AutoMechs like Ripley still had the old single-strength heat sinks.
+
+Manx wasn't quite in the same boat as me, but he wasn't much better.  With 14 single-grade heat sinks, he could handle the heat from his main gun, his large laser, and run at the same time.  Alternatively, he could use his three mediums at the same time and not overheat.  Both at the same time was out of the question, of course, but he could actually sustain some degree of fire, which was something we'd just definitively proven I couldn't do.
+
+"OK, you have a point," I agreed.  "You've seen me running lower rate-of-fire in combat drills because of it, and this last one really drove it home.  But what exactly can we do right now?"
+
+"There are limited options available to you at present, with the resources at this location.  You do best in melee combat, and you need a lighter, cooler-running weapon that still has sufficient range.  Until we can resupply you from one of the Barony's facilities, the most viable solution would be the large laser from the Phoenix Hawk chassis."
+
+"OK, you've give this some thought, then.  But, would that interfere with my ability to transform?" I asked.  "I mean, presumably it's not designed to fit with my current form, and Spanner's been very leery about trying to provide me with another weapon before."
+
+"I do not know." she admitted.  "There are other Streaker units that carry similar lasers, so it may be a viable solution.  We should discuss this further with Spanner, who would be better able to determine the feasibility."
+
+So, that’s what we did: ask Spanner.
+
+Spanner took a bunch of measurements using his onboard sensors, before finally deciding it was feasible.  "The ''Phoenix Hawk’s'' large laser pod is a ton lighter than your current weapon, and generates only 80% of the heat, but adding an additional heat sink would be a notable change to the pod, and would be more difficult to manage.  In theory it is a feasible modification, though."
+
+"Can you do it here?,” I asked him.  “The last time we talked about this, you were worried about that."
+
+Spanner paused, considering, before responding, "Possibly.  However, I would need your current PPC weapons pod as well.  AutoMech weapons mounts are generally standardized by chassis, and have some degree of flexibility in terms of what can be mounted to them, and the same interface parts are often used on different series of AutoMechs.  There are Streaker-class AutoMechs that use snub-nose PPCs like yours, as well as lasers like Glyph's, in the same basic mount, and the mount itself is the same, even if the pod is a different shape.  Mounting the large laser and an additional heat sink would require dismantling both weapons pods, transferring the laser to yours, and successfully retrofitting an additional heat sink.  Is it possible?  Yes.  But it would take several days, and has a likelihood of 63% success with the parts and equipment I currently have access to."
+
+I frowned.  "That’s not as high as I’d hoped for.  And if you're wrong, or even if it takes longer than you'd expect, that would leave me unarmed in the event we're attacked again, until we can get a replacement from somewhere else."
+
+"That is correct, yes," Spanner agreed.
+
+It was a definite risk.  If we got attacked again before Spanner was done, the only things I'd have to fight with were my hands and feet, which is less than ideal.  When I was fully human, I was big: like NFL linebacker big, and intimidating enough that I rarely had to fight.
+
+But, I wasn't fully human anymore.  Depending on your perspective, I wasn't even partially human, and as big as I was, I was still a medium ‘Mech.  Primus Optimal, for example, was taller, nearly as massive as Glyph and I put together, and was absolutely bristling with weaponry and armor.  Even compared to other medium AutoMechs, I wasn't nearly as well armed, thanks to my older technology and the extra communications gear I was carrying.
+
+On the other hand, was a weapon I was struggled to hit with and that risked overheating me really that useful?
+
+"Before we go that route, could we ship in parts from one of your cities?  Maybe trade parts we have here in return?"
+
+"Perhaps," Spanner mused.  "What parts were you looking for?"
+
+"Glyph's suggestion was a melee weapon of some kind, and a lighter, cooler-running ranged weapon," I noted.  "What would my options be?"
+
+Spanner thought about it for a moment.  "There is a standard AeroMech configuration that uses a light PPC in a weapons pod which might be possible to mount on your chassis, and small vibroblades are common weapons on a number of AutoMechs fielded by the Barony of Primus.  That would be a viable option, if a viable trade can be found.  You do have a wide variety of salvage parts available.  There is, however, another option that Glyph may not have considered, using the parts already here.”
+
+“Dump my comm gear?”
+
+Glyph turned to look at me like I’d grown a second head, finally saying, “Why would you do that?  That Is used for your primary purpose.”
+
+“Uh, no, that wasn’t what I had in mind,” Spanner replied.  “Yes, it would free up three tons, and is easy to do, but adding more heat sinks here would require more downtime, and be a more complicated procedure, since they cannot simply be pod-mounted.  It would take long enough that you would presumably want to transfer to another chassis during the change.  And as Glyph pointed out, that is your primary designated function.  Also, you may well need that equipment for additional command and coordination if we find and can reactivate other AutoMechs affiliated with the Terran Hegemony.”
+
+“We haven’t found any intact AutoMechs, though,” I said, confused.
+
+“We did, actually,” Glyph noted in reply.  “We found you and, arguably, that ''Phoenix Hawk'', even if it was missing its computer cores.  But not finding any others yet doesn’t mean we won’t, since there are still portions of this outpost we have not yet completed excavating.  There may still be other computer cores, and it may still be possible to reactivate the DropShip, or at least salvage its computers to be transferred to another machine.”
+
+I hadn’t really considered that.  ''If we’re able to activate other AutoMechs that had been Terran Hegemony units, would that make me their de facto leader? '' Sobering thought.
+
+“Which brings me to my suggestion,” Spanner said.  “We did find another chassis here that could be restored to service, and would be able to accommodate a flying AutoMech’s computer.  The ‘Mech you identified previously as a ''Stinger'' is actually a Biplaner variant, for which we have extra parts, including a medium laser weapons pod.  You could carry that as a secondary weapon along with the large laser, and switch to firing that when your heat levels are too high to continue using the large laser.”
+
+“What the hell is a Biplaner?” I asked.
+
+“An ultra-light AutoMech that converts in to a propeller-driven aircraft.  Unlimited range, thanks to the fusion reactor, but slow, with minimal armament and armor,” he explained.
+
+“How ultralight?”
+
+“Fifteen tons,” Spanner replied.  “And usually built with civilian-grade equipment.”
+
+“OK, assume we can’t get the DropShip flying again, but can salvage the AI, why would they want to be transferred into a Biplaner and not the ''Phoenix Hawk''?”
+
+Glyph responded before Spanner could.  “Remember Manx?  The ''Phoenix Hawk'' can’t transform, and can’t fly, even if it can jump.  They may well find the Biplaner to be preferable.”
+
+“And if not,” Spanner added, “there may be a Biplaner AI or others cached in the local archive, as well.”
+
+Speaking of salvage, there was one other thing I found that I could run instead: the K-0 “fax machine”, though I could probably install something that small myself with my human-sized drone.  But first…
+
+“OK,” I said, “we should see about getting the Biplaner up and running, and start going over the DropShip, too.  I’ll start going through the base computers and see if I can find out of there are other AIs archived there.”
+
+I wasn’t sure how I felt about the idea of rebuilding part of the Terran Hegemony, or waking up AutoMechs that had been functionally dead for over a century.  The Hegemony hadn’t always exactly been a shining force of good, and if I did bring back any other AutoMechs, I’d likely just be plunging them back into the war – after all, it’s not like the DemoCons we ran into had any qualms about shooting at me.
+
+But, that [https://en.wikipedia.org/wiki/Pandora%27s_box Pandora’s box] had already been opened, hadn’t it?  It might not do any good bringing other ancient AutoMechs from a long-dead faction back to life, but they should at least be able to make that choice themselves.  And if they wanted to go back to dormancy, like I evidently had, and sit out the endless war here on Syberia, well, I’d make sure that was a choice they’d have, too.
+
+------
+<u>'''[[EiS Log 20|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 22|Next Chapter]]'''</u><br>
+
+[[Category:Syberia AU]]
+[[Category:EiS Chapters|021, Log]]
+[[Category:Works by Giovanni Blasini]]

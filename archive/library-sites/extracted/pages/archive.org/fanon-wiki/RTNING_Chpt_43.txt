@@ -1,0 +1,167 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/RTNING_Chpt_43
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-07-31T21:00:18Z)
+TITLE: RTNING Chpt 43
+
+[[File:Returnings (Cover art).png|right|250px|link=Returnings]]
+='''''[[Returnings]]'''''=
+==- Chapter 43 -==
+'''<<[[RTNING Chpt 42|Previous Chapter]]''' - <u>[[Returnings#Chapter_Links|Return to Story Index]]</u> - '''[[RTNING Chpt 44|Next Chapter]]>>'''<br>
+-----
+'''Turbline, caves under Baltmare'''<br>
+'''March 11th, 3153'''
+
+[https://www.sarna.net/wiki/Tucker_Harwell Tucker Harwell] was in the caves going over more data that had been theorized by the [[AI]] they were working with.  Then all of sudden running foot steps came to him that made him look up from the holo screen.  Ramus the guide came running in with a few boxes and slammed them on the table next to the computer.
+
+“They Blake bloody did it!  We have three [[Black Box|black boxes]]!”
+
+Tucker shot up from his desk and went to the boxes.  Ramus had pulled out a night haunt dagger and was opening the boxes to pull out the black boxes contained within.  On the bottom of the container was a bunch of manuals.  Ramus eagerly snatched them up, sat, and started reading.  Tucker on the other hand pulled out a set of screw drivers and started peaking under the hood.  A few hours later they both had an understanding of the components and function of the black boxes.  One practical and the other mechanical.
+
+“There is nothing in these manuals that give a clue to as to why black boxes cause hyper space distortions.  They only speak of not using these things within range of an enemy system.”
+
+“That is because they are omni-directional.  They are not focused like an HPG.  They send a signal out and it bounces around hyperspace till it dissipates.  An enemy could intercept a signal due to the the omni-direction.  Except this omni-direction causes small disruptions that over time can build into a [https://www.sarna.net/wiki/Blackout#Clarion_Note Clarion Note] like effect in the area if the black box is used over and over.”
+
+“So it is like a rippling like effect in essence?”
+
+“Yes., but it cascades as it builds over time with more and more use of the black box.  Very subtle in its function.  Imagine water in a bowl.  You put your finger in it you get waves.  You keep dipping and dipping and eventually the waves build to the point where it over flows the bowl.  Proper use of these boxes would be to send a signal and wait a few months maybe even a year before another use to avoid the problem from building up.”
+
+“That might explain the problem with your fix Tucker.  The modulator changes the HPG signal to match the distortions and is creating more distortions in the process.”
+
+“That helps us know what is going on, but doesn't help us in fixing it.”
+
+“Yes it does!  In fact, no, it can't be that easy.”
+
+“Ramus, what are you thinking about.”
+
+“What if we tie a black box into the modulator you have.  Maybe the black box can send out a signal that will nullify the distortions your modulator is creating.”
+
+“Like waves canceling out like waves!”
+
+“Yes, like that.”
+
+“We could program the block box to emit the wave and then transmit the HPG message behind it, but there is a problem.  The black box is omni-directional.  It will work in one direction small direction but cause problem in the others.”
+
+“Damn!”
+
+“There has got to be a solution with everything we have here.”
+
+Ramus walked over to the disassembled black box looking at the components.  He looked it all over trying to see how it worked.  Nothing came to mind.
+
+“You are the HPG savant.  You are going to have to work on this, but I do have an idea that maybe you can implement.”
+
+“And?”
+
+“Make a black box unidirectional.”
+
+“I will have to spend some time thinking on this.  The FedComs had this for decades and never made it unidirectional.”
+
+“They didn't have a Tucker Harwell and Ramus the Guide.”
+
+Tucker and Ramus laughed.  Tucker spoke again.
+
+“Your idea to cancel out distortions has merit if I can get something working.  Instead of working around the problem of the distortions.  What if we actually use the black box to fix the damn problem.  Cancel out the distortions that are there by sending out a cancel wave of some sort.”
+
+“You are onto something.  From what I can tell each letter or number the black sends has a different pulse or frequency.  Kind of like [https://en.wikipedia.org/wiki/Morse_code Morse code] but it is in tones.  We could in essence dial in the fix...”
+
+“Using my modulator that detects the distortions!!!”
+
+“What about the after effect cascading wave?
+
+“It might take small pulses to dial in and remove the distortions over time.  You work it down till there is nothing left or the distortions are minimized.  Then you would have to move on to a different area of over lap and then do the same thing over and over.  That is a lot of light years of space to cover.  Maybe a team of custom black boxes spread out and going off in some syncrinization could do it.”
+
+“What about toning down the cascades to the point where they die off.  In essence letting nature take its course.”
+
+“The problem is that we don't know where the break point is where cascades begin or even where they will dissipate.  Hyperspace is in a mess right now.
+
+“But it is possible?”
+
+“Yes.  It will take more time though to figure it out.”
+
+Tucker sat down rubbing his head.  It was too hard to think.  Ever since his sister fubared his mind, the natural instincts of his mind had become stunted.
+
+“What is it Tucker.”
+
+“My mind.  It hurts thinking now.  With the information I have before me I could have solved it in an instant.  But years ago... my mind doesn't work like it use to.”
+
+“I have been briefed with what happened to you.  You might want to check into the hospital and have the Word do what they can for your mind.”
+
+Tucker remained silent for minutes.  The dread on his face was evident.
+
+“I will not tell you what to do.  I can only relate what I have seen done.  Miraculous is the word I have.”
+
+“Fine.  I will at least consult with them.”
+
+“You will be in fine hands.  Carol the Medic is a seasoned expert in this.”
+
+-----
+'''March 11th, 3153'''<br>
+'''Baltmare Hospital'''
+
+Carol the medic walked into the room.  The grizzled old lady turned on the holo projector and turned to Tucker Harwell.
+
+“Here are the areas of your brain that are damaged.  I have been studying this for a long time.  Your sister used what we consider a primitive [[VDNI]] on you.  The damage was extensive, but not fixable.  The old guard [[Manei Domini]] when they had their VDNIs removed had the same problems.  The damage didn't progress, but some were left in a bad mental state.  Some volunteered themselves for experimental treatment to help their brethren.  Those that couldn't function in society found themselves...”
+
+“Volunteered...  how fitting.”
+
+“In a way.  They were sworn to The Master and Berith.  [https://www.sarna.net/wiki/Berith Berith] saw to it that they served mankind in what ever form they could.  Their progress and sacrifice is what YOU will be facing.  We have a few options that will work out for you.”
+
+“Go ahead.”
+
+“One is an infusion of stem cells into the areas of your brain that have been damaged.  They will grow back some of the nerves there thus restoring function of cognition.  But whatever mental abilities you had prior will need to be re-educated.  You are looking at about three years there.”
+
+“I don't have that kind of time.  Nor do I want to use what they used on Devlin Stone.”
+
+“Fine that gets rid of a few options then.  Two is an actual graft of grown nerve cells predicted by an AI or nerve specialist.  Considering the areas that are damaged, we can easily do these three primary areas at one hundred percent recovery.  The other two here and here though are guess work.  We suspect this is where your ability comes from.”
+
+“That doesn't sound good.”
+
+“It isn't.  The other option you won't like.  It is option two with integration of a dual core processor cybernetic implant.  It will emulate the loss of nerve functions in that area.  It is a mini heuristic AI that tries to figure out what is missing and bridges those gaps.  The good news is that it can map out what works then down the road.  Provide that map so grafts that I mentioned before could be made.  But it would require a second surgery to remove it then install the neural graft.”
+
+Tucker remained silent.
+
+“These are your three options.  I have seen some people that lost the ability to talk speak again.  I have also seen people that took a bullet to the head that had emotional instability restored to normal.”
+
+“Option three is becoming one of THEM.”
+
+“You think too much.  You forget others in the inner sphere uses cybernetics.  The Word thru their promise war caused this prejudice to conflagration.”
+
+“You got that damn right and then some.”
+
+“Some of the medical techniques here came from the Clans.  Yeah, the Word does recognize the scientific achievement of the Clans.  Just not how they execute it.  Frankly the Word's dogma does interfere with somethings, but considering I am a neutral.  I don't give a shit where it came from.”
+
+“You are crass.”
+
+“I am practical.  The medical technology from the Clans and from the Word if released to the inner sphere would revolutionize everything.  Only problem is the clans are so stoic and the Word clutches their pearls.”
+
+“Do it.”
+
+“About damn time.  I have been waiting for you to see me for awhile now.  The neural grafts are already grown and in cold storage.  The double core processor I will have to requisition.  For you I will have in a few hours.”
+
+“How long will this take?”
+
+“The actual surgery will take 14 hours.  Recovery will be a few days.  For you I got some stuff that will make it two.  Clanner tech will help in the recovery process.  Now go to room 2001A, strip down, and get into a gown.”
+
+“Now?”
+
+“Now then never.”
+
+-----
+'''March 17th, 3153'''<br>
+'''Baltmare City, caves'''
+
+Ramus the guide saw Tucker enter the lower caves.  His head was in gauze and whatever exposed skin had some slight scarring.  Tucker seemed to have a look of regret but was chipper.  It was strange.
+
+“So.  How did it go?”
+
+“It is weird.  I get some fuzzy thoughts and feeling.  My mind tingles at times and that is weird.  I never thought the brain could get pins and needles like sleeping on one of your arms.  But I feel normal.  Not the slow methodical thinking I was use to.  Like I was before my sister raped my mind.”
+
+“Carol told me that I should run some KF and HPG theory with you.  Get that implant working for you.”
+
+“Aye did she did mention that.”
+
+“The HPG fix can wait a few days.  I want to help a colleague right now.  Very few of us exist that have the gift of knowing things.  Lets get started.”
+
+----
+*; Author's Chapter Questions & Answers : <u>Reader's comment</u>: ''Marytrs Domini sounds like hunting Alaric is a suicide mission. And it consists mostly of named characters who had their pov chapters.''<br>''Making Black Box unidirectional counter-disruption disruptions, while it makes a short term breakthrough, but could it make long term oversaturation of these disruptions?''<br><br><u>Author's Response</u>  : ''What better way to see some characters killed off (other than a few that have plot armor) thru a scenario!!!  Already ran a scenario that has possibly changed the narrative, but that is probably a month out.''<br>''I have minced over the Black Box thing for awhile.  Not sure if it will work.  Kind of gauging people's responses to maybe set the narrative.  Thinking more that special people might not get things 100% initially.''
+----
+'''<<[[RTNING Chpt 42|Previous Chapter]]''' - <u>[[Returnings#Chapter_Links|Return to Story Index]]</u> - '''[[RTNING Chpt 44|Next Chapter]]>>'''<br>
+[[Category:Returnings Chapters|Chapter 43]]

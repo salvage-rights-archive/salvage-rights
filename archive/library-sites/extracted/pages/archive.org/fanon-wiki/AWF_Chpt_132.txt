@@ -1,0 +1,127 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/AWF_Chpt_132
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-07-28T21:07:20Z)
+TITLE: AWF Chpt 132
+
+[[File:A Warrior's Family (Chapter Cover Art).jpg|frameless|right|300px|link=A Warrior's Family]]
+=Chapter 132=
+<u>'''<<[[AWF Chpt 131|Previous Chapter]]''' - [[A Warrior's Family|Return to Story Index]] - '''[[AWF Chpt 133|Next Chapter]]>>'''<br></u>
+-----
+===<u>Assigned Duties under Close Supervision</u>===
+'''[https://www.sarna.net/wiki/Luyten_68-28 Luyten 68-28]'''<br>
+'''October 3030'''<br>'''Aboard the ''Veil of Light'''''
+
+Anastasia took a deep breath as she looked around the engineering berthing area. She was alone for the moment. Now that they were at the ComStar base they were taking on new crew. So far they hadn't received the complete compliment, but the crew was getting bigger every day Word had gotten around about Anastasia and the incident with previous crew so everyone generally avoided her.
+
+Anastasia didn't care. She needed to get back to Hazelhurst, and find a way to get Harold home before their child was born. But first she had to figure out a way to destroy the warship in a way that allowed her to survive. She wasn't able to come up with a feasible plan yet, and so she was biding her time and lulling everyone into a false sense of security by being helpful. Her current task was to install a [[Lithium fusion battery]].
+
+The [[warship]] was docked in a maintenance platform over Luyten 68-28. [[Demi-Precentor]] Tempes had secured a Lithium fusion battery for the vessel, and tasked Anastasia and the engineering crew to install it. The battery would be a secondary storage battery for the warship, and would allow it the ability to immediately make a second jump. This gave the vessel the ability to rapidly move across systems. It was also extremely useful for tactical situations where the warship could be ambushed or out gunned and needed to make an immediate departure out of the system.
+
+Anastasia's was put in charge of several members of the engineering section for installing the battery. At the moment she had the engineers run large gauge cables from the area she was going to install the battery to the [[K-F drive]] and the recharge system. While they were doing that she was trying to create a function in the navigational system for an emergency jump protocol that would use the battery to send the warship back to the last jump point without needing to spend hours calculating a jump solution.
+
+Anastasia had requested access to the navigational systems but the chief navigator, Adept Leichtwald, refused. He told her every line of code was sacred and holy. Her suggestion of adding to the navigation system was almost as offensive as her trying to add to Blake's teaching. Anastasia tried to explain what she was doing, but Adept Leichtwald refused to listen. After several minutes of debate he finally agreed to at least give her a printout of the navigation system code. Adept Leichtwald hoped she would see the complexity and intricacies of the code and give up. Anastasia was certain she could decipher the code and would be able to tell him how to modify it once he agreed. Adept Leichtwald made it clear he would never agree. They were at a stalemate but at least he did print out the code.
+
+Anastasia carefully began to set out the printed pages of the ship's navigational code to float in front of her as she crossed her legs and settled into a comfortable position floating in the microgravity. She also had the Lithium-Ion battery manual opened to the code section and set it to float beside her. Anastasia had seen Victoria float in "mid-air" as she read books, or just as they were talking. At first Anastasia had thought this was one of Victoria's eccentricities or just an odd habit. Anastasia preferred to sit in a chair or bench when she started working on the vessel, but after several months of zero gee or micro gravity some of Victoria's unconventional behavior was starting to make sense.
+
+Anastasia looked over the pages floating in front of her. It took her a moment to grasp the syntax and structure of the coding language. She noted what looked like standard function calls and the variable declarations. She struggled to understand the code at first but then she found the classic procedure to calculate location based off of the distance and angles from two stars. She used that procedure as a "rosetta stone" to understand the navigation programming language. The function calls started to make sense, and she began to understand the variable naming conventions. She was also reminded of her programming instructor talking about the "immorality" of failing to add notes to code. Whoever wrote this code was very immoral.
+
+Anastasia thought for a moment about what a navigation system would need in addition to location. Timing and speed were necessary for many navigation calculations. The ship had an atomic clock and an accelerometer. She scanned the code looking for functions that would calculate speed, or use the ship's precision clock. After a moment she saw a line that contained "P_Aurora A_Clock get TIME". She understood A_Clock was the ship's atomic clock, but the P_Aurora made her wonder. She looked over more of the pages and saw Port Aurora or a contracted version of the name in multiple places that referenced the ship's other systems.
+
+Anastasia made a mental note that when the vessel was part of the [[SLDF]] fleet it was the ''Port Aurora''. When the Com Guard or [[ROM]] claimed the vessel and renamed it, they didn't realize the spirit of the vessel, or at least its systems, still knew who they were. The Port Aurora never internally recognized the name ''Veil of the Light''. Anastasia smiled to herself; she related to that. On the outside she appeared compliant and in line with Tempes plan, but on the inside she knew who she was and she had a very different agenda.
+
+Anastasia went back to looking over the navigation code. She wanted to find the section that performed the pre-jump calculation, because this would be one of the logical places to put her code. From what she was taught a jump ship would make a series of calculations based on its current location and where it would come out of the jump. The calculations included the probable destination and were designed to ensure the ship didn't jump into a star, planet or phenomenon that could hazard the vessel.
+
+The ship also needed to be close enough to a star to recharge the K-F drive. There was a standard set of not too far, not too close [https://web.archive.org/web/20250728201151/https://science.nasa.gov/resource/goldilocks-zone/ "goldilocks" ranges] that a ship needed to be from a star based on the star type. This meant there were several algorithms the navigation system had to run prior to the jump to make sure it came out in the right place. For those algorithms to work the system had to know its current location.
+
+She looked over the battery's manual next to her. She hoped it would give her a hint for where the code should go. She read the passage again, but didn't see anything helpful. As she started to scan the pages of code again she thought she heard a hand grab a hand rail.
+
+"Anastasia." Carol yelled out and Anastasia unconsciously jumped a little. Her relationship with Carol Shaffer had improved somewhat, at least on the outside they weren't openly hostile toward each other. "What are you doing right now?"
+
+"Reviewing the code for the navigation system." Anastasia reached over to her cot and pulled herself around to face Caroll. She was looking around at the code and the manual that Anastasia had floating near her. She examined them for a moment then seemed disinterested. .
+
+After they arrived in the Luyten system they were able to thoroughly test the ECM suite. The tests proved the system worked and Anastasia had done everything she was told. Tempes respect and confidence in her, or at least her technical abilities, rose significantly. He made it clear to everyone that she was an asset, and his personal technical advisor, and if anything bad happened to her Tempes would personally punish the responsible party. He also told Carol it was her responsibility to assist Anastasia.
+
+Carol studied the sheets for a moment then shook her head. "Like I could read this. Anastasia, Tempes wants to see you on the bridge. He wants to know why the Chief navigator thinks you're trying to sabotage the navigation system."
+
+Anastasia started to explain, but Carol stopped her. "I don't honestly care. Tempes trusts you and the Chief Navigator generally annoys me with his constant 'sacred writings' nonsense. It's actually worse than your overly technical explanations. Just collect your things and let's go."
+
+Anastasia started to collect the code print outs and put the stack of paper into the battery's manual. "I knew the Chief Navigator was annoyed with me, and generally resistant to what I was proposing, but I was hoping if I could figure out a way for the Chief Navigator and I to work together. I was hoping he'd agree-"
+
+"No."
+
+"No?"
+
+"I'm telling you, he doesn't have to agree with you, because he doesn't get to tell you no. He doesn't get to agree or disagree. He just needs to do what you say. You're not some junior officer that gets hassled and pushed around by everyone so you either grow a backbone and push back or find creative ways to influence people. You're Demi-Precentor Tempes tech advisor, you speak with his authority."
+
+Caroll led Anastasia up several levels to the bridge. Anastasia had heard the bridge had been damaged when the Heimdell agents came through, but everything looked new or at least clean and refurbished. Most of the stations were manned as Tempes was in the process of reviewing the crew manifest. He had also secured a flight wing and additional supplies and ammunition for the warship. Tempes stood in the middle of the bridge receiving reports on the men, material and munitions being brought aboard.
+
+"Demi-Precentor I've brought Anastasia." Carol called out. As she spoke the chief Navigator, Adept Leichtwald, eyed the two woman and immediately started to pull himself over to Tempes.
+
+Demi-Precentor Tempes turned his attention to Anastasia and Carol. "Can you explain to me what my Chief navigator is complaining about?"
+
+"Demi-Precentor," Chief Navigator Adept Leichtwald called out, "I told you that this woman was attempting to modify the navigation system. This is intolerable for two reasons. First, this unlearned and uninitiated woman would likely hazard the vessel if she were allowed to modify the navigation systems in any way. Second, this code was painstakingly designed by men and woman who were as blessed as Jerome Blake with insight and wisdom. This is the code that allows us to travel among the stars and communicate with-"
+
+Tempes held up his hand. "Thank you adept Leichtwald. Anastasia what-"
+
+"I'm not done Demi Percentor, it is my duty to ensure the safety of the vessel and the integrity of the systems that allow us to travel faster than light."
+
+"I heard you Adept" Tempes said in a threatening tone. "Anastasia, why you are trying to modify the navigation system?"
+
+Anastasia pulled open the manual and pointed to the section with the example code. "This manual", She looked at Adept Leichtwald, "Which was written during the height of the star league and at the same time when this vessel's navigation system was designed and encoded, contains code that would allow the navigation system to rapidly calculate a 'return to previous system' solution. I wanted to add the code described here."
+
+Tempes looked over the pages Anastasia was showing him and nodded. "The prime reason for having the Lithium Ion battery was being able to return to safety should the tactical situation demand it."
+
+"Demi-Precentor Tempes I must protest that any modification." Leichtwald said.
+
+You understand the tactical advantages to what is being suggested here?
+
+Yes, of course, and I desire this vessel to have every tactical advantage available, and I thoroughly support the mission of this vessel. I would never question the need to bring the presumptuous and so-called 'house lords' into subjection of a restored Star League. Where I draw the line though, is allowing someone who has no training or loyalty to our cause, to make any changes to such a vital and I dare say vulnerable system. One simple misplaced character or even a space could send us jumping into the heart of a star, or so far out of a system that we would die of old age before we could ever reach a habitable system.
+
+As the adept spoke, Tempes nodded politely. Anastasia fought the urge to roll her eyes as Leichtwald complained, then she realized he was answering her problem. She could write sub routine that would look like a legitimate jump solution, but it would send the vessel directly into a star. She closed the manual and held it to her chest.
+
+She looked around the bridge and saw the men and women at work and she was struck by the fact they were all someone's child. As a soon-to-be mother this gave her pause. She couldn't just condemn these men and women to death because they happen to be assigned to this warship.
+
+One of the acolytes approached Tempes, "Sir you wanted us to notify you when the nuclear weapons were in system. We got word from Epsilon Indi, they'll be sent out on the next supply shuttle."
+
+Tempes nodded. "Very good." As he started to give instructions to his crew Anastasia looked around again, the crew of the warship was dutifully nodding and responding as Tempes spoke about how he wanted the nuclear weapons stored and easily accessible.
+
+This changed things for Anastasia. As long as the vessel existed it would be a threat to anyone who stood in the way of Tempes agenda. She knew that becoming a mother had changed her perspective on things. It was hard not to imagine that most of these people had a mother out there that was waiting for them to return home. She knew this was foolish sentimentalism brought on by all the hormones of being pregnant. Hearing Tempes talk about storing nuclear weapons brought her back to the cold hard reality. These people made their choices, and they were now capable of choosing to harm innocent people. She had to stop that.
+
+"Anastasia." Tempes said, "Did you hear me?"
+
+"She's been like this lately," Carol said, "I think she's daydreaming about being a mommy."
+
+Anastasia nodded, "Yes, I've been fantasizing about motherhood and the impending birth of my child."
+
+Carol laughed, "impending birth of my child, what is wrong with you?"
+
+Tempes held up his hand, signaling Carol to stop, "Anastasia think about your child as you work on the navigation system. Keep this vessel operating properly and you and your child will be rewarded." Tempes stopped, choosing to imply the threat of punishment if she failed. .
+
+Liechtwald stepped closer to Tempes, "I really must protest, especially given her level of distraction, part of my role as your senior navigator is to protect the navigation system. One of the primary ways I do this is by periodically running a checksum against the software, if she modifies it, I will have no way to ensure it's integrity."
+
+Tempes nodded as he ignored Liechtwald. He watched Anastasia. At a casual glance she looked vulnerable and expectant, but Tempes had been studying people for decades. Her hair was neatly braided and she was clutching the manual to her chest as she looked around the bridge crew. Her gray coveralls were also clean and neat. This told him she was using her prisoner of war resistance training, or her inherent sense of dignity and nobility had compelled her to do the things that would help her be defiant. This amused Tempes, resistance as a captive was ultimately a battle of wills, and that was the sort of competition he enjoyed.
+
+Anastasia was vain and naive and that alone should have made her simple to manipulate but she was also a principled person, and one of the small group of nobles that viewed their power and authority as intrinsically tied to their responsibility to the people. This would always be her weakness, all he had to do was threaten the people or her holdings and she would come to heel. Conversely he could promise that in the new Star League she would retain her holdings, and her people would enjoy prosperity in the future.
+
+Tempes smiled as he recalled Anastasia's look when he told her she was pregnant. Her expression was something between having cold water thrown on her, or the shock of being slapped across the face. Tempes had honestly not expected that response, but it wasn't a surprise either. Anastasia's sense of responsibility and traditional upbringing would have made her feel trapped and obligated to do anything to protect her child in addition to her people. Her loyalty to the Federated Commonwealth or even her own people was likely a distant second to her own child. She could try her simple techniques to resist or frustrate him, but Tempes was confident he would prevail in the battle of wills, and Anastasia would do the things he required of her.
+
+Tempes turned his attention back to his chief navigator, "I honestly don't care. I'm confident in Anastasia's ability, and it's unlikely she will try anything duplicitous. If you don't trust her than I advice you sit with her and have her explain everything she is doing."
+
+"Have you heard anything I've said." Adept Liechtwald said, "We are not trained to change, modify, or reprogram the navigation systems. We protect it from any fool or madman that would hazard a vessel by altering it. The Explore Corps has several notable incidents where a vessel was lost and it's believed that modifying the navigation system was the cause or highly likely to have been a contributing factor."
+
+"So you're telling me, in spite of your mastery rating in navigation, you are unable to make changes or alterations to the systems?" Tempes let scorn drip from every word, "tell me what does a master rating in navigation really mean?"
+
+"I can tell you I have over two decades of experience sailing the stars and never once was it necessary to modify these systems. As I said, I am here to see the Star League restored, and I believe this vessel and the operations you spoke to me about are key, but I have an obligation to protect-"
+
+"You understood that we'd be restoring old technology and bringing new technology on line so this vessel could be a flag ship of a new armada, this means we will have do things you haven't done before." Tempes said, then he paused, "I appreciate you're trying to protect the vessel, but progress demands risk." Tempes had to pause, his chief navigator came recommended and he was standing up to him like a professional, and the man clearly believed in the cause. Tempes respected that he wouldn't be bullied and was instead the product of an overly safety conscious Explorer Corps culture.
+
+"Adept Schaffer," Tempes said, "Ensure Anastasia has the access she needs. You will watch her and ensure she doesn't compromise this system. "
+
+"Yes, sir." Carol nodded but Tempes could see the uncertainty in her eyes. He motioned to Anastasia, "You will explain everything to Schaffer." Tempes thought it might be time to nurse Anastasia's ego, "explain it to her like she's six years old for all I care, but make sure she has no question about every key you press and command you enter."
+
+Anastasia nodded politely, "Yes, sir, I'll be clear and transparent, and I'll try not to be patronizing."
+
+Tempes sensed she was intending to be compliant, but was surprised she didn't take the bait to verbally abuse Schaffer. He motioned his adept to get closer so he could whisper, "Watch her closely, if she does anything suspicious report to me immediately."
+
+----
+<u>'''<<[[AWF Chpt 131|Previous Chapter]]''' - [[A Warrior's Family|Return to Story Index]] - '''[[AWF Chpt 133|Next Chapter]]>>'''<br></u>
+[[Category:A Warrior's Family Chapters|132, Chapter]]

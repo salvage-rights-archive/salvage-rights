@@ -1,0 +1,87 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Lion_DropShip_(Infantry)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-11-10T14:07:20Z)
+TITLE: Lion DropShip (Infantry) FCBC
+
+[[File:DropShip.png|thumb|right|300px]]
+{{InfoBoxDropShipCustom
+| name = '''Lion (Infantry)'''
+| Designer = 2ndAcr
+| manufacturer = Terran Hegemony (Periphery) <br> 
+| Use = Conventional Troop Transport
+| Type = Military Spheriod
+| Tech Base = Inner Sphere (Standard) 
+| Introduced = 2773
+| Mass =  7,300 tons
+| Structural Integrity =14
+| Length = 92 meters
+| Width =92
+| Height =95
+| Drive System = Star League V4K5
+| Safe Thrust = 4
+| Maximum Thrust = 6
+| Fuel = 210 tons
+| Burn Rate = 1.84 per burn day
+| Armament = 
+*6 x LRM-20s
+*4 x LRM-15s 
+*18 x Large Lasers 
+*18 x Medium Lasers 
+*6 x SRM-2s
+| Armor = 43 tons [[Ferro-Fibrous]]  SI = 12
+| Crew = 9 officers <br> 31 enlisted/non-rated <br> 9 gunners <br> 1584 bay personnel
+| Passengers = None
+| Heat Sinks = 113 (Single)
+| BV (1.0) = ???
+| BV (2.0) =  5,527
+}}
+
+
+==Description==
+The ''Lion''-Class DropShip is a old [[Star League]] Combined Arms Troop Carrier used for since it's early years. The Star League forces operating in the Periphery in [[Outworlds Alliance]]'s Colonial Region. The SLDF operating in the region after helping establish an industrial base use it to reconfigured the Lions in their service and updated them for their needs as they were cut off from due [[HPG]] disruption triggered by the Coupe in the Terran Hegemony.
+
+This ship and it's variant were created by 2ndAcr for first book of his [[Fate Can Be Cruel]] fan universe, the [[Hegemony AU]].
+
+==Weapons and Equipment==
+The DropShip engine's have been upgraded to powerful set to allow for faster transit to it's destination. The ship's cargo consists of two companies of 252 infantry soldiers and four Companies of [[Light Vehicle]]s with enough supplies to support them in the field.
+
+The ship itself is armed with large number of 20-tubed & 15-tubed Long-Range Missile launchers for ranged combat, while number of lasers for intermediate & close-in defense with spread of twin-tubed Short-Range Missiles that has options to change ammo per situation be for in flight or on ground to help defend the ship.
+
+===Weapon Placement===
+*;Nose : 2 - LRM-20 Launcher (288 rounds), 4 Large & 4 Medium Lasers
+
+*;Forward Right/Left Sides :  2 - LRM-20 Launcher (288 rounds), 4 Large & 4 Medium Lasers
+
+*;Aft (Rear) Right/Left Sides :  2 - LRM-15 Launcher (512 rounds), 2 Large & 2 Medium Lasers, and 2 - SRM-2 Launchers (900 Rounds)
+
+*; Aft :  2 - LRM-15 Launcher (512 rounds), 2 Large & 2 Medium Lasers, and 2 - SRM-2 Launchers (900 Rounds)
+
+*;Ammunition : 192 rounds of LRM 15 ammunition (24 tons) <br> 180 rounds of SRM 6 ammunition (12 tons) <br> 144 rounds of LRM 20 ammunition (24 tons)
+
+==Cargo==
+*Bay 1:  Infantry (Foot) (120)   2 Doors   
+*Bay 2:  Infantry (Foot) (120)   2 Doors
+*Bay 3:  Light Vehicle (48)      2 Doors   
+*Bay 4:  Cargo (1507.0 tons)     1 Door 
+
+==Notes==
+*Tech Rating/Availability: D/D-E-D-D 
+*Total Cost Per Ship : 673,311,520 C-bills
+
+==Variants==
+There are number of ''Lion'' Class variants which were reworked and created by the Star League Defense Forces of the Terran Hegemony (in Periphery).  These are similar but not same as original ships.
+
+*;'''Lion'''-Class DropShip (Hvy Armor) : This version of the ''Lion'', while functionally identical in weapons and equipment features different configuration in it's bays. This ship designed to carry three companies (36 vehicles) of [[Heavy Combat Vehicles]] in it's Bay 1 (4 doors), with it's Cargo placed in Bay 2, with room for 555.5 tons. BV (2.0)=5,869<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648761/#msg1648761 BG.Battletech Post for Heavy Armor variant of the Lion-Class DropShip.]</ref>
+
+*;'''Lion'''-Class DropShip (Light Armor) : This version of the ''Lion'', while functionally identical in weapons and equipment features different configuration in it's bays. This ship is a dedicated Light Vehicle Carrier designed to carry six companies (72 vehicles) of [[Light Combat Vehicles]] in it's Bay 1 (4 doors), with it's Cargo placed in Bay 2, with room for 555.5 tons. BV (2.0)=5,869<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648762/#msg1648762 BG.Battletech Post for Light Armor variant of the Lion-Class DropShip.]</ref>
+
+==Image Note==
+*Image use is not canon image of the ''Lion''-Class DropShip, this is a generic image. The vehicle is spheriod (rounded) style ship, where the similarities end.
+
+==References==
+<references />
+
+==External Links==
+*[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648759/#msg1648759 Original posting of Lion-Class Infantry DropShip on Bg.Battletech.com's forums]
+[[Category:Works by 2ndAcr]]
+[[Category:Hegemony AU]]
+[[Category:DropShipsCustom]]

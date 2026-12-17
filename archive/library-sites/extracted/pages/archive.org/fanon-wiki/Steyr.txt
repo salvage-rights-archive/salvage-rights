@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Steyr
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:37:32Z)
+TITLE: Steyr
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Steyr
+| designer = [[User:Mop no more|Mop no more]] 07:04, 14 March 2010 (UTC)
+| manufacturer = ???
+| model = STR-AU1
+| class = heavy
+| mass = 60 Tons
+| chassis = [[Endo Steel]]
+| armor = 11 tons of [[Ferro-Fibrous]]
+| engine = 320 GM
+| jumpjets = none
+| armament = *1x [[Heavy PPC]]
+*1x [[Large Pulse Laser]]
+*2x [[Medium Pulse Laser]]s
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+Designed For use in the Lyran Commonwealth, the '''''Steyr''''' design was quickly purchased for use within [[AusCorp]]s [[Australia Intervention Force]]. Pilots of the 'Mech were quick to nickname the design ''Stayer'' for its incredible longevity in any situation. This is due to its normal engine, [[Ferro-Fibrous]] armor and all-energy weapons array.
+
+==Armament==
+The '''Steyr''' is equipped with only energy weapons to allow it to operate for extended periods. A [[Heavy PPC]] is mounted in the right torso to provide the main long range firepower. This fantastic weapon is as powerful as a gauss cannon, however uses no ammo. The downside is its incredible heat levels and shorter range. For short range engagements, it mounts a [[Large Pulse Laser]] in the right arm and two [[Medium Pulse Laser]]s mirroring the [[Heavy PPC]]s position in the left torso. Fifteen [[double heat sink]]s struggle to control this 'Mech's heat.
+
+
+==Variants==
+'''STR-2''' - The Lyran Commonwealths version of the '''Steyr''', it was less popular with the [[AIF]] but the LC loved the design. The design is almost completely reworked. It now mounts an [[XL Engine]] to save weight, and only thirteen [[Double Heat Sinks]]. It also mounts standard armor but twelve tons of it. The armament is also very different, an [[LRM-20]] replaces the [[Heavy PPC]]. It has two tons of reloads and is linked to an [[Artemis IV FCS]]. [[CASE]] protects the missile reloads. The [[Large Pulse Laser]] is retained, but the [[Medium Pulse Laser]]s are swapped for an [[ER Large Laser]] and two [[ER Medium Lasers]].
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|Steyr]]

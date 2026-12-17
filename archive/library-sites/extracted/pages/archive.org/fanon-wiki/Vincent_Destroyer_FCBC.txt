@@ -1,0 +1,78 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Vincent_(Destroyer)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-09-18T18:15:25Z)
+TITLE: Vincent (Destroyer) FCBC
+
+{{InfoBoxWarShip
+| image = [[Image:Vincent Class Corvette (Matt Plog) V1.jpg |291px]]
+| name = '''''Vincent Mk39b-Class''''' Destroyer
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 1]]
+| manufacturer = Star League
+| Use = General Purpose <br> Escort
+| Tech Base = Inner Sphere Advanced
+| Cost = 10,269,950,000 C-bills
+| Introduced = 2780
+| Mass = 420,000 
+| Length = 402 meters
+| Sail Diameter = 1,005 meters
+| Fuel = 3,000 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 10
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x6 Naval Auto Cannon 20
+*x4 Naval Auto Cannon 10
+*x12 NL/55s
+*x6 Naval PPC (Medium)
+*x34 Large Lasers
+*x34 Medium Pulse Lasers
+*x64 Small Pulse Lasers
+| Armor = Ferro-Carbide Armor.
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 4 / 6 
+| Crew = 29 Officers <br> 110 Enlisted/non-rated <br> 31 Gunners <br> 32 Bay Personnel
+| Grav Decks = 1 (1 = 60 meter diameter)
+| Escape Pods/Life Boats = 12 / 12
+| Heat Sinks = 1,000 (2,000) [[Double Heat Sinks]]
+| Structural Integrity = 40
+| BV (1.0) =
+| BV (2.0) = 61,742<ref>[https://bg.battletech.com/forums/index.php?topic=70851.msg1648753#msg1648753 Fate Can Be Cruel Part 2 - 2nd Post- BV and Stats]</ref>
+}}
+
+==Overview==
+A creation of 2ndAcr, the '''''Vincent'''''-Class Mk 39b Destroyer is a [[WarShip]] design produced in the [[Fate Can Be Cruel]]/[[Hegemony AU]]'s Star League. The ship is modification of the original Mk39 Class Corvette, where it's main weaponry has been broaden to include combination of Capital scale Energy, Ballistic, and Missile weapon system. The ship was built in 2780 near the end of the [[Star League Civil War]]. The ship continued to be used after the secret migration of the people of the [[Terran Hegemony]] to remote location in the [[Deep Periphery]] where new Hegemony was established. 
+
+==Armament and Equipment==
+Retaining the size and tonnage of the original Mk39 Corvette, the ship's firepower was enhanced for it's role as a Destroyer. Ship's principle forward arc long range firepower comes from use of light Capital grade Barracuda Class Missiles mounted in it's nose. The launcher has 20 rounds of fire before exhausting it's inventory of missiles. 
+
+Complimenting ship's forward missile launchers are pair of Class 10 Naval Auto Cannons (NAC/10) in each side front arc with six Large Lasers providing anti-aerospace fighter coverage. The forward side cannons have been given 100 tons of ammunition.
+
+Each of it's broadsides the ship mounts a trio of Class 20 Naval Auto Cannons with six Large Lasers. The NAC/20s been allotted 48 tons of ammunition for 120 shots.
+
+Rearward, the ship has four Class 55 Naval Lasers in each of it's side rear arch and aft firing archs complimented with six Large Lasers.
+
+Vincent's hull has been fitted with by 335 tons of ferro-carbide armor. With 20% more armor on it's nose, while rest of the ship's hull has even proportion of armor.
+
+Like most ships in Star League service, the ship has been fitted with Mobile Hyperpulse Generator (Mobile HPG) and  Lithium-Fusion Battery to allow for rapid deployment another solar system or in-system pirate point if needed.
+
+==Cargo==
+* Bay 1 - Fighters (6)                       - 2 Doors
+* Bay 2 - Small Craft (2)                    - 2 Doors
+* Bay 2 - Cargo (11955.5 Tons)               - 2 Doors
+==Notes==
+*The ''Vincent'' Destroyer was originally posted on the official BattleTech Forums as part of the Fate Can Be Cruel - Part I fan story series.
+
+*Fan art of the Vincent belongs to marauder648 and has given permission to use his images. The Vincent itself is a Mk42 Model Corvette vs the modified Mk39 used for this wiki.
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/index.php?topic=70851.msg1648753#msg1648753 Bg.BattleTech Forums - AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part I]''
+*''[[Fate Can Be Cruel - Book One]]
+
+==References==
+<references/>
+[[Category:Small WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Hegemony AU]]
+[[Category:Works by 2ndAcr]]

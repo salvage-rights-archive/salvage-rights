@@ -1,0 +1,26 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Mikhailov's_Musketeers
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-09-22T23:38:32Z)
+TITLE: Mikhailov's Musketeers
+
+{{InfoBoxMercenaryCommand
+|image=
+|caption=
+|title=Mikhailov's Musketeers
+|othernames=*Mik's Musketeers
+*Mik's Muskies
+|founder=[[Xavier Mikhailov]]
+|datefounded=3023
+|datedissolved=
+|datedestroyed=3068
+|hq=
+|commander=*[[Xavier Mikhailov]] <small>(3023—3039)</small>
+*[[Xīfēng Mikhailova-Zhuāng]] <small>(3039—3068)</small>
+|size=
+|affiliation=*Extremely strong ties to the {{Sarna|Capellan_Confederation|Capellan Confederation}}
+**Originally under the secret control of the {{Sarna|Maskirovka}} until 3039
+|status=Destroyed during the [[Battle of Woodstock]] in 3068
+|dragoonrating=B+
+}}
+[[Category:Anonymous ONI agent]]
+[[Category:Mikhailov's Musketeers]]
+[[Category:Works by Anonymous ONI agent]]

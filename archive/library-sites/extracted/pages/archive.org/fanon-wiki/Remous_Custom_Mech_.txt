@@ -1,0 +1,39 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Remous_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:46:32Z)
+TITLE: Remous (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Remous
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan 'Mech Works
+| model = REM 1.1
+| class = Assault
+| cost = 23,561,710
+| mass = 90 tons
+| chassis = Endo Steel
+| armor = Ferro Fibrous
+| engine = 360 XL
+| speed =
+Walk: 43.2 km/h
+Max: 64.8 km/h
+| jumpjets = 4
+| armament = 
+*1 Ultra AC/20
+*1 Gauss Rifle
+*2 Medium Pulse Lasers
+*1 ER Small Laser
+| BV (1.0) = 2,754
+| BV (2.0) = 2,879
+}}
+
+==Description==
+One of a pair of designs known as the two brothers.  This 'Mech, while heavier, carries the same load out as its littler brother.  The only difference between the two 'Mechs is the amount of armor that the machines carry.
+
+==Armament==
+
+
+==Variants==
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

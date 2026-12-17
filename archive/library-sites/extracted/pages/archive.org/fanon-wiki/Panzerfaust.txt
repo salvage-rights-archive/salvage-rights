@@ -1,0 +1,48 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Panzerfaust
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T15:41:50Z)
+TITLE: Panzerfaust
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Panzerfaust
+| designer = Autumn Mist Limited
+| manufacturer = [[General Motors]]
+| model = PZF-15A
+| class = Assault
+| cost = 10,872,000 C-Bills
+| mass = 100 Tons
+| chassis = Standard
+| armor = 18 Tons of [[Light Ferro-Fibrous]]
+| engine = Standard 300
+| speed = Cruising: 32km/h
+
+Flank: 54km/h
+| jumpjets = 90 meters
+| armament = 1x [[Rotary AC/5]]
+
+1x [[LRM-15]]
+
+4x [[Light PPC]]
+
+1x [[Medium Laser]]
+
+| BV (2.0) = 2,487
+}}
+
+==Description==
+The '''''Panzerfaust''''' design was sold to General Motors by AM Limited in 3060 but only six models were able to roll off the GM Kathil line before the facility was destroyed by Word of Blake forces. Luckily the six production models had already been shipped out and assigned to the [[Davion Assault Guards]] where they performed admirably in the final battles of the retaking of New Avalon from Word forces and later in the retaking of Terra under Devlin Stone.
+
+The 'Mech is a rather standard design using mostly off the shelf parts to form its core. This choice to keep things simple was the only reason any 'Mechs were finished at all before the Kathil facility was destroyed. The Assault Guard maintenance units are also quite fond of the decision as it allows for more time in the field and less time in the shop. The 'Mech's [[Light Ferro-Fibrous]] armored shell, however, is of the latest design and allows it to take extreme punishment. 
+
+==Armament==
+The ''Panzerfaust'' is designed to overwhelm single targets with massive firepower or to take on multiple targets equally and can operate equally well in open or urban terrain. Its primary weapon system is a devastating Mydron [[Rotary AC/5]] that is provided with four tons of [[CASE]] protected ammunition. Just as impressive however is the quartet of arm mounted [[Light PPC]], two to each arm, that help take the fight to the enemy at distances the Autocannon cannot reach. An [[LRM-15]] with a ton of [[CASE]] protected munitions helps round out the ''Panzerfaust's'' heavy arsenal. A single [[Medium Laser]] is mounted in the rear center torso to help ward off attacks from behind. Fifteen [[double heat sink]]s help to keep the 'Mech cool but can not quite manage the full load of weapons if fired continuously.
+
+==Variants==
+GM has agreed to continue providing any necessary parts kits the Guards might need but full production is unlikely to re-start any time soon which means variant models will be confined to field modifications.
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

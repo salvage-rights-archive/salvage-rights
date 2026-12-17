@@ -1,0 +1,132 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/LoSEiB2-10
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-27T00:26:40Z)
+TITLE: LoSEiB2-10
+
+[[File:Light of Sol (Earth in BattleTech) (Cover Art).png|right|350px|link=Light of Sol (Earth in BattleTech)]]
+='''''[[Light of Sol (Earth in BattleTech)]]'''''=
+==- Interesting Times 2.10 – <br><br>- '''''Ad Astra, Though The Path May Be Hard''''' -==
+'''<<[[LoSEiB2-9|Previous Chapter]]''' - <u>[[Light of Sol (Earth in BattleTech)#Chapter_Links|Return to Story Index]]</u> - '''[[LoSEiB2-11|Next Chapter]]>>'''<br>
+-----
+<br>
+''When the dust settled over the ruins of New York, Earth had grasped many prizes from the hands of the Marauders. The greatest, however, were the nine spacecraft they had seized from central park.''
+
+''Elizabeth Mathers, Long Haul, Wayward Wanderer, Danais class. Bounty Bound, Union class. Hit and Fade, Leopard class. Alongside a pair of light AeroSpace Fighters, a SB-27 Sabre and SPR-H5 Sparrowhawk, and one each of medium and heavy AeroSpace Fighters, an F-90 Stingray and a STU-K5 Stuka respectively. These were the greatest prizes of New York, not the BattleMechs, not the vehicles, not the infantry equipment, not even, though some would debate it, the prisoners and shipwrecked, because these nine craft held within them the key to the stars.''
+
+''The second it could, IATRO scoured the craft, checking every detail as fast as it could. What the organization discovered dampened the enthusiasm over the prizes, but by no means diminished it. Of the AeroSpace Fighters, the SB-27 Sabre and F-90 Stingray were damaged, the navy missile bombardment ripping through the armor of their mothership and leaving their bays to be struck. The SB-27 Sabre was a complete write-off, though the F-90 Stingray was at least partially salvageable. Both would be scrapped, while the SPR-G5 Sparrowhawk and STU-K5 Stuka would be used for testing.''
+
+''What was of greater importance was the damage done to the five larger ships. All of them had suffered minor to crippling damage during the bombardment. The hardest hit were the trio of Danais DropShips. As civilian DropShips, even if they were loosely based on the more militant Union DropShip, the three Danais were lightly armored, carrying barely more than half the armor of their military counterpart. In the post-battle surveys of the DropShips, both the Elizabeth Mathers and Long Haul were considered too heavily damaged for Earth to have any hope of repairing them. Due to this, both would be dissected by IATRO, providing valuable information on spacecraft technology and a source of spare parts for the less damaged Wayward Wanderer.''
+
+''Of the military DropShips, the Bounty Bound was heavily damaged, but its core components survived, making it salvageable, though requiring significant work. The Hit and Fade, on the other hand, was the most intact of the five DropShips. While it had only slightly more armor than the three Danais, the Leopard class DropShip was the smallest of the DropShips used by the Marauders, leading to it being targeted by the least number of missiles. The armor was significantly damaged, and several weapon systems were offline, but besides that, the ship was remarkably intact.''
+
+''Much to the displeasure of New Yorkers, the inability for most of the DropShips to move led to Central Park being, for all intents and purposes, turned into an IATRO base, focused on the deconstruction of the two written-off DropShips, and repairs on the more salvageable ones. The Wayward Wanderer and Bounty Bound would remain at their landing spot for a long time, with IATRO enacting repairs with extreme care, fearful of their inexperience leading to one of the priceless craft being further damaged. The Hit and Fade, however, was destined for a different fate. The minimal and significantly less delicate repairs needed for the smaller DropShip compared to its larger brethren meant that, even with the caution of IATRO, its repair time was measured in a few months, not well over a year or potentially years depending on the pace of research for the other two. While its usefulness in its designed role was minimal, the Hit and Fade would be able to move hundreds of tons into orbit at a time, more spacelift capacity than the entirety of Earth combined. With the loss of most satellites to the Marauders during the prior raid, that spacelift capacity was desperately needed.
+''
+''The Hit and Fade was going to be used, but the question was, where would it be stationed? Keeping it in Central Park wouldn't work for countless reasons, and Earth didn't exactly have an Inner Sphere spaceport. The United States offered the use of the Kennedy Space Center, upgraded to accommodate the needs of DropShips, but the US was already the site of the plurality of IATRO's existing facilities, leading to several United Nations members protesting the idea of placing the organization's main spaceport in the country as well. China offered the use of its own facilities, but the United States greatly opposed the offer.''
+
+''The debate would continue for months, with the Hit and Fade's repairs being completed before a decision was made. But still, in the end, a compromise was reached, one that, like all of the best compromises, everyone didn't like, but everyone could live with.''
+
+''The Russian Federation managed to avoid any Marauder attacks during the three raids, but its economy was devastated by aftereffects of those raids. Those aftereffects were further amplified by riots after the Summers Leak that started small, but became very, very large due to a heavy handed military response. The Russian government was broke, unstable, and looking for any way to deal with its problems. With that situation, the Federation, in exchange for some actions at the hands of other nations and a large sum of money, was willing to sell its lease on the Baikonur Cosmodrome to IATRO, with the approval of the Kazakhstan government of course. This gave IATRO near-complete control over its own launch site, something neither the United States nor People's Republic of China were willing to grant.''
+
+''Baikonor Cosmodrome was not perfect for IATRO's needs, but it held most of what it considered necessary to operate its small fleet of DropShips (whether what IATRO thought it needed and what it actually needed were one in the same, considering IATRO's beliefs about spaceflight were based on more primitive experiences, would become a notable subject of debate among the historical and spaceflight enthusiast communities in the future). The handover would occur in the waning days of November 2015, and by the middle of December, working with great haste considering the urgency of their mission to the world economy and the existing delay, the Hit and Fade, renamed the Enterprise as a reference and bone to the United States, was ready to launch.''
+
+-----
+'''SPACECRAFT ''ENTERPRISE'', EARTH, DECEMBER 2015/2915'''
+
+Captain Jerold Malady again felt the acceleration of the ''Enterprise'' in his bones as she climbed higher and higher above the surface of the world below, this Earth, according to the locals. In his mind, he counted down the seconds until that acceleration ended, a habit he had gotten into so long ago he couldn't remember.
+
+Captain Malady had been a spacer for a long, long time. He may have been born on [https://www.sarna.net/wiki/Marik Marik], but the stars and void had been his true home ever since he ran away from home at seventeen and offered to be dirt cheap muscle on a passenger-hauling Mule in exchange for passage. That position moving things around and looking scary with his third-rate gear during meetings eventually became an apprenticeship under one of the pilots, then a job as a copilot, then a job flying shuttles once he went his own way. Forty years and and at least five times as many star systems later he had a captaincy of his own, even if it was working for a corporation instead of owning his Songbird outright. It wasn't the life he expected growing up, but it was his life for good or ill.
+
+I'll, in his case, was being kidnapped by a group of fucking rogue mercenaries who wanted to play pirate in the Periphery. They even renamed his ''Songbird'', trying to make him call his precious ship the ''Elizabeth Mathers''!
+
+'At least they're suffering for it.' Captain Malady grinned under the g-force of the burn. The ''Marauders'' on his ''Songbird'' hadn't lived long enough to be taken prisoner by the locals. The wraith of anger spacers was legendary.
+
+Soon enough, the acceleration faded, and the gravity it provided disappeared. One of his new crew members let out a faint noise as he started floating, waving his arms around due to the new experience.
+
+Captain Malady scoffed. 'Green, the whole lot of them.' A few of his new crew were true spacers from the Songbird or the ship's original crew, but for every experienced spacer, there was a rookie poking them, who knew nothing about what it took to run a DropShip.
+
+He tried to reel in his criticism. He hadn't exactly started as a glowing paragon of competence, and everyone had to start somewhere, even if he wished that somewhere wasn't on his new ship.
+
+Besides, this was the definition of a milk run, the kind of thing most planets just used some Small Craft for. Head up into orbit, drop off a few satellites, then head back to base and let the locals poke around the ship until it was time for another run. Annoying, but simple, and relatively safe.
+
+Mentally preparing himself to deal with them until they either became real spacers or were replaced, Malady went through the motions of command he had performed a thousand times before, only this time, with a different ship, and a different master.
+
+-----
+<br>
+''The efforts of the Enterprise and later the Bounty Bound and Wayward Wanderer would prove vital in repairing the world economy in the aftermath of the Marauders' raids. One flight at a time, the DropShips replaced the gutted satellite constellations of Earth, bringing such vital components of modern society as GPS, advanced weather tracking, and the internet back online.''
+
+''While Earth's economy did not immediately recover to pre-Marauder levels, the major depression the world was facing slowed down, and eventually started to reverse, greatly amplified by the early successes of IATRO in reverse engineering Inner Sphere technology.''
+
+''As the immediate need for Earth's precious few DropShips faded, their schedules opened up for more scientific missions, the missions that, while less important to Earth's survival and prosperity, would let the ships and their crews go down as even greater names in history. ''
+
+----
+'''LUNA, SOL, JULY 2016/2916'''
+
+The Lunar surface was silent, undisturbed, as it had been for decades. The younger sibling of Earth, its eternal partner in the cold void of space, was a lonely place. Most of its surface remained untouched by mankind, with only tiny fragments changed by the actions of a sparse few travelers nearly a lifetime ago. For one, fleeting moment, humanity had reached out and grasped their home's closest companion, but within a scant few years, they had given up on the pale world of lifeless rock, retreating back to their own pale blue dot, keeping close to her baring a few unmanned probes.
+
+Some would call that one of the great tragedies of the twentieth century, the time mankind held a future among the stars within its grasp, too focused on the problems of their day to see what they had abandoned for all mankind. Others would claim it was an Icarian moment, the children of Earth reaching too far too fast beyond their cradle, fueled by fear and pride and the rivalry of nations, pushing beyond what the technology of their day could support before crashing down upon reality once the flags were planted and the vows were fulfilled.
+
+Whether the folly of the Twentieth Century was in reaching out or in letting go, the question would soon become moot. For while the children of Earth had left the cratered surface of Luna, they had not forgotten it, and they had not stopped dreaming of that desolate land of possibility. When the world forever changed, when the tools of fantasy became reality, the children of Earth looked upon their oldest companion, and reached once more.
+
+A radiant light basked the Lunar surface, a glow stronger than any that had come from distant Sol.
+
+Slowly, the glow became brighter and brighter as the source came closer and closer to the Lunar surface, until the scorching heat of the engine plume crashed against the desolate rock. It wasn't long after that the plume was joined by the metal of landing gear, and then it was the landing gear alone that impacted the world below.
+
+That would not be true for long. Soon, the ramp of the ship lowered, and from the ship came men and women in bulky suits, fashioned by the hands of Earth, not its distant descendants among the stars.
+
+The first small step on the Lunar surface in over forty years was followed by a stampede of others. The first woman to enter Luna's silent embrace would be the fifth of the horde, an American woman from Maryland, but even she would be a footnote compared to the rest of their mission.
+
+As the men and women left their ship, they brought with them flags, so, so many flags. The first to strike the ground of Luna would be American, an ode to those who came before them, but it would be alone for only moments before a second flag joined it, then another, then another.
+
+Nearly two hundred flags formed a circle on the Lunar surface, standing together in the airless void.
+
+It was a nearly pointless act, a publicity stunt, a statement of unity from a world rife with infighting and internal squabbling, forced together only by outside threats and the will of their peoples to protect from them. Nonetheless, it was a strong symbol, one almost as respected and remembered as the one that would follow it.
+
+Vehicles larger than any to tread upon the Lunar land before disembarked from their transport, carrying with them equipment and materials. Then the astronauts got to work, building up the bedrock of a base.
+
+The work was long. The ship had to leave after a few days, supplies running low and its lift capacity needed elsewhere. A small group of minders were left behind, maintaining the facilities and performing some minor tests. When the ship returned, the work began again. When it left once more, the number left behind weren't merely a carefully chosen few, but a robust team, ready to continue the work.
+
+Slowly, that patch of desolate Lunar rock turned into something more: a beacon, a bastion of mankind on an otherwise lifeless world, and a message, both to themselves and the cold, uncaring universe Earth found itself within:
+
+The children of Earth would not stay still, the children of Earth would step out of their cradle, no matter how hard the path beyond may be. 
+
+----
+<br>
+''The creation of Armstrong Base (later renamed Armstrong City) was a major event for Earth, and showed the general populace the real progress being made.''
+
+''While, intellectually, most people knew there were advances occurring, barring a few demonstrations or IATRO announcements, those advances went unnoticed. It would take years for most of the technologies reverse engineered by IATRO to trickle down into the civilian sector in any substantial numbers, leaving a large gap where it seemed like nothing was being done, a gap that existed when the countries of Earth needed to show they were doing something more than ever with their still-recovering economies and the unrest created by the Summers Leak.''
+
+''Sure, the military demonstrations impressed some, and the replacement of Earth satellites was massively important, but the former demonstrated merely claims and weren't the attention of much of the public, while the latter was the return of a status quo that existed before the Marauders. Armstrong Base however? It was something new, a permanent base beyond the orbit of Earth. Even for those less interested in space exploration, it demonstrated progress towards something, which was amplified when multiple world governments started moving money through social and conventional media to get people talking about the benefits of said space exploration, particularly the economic benefits of things like orbital manufacturing and asteroid mining.''
+
+''Such benefits were years or decades away, but they gave the people of Earth something to see as a future, instead of simply wondering if the economy would return to 'normal' or when the Marauders would return to destroy another city.''
+
+''In the background, the governments of the world worked to build a real path forward, though its beginnings would be difficult. ''
+
+-----
+'''HOTEL, NEW YORK CITY, EARTH, JULY 2016/2916'''
+
+United Kingdom diplomat Albert Liao slowly opened his eyes as an alarm rang in the background. Slowly, the man lifted himself up and got out of bed.
+
+The hotel room was rather spacious, befitting the head of a delegation. What it also had was an expansive window looking out towards the New York skyline, or rather, what had been the New York skyline.
+
+There were deep voids in the skyline in front of Albert, and he could see the surface of the city in some place, where colossal skyscrapers once stood. In some areas, there was construction, people working to rebuild what was lost, but in far too many others, the rubble had been cleared, the bodies taken, and the land left to fester.
+
+It was intentional, Albert was almost certain of it. Nearly every room for his delegation, and many for the countless other delegations staying in the building, faced Central Park and the other devastation from the ''Marauders' ''attack, a reminder of why their job was needed, and why they had to do it well.
+
+Albert noted, with some actual happiness, that the number of abandoned plots were less than there were a year ago when he arrived in New York, or even new years. The city was healing, slowly, painfully, but healing.
+
+And just like that healing wound was meant to remind him, it was Albert's job to make sure that healing could continue, and that no more wounds like the one in New York could occur.
+
+With that in mind, Albert got himself ready, even as his old body protested moving at this hour. While Albert showered, he tried to remember what his schedule for the day would be.
+
+First would, of course, be a breakfast with the French chief delegate, mostly light on business, though Albert would try to confirm if the French government's stance on the proposed changes to article two, which was mostly a way for the Chinese to try to sneak a new loophole into the no national combat spaceships rule, matched with what he expected. Then the actual meetings would begin, the first half of which would likely focus on America's own war against article two until McAlister finally gives up and accepts that combining space military efforts meant the US military couldn't have its own military DropShips or orbital bombardment cannons or whatever the bloody hell he was trying to get an exemption for this time. After a few hours, they would go for a lunch break, which Albert would spend explaining to the chief Saudi delegate that screwing with oil prices at this point was more liable to get him and all the other princes shot than get them what they wanted.
+
+The second half of the meeting would probably focus on hammering it into the Egyptian chief delegate's head that no, there was no possible reality where everyone agreed to give their nukes away and not give up the right to have them in the first place. Albert almost admired the man's stubbornness, if not for how much of a pain in the ass it had quickly become.
+
+Once the official meetings of the day had ended, Albert would have a nice, if early dinner with the Korean and Philippines delegates where he would try to convince them that putting a clause in a founding document forbidding any diplomatic relations with the [[Draconis Combine]] was a horrible idea and they should stop suggesting it. Since China abandoned that little crusade after making their token effort, Albert expected the rest of the group to realize no one was going to go for it. At this point, Albert wasn't sure whether those two were holding out for some concessions to make them shut up or if they were actually fucking with most of the countries on Earth.
+
+When that likely-annoying dinner was over, Albert would finally get some free time, which he would spend at the little game store he found. It had a fantastic selection to peruse, and there were plenty of people up to play some games, something that was depressingly lacking among the hundreds of delegates he had to work with.
+
+With his cleaning complete, Albert Liao walked out of the shower, and finished his preparations for another day at the unification summit. A bit of a misnomer name considering most of the actual heads of state had left months ago, but that was only a minor detail.
+----
+'''<<[[LoSEiB2-9|Previous Chapter]]''' - <u>[[Light of Sol (Earth in BattleTech)#Chapter_Links|Return to Story Index]]</u> - '''[[LoSEiB2-11|Next Chapter]]>>'''<br>
+
+[[Category:Light of Sol (Earth in BattleTech) Chapters|2.10]]

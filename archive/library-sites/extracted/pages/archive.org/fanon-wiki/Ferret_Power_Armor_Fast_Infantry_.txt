@@ -1,0 +1,55 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ferret_Power_Armor_(Fast_Infantry)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-01-27T02:52:01Z)
+TITLE: Ferret Power Armor (Fast Infantry)
+
+[[File:Ferret Power Armor (Standard).jpg||right|frameless|362x362px]]
+{{InfoBoxBattleArmorCustom
+| Name = Ferret Power Armor (No Jump)
+| Designer = 2ndArc 
+| Manufacturer = Hegemony (In Exile)
+| Use = Anti-infantry/reconnaissance
+| Weight Class = Light
+| Tech Base = [[Clan Tech|Hegemony (Clan) Technology]]
+| Cost = ????? C-Bills
+| Introduced = Circa 2851 (Special ops) <br> 2861 (Hegemony)
+| Mass = 750 kg
+| Top Speed = 32 km/h
+| Armament = '''''Weapons & Equipment'''''
+*x1 ER Small Laser
+*x2 Improved Sensors
+| Armor Type = Standard (6 points)
+| BV (1.0) = ???
+| BV (2.0) = 586 (Pre Squad 6 Troopers)
+}}
+
+==Description==
+'''Ferret Power Armor''' Fast Infantry variant is a light weight armored infantry issued suit belonging to the Hegemony (in the Fate Can Be Cruel fan book series).
+
+The former [[SLDF]] turn, Periphery-based [[Terran Hegemony]] developed the suit in it's self-imposed exile from the war torn galactic home of humanity, the [[Inner Sphere]].  The Fast Infantry is a variant developed as alternative to it's standard model Ferret which uses Jump Jets in place of increase ground speed. This increase speed can take enemy troops by surprise as well be able maneuver in fashion normal troops would not normally be able to accomplish with it's armored protection.
+
+The Hegemony fields squads of six troopers of these powerful and speedy units originally deployed by Special operations troops beginning in the 29th Century starting in 2850.  As production rose, the Hegemony Armed Forces (HAF) began issuing field the suits to Regular Regimental Forces by 2961. The Squad were originally transported by [[Prowler BA Combat Vehicle|Prowler Personal Transport]].  However, by suit's first deployment the [[Turhan II BA Transport Vehicle|Turhan II BA Transport]].
+
+While Hegemony had largely been isolation from rest of Human space, the Ferret first saw action in the [[Tortuga Dominion]] during [[FCBR-2_Chpt_14#September_3009|3009 Tortuga Dominion invasion.]]. Where they performed well, but largely were unknown to rest of the Inner Sphere as well and ever present [[ComStar]].
+
+==Armament and Capabilities==
+Fast Infantry variant, commonalty known as the Non-Jump version, is a highly mobile ground unit. It is on par with the earlier [https://www.sarna.net/wiki/NighthawkNighthawk PA], with considerable more armor and while differing with its increase ground speed. The suits uses Armored Gloves which allows troopers to use infantry type weapons in addition to it's built in weapon system. This is necessity due to Suit's lack of built-in Anti-Personnel weaponry.
+
+The suit's features it's primary weapon found in it's left arm, an Extended Range Small Laser. The weapon like much of the Hegemony technology is based on [[Clan Technology]] developed by survivors of Clan Wolverine.  While in the field, the suit acts as a spotter with it's [https://www.sarna.net/wiki/Improved_Sensors Improved Sensors].
+
+*'''Attack Abilities - '''<u>Swarm/Leg Attack/Mechanized/AP</u>: Yes/Yes/Yes/Yes
+
+==Variants==
+The Ferret being first of the Hegemony armored infantry troops designed by it's own scientist not associated with the past Star League.  The scientist/engineers had developed two further variants for the Power Armor.
+
+;[[Ferret Power Armor|Ferret Power Armor (Standard)]] : Primary version of the suit, this variant adds Jump Jets at the cost it's mobility and extra weapons/equipment
+;[[Ferret Power Armor (Marine)]] : Intended for space operations, boarding hostile spacecraft, this Marine variant hosts tools for force entry and combat.
+
+==Notes==
+This armor is picture is not necessary it's true appearance. Art does suppose to represent the Marine version of the Ferret. The art work was originally created for [[Technical Readout: Project Neptune]].  It was used with permission from Steven Cross, whom Fan art created/commissioned/funded/commissioned to by Steve Cross.
+
+==References==
+*[[Fate Can Be Cruel - Book Two]]
+
+[[Category:Hegemony AU]]
+[[Category:Battle ArmorCustom]]
+[[Category:Works by 2ndAcr]]

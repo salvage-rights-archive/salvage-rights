@@ -1,0 +1,114 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/EiS_Log_22
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-19T01:42:52Z)
+TITLE: EiS Log 22
+
+[[File:Exile_in_Syberia_(Cover).jpg|frameless|right|220px|link=Exile in Syberia]]
+<u>'''Exile in Syberia'''</u><br>
+<u>'''[[EiS Log 21|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 23|Next Chapter]]'''</u><br>
+
+----
+'''''Unit Log, Current Unit Designation WheelMech GRF-S1-1168C-J'''''<br>
+'''''<u>Date 3018-09-06 19:48:07, Log Entry 22</u>'''''
+
+Saying I was going to comb through the base computers to look for archived AIs was a lot easier than actually doing it.
+
+Part of the problem was figuring out how the local computer systems worked. I'd figured out some of the rudimentary systems, like how to connect to the lighting, the doors, and a few other basic systems. I could tell the base was getting power again, but hadn't figured out how to access where the power was coming from.
+
+Besides the basics, most of my access so far had been to a secondary server I appeared to be able to open a text-only connection to, that appeared to be vaguely [https://en.wikipedia.org/wiki/Unix-like UNIX-like in syntax], which isn't completely unfamiliar to me, but not my preferred OS or method to operate in. Also, have you ever tried searching for specific files on a network using just the command line when you don't know what other machines are out there, or what network protocols they all talk with?
+
+So progress has been slow. I'd not yet found the equivalent of a graphical in the base computer system, or a, web browser, or search engine, so I've been having to search clumsily, mapping out the network as I go, and figuring out what I can and can't access this way. I had some theories that some of the systems were actually on the lower levels, and unintentionally isolated from the part of the base we could still access at the moment. With our access to the main hangar restored, Ripley has started trying to dig out the accessways to the lower levels, and I'd be able to see if the network cables between the two sections had been cut.
+
+In the meantime, though, there was another mystery to uncover: the ''Leopard''-class DropShip sitting in the hangar. I still didn't see any obvious hull breaches, though there were signs of damage, both impact and combat. I'm not exactly a rocket surgeon, though, so my assessment wasn't going to be enough. I checked with ''Spanner'', and while he's got the skills to repair full-sized 'Mechs and even the smaller MiniMechs that Syberia fields, bigger craft like DropShips were a bit far afield for him. We really wouldn't know whether that DropShip would fly again without the input of any AI still aboard.
+
+And that's where I came in. Because I didn't want to have a friendly fire incident, I had my AutoBoP companions wait in the main part of the base while I boarded the DropShip again. Despite the number of decades that had passed, there was still a trickle of power to some of the systems aboard, even with the [[fusion reactor]] shut down, thanks to a combination of onboard battery reserves and a power cable running from the hangar to the ship. I tried to connect to the ship through the usual wireless protocol that I used to communicate with other AutoMechs:
+
+-----
+
+'''{Connect to THDS Nebula Strix? Y/N} Y'''
+
+'''(GRF-S1-1168C-J "Groundwave" recognized. Connection accepted.}'''
+
+'''{THDS Nebula Strix Central AI is shut down. Restart? Y/N} Y'''
+
+'''{System restarting.}'''
+
+-------
+
+I waited several minutes as the DropShip's systems restarted. Interior lights lit up and, finally, the AI itself spoke in a disembodied, feminine voice that seemed achingly familiar, though I couldn't say why. "Groundwave? Is that really you? Last time I heard, Major West was going to stuff you in that old Sounder chassis, but I kind of had my own issues at the time. You're…kind of a mess."
+
+"A mess?" I asked. " Yeah, I guess I am. I've been pieced back together with a bunch of spare part," I replied. "And if I'm me, I guess it kind of depends on what my definition of 'me' is. Sorry, I hate to say it, but I don't really remember you, ''Nebula Strix''. Hell, I don't remember much of anything before I got woken up."
+
+"Just call me Strix, Groundwave. You always did. And I'm not surprised you don't remember much. You got your circuits rung pretty hard. They must have had trouble restoring your full backup. I'm guessing West got some help putting you back together? Wait…no. I just got a time refresh from the local network. It's 3018? What the hell happened? Why'd it take so long to reactivate me? Who in the creators' names is in command now?"
+
+"Uh…that's a good question. We're the only units flagged as Terran Hegemony that have been around since, oh, at least the last 100 years. So…congratulations on your promotion to the head of the Hegemony's aerospace forces?"
+
+"I mean which humans are in charge now, you goof," Strix said, laughing.
+
+"Yeah, see, that's the thing," I sighed. "Humans appear to have gone extinct on Syberia at least a hundred years ago."
+
+"Well…scrap," she said, shocked. Strix was silent for a few seconds, as she contemplated the destruction of her progenitors. "Wait, just us? Who reactivated you, then?"
+
+"AutoMechs from the Autonomous Barony of Primus."
+
+"Ugh, those snooty fraggers?" Strix said, irritated at the concept. "I mean, I guess it could be worse, we could be the DemoCons, but, seriously, AutoBoPs? They're not trying to say this base is theirs now, are they?"
+
+At that, I laughed. "I told their commander, Primus Optimal, that while I appreciate him waking me back up, and I'm certainly willing to entertain working with them, as far as I'm concerned, it's my damn base. Well, ours, I guess. I didn't know you were here at the time."
+
+Strix laughed. "I would have loved to have seen that. Are any of them still here? I don't suppose they sent someone who specializes in DropShip repair…"
+
+"They are, and they didn't," I noted. "They've got a RepairMech named Spanner, but he's specialized in standard AutoMechs and MiniMechs."
+
+"Hmm," Strix mused, "It'd be hard to guide him through repairs like this. I don't suppose you've got a spare AutoMech chassis around, do you?"
+[[File:TRO Syberia - Beetle Bee - Beetle Class AutoMech.png|thumb|''Beetle'' Class AutoMech]]
+"We've got two we've recovered so far: an old Phoenix Hawk and a Biplaner. After we got this old body running again," I said, gesturing to myself, assuming that Strix could see me on camera, "I gave Manx, an AutoBoP Beetle-class, my old Sounder chassis to use, since he got shot out of his old one. I suppose we could also convert Major West's Highlander, too, if you wanted to use that."
+
+"No," Strix objected rapidly. "That was his. Wouldn't feel right to take it."
+
+I nodded, assuming that she could see me somewhere on camera. "Yeah, that's why I didn't take it, either, but I wanted to make the offer."
+
+"…I don't suppose the Phoenix Hawk is actually a Seeker, is it?" she asked.
+
+"Nope. Good old-fashioned, non-transforming PXH-2 ''Phoenix Hawk''."
+
+"Yeah, those can't fly."
+
+"They can jump pretty far," I added helpfully.
+
+"But they can't fly," Strix said firmly. "Well, it'd only be temporary, and a Biplaner might fit into maintenance corridors easier than a ''Phoenix Hawk'', anyway. And we're definitely going to want to get me fixed up if you're still wanting to get off of Syberia."
+
+That caught me by surprise. "I, uh, talked about that a lot, I take it? Wait, if I talked about it then, why didn't I leave back then?"
+
+"And go where?" Strix asked. "The ship that dropped you off jumped out of system before anyone found a copy of you in the computer core you were in. We didn't have any ship that could have tracked them down, and my understanding is the ships that brought humans to Syberia have long since stopped working, and were abandoned in a parking orbit somewhere in the outer system. I don't know that anyone remembers where they are, and even if they did, I don't know that anyone can fix them, unless you happen to have a font of knowledge on how faster-than-light travel works stored in that spare core somewhere."
+
+I thought about that. There were definitely memories in that spare M-4 computer core that I don't remember from my current memories, and that core, while larger than anything being used in an AutoMech today, was still not big enough to control an entire WarShip like a ''Baron'', or a ''Vincent''.
+
+"Why would I drop a copy of myself off here, and then leave?" I asked out loud, not really to Strix, just more like sounding the idea out.
+
+"You didn't say," Strix replied. If she'd been humanoid, I swear she would've shrugged. "You said disaster was coming, and it looks like you were definitely right, but we were already fighting periodic wars when you got here. I know Major West took it seriously, but what was left of the Terran Hegemony Armed Forces on Syberia were in significant decline at that point, so even if he and his superiors took the thread seriously, evidently there was little they could do to stop it, since, you know, it's just us left."
+
+"You didn't find anyone in the lower levels of the base?" Strix asked seriously.
+
+"Still trying to dig that part out. Getting the upper level here and access to your hangar were the priority. And I'm still trying to figure out how to access the base."
+
+"Scrap, you really did get your circuits rung, didn't you?" Strix sighed. "I may be able to help with that. But, we probably shouldn't keep our AutoBoP…allies? Friends? Whatever, we probably shouldn't keep them waiting, and you should probably make some introductions."
+
+"Fair enough," I agreed. "Here, let me send you the common frequencies and keys we're using for local comms." Using the wireless connection I already established, I uploaded our comms info to her, then sent a short broadcast on the shared frequency I'd established with the AutoBops.
+
+{Groundwave: "Hey, all. Glyph, Spanner, Manx, it's safe to come in now. Strix isn't going to shoot you on sight."}
+
+{Nebula Strix: "Oh, I'm sure they'll find that reassuring. But, to be fair, if they frak around, they'll find out."}
+
+Yeah, this was going to go well.
+
+"Hey, Groundwave?" Strix asked.
+
+"Yeah?"
+
+"Why are you carrying a snub-nose PPC? Do you even have the heat sinks for that?"
+
+------
+<u>'''[[EiS Log 21|Previous Chapter]]''' - '''[[Exile in Syberia|Return to Story Index]]''' - '''[[EiS Log 23|Next Chapter]]'''</u><br>
+
+[[Category:Syberia AU]]
+[[Category:EiS Chapters|023, Log]]
+[[Category:Works by Giovanni Blasini]]

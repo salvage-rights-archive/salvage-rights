@@ -1,0 +1,75 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Vincent_Corvette_(2774)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-09-19T03:08:18Z)
+TITLE: Vincent Corvette (2774) FCBC
+
+{{InfoBoxWarShip
+| image = [[Image:Vincent Class Corvette (blockcade run) (by Colourbrand).jpg|291px]]
+| name = '''''Vincent-Class''''' Corvette (2774)
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 1]]
+| manufacturer = Star League / Terran Hegemony (Periphery)
+| Use = Picket <br> Escort <br> Patrol <br> Picket Vessel
+| Tech Base = Inner Sphere Advanced
+| Cost = 10,269,950,000 C-bills
+| Introduced = 2774
+| Mass = 140,000 
+| Length = 406 meters
+| Sail Diameter = 1,006
+| Fuel = 2,000 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 3
+| KF Drive Integrity = 5
+| LF Battery = No
+| Armament = '''Main Weaponry'''
+*x4 Naval PPC (Heavy)
+*x12 Naval Lasers 55
+*x6 Large Pulse Lasers
+*x6 Large Small Lasers
+| Armor = Improved Ferro-Aluminum Armor
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 4 / 12 
+| Crew = 23 officers <br> 71 enlisted/non-rated <br> 27 gunners <br> 44 bay personnel <br> 84 marines 
+| Grav Decks = 1 (1 = 30 meter diameter)
+| Escape Pods/Life Boats = 20 / 20
+| Heat Sinks = 1200 (2400) [[Double Heat Sinks]]
+| Structural Integrity = 33
+| BV (1.0) =
+| BV (2.0) = 22,230<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648745/#msg1648745 Fate Can Be Cruel Part 1 - Viligant Class Corvette (2774) - BV and Stats]</ref>
+}}
+
+==Overview==
+The '''''Vincent'''''-Class Corvette is one of three variants of [[WarShip]]s designed and produced in the [[Fate Can Be Cruel]]/[[Hegemony AU]]'s Star League by same name. A creation of 2ndAcr, the ship is a energy variant of the original Mk39 Class Corvette.
+
+Conceived by Vice Admiral Vice Admiral Percy Siemens, the 2774 variant was designed to be go without need replenishment. The design was allowed philosophy that would allow ship to be operating Deep Periphery and to be less burden on SLDF's supply lines. By 2774, the Terran Hegemony's means to replenish naval autocannon and capital missile ammunition was not fixed, this would be temporary solution to the problem.<ref>[[FCBC_-_2774#April_to_June|Vice Admiral Percy Siemens's Vincent Class Corvette plans for upgrade.]]</ref> 
+ 
+An existing ship would soon be converted to this new configuration of the ''Vincent'', SLS ''Blommestein''. In this upgrade all it's weapons would be removed favoring energy based weapons, additionally the ship would be retrofitted with Naval Comm-Scanner Suite & Mobile HPG.
+
+==Armament and Equipment==
+While it's engine and and sensors were improved, the most drastic change is the Vincent's weaponry.  The ship has balance of long-range Class-55 Naval Lasers fitting in Capital Laser bays in all it's firing arcs, except it's broadsides arcs. In Broadside, in place of the long reaching laser, is pair of Heavy Class, Naval PPCs when enemy is closer to the ship so it may finish them.
+
+The ship's anti-aerospace weaponry and point defense is handled by four Large Pulse Lasers and Small Pulse Lasers found in each of the ship's firing arcs.
+
+The 2774's hull has been fitted with by 90 tons of  improved ferro-aluminum armor. With 20% more armor on it's front and front side facing arcs, while rest of the ship's hull has even proportion of armor.
+
+Intended for general combat as well as scout/picket vessel, where the Mobile Hyperpulse Generator (Mobile HPG) can relay information to other SLDF units in other solar systems. When in combat, the ship can be part of a network of ships fitted with the NavCom Suite, which relays targeting information improving odds of killing target with more accuracy.  
+
+==Cargo==
+* Bay 1 - Small Craft (4)                 - 1 Doors
+* Bay 2 - Fighters (6)                    - 2 Doors
+* Bay 2 - Cargo (88756.0 Tons)            - 1 Doors
+
+==Notes==
+*The ''Vincent'' Corvette (2774) was originally posted on the official BattleTech Forums as part of the Fate Can Be Cruel - Part I fan story series.
+
+*Fan art of the Vincent belongs to colurbrand. 
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648745/#msg1648745 Bg.BattleTech Forums - AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part I]''
+*''[[Fate Can Be Cruel - Book One]]
+
+==References==
+<references/>
+[[Category:Small WarShips]]
+[[Category:Works by 2ndAcr]]
+[[Category:WarShipsCustom]]

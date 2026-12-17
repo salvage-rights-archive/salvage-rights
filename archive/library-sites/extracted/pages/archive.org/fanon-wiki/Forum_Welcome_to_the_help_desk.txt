@@ -1,0 +1,10 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Forum:Welcome_to_the_help_desk
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2008-09-30T02:16:31Z)
+TITLE: Forum:Welcome to the help desk
+
+{{Forumheader|Help desk}}
+
+<!-- Please put your content under this line.  Be sure to sign your edits with four tildes: ~~~~ -->
+Welcome to the {{SITENAME}} help desk.  This is the place to ask for help with anything related to the wikia.  There are more help pages in [[:Category:Help]] or you can also ask questions on the talk pages of any of the [[Special:Listadmins|site admins]].
+
+See [[Help:Forums]] for more on how forums work and how to add new forums to the [[Forum:Index|index]].

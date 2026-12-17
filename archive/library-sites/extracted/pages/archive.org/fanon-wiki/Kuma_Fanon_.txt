@@ -1,0 +1,50 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Kuma_(Fanon)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T15:58:59Z)
+TITLE: Kuma (Fanon)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Kuma (Bear) 
+| designer = ???
+| manufacturer = ???
+| model = ???
+| class = Assault
+| cost = 10,061,688
+| mass = 85 tons
+| chassis = Endosteel
+| armor = 14.5 standard
+| engine = 255 Standard
+| speed = 3/5/3
+| jumpjets = Standard
+| armament = 
+*1 Gauss Rifle (4 tons ammo)
+*1 ER PPC with capacitor
+*1 LBX-5 (2 tons cluster ammo)
+*1 ER Small Laser
+*1 c3 slave
+*1 Guardian ECM Suit
+| BV (1.0) = 2123
+| BV (2.0) = ???
+}}
+A relatively inexpensive long-range, firepower Mech. The Kuma is between the Shikoku Assault Brawler and Kistune Heavy Hunter as a Mech that can offer massive fire-support.
+
+==Description==
+
+A monster of a Mech, the Kuma delivers up to 2 15 damage point shots of concentrated fire at enemy Mechs from at 22 hexes, added with a more accurate LBX-5 shot (for 35 damage, concentrated) at 21 hexes and even has some limited AA capability. It is also heavily armored, and has plenty of ammo (4 tons of Gauss Rifle, 2 tons of LBX-5 Cluster). An ER Small laser deters infantry. And like all Combo Mechs, it has a C3 slave.
+
+Last a Guardian ECM suit helps keep it safe.
+
+==Armament==
+
+1 Gauss Rifle (4 tons ammo)
+
+1 ER PPC w/Capacitor
+
+1 LBX-5 AC (2 tons of ammo)
+
+1 ER Smaller Laser
+
+1 Guardian ECM Suit
+
+1 C3 Slave
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

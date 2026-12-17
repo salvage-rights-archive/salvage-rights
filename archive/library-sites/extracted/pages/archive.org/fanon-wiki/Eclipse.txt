@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Eclipse
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T13:14:07Z)
+TITLE: Eclipse
+
+{{SarnaFanon}}
+{{InfoBoxASFCustom
+| image = [[Image:*.***|191px]]
+| name = Eclipse Medium AeroSpace Fighter
+| designer = [[User:Porty1119|Porty1119]]
+| manufacturer = Wangker Aerospace
+| model = F-697
+| Class = Medium
+| Tech Base = Inner Sphere
+| Introduced = 3050
+| mass = 70
+| structural integrity = ???
+| frame = ???
+| power plant = 300
+| Fuel = ???
+| armament = *[[AC-20]] 2x [[LB 10-X AC]] 2x [[Medium Pulse Laser]] [[ER Small Laser]]
+| communications system = Ranker 150B
+| tracking & targeting system = Ranker TA1000
+| heat sinks = 20
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+==Description==
+
+Designed as a multirole fighter, the Eclipse saw limited service in the [[Draconis March Militia]] of the [[Federated Suns]]. It proved to be extremely effective as a [['Mech]] buster, as well as against enemy fighters.
+==Armament==
+
+Reflecting the FedSuns obsession with autocannons, the Eclipse mounts a mammoth [[AC-20]] in its nose, with an [[LB 10-X AC]] under each wing, supported by [[Medium Pulse Lasers]] mounted under the forward canards. A single [[ER Small Laser]] deters pursuit.
+
+==Variants==
+
+-Eclipse-B-Intended as a missile boat, the Eclipse-B is fitted with an Artemis IV-enhanced [[LRM-20]] under each wing. A single [[Medium Pulse Laser]] is mounted under the nose, and the craft retains its [[ER Small Laser]].
+
+-Eclipse-C-Configured for air-to-ground strafing, this variant of the Eclipse retains the original [[Medium Pulse Lasers]], with an [[ER Medium Laser]] and [[Large laser]] under each wing. A pair of [[SRM-6]] launchers are fitted in the nose.
+==References==
+<references />
+
+
+[[Category:AeroSpace FightersCustom|{{PAGENAME}}]]

@@ -1,0 +1,59 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Nadin
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T16:19:06Z)
+TITLE: Nadin
+
+{{SarnaFanon}}
+{{InfoBoxDropShipCustom
+| name = Nadin
+| Designer = Dogs of War merc unit
+| manufacturer = Dogs of War merc unit
+| Use = Multi purpose drop ship
+| Type = Custom design based on no one type
+| Tech Base = Periphery
+| Mass = 40.000
+| Length = 100m
+| Width = 45m
+| Height = 30m
+| Drive System = Fusion engine and KF drive
+| Safe Thrust = 50 AU per hour
+| Maximum Thrust = 70 AU per hour
+| Fuel = 1000 Tons
+| Burn Rate = 1 Ton per AU
+| Armament = 8-ERLRGLASS 2-NLASS 4-RG 4-LCPPC 1NWH
+| Armor = 20.000 Tons Naval Class Armor
+| Crew = 12
+| Heat Sinks = 1000}}
+
+
+==Description==
+Strictly Illegall due to its use of nuclear weapons, the Nadin dropship was self manufactured by the merc unit "Dogs of War" as their personal transport ship. The great advantage the Nadin has over over dropships of its size is that 50% of its weight is armor, although this has the knock on effect that its oversized engines don't make it any faster than normal. The Nadin is designed to withstand a lot of fire, in fact it was once used as a ram to demolish a 'Mech construction plant owned by Wolfs Dragoons.
+
+
+==Armament==
+Virtually a gun with engines, the Nadins weapons are evenly distibuted between the front, back and sides.
+Front:
+Two ER Large Lasers act as a deterent to light 'Mechs and vehicles during landing. As its main weapons the Nadin mounts two Naval Lasers of the same type that took down the dropship Hammer. The Nadins most powerful weapon, also the one that makes it illegal, is a Nuclear Missle Launcher with four reloads.
+
+Rear:
+Six ER Large Lasers give the Nadins rear an unusually high amount of protection, a testament to the thoroughness of the Dogs of War Technicians.
+
+Side:
+The Nadin has two turrets on each side, each with a 180 degree firing range. Each turret has one Linked Capacitor PPC and one Railgun with 200 Ammo.
+
+
+
+==Cargo==
+The Nadins cargo bay is relatively small for a 40.000 ton dropship due to the amount of space taken up by armor and weapons but still has enough space to hold the Dogs of War's two Lances of ''Behemoth II'' assault 'Mechs.
+
+
+==Variants==
+Due to its one off construction there are no known variants but there is rumour of a second backup ship hidden somewhere in the outer periphery.
+
+
+==References==
+<references />
+http://www.sarna.net/wiki/Dog_of_War
+http://www.sarna.net/wiki/War_Hound
+
+
+[[Category:DropShipsCustom]]

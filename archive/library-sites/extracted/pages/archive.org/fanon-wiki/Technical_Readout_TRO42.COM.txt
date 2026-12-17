@@ -1,0 +1,47 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_TRO42.COM
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-07-10T20:51:50Z)
+TITLE: Technical Readout: TRO42.COM
+
+{{InfoBoxProduct
+|image = TRO42 (Cover Art).JPG |150px
+|name = Technical Readout: TRO42.Com
+|type = Technical Readout
+|author = Unknown
+|pages = 15
+|cover = Unknown
+|illustrations = '''Fan Artist'''
+*Unspecified 
+|productioncode = [https://drive.google.com/file/d/1YABdLbBMLymB1666Fjya5LSAXdGz7oYq/view?usp=sharing Battletech Fanon Wiki Online Storage Link]
+|year = <br> Unknown
+|content = General
+|era = Civil War Era
+|timeline = 3060+
+|series = 
+}}
+
+=Description=
+'''Technical Readout: TRO42.Com''' (abbreviated '''TRO42'''), is a fan produced Sample TRO created by unknown artists related to the Battletech Fan website '''DropShip Command''', [http://tro42.com/ TRO42.com]. In this short book is exclusively devoted to BattleMechs which all have original art created by the author using 3D Software.
+
+Included in this book included profiles written up on BattleMechs using Technology levels found in [https://www.sarna.net/wiki/BattleTech_Master_Rules,_Revised_Edition BattleTech Master Rules, Revised Edition Book (BMR) Rules] and (then) [https://www.sarna.net/wiki/Maximum_Tech experimental rules found in the Maximum Tech]. These design can function with current Tabletop rules for [[BattleTech]], Total Warfare.
+
+==Publisher's Description==
+{{quote|'' The statistics on units noted with asterisks have not been verified. CAFALL cannot vouch for their accuracy. Do not base critical tactical decisions on these numbers.''}}
+
+==Canonicity==
+The contents uses standard weapons found in canon BattleTech. None of the Mechs included in this TRO are canon.
+
+==Contents==
+*HPR-1SW Hopper (Light BattleMech)
+*CTN-1SW Cetan (Light BattleMech)
+*RYK-1SW Ryksein (Medium BattleMech)
+*SPT-1SW Serpent (Medium [[OmniMech]])
+*HTI-1SW Hotei (Heavy BattleMech)
+*SHS-1SW Shishiku (Assault BattleMech)
+
+==Notes==
+*None of the book and it's art work has credits to the individual(s) who created it. No index is also available for them.
+*As noted in the Description mentions, Mechs featured in the book were created with older rules sets for constructing 'Mechs. While old, they will function if translated to modern Battletech Unit creators such as Solaris Skunk Works and MegaMekLab.
+
+==References==
+<references/>
+[[Category:Fan Technical Readouts]]

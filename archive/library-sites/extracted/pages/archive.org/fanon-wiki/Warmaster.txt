@@ -1,0 +1,244 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Warmaster
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-03-15T17:26:56Z)
+TITLE: Warmaster
+
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Warmaster
+| designer = New Brunswick Defense Industries
+| manufacturer = Various [See Manufacturers]
+| model = WRM-3A
+| class = Assault
+| cost = 10,930,000 C-bills
+| mass = 19.5 Tons of Armor
+| chassis = Warhammer
+| armor = Standard
+| engine = General Motors Chrysler GM-5000
+| speed = <br>32.4 KpH (Cruising)<br>54.2 KpH (Max)
+| jumpjets = None
+| armament = AC/10<br>2x SRM-6<br>1x LRM-20<br>2x Medium Lasers
+| BV (1.0) = 1777
+| BV (2.0) = ???
+}}<blockquote>"''A Assault Mech Capable of Performing Various Battlefield Roles,as multi-purporse as Possible" - Unknown Officer,SLDF,circa 2740.''</blockquote>The Warmaster was first built in 2743 by the New Brunswick Defense Industries as a Multi-Role Mech Platform,designed to be easily modified and re-outfitted into variants,it proved to be a Great Platform and was utilised for almost every single battlefield role and war ever since the fall of the Star League,while losing its technological base,the Warmaster still survived the fall and is relatively common as far as assault mechs go.
+
+Liked by Many Mechwarriors,the base variant is capable of reaching up to 54.2 KpH which is a decent speed for an assault mech,the Warmaster found its use by many mechwarriors,pirates,mercenaries and Unit Commanders thanks to its sheer ammount of Variants.
+
+The Production was not hit as much compared to other Mechs during the First Succesion war,which helped the Mech Stay Relatively Common during the succesion wars,standing at 18 meters tall the Warmaster is armed with an Autocannon 10 Two Short-Range Missle Launchers 6 one LRM-20 and two Medium Lasers,allowing for a balanced loadut capable of dealing with various targets.
+
+the Cockpit is protected by a Armored Cowl,the cockpit's design allows for an ergonomic experinence and additional features are added per order such as a Coffe Machine or additional tactical sensors,protected acutators make it harder for the mech's mobility to be impacted,featuring a Balistics computer,but it suffers from being large for an assault and poor engine performance.
+
+Technical Data: 
+{| class="fandom-table"
+!Equipment
+!
+!Mass
+|-
+|Internal Structure
+|
+|10
+|-
+|Engine
+|300 Fusion
+|19
+|-
+|    Walking MP:
+|3
+|
+|-
+|    Running MP:
+|5
+|
+|-
+|    Jumping MP:
+|0
+|
+|-
+|Double Heat Sink:
+|16 [32]
+|6
+|-
+|Gyro:
+|
+|3
+|-
+|Command Console:
+|
+|6
+|-
+|Armor Factor:
+|307
+|19.5
+|}
+{| class="fandom-table"
+!
+!Internal
+Structure
+!Armor
+Value
+|-
+|Head
+|3
+|9
+|-
+|Center Torso
+|31
+|47
+|-
+|Center Torso (rear)
+|
+|15
+|-
+|R/L Torso
+|21
+|32
+|-
+|R/L Torso (rear)
+|
+|10
+|-
+|R/L Arm
+|17
+|34
+|-
+|R/L Leg
+|21
+|42
+|}
+{| class="fandom-table"
+!Weapons
+and Ammo
+!Location
+!Critical
+!Tonnage
+|-
+|2 Medium Laser
+|CT
+|2
+|2
+|-
+|SRM 6
+|RT
+|2
+|3
+|-
+|LRM 10 Ammo (36)
+|RT
+|3
+|3
+|-
+|Double Heat Sink
+|RT
+|3
+|1
+|-
+|LRM 10
+|RT
+|2
+|5
+|-
+|SRM 6 Ammo (30)
+|RT
+|2
+|2
+|-
+|AC/10
+|LA
+|7
+|12
+|-
+|SRM 6
+|LT
+|2
+|3
+|-
+|AC/10 Ammo (30)
+|LT
+|3
+|3
+|-
+|Double Heat Sink
+|LT
+|3
+|1
+|-
+|ECM Suite
+|LT
+|2
+|1.5
+|-
+|SRM 6 Ammo (30)
+|LT
+|2
+|2
+|-
+|2 Double Heat Sink
+|RA
+|6
+|2
+|}
+
+
+'''Design Quirks:'''
+
+* Protective Cowl 
+* Protected Actutators
+* Balistics Computer
+* Command Mech
+* Easy to Maintain
+* Good Reputation
+* Ergonomic Cockpit
+
+* Oversized
+* Poor Engine Performance
+
+
+== Variants ==
+'''WRM-3B''' A Succesion Wars Era Variant,introduced in 2816 it completly removes the Guardian ECM replacing the SRM-6s with SRM-4s the Medium Lasers with 2 Large Lasers,the LRM-2O To an LRM-10 And Downgrading the 19.5 Base Tons of Armor to 19.
+
+'''WRM-3C''' A Succesion Wars Era Brawler,Introduced in 2824,this Design features 4 Medium Lasers and 2 SRM-6s.
+
+'''WRM-3D''' Introduced in 2834,this Variant is an mixture of an Brawler and Fire Support Mech,carrying 2 SRM-6s and 2 Medium Lasers along with an LRT-20.
+
+'''WRM-3F''' Introduced in 2874,this Variant carries Two LRT-20s and is a Fire Support Mech.
+
+'''WRM-3DV''' A Davion Variant Introduced in 2975,this Design Replaces the LRM-20 With an LB-10-X Autocannon,And has an AC-10 And 4 Medium Lasers along with an CASE.
+
+'''WRM-3S''' Introduced in 2842 this Variant Carries an Sniper Rifle and Two SRM-6 Launchers.
+
+'''WRM-3KR''' Introduced in 3042 A Kuritan Variant carrying an TAG,4 MRM-20 Launchers and 2 Medium Lasers and is a Dedicated Missle Boat.
+
+'''WRM-3ST''' Introduced in 2887 The Steiner Variant is a  "Scout" Mech with 2 Streak SRM-4s and 2 ER Large Lasers.
+
+'''WRM-3FW''' Introduced in 2850 Developed by the Free Worlds League,this variant boats a Pair of LB-5-X Autocannons and 4 Medium Lasers.
+
+'''WRM-3E''' Introduced in 3031 The E Variant incorporated Ferro-Fiburus Armor,except for that,the Mech Remains functionally the same.
+
+'''WRM-3G''' Introduced in 3037 the G Variant replaces the AC-10 With an Powerful AC-20,Downgrading the LRM-20 To An LRM-15
+
+'''WRM-3RC''' Introduced in 3042 the RC Variant is Outfitted with Two LRM-10s and AC-5s and Three Medium Lasers.
+
+'''WRM-3ES''' Introduced in 3050 the ES Variant incorporates Ferro-Fiburus Armor while carrying a Sniper Rifle and Two SRM-6 Launchers.
+
+'''WRM-3OM''' Introduced in 3053 the OM Variant is a clan Invasion Era Omni-Mech Variant,carrying an AC-20,two SRM-6s,LRM-20 and a Medium Laser.
+
+'''WRM-3W''' Introduced in 3049 the W Variant is a Dedicated Flamethrower Mech,being a rather unpopular variant due to its lacking anti-mech capabilities.
+
+'''WRM-3HQ''' Introduced in 2805 the HQ Variant mounts an Command Console,completly removing the Autocannon and 1 SRM-6.
+
+'''WRM-3U''' Introduced in 2950 the U Variant is A Close-Quarters Urban ambusher,armed with 3 SRM-6s and 3 Medium Lasers.
+
+'''WRM-3K''' Introduced in 3056 the K Variant carries an AC-10,Gauss Rifle,2 SRM-6 Launchers and an LRM-10.
+
+'''WRM-3K-2''' Introduced in 3058 the K-2 Variant carries an AC-10,Gauss Rifle,2 SRM-6 Launchers and 3 Medium Lasers.
+
+'''WRM-3L''' Introduced in 3060 the L Variant carries an PPC,A SRM-6 And 4 Medium Lasers.
+
+== Manufacturers ==
+New Brunswick Defense Industries 
+
+[https://www.sarna.net/wiki/Independence_Weaponry Independence Weaponry]
+
+[https://www.sarna.net/wiki/Robinson_Standard_BattleWorks Robinson Standard BattleWorks]
+
+[https://www.sarna.net/wiki/General_Motors General Motors]  
+[[Category:BattleMechsCustom]]

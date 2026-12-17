@@ -1,0 +1,103 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/BoTH_Chpt_129
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-14T01:11:30Z)
+TITLE: BoTH Chpt 129
+
+[[File:Blood on the Horizon (Cover Art).png|right|400px|link=Blood_on_the_Horizon]]
+==[[Blood on the Horizon]]<br> - Chapter 129 -==
+'''<<[[BoTH Chpt 128|Previous Chapter]]''' - <u>[[Blood on the Horizon#Chapter_Links|Return to Story Index]]</u> - '''[[BoTH Chpt 130|Next Chapter]]>>'''<br>
+----
+==='''''<u>Idle hands are the devil's workshop</u>'''''===
+'''Date: August 15th, 3015'''<br>'''Location: En route to New Valencia'''
+
+"So, mind if I ask what torture you're imagining?" Alice asked, taking a seat next to me in the Messenger's mess hall. "You've generated your own debris field, after all," She glanced at the handful of crumpled up masses that orbited me.
+[[File:Marauder II Assault BattleMech (Hillside by Philbobagginzzz).png|thumb|''Marauder II'' Assault 'Mech]]
+"I want to see if we can make some modifications to the ''Marauder IIs'' we'll be picking up," I replied. "Part of the messages from TWW that Sheppard brought was that we have prototype double heat sinks in development as well as prototypes for returning Endo-Steel and Ferro Fib. We're going to be testing a lot of new developments on the battlefield this time around. I figured why not see what we can do with the ''Marauder'' while we're at it."
+ 
+"Going to be doing the same to the ''Veritas''?" Alice asked. "If you're going to be making the anchors to formations harder hitting, might as well use our flagship, too."
+ 
+"I'm still struggling over the napkin math for the Marauder," I gestured to the paper around me floating in microgravity. "I don't want to turn it into a five ton heavier version of the ''Veritas''. So, cramming more missiles in is out. Problem is, we don't need twenty-nine tons free for heat sinks anymore if we swap to freezers."
+
+"So, are you keeping everything the same as the way the ''Dragoons'' built it?" Alice glanced at the paper and noted the rough sketch I'd done. "[[Light PPC]] and capacitor to replace the laser?"
+ 
+"Yeah," I nodded. "Gives it a bit more bite than the laser, and eighteen freezers allows it to stay pretty chilly in there. If my math is right and we can cram everything in, that is."
+ 
+"Well, the ''Marauder'' is supposed to be built out as a command 'mech," Alice commented. "So, why not mix in a lot more of that kind of gear?" She reached for the pencil in my hands. "May I?"
+ 
+"Go ahead," I nodded, watching as she began to list out equipment we'd looted from old Star League bases and not put into use yet beside the rough calculations and sketch of the Marauder. 
+ 
+"As long as we limit it to the [[lance]] that we're getting, along with only one or two of the ''Veritas'', then we should be able to keep them in the fight even if they're damaged," She commented. "Rip out the guts of the cockpit and install those command consoles you picked up from that salvage yard on [[Solaris]]. It'll give our [[Battalion]] COs the ability to coordinate even from their 'mechs. Throw in those active probes, ECM, and MASCs we pulled out of the [[RWR]] dropship from Phecda and you have a lance of Marauders that are not only terrifying to fight on the battlefield, but also can dictate the terms of battle."
+ 
+"We only have six [[MASC]] units," I reminded her. 
+ 
+"No," She shook her head. "We have ten of them, you just sent four of them back to our corporate side so that we could reverse engineer them. Not that I'm disagreeing with that decision. But you can't operate as if we're never going to have the technology again. We've come a long way in the last decade."
+ 
+"Right," I nodded, glancing at her additions before tweaking some of the math. The gyro would have to be rebalanced for all of this equipment we were tucking into the torsos. "So, we do this to the ''Marauders''," I began going through the list of equipment she'd written out and allotting certain elements. "I think we can get this to work."
+ 
+"You're out of paperwork to do, and your gym rotation isn't for another day," Alice smirked at me as she realized why I was doing this instead of letting the engineers who actually did this for a living do it. "You already know that all you have to do is ask Mac to figure it out and he'll have them rebuilt in under a week."
+ 
+"I'm aware," I nodded. "And yes, I'm bored. Anyway, now that you've finally upgraded to the ''Veritas'' instead of your ''Toro'', let's see what we can do with some freezers and other mods."
+ 
+"I'm sick and tired of missiles crashing around my shoulders," Alice grinned, grabbing an empty sheet from the clipboard. "I want an [[anti-missile system]]."
+ 
+"Done," I nodded. "I can make that happen. Let's see what else we can dig up to make you more lethal…"
+
+----
+==='''''<u>Chat between Brothers</u>'''''===
+'''Date: August 15th, 3015'''<br>'''Location: [https://www.sarna.net/wiki/New_Avalon New Avalon, Federated Suns]'''
+
+"All of your operational plans are in place?" [https://www.sarna.net/wiki/Ian_Davion_(31st_c.) Ian] asked his brother.
+
+"They are," [https://www.sarna.net/wiki/Hanse_Davion Hanse] nodded. "I'll note that I still believe that both of us being present in the field at the same time is a mistake."
+
+"I've noted your protests," Ian shrugged. "And discarded them. This can't be something led by anyone else. I trust you to pull this off. I can rely on Michael to be an excellent spymaster, the Sandovals to push into the Combine even when it might hurt them, and you to be effective at whatever task you're assigned. I'm going to have to be on the Combine border in order to keep everyone on a leash instead of allowing the [[Draconis March]] to push too far too fast. They've bought enough gear from the new corporations and factories that got introduced to outfit three battalions of second-line troops over the next few years, freeing up other gear to move to the front."
+
+"We all saw the [[battleroms]] of Countess Durand in her ''Swordsman''," Hanse countered. "It's by no means a second-line battlemech."
+
+"I'm aware of that, but both you and I know that anyone using it will still be looked at with suspicion due to its history. That said, I fully expect that after the next push that will change," Ian sighed. "I assume the ELH, ''Marksmen'', and other units you requested are moving into position?"
+
+"The Marksmen just got off of a contract in the [[Lyran Commonwealth]]," Hanse replied. "They'll be on New Valencia in another two months. The rest of the units are in position. All I have to do is pull the trigger and we move."
+
+"I'll leave you to it, then," Ian said. "I leave with the Heavy Guards next week."
+
+"What's the target?" Hanse asked.
+
+"We're taking Markab," Ian stated. "Aaron's been given free reign to do with the ''[https://www.sarna.net/wiki/Robinson_Rangers Robinson Rangers]'' as he wishes. But he has to leave units in place to keep the border secure from raids. The Dracs are reeling from the punch the Lyrans gave them. They're not close to dead. Not yet at least."
+
+"Just remember that you're mortal too," Hanse clasped arms with his brother. "I've got my own dropship to catch."
+
+"See you next year," Ian chuckled. "Hopefully with some good stories to tell."
+
+----
+==='''''<u>''Marksman'' Composition History (3015)</u>'''''===
+
+'''''Rifle Regiment'' (Heavy Mixed Regiment/Veteran/Reliable)'''
+
+CO: Colonel Mark Hull<br>
+Command Company (CO: Major Alice Johnson)<br>
+(1 Battlemech Fireteam, 1 Artillery Fireteam, 1 Combat Vehicle Fireteam)<br>
+1st Battalion (CO: Lieutenant Colonel Jack Sheppard)<br>
+(1 Command Fireteam, 3 Mixed Battlemech, Combat Vehicle, and Artillery Companies, 2 Aerospace Squadrons)
+2nd Battalion (CO Major Thomas Peterson)<br>
+(1 Command Fireteam, 3 Mixed Battlemech, Combat Vehicle, and Artillery Companies, 2 Aerospace Squadrons)
+3rd Battalion (CO Major Juliana Rose)<br>
+(1 Command Fireteam, 3 Mixed Battlemech, Combat Vehicle, and Artillery Companies, 2 Aerospace Squadrons)
+
+*; Note: ''The MRB does not include infantry in the base unit composition for the purpose of preventing artificial inflation of combat power for contracts. However, the Marksmen are known to have at least one full battalion of infantry for each regiment.''
+
+'''''Carbine Regiment'' (Medium Mixed Regiment/Regular/Reliable)'''
+
+CO: Lieutenant Colonel Jackie LeAnn<br>
+1st Battalion<br>
+(1 Battlemech company, 1 Combat Vehicle Company, 1 Artillery Company, 1 aerospace squadron)<br>
+2nd Battalion (CO: Captain Michael Rook)<br>
+(1 Battlemech Fireteam, 3 Combat Vehicle Companies, 1 Artillery Company, 1 Aerospace Squadron)
+
+*; Note: ''At this point in time, the Medium-weight unit was stationed on Pierce with an operational readiness of 56 percent.''
+
+
+*; Additional Notes: ''As the Marksmen do not utilize the standard unit measurements, it must be known that all unit sizes are inflated. A fireteam is made up of six units (Typically three battlemechs and three Combat Vehicles, but there are many differing configurations), and their companies are made up of three to four fireteams, thus meaning that they outnumber a traditional company by a quarter or double that of what most would consider traditional. Whereas a battalion would usually be made up of 36-40 'mechs, plus support personnel, the Marksmen battalions number between 54-60 mechs, vehicles, and support personnel. Thus, leaving their Regiments with an inflated size of 180-200 possible ground units, not including aerospace assets.''
+
+-----
+'''<<[[BoTH Chpt 128|Previous Chapter]]''' - <u>[[Blood on the Horizon#Chapter_Links|Return to Story Index]]</u> - '''[[BoTH Chpt 130|Next Chapter]]>>'''<br>
+
+[[Category:Blood on the Horizon Chapters|Chapter 129]]

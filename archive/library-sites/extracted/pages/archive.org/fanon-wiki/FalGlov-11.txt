@@ -1,0 +1,177 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/FalGlov-11
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-20T23:54:53Z)
+TITLE: FalGlov-11
+
+[[File:The Falconer's Glove (Cover Art).png|frameless|right|350px|link=The Falconer's Glove]]
+==<u>[[The Falconer's Glove]]<br> - Chapter 11 - </u><br><br>'''''Machinations'''''==
+'''<<[[FalGlov-10|Next Chapter]]'''- <u>[[The Falconer's Glove#Chapters|Return to Story Index]]</u> - '''[[FalGlov-12|Next Chapter]]>>'''<br>
+------
+'''Turkina Keshik Headquarters'''<br>
+'''Pattersen, Sudeten IV '''<br>
+'''Jade Falcon Occupation Zone'''<br>
+'''14th March 3064'''
+
+"The ''Black Lanner'' has not met expectations," [https://www.sarna.net/wiki/Marthe_Pryde Marthe Pryde] said coolly. She sat at the center of a large round table, with saKhan [https://www.sarna.net/wiki/Samantha_Clees Samantha Clees] at her right hand and flanked on either side by a half dozen officers of ''[https://www.sarna.net/wiki/Turkina_Keshik_(Clan_Jade_Falcon) Turkina Keshik]''. On the other side of the table, empty seats to either side, sat a man entering late middle age with receding silver hair. His physique spoke of more time spent behind desks and traveling on transports than calisthenics, and his plain gray suit with Nehru collar was decidedly unmartial.
+[[File:Black Lanner OmniMech (In desert by Philbobagginzzz).png|thumb|''Black Lanner'' Medium OmniMech]]
+Master Technician Sanders considered his response carefully, "No, it has not. If the design bureau had known the Diamond Sharks were working on the ''Mongrel'' we would have suggested efforts to obtain that design rather than continue development of the ''Black Lanner''. That said, aside from the production cost issues we have been able to debug the other complaints received from the field about the ''Lanner''."
+
+The Khan was right: the ''Black Lanner'' had turned out to be an over-engineered mess, costing almost as much as a ''Hellbringer'' yet offering less than half the weapons payload. The sole selling point of the fifty five ton mech was that its 119 kph top speed could be boosted by an integral [[MASC]] unit to 150 kph for short bursts, unheard of for a machine that size. That said, the Diamond Shark produced ''Mongrel'' offered the same sustained running speed with a similar amount of podspace and negligible difference in armor protection, yet was ten tons lighter and two thirds the price. Worse, the Mongrel had integral jump jets, giving it far superior maneuverability in rough terrain over the ''Black Lanner''.
+ 
+Sanders would have liked to add that the warrior caste had presented the Scientists tasked with designing the mech what amounted to a fantasy wish list of contradictory features. It took herculean efforts by both those designers and Technician caste engineers to create a machine that was not a total boondoggle, even if it was over budget and under gunned. Still, he knew better than to question the whims of the warriors and held his tongue.
+ 
+"Why then was the ''Black Lanner'' chosen for production at Olivetti?" Samantha Clees asked. Sanders was actually more worried about the saKhan's reaction than Pryde's: the former had the personality of a bulldog and was known for her short temper, which Sanders had been on the wrong side of more than once.
+ 
+Thinking of how to phrase his response, the Master Technician was surprised when when Pryde herself cut in, "It was one of Elias Crichell's pet projects. It should have been canned, but by the time I had untangled all of his shell games it would have been more costly to retool than complete the line."
+ 
+Crichell's thumbprint had not blemished just the ''Black Lanner''. The former Khan had insisted that the concurrently developed ''Night Gyr'' use prototype laser heat sinks in early stages of development by the Scientist caste. Theoretically laser sinks had superior performance over standard convective models in high temperatures and vacuum, but Crichell had become fixated on the technology when he was given a demonstration by a "Skunkworks" team when they were seeking more resources for development. The laser sinks shot a kaleidoscopic array of colored beams out from the test mech, making it appear wreathed in light. Ever one for flashy appearances, Crichell had immediately ordered their incorporation into the Gyr.
+[[File:Skinner.png|thumb|''Night Gyr'' Heavy OmniMech]]
+Sanders had been shocked when the first ''Night Gyr'' walked off the assembly line and the heat sinks actually worked as advertised. Of course the recurring criticism of the laser sinks was that they made the mech glow like a beacon, which the design team had told the Khan would be irrelevant as modern targeting systems were more than capable of tracking the mech even without the additional visual signature. Only when the ''Keshik'' had ordered statistical analyses of the [[touman]]'s performance in the [[Refusal War]] was it found that ''Night Gyrs'' were lost at a rate over twice that of comparable heavy mechs, and even their star mates suffered a 25% increase in losses over the average. While it had only taken eight weeks to redesign the cooling system to use convective sinks and incorporate those changes on the production line, it had required nearly two years of technician effort to retrofit the existing ''Night Gyrs'' already in the field. 
+ 
+There were two other designs commissioned by the former Khan that had entered production since Operation REVIVAL. The Turkina, a plodding 95 ton assault mech that barely broke 50kph at a full run, was altered at Crichell's insistence to mount fixed jump jets to "improve maneuverability." Unlike the ''Lanner'' or ''Gyr'' the superfluous jump jets had not meaningfully degraded that chassis's performance, on the rare occasion even being useful in particularly rough terrain. Mercifully Crichell's grandiose visions had largely ignored the development of the ''Fire Falcon'', the light scout chassis evidently beneath his notice.
+
+"Would it be possible to partially reengineer the ''Black Lanner'' and make it more capable, while still using the same tooling?" Marthe Pryde asked.
+ 
+The current Khan was far more pragmatic, as exemplified by the ''Cougar'' program. Instead of asking for four new mechs to be developed simultaneously from whole cloth as Elias Crichell had demanded, Pryde had requested a single new light omnimech to be based on the proven Adder platform that offered additional firepower at lower cost. The ''Cougar's'' development had been a breeze in comparison to the ''Black Lanner'' and had rolled out to almost universal praise from the warriors assigned to it. It even looked like it was going to replace the ''Kit Fox'' as the light workhorse for the Falcons.
+
+"Possibly, I would have to consult with the Scientists at the design bureau on the particulars," Sanders started, "Any substantial revision will require changing out the fusion plant: 40% of the mech's mass is devoted to it, which constrained all other design decisions. The 385XL was essentially a custom product for the ''Lanner'' we do not use in any other application. Stepping down to a 330XL would probably free eight to ten tons off the top of my head, and the top speed would still be over 90kph. It is not a drop in replacement – unfortunately – and would require reconfiguring the internals of the torso. The greatest hindrance would be that we have no facilities producing the 330 engine in the Inner Sphere. All of our home world production is already spoken for, so we would have to go acquiring or building a new plant for it."
+ 
+"Then we would have just created an ersatz ''Stormcrow''," an older man to the Khan's left stated with some annoyance in his voice, "While still maintaining the logistical burden of two types."
+ 
+[[Star Captain]] Izmir Helmer was a stern looking mechwarrior entering his 60s, nominally attached to ''Turkina Keshik'' but in practice serving as the warrior caste's overseer of battlemech production. He probably knew more of the day to day operations of the clan's various mech production sites than Sanders, who as Master Technician of the Jade Falcons actually spent most of his time setting five year plans and coordinating inter-caste operations. Still, Sanders was the one to answer to the Khan for the Technician caste, and today's meeting concerning mech production in the occupation zone demanded he personally represent the production facilities' interests.
+ 
+"Aff, Star Captain," Sanders said, trying to be deferential without coming across as obsequious, "But the current production lines can keep running while a redesign occurs, and retooling may only require a month or two of down time. Converting the existing line to produce the Stormcrow would take at least a year."
+ 
+"That is unacceptable," saKhan Clees butted in, "You say the line is now fully operational? Better to produce the 'inefficient' chassis we have in hand rather than muck around with design modifications or stopping production to convert to a different machine."
+ 
+"You may be right," Pryde looked towards Clees, "The ''Black Lanner'' has proven reliable enough in the field. Though if there are free man-hours at the design bureau I would like to see a preliminary study on possible revisions to the chassis to either reduce cost or increase weapons payload."
+ 
+"Aff, my Khan," Sanders tapped in a note on his datapad, "I will convey that to Lab-Manager Darcelle."
+ 
+"And the rest of the lines at the Olivetti facility?" Pryde asked.
+ 
+Sanders flipped the datapad back to his notes, throwing a series of charts and graphs to the projector beaming a hologram over the middle of the table, "The Fire Falcon annex has finally reached full capacity, and efficiencies found by workers on the line under the continuous improvement program have reduced production time for completed units by over seven percent."
+
+Pausing for questions and seeing that there were none, he continued "The ''Locust IIC'' and'' Warhammer IIC'' have also proceeded at maximum output without any hiccups. Structural construction of the facilities for the ''Cougar'' omnimech line is complete, and most of the heavy machinery is physically in place. We are now installing computer control systems and wiring everything up while waiting to receive the actual tool sets and assembly rigs from Ironhold. Those should arrive by the end of the third quarter, then three to six months of startup time as calibrations are set and the production crews are trained."
+ 
+"Is there any way to speed that up?" one of the other Keshik officers inquired.
+ 
+"Not unless the tooling has already been dispatched," Sanders replied, trying to avoid any snark leaking into his voice.
+ 
+"And the ''Turkina''?" asked Clees, expectantly.
+[[File:Turkina (by SU-SMD).jpg|thumb|''Turkina'' Assault OmniMech]]
+The technician shrugged, "Structural foundations and walls have been laid down for the main buildings which the construction crews are currently working on getting dried in. Orders have been put in for cranes, gantries, robotic arms and the like, but at this point I do not have an ETA on their completion. Work on duplicating the design specific tooling is just starting. I would say we are at least two and a half years from completed mechs walking off the line."
+ 
+"What of the other production sites?" Pryde asked.
+ 
+"The Trellshire plant here on Sudeten has restarted production on most of their pre-REVIVAL conventional vehicles, though we are currently refitting the old J. Edgar Hovertank line to produce Epona…"
+ 
+"Let us stick to the mechs," Samantha Clees interrupted, "Garrison equipment is not our current concern."
+ 
+Trying to avoid looking flustered, Sanders manipulated the datapad for a few seconds and produced another series of statistics as he said, "Trellshire's ruined sister facility on Twycross has finally been brought back online, after years of refurbishment. The first mech walked off the line two months ago, the ''Rifleman IIC''. We are reconstructing other buildings capable of housing several additional production lines, though we have no firm plans as to what will be produced there yet."
+ 
+"How long would it take to start production once the structures are rebuilt?" Izmir Helmer asked.
+ 
+"Acquiring all new equipment and tooling?" Sanders replied, "Three to four years, depending on the heavy machinery plant backlog."
+
+"And with preexisting tooling?" Pryde followed up.
+ 
+"That would depend on the type of tooling and whether it is complete. Once the buildings are finished I would estimate six months or so on the low end for a complete tooling set, to over eighteen months if only portions of the full tooling are available," Sanders said.
+ 
+The Khan seemed absorbed in thought for a moment, before regressing back to her usual expression of inscrutability. Sensing his audience was ready to move on, the Master Technician resumed his presentation, "The last of our active battlemech production sites is Factory Zone 5 on Erewhon. As you remember, this was an experiment to test the practicality of moving an established factory from the home worlds to the occupation zone. While there were many teething problems, we consider it a valuable learning experience that will streamline any similar efforts in the future. The Howler has been in production there for the better part of a year, and the design bureau has produced blueprints for the requested trainer variant."
+ 
+"What is the progress on Factory Zone 4?" Clees asked, still a hint of testiness in her voice.
+ 
+"Construction is proceeding as fast as constraints allow. The Jupiter project is still being developed at the design bureau, which has limited our progress in selecting heavy machinery and prototyping tooling," Sanders said, trying to avoid making it sound like he passing along an excuse. In a bid to change the topic he added, "We have also begun laying foundations for the facility commissioned on Alyina. The survey corps has found extensive untapped natural resources there that promise to make the planet an industrial center once we have developed them."
+ 
+"So our current mech production capabilities in the occupation zone consist of two omnimechs and four conventional battlemechs," Clees stated, the tone of frustration growing.
+ 
+"Aff, saKhan, with the Cougar coming online by this time next year and ''Turkina'' probably in late 3066 or early 3067," Sanders added.
+ 
+Clees rejoined, "Four of those chassis are light mechs, and the ''Black Lanner'' is only marginally more capable. The ''Warhammer'' is a second line machine, as is the ''Rifleman''. When it comes online the Turkina will help anchor the assault role in our forces, but there is a gaping hole where the line mechs should be."
+ 
+Sanders was puzzled, "Are the home world factories not adequately filling that need? We have production lines for the'' Stormcrow, Hellbringer, Summoner'' and ''Night Gyr'' running at full capacity."
+ 
+All of the warriors seemed to be staring into his soul. Had he made a faux pas? Now Sanders worried he had missed some sort of memo about the meeting. Marthe Pryde looked around the room, seeming to take careful stock of the doors to ensure they were closed before saying, "Rebekka Littleton, the official transcript ends here. All that follows is to be off the record."
+ 
+An officer on the far right of the table picked up her datapad and tapped a few times before replying, "All audio and visual capture has been deactivated."
+ 
+Marthe Pryde nodded to the adjutant before continuing, "We need to plan for the very real contingency that the occupation zone is cut off from the home worlds and must become self sufficient. It should not need mentioning that we must try and reach that goal by 3067."
+ 
+Sanders mind was racing as he nodded his head, "Aff, my Khan."
+ 
+"In fact," Pryde added, "We must undertake these preparations while fighting an active conflict, at least during the latter part of this year. We cannot compromise our touman in the process."
+ 
+There were a thousand questions the Master Technician wished to ask but knew he would not receive answers for, at least not yet. He looked directly at Pryde, not even glancing at the others surrounding her, "You ask me to increase our occupation zone production in three years without compromising our output of war materiel. I cannot work miracles."
+ 
+"Then what can you do?" the Khan asked, in a tone which Sanders could not quite decide was probing or sarcastic.
+ 
+The technician leaned back in his chair and looked up at the ceiling, the precast ferrocrete's reinforcing ribs studded with brackets from which hung lights, conduit and above the table's center the holoprojector, "There are several things we must consider. One is resource limitations, endosteel in particular. Most of our omnimechs and many of our conventional machines use endosteel internal structure, but producing that material is a high technology, resource intensive process requiring orbital manufacturing plants and the infrastructure to supply them. While we have set up those facilities here on Sudeten, they are already operating at maximum capacity supplying the Olivetti plant. The Twycross and Erewhon factories are getting by on whatever limited surplus can be spared from here or imports from the home worlds. Therefore any facility that is going to be sustainable before we can get additional endosteel plants online must be producing designs based on a standard skeletal materials. I do not foresee us substantially increasing our endosteel production in the OZ before the early 3070s."
+ 
+Sanders paused for a moment, expecting questions, but realized the warriors were waiting in rapt attention, "There is also the problem that one cannot simply roll a factory onto a dropship and transport it to a new location. Disassembling established facilities can take the better part of a year, and reassembling and getting them back on line as much or more time. And that is not factoring in transportation time. Although..."
+ 
+A smile lit the technician's face, "[https://www.sarna.net/wiki/Eagle_Craft_Group Eagle Craft Group] could be moved to the Inner Sphere."
+ 
+The Khan raised a skeptical eyebrow, but Sanders continued, "ECG was designed as a 'mobile' factory, though do not misinterpret that as meaning it can produce while on the move. The facility was constructed as a series of modules that can be loaded onto large dropships and reassembled over the course of two months or so. It is currently set up to alternate between runs of the Hellbringer and ''Summoner'' since they share many components – even being largely interchangeable below the waist. Better yet, neither use endosteel."
+ 
+"That would halt production of both those chassis, something we can not afford for the coming operation," Clees said.
+ 
+"I am sorry, but if the Keshik wants to increase mech production in the occupation zone by 3067 moving ECG is the most obvious option," Sanders replied, gaining boldness as he spoke, "The other home world facilities should be able to make up much of the difference. Besides, if the rumors I hear of shortfalls in warrior blooding are true, we do not have enough troops to pilot them anyway…"
+ 
+Eight pairs of eyes narrowed across from him and Sanders instantly regretted his indiscretion. Fumbling to get back on track, he continued, "The other benefit of Eagle's construction is that it does not require preexisting infrastructure, beyond roads and ferrocrete pads. Once assembled the modules are self contained, including their own fusion power sources. It can be dropped off on a disused spaceport pad and be producing Hellbringers in eight weeks."
+ 
+"How long would it take to relocate Eagle Craft Group, from giving the order to move to mechs walking off the assembly line again," Pryde asked, her tone unamused.
+ 
+The technician continued tried to gain distance from his gaffe, "That would depend on how quickly the Merchants could assemble a fleet to carry it. In theory the modules break down into small enough components to fit on ''Mule''-class dropships, but if at all possible it would be far better to assign at least some ''Mammoths'' to the task. Their larger holds would allow the modules to be transported more intact, which means the could be set up much faster at the final destination. Since it has not been done in working memory, I would expect disassembly to take four to six weeks, which combined with transit time from Ironhold and reassembly would mean production could probably resume in nine months or so. Certainly less than a year."
+ 
+One of the other officers, a sour faced man named Kinas Von Jankmon, jumped in, "Aside from the merchant capacity we would also need to arrange a warship escort. Jumpships carrying a full production facility would be a tempting target for any Clan, even those we hold detente with."
+ 
+"Of course, Star Captain," Sanders affirmed, "Protecting the facility along its transit route will require substantial naval escort."
+ 
+"Are there other home world options besides the Eagle factory?" the Khan inquired.
+ 
+Sanders racked his mind, trying to keep a step ahead and anticipate the next question, "Well, if we cannot interrupt production of our own facilities, the warrior caste could try and obtain production lines by other means. Capturing other Clan's production facilities and breaking them down to ship on the REVIVAL road."
+ 
+The assembled officers looked at each other with predatory smiles. Even Samantha Clees seemed pleased, "Both Sigma and Zeta galaxies have been complaining that they have only been reacting to our enemies moves in the home worlds. Perhaps it is time to give them something to do, it would certainly improve morale. We could easily push a weakling like the Ice Hellions or a lone Fire Mandrill Kindraa off one of their prizes."
+ 
+"So long as it does not distract from SPRINGTIDE," Pryde cut in, "We must not overextend ourselves trying to fight simultaneous campaigns here and in the Kerensky cluster." The Khan turned back to Sanders, "Can anything be done with resources already in the Inner Sphere?"
+ 
+The Master Technician thought for a moment, rubbing his temples, "There is one active mech production plant in the occupation zone that we have not utilized yet..."
+ 
+The warriors traded surprised glances before Sanders continued, "Wotan Mining Systems. They produce industrialmechs for mineral extraction. We never converted the site for military production because the machines it produces were needed to expand our economy, and the technologies used in their mining mechs are rudimentary – combustion engines as power plants and such. Still, they have expertise in internal skeletal construction and myomer along with heavy machinery that could be converted to producing a military model. If we were willing to import some manufacturing equipment from Ironhold – namely a fusion reactor production plant – we could take one of their lines and refit it for a battlemech. Possibly even an omnimech, so long as it does not require too many advanced materials."
+ 
+The officers were intrigued, Pryde seemingly most of all, "An omnimech? I assume you are not talking about designing a new chassis."
+ 
+"Neg, we have technical data packages for designs we are not currently producing. That includes the full specifications for the Nova, including blueprints for production tooling and assembly rigs. We may even have some tooling laying around in the boneyard on Ironhold. Like the Hellbringer it uses conventional internal structure and armor – much easier to source in these less industrialized districts. While it still requires a 250 extralight engine, it should not be too hard to source a plant for that in the Kerensky cluster and ship it in."
+ 
+The ''Nova'' was a very early omnimech design that had been widely distributed throughout the clans, though it had long been superseded by the ''Stormcrow'' – which was superior in every way except cost. New production of the ''Nova'' had stopped earlier in the century, though spare parts were still being produced and the machine remained in widespread use due to how many had been built and their ubiquity in every clan's touman. It was expected in another few decades the chassis would fade away from attrition like the ''Coyotl'' or ''Woodsman'', other early omnimechs that had been outclassed by their descendants.
+ 
+Samantha Clees interjected, "The ''Nova'' is obsolescent, surely there is a better option."
+ 
+To Sanders's surprise Izmir Helmer supported his position, "The design may be old but it is solid, and would help fill the gap in our lines over the next few years. Then we can retool the production facilities to a more advanced chassis when needs are not as… pressing. After all, a bird in the hand is worth two in the bush, quiaff? How long would this project take, Master Technician?"
+ 
+The technician nodded, "Since there already is a mech assembly line present we would only need to produce the design specific tooling and armatures, along with procuring the aforementioned engine production facility. It would surely be operational by 3066, possibly late 3065 if we do not run into any unforeseen delays."
+ 
+"You say there are multiple production lines at the Wotan site, could the others be converted to military production?" asked Rebekkah Littleton.
+ 
+Sanders's brow furrowed as a frown appeared on his face, "There are currently only two active lines and I would strongly counsel against converting both, as I am sure Merchant Factor Moriz would concur. Miningmechs are critical to fueling the economy that supports our military spending. Converting both lines to produce battlemechs would be crippling our future production for short term gains."
+ 
+"Aside from the Wotan plant, are there any other facilities that could be used for mech production?" Marthe Pryde probed.
+
+"Neg," Sanders said, "There are ruins of Star League era factories across the occupation zone, but ruins is all they really are. Even their structural foundations are decayed and of little use to us."
+ 
+The Master Technician was about to tell them that was all there was to offer when a last idea popped into his head, "When we captured Olivetti Weaponry they were producing three battlemechs, the Locust, ''Warhammer'' and ''Thunderbolt''. As you all know, we had existing specifications for improved versions of the former two machines and retooled those lines to the IIC-class mechs now in production. A ''Thunderbolt IIC'' was never developed so we never reactivated that production line, mainly scavenging the occasional machinery from it to fill gaps when constructing the other lines. We could move the remaining heavy machinery – gantries, cranes and the like – over to the Turkina site to try and speed up construction. Of course the tooling still needs to be duplicated, which will take over a year, and we would need to source replacements for the machines we co-opted for the other lines." 
+ 
+Sanders paused for a moment, thinking further before continuing, "If the Keshik wishes for additional mech production as soon as possible I could have our techs go through the boneyard on Ironhold and look for additional old tooling and fixtures. There are a number of conventional battlemech designs now out of production for which the tooling was put away for a rainy day, we could scrounge a full set and ship it down here in case there is an opportunity to set up another plant. Actually, if the warriors are feeling daring they could launch a raid on one of the Lyran production facilities, disassemble the machinery and bring it back into the OZ. We could then replace their tooling with our own and start producing second line mechs. The key would be bringing sufficient qualified technicians to break down an enemy factory in the field, we would need to hold the site for several months to hastily disassemble everything and pack it away. Reassembling everything will probably take a while though, at least the better part of a year, and we would need infrastructure to house the line."
+ 
+Marthe Pryde put her elbows on the table, fingers steepled in front of her, "Such an opportunity may come sooner than you think. So you say we can bring the ''Hellbringer, Summoner'' and ''Nova'' into production here in the occupation zone within the next twenty four months, along with the Turkina if we prioritize duplicating the tooling and replacing production machinery? And there is the possibility to add an as yet undetermined conventional battlemech if an opportunity were to present itself."
+ 
+"Aff, my Khan," Sanders replied, adding "Provided sufficient resources are applied. I would also reiterate that endosteel production remains a primary bottleneck in our OZ mech production, we need to look at getting more orbital facilities online."
+ 
+"We will prioritize increasing resource production after the coming offensive is completed. Do the committee have any insight they wish to add?" the Khan asked, looking at her fellow warriors. The officers merely shook their heads, and Marthe Pryde turned back to the Master Technician, "Then by order of the Khan of Clan Jade Falcon, you will make it so. Consult with the relevant members of the scientist and merchant castes and provide me a detailed proposal for each of the operations we have discussed. Once those outlines have been submitted I will give written authorization for necessary transfers and resource acquisition. The rest of you: review our targets for SPRINGTIDE, any enemy production sites should be designated primary targets if they have not already. Unless there are additional questions I have other matters that need attending to. [[Seyla]]!"
+ 
+And with that declaration Sanders knew he was not going to get a restful night of sleep for a long time.
+
+----
+'''<<[[FalGlov-10|Next Chapter]]'''- <u>[[The Falconer's Glove#Chapters|Return to Story Index]]</u> - '''[[FalGlov-12|Next Chapter]]>>'''<br>
+
+[[Category:The Falconer's Glove Story Chapters|11, Chapter]]

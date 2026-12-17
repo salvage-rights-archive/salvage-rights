@@ -1,0 +1,274 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/AYWDotIS_Chpt_79
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-28T00:16:46Z)
+TITLE: AYWDotIS Chpt 79
+
+[[File:A Young Woman's Defense of the Inner Sphere (cover art).png|right|350px|link=A Young Woman's Defense of the Inner Sphere]]
+='''''[[A Young Woman's Defense of the Inner Sphere]]'''''=
+==- Chapter 79 -==
+'''<<[[AYWDotIS Chpt 78|Previous Chapter]]''' - <u>[[A Young Woman's Defense of the Inner Sphere#Chapter_Links|Return to Story Index]]</u> - '''[[AYWDotIS Chpt 80|Next Chapter]]>>'''<br>
+----
+==='''''<u>After-action Report of a Battle</u>'''''===
+'''''Potemkin''-class FCS ''Aiko Roth'', Biota System  '''<br>
+'''Tamar March, Lyran Commonwealth'''<br>
+'''July 22nd, 3053'''<br><br>'''Perspective of Hauptmann-General Katherine Steiner-Davion'''
+
+It had been five days since the battle, and our [[K-F Drives]] were nearly ready to jump again. The FCS ''Aiko Roth'' had lithium batteries, so it could have already jumped, but I preferred to keep one charge in reserve in case I was hit with something unexpected. I was naturally not content with just taking 'Mechs and WarShips; I'd be striking out at the few holdings the Vipers had left quite quickly and initiating a [[Trial of Possession]] for their surviving JumpShips wherever they happened to be hiding. Thanks to the Nova Cats, I knew what they knew about Clan holdings, and it had been helpful to learn just how small Viper space in the Inner Sphere had become.
+
+Laurent, Hyperion, Maestu, and Shaula are the only logical places for the rest of their JumpShip fleet that they would need to use to ferry around 'Mechs, Elementals and Aerospace resources since we know they aren't on Cusset. Ship logs indicate they came from Shaula, so that's where I'll hit next and see if I hit the JumpShip fleet jackpot.
+
+I was a bit unsure of how to handle that sort of situation, as it was debatable if I should use my WarShips against their Aerospace. To that end, I had taken a rather bold step in sending a message to Ghost Bear–held worlds via the Draconis Combine network and addressed my missive to the [[ilKhan]] himself. I provided a snippet of the batchall with Khan Breen and said that this game of WarShip chicken had gone on long enough. As a MechWarrior, I wanted honorable warfare, not orbital artillery deciding the fate of the Inner Sphere, and requested a formal understanding of the appropriate use of WarShips. I also provided data on the Snow Ravens' pirate actions, and I was using that term.
+
+I would know the results of how the next Khan meeting went thanks to the Nova Cats, who would be keeping me informed on the Grand Council decisions via direct [[HPG]] transmission from Fort Loudon to the FedCom. There was some risk in this, but the original source of the transmission would be scoured clean of any trace that it was the Nova Cats; it would then be encrypted with a one-use cipher and then sent on its way to me, only passing through FCIS and Black Watch HPG facility technicians.
+
+Today's command meeting had a smaller group, with just Nick Wesfield, Fleet Admiral Kossacks, Hauptmann-General Redburn, Ainsworth, and Hauptmann-General Ramsey joining me in the conference room. I was eager to get the list of recommendations and a status update on our salvage.
+
+"Fleet Admiral Kossacks, bring us up to speed on our losses, damage, and repair operations."
+
+"We lost thirty-eight Aerospace Fighters; of those, twenty-seven were [[KIA]], and we recovered the other eleven pilots, who only had minimal injuries. We did lose crewmembers on three WarShips, a total of forty-seven souls lost. I believe you already have Hauptmann Roger's casualty reports from earlier, and he himself will sadly lose his leg."
+
+"His battle armor company proved themselves, and he will receive the best possible care on Blackjack," I said firmly. "He will not be down for long, as prosthetics will not prevent him from serving. I do intend to promote him as well and have more operational control of not just the Elemental suits, but I'm also requesting my father add more emphasis on generic battle armor. It won't be as good as the Elemental suits, but now that we have more WarShips, I see the need to have security personnel all equipped with it."
+
+Kossacks hesitated. "I'm not sure that is necessary, but it will be welcome regardless, just in case. The enemy launched over a dozen shuttles from the three surviving WarShips once the Essex-class was crippled; only one managed to reach its target. The ''Battle Taxis'' are easy to destroy, and as long as we have an Aerospace fighter edge like we had for this fight, it will be next to impossible to reach another WarShip without being destroyed."
+
+"We might not always have that luxury," Redburn pointed out, "especially since Aerospace fighters are such a hot commodity. I know our Marshal of the Armies is probably regretting not having a full set of Wings for his RCTs. And with ComStar running around with a fleet…"
+
+I nodded. "Agreed, for now the issue isn't dire. We do have a sufficient quantity of Aerospace for the time being, but it is an important note for the long run. Speaking of which, what is the damage assessment on our vessels, and then we can move on to discuss the WarShips that were captured."
+
+Kossacks nodded and pulled up diagrams of the ships involved.
+
+"The most damage in terms of lost armor is to the ''Beowulf''. The Killer Whale tubes are wrecked and cannot be repaired in the field. An entire new weapon installation will need to be installed. The nose armor is technically still there, but after a couple of [[NAC/10]] hits, it's losing structural integrity. The rest of the armor on the vessel is not in terrible shape, but it ranges from 25% to 55% depleted in all sections. A lucky capital missile managed to sneak through the screen at one point and destroy one of the NAC/10s. The aft sensors are on the fritz; our tech teams have tried to fix it three times now and cannot seem to resolve the issue."
+
+"The sensors will prevent proper targeting with the aft and rear-right weaponry," Nick added.
+
+"Moving on to the ''Shieldmaiden'', it is much more lightly armored and suffered worse by comparison. It lost some structural integrity and half of its total armor. Two of its [[ER large lasers]] are out of commission, and the [[grav deck]] was irreparably damaged. It is only operating with half of its thrusters, and I have some concerns about the overall structural integrity when we get the thrusters replaced. Going beyond safe thrust will risk crippling damage. The grav deck will need to be replaced, and Westfield thinks he can jury-rig the two ER large lasers, but anything beyond the armor repairs it is going to require an actual shipyard."
+
+This was looking grim. I knew damage would take place, but unlike a 'Mech critical components seemed far more likely to be damaged in void battles even before the outer shell of armor was fully depleted.
+
+"The ''Ian Davion'' suffered catastrophic decompression on one its decks in the fore-right section when the armor was completely chewed through. The hole has been patched, but from a structural integrity consideration I wouldn't want to take it into battle. Yes, it probably would be fine if we don't present that side, but it is dicey and the weaponry located in that section were all destroyed. We could try to do a patchwork fix to that section like we will do for the ''Beowulf''." He winced, "But it could be attempted if we were desperate. Supposedly back in the days of the Star League the SLDF could do these types of field repairs without much risk., but that was in the days when we had experienced technical crews who had regular experience working on WarShips. Nick and team with the help of the Wolf's Dragoons and some of the less surly Clan bondsmen are working from manuals. Not even the Clanners have experience doing things like this."
+
+''My precious ships!''
+
+His tone became wistful. "I know current construction plans for new WarShips involve first the Corvette and then Destroyer or Cruiser combat vessels, but the idea of reconstructing a ''Newgrange''-class Yardship would allow for all of these repairs to be done in the field!"
+
+"It is something to consider, but that won't be for years from now." I replied.
+
+"The two ''Aegis''-class Heavy Cruisers took minimal damage, and only to the armor. That we can mostly fix; it won't bring them to full fighting trim and protection, but it will be close. the problem here is that most WarShips have extra Ferro-Carbide Armor stored in their cargo holds, but WarShip armor is not fully uniform, the ''Aegis''-class uses Grumman K5 armor and the ''Congress''-class uses Blue Nose 440CL armor. Mixing and matching greatly deteriorates its effectiveness. We do have plenty of the Blue Nose 440CL for the ''Beowulf'', but it looks like the Clans did not fully stock as much as would have been Star League standard. My guess is that they filled the cargo hulls with resources for ground campaigns and limited the amount of WarShip repair materials given the unlikelihood of WarShip combat within the 'Sphere."
+
+Redburn was shaking his head. "And you said this was a fortunate battle? How bad would it have been if they had fought to the last?"
+
+"Impossible to say, Andy, but suffice to say I am very glad the [[Star Commodore]] saw reason."
+
+"Where can we even repair these vessels fully?" Hauptmann-General Ramsey asked.
+
+"Gibbs would be our best bet," Westfield answered. "It isn't a proper setup, but they do have yards for repairs to DropShips and JumpShips, and WarShips are not all that different; it is just a matter of scale. Skye could do in a pinch, even less helpful since they don't have orbital facilities but they have thousands of support personnel and Shipil Company produces high quality DropShips, so they'll have great crews. The better facilities would be New Syrtis and Galax, but those are significantly farther away."
+
+It would be almost eight months to New Syrtis!
+
+My dreams of openly challenging the Snow Ravens with WarShips were starting to evaporate. The armor could be fixed, but wouldn't be pristine and essentially be going into battle as if already hit with a few Naval Lasers.
+
+Redburn suggested that perhaps dividing where we sent them would be better than moving all to places with yards already dedicated to accomplishing tasks like the Galax and New Syrtis yards were doing with the construction of WarShips.
+
+"All right," I said, "I think we have some good options here, but I'll need to consult with High Command. For now, focus the armor repairs on our two ''Aegis''-class Heavy Cruisers. I believe the Beowulf can still be considered combat operational since we have the right armor resources for it. The ''Shieldmaiden'' will definitely require full repair at an appropriate facility. Now, let's talk about the other two WarShips we won, are they usable?"
+
+Kossacks shook his head. "Technically, yes. But I wouldn't want to put them into a fight; they are in worse shape than the Beowulf and the Ian Davion. If you want to do some dirty math, I'd put their utility as a full class lower than what they are, maybe more. The Destroyer would only fight as well as a Corvette, and the Congress-class Frigate somewhere between a Destroyer and a Corvette."
+
+I sighed. This wasn't news I wanted to hear. What this amounted to was four WarShips that would be foolish to take into combat, especially given their potential value. Which left me with only six WarShips to use – the ''Potemkin'', three Heavy Cruisers, a Frigate, and a Battleship. In a pinch I could use the Ian Davion, but it bothered me taking damaged, nearly irreplaceable, vessels like these into battle. In terms of fighting potential, it was quite nasty, as Clans rarely fielded more than a single Naval Star, and even then they typically had escort vessels like Destroyers and Corvettes as part of them. I was reasonably confident my six WarShips could handle any Naval Star the Snow Ravens had, unless it happened to have a ''McKenna''-class Battleship. However, any close battle would be ruinous in terms of damage and lost resources on the WarShip scale.
+
+"We'll send most of them to be repaired instead of using them in a fight. They are a strategic long-term resource that is of critical importance. I will see what High Command wishes to do and send them along with Redburn and Westfield's recommendations. Now, what are our lessons learned from the fight? What improvements can we make next time?"
+
+"Our crews need more training," Kossacks said bluntly. "We were losing both of the pure mirror matches between the'' Lola IIIs'' and the ''Congresses''. That's with the better Aerospace screens. In particular, the ''Beowulf'' was hesitant in completing the one-eighty-degree flip. WarShips were designed to use these tactics, and that delay nearly caused massive structural integrity damage as the nose armor was being blasted away. Depending on who we fight, we should use our Aerospace assets more aggressively. In any sort of combined-fire conflict, the screens will almost certainly not be able to stop all the capital missiles zeroing in on a single WarShip. At the same time, the screens on other WarShips will just be sitting idle."
+
+He pulled up schematics for various WarShips.
+
+"It all depends on what we are fighting. Studying the battle, it seems like the Clans never used their Naval Lasers on Aerospace fighters and only rarely used their Barracudas on them, even though that was the purpose of that missile model. Vessels like the ''Lola III''-class don't have any close-in defenses other than those Naval Lasers, and WarShips like the ''Congress''-class have a paltry four ER large lasers. Compare that to the ''Fredasa''-class Corvette, which has two Gauss Rifles, eight ER large lasers, sixteen ER small lasers, three Streak SRM 6s, and two LRM 20s, and approaching such a vessel creates a huge danger for our Aerospace pilots. My suggestion would be to aggressively use our Aerospace fighters on vessels with few of these weapons."
+
+Ramsey shook his head. "But can they really chew through so much armor?"
+
+Kossacks was nodding. "Yes, it would take some time, but three Wings, or sixty Aerospace fighters swarming over a single WarShip and concentrating their fire on damaged sections, could be extraordinarily effective. It is a hard target to miss, after all. This is overly simplistic, but Aerospace fighters can defeat WarShips. What pilots have difficulty with is WarShips that are stacked with Naval Lasers, Barracudas, and DropShip support. WarShips without these types of 'point defense', though I'm not using the term strictly here, are adept at killing other WarShips and DropShips. They are not adept at protecting themselves from swarms of Aerospace, which is why we should exploit that, but also look into redesigning our own small craft for void warfare."
+
+"Small Craft?" Redburn asked.
+
+"The Clans use the small craft bays for their Battle Taxis, and as we discussed, they can be brought down fairly easily, for a loss of the vessel and the loss of the Elementals aboard. It is often wasteful, but it can draw fire away from other targets, and given that their WarShips were about to be destroyed, it made sense to launch them, even if it would have been more ideal to wait until the vessels were closer to each other. What if we redesigned something like the [https://www.sarna.net/wiki/K-1 K-1 DropShuttle] without cargo bays and instead added armor and anti-Aerospace weaponry? Or perhaps adjusting the [https://www.sarna.net/wiki/Ares_Landing_Craft Ares Mk VII Landing Craft] in a similar way would be easier. Redesigning full DropShips is expensive and lengthy, but something only two hundred tons would be fairly straightforward and could allow us to effectively use the small craft berths in our WarShips."
+
+"How many bays do our WarShips have?" Ainsworth asked with curiosity.
+
+"The FCS ''Aiko Roth'' has ten. Now some of them have legitimate purposes, such as shuttling people to and fro from the WarShip to another WarShip without having to dock and un-dock DropShips, but when we know we are headed into battle, using the optimized small craft variations would be ideal to help swing a more evenly distributed Aerospace battles."
+
+I thought about the specs of the new Fox-class Corvette being produced in the Galax system; it only had room for two small craft in its secondary bay, while it could also house twelve Aerospace fighters in its primary bay. It also had room for fifteen thousand tons of cargo. That cargo could sometimes be critical, as it represented extra stores of fuel, ammunition, and food, both for the WarShip and whatever force it accompanied. As well as extra armor, seeing now how it important it was. However, if we wanted to establish WarShips specifically designed for Clan Trials, there could be some trade-offs we could consider. It was too late to make modification for the first Fox-class Corvette but after that was finished in 3055, we could design the ''Fox''-class II based on our lessons learned from this fight. The timetable the Galax engineers had given was the ability to produce one Corvette-class every two years, so the new and improved version could be built by 3057.
+
+"If I'm following, Fleet Admiral Kossacks," I said slowly, "you are suggesting that we focus on winning Aerospace superiority with our small craft and worry less about missile defense and more about dishing out damage to the enemy WarShips in situations where we don't have Zellbrigen restrictions?"
+
+He nodded enthusiastically. "Yes! It also makes sense in critical battles to deploy DropShips in the wake of the WarShips, like we did with our '[[Pocket WarShips]],' and have them serve as additional anti-Aerospace defense. Because once we swarm one WarShip with multiple Wings, I suspect the Clans will either chase our Aerospace or attempt to copy our actions. If they copy, our DropShips pour on the damage against their [[OmniFighters]]. This is how we can even the odds if we find ourselves outnumbered by enemy WarShips. Once we've cracked a section of their armor, it's all internal sophisticated machinery that is being torn up by our fighters. This strategy is going to churn through our Aerospace fighters like nothing else, and to Redburn's point, there's never enough, but if it means the difference between victory and defeat..." he trailed off.
+
+"Good, draw up some proposals. Let's also think about what kind of Aerospace fighters would work best for these encounters. High thrust to cross the void into range faster? Heavily armored? Or glass cannons that can do a lot of damage in a hurry. You've done good work so far, and so you know what the reward for that is."
+
+"More work," all but Ramsey echoed.
+
+==='''''<u>The shifting sands of Clan Politics</u>'''''===
+'''Phalan System '''<br>
+'''Skye March, Clan Wolf OZ'''<br>
+'''July 23rd, 3053'''<br><br>'''Perspective of Khan Ulric Kerensky'''
+
+[https://www.sarna.net/wiki/Ulric_Kerensky Khan Ulric Kerensky] was both amused and horrified. The Grand Council had assembled, and Brett Andrew, acting Khan with the death of Natalie Breen in a Trial of Grievance, expressed his anger over Khan Breen's ineptitude and the Nova Cats for losing two ''Aegis''-class Heavy Cruisers and not telling the Grand Council. It was quite amusing to witness. All composure was lost as the flickering hologram showcased spittle flying while he raged.
+
+"Enough," the ilKhan said forcefully. "You are repeating yourself, Andrews. I am also curious as to why you did not share those details with us, Khan Leroux."
+
+The older Khan, still aboard Ulric's vessel, gave a diffident shrug. "I was pleased with the victory. Our batchall with the [[Steiner-Davion]] was facilitated by Star Commander Ragnar. It was thought that the negotiations would grow easier given that he was from the Inner Sphere and had personal knowledge of the Steiner-Davion. Ragnar was outfoxed by her in some ways, but ultimately, with the ilKhan's ruling, we believed the cost worth it. It is not as if we were the first Clan to bid WarShips as isorla. If I understand correctly, the Steel Vipers have now given over four WarShips to the Steiner-Davion and had two others captured in battle."
+
+"Because of you!" the Steel Vipers acting Khan roared. "If you had not lost those vessels, or at least told us that she had them, this could have been prevented."
+
+Din Steiner, Khan of Cloud Cobra, asked, "How did this come about in the first place? I thought the Grand Council was clear we were not to use WarShips."
+
+"She challenged us to a WarShip battle. That clearly is a threat upon our WarShips, same as being fired upon," Brett countered.
+
+"Out of the blue?" Nelson Elam, saKhan of the Goliath Scorpions asked.
+
+"What does it matter, the importance, is that we negotiated a batchall in good faith and the Spheroid Dezgra trash cheated. Khan Breen refused to break the batchall after learning of the disgrace and cost us our flagship! That is why she is dead and while she is to blame for not seeing the Steiner-Davion for what she is, I also lay the blame at the feet of the Nova Cat Khans! You let a [[Freebirth]] negotiate your batchall, one who had just recently fought against the Clans? You are a senile old fool not fit to be a Khan, you–"
+
+"Enough," Bjorn said, cutting off Brett's ability to speak. Ulric had it installed as a favor to the ilKhan, allowing those attending remotely to be muted.
+
+"It is interesting to hear your version of the events, as the Steiner-Davion forwarded to me a recording of part of the batchall. In it, she expresses concern over your attempt to hijack her JumpShips in order to prevent an invasion of your worlds."
+
+"JumpShips can be bid for through a Trial of Possession as any other asset!"
+
+"True," Bjorn replied, "but you sought to slither your way around the prohibition on using WarShips. You baited her and put her in a position where she felt she had no choice. All to avoid a proper Trial of Possession that she had been attempting to negotiate. My fellow Khans, do not take this at my word, but listen to the negotiations yourself."
+
+Ulric listened and could not help but be impressed with the way it had taken place. The entire time, his ear told him that the Steiner-Davion was on the backfoot, but she had actually baited a trap the entire time.
+
+''She is dangerous.''
+
+Khan Barbara Sennet of the Diamond Sharks chortled.
+
+"Your Khan was outplayed, and even so, Breen seemed ready to violate the Trial of Possession, one of our most sacred rules handed down by Nicholas Kerensky. A decision that you, Brett Andrews, seem to have championed. We heard the batchall. Nothing the Steiner-Davion did was incorrect. Your Khan bid poorly, and now the Spheroids have half your Clan's fleet. You come weeping to this council expecting what, exactly?"
+
+Ulric listened as Brett argued that the Steiner-Davion and all of the Federated Commonwealth should be declared Dezgra and that the other Clans should use their WarShips to hunt down her flotilla. It was a ridiculous request and would be ignored, but Bjorn took that opportunity to discuss the issue the Steiner-Davion had brought to his attention.
+
+"She wants the rules of war clarified. Will WarShips be used in batchalls? She further asks that JumpShips be considered off-limits as they are required for societies to function and that they not come under attack. She wishes to keep warfare on the surface or in the skies of a planet's atmosphere, not decided in the void."
+
+Here, things grew interesting. The Snow Raven's saKhan protested and said that JumpShips were valid military targets; that they could be produced and new yards established. They were costly to do so in resources, but there was no danger of JumpShips ever going extinct. The Snow Ravens said the rules that already existed were restrictive enough, and with the Inner Sphere now using WarShips themselves, they should go further and allow WarShips to take part in void battles and be used to deny Safcon just as could be done in the Homeworlds. Only the use of them as orbital artillery should still be forbidden.
+
+Cloud Cobra called it dishonorable and said that it was clear the Snow Ravens were just as bad as the Vipers, something that was hotly contested, and the saKhan of the Jade Falcons objected, saying that a proposal and rigid following of the Grand Council's rules was far different than the Steel Vipers' disgracefulness.
+
+Interesting. The Cloud Cobra Warden faction preference is overriding the mutual respect they and the Snow Ravens once had.
+
+Khan Aletha Kabrinski of the Ghost Bears also came to the Snow Raven's defense. "The Snow Ravens have always behaved honorably. I disagree with saKhan Crow regarding how WarShips should be used, but that is a difference of opinion, Khan Steiner, not a call to compare them to the likes of the Vipers."
+
+Ulric could not help but grin at the impotent fury etched on the digital image of Brett's face.
+
+"As amusing as this is," saKhan Sarah Weaver of the Smoke Jaguars said bluntly, with little humor, "there is a point where we should consider if WarShips should be used. Clan Hell's Horses had multiple Trinaries destroyed when Dezgra Draconis Combine forces planted bombs to be set off after the battle was over underneath the Pesht HPG Network. When the enemy refuses to honor a batchall and fights with minefields, ambushes, and traps, what purpose is there to waste time with Aerospace bombardment when we have WarShips that can do it far more quickly and with less waste?"
+
+Multiple Khans tried to speak at once. Ulric was surprised, but more Clans than he thought seemed to side with the Smoke Jaguars and the Snow Ravens. The ilKhan looked frustrated.
+
+"We stray from the Way of the Clans," he said solemnly. "Kerensky never envisioned our return to take place not through honorable combat, but through orbital devastation."
+
+Khan N'Buta of the Star Adders disagreed. "You are the ilKhan and have made your ruling, but the Grand Council can still override you on this. The reality is that we should honor batchalls unless they have proven themselves Dezgra, but if they do not honor the batchall, then it is they who are Dezgra. Slogging through minefields and honorless traps is not Kerensky's vision either. We should use our naval assets to enforce their proper behavior for Trials of Possession."
+
+"You are suggesting," Robin Steele of Clan Coyote said, "that we make examples out of their cities if they do what we are facing on Wotan right now. They ambush when they have numbers and then hide somewhere on the world, refusing to fight until they can spring a trap on our searchers. I agree, we should never use our WarShips because we are losing a proper Trial of Possession, but we could use them to force them to fight like civilized people and not barbarians."
+
+Ulric stepped in. "My fellow Khans, understand this: if we do what is being suggested, the Inner Sphere will no longer abide by any rules of war. They will use their nuclear arsenal. We are not forcing them to fight by our rules; we are abandoning all rules in their entirety."
+
+"If they use atomics," Khan Lincoln Osis of Smoke Jaguar snarled, "then let us give them the total war they do desperately crave! Any nation that uses them should be subject to a Trial of Annihilation!"
+
+"No," Elias said, "Khan Kerensky, for once, is correct. We should not use the WarShips in the manner you are speaking of. You have conventional means by which the Inner Sphere can mount a defense. I believe the Snow Ravens and their suggestion are far more in keeping with Honor Road than the Smoke Jaguars."
+
+''How you are still the saKhan of the Jade Falcons, I will never know.''
+
+The Grand Council argued various positions and were divided into three camps. The most extreme view was that of the Smoke Jaguars, Star Adders, Steel Vipers, and Hell's Horses. All four of those Clans wanted to use orbital bombardment against those who refused to follow the Clan Trials. Presumably, they would also take the Snow Raven's path as a partial measure. The Snow Ravens were joined by the Jade Falcons and the Nova Cats. Ulric signaled Khan Steele not to vote with them, though he appeared frustrated.
+
+Only seven Clans wished to overturn the ilKhan's proscription, with the Blood Spirits not present and Clan Burrock abstaining. That left his Wolves, the Coyotes, Ghost Bears, Fire Mandrills, Ice Hellions, Cloud Cobras, Goliath Scorpions, and Diamond Sharks as opposing.
+
+The ilKhan took the floor, metaphorically, again. "This matter is settled, and I will advise the Steiner-Davion that no WarShips are allowed to take part unless she challenges WarShips or JumpShips. If she issues a batchall for your JumpShips, you may use WarShips to contest. If she uses her WarShips to conduct orbital artillery, she will be made [[dezgra]], and she will be told of this. Honor Road beckons; do not allow setbacks to make you forget who we are!"
+
+Telling her directly, that leaves little room for a misunderstanding.
+
+Crow objected again. "You are the ilKhan, and the Grand Council has made its position clear. I suggest that we add a stipulation. Once a Spheroid nation has entered a batchall for WarShips against a Clan, that Clan can retaliate by using WarShips against their void warfare assets. Otherwise, the Steiner-Davion can just ambush our Naval Stars with overwhelming firepower, and we lack the ability to strike back."
+
+The ilKhan paused, then nodded. "That is reasonable, saKhan Crow. The Steel Vipers may use WarShips against the [[Federated Commonwealth]] and issue batchalls against their WarShips. If the Steiner-Davion issues a batchall against the Snow Ravens with her WarShips, then you will be allowed to do so as well. Be aware that if you agree to put up a WarShip as isorla as part of negotiations, that would not count if there is not a battle in the void with WarShips."
+
+Ulric knew that the Steel Vipers had no proper naval forces left. They could try to use their Potemkin they have transporting assets, but with her now having a Battleship as well as several Heavy Cruisers, that was unlikely to work. The real prize still remained the Snow Ravens' ability to engage the Steiner-Davion if she used her fleet against them.
+
+What worried Ulric was that now four Clans had openly expressed a desire to use orbital bombardment, when previously there had been near-unanimous agreement not to do so after Turtle Bay. Robin Steele was already sending him a message via HPG. Oddly enough, the Coyotes may even be a fifth. The Adders would work on their longtime ally who had abstained, Clan Burrock, and that would bring the total to six if Ulric could not take Robin away from taking that position.
+
+''I will likely need to provide additional support to secure his vote. The Nova Cats siding with the Snow Ravens was also unexpected. Alliances are shifting, and the murkier it grows, the higher the stakes. Best start planning for radiation countermeasures. I do not trust the Ice Hellions to keep to their position either once they face true resistance from the Inner Sphere. ''
+
+----
+==='''''<u>Gift to Promising Warrior</u>'''''===
+'''Blackjack'''<br>
+'''Tamar March, Lyran Commonwealth'''<br>
+'''July 24th, 3053'''<br><br>'''Perspective of Cadet Peter Steiner-Davion'''
+
+Peter Steiner-Davion found the hybrid curriculum of the Nagelring and the Blackjack School of Conflict interesting. The posh environs were gone, and the classes had some… interesting components. Learning how to create homemade bombs and the best places to set them for guerrilla warfare was not something he thought he would ever need, but it was diverting. The focus on combined-arms tactics, especially the use of infantry and Spitfire Cannons in conjunction with 'Mechs, was fascinating. Seeing his sister's tactics taught by those who had actually used them to hold Blackjack was thrilling to him. This was not hypothetical; it had really happened, and he was able to ask questions and clarify to his heart's content.
+
+Kommandant Dean Bristow ran the school and personally taught several classes as well. Military history was one of those subjects, and when they got to the era of the Star League, Peter noticed things were different from what he had learned about the Star League back on Tharkad.
+
+"Kommandant Bristow, this passage seems odd. It blames the Star League for the Reunification Wars?"
+
+Violet laughed. "If there is no Star League, there is nothing to unify, right? Just like this Clan Invasion is our fault for existing. If we were not here, there would be no war!"
+
+The class laughed.
+
+"Very amusing, cadet. To answer the question, the issue was that for many of the Periphery powers, they did not want to participate in the Star League. At the time, they would receive little benefit for joining other than taxation. To many, the Star League was not a bastion of hope and peace, but a tyrannical government that enriched itself at the cost of the outlying people."
+
+Peter shook his head forcefully. "Is this some kind of devil's advocate perspective you are pulling Kommandant? This is the Star League the greatest civilization man has ever made."
+
+The old officer smiled. "Is that what you think? The beacon of civilization had many siding with Amaris. The descendants of [[Aleksandr Kerensky]], a hero of the Star League, are the Clans themselves. What the Clans view the Star League as and what we view the Star League are fairly similar, but the truth is more complicated. Every society, every culture, and every nation has its fair share of heroes and villains. In our course, we will consider alternative perspectives. Those perspectives may not be right, but they existed and are part of history."
+
+Peter could respect that, even if it did feel dirty. Besmirching the shining light that was the Star League was poor form, but on the other hand, it was helpful to understand how people could think differently. House Liao propagandized their citizens into believing the Federated Commonwealth was evil. It would be interesting to learn how the Periphery Powers fooled their people into viewing the Star League as tyrannical.
+
+After class, he was thrilled to get final confirmation. His father was getting him an ''Atlas'', and his sister Katherine was shipping him a ''Summoner''! The 'Mech was a ''Summoner'' with the parts to allow it to switch from Prime and D configurations. He would pilot the ''Summoner'' and give Trisha the Atlas.
+
+He was so thankful and could not wait to see Trisha's face when he told her the good news. Peter called her up and said he had something important to discuss regarding future unit assignments. When she came over to the male side of the student housing, he sat her down.
+
+"Trisha, I know you are good with the lighter 'Mechs, but the thought of you with a Hermes really worried me."
+
+"What, you don't think I can handle staying alive out there in one?"
+
+"It is not that I don't trust in your skills. You are a fantastic MechWarrior; I just think you deserve more."
+
+"What are you saying?"
+
+"I am saying," Peter said with a grin, "that I am gifting you an Atlas."
+
+She looked at him oddly. "That is not a nice joke."
+
+"No," he quickly said, "I am dead serious. I asked my father for a 'Mech like Victor and Katherine got. I couldn't get it custom built, but it does have the standard improved upgrades from the Helm Memory Core."
+
+"Then what are you going to pilot?"
+
+""My sister is sending me a Summoner! It is not an Assault, but it is very maneuverable, and the ER Large Laser variation and targeting computer is perfect for how I like to fight. We both get what we want."
+
+Trisha's hand trembled a bit. "Peter… do Katherine and your father know they both got you a 'Mech?"
+
+His smile slipped a bit. "Well, no, but they wouldn't take back their gifts. They are not like that."
+
+She stood up and paced. "Peter, what is this? An ''Atlas'' is an insane gesture. Is this… what are your expectations of me?"
+
+His eyes widened. "N-no, nothing like that! I am not trying to buy you like some… I am not!"
+
+Trisha kept pacing. "God, I want to say yes so badly, but you need to know. I don't want to give you the wrong idea."
+
+"What? What do you mean?"
+
+"Us… it just is not going to happen. If you are doing this as some type of romantic gesture, it is not going to work. It can't work."
+
+He shook his head. "No, I told you it is not like that… but why not? What am I doing wrong?"
+
+"Oh, Peter, you are a great guy. You have no idea how regular people go through life sometimes, but you do have a good heart. I am not interested in you, or any guy. I am, ah, what is the old phrase from Terra, batting for the other team."
+
+Peter felt both relief that it was not anything bad against him, and a profound sadness. Trisha was the perfect girl, and he had been a fool. He lowered his head.
+
+"I am… I did not… I guess, ah, I am sorry."
+
+"It is not your fault. I should have said something from the beginning, but while it is generally accepted, I know some people still get weirded out by that, and it isn't like I'm dating any girls either right now. I need to focus on school." She hesitated. "And it is ok; I do not need the Atlas."
+
+Peter's head snapped up. "Too bad, you are getting it. I told you I was not trying to buy you. I am not changing my mind about that. You are a terrific MechWarrior, you know your stuff in our other classes, and you get along with everyone. You do deserve it."
+
+Her eyes grew watery, and then she almost tackled him with her hug.
+
+"Oh my God, Peter, thank you! Thank you, thank you, thank you! I promise to kill lots of Clanners with it!"
+
+Peter laughed. "Hah, we will keep score and see who has the higher tally once we kick those bastards out of our homes, and save the FRR!"
+
+----
+'''<<[[AYWDotIS Chpt 78|Previous Chapter]]''' - <u>[[A Young Woman's Defense of the Inner Sphere#Chapter_Links|Return to Story Index]]</u> - '''[[AYWDotIS Chpt 80|Next Chapter]]>>'''<br>
+[[Category:A Young Woman's Defense of the Inner Sphere Chapters|Chapter 79]]

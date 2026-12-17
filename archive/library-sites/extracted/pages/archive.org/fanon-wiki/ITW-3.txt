@@ -1,0 +1,172 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ITW-3
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-28T00:49:54Z)
+TITLE: ITW-3
+
+[[File:The Iron Talons - Waste (Cover Art).png|right|350px|link=The Iron Talons: Waste]]
+='''''[[The Iron Talons: Waste]]'''''=
+==- Chapter 3 -==
+'''<<[[ITW-2|Previous Chapter]]''' - <u>[[The Iron Talons: Waste#Chapter_Links|Return to Story Index]]</u> - '''[[ITW-4|Next Chapter]]>>'''<br>
+
+-----
+==='''<u>Ghosts in the Machine</u>'''===
+'''Forward Maintenance Bay'''<br>
+'''Sector 9 '''<br>
+'''Rasch System'''<br> 
+'''October, 3152'''
+
+The ''Mongrel'' was twitching. It wasn't a movement visible to the naked eye, but to Kael, it felt like a shiver in the machine's spine.
+
+"It is drifting to the left," Kael insisted, his voice echoing in the maintenance bay. "Three degrees per hour. When I jump, the landing compensation fights me."
+
+Quartermaster Vane wiped a smear of grease from his forehead, looking up at the forty-five-ton OmniMech with the exhaustion of a man who had been arguing with machines for twenty hours straight. "The diagnostic is green, Kael," Vane sighed, tapping his slate. "The [[gyro]] balance is perfect. The magnetic seals are holding. I can't fix a ghost."
+
+"It is not a ghost," Kael growled. "It is a flaw. If I miss a landing on these canyon walls because the gyro decides to wander, I will fall."
+
+Vane threw his rag into a bucket. "Look, I've got three ''Bulldogs'' with sand in their intakes and a ''Schrek'' with a cracked track. I don't have time to chase a three-degree drift that only you can feel."
+
+He hesitated, glancing toward the far end of the bay where the ''Flamberge'' sat in its cradle. "Go ask her," Vane muttered, jerking his chin toward the heavy mech.
+
+Kael followed his gaze. "Maru?"
+
+"She has a... special way with diagnostics," Vane said, lowering his voice. "She hears things the sensors miss. Maybe her tattoos can talk to your ghost."
+
+Kael stiffened. In the Clan, one did not ask another warrior for technical aid. It was an admission of incompetence. But the memory of the Mongrel fighting him on the shale slopes was fresh. "Aff," he grunted.
+[[File:Flamberge Heavy OmniMech (Snowfields - painted by ValkyrieRaptor).png|thumb|''Flamberge'' Heavy OmniMech]]
+He walked down the bay. Maru was sitting on a crate beneath the massive leg of her ''Flamberge''. She wasn't reading a datapad or cleaning a weapon. She was simply staring at the metal, her head tilted as if listening to a conversation no one else could hear. The violet circuitry of her [[Enhanced Imaging]] tattoos pulsed faintly against the pale skin of her neck.
+
+Kael stopped a few meters away. He felt oversized and clumsy in her presence. "MechWarrior," Kael said.
+
+Maru didn't jump. She turned her head slowly, her eyes tracking him with an intensity that felt like a targeting laser. "Elemental," she replied. Her voice had a strange, resonant quality, vibrating slightly.
+
+"My... machine," Kael started, the words feeling heavy. "It has a drift. Vane says the diagnostics are clear. He suggested you might..."
+
+"He thinks I am a witch," Maru finished, a ghost of a smile touching her lips. "He thinks the EI makes me magic."
+
+"Does it?"
+
+"It makes me loud," Maru said softly. She stood up, favoring her left leg slightly—a habit from the long hours in the cockpit. "Show me."
+
+-----
+'''Mess Tent '''<br>
+'''Forward Operating Base'''
+
+The coffee tasted burnt and the stew was mostly reconstituted protein, but it was warm. That was the only luxury available on Rasch. Captain Noor stirred her cup, staring into the swirling black liquid. Across the table, Lieutenant Kenzie tore open a packet of sugar—hoarded from the last supply drop—and dumped it into her own mug.
+
+"You're brooding," Kenzie said, not looking up.
+
+"I'm thinking," Noor corrected.
+
+"You're thinking with your eyebrows furrowed. That's brooding." Kenzie took a sip and grimaced. "At least the [[Hell's Horses]] fight in the daylight. The [[Capellans]]... on [https://www.sarna.net/wiki/Ruchbah Ruchbah], you never knew if the shadow in the corner was a ''Fa Shih ''trooper about to stick a knife in your ribs."
+
+"These Horses are different," Noor admitted. "They sent a broadcast before the shelling started yesterday. Warned us to clear the civilian sector in the valley. The Capellans would have used the civilians as sandbags."
+
+"Honorable enemies," Kenzie mused. "Makes it harder to hate them. Easier to kill them, though. They stand right in front of you."
+
+Noor nodded, but her eyes drifted back to the tent flap, watching the red dust swirl outside. "I’m tired, Kenzie. Not the sleep kind. The bone kind."
+
+Kenzie set her mug down. The banter evaporated. She leaned forward, studying her friend's face. "You want to go home," she said softly.
+
+Noor let out a long breath. "I catch myself looking for the North Star. Then I remember we're not on [[Terra]]. We're not in the [[Republic of the Sphere|Republic]]. Even if I got on a DropShip tomorrow ... there's nowhere to go. The walls are down. The [[Exarch]] is gone."
+
+"There is no home anymore," Kenzie replied. It wasn't cruel; it was a statement of fact, as solid as the ground beneath them.
+
+"That's the problem," Noor admitted. "We're fighting for a Wolf warlord to hold a patch of dirt that doesn't matter, against an enemy we actually respect. What's the point?" She looked at Kenzie. "How do you do it? How do you keep the flag of the 'Nation of Don't Die Today' flying?".
+
+----
+'''Inside the Mongrel'''
+
+The cockpit of a ''Grendel''—the ''Mongrel''—was designed for a standard MechWarrior. It was not designed for a two-meter-tall [[Elemental]] phenotype. Kael was wedged into the access hatch beneath the command couch, his massive shoulders scraping against the avionics packages. Sweat stung his eyes.
+
+"Rotate the tertiary stabilizer," Maru’s voice came over the headset. She was outside, plugged into the external diagnostic port.
+
+"I am trying," Kael grunted. "My arms ... they are not made for this." He fumbled with the delicate calibration dial. His fingers slipped.
+
+"Stop," Maru ordered. "You are stripping the threading."
+
+Kael slammed his fist against the bulkhead in frustration. The metal rang.
+
+"Why are you in there, Kael?"
+
+The question caught him off guard. "Because Vane is busy."
+
+"No," Maru said. "Why are you a MechWarrior? You are Elemental bred. You should be wearing battle armor. You should be tearing hatches off tanks, not calibrating gyros."
+
+Kael paused, his cheek pressed against the cold steel of the gyro housing. It was a question few dared to ask. In the Clans, to question a warrior’s role was to question their genetic destiny. "I was... a disappointment," Kael said, his voice low in the cramped dark. "I am two point one meters. The expectation for my Bloodhouse is two point five."
+
+He shifted, trying to find a comfortable angle for his legs. "I was the runt. In the sibko. I was strong, but I was small. They were going to wash me out. Assign me to the Laborer caste. Heavy lifting."
+
+"But you are here," Maru said.
+
+"My Falconer," Kael continued. "He saw that what I lacked in reach, I made up for in speed. My reflexes tested in the top one percent. He put me in a cockpit to mock me, I think. To see the giant squeeze into the box." He managed to turn the dial a fraction of a millimeter. "But the box fit. The machine gave me the size I was denied. I became the armor."
+
+There was a silence on the line. Then, Maru spoke. "Get yourself out of the Mech, Kael. I will be a better fit."
+-----
+'''Mess Tent'''
+
+Kenzie swirled her coffee, watching the vortex. "You need a hobby.”
+
+Noor blinked. "A hobby? We’re in a combat zone, Kenzie. My hobby is keeping my tanks from exploding."
+
+"That's a job. A hobby is something that takes your mind off the day-to-day. Something that exists just for you."
+
+"Like what?" Noor asked, exasperated. "Myles plays poker. Vane collects scrap metal. What am I supposed to do, knit?"
+
+"You could," Kenzie shrugged. "Or you could find something... or someone... to focus on."
+
+Noor looked at her friend, really looked at her. She saw the way Kenzie’s eyes darted toward the door whenever the heavy tread of boots passed by. She realized that for all of Kenzie’s cynical, "don't die today" rhetoric, she was anchoring herself to something specific. "Wait," she said, a small smile breaking through her fatigue. "You have a hobby."
+
+Kenzie took a long sip of her coffee to hide her face.
+
+"Who is it?" Noor pressed.
+
+Kenzie lowered the mug. Her expression was deadpan. "Kostic."
+
+Noor choked on her coffee. "Kostic? The 'Leadfoot'? The man who drives a Thunderbolt like it's a shopping cart? "
+
+"He's reliable," Kenzie said defensively. "And he has gold teeth. It's... distinctive."
+
+"Does he know?"
+
+"He doesn't know it yet," Kenzie said, cracking a grin. "That's the best part of the hobby. The planning."
+
+Noor laughed. It was a rusty sound, but it felt good. "You're insane, Kenzie."
+
+"Maybe," Kenzie said. "But I'm not looking at the North Star anymore."
+
+----
+'''Inside the Mongrel'''
+
+The roles were reversed. Maru was inside the gyro housing, her frame fitting easily into the spaces Kael had jammed himself into. Kael stood outside on the gantry, watching the telemetry on the diagnostic slate.
+
+"You were right," Maru’s voice came from inside the mech. "The tertiary pin is loose. It vibrates only at high frequency. I can feel it."
+
+"You... feel it?" Kael asked.
+
+"The EI," she said. "It translates the vibration into touch."
+
+Kael watched the lines on the screen stabilize as she tightened the pin. He hesitated, then spoke into the comms. "Maru."
+
+"Aff?"
+
+"May I ask a question in return? Or..." Kael paused, a rare note of amusement entering his rumble. "Should I Trial for the answer?"
+
+There was a pause. He heard the clink of a wrench against metal.
+
+"Ask," Maru said. "One question."
+
+Kael looked at the slate, at the stable green line that represented the machine's balance. "Why did you take the EI?" Kael asked. "You know the cost. The degradation. Why let them cut into you?"
+
+Maru didn't answer immediately. "I was not a runt, Kael," she said softly from the depths of the machine. "But I was... quiet. In the cockpit, I was competent. But I was separated. There was the stick, the throttle, the glass."
+
+She tightened the final bolt.
+
+"I wanted the wall to come down," she whispered. "I did not want to pilot the iron. I wanted to be the Iron. The EI... it hurts. It screams sometimes. But when the reactor hums... I am not alone. I am seventy tons of purpose."
+
+She slid out of the access hatch, her face smeared with grease, the violet tattoos glowing faintly in the gloom. She looked at Kael.
+
+"The drift is gone," she said, her voice flat again, the moment of vulnerability sealed away.
+
+----
+'''<<[[ITW-2|Previous Chapter]]''' - <u>[[The Iron Talons: Waste#Chapter_Links|Return to Story Index]]</u> - '''[[ITW-4|Next Chapter]]>>'''<br>
+
+[[Category:The Iron Talons: Waste Chapters|Chapter 3]]

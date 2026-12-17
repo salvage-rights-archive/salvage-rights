@@ -1,0 +1,27 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Forum:Index
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2008-09-30T02:16:31Z)
+TITLE: Forum:Index
+
+Welcome to the {{SITENAME}} forum! This forum can be used by members of this community to discuss topics related to their wiki. Some communities prefer to use the [[Project talk:Community Portal|Community Portal]] instead for wiki discussions; it's up to you.
+
+:''Notes: You may have to [{{fullurl:{{FULLPAGENAME}}|action=purge}} purge] this page to see changes; for more explanation and how to set up new forums, see [[Help:Forums]].''
+
+<table class="forumlist" width="100%"><tr><th class="forum_title" align="left">Forum</th><th class="forum_edited" align="left">Last Edit</th><th class="forum_editor" align="left">Last Author</th></tr>
+<forum>
+namespace=Forum
+category=Help desk
+title=Forum:Help desk
+shownamespace=false
+addlasteditor=true
+</forum>
+<forum>
+namespace=Forum
+category=Watercooler
+title=Forum:Watercooler
+shownamespace=false
+addlasteditor=true
+</forum>
+</table>
+
+[[Category:Forums|*]]
+[[Category:Help|Forums]]

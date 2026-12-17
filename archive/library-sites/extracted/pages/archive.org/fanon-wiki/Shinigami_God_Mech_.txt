@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Shinigami_(God_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T18:03:12Z)
+TITLE: Shinigami (God Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = ???
+| designer = ???
+| manufacturer = ???
+| model = ???
+| class = ???
+| cost = ???
+| mass = ???
+| chassis = ???
+| armor = ???
+| engine = ???
+| speed = ???
+| jumpjets = ???
+| armament = ???
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+
+A propaganda tool of the DCMS similar to the Clan's [[Totem Battlemech]] program, the God series is meant to serve as a propaganda tool. Built one of a kind for THE most elite Mechwarriors of entire DCMS who have been injured, the pilots are to be cybernetically altered from the retro-engineered Word of Blake bodies as a sort of Vengeful Demon. Likewise huge amounts have been placed into procuring an XXL engine, as well as C3i computers. It is believed many Mechwarriors will compete in order to serve in one of these. At any time there are only five, one for each part of Luthien, tailored to the area. The Shinigami [[God Mech]] is meant to serve in the Palace itself as the ultimate Pure Killer. It features a [[small cockpit]] with a MW made from retro-engineered [[Manei Domini]] armor as the ultimate insult to the Word of Blake. 
+
+This Mech protects the Coordinator personality, it is surrounded by advanced anti-Mech infantry, Hardened Turrets, and the [[Otomo]]. 
+
+
+==Armament==
+
+2 Clan tech ER PPCs linked to a Targeting Computer pulverize pretty much anything far away. If the enemy decides to get to close, or if the Mech wants to use its 5 Jump MP or 8 running, it can strike while heated with a [[Triple Strength Myomer]] powered [[Mace]]. That means 40 points of damage, which will kill pretty much any Mech with 1 hit. 
+
+The Mech is linked to an Improved C3 Network, so it can coordinate with the other [[God Mechs]].
+
+
+
+[[Category:BattleMechsCustom]]

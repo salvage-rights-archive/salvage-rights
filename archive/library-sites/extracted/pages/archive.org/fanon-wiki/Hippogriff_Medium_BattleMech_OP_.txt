@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hippogriff_Medium_BattleMech_(OP)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-02T21:08:47Z)
+TITLE: Hippogriff Medium BattleMech (OP)
+
+
+{{InfoBoxBattleMechCustom
+| image = [[File:HippoGriff.PNG|frameless|center|180px]]
+| name = <u>''Hippogriff''</u>
+| designer = Drakensis
+| manufacturer = EarthWerks, Skobel (Primary)<br>Terra (Location)
+| year of production = 3049
+| model = HRH-3H
+| class = Medium
+| mass = 55 tons
+| chassis = Earthwerk GRF Standard
+| armor = <u>Kallon GuardStar Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 28/7<br> <u>R/L Torso (Rear)</u> 19/7<br> <u>R/L Arm</u>: 18<br> <u>R/L Leg</u>: 26<br>
+| engine = Core Tek 275 Fusion Engine
+| speed = Cruise Speed: 54.0 km/h<br>Flank Speed: 86.4 km/h
+| jumpjets = Rawlings 55<br>Jump Capacity: 150 meters
+| armament =
+*1x[[PPC]]
+*1x[[Large Laser]]
+*1x[[Medium Laser]]
+*1x[[ECM Suite]]
+| BV (1.0) = 
+| BV (2.0) = 1,595
+}}
+
+==<u>Description</u>==
+Remaster of existing design the '''''Hippogriff'' Medium BattleMech''', was unifying symbol of the Inner Sphere. 
+
+One of the earliest projects authorized by Primus Wei Rong was a cheap and effective medium battlemech that could be constructed to act as the backbone of the [[ComGuards]] rather than relying on SLDF stockpiles. Skobel MechWorks were asked to modify plans for the GRF-2N - the final development of the Griffin under the Star League - and the first production began three years later.
+
+-----
+
+The Mech design was created by [[category:Works by Drakensis|Drakensis]] for his fan story ''[[Opalescent Reflections]]''. 
+
+==<u>Armaments and Equipment</u>==
+Modifying a ''Griffin'' chassis to mount energy weapons in the left arm proved relatively simple, since the majority of the equipment needed could simply mirrored from that in the right arm of the GRF-1RG variant. The bulky but lightweight structure, electronic countermeasures and double-heat sinks were already present in the parent design, so adjustment to currently available parts was the main limitation.
+ 
+Perhaps more importantly, the reliable and readily available electronics, armor and weapons mean that the ''Hippogriff'' can be kept in service by any technician broadly familiar with the parent Griffin, as only major internal damage requires more advanced knowledge.<br>
+
+The design retains the original GRF's mobility, while utilizing it's ECM Suite to provide coverage from enemy fire.
+
+==<u>Variants</u>==
+*; HRF-3F : The initial model developed by Skobel, the HRF-3F, used a second Fusigon PPC, but this proved too tactically limited and never entered mass production. BV: 1607
+
+*; HRF-3T : Refit of the failed 3F variant, this model uses two Blankenburg Large Pulse Lasers - it saw limited deployment with the ComGuards as a close quarters combatant. BV: 1406
+
+*; HRF-3K : The Draconis Combine licensed copy of the Hippogriff, Virtual copy of the original 3T, the HRF-3K utilizes a Lord's Light PPC and the electronics from a ''Panther'', as they have more limited access to ''Griffin'' components despite controlling the Victory Industries factory on Marduk. (Note: This is identical to the HRH-3H base model)
+
+==<u>Technical Notes</u>==
+Tech Rating: E/X-F-E-D<br>
+Total Cost: 5,474,807 C-Bills<br>
+Battle Value: 1,595<br>
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1QK-0omR5tk7nM_wV-BpnncHOEphBv5Tt/view?usp=drive_link Downloadable PDF Record Sheet for the HRH-3H ''Hippogriff'' Mech]<br>
+[https://drive.google.com/file/d/1AwE3tCXR5Z8RsiuhLKCtr6d_twuyH5um/view?usp=sharing Downloadable MegaMek File for the HRH-3H ''Hippogriff'' Mech]<br>
+[https://drive.google.com/file/d/12sKBA4nzKdabggSwsP0Pu5qXQ-Ebr8at/view?usp=drive_link Downloadable PDF Record Sheet for the HRH-3F ''Hippogriff'' Mech]<br>
+[https://drive.google.com/file/d/1mOstU3OW65XsQifU7lQJBM-Y-PG7yScz/view?usp=drive_link Downloadable MegaMek File for the HRH-3F ''Hippogriff'' Mech]<br>
+[https://drive.google.com/file/d/1QK-0omR5tk7nM_wV-BpnncHOEphBv5Tt/view?usp=drive_link Downloadable PDF Record Sheet for the HRH-3T ''Hippogriff'' Mech]<br>
+[https://drive.google.com/file/d/1AwE3tCXR5Z8RsiuhLKCtr6d_twuyH5um/view?usp=sharing Downloadable MegaMek File for the HRH-3T ''Hippogriff'' Mech]<br>
+
+==<u>Notes</u>==
+*The Hippogriff conceived by Drakensis.
+
+==References==
+<references/>
+[[Category:Works by Drakensis|Hippogrif, HRH-3H]]
+[[Category:BattleMechsCustom|Hippogriff, HRH-3H]]
+[[Category:Opalescent Reflections AU|Hippogriff, HRH-3H]]

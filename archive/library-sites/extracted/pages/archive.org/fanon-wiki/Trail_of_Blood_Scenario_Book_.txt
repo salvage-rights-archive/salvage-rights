@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Trail_of_Blood_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-24T21:09:13Z)
+TITLE: Trail of Blood (Scenario Book)
+
+[[File:Trail of Blood (Cover Art).PNG|thumb|300px]]
+{{InfoBoxProduct
+| image               = 
+| name                = '''Trail of Blood : A BattleTech Scenario'''
+| type                = Scenario Book
+| author              = Leevizer 
+| development         = 
+| primarywriting      = 
+| pages               = 25
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1FWUzfXHmLoAYPR_pDjDF-4fE-Tq18sWz/view?usp=drive_link Download Link]
+| year                = October, 2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = [[Clan Invasion Era|Clan Invasion Era]]
+| timeline            = 3052
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Trail of Blood: A BattleTech Scenario''' is a Fan-Made created scenario book written by Leevizer. This a tabletop playable scenario that shows player lances which fought one another. While the results of original scenario are published, players are encouraged game out this scenario for themselves and enjoy battle for themselves.  This unlike typical Battle Reports, is a full multi-track scenario.
+
+<u>Summary</u>: ''Narrative scenario and Battle Report, Assault [[Star]] of Diamond Sharks against three mercenary lances.''  
+
+The book was designed using the [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.  The book also can be used with [https://www.sarna.net/wiki/Chaos_Campaign Chaos Campaign] / [https://www.sarna.net/wiki/Warchest_Point_System Warchest Points system], the scenario is design for [[lance]] size forces.
+
+==<u>Contents</u>==
+* Conflict Background
+* Game Information
+** Scenario Rules
+** Force Creation
+** House Rules
+* Combatants
+** Assault Star Alpha - Diamond Sharks / Character Profiles
+** Battle Lance - Carmine Company / Character Profiles
+** Command Lance - The Blue Diamond Mercenary Company / Character Profiles
+** Command Lance - Jankko’s Janissaries / Character Profiles
+* Area of Operations
+** Game Information<br>(Select Map & Scenario Rules)
+*** The Great Death strikes
+*** The Hunters become the Hunted
+*** Diamonds Against the Sharks
+*** A Turkey Shoot
+*** The Trail Ends
+* End Results
+* Aftermath
+
+----
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/1FWUzfXHmLoAYPR_pDjDF-4fE-Tq18sWz/view?usp=drive_link Author's Download Link]<br>
+*[https://drive.google.com/file/d/1h3pS8bJGiZUBUpd9DsLr6HaDHHcTpDsX/view?usp=drive_link Wiki's Backup Copy]
+
+==References==
+*[https://www.reddit.com/r/battletech/comments/1fobgee/carving_their_own_destiny_a_battletech_report/ Trail of Blood]
+
+[[Category:Fan Source Books|Trail of Blood]]
+[[Category:Works by Leevizer|Trail of Blood]]
+[[Category:Scenario Books|Trail of Blood]]

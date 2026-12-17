@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hellforge
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T13:09:56Z)
+TITLE: Hellforge
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Hellforge
+| designer = [[User:Tyrselite|the only weapon designed for the sole purpose of war, therefore it is the only weapon to give a person honor when they have been slain by it]] 17:42, 13 August 2010 (UTC)
+| manufacturer = Unknown
+| model = Brawler
+| class = Heavy
+| cost = 18,505,375
+| mass = 75
+| chassis = HLFRG Custom
+| armor = Custom Standard
+| engine = Custom 375 XL
+| speed = ~64Km/H
+| jumpjets = none
+| armament = 
+*1X Streak SRM 
+*3X ER Medium Laser
+*2X Small Pulse Laser
+*2X Er Small Laser
+*1X HAG/20
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+14.5 tons of armor allow this 'Mech to take substantial damage from many 'Mechs at the same time. It was designed alongside the ''[[Blood Prophet]]'' to compliment its light arsenal but to still be able to work on its own as a cross between a [[Brawler]] and a [[Skirmisher]] 'Mech.
+
+==Armament==
+Its compliment of weapons gives it a varied but overall medium range of coverage, allowing it to keep the enemy away from it while heavily damaging them. It uses a [[streak SRM]], two [[ER Small Laser]]s and two [[Small Pulse Laser]]s at short ranges and a [[HAG/20]] and three [[ER Medium Laser]]s at medium to low long ranges to deal heavy damage to them.
+
+
+==Variants==
+
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

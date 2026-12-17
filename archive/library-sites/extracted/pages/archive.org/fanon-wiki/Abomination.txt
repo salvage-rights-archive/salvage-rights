@@ -1,0 +1,46 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Abomination
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T07:19:46Z)
+TITLE: Abomination
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Abomination
+| designer = None
+| manufacturer = None
+| model = ABM-1 Abomination
+| class = Assault
+| mass = 80 Tons
+| chassis = Wells 990
+| armor = Durallex Heavy Armor
+| engine = Pitban 240
+| speed = 54 km/hr
+| jumpjets = No
+| armament = 
+*3x [[Small Laser|Magna Mark I Small Laser]]s
+*1x [[Autocannon/20|Defiance Mech Hunter AC 20]]
+*1x [[Defiance B3M Medium Laser|Defiance B3M]] [[Medium Laser]]
+*2x [[LRM-15|Holly Long Range Missile Pack 15]]s
+*1x [[Flail]]
+| BV (1.0) = 1,402
+| BV (2.0) = N/A
+}}
+
+==Description==
+When the small and relatively unknown mercenary company Eddie’s Irregulars came upon the gutted, but still functional, remains of a ''[[Charger]]'' after a raid on pirates they embraced the find with excitement as they were in desperate need of assault ‘Mechs. Though the [[BattleMech]] had no engine, gyro, or weapons to speak of, the mercs brought the hulk of the 'Mech before their head technician, Billy McDavis, who over the next several months turned the skeleton into his pet project. Using some of his own pocket money and drawing from the company’s small stockpiles of weapons and parts, Billy rebuilt the chassis until it was almost impossible to recognize the vehicle’s origins.
+The '''''Abomination''''' can be found at the forefront of any battle the Irregulars take part in, acting as a shield for the smaller BattleMechs and attempting to mash enemies into chunks of scrap. It first saw combat against raiders suspected of being connected to the [[Word of Blake|Blakists]] on the planet [[Summer]] just inside the inhabitable zone and stood toe to toe for several minutes with a [[Gauss Rifle]] equipped ''[[Stalker]]''.
+
+==Armament==
+Though much slower than the ''Charger'' that it originally sprang from, Eddie’s Irregulars wasted no space on the design in an attempt to produce the best rounded BattleMech possible. For long range, two Holly LRM-15s were mounted on the left torso to give the ''Charger'' heavy long-range punch. At closer ranges a Defiance AC/20 with two tons of extra ammo is mounted on the right torso and the left arm sports a Small Laser and Medium Laser; the weaponry is complimented by 15 single [[heat sink]]s. The weapon that earned the BattleMech its name is the six ton flail that replaces its right hand actuator; this weapon has proven to be devastating in close quarters and many pilots who faced the Irregulars in battle learned to avoid it at closer ranges; usually at the cost of one of their lance mates.
+The ''Abomination'' is well protected, even for an 80 ton BattleMech, mounting 11.5 tons of Durallex Heavy armor that allows it to take significant punishment in a fight and two Small Lasers mounted on the back of the left and right torso help ward off faster enemies trying to get an easy kill from behind.
+
+
+==Variants==
+The ''Abomination'' is one of a kind and has never been modified.
+
+==Noteable Pilots==
+Julius Pavalov is the most skilled member in the Irregulars when it comes to piloting and was given the privilege of piloting the ''Abomination''. He usually uses his long-range missiles to soften up enemies before rushing into groups of enemies, where he joyfully uses his AC/20 and flail arm to scrap enemy BattleMechs, sometimes in a matter of seconds.
+
+
+
+[[Category:BattleMechsCustom]]

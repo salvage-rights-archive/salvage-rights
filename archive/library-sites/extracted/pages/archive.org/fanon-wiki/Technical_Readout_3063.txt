@@ -1,0 +1,201 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_3063
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-03-23T22:32:53Z)
+TITLE: Technical Readout: 3063
+
+[[File:TRO_3063_cover.jpg|400px|frameless|right]]
+{{InfoBoxProduct
+| image =
+| name = Technical Readout: 3063
+| development = [[:Category: Steven Satak|Steven Satak]]
+| primarywriting = Steven Satak <br> Geoffrey Butler <br>Paul Skowronek
+| cover = Jan Majore / Vadim Antonov
+| illustrations = 18 artists (120 pieces)<br><u>Artists Include</u>;<br>Stephen Huda<br> Colourbrand <br> David White
+| era = Civil War
+| type = PDF sourcebook (Fanon)
+| publisher = N/A
+| year = September 2012
+| pages = 255
+| productioncode = [https://drive.google.com/file/d/1qdfJz88jaCmJEIGZ-CwLEg7GkIcWhK57/view?usp=sharing PDF Link to TRO on Wiki's Share Drive]
+| ISBN10 = n/a
+}}
+
+==Description==
+'''Technical Readout: 3063 '''is a fan-made technical readout that features 43 Battlemechs and 66 vehicles. Each of the major Inner Sphere Houses is represented, as well as the major Periphery States (Outworlds Alliance, Taurian Concordat, Marian Hegemony, Rim Collection and Magistracy of Canopus), Mercenaries, Word of Blake and Comstar. There are no Clan machines in this work.
+
+==From the back cover==
+
+"The Successor States united to defeat Clan Smoke Jaguar and halt the advance of the Warriors of Kerensky. With the removal of that threat, the Great Houses’ détente has also come to an end. Tensions erupt into conflict in the St. Ives Compact, civil war in the former Federated Commonwealth, and invasion in the Draconis Combine. Will the downward spiral soon reach its inevitable conclusion? Or is there more bloodshed to come?
+
+New vehicles and BattleMechs have been hurled into combat, carrying experimental weapons and employing new tactics. While former allies contend with each other on the battlefield, the remaining powers of the Inner Sphere watch - and make their own plans."
+
+Battletech Technical Readout: 3063 provides an extensive look at the vehicles and ‘Mechs which have appeared since 3060. Tanks, support vehicles, aircraft and ‘Mechs all appear in a format which lists each machine’s history, capabilities, game stats and some of the more notable Pilots and Mechwarriors who use them.
+[[File:3063.jpg|191px|thumb|Interior cover]]
+==Contents==
+*Table of Contents
+*Introduction to Technical Readout
+===Draconis Combine===
+===='''Vehicles'''====
+*BU-20a Ammo Carrier
+*BARS Medium Battle Tank
+*Tomahawk Heavy Battle Tank
+*Reverent
+*Katana
+*Nemera Mk XI
+*Sher Khan
+*Merkava Mk XVII
+*Crinos I
+*Sabra XIII
+===='''BattleMechs'''====
+*Sentinel
+*Daimyo
+*Trebuchet
+*Scorpion II
+*Gallowglas
+*Privateer
+*White Knight
+===Lyran Alliance===
+===='''Vehicles'''====
+*Ural
+*Kangaroo
+*Panzerfaust
+*Panzer X
+*Stingray
+*Montgomery II
+*Panzer IX
+===='''BattleMechs'''====
+*Isometrus
+*Cobra
+*Centurion
+*Nightsky
+*Griffin
+*Vagabond
+*Fafnir
+===Free World League===
+===='''Vehicles'''====
+*Ocelot II
+*Mastodon
+*Horatio
+*Jaguar
+*Sarpedon
+*Striker II
+*Hammerhead II
+*Bengal
+*Diomedes
+*Zhukov Mk II
+===='''BattleMechs'''====
+*Vulcan 
+*Vulcan II
+*Anvil 
+*Guillotine
+*Black Knight
+*Thug
+===Capellan Confederation===
+===='''Vehicles'''====
+*Feng-naio
+*Xue-Diao
+*CM-33
+*San-Ku-Chu
+*Jian
+*Quiang-Ton
+*Guandao
+*Dao
+*Foxhound
+*Xuan Wu
+===='''BattleMechs'''====
+*Spector
+*Griffin
+*Battleaxe
+*Culverin
+*Privateer
+===Federated Commonwealth===
+===='''Vehicles'''====
+*Dragonfly
+*Cheyenne III
+*Machete
+*Churchill Mk XX
+*Pershing
+*Roland Omnitank
+*Werefox AAV
+*Werefox AAV II
+*Werefox Charlemagne
+*Werefox D’Artagnan
+*Werefox Martel
+*Werefox Petain
+*Percival
+===='''BattleMechs'''====
+*Commando
+*Blackjack
+*Praetorian
+*Bandersnatch
+*Durendal
+===Periphery States===
+===='''Vehicles'''====
+*Oculus
+*Flagstaff III
+*Centaurus
+*Velite
+*Diatryma
+*Zephyrus
+*Werewolf
+*Uragan
+*Sounder
+*Pizarro
+*Auroch
+===='''BattleMechs'''====
+*Death Incarnate
+*Catapult
+*Thunderbolt
+*Forge
+===ComStar===
+*Heirax
+*Champion
+===Word of Blake===
+*Aurora
+*Claymore
+*Champion II
+===Mercenaries===
+*Harbinger
+*Hessian
+*Nimravus
+*Argus
+*BattleMaster
+===Index===
+*Vehicle/BattleMech Index
+
+==Notes from Author==
+The Technical Readout: 3063 project is done. Links to the finished product can be found at the [http://battletechreader.blogspot.com/ Battletech Reader] blog. Using CAD programs, several miniature masters based on the art from this project have been made.
+
+Fan-made miniatures currently produced in support of this project:
+
+Churchill Mk XX (assault gun, AFV)  
+Privateer PV-1K ('Mech)  
+Privateer PV-2L ('Mech)
+
+The Werefox Line of AFVs  
+- Petain (general purpose AC tank)  
+- Martel (gauss rifle)  
+- Charlemagne (dual C3 Masters)  
+- D'Artagnan (infantry combat vehicle)  
+- Anti Aircraft Vehicle (dual ultra ACs)  
+- Anti Aircraft Vehicle II (quad light ACs)
+
+Stingray Fire Support (quad LRM-10), Feng-niao hovercraft
+
+==Wiki Notes==
+*Editor Note : As of 2020, the files are not downloadable from the Battletech Reader blog. However, a copy of the TRO itself has been made available on the Fanon Share Drive. However, the Alpha Strike & Record Sheets made for the project are still unavailable.
+
+==Gallery==
+<gallery>
+TRO3063 Tomahawk Tank (by ACS).jpg|Tomahawk Main Battle Tank
+TRO3063 Sential 8k BattleMech.jpg|Variant of the STN-8K Sentinel.
+Vincent Class Corvette (blockcade run) (by Colourbrand).jpg|Vincent Mk39 Class Corvette (Back Cover Art)
+Pershing Tank (TRO 3063 by Stephen Huda).jpg|FedCom, Pershing Combat Tank
+Black Knight (TRO 3063 version by David White).png|BLK-15-KNT Black Knight
+</gallery>
+
+==External Links==
+*[https://www.coroflot.com/Shuda/Unofficial-Battletech-TRO-3063-fan-made Artist Stephen Huda's Website for art work created for the unofficial Technical Readout: 3063.]
+
+[[Category:Fan Technical Readouts]]
+[[Category:Moved From Sarna]]
+[[Category:Works by Steven Satak]]

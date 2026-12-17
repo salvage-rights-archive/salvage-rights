@@ -1,0 +1,53 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Search_Excalibur_Mech
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T18:01:42Z)
+TITLE: Search Excalibur Mech
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Excalibur 
+| designer =Joel Greene 
+| manufacturer = Corean Enterprises
+| model = TBT-EXC
+| class = Medium Striker Mech
+| mass = 50 tons
+| chassis = Corean Model 9C
+| armor =Starshield 
+| engine = Magna 250
+| speed = 86.4k/h
+| jumpjets = None
+| armament =
+* 1x PPC
+* 2x Small Lasers
+* 1x Medium Laser
+* 1x SRM-6
+
+}}
+
+==Description==
+This was a design meant to cross the gap between the TBT-7K and the TBT-5S. Giving it both long 
+
+range direct fire capability and short range killing power. Especially designed to combat 
+
+vehicles at close ranges. The speed of this medium 'Mech is high while the 9.5 tons of Starshield 
+
+armor is superior to that of the regular ''[[Trebuchet]]'' variants. Fourteen heat sinks attempt to keep 
+
+the 'Mech cool during combat.  
+
+==Armament==
+
+The Rand PPC is mounted on the right arm of the 'Mech. While the left torso is filled with a 
+
+Thunderstroke 6 pack SRM system. A medium head mounted laser and twin smalls round out the striker 
+
+'Mech weapons. 
+==Variants==
+As of 3030 none yet.
+
+==References==
+<Black Knight Regiment />
+
+
+
+[[Category:BattleMechsCustom]]

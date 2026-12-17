@@ -1,0 +1,31 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/White_Ronin
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-01-01T20:00:29Z)
+TITLE: White Ronin
+
+{{InfoBoxMercenaryCommand
+|unitlogo=
+|logocaption=
+|unitcolors=
+|colorscaption=
+|caption=
+|title=White Ronin
+|othernames=
+|founder=Unknown
+|datefounded=Unknown, likely during the {{Sarna|Jihad}}
+|datedissolved=
+|datedestroyed=
+|hq={{Sarna|Matsuida#Matsuida_III|Matsuida III}}
+|commander=[[Satoru Ishida]] (3143—)
+|size=
+|affiliation=
+|status=
+|dragoonrating=A
+}}
+A mysterious group of unclear origin, the '''White Ronin''' are functionally a {{Sarna|Mercenary|mercenary}} unit principally in the employ of the {{Sarna|Draconis_Combine|Draconis Combine}}, but the true nature of the matter is more complicated. Appropriately titling themselves as masterless Samurai, the White Ronin populate their ranks with those who, for one reason or another, either cannot or will not serve in the ranks of the {{Sarna|Draconis_Combine_Mustered_Soldiery|DCMS}}, but who wish to serve the Dragon regardless. Such individuals may be fugitives, members of "undesirable" social classes, those with familial ties to enemy nations; the White Ronin will accept any and all comers, so long as they are willing to dedicate their lives to the tenets of ''Bushido'' and to serving the needs and whims of the Dragon. As such, unlike traditional mercenary outfits who find themselves working under contract for the Combine, the White Ronin view themselves as genuine Samurai, and after decades of loyal service, most within the DCMS view them this way as well.
+
+While the exact origins of the White Ronin remain unknown, the group primarily rose to prominence during the {{Sarna|Battle_of_Luthien_(3067)|defensive campaign}} against the ''{{Sarna|Kokuryu-kai}}'' and the {{Sarna|Word_of_Blake|Word of Blake}} on {{Sarna|Luthien}}. While per the traditions of the White Ronin the past lives and true identities of the individuals who made up the ranks of the unit during this time remain a mystery, it is likely that a majority of them were formerly high-ranking loyalist personnel from DCMS regiments that had sworn their loyalty to the ''Kokuryu-kai''. While their mysterious origins and outward appearance as mercenaries initially made their DCMS allies skeptical, their nigh-unparalleled ferocity in battle and willingness to take on extremely dangerous contracts combined with the high degree of honor and professionalism with which its members conducted themselves meant that few skeptics remained as such by the end of the Luthien campaign.
+
+==Colors & Heraldry==
+True to their name, the White Ronin paint their vehicles and {{Sarna|BattleMech|BattleMechs}} a pearly white base. Atop this base are painted various patterns of traditional Japanese imagery in various shades of red, the exact nature and arrangement of which is left up to the preferences of the specific crew or individual {{Sarna|MechWarrior_(pilot)|MechWarrior}}. One design is present across all of the groups units, however: a great crimson dragon or ''akatatsu'' coiled around the machine, its head typically positioned on or near the center of the chest in the case of 'Mechs, and often breathing fire.
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

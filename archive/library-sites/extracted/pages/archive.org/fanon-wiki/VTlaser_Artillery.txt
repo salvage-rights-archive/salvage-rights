@@ -1,0 +1,24 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/VTlaser_Artillery
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2013-08-06T20:50:24Z)
+TITLE: VTlaser Artillery
+
+{{InfoBoxCombatVehicleCustom
+| name = VTLaser Artillery (VTLA)
+| Designer = Northwind Highlanders
+| Manufacturer = Vulture Tech
+| Mission = Planetary defense
+| Type = Artillery (Land vehicle)
+| Cost = 10 000 000 c-bills
+| Mass = 20tons
+| Armor = N/A
+| Engine = N/A
+| Speed = N/A
+| Crew = 2 (operator and coordinator)
+| Armament = VTLaser
+| Selling = Private command only for clan highlander
+| Units Sold = 3
+}}
+
+The VTLaser Artillery is a special planetary defense cannon, used to protect bases or strategical positions against incomming menaces. It is basically a firing platform that needs to be transported by a towing vehicle. The main weapon is a modificated assault [[VTLaser|VTlaser]], made especially for this command. It's range can go up to 2000m, so it can freeze ennemy dropship in air, making it deadly weapon.
+Clan highlander were the first to order this command to [[Vulture Tech]], because using it on thier snowy planet could be a mean to litteraly stop any eventual incomming menace. Normally, the weapon could not stop an entire army from moving, but with Northwind's temperatures, nobody could survive to a VTLaser shot.
+[[Category:Support VehiclesCustom]]

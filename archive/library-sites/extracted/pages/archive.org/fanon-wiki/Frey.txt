@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Frey
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T09:39:23Z)
+TITLE: Frey
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:Frey.JPG|200px]]
+| name = Frey
+| designer = Mayes
+| manufacturer = Star League Weapons Research
+| use = Front Line 
+| class = Heavy
+| tech base = Star League
+| cost = 18,354,000
+| introduced = ???
+| mass = 75
+| Speed = 5/8
+| armament =
+*4x ER Medium Laser 
+*1x Gauss Rifle
+| armor = Standard 
+Armor Value = 232   H. 9 CT. 35/11 RT/LT. 24/8 RA/LA. 24 RL/LL. 32
+| BV (1.0) = 2330 (BattleMech Designer)
+| BV (2.0) = ???
+}}
+
+
+== Description == 
+Found on the moon Tritan, the '''''Frey''''' is a lost [[Star League]] design.  Found along side the ''[[Ragnorok]]'', these 
+two 'Mech's seem to have been ready to put into major production in a vain attempt to save the Star League. Sadly the designs came too late, as none made it to the field. There were 12 ''Frey'' found.  Kallon Industries and Namakachi Fusion Products Ltd. are tooling up to begin production.
+
+== Armament ==  
+Designed to be a front line 'Mech, the ''Frey'' is armed with ER Medium Lasers for medium and close range. A single Gauss Rifle allows for ranged damage capability.
+
+
+== Variants == 
+none
+
+
+== References == 
+Custom
+
+
+
+[[Category:BattleMechsCustom]]

@@ -1,0 +1,857 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Baal_Defense_Solutions
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-04T21:31:09Z)
+TITLE: Baal Defense Solutions
+
+
+<div align="center" style="border-radius: 0.5em; -moz-border-radius: 0.5em; -webkit-border-radius: 0.5em; -o-border-radius: 0.5em; -ms-border-radius: 0.5em; text-align:center; width: 85%; background-color: #000; padding: 4px; margin: 4px;">This article is a joint project between [[User:Anonymous ONI agent|Anonymous ONI agent]] and [[User:Lieutenant Davis|Lieutenant Davis]].</div>
+
+'''Baal Defense Solutions''', often shortened to just '''Baal Defense''' or to the initialism '''BDS''', was a multinational military hardware manufacturer that rose to prominence during the tail-end of the {{Sarna|Third_Succession_War|Third Succession War}}. The company was based on the {{Sarna|Federated_Suns|Federated Suns}} world of Lodestone. 
+
+==History==
+===Star League Era===
+Founded as Baal Defense Consulting in 2697, the company was originally formed on the planet Lodestone by a small group of {{Sarna|Albion_Military_Academy|Albion Military Academy}} alumni with storied careers in the {{Sarna|Star_League_Defense_Force|SLDF}} and {{Sarna|Armed_Forces_of_the_Federated_Suns|AFFS}} as a small military consulting firm. The company grew respectably during the waning days of the {{Sarna|Star_League|Star League}}, eventually changing its name to Baal Defense Solutions and beginning to produce its own weaponry and equipment.
+
+===Succession Wars===
+During the {{Sarna|History_of_the_Succession_Wars|Succession Wars}}, Baal Defense expanded into the refitting and modification of vehicles and {{Sarna|BattleMech|BattleMechs}}, primarily for the Federated Suns. This initially started with the modification of base-model 'Mechs into their client-preferred counterparts (for example converting damaged {{Sarna|Phoenix_Hawk|PXH-1 ''Phoenix Hawks''}} into the PXH-1D variant for the AFFS), before expanding into the development of new, original variants around 2940. During the Succession Wars BDS also entered into the world of private military contracting, performing mercenary work not only above-board through {{Sarna|ComStar|ComStar's}} {{Sarna|Mercenary_Review_and_Bonding_Commission|Mercenary Review Board}}, but also illegal cloak-and-dagger operations, sometimes even carrying out illicit paramilitary operations on their own behalf to further the interests of their business.
+
+It was not until the early 31st century, however, that Baal Defense Solutions would begin the production of their very own, in-house BattleMech designs. In 3005, a former {{Sarna|Ministry_of_Information,_Intelligence,_and_Operations|MIIO}} Covert Ops commander by the name of Franklin Holloman took charge of the company as both the CEO and Chairman of the Board of Directors. An ambitious and utterly ruthless businessman, Holloman oversaw the construction of BattleMech production facilities on Lodestone, and in 3015 Baal Defense hit the market with not one but two 50-ton BattleMech designs: a close-range brawler called the CA1-N ''Cain'' and a long-range missile platform dubbed the AB3-L ''Abel''. These designs would see moderate success, and the profits were invested into further BattleMech production, which would ultimately become a core pillar of the company's business.
+
+Throughout the waning days of the Succession Wars era, Baal Defense Solutions would maintain a presence as a small but moderately successful defense manufacturer. Their BattleMechs would primarily see success among mercenaries and militia, with a handful of advanced {{Sarna|LosTech|LosTech}} designs seeing some use in the private guards of Inner Sphere nobles and a very limited presence in the militaries of the Great Houses, primarily the Federated Suns, the {{Sarna|Lyran_Commonwealth|Lyran Commonwealth}}, and to a lesser extent the {{Sarna|Free_Worlds_League|Free Worlds League}}.
+
+===Clan Invasion===
+At the outbreak of the {{Sarna|Clan_Invasion|Clan Invasion}} in 3049, like many other Spheroid industrialists an aging Frank Holloman would be enticed by word coming in from the coreward edge of the Inner Sphere of the {{Sarna|Clans|Clan}} forces and their advanced technology, and would throw Baal Defense' Mercenary Corps against the Clan invaders aggressively in hopes of obtaining samples of Clanner technoloogies. This endeavor would prove incredibly costly, decimating the Mercenary Corps through combat losses and desertion from low morale, but would ultimately bear fruit. In October 3050, after roughly a year of securing only trace scraps of Clan technology at massive human cost, Baal Defense would manage to salvage a {{Sarna|Ice_Ferret_(Fenris)|''Fenris''}} in its Prime configuration and a {{Sarna|Timber_Wolf_(Mad_Cat)|''Mad Cat'' B}} after BDS {{Sarna|MechWarrior_(pilot)|MechWarrior}} Sophia Keufer managed to fell both with headshots during an engagement with {{Sarna|Clan_Wolf|Clan Wolf}}, of which she was the sole survivor.
+
+At the end of that same month, the killing of {{Sarna|ilKhan_of_the_Clans|ilKhan}} {{Sarna|Leo_Showers|Leo Showers}} at {{Sarna|Radstadt}} would see the Clans withdraw from the Inner Sphere temporarily, beginning what would later be called the {{Sarna|Year_of_Peace|Year of Peace}}, allowing the Mercenary Corps to lick their wounds. But, despite only recovering to roughly half their pre-invasion strength, in November 3051 when the Clans resumed their invasion Holloman fully intended to order them to continue their quest for ClanTech salvage. But he would never get the chance to, as he, having been in declining health for several years by that point, would pass away from a heart attack, just a mere few days after the Clans' return.
+
+Holloman's son, Franklin II, would take his place as CEO and Chairman, and would elect not deploy the Mercenary Corps once more, instead shifting the company's priorities towards the reverse engineering of the ClanTech they had already recovered, as well as towards the marketing of their existing product line to the Great House militaries. However, the Clans' technology proved to be vastly more complex and foreign than anticipated, with BDS's top engineers estimating years before even the most basic of meaningful progress were to be made in adapting it. Devastated by the news, Franklin II ordered the study of the recovered ClanTech to be put on the backburner in favor of further development based on the latest Spheroid technological gains.
+
+===FedCom Civil War and the Jihad===
+BDS would continue to expand its business and develop its reputation through the next several decades, with its most notable achievement being the introduction of a homegrown {{Sarna|OmniMech}} design in 3065 in the form of the 65 ton JDS1-O ''Judas'', which saw respectable success among wealthier mercenaries and private security. This would be followed up in 3074 by another OmniMech design, the 30 ton ER1-O ''Eros''. Finally, in 3079 BDS would close out the {{Sarna|Jihad}} with their first Assault 'Mech, the 100 ton EXE-2R ''Executor'', which would be adopted in limited numbers by the recently-rebuilt {{Sarna|Royal_Guards|Royal Guards}} of the {{Sarna|Lyran_Alliance|Lyran Alliance}}.
+
+===Republic Era and the Dark Age===
+Finally, in the late 3080s, BDS's research into ClanTech would at last make a breakthrough. In 3088, BDS would successfully produce a Clan-spec {{Sarna|Extended-Range_Particle_Projector_Cannon|ER PPC}} that could be readily integrated with Inner Sphere or Clan technology. After this, pieces quickly began to fall into place, and by 3095 BDS could readily produce the overwhelming majority of weaponry commonly fielded by the Clans, as well as several more exotic Clan designs such as the {{Sarna|Hyper-Assault_Gauss_Rifle|Hyper-Assault Gauss Rifle}}. By this time Baal Defense had already begun working to transition its business model to primarily that of an high-end, small-volume manufacturer of ClanTech and other exotic technologies for extraordinarily wealthy clients. This would be backed up by the mid-volume production of a limited number of more standard BattleMech and vehicle designs based on BDS's "legacy" non-Clan-spec technologies, as well as by the mercenary work of the Mercenary Corps.
+
+==Rivalry with Clan Sea Fox==
+{{Quote|They are ''dezgra'' parasites; peddlers of inferior products with delusions of grandeur. Stay away from them.|{{Sarna|Fox_Khanate_(Clan_Sea_Fox)|Fox Khanate}} mercenary liaison [[Isaiah Hawker]] to Colonel [[Adam Crowe]] in 3150, after the latter was approached by Baal Defense Solutions representatives.}}
+
+Following BDS's transition into a boutique manufacturer of exotic Clan technologies, they began to draw the attention and soon also the item of the newly-renamed {{Sarna|Clan_Sea_Fox|Clan Sea Fox}}, the preeminent seller of Clan material to the Inner Sphere. While BDS's production capacity was infinitesimal compared to that of Sea Fox, their competition in the space was still unwelcome, and in turn Baal Defense came to see the Sea Foxes as their primary competitor as the Clan maneuvered aggressively to monopolize the market on Clan technology.
+
+Tensions truly rose in 3110, when Baal Defense Solutions came to market with the ''{{Sarna|Rampage}}'' C, a limited-run modernization of the {{Sarna|Rim_Worlds_Republic|Rim Worlds Republic's}} infamous trademark Assault 'Mech, built using almost exclusively off-the-shelf Clan Sea Fox technology purchased through various shell companies. Commissioned personally by Franklin Holloman III when he took over the company in 3106 and developed almost entirely on House Holloman's own private dime, the ''Rampage'' C's sole purpose for existing was as an insult to Clan Sea Fox, using the Clan's own technology to recreate an iconic symbol of the ever-despised {{Sarna|Stefan_Amaris|Stefan Amaris's}} despotic regime.
+
+==Manufacturing==
+===Lodestone===
+{|class="wikitable"
+! colspan="2" |Components produced on Lodestone
+|-
+! width="350pt" | Component
+! width="350pt" | Type
+|-
+| colspan="2" align="center" |<u>BattleMechs</u>
+|-
+| DER-7C ''Deer Tick''
+| Ultralight BattleMech Drone
+|-
+| ANA-3N ''Ananiel''
+| Light BattleMech
+|-
+| ER1-O ''Eros''
+| Light OmniMech
+|-
+| ER1-OA ''Eros''
+| Light OmniMech
+|-
+| ER1-OB ''Eros''
+| Light OmniMech
+|-
+| SFL-3A ''Sand Flea''
+| Light BattleMech
+|-
+| AB3-L ''Abel''
+| Medium BattleMech
+|-
+| AB4-L ''Abel''
+| Medium BattleMech
+|-
+| AB5-L ''Abel''
+| Medium BattleMech
+|-
+| AB6-L ''Abel''
+| Medium BattleMech
+|-
+| AIT-3X ''Aite''
+| Medium BattleMech
+|-
+| AZR-3L ''Azrael''
+| Medium BattleMech
+|-
+| CA1-N ''Cain''
+| Medium BattleMech
+|-
+| CA2-N ''Cain''
+| Medium BattleMech
+|-
+| CA3-N ''Cain''
+| Medium BattleMech
+|-
+| CA4-N ''Cain''
+| Medium BattleMech
+|-
+| MDR-3R ''Mordred''
+| Medium BattleMech
+|-
+| RKLB-5T ''Rock Lobster''
+| Medium BattleMech
+|-
+| STYR-1A ''Satyr''
+| Medium BattleMech
+|-
+| ABA-2R ''Abatur''
+| Heavy BattleMech
+|-
+| ADT-4N ''Adathan''
+| Heavy BattleMech
+|-
+| JDS1-O ''Judas''
+| Heavy OmniMech
+|-
+| JDS1-OA ''Judas''
+| Heavy OmniMech
+|-
+| JDS1-OB ''Judas''
+| Heavy OmniMech
+|-
+| JDS1-OC ''Judas''
+| Heavy OmniMech
+|-
+| JDS1-OD ''Judas''
+| Heavy OmniMech
+|-
+| JDS1-OE ''Judas''
+| Heavy OmniMech
+|-
+| MAD-11R ''{{Sarna|Marauder}}''
+| Heavy BattleMech
+|-
+| ZG0-K ''Polyphemus''
+| Heavy BattleMech
+|-
+| ABV-1R ''Absolver''
+| Assault BattleMech
+|-
+| AS7-HL ''Atlas'' "Hand of Lucifer"
+| Custom Assault BattleMech
+|-
+| EXE-2R ''Executor''
+| Assault BattleMech
+|-
+| EXE-5R ''Executor II''
+| Assault BattleMech
+|-
+| JU4-GGU ''Sea Jag''
+| Assault BattleMech
+|-
+| MAD-8B ''{{Sarna|Marauder_II|Marauder II}}''
+| Assault BattleMech
+|-
+| ''{{Sarna|Rampage}}'' C
+| Assault BattleMech
+|-
+| SAT-4N ''Satan''
+| Assault BattleMech
+|-
+| R-9800 ''Ra''
+| Superheavy BattleMech
+|-
+| colspan="2" align="center" |<u>{{Sarna|Chassis}}</u>
+|-
+| Baal Defense Featherlight ES10 Endo Steel
+| ANA-3N ''Ananiel''
+|-
+| Baal Defense Featherlight ES11 Endo Steel
+| SFL-3A ''Sand Flea''
+|-
+| Baal Defense Featherlight ES22 Endo Steel
+| ES1-O ''Eros''
+|-
+| Baal Defense Heavyweight ES14 Endo Steel
+| ABA-2R ''Abatur''
+|-
+| Baal Defense Heavyweight ES15 Endo Steel
+| ADT-4N ''Adathan''
+|-
+| Baal Defense Heavyweight 25
+| JDS1-O ''Judas''
+|-
+| Baal Defense Impetus C10UL Composite
+| DER-7C ''Deer Tick''
+|-
+| Baal Defense Ironcage XR Reinforced
+| EXE-5R ''Executor II''
+|-
+| Baal Defense Megaweight 12
+| EXE-2R ''Executor''
+|-
+| Baal Defense Megaweight 80
+| JU4-GGU ''Sea Jag''
+|-
+| Baal Defense Megaweight 88
+| ABV-1R ''Absolver''
+|-
+| Baal Defense Pandora's Box CX EC45 Endo Composite
+| AZR-3L ''Azrael''
+|-
+| Baal Defense Pandora's Box CX EC65 Endo Composite
+| ZG0-K ''Polyphemus''
+|-
+| Baal Defense Pandora's Box CX EC160SH Endo Composite
+| R-9800 ''Ra''
+|-
+| Baal Defense Pandora's Box ES57CX Endo Steel
+| ''Rampage'' C
+|-
+| Baal Defense Pandora's Box ES80CX Endo Steel
+| SAT-4N ''Satan''
+|-
+| Baal Defense Pandora's Box ES96CX Endo Steel
+| AS7-HL ''Atlas'' "Hand of Lucifer"
+|-
+| Baal Defense Tesseract ES66CX Endo Steel
+| CA4-N ''Cain''
+|-
+| Baal Defense Tesseract ES68CX Endo Steel
+| AB6-L ''Abel''
+|-
+| Baal Defense Welterweight 07
+| CA1-N ''Cain''
+|-
+| Baal Defense Welterweight 08
+| AB3-L ''Abel''
+|-
+| Baal Defense Welterweight 11
+| STYR-1A ''Satyr''
+|-
+| Baal Defense Welterweight ES01 Endo Steel
+| CA2-N ''Cain'' and CA3-N ''Cain''
+|-
+| Baal Defense Welterweight ES02 Endo Steel
+| AB4-L ''Abel'' and AB5-L ''Abel''
+|-
+| Baal Defense Welterweight ES03 Endo Steel
+| RKLB-5T ''Rock Lobster''
+|-
+| Baal Defense Welterweight ES12 Endo Steel
+| MDR-3R ''Mordred''
+|-
+| GM Marauder
+| MAD-11R ''Marauder''
+|-
+| GM Marauder II
+| MAD-8B ''Marauder II''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Fusion_engine|Fusion Engine}}</u>
+|-
+| GM 220
+| RKLB-5T ''Rock Lobster''
+|-
+| GM 275
+| MDR-3R ''Mordred''
+|-
+| GM 300
+| MAD-8B ''Marauder II''
+|-
+| Pitban 200
+| STYR-1A ''Satyr''
+|-
+| Vlar 180
+| ANA-3N ''Ananiel''
+|-
+| Vlar 200
+| AB3-L ''Abel'', AB4-L ''Abel'', CA1-N ''Cain'', and CA2-N ''Cain''
+|-
+| Vlar 300
+| ABT-2R ''Abatur'' and EXE-5R ''Executor II''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Light_fusion_engine|Light Fusion Engine}}</u>
+|-
+| Defiance 180 Light
+| ES1-O ''Eros''
+|-
+| Defiance 300 Light
+| MAD-11R ''Marauder''
+|-
+| Vlar 200 Light
+| AB5-L ''Abel'' and CA3-N ''Cain''
+|-
+| VOX 300 Light
+| EXE-2R ''Executor''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extralight_fusion_engine|Extralight Fusion Engine}}</u>
+|-
+| Defiance 260 XL
+| JDS1-O ''Judas''
+|-
+| Defiance Clan-Grade 200 XL
+| ABV-1R ''Absolver''
+|-
+| Defiance Clan-Grade 260 XL
+| ZG0-K ''Polyphemus''
+|-
+| Defiance Clan-Grade 300 XL
+| JU4-GGU ''Sea Jag''
+|-
+| Defiance Clan-Grade 320 XL
+| R-9800 ''Ra''
+|-
+| Defiance Clan-Grade 400 XL
+| AS7-HL ''Atlas'' "Hand of Lucifer" and SAT-4N ''Satan''
+|-
+| Pitban 110 XL
+| DER-7C ''Deer Tick''
+|-
+| Pitban 315 XL
+| AIT-3X ''Aite''
+|-
+| Vlar ClanTech 200 XL
+| AB6-L ''Abel'' and CA4-N ''Cain''
+|-
+| VOX 150 XL
+| SFL-3A ''Sand Flea''
+|-
+| VOX 360 XL
+| ADT-4N ''Adathan''
+|-
+| colspan="2" align="center" |<u>{{Sarna|XXL_fusion_engine|XXL Fusion Engine}}</u>
+|-
+| Defiance 360 XXL
+| AZR-3L ''Azrael''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Jump_Jet|Jump Jets}}</u>
+|-
+| Baal Defense Pegasus
+| ADT-4N ''Adathan'', AZR-3L ''Azrael'', and RKLB-5T ''Rock Lobster''
+|-
+| Baal Defense Raptorwing
+| AIT-3X ''Aite'', ER1-OB ''Eros'', and JDS1-OC ''Judas''
+|-
+| Chilton 600
+| MAD-8B ''Marauder II''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Underwater_Maneuvering_Unit|Underwater Maneuvering Units}}</u>
+|-
+| Baal Defense Trident CX
+| JU4-GGU ''Sea Jag'' and ZG0-K ''Polyphemus''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Armor_(BattleMechs_%26_Combat_Vehicles)|Standard BattleMech/Vehicle Armor}}</u>
+|-
+| Baal Defense Segmentata {{Sarna|Hardened_Armor|Hardened}}
+| EXE-2R ''Executor''
+|-
+| Baal Defense Segmentata Hardened (w/{{Sarna|Cellular_Ammunition_Storage_Equipment|CASE}})
+| ABV-1R ''Absolver''
+|-
+| Baal Defense Testudo
+| AB3-L ''Abel'', ADT-4N ''Adathan'', ANA-3N ''Ananiel'', CA1-N ''Cain'', DER-7C ''Deer Tick'', JDS1-O ''Judas'', SFL-3A ''Sand Flea'', and STYR-1A ''Satyr''
+|-
+| Baal Defense Testudo (w/CASE)
+| AB4-L ''Abel'', AB5-L ''Abel'', CA2-N ''Cain'', CA3-N ''Cain'', and MDR-3R ''Mordred''
+|-
+| Baal Defense Testudo (w/{{Sarna|CASE_II|CASE II}})
+| JU4-GGU ''Sea Jag''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ferro-fibrous_armor|Ferro-Fibrous Armor}}</u>
+|-
+| Baal Defense Brigandine Compound 02LFF {{Sarna|Light_Ferro-Fibrous_Armor|light ferro-fibrous}}
+| ER1-O ''Eros''
+|-
+| Baal Defense Brigandine Compound 06LFF light ferro-fibrous (w/CASE II)
+| AB6-L ''Abel'' and CA4-N ''Cain''
+|-
+| Baal Defense Gauntlet Compound 12FF ferro-fibrous (w/CASE)
+| ABT-2R ''Abatur''
+|-
+| Baal Defense Gauntlet Compound 18FF ferro-fibrous (w/CASE)
+| RKLB-5T ''Rock Lobster''
+|-
+| Baal Defense Invincible CX Compound 48FF ferro-fibrous (w/CASE II)
+| MAD-8B ''Marauder II''
+|-
+| Baal Defense Invincible CX Compound 64FF ferro-fibrous (w/CASE II)
+| SAT-4N ''Satan''
+|-
+| Baal Defense Invincible CX Compound 68FF ferro-fibrous
+| AZR-3L ''Azrael''
+|-
+| Baal Defense Invincible CX Compound 71FF ferro-fibrous (w/CASE II)
+| ZG0-K ''Polyphemus''
+|-
+| Baal Defense Invincible CX Compound 75FF ferro-fibrous (w/CASE II)
+| MAD-11R ''Marauder''
+|-
+| Baal Defense Invincible CX Compound 78FF ferro-fibrous (w/CASE II)
+| AS7-HL ''Atlas'' "Hand of Lucifer"
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ferro-Lamellor_Armor|Ferro-Lamellor Armor}}</u>
+|-
+| Baal Defense Inviolable CX Compound 28FL ferro-lamellor (w/CASE)
+| R-9800 ''Ra''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ballistic-Reinforced_Armor|Ballistic-Reinforced Armor}}</u>
+|-
+| Durallex ballistic-reinforced
+| EXE-5R ''Executor II''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Stealth_Armor|Stealth Armor}}</u>
+|-
+| Baal Defense Umbran
+| AIT-3X ''Aite''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Communications_System|Communications System}}</u>
+|-
+| Angst Discom (w/{{Sarna|Angel_ECM_Suite|Angel ECM Suite}})
+| AS7-HL ''Atlas'' "Hand of Lucifer"
+|-
+| Angst MiniCom
+| STYR-1A ''Satyr''
+|-
+| Baal Defense Demontongue 83C
+| ''Rampage'' C
+|-
+| Baal Defense Demontongue 87C
+| SAT-4N ''Satan''
+|-
+| Baal Defense Demontongue 88C
+| JU4-GGU ''Sea Jag'' and ZG0-K ''Polyphemus''
+|-
+| Baal Defense Demontongue 89C
+| AZR-3L ''Azrael''
+|-
+| Baal Defense Demontongue 89C (w/Angel ECM Suite)
+| AIT-3X ''Aite''
+|-
+| Baal Defense Demontongue 98C
+| ABV-1R ''Absolver''
+|-
+| Baal Defense Demontongue 99C
+| R-9800 ''Ra''
+|-
+| Baal Defense GestaltNet 19
+| DER-7C ''Deer Tick''
+|-
+| Baal Defense Silvertongue 12
+| AB3-L ''Abel'', AB4-L ''Abel'', AB5-L ''Abel'', AB6-L ''Abel'', CA1-N ''Cain'', CA2-N ''Cain'', CA3-N ''Cain'', and CA4-N ''Cain''
+|-
+| Baal Defense Silvertongue 14
+| ABT-2R ''Abatur''
+|-
+| Baal Defense Silvertongue 15
+| ADT-4N ''Adathan''
+|-
+| Baal Defense Silvertongue 16 (w/{{Sarna|Guardian_ECM_Suite|Guardian ECM Suite}})
+| Ananiel ANA-3N
+|-
+| Baal Defense Silvertongue 18 (w/Guardian ECM Suite)
+| SFL-3A ''Sand Flea''
+|-
+| Baal Defense Silvertongue 24
+| RKLB-5T ''Rock Lobster''
+|-
+| Baal Defense Silvertongue 38
+| JDS1-O ''Judas''
+|-
+| Baal Defense Silvertongue 38 (w/Guardian ECM Suite)
+| JDS1-OD ''Judas''
+|-
+| Baal Defense Silvertongue 43
+| ER1-O ''Eros''
+|-
+| Baal Defense Silvertongue 45
+| EXE-2R ''Executor''
+|-
+| Baal Defense Silvertongue 60
+| MDR-3R ''Mordred''
+|-
+| Baal Defense Silvertongue 61
+| EXE-5R ''Executor II''
+|-
+| Dalban Micronics
+| MAD-8B ''Marauder II''
+|-
+| Dalban Micronics (w/Angel ECM Suite)
+| MAD-11R ''Marauder''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Targeting-tracking_system|Targeting-Tracking System}}</u>
+|-
+| Angst MiniView
+| STYR-1A ''Satyr''
+|-
+| Baal Defense MasterFire 4
+| EXE-2R ''Executor''
+|-
+| Baal Defense MasterFire CX
+| AZR-3L ''Azrael'', EXE-5R ''Executor II'', JU4-GGU ''Sea Jag'', and ZG0-K ''Polyphemus''
+|-
+| Baal Defense MasterFire CX (w/{{Sarna|Targeting_Computer|Advanced Targeting Computer}})
+| AS7-HL ''Atlas'' "Hand of Lucifer", R-9800 ''Ra'', ''Rampage'' C, and SAT-4N ''Satan''
+|-
+| Baal Defense PinTrac 10 (w/{{Sarna|Beagle_Active_Probe|Active Probe}})
+| AIT-3X ''Aite''
+|-
+| Baal Defense SharpFire 5L
+| AB3-L ''Abel'', AB4-L ''Abel'', AB5-L ''Abel'', and AB6-L ''Abel''
+|-
+| Baal Defense SharpFire 5S
+| CA1-N ''Cain'', CA2-N ''Cain'', CA3-N ''Cain'', and CA4-N ''Cain''
+|-
+| Baal Defense SharpFire 6
+| ABT-2R ''Abatur''
+|-
+| Baal Defense SharpFire 7
+| ADT-4N ''Adathan'' and ANA-3N ''Ananiel''
+|-
+| Baal Defense SharpFire 8 (w/Beagle Active Probe)
+| SFL-3A ''Sand Flea''
+|-
+| Baal Defense SharpFire 14
+| RKLB-5T ''Rock Lobster''
+|-
+| Baal Defense SharpFire 17
+| JDS1-OA ''Judas'', JDS1-OB ''Judas'', JDS1-OC ''Judas'', JDS1-OD ''Judas'', and JDS1-OE ''Judas''
+|-
+| Baal Defense SharpFire 17 (w/Beagle Active Probe)
+| JDS1-O ''Judas''
+|-
+| Baal Defense SharpFire 24
+| ER1-O ''Eros''
+|-
+| Baal Defense SharpFire 72
+| MDR-3R ''Mordred''
+|-
+| Baal Defense SharpFire 107
+| DER-7C ''Deer Tick''
+|-
+| Baal Defense SharpFire 109
+| ABV-1R ''Absolver''
+|-
+| Dalban HiRez (w/Advanced Targeting Computer)
+| MAD-11R ''Marauder''
+|-
+| Dalban HiRez II
+| MAD-8B ''Marauder II''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Small_Laser|Small Laser}}</u>
+|-
+| Baal Defense Diamondback 22
+|
+|-
+| Magna
+| STYR-1A ''Satyr''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Small_Laser|ER Small Laser}}</u>
+|-
+| Baal Defense Diamondback 220
+| JDS1-OA ''Judas'' and JDS1-OE ''Judas''
+|-
+| Baal Defense Blood Diamond 220CX
+| ABV-1R ''Absolver'' and AZR-3L ''Azrael''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Small_Pulse_Laser|Small Pulse Laser}}</u>
+|-
+| Baal Defense Silverfang 120
+| ER1-O ''Eros'' and JDS1-OA ''Judas''
+|-
+| Baal Defense Devil's Fang 120CX
+| SAT-4N ''Satan''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Small_X-Pulse_Laser|Small X-Pulse Laser}}
+|-
+| Baal Defense Silverfang 120X
+| MRD-3R ''Mordred''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Small_Pulse_Laser|ER Small Pulse Laser}}
+|-
+| Baal Defense Devil's Fang 1200CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Small_Variable_Speed_Pulse_Laser|Small Variable Speed Pulse Laser}}</u>
+|-
+| Baal Defense Viperfang 122
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Heavy_Small_Laser|Heavy Small Laser}}</u>
+|-
+| Baal Defense Bale's Eye 100CX
+| 
+|-
+| colspan="2" align="center" |<u>{{Sarna|Improved_Heavy_Small_Laser|Improved Heavy Small Laser}}</u>
+|-
+| Baal Defense Bale's Eye 150CXi
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Small_Re-Engineered_Laser|Small Re-Engineered Laser}}</u>
+|-
+| Baal Defense Black Diamond 100
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Medium_Laser|Medium Laser}}</u>
+|-
+| Baal Defense Diamondback 44
+| AB3-L ''Abel'', AB4-L ''Abel'', ABV-1R ''Absolver'', ADT-4N ''Adathan'', CA1-N ''Cain'', ER1-OB ''Eros'', and SFL-3A ''Sand Flea''
+|-
+| Martell
+| STYR-1A ''Satyr''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Medium_Laser|ER Medium Laser}}</u>
+|-
+| Baal Defense Diamondback 440
+| AB5-L ''Abel'', CA3-N ''Cain'', DER-7C ''Deer Tick'', EXE-2R ''Executor'', JDS1-OB ''Judas'', JDS1-OD ''Judas'', and JDS1-OE ''Judas''
+|-
+| Baal Defense Blood Diamond 440CX
+| AB6-L ''Abel'', AS7-HL ''Atlas'' "Hand of Lucifer", CA4-N ''Cain'', EXE-5R ''Executor II'', R-9800 ''Ra'', and SAT-4N ''Satan''
+|-
+| Diverse Optics Sunfire
+| MAD-8B ''Marauder II'' and MAD-11R ''Marauder''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Medium_Pulse_Laser|Medium Pulse Laser}}</u>
+|-
+| Baal Defense Silverfang 240
+| ABT-2R ''Abatur'', ANA-3N ''Ananiel'', CA2-N ''Cain'', ER1-O ''Eros'', JDS1-O ''Judas'', JDS1-OA ''Judas'', and JDS1-OC ''Judas''
+|-
+| Baal Defense Devil's Fang 240CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Medium_X-Pulse_Laser|Medium X-Pulse Laser}}
+|-
+| Baal Defense Silverfang 240X
+| AIT-3X ''Aite'' and MDR-3R ''Mordred''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Medium_Pulse_Laser|ER Medium Pulse Laser}}
+|-
+| Baal Defense Devil's Fang 2400CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Medium_Variable_Speed_Pulse_Laser|Medium Variable Speed Pulse Laser}}</u>
+|-
+| Baal Defense Viperfang 244
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Heavy_Medium_Laser|Heavy Medium Laser}}</u>
+|-
+| Baal Defense Bale's Eye 200CX
+| 
+|-
+| colspan="2" align="center" |<u>{{Sarna|Improved_Heavy_Medium_Laser|Improved Heavy Medium Laser}}</u>
+|-
+| Baal Defense Bale's Eye 250CXi
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Medium_Re-Engineered_Laser|Medium Re-Engineered Laser}}</u>
+|-
+| Baal Defense Black Diamond 200
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Large_Laser|Large Laser}}</u>
+|-
+| Baal Defense Diamondback 66
+| EXE-2R ''Executor''
+|-
+| Sunglow
+| STYR-1A ''Satyr''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Large_Laser|ER Large Laser}}</u>
+|-
+| Baal Defense Diamondback 660
+| ER1-OA ''Eros''
+|-
+| Baal Defense Blood Diamond 660CX
+| AS7-HL ''Atlas'' "Hand of Lucifer", and JU4-GGU ''Sea Jag''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Large_Pulse_Laser|Large Pulse Laser}}</u>
+|-
+| Baal Defense Silverfang 360
+| ABT-2R ''Abatur'', JDS1-OA ''Judas'', JDS1-OD ''Judas'', and JDS1-OE ''Judas''
+|-
+| Baal Defense Devil's Fang 360CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Large_X-Pulse_Laser|Large X-Pulse Laser}}
+|-
+| Baal Defense Silverfang 360X
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Large_Pulse_Laser|ER Large Pulse Laser}}
+|-
+| Baal Defense Devil's Fang 3600CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Large_Variable_Speed_Pulse_Laser|Large Variable Speed Pulse Laser}}</u>
+|-
+| Baal Defense Viperfang 366
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Heavy_Large_Laser|Heavy Large Laser}}</u>
+|-
+| Baal Defense Bale's Eye 300CX
+| 
+|-
+| colspan="2" align="center" |<u>{{Sarna|Improved_Heavy_Large_Laser|Improved Heavy Large Laser}}</u>
+|-
+| Baal Defense Bale's Eye 350CXi
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Large_Re-Engineered_Laser|Large Re-Engineered Laser}}</u>
+|-
+| Baal Defense Black Diamond 300
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Micro_Laser|ER Micro Laser}}</u>
+|-
+| Baal Defense Blood Diamond Micro CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Micro_Pulse_Laser|Micro Pulse Laser}}</u>
+|-
+| Baal Defense Devil's Fang Micro CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Binary_Laser_Cannon|Binary Laser Cannon}}</u>
+|-
+| Baal Defense Novastrike
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Particle_Projector_Cannon|PPC}}</u>
+|-
+| Baal Defense Thunderstrike 300
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Extended_Range_Particle_Projector_Cannon|ER PPC}}</u>
+|-
+| Baal Defense Thunderstrike 600
+|
+|-
+| Baal Defense Hellstrike 600CX
+| MAD-8B ''Marauder II'', MAD-11R ''Marauder'', R-9800 ''Ra'', and ZG0-K ''Polyphemus''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Light_Particle_Projector_Cannon|Light PPC}}</u>
+|-
+| Baal Defense Thunderstrike 200L
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Heavy_PPC|Heavy PPC}}</u>
+|-
+| Baal Defense Thunderstrike 800H
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Snub-Nose_PPC|Snub-Nose PPC}}</u>
+|-
+| Baal Defense Thunderstorm 300S
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Flamer}}</u>
+|-
+| Baal Defense Liquidator 500
+| JDS1-OC ''Judas''
+|-
+| Baal Defense Hellfire 500CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Flamer_(Vehicle)|Vehicular Flamer}}</u>
+|-
+| Baal Defense Liquidator 500V
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Plasma_Rifle|Plasma Rifle}}</u>
+|-
+| Baal Defense Sublimator 600
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Plasma_Cannon|Plasma Cannon}}</u>
+|-
+| Baal Defense Balefire 600CX
+|-
+| colspan="2" align="center" |<u>{{Sarna|Autocannon/2|AC/2}}</u>
+|-
+| Baal Defense Carnosaur 2
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Autocannon/5|AC/5}}</u>
+|-
+| Baal Defense Carnosaur 5
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Autocannon/10|AC/10}}</u>
+|-
+| Baal Defense Tyrannosaur 10
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Autocannon/20|AC/20}}</u>
+|-
+| Baal Defense Tyrannosaur 20
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|LB_2-X_AC|LB 2-X AC}}</u>
+|-
+| Baal Defense Carnosaur 2X
+|
+|-
+| Baal Defense Medusa 200CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|LB_5-X_AC|LB 5-X AC}}</u>
+|-
+| Baal Defense Carnosaur 5X
+|
+|-
+| Baal Defense Medusa 500CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|LB_10-X_AC|LB 10-X AC}}</u>
+|-
+| Baal Defense Tyrannosaur 10X
+|
+|-
+| Baal Defense Minotaur 1000CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|LB_20-X_AC|LB 20-X AC}}</u>
+|-
+| Baal Defense Tyrannosaur 20X
+|
+|-
+| Baal Defense Minotaur 2000CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ultra_AC/2|Ultra AC/2}}</u>
+|-
+| Baal Defense Spinosaur Ultra 2
+|
+|-
+| Baal Defense Scylla 200CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ultra_AC/5|Ultra AC/5}}</u>
+|-
+| Baal Defense Spinosaur Ultra 5
+|
+|-
+| Baal Defense Scylla 500CX
+|
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ultra_AC/10|Ultra AC/10}}</u>
+|-
+| Baal Defense Megalodon Ultra 10
+|
+|-
+| Baal Defense Charybdis 1000CX
+| JU4-GGU ''Sea Jag''
+|-
+| colspan="2" align="center" |<u>{{Sarna|Ultra_AC/20|Ultra AC/20}}</u>
+|-
+| Baal Defense Megalodon Ultra 20
+|
+|-
+| Baal Defense Charybdis 2000CX
+|
+|}
+
+[[Category:Fan Corporations|Baal Defense Solutions]]
+[[Category:Works by Anonymous ONI agent]]

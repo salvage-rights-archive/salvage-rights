@@ -1,0 +1,126 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Unity_Class_Frigate_(ATwT)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-30T04:57:55Z)
+TITLE: Unity Class Frigate (ATwT)
+
+{{InfoBoxWarShip
+| image = [[File:Unity Class Frigate (Full Thrust).png|thumb|500px]]
+| name = '''''Unity-Class''''' Frigate<ref>[https://bg.battletech.com/forums/index.php/topic,42769.msg984130.html#msg984130 DragonCat posting on Forums for the stats for the Unity-Class Frigate (ATwT)]</ref>
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Technicrom Naval Engineering/Forerunner AG (Company)<br>Tamarind (Location)
+| Use = Escort Vessel
+| Tech Base = Inner Sphere Advanced
+| Cost = 16,167,024,640 C-bills
+| Introduced = 3080
+| Mass = 600,000 tons
+| Length = 670 Meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 4,080 tons (10,200)
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 5
+| KF Drive Integrity = 13
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x16 AR10 Launchers
+*x15 Class 20 Naval Autocannon
+*x24 Class 45 Naval Lasers
+*x72 Anti-Missile System
+| Armor = Ferro-Carbide armor.<br> <u>Fore</u>: 181<br><u>Fore-Left/Right</u>: 171/171<br><u>Aft-Left/Right</u>: 171/171<u>Aft</u>: 156 
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 4 / 12
+| Crew = 40 Officers <br> 135 Enlisted/non-rated <br> 55 Gunners <br> 44 Bay Personnel <br> 120 Battle Armor marines
+| Grav Decks = 1 (135 Meters diameters)
+| Escape Pods/Life Boats = 5 / 0
+| Heat Sinks = 1200 (2,400‬) [[Double Heat Sinks]]
+| Structural Integrity = 108
+| BV (1.0) =
+| BV (2.0) = 123,185
+}}
+
+==<u>Overview</u>==
+The '''''Unity'''''-Class Frigate was originally commissioned by Duchy of Tamarind-Abby in the [[Free Worlds League|Free World League space]], as part of their efforts to grow a fleet. 
+
+The ship was introduced as part of the [[Alternate Timeline with Thanks]] fan story universe by Dragon Cat and Corsair SG. The ship was originally created for different AU by Liam's Ghost.
+
+==<u>Known Ship History</u>==
+Following almost six years of upgrades the Technicrom Naval Engineering/Forerunner AG Shipyards of Tamarind reopened in 3080 boasting a host of newly upgraded facilities immediately they begun producing two brand new ships of a previously unseen class - the ''Unity''-class Frigate.
+
+The origins of this craft were completely unknown to anyone outside Technicrom.  The original specifications of the Frigate had come from the [[Word of Blake]] an unrealized design intended for mass production for the Star League Defense Force.  Star League Defense Force engineers immediately said it appeared to be similar to the [https://www.sarna.net/wiki/Dante_(WarShip_class) ''Dante''-class Frigate] employed by ComStar but little was made of this since the vessel looked only distantly similar to the ''ComGuard'' class.  
+
+The largest obstacle against the ''Unity's'' further acceptance is raw cost. At present, the penny pinching Duchy of Tamarind-Abby leadership has its naval specialists and engineers looking for ways to cut down on the cost per ship. Bean Counters are focusing heavily on the [[KF Drive]], believing the best cost cutting measures would be achieved by removing docking collars, or the lithium fusion battery. The Admiralty, such as it is, is valiantly seeking to defend both features of the ''Unity'', however, something is going to have to give. 
+
+------
+===<u>Notable Vessels</u>===
+*SLS ''Unity City'' - Nameship of the Class, second ship bare name in the new SLDF as of 3090. Ship received extensive refits of it's Capital Missile Launchers.
+
+*SLS ''Tamarind'' - This ship of class built in 3089, it was gifted vessel to the Star League September 3089.  In 3092, where had experienced sensor troubles being fitted out in Titan Shipyards of Sol. The ship was credited in discovering the ancient wreck of the prototype super Aerospace Carrier, ''Enterprise'' from the original Star League era.
+
+*FWLS ''Galisteo'' - In Service of the League as of 3119, participated in the defense of the system against Clan naval forces in 3104.
+
+*TAWS ''Promised Land'' - In Service as of 3091, but had gone AWOL in July 3091 from it's posting in the Tamarind System. In 3104, with its sister ship the ''Galisteo'', fought against Clan Wolf invaders holding Tamarind system, only take heavy damaged by a battlecruiser and be forced to with draw the system.  
+
+*TAWS ''San Nicholas'' - Launch in April of 3098 a mists of Clan Wolf invasion of Tamarind System, where it with massive the ''Thera'' Class Aerospace Carrier ''Sardis'' would fight against four WarShips in the conflict. The ship would be credited in taking out the Wolves' ''Texas'' Class Battleship, CWS ''Nicholas Kerensky'' with nuclear tip warheads, only to be ripped apart by one of escorting [[Anna Rosse (Battlecruiser) ATwT|''Anna Rosse'' Class Battlecruisers]] over Tamarind. 
+
+----
+
+===<u>Weapons and Capacities</u>===
+
+If you squint just right, you can see a little bit of the ''Dante'' in the ''Unity''. This isn't completely surprising, but considering the shear amount of changes to the design, the term "based on the ''Dante''" is about as loosely affiliated as you can expect. The two ships are alike, except for the hull, engines, weapons, deck plan, electronics, crew
+complement, and plumbing. Some of the plates and fastening methods are exactly the same.
+
+The ship's original designers took a great many lessons from the [[Free Worlds League]] designers in building the ''Unity''. That is to say they took note of all the bad ideas the Free Worlds League built into their ships and tried to avoid them. Unlike the skinny, frail ships the League built, the ''Unity'' is distinctly brick like, similar to the Davion aesthetic. This alone sets it aside from other ships seen within the Free Worlds League.
+
+In terms of firepower, the ''Unity'' defies the current aesthetic by mounting almost no dedicated anti-fighter batteries in favor of a purely capital armament and an extensive point defense network. Mid-sized naval autocannons and lasers make up the Unity's primary ship-killing power, as well as most of its anti-fighter protection. Numerous AR10s allow for an impressive standoff firing capability from virtually any angle of attack, and are highly touted for their value in a secondary precision ground attack role.
+
+In terms of extras, the ''Unity'' packs on a lithium fusion battery for extra tactical and strategic mobility, an [[HPG]], and roughly a company of battle
+armor equipped marines, keeping this considerable investment safe from hostile boarders. 
+
+====<u>Weapon Placement</u>====
+*;NOSE - : 3 x Naval Autocannon (NAC/20 - 30 shots)<br>4 x Class 45 Naval Lasers<br>9 x Anti-Missile Systems (684 Shots)
+
+*;Front Right & Left (side) (per each firing arc) - : 3 x Naval Autocannon (NAC/20 - 30 shots)<br>4 x Class 45 Naval Lasers<br>9 x Anti-Missile Systems (684 Shots)<br>
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 6 x AR10 Capital Missile Launchers (White Shark Ammo [shots 60], Killer Whale Ammo [30 Shots], Barracuda Ammo [30 shots])<br>9 x Anti-Missile Systems (684 Shots)<br>
+
+*;AFT Right & Left (per each per firing arc) - : 3 x Naval Autocannon (NAC/20 - 30 shots)<br>4 x Class 45 Naval Lasers<br>9 x Anti-Missile Systems (684 Shots)<br>
+
+*;AFT - : 4 x Class 45 Naval Lasers<br>4 x AR10 Capital Missile Launchers (White Shark Ammo [shots 30], Killer Whale Ammo [20 Shots], Barracuda Ammo [20 shots])<br>9 x Anti-Missile Systems (684 Shots)
+----
+====<u>Additional Equipment</u>====
+*[[LF Battery]] - Allows for second jump when charged.
+
+==<u>Cargo</u>==
+*Bay 1: Fighters (12) with 6 doors        
+*Bay 2: Small Craft (4) with 2 doors    
+*Bay 3: Cargo (11314.0 tons Cargo Capacity) with 2 doors
+*Bay 4: Cargo (11316.5 tons Cargo Capacity) with 2 doors
+----
+*<u>Wiki Note:</u>: This ship was originally designed using Heavy Metal Aero (HMA) [Aerospace2 Rules / Old Equipment - Level 3], which <u>was</u> the official BattleTech record sheet design program. Ship here is updated version using MegaMek Lab, which is benchmark currently for the BattleTech Tabletop game and MegaMek.
+
+----
+==<u>Technical Information</u>==
+'''Tech Rating / Availability:''' E/X-X-F-F<br>
+'''Total Cost:''' 16,167,024,640 C-bill<br>
+'''Battle Value:''' 123,185
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/10lrTdJ-FkYllxdUeX1UZ09aY6DVdYtgn/view?usp=drive_link Unity Class Frigate 2806 - MegaMek File]
+*[https://drive.google.com/file/d/1agvnaimDt2VK1CvozbsOxQpRfvZ3xyUA/view?usp=drive_link Unity Class Frigate 2806 - Record Sheet]
+*[https://drive.google.com/file/d/1CCVqsYncMWkcV4xskhdouVeS60p59MUe/view?usp=drive_link Unity Class Frigate 2806 - Alpha Strike Data Card]
+
+==<u>Notes</u>==
+
+*'''Image Note''' - The ''Unity''-Class Frigate's image was a computer generated image.
+
+==<u>Bibliography</u>==
+* ''[[Alternate Timeline with Thanks]]'' (AU)
+
+==<u>References</u>==
+<references/>
+[[Category:Works by Corsair SG|Unity Class Frigate]]
+[[Category:Works by Dragon Cat|Unity Class Frigate]]
+[[Category:Works by Liam's Ghost|Unity Class Frigate]]
+[[Category:Alternate Timeline with Thanks AU|Unity Class Frigate]]
+[[Category:Small WarShips|Unity Class Frigate]]
+[[Category:WarShipsCustom|Unity Class Frigate]]

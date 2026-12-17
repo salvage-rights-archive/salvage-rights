@@ -1,0 +1,51 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Deimos_(Battlearmor)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-12-08T14:27:32Z)
+TITLE: Deimos (Battlearmor)
+
+[[File:Deimos_Light_Battle_Armor_(Matt_Plog_2019).jpg|thumb|Deimos Light Battle Armor]]
+{{InfoBoxBattleArmorCustom
+| Name = Deimos Light Battle Armor
+| Designer = Steve Cross
+| Manufacturer = Clan Hell's Horses <br> Niles Industriplex Alpha
+| Use = Anti-infantry/reconnaissance
+| Weight Class = Light
+| Tech Base = [[Clan Tech]]
+| Cost = 806,600 C-Bills
+| Introduced = Circa 3061
+| Mass = 750 kg
+| Top Speed = 12 km/h
+| Armament = '''''Weapons & Equipment'''''
+*x1 Light Machine Gun
+*x2 Anti-Personal Weapon Mounts
+*x2 Cutting Torches
+*x2 Battle Claws
+*x1 Extended Life Support
+*x1 Jump Booster BA
+*Jump Jets (120 Meters)
+| Armor Type = Standard
+| BV (1.0) = ???
+| BV (2.0) = 154 (770 for [[Point]] of 5)
+}}
+
+
+==Description==
+Named after the spirit of terror from Greek mythology, Deimos Light Battle Armor was a joint effort between Clan Hell's Horse and Clan Coyote. The Coyotes had copied some of the unique VTOL Snow Ravens Sylph Battle Armor's propulsion systems, to allow the Deimos to achieve great jump radius than most common Battle Armor in Clan use.  
+
+Not as robust as the Clan Elemental Battle Armor, the Deimos is ideal eliminate unarmored infantry and ideal for space marine work.  
+
+==Armament and Capabilities==
+Not intended to carry heavy weaponry, the principle weapon of the Deimos is its shoulder mounted Light weight Machine Gun, with 200 rounds of ammunition.  It is also armed with pair of AP Weapons, intended kill unarmored troopers dead, in each of it's arms.
+
+Dual extra large battle claws give this battle armor unprecedented melee destructive power. While it's light weight, flexible jump capacity gives it ability to conduct all-ranges of attacks from anti-infantry to anti-BattleMech using it's claws to tear open an opposing machine's cockpit.  It's two Cutting Torches and Extended Light Support also adds to it's ability for space operations as marine, giving enough resources to it's trooper board an enemy vessel and take control of it.
+
+[[File:Deimos_(Light_Battle_Armor)_Profile_Picture.jpg|thumb|Profile Picture of Armor, with it's surface controls.]]
+
+==Notes==
+This armor is part of the , created by Steve Cross. Additionally, the armor image was funded/commissioned to by him.
+
+==References==
+*[[Technical Readout: Project Zhuhov]]
+*[[AU Zhukoverse Drabbles]] (Short Stories)
+[[Category:Zhukov AU|Zukoverse]]
+[[Category:Battle ArmorCustom]]
+[[Category:Works by Steve Cross]]

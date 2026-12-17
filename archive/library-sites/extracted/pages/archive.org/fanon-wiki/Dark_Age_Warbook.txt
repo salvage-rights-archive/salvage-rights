@@ -1,0 +1,224 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Dark_Age_Warbook
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-28T02:18:57Z)
+TITLE: Dark Age Warbook
+
+{{InfoBoxProduct
+| image               = Dark Age Warbook (Cover).JPG
+| name                = BattleTech Dark Age Warbook 
+| type                = Technical Readout
+| author              = Michael Todd
+| development         = 
+| primarywriting      = 
+| pages               = 168
+| cover               = Ray Lundgren (Original)
+| interiorart         = WizKidz Games (miniatures)
+| illustrations       = 
+| publisher           = 
+| productioncode      = [https://drive.google.com/open?id=1rewuaeOTGekLaRLuO0MzBJy_x4IDwZGi Google Drive Download Link]
+| year                = March 16th, 2019
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Technical Readout 
+| era                 = Dark Age Era
+| timeline            = 3132-3139
+| series              = TRO:2866
+| precededby          = [[Touman 3049: Eve of Armageddon]]
+| followedby          = 
+}}
+
+==Description==
+'''BattleTech Dark Age Warbook ''' (abbreviated '''DAW'''), is a fan produced TRO created by Battletech fan Michael "Sigil" Todd. This book is a informal guide to combat units (Mechs and Combat Vehicles) found in use during the early Dark age / Gray Monday till the [[Republic of the Sphere]]'s "Fortress Republic" space wall was erected. Most information found in the book is of the Splinter Factions within the Republic of the Sphere itself and their disruptive behavior which lead to weakening of the Republic and it's eventual withdrawal from the [[Inner Sphere]].
+
+Images in this book are of game pieces used for the WizKidz's Collectable Game, '''[[MechWarrior: Dark Age]]''', which company directly responsible for canon Battletech being resurrected and which has continued long after the original Wizkids company closed went out business. 
+
+The book no index or credits published in it.
+
+==Canonicity==
+This book features is 100% canon.  Miniatures are of from the original canon Minatures game and game stats are from published canon sources. Faction information is from the original WizKids books and BattleTech sources.
+
+==<u>Contents</u>==
+===<u>Factions</u>===
+*Bannson’s Raiders
+*Dragon's Fury
+*Highlanders
+*Spirit Cats
+*Swordsworn
+*Steel Wolves
+*Stormhammers
+===<u>Inner Sphere BattleMechs</u>===
+*LCT-5M Locust
+*STG-5R Stinger
+*WSP-3K Wasp
+*GBT-1G Gambit
+*MLB-B2 Mjolnir
+*MON-76 Mongoose 
+*CVR-A1 Cadaver
+*ABS-3L Anubis
+*NX-90 Nyx 
+*OSR-3D Osiris 
+*SDR-8R Spider 
+*V4-LNT-K7 Valiant 
+*FS9-M2 Firestarter 
+*HVC-P6 Havoc 
+*PNT-16K Panther 
+*PXH-11K Phoenix Hawk L 
+*RK-4T Rokurokubi 
+*STM-R3 Storm Raider 
+*WLF-3S Wolfhound
+*BLD-7R Blade
+*CDR-1X Cuirass
+*MON-266 Mongoose II
+*NSR-K3 Night Stalker
+*RPT-3X Raptor II
+*RVN-5X Raven II
+*TRG-3M Targe
+*EFT-7X Eisenfaust
+*HCT-5D Hatchetman
+*VT-U1 Violator
+*CN9-D4 Centurion
+*ENF-6M Enforcer III
+*GST-50 Ghost
+*GDR-1D Gravedigger
+*LGN-2D Legionnaire
+*JL-1 Raider 
+*JL-2 Raider II
+*SKW-6H Shockwave
+*UZL-2S Uziel
+*EXR-2X Exhumer
+*GRF-6S Griffin
+*HKZ-1F Hitotsume Kozo
+*RFL-8D Rifleman (image is of 8M)
+*TSG-9H Ti Ts’ang
+*CPLT-C2 Catapult
+*SHY-5B Shen Yi
+*SCG-WF1 Scourge
+*TDR-9M Thunderbolt 
+*MNL-3L Mangonel
+*BLK-NT-5H Black Knight
+*MS-1A Mortis
+*SH-1V Shiro
+*TNZ-N1 Tian-zong
+*NTL-AG Neanderthal
+*ZEU-9T Zeus
+*LGB-7Q Longbow
+*BLR-10S Battlemaster
+*CP-13-J Cyclops
+*Y-H9G Yu Huang
+*TLR2-O Templar III
+*AS7-K2 Atlas
+*AS7-D3 Atlas III
+*KGO-009 King Crab
+*MAL-XT Malice
+*MAD-4S Marauder II
+*PSD-V2 Poseidon
+===<u>Inner Sphere Combat Vehicles</u>===
+*Fox Armored Car
+*Shandra Advanced Scout Vehicle
+*GAL-102 Galleon Light Tank
+*Pegasus Light Hovertank
+*Saxon APC
+*Scimitar Mk2 HCV
+*Giggins APC
+*Demon Medium Tank
+*VV1 Ranger IFV
+*Falcrum Heavy Hovertank
+*JES Tactical Missile Carrier
+*Maxim II Transport
+*Regulator II Hover Tank
+*JES III Missile Carrier
+*MHI Defense AA Tank
+*PO II Heavy Tank
+*Glory Fire-Support Tank
+*DI Schmitt Tank
+*JES II Strategic Missile Carrier
+*Marksman M1 Tank
+*Behemoth II Heavy Tank
+*DI Morgan Assault Tank
+===<u>IndustrialMechs</u>===
+*AgroMech  ([[IndustrialMech]])
+*AgroMech MOD (Armed IndustrialMech)
+*AgroMech MOD-B (Armed IndustrialMech)
+*AgroMech II (IndustrialMech)
+*AgroMech II MOD (Armed IndustrialMech)
+*ConstructionMech (IndustrialMech)
+*ConstructionMech MOD (Armed Industrial Mech)
+*ConstructionMech MOD-B (Armed Industrial Mech)
+*ConstructionMech II (IndustrialMech)
+*ConstructionMech II MOD (Armed IndustrialMech)
+*ForestryMech (IndustrialMech) 
+*ForestryMech MOD (Armed IndustrialMech)
+*ForestryMech II (IndustrialMech) 
+*ForestryMech II MOD (Armed IndustrialMech) 
+*MiningMech (IndustrialMech)
+*MiningMech MOD (Armed IndustrialMech)
+*MiningMech MOD-B (Armed IndustrialMech)
+*MiningMech II (IndustrialMech)
+*MiningMech II MOD (Armed IndustrialMech)
+===<u>Clan BattleMechs</u>===
+*Arbalest
+*Crimson Hawk
+*JLP-BD Jackalope
+*Cougar
+*Koshi
+*Ocelot
+*Solitaire
+*Tiburon
+*Hellion
+*Pack Hunter II
+*Uller
+*Vixen
+*Wulfen
+*Eyrie
+*Dasher II
+*Goshawk II
+*Shadow Cat
+*Shadow Hawk IIC
+*Black Hawk (Standard)
+*Mongrel
+*Ursus II
+*Wendigo
+*Gyrfalcon (Wrong image used - Shrike)
+*MadCat III
+*Sun Cobra
+*Shadow Cat II
+*Vulture III
+*Vulture IV
+*Karhu
+*Loki II
+*Nova Cat
+*Thor II
+*Cave Lion
+*Jade Falcon
+*Mad Cat IV
+*Ryoken II
+*Sphinx
+*Tundra Wolf
+*Warwolf
+*Phoenix Hawk IIC
+*Warhammer IIC
+*Marauder IIC
+*Mad Cat II
+*Cygnus
+*Hellstar
+*Shrike
+*Daishi
+*Jupiter
+*Kodiak II
+===<u>Clan Combat Vehicles</u>===
+*Joust BE701 Medium Tank
+*SM1 Tank Destroyer
+*Aesir Medium AA Vehicle
+*Mars Assault Vehicle
+
+*Map of the Inner Sphere (3132)
+
+==<u>Download Link for Book</u>==
+[https://drive.google.com/open?id=1rewuaeOTGekLaRLuO0MzBJy_x4IDwZGi Google Drive Download Link]
+
+==<u>Notes</u>==
+*This Technical Readout was made before canon First and Second Succession War source books were published. Some information from older source may come into conflict with these later newer sources.
+
+==References==
+<references />
+[[Category:Fan Technical Readouts]]

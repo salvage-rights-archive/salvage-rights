@@ -1,0 +1,59 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/BattleAxe_Heavy_BattleMech_(BotH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-10-27T01:19:42Z)
+TITLE: BattleAxe Heavy BattleMech (BotH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:BattleAxe (BoTH).jpg|320px]]
+| name = <u>'''''BattleAxe''''' Heavy BattleMech</u>
+| designer = MarkWarrior
+| manufacturer = Achernar Battlemechs (Company)<br> New Avalon (World)<br>Durand Heavy Metals and<br>Manufacturing (Company)<br> Pierce (World) 
+| year of production = 3014
+| model = BKX-8D
+| class = Heavy
+| mass = 70 tons
+| chassis = Dura-Man Standard Chassis
+| armor = '''Achernar Battlemechs<br>Starguard X'''<br> <u>Head</u>: 9<br> <u>CT/CTR</u>: 30/9<br> <u>LT/RT/LTR/RTR</u>: 21/6<br> <u>Arms</u>: 19<br> <u>Legs</u>: 26
+| engine = Achernar Battlemechs <br>DAV 280 Fusion Engine<br>Heat Sinks: 18
+| speed = Cruising Speed: 43.2 kph <br> Maximum Speed: 64.8 kph
+| jumpjets =  Rawlings 40 Beta <br> Range = 120 meters
+| armament =
+*1x [[Light PPC|Light PPCs]] w/ [[PPC Capacitor]]
+*1x [[MML|5-Tubed Multi-Medium<br>Missile Launcher]] 
+*4x [[Medium Lasers]]
+| BV (1.0) = ???
+| BV (2.0) = 1,398
+}}
+
+==Description==
+The BKX-8D '''''BattleAxe''''' is a resurrection of standard Heavy weight BattleMech, originally developed by the Federated Suns in 2459.  The newly resurrected BattleAxe was resurrected by Mercenary units the Marksman and picked up for limited production on the FedSuns world of Pierce with new innovations not seen before. The 'Mechs developed not being going unnoticed by the it's original manufactures, the co-developed mech would be put into full production by Achernar Battlemechs on New Avalon in 3014.
+
+This is a [[Succession Wars era]] variant with experimental technologies. It was created by fan writer, MarkWarrior, for his fan book [[Blood on the Horizon]].
+
+==History==
+===<u>Background</u>===
+The ''BattleAxe'' was an early Federated Suns medium BattleMech, initially built in 2463 with [[Primitive Technology]]. Plagued with overheating issues, technological challenges during it's run, the last BattleAxes, considered ancient, were destroyed in a desperate defense of Robinson against conventionally equipped Combat Vehicle formations during the [[Second Succession War]]. But due to a revitalization of Age of War designs during the end of the Third Succession War, the BattleAxe saw a renewed life among Achernar Battlemechs when they realized that with the new technology that Trevlu, the Taurians, and  Durand Heavy Metals and Manufacturing were prototyping that they might have the chance to gain a new share in the heavy 'Mech market among the March Militias. Dusting off the old plans, they rebuilt the factories using the older technology and began to sell and produce new 'Mechs within a few years.<br>
+
+===<u>Deployment</u>===
+First deployed in 2459, the original ''BattleAxe'' didn't perform very favorably. However, the modern variant reentered the field in 3014 during a brief lull in the [[Third Succession War]], giving it time to proliferate before finding itself a key defense against the Draconis Combine's offensives later that year.<br>
+
+==<u>Armament and Equipment</u>==
+The rebuilt ''Battleaxe'' uses technology purchased from Trevlu and Durand Metals to build a new platform. Fitted with modern weapons and equipment, engineers changed out original weapon load out. They would end up swapping the twin PPCs to light PPCs with the prototype [[PPC Capacitor|Capacitors]] that Achernar co-developed with Trevlue. The move would cut weight, and still enable it to have some of the former firepower: the four medium lasers and MML-5 Rack round out the firepower of this heavy 'mech. The 120-meter jump radius adds to the lethality of this machine against most of the foes that it faces on the battlefield, and the twelve tons of armor give it sufficient staying and defensive power against most foes.
+
+==<u>Design Quirks</u>==
+*Easy to Pilot
+*Bad Reputation (Inner Sphere)
+
+==<u>Notes</u>==
+*Cost: 6,947,333 C-bills
+*Tech Rating: E/X-X-E-D
+*Role: Brawler
+
+==External Links==
+*[https://drive.google.com/file/d/1oSlnLtrCmsGbd8QpYgSJ582JZR6J0Gro/view?usp=drive_link MegaMek File for the BKX-8D BattleAxe]
+*[https://drive.google.com/file/d/1uUEB3Ea5ircqSDEgPjO7EK3YnYztHpC6/view?usp=drive_link Record Sheet for the BKX-8D BattleAxe]
+
+==References==
+<references/>
+[[Category:Works by MarkWarrior|BattleAxe]]
+[[Category:BattleMechsCustom|BKX-8D]]
+[[Category:Blood on the Horizon AU|BattleAxe]]

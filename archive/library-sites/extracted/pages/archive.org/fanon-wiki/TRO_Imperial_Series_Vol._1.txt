@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/TRO_Imperial_Series_Vol._1
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-09-21T15:19:49Z)
+TITLE: TRO Imperial Series Vol. 1
+
+{{InfoBoxProduct
+| image               = TRO Imperial Series Vol 1 (Cover).png
+| name                = TRO Imperial Series Vol. 1
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = Colonel deFraug
+| pages               = 28
+| cover               = 
+| interiorart         = 
+| illustrations       = Duane Loose <br> Brent Evens <br> David White <br> Matt Plog
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/1BZ_zz-gCJfAbSA1kO2y6abrPfwA5B70W/view?usp=drive_link Download Link]
+| year                = September 9th, 2023 (PDF)<br>March 23rd, 2023 (Forums)
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = BattleMechs <br> Aerospace Fighters <br> Design Quirks
+| era                 = [[Star League Era]]
+| timeline            = 2781
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''TRO Imperial Series Vol. 1''' (abbreviated '''TRO: IS v1''') is in-universe classified intelligence report filed by [[SLDF]]'s SLDF Special Forces Command on news units adopted into command's forces prior to [[General Kerensky]]'s [[Exodus]] from the Inner Sphere.<br> 
+
+The book is written in concert with the fan story [[Winged Praxis (Battletech 3015 CYOA)]] written by Colonel deFraug.<br>
+
+==<u>Canonicity</u>==
+Units featured are canon, but the featured refits are not. Events of the Winged Praxis story reflected slightly altered future where of 3015 Marik Civil War goes differently.<br>  
+
+==<u>Contents</u>==
+*'''Credits'''
+
+*;<u>Combat Vehicle units</u> :''Imperial Kanga Jump Tank (Upgraded) Fusion''
+
+*;<u>BattleMech units</u> :''Imperial Ostscout'' OTT-7Jc<br>''Imperial Spector'' SPR-4Fc<br>''Imperial Kintaro'' KTO-19c<br>''Imperial Griffin'' GRF-2Nc<br>''Imperial Exterminator'' EXT-4Cc<br>
+
+*;<u>Aerospace Units</u>: ''Strike Sabre'' SB-27c<br>''Imperial Samurai'' SL-26c<br>
+
+*;<u>Land Air 'Mechs Units</u>: ''Imperial Stinger'' LAM STG-A1c<br>''Imperial Phoenix Hawk'' LAM PHX-HK1Rc<br>''Imperial Screamer'' LAM SCR-1Xc-LAM<br>
+
+*;<u>Dropships Classes</u>: ''Union CVc'' Class Fighter Carrier DropShip<br>''Fortress-c'' Class Transport DropShip 
+
+*<u>Design Quirks</u>
+
+==<u>Download Link</u>==
+[https://drive.google.com/file/d/1BZ_zz-gCJfAbSA1kO2y6abrPfwA5B70W/view?usp=drive_link Download Link for TRO]<br>
+
+==<u>External Links</u>==
+*[https://forums.spacebattles.com/threads/winged-praxis-battletech-3015-cyoa-inspired-fic.1006276/page-26#post-91231917 Thread on SpaceBattle.com forums on TRO Imperial Series Vol. 1]
+
+==<u>Notes</u>==
+*As of this writing, there are no record sheets for this book.
+
+*Design Quirks unique to this book can not be replicated using MegaMek, but individual units can.
+
+*December 20th, 2023 - Author request 3 additional Imperial units be added; Kanga Tank, Union CV & Fortress Transport DropShips
+
+==<u>References</u>==
+<references />
+
+[[Category:Fan Technical Readouts|Imperial V1]]
+[[Category:Works by Colonel deFraug|Imperial V1]]
+[[Category:Winged Praxis AU]]

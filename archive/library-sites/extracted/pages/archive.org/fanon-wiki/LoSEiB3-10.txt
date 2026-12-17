@@ -1,0 +1,145 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/LoSEiB3-10
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-05-22T21:30:56Z)
+TITLE: LoSEiB3-10
+
+[[File:Light of Sol (Earth in BattleTech) (Cover Art).png|right|350px|link=Light of Sol (Earth in BattleTech)]]
+='''''[[Light of Sol (Earth in BattleTech)]]'''''=
+==- Daedalus Rises, Icarus Falls 3.10 – <br><br>'''''Stomping To The Future'''''==
+----
+'''<<[[LoSEiB3-9|Previous Chapter]]''' - <u>[[Light of Sol (Earth in BattleTech)#Chapter_Links|Return to Story Index]]</u> - '''[[LoSEiB3-11|Next Chapter]]>>'''<br>
+-----
+<br>
+''Since the founding of the organization, and especially in the aftermath of the Battle of New York, one of IATRO's greatest goals was the recreation of mech technology, particularly when it came to BattleMechs. Billions of dollars went into research and development into the technology, with some of the organization's greatest minds put to the task as part of Project Titan.''
+
+''However, even with all that fund and all those brilliant minds, mech technology in the form used by the Inner Sphere remained illusive throughout twenty-fifteen and sixteen, much to the frustration of IATRO.''
+
+''The main limitation was myomer, the artificial muscles that single-handedly transformed the mech from a niche industrial tool with little role on the battlefield to one of the premiere war machines of the thirtieth century. It wasn't one of the most advanced technologies IATRO was trying to replicate, with early myomer being developed in the Terran Hegemony as early as the mid-twenty-forth century, before even standard fusion engines, but it was one of the technologies IATRO had the least information on. Plenty of the actual myomer was retrieved during the Battle of New York, both within damaged BattleMechs and in storage on the Marauder DropShips as replacement parts, but what they didn't have was any of the machinery or genetically engineered bacteria used to create the material. While for both the advanced structural materials and armor used by the Inner Sphere, IATRO was able to brute force the process, myomer was a tougher nut to crack.''
+
+''It was only by chance and somewhat knowledgeable mechtech from the Shipwrecked that IATRO even vaguely knew how the process worked. Even still, genetic engineering was one of the fields Earth was furthest behind the rest of the galaxy by, leaving IATRO in the dark about how the process really worked even if they knew what the end result was.''
+
+''In the end, it was an Australian research team that made the breakthroughs needed to reliably create myomer in large enough strands for use in mechs. Once IATRO got its hands on the research, Project Titan, which had languished for the first half of twenty-seventeen, moved at a breakneck pace, putting all the pieces together with the final vital component.''
+
+''Barely two months after the discovery, Project Titan had done it, creating the first Earth mech.''
+
+-----
+'''IATRO RESEARCH BASE, CANADA, EARTH, SOL SYSTEM, JULY 2017/2917'''<br>
+
+When Jackie first saw the thing, the first word that came to mind to describe it was 'skeletal'.
+
+It certainly fit. She could see the metallic bones of the machine poking out where they weren't obscured by other components like the [[actuators]] or [[myomer]], the plating that usually obscured it from view in other mechs having never been included. After all, it was easier to spot issues and fix them when you didn't need to strip off half a dozen tons of ablative plating to do it, better to let metallic bones and the faux-muscles of myomer breathe the open air than introduce such a useless impediment.
+
+The myomer stood out. Jackie could see every strand of the pitch black material coiling around the mech, anchored to the mech's lightweight frame and actuators, ready to roar to life once they were pumped full of electricity, moving the multi-ton giant with forces a thousand times greater than her own muscles.
+
+All together, the mech kinda looked almost like a robotic teenager, long, gangly limbs attached to a mis-proportioned body, with a head sitting on top that was a bit too big for the body it was attached to.
+
+Yea, skeletal fit.
+
+The second word that came to mind was the first she spoke aloud. "It's crude."
+
+Jackie had the most experience with the Shadow Hawk BattleMech, a machine that was over half a millennium old design-wise, which showed when compared to the 'newer' designs in IATRO's arsenal that were 'only' a few centuries old, but that lumbering boxy giant looked positively elegant compared to the mech in front of Jackie. Now, Jackie knew judging something solely by its appearance was a bad call, especially when looking at new tech, but those spindly limbs didn't inspire confidence.
+
+"It's a prototype, what did you expect?" The response came from a short Caucasian woman standing next to Jackie, wearing a white labcoat, which probably wasn't even necessary, and with her long brown hair held up in a frayed bun, errant strands jutting out in every direction. To Jackie she looked like a stereotypical mad scientist, an outlook that was only amplified when she got to know the person behind the appearance.
+
+Jackie was pretty sure IATRO had gotten Phillipa Avaliar out of a psyche ward. Most of the time, the woman was just a bit frantic, a bit too fast with her words and movements and perhaps a bit clueless, but other times, there seemed to be something simply off about her, a gleam in her eye that didn't sit well with Jackie, like every time she looked at her, Avaliar was looking at a new toy, not a person.
+
+"Fair." Jackie admitted. "Doesn't matter if it's ugly if it works."
+
+"And my creations always work, mostly." Avaliar proclaimed, her mouth turned up in a small playful smile, like she was testing Jackie's courage.
+
+Phillipa Avaliar was the leader of IATRO's machine interface team, and had taken over the mech team a few months back when the first production neurohelmets were finished, meaning much of the barebones mech standing in front of Jackie was her work.
+
+"We'll see." Was Jackie's reply.
+
+Avaliar's smile turned unhinged for a moment before she reeled it in. "Good. Today's test will mostly be focused on making sure the MCX-One is properly syncing with its neurohelmet, so you will be going through the full range of basic motions the mech is expected to perform. Then we'll check for any problems with the mech itself before moving forward with more comprehensive tests."
+
+"This isn't the first time I've done this." Jackie told the shorter woman.
+
+"This is the first time you've done this with a new mech, not one of the advanced scrapheaps we lifted off the Marauders." Avaliar countered.
+
+Jackie didn't bother to contradict her, simply giving her a bland "very well" and getting ready for the test ahead.
+
+The mech didn't have an integrated ladder. It was a small detail, but an inconvenient one. Jackie had to climb up grated stairs to the gantries surrounding the machine to reach the cockpit, finding two techs already waiting for her. Glancing inside the cockpit, she noticed it was as simplistic as the machine it helmed, only a handful of controls dotting its surfaces compared to the legion of them she had come to expect out of BattleMechs, particularly her Shadow Hawk with its myriad disparate systems. A far bigger difference from a normal cockpit was the chair, and what was attached to it.
+
+Calling the thing handing above the chair a [[neurohelmet]] wasn't quite right. For one, it was bigger than even the bulkier neurohelmets the eggheads had let the mech pilots use, though not by as much as some of the earlier prototypes, which some of the researchers had apparently started calling command thrones due to their sheer bulk.
+
+Secondly, like the aforementioned command thrones, it was bolted directly to the chair, though lifted high enough to leave room for Jackie to sit down, at least until it was lowered by the two techs, the duo moving the heavy helmet with an extreme slowness and delicate touch that was almost infuriating, even if she knew it was likely done more so the thing didn't snap her neck than to protect the expensive toy. Just like the neurohelmet Jackie was used to, it was almost suffocatingly constricting, she couldn't move her neck at all and she even had trouble moving her shoulders in certain positions. It was made all the worse by being attached to the chair, restricting her ability to move significantly, a fact that was acknowledged through the low and easily reached position of the mech's controls, small mercies.
+
+The two techs left, the cockpit's canopy closing behind them, faux-glass going flush with the rest of the mech's head, cloistering her fully inside the machine. Not long after, she heard a familiar voice over the radio. "Beginning test run one of mech MCX-One unit one, designation pending. Pilot is Commander Jacqueline Muller of the IATRO Department of Field Testing. Neurohelmet compatibility score eighty-five-point-one. Commander Muller, you may activate MCX-1 unit one's engine."
+
+'Commander' even after a few months it felt strange to hear. When IATRO had come to Jackie trying to poach her from the South African Air Force, they had come with a strong offer. It was a one rank jump she was years away from in the SAAF, with the implicit expectation that it wouldn't take her long to reach the next rank up considering how few experienced people the Union had, plus the signing bonus and opportunity to translate to the DSP whenever she wanted. It was too good to pass up, even if it meant serving the Union and not South Africa, but wasn't that just the same thing, only a few steps removed? Some of her comrades- former comrades, she had to remind herself- hadn't seen it that way, but others understood, and the SAAF hadn't opposed the transfer, assuaging any second thought she had, mostly.
+
+In any case, it was already done and she was slated to take command of the First Field Testing Battalion once initial trials for the new mech were over. Speaking of which-
+
+With the press of a button, the mech's reactor was running, humming with power that was still impressive, but infantry less so than other mechs. It wasn't a fusion reactor like the BattleMechs she was used to, instead being an internal combustion engine, though an advanced one. After all, the mech wasn't trying to test the engine, but the components it powered.
+
+One by one, power from the engine flowed through the mech, bringing its systems to life.
+
+When the neurohelmet turned on, it acted the same as slimmer- and wasn't calling that bucket slim hilarious- neurohelmet she had used before, a thousand pinpricks striking her brain at the moment of activation. It was a bit more uncomfortable than usual, and that initial discomfort took a bit longer to settle, but the thing hadn't immediately lobotomized her, which was good.
+
+The fact the rumor mill claimed it had lobotomized one of the early test subjects was something Jackie had been desperately trying to keep out of her mind for the last few minutes, even with Avaliar's earlier reassurances that it was only a rumor.
+
+The view compression was pretty much identical to a normal neurohelmet's and after two years working with the things seeing a three-hundred-sixty degree view packed together until she could see everything in her peripheral vision was no longer that disorienting. She had even grown to like the feeling of faux-omniscience it gave her, letting her have eyes in the back of her head.
+
+"Startup sequence complete, no fault noted." Jackie stated through the radio.
+
+"Commander Muller, please move MCX-One unit one from the hangar and make your way to the testing ground."
+
+Jackie took a short breath, and had the mech move. The myomer pulled, providing a fragmentary moment's resistance before beckoning to her will, and pushing the MCX-One to its first step.
+
+-----
+'''[Under The Light of Sol]'''
+
+''The MCX-1 [[IndustrialMech]] was an impressive step forward for IATRO and the Union, the first fully operational mech built on Earth using Earth technology. It was also, much to the annoyance of many in IATRO, not named the Zaku, Gundam, Valkyrie, Eva, or any of the other referential suggestions given by members of the organization.''
+
+''In fact, IATRO's upper leadership, and the Department of Security and Peacekeeping, were rather adamant against naming any of its creations after references to science fiction mechs. Nominally, this was because of potential copyright and trademark concerns related to the names, but even after several members of IATRO reached out to the holders of those intellectual properties to receive permission, something that was rather often given due to the massive good publicity such a naming would likely provide, the leadership still rejected the names.''
+
+''Eventually, the MCX-1 and the numerous other prototypes to share its designation would be given the name Mule, one of the many nicknames it accumulated during testing due to the repeated problems that showed up with the design, and one of the few that wasn't a mecha reference. The naming of Earth's first mech led to a trend in IATRO, particularly Project Titan, where the team constantly attempted to slip concealed science fiction references into mech names, something they would get rather successful at over the years, ranging from the obtuse like the Cockatree and Shrike to the blatantly obvious like the Lion and Crabman.''
+
+''Beyond the relatively inconsequential effects of its naming, the Mule and its descendents would leave a major mark on the history of Earth's military and industrial development. While nowhere near as valuable as on most worlds in the wider galaxy, where robust infrastructure to move more traditional equipment is often hard to come by, IndustrialMech would prove to be rather useful on Earth. They would become especially useful in construction, where their versatility and ability to navigate even dense urban areas let IndustrialMechs supplement or replace a lot of traditional equipment.''
+
+''For transportation, the ability for IndustrialMechs to traverse difficult terrain in areas lacking road infrastructure made them perfect for supplying isolated communities that would otherwise rely on expensive cargo planes or helicopters.''
+
+''Militarily, the BattleMech would of course hold a valuable position due to its logistical independence and high levels of mobility, though it would never gain the same perceived supremacy seen in the Inner Sphere.''
+
+''Although those roles and others cemented the mech as an effective tool, everything wasn't all sunshine and rainbows in relation to the technology, particularly when people saw the potential of the mech as a bit grander than it really was. After years living with the BattleMechs of the Marauders being symbols of their technological and military superiority over Earth, in addition to the existing media on the subject, the mech would gain a perception among the public, and perhaps more importantly, investors, as being far more valuable than the relatively niche product it represented. This would lead to a rather impressive economic bubble surrounding IndustrialMechs, and partially BattleMechs, that would be rather unoriginally called the Mech Bubble, which would eventually burst in twenty-twenty-seven.''
+
+''One small but notable detail is that the term mechwarrior would never become particularly commonplace in the lexicon of Earth, at least not in the same way it did within the Inner Sphere and Periphery. It would occasionally see use in a historical or later external contexts to refer to the pilots of BattleMechs in the outside galaxy, but for those on Earth who commanded the colossal machines, the much simpler mech pilot would become the standard, just like with the normal IndustrialMech pilots who operated such machines in the civilian sector. Mecher was also used by some, and there were a number of other words for such pilots in the countless languages of Earth, but rarely mechwarrior.''
+
+''By the end of the third millennium's third decade, the mech had, in spite of the situations surrounding it as much as because of them, became a decently common sight on Earth, nowhere near as commonplace as more traditional vehicles, but not a product of tech demos and science fiction like it was during the millennium's first and most of its second decade.''
+
+''However, in the shadow of the mech, another revolution was taking place, smaller, physically at least, but no less impactful.''
+
+-----
+'''IATRO RESEARCH BASE, CANADA, EARTH, SOL SYSTEM, JULY 2017/2917'''
+
+The sounds of boots hitting the floor echoed through the testing ground as a squad of soldiers moved swiftly through the testing course, carrying with them a full combat load of equipment. They had been going at it for kilometers, but were far less exhausted than they should have been.
+
+The answer to their unnatural endurance was strapped to their legs, simple mechanical systems that didn't move for them, but with them, amplifying their movements and shouldering much of the burden that would otherwise rest on the soldiers.
+
+The band of soldiers continued on their march, passing the ten kilometer mark with a lot of distance left to go, and the energy to make it to the end.
+
+Observing through cameras and drones, IATRO researchers watched the test, and took notes.
+----
+'''[Under The Light of Sol]'''
+
+''Project Olympian was an IATRO Project that operated in parallel to Project Titan, looking into creating small, infantry-focused strength amplification systems compared to the colossal mechs of the more lauded Project.''
+
+''Military exoskeletons were a field that had already seen some interest before the arrival of Mather's Marauders and the creation of IATRO, but the limitations associated with short battery lives and the cumbersome nature of the equipment limited the technology's prospects, two problems that would greatly decline with the introduction of Marauder-derived technologies.''
+
+''Looking for an advantage against thirtieth-century infantry, which, while nowhere near as overwhelming as mechs, still carried superior weapons and armor to even the best equipped troops of Earth, IATRO put a lot of funding into research of lightweight combat exoskeletons in the form of Project Olympian.''
+
+''The end result of that effort was the ESX-5 Exosuit, a limited exoskeleton that assisted the wearer with leg movements and carrying heavy loads. It was nowhere near as powerful as the large exoskeletons used for industrial purposes in the Inner Sphere, but it was also far less bulky, weighing only ten kilograms and acting more as an extra piece of clothing instead of the encumbering frame of their larger counterparts, which greatly limited the dexterity of the user to the point even a BattleMech could move with more finesse, making them practically useless as a combat platform.''
+
+''The Exosuit was a practical platform that provided enough benefits to be useful, while also being cheap and unobtrusive enough to be effectively given to every soldier. It wouldn't make its wearer superhuman, but it would let them carry heavier loads and operate for longer without being exhausted, all powered by an Inner Sphere battery pack that provided an infinitely longer operational time than any lithium-ion battery count grant while being decently light.''
+
+''Development and deployment over the next few years wouldn't happen with the same frantic energy as BattleMechs, but their far smaller size meant that the pace was even quicker. Before the year was over, the first units were deployed to IATRO's field testing units. Before the decade was out, widespread adoption had already begun. Before the twenty-twenties closed, lighter platforms like the original Exosuit became the standard for most developed militaries, and more comprehensive suits like IATRO's Exosuit Plus that included arm enhancement systems were being deployed. During that same time, industrial and even civilian applications for the technology were fully exploited, workers using it to do the work of two or three men while people who couldn't walk were moving around with the assistance of these devices, though they were rarely called exoskeletons.''
+
+''With the existence of the larger and bulkier exoskeletons that were seeing parallel introduction for industrial and commercial applications, the term exosuit, lifted from the first model developed by IATRO, would come to refer to these lighter platforms, ones that countless people across the globe came to use as part of their everyday attire instead of simple machinery. ''
+
+----
+*; Author's Chapter Notes : ''"Lighter exoskeleton technology is something that has been coming out in recent years, but isn't really something seen much in BT outside of cybernetics (and that one myomer suit thing). BT exoskeletons cut off at 80 kilos, which is heavier than most people (well, most non-Americans that is). I thought it would be an interesting thing to throw into the equation, with BT tech pushing up their implantation by a few years."''<br><br>''"Obviously, they can't compete with power armor or heaven forbid actual battle armor, but they aren't supposed to. Instead, they act as a sort of solder+ that, unlike power armor, doesn't cost more than the wearer will make in a decade, not to mention all the civilian applications. Not sure how that would be represented in the tabletop, or if it would be a big enough difference to even be represented, but my interest has always been more focused on the lore side than the game side, especially for this story."''<br><br>''"As for the actual mechs, the Mule is finally here and is kinda shit! Which makes sense considering it's a test platform meant to make sure IATRO can build a mech using myomer and reliably get it to work. As I have mentioned before, proper BattleMechs won't be in Earth's repertoire for a while, so the next few big scuffles will be carried by all the other military hardware."''<br><br>''"Next time Under The Light of Sol: space starts getting a bit more crowded as the Engine of Ascension start to turn, all while Brandon Mathers takes some of the final steps on his Path of Ruin."''
+
+----
+'''<<[[LoSEiB3-9|Previous Chapter]]''' - <u>[[Light of Sol (Earth in BattleTech)#Chapter_Links|Return to Story Index]]</u> - '''[[LoSEiB3-11|Next Chapter]]>>'''<br>
+
+[[Category:Light of Sol (Earth in BattleTech) Chapters|3.10]]

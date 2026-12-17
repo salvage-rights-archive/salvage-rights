@@ -1,0 +1,100 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/AB_Chpt_I16
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-01-19T21:15:24Z)
+TITLE: AB Chpt I16
+
+[[File:Aurigan Battleship (BattleTech CYOA SI) Cover Art.png|frameless|right|400px|link=Aurigan Battleship (BattleTech CYOA)]]
+
+<<<u>[[AB_Chpt_I14|Previous Chapter]]</u>''' - '''[[Aurigan Battleship (BattleTech CYOA)#Chapter_Links|Return to Story Index]]''' - '''<u>[[AB_Chpt_30|Next Chapter]]</u>>>'''<br>
+==<u>Interlude - Nora Engineering R&D - </u><br><br> [[Aurigan Battleship (BattleTech CYOA)]]==
+----
+==='''''<u>NORA ENGINEERING RESEARCH AND DEVELOPMENT END OF YEAR REPORT 3021</u>'''''===
+'''FOR CEO COUNTESS ELIZABETH NORA'''<br>
+'''WRITTEN BY HEAD RESEARCHER DOCTOR KOTA DRAKON'''
+
+'''Summary''': From a researcher's perspective, 3021 has been a good year for Nora Engineering. We have put the generous budget and freedom you gave us to excellent use. I am proud to report that Nora Engineering has several breakthroughs or soon to be breakthroughs when it comes to Power Armour.
+
+In addition, I am pleased to report that your suggestions have proven most useful. While we haven't created anything truly innovating or new, your ideas on how to adapt existing technology have proven extremely on point. It is a shame you are so busy with other things as I would love to see what you could come up with if you had the time to work alongside us.
+
+While not my area of expertise, I have also supplied the latest information from our vehicle division. Again, I am not an expert on them, but the reports that have passed my desk look quite promising if they are accurate as my own lack of knowledge keeps me from being able to double-check.
+
+'''Armour Efficiency'''<br>
+Just as you predicted, there were substantial improvements to be made with. While progress is still ongoing, I can happily report that we have made substantial strides down this path. We have already identified several ways to improve the weight and mass efficiency. We should be able to shave off most of the bulk so it leaves about the same amount of spare space as an industrial exoskeleton and reduce the weight of the armor to half its weight without any loss in protection.
+
+I can confidently estimate that we will have the new armor finished some time next year and it will be a major improvement. Once we have the new armor perfected, we can free up a quarter of a combat exoskeleton's weight and have room for equipment to be installed without compromising the mission storage.
+
+'''Jump Jets'''<br>
+An old and well understood technology, our involvement with jump jets was mainly a matter of getting them to work alongside the armor. A task which proved surprisingly difficult. As they aren't considerably bulky, it was a simple matter of getting them and their fuel tanks installed.
+
+Unfortunately, concerns about weighting proved accurate. The weight of our current armor and the weight of the jump jets proved difficult to manage. The Kalani Mk I Power Armour (Light) has been successfully prototyped, but we were forced to reduce the ground movement speed from 32.4 km/h to 10.8 km/h. Additionally, we were also forced to drop 25 kg of Mission Equipment Storage.
+
+Like with the Nora Mk II, the Kalani Mk II is waiting for us to perfect the next generation of armor. With the weight and mass savings, we will have several new options to toy with until we find the one that best fits your needs.
+
+'''Magnetic Clamps'''<br>
+Your idea of integrating powerful electromagnets into an exoskeleton to allow it to cling onto a BattleMech or Combat Vehicle has proven to be most fruitful. We have been able to identify the right positioning and strength of the electromagnets though I admit we have to add a mechanical gripper alongside the magnets as this combination of magnetic and physical gripping allows the exoskeleton to cling onto the BattleMech or Combat Vehicle.
+
+There are a few limitations to the magnetic clamps as you named them. The first is their mass and size. While they don't take up a meaningful amount of weight, the magnets aren't small and have to be integrated with the physical gripper. This means that they have to be built into one of the arms.
+
+Whilst we have been able to manage this with a civilian exoskeleton, all attempts at adding magnetic clamps into an armored exoskeleton have forced us to effectively remove the mission storage. As things currently stand, we will need to finish perfecting the new armor before we can add the magnetic clamps to the Nora or Kalani.
+
+The other drawback is tactical as having an exoskeleton clamped to it will hinder the mobility of the BattleMech or Combat Vehicle. In both cases, the top speed of the vehicle is reduced while the exoskeletons are attached and in the case of BattleMechs, attempts to use Jump Jets have thrown off all attached exoskeletons.
+
+'''Modular Weapon Mount'''<br>
+I'm afraid that I must report that the Modular Weapon Mount is something of a relative failure. While the concept is promising and seemingly simple, it is far more complex in practice. We have already written off the possibility of being able to integrate any weapon and investigating the possibility of making it work with specifically designed weaponry.
+
+'''Machine Guns'''<br>
+Power armor-grade machine guns are another success. By adapting the infantry support machine gun and the infantry semi-portable machine gun, I am proud to report we have developed the Heavy Machine Gun and Light Machine Gun respectively.
+
+In terms of combat effectiveness, the Heavy Machine Gun is functionally the same as the machine gun found on a BattleMech or Combat Vehicle with the same range and hitting power. The Light Machine Gun has three quarters of the weight of the Heavy Machine Gun along with twice its range and half of its firepower. While I am not an expert, on paper, it is a matter of stopping power versus range.
+
+As per your instructions, we have designed both weapons to be loadable by hand to allow for Heavy Infantry to reload integrated machine guns in the field.
+
+'''Recoilless Rifles'''<br>
+While initially promising, I'm afraid that the Recoilless Rifle was a dead end. The Medium and Heavy variants are just too heavy to amount upon any manner of exoskeleton. The structure cannot support the weight of either weapon without the limb being slowed down and suffering excessive stress with a high likelihood of rendering both the limb and weapon useless mid-battle.
+
+The Light Recoilless Rifle is technically viable in theory, but only by stripping down an exoskeleton to the basics if you want to keep the armor necessary to have Power Armour instead of a civilian exoskeleton. Please note that to do even this, one must use the theoretical perfected armor.
+
+If I may offer my amateur opinion on military matters, I cannot see any reason to use the Light Recoilless Rifle over a pair of Light Machine Guns. Both are the same range and two Light Machine Guns hit as hard as a Light Recoilless Rifle whilst also being slightly lighter.
+
+Unless there is a new technology that changes things, we can consider the Recoilless Rifle to be a dead end for Power Armour usage.
+
+'''Missile Launchers'''<br>
+Our attempts to create power armor-grade missile launchers have been polarizing with the SRM being extremely successful while the LRM has run into setbacks and complications. The SRM Missile Launcher was easily developed as effectively nothing more than integrating a manportable missile launcher used by the infantry into an exoskeleton.
+
+At the moment, we have both the SRM-1 and the SRM-2 with the latter basically being two of the former built into one weapon. While an SRM-3 and beyond could be developed, such weapons would be too heavy to fit onto an exoskeleton, weighing even more than a Light Recoilless Rifle.
+
+The LRM has proven more difficult to adapt for the same reason that there is no handheld LRM launcher for the infantry like there is for the SRM. We are having trouble with coming up with the targeting system, both in general and especially for indirect fire. We are attempting to come up with a miniaturized targeting system, but with no pre-existing technology to take advantage of, progress will take time and I cannot predict how much of it.
+
+'''Light Missile Carriers'''<br>
+While not my personal wheelhouse, our team that has been working with Ragnarok Engineering have reported that your Light Missile Carrier idea is very viable. While they don't have a production model yet, several prototypes have been worked upon.
+
+As per your instructions, the ''Light Missile Carrier'' chassis uses an ICE engine for reduced build costs and maintenance requirements. Originally, our researchers attempted to adapt the SRM variant of the ''Sleipnir'' due to a mixture of Ragnarok Engineering's prior experience with the design and the ''Sleipnir'' meeting the requirements of being fifty tons or lighter and having a production cost of less than a million C-Bills.
+
+By upgrading the SRM-4s to SRM-6s and replacing both machine guns with a fourth and fifth SRM-6s, the design was able to support half the firepower of the SRM Carrier as requested. The ammo bay was able to carry three tons of SRMs without difficulty, but this is where the project ran into difficulties regarding a mixture of costs and combat capabilities as the SRM-6s pushed the Sleipnir past the million C-Bill mark.
+
+After that, a few possibilities were tried with the most promising model cutting back on the tonnage, speed and armor of the Sleipnir. By dropping the weight from fifty tons to forty-five tons, reducing the armor by half a ton and replacing the ICE 230 with an ICE 160, the ''Sleipnir'' Light Missile Carrier or just Light Missile Carrier is able to meet your requirements.
+
+At this point, we are mainly looking at a new design separate to the ''Slepinir'' albeit one with considerable overlap in parts. As of the time of writing this report, our research teams are looking into building a forty ton wheeled Combat Vehicle with an ICE 140, four and half tons of armor along with the five SRM-6s mounted into a turret that has been taken from the ''Sleipnir'' prototypes. Our research teams have begun to try and make an LRM version with the leading concepts being using three LRM-10s or a pair of LRM-15s to replace the SRM-6s in the turret.
+
+'''Heavy LRM Carrier'''<br>
+The Heavy LRM Carrier project is also reported to be coming along nicely. According to the development team, upping the tonnage of the standard LRM Carrier and adding a fourth LRM-20 is proving to be doable. It does require reducing the engine from an ICE 180 to an ICE 160 as you predicted it might, but the prototypes have also been able to up the ammo and armor. So far a ton of armor has been added while the amount of ammo in the vehicle has been doubled.
+
+The main sticking point is the possible inclusion of a turret. Adapting the LRM Carrier to use a turret rather than fixed position has been something of a chore with some concerns about it using up tonnage that could be spent on additional armor or ammunition. Note this is just me relaying the opinions of the design team rather than my own. I have no experience with Combat Vehicles and I shall leave their requirements up to a military woman like yourself.
+
+'''Power Armor APC'''<br>
+Our joint project with Ragnarok Engineering to develop an APC for a platoon of heavy infantry has been quite fruitful. To carry a full platoon of heavy infantry, it was quickly identified that you require seven and a half tons of transportation bay, a hefty increase over the three tons needed for a platoon of light infantry.
+
+Using the missile variants of the ''Sleipnir'' and ''Vargr'' APC Tanks, the chassis have been proven especially ideal for the purpose. With the ''Sleipnir'' and ''Vargr'' using the same base chassis with different amounts of tonnage, the ''Vargr'' being able to support a seven ton infantry compartment meant that the transport requirement was almost met. With that the matter of mass sorted, it was just an issue of handling the weight. In both cases, it has been done by reducing the amount of firepower installed into the turrets.
+
+For the ''Vargr'', it was just a matter of removing the machine guns and using the freed up space and tonnage to slightly increase the infantry transport bay. The remaining tonnage was used by increasing the LRM ammo, doubling it from one ton to two tons for improved combat endurance.
+
+For the ''Sleipnir'', substantially more firepower needed to be removed. In addition to both machine guns and their ammo, one of the three SRM-4s had to be removed. In exchange, the infantry compartment was upgraded to match what you would find on a Vargr.
+
+I do acknowledge that all of this may not be news to you as Ragnarok Engineering has already moved onto developing a production model from the final prototypes. CEO Sebastian Hawkins of Ragnarok Engineering is also planning to open the first production lines by the end of next year, seeking to take advantage of Power Armour becoming a thing. Fortunately for me, economic matters like that are not my concerns.
+
+==<u>Author's Chapter Notes</u>==
+;Word from the Author: ''And here is the last interlude for now, a report on what R&D Nora Engineering has been up. Most of it is self-explanatory, but I will clarify that the Heavy Machine Gun here is not the [[canon]] weapon of the same name. It is actually the Medium Machine Gun if you go by its canon name, but since only the Light and Medium have been developed and they were developed at the same time, they are being called Light and Heavy respectively.''
+
+----
+<<<u>[[AB_Chpt_I14|Previous Chapter]]</u>''' - '''[[Aurigan Battleship (BattleTech CYOA)#Chapter_Links|Return to Story Index]]''' - '''<u>[[AB_Chpt_30|Next Chapter]]</u>>>'''<br>
+
+[[Category:Aurigan Battleship Chapters|I16, Chapter]]

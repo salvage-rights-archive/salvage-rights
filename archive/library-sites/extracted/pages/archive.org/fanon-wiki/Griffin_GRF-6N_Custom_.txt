@@ -1,0 +1,38 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Griffin_GRF-6N_(Custom)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-09-18T03:24:42Z)
+TITLE: Griffin GRF-6N (Custom)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+|image=[[File:Griffin (Climb through debris - by meltdonw14).jpeg|200px]]
+|name=Griffin
+|designer = Muddball
+|manufacturer=[[Earthwerks Incorporated]]
+|model=GRF-6N
+|class=Medium
+|mass=55
+|chassis=Earthwerk GRF Endo Steel
+|armor=Starshield A
+|engine=Core Tek 275XL
+|speed=86.4
+|jumpjets=Rawlings 55
+|armament= 
+*1x[[PPC|ERPPC]]
+*1x[[MRM|MRM-40]]
+|BV (1.0)=1390 (1,549 C3)
+|BV (2.0)=???
+}}
+==Description==
+Rolling off the lines in [[3033]] this variant uses the most up-to-date electronic and armament packages to achieve maximum military firepower. The [[Draconis Combine]]'s new policy on C3 warfare required it to have a maneuverable medium ton BattleMech that could safely keep the expensive [[C3 Computer (Master)| C3 Master]] unit intact but deliver enough firepower as to not waste its vast battlefield potential. Keeping the ''Griffin's'' well known maneuverability intact required a redesign of the engine, keeping its maximum speed of 86.4 kph while halving the tonnage. The desirable jumping distance of one hundred and fifty meters has also been retained, a fact which keeps many pilots of the beloved design happy.
+( Note wrong year for C3 )
+
+==Armament==
+A [[Kurita]] upgrade using modern weaponry shows the Dragon's love for [[MRM]]s. This variant quadruples the number of missiles fired in one salvo from the old Delta Dart launcher while its energy partner shows off Tiegart Magnum's newest version of its [[PPC|Extended Range Particle Projector Cannon|extended range PPC]]. Tiegart's version was heavier but so advanced that it incorporated the basics of a later date [[Targeting Computer]]. However, due to frequent bugs and software problems most units didn't receive full working versions until [[3034]].
+( note wrong year for Targeting Computer)
+
+==Variants==
+No line units have tinkered with this variant enough to warrant any mention other than field fixes to the software problems. 
+
+
+
+[[Category:BattleMechsCustom|Griffin]]

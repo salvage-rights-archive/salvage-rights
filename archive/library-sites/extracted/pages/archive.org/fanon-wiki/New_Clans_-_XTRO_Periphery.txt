@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/New_Clans_-_XTRO_Periphery
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-09T02:10:32Z)
+TITLE: New Clans - XTRO Periphery
+
+{{InfoBoxProduct
+| image               = New Clans - XTRO Periphery (Cover Art).PNG
+| name                = New Clans - XTRO Periphery
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = Red Pins
+| pages               = 20
+| cover               = Franz Vohwinkel
+| interiorart         = 
+| illustrations       = Franz Vohwinkel <br> Matt Plog <br> David R. Deitrick <br> Duane Loose <br> Doug Chaffee <br> Justin Nelson <br> Alex Iglesias
+| publisher           = 
+| productioncode      = [https://drive.google.com/file/d/1hawtBqKlF9dUbnO3Cx31GLYaNz19FhUH/view?usp=drive_link TRO Download Link]
+| year                = December 12th, 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Battle Armor <br> Combat Vehicles <br> Aerospace Fighters <br> Small Craft <br> BattleMechs
+| era                 = Dark Age Era
+| timeline            = 3145
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''New Clans - XTRO Periphery''' (abbreviated '''NW:XTROP''') is in-universe intelligence report of unique units created by factions of the Periphery and Clan.
+
+==='''Introduction by the Author'''===
+''This book is intended as a fictitious companion to the official products of the 3145 period, exploring an alternative setting from canon products. Readers may choose to completely ignore or use selected portions of this product for their personal use. The Retrotech or Primitive units within were created with the construction rules found in Jihad Secrets: The Blake Documents, while Battlearmor, ‘Mech, and AeroSpace units were created with the construction rules found in TechManual. Rules for using these units in game play are found in Total Warfare.''
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1hawtBqKlF9dUbnO3Cx31GLYaNz19FhUH/view?usp=drive_link TRO Book download Link for file]<br>
+
+==<u>Canonicity</u>==
+Units feature are non-canon, images of the units are canon.
+
+==Contents==
+*Credits
+*;<u>''Battle Armor''</u> :''Saboteur'' Light Battle Armor<br>''Templar Mk. II'' Medium Battle Armor
+*;''<u>Combat Vehicles</u>'' :CU-7 ''Cucurum'' Attack Helicopter<br>HWH-12 ''Howdah'' Light Infantry Transport<br>RM-1 ''Ram'' Light Tank<br>RDW-9 ''Raider'' WiGE APC
+*;<u>BattleMech units</u> :LDT-X ''Brigand-X'' Light 'Mech<br>LIB-0 ''Liberator'' Medium 'Mech<br>RGK-C(P) ''Green Knight'' Heavy 'Mech<br>MOR-S ''Mortis'' Assault 'Mech
+*;<u>Aerospace Units</u> :PV-4(P) ''Privateer'' Primitive Light Aerospace Fighter<br>NKE-01(P) ''Nike'' Primitive Medium Aerospace Fighters<br>WK-1 ''Winged Knight'' Heavy Aerospace Fighters<br>ARG-O ''Argus'' Observation Small Craft<br>BGH-01 ''Bridgehead'' Small Craft
+*New Technologies
+*Record Sheets
+
+==<u>Notes</u>==
+*As of this writing, there are no record sheets for this book.
+
+==References==
+<references />
+[[Category:Fan Technical Readouts|New Clans]]
+[[Category:Works by Red Pins|New Clans]]

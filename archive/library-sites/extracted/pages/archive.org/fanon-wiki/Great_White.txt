@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Great_White
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-07-17T01:45:34Z)
+TITLE: Great White
+
+{{SarnaFanon}}
+{{InfoBoxWarShip
+| image = [[File:Lola I-II.jpg|250px]]
+| name = ZSS ''Great White''
+| manufacturer = [[Blue Nose Clipperships]]
+| Use = Destroyer
+| Tech Base = [[Star League]]
+| Cost = 1,904,956,000 C-bills
+| Introduced = [[2622]]
+| Mass = 680,000
+| Length = 626m
+| Sail Diameter = 1000m
+| Fuel = 2180 tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 14
+| LF Battery = No
+| Armament = 16 x [[NL55]]s <br> 2 x [[NL45]]s <br> 16 x [[NAC/10]]s <br> 6 x [[Barracuda]]s
+| Armor = Standard Armor
+| DropShip Capacity = 0
+| Crew = 244
+| Grav Decks = 0
+| Escape Pods/Life Boats = 20/
+| Heat Sinks = 1,632 [[Heat Sink]]s
+| Structural Integrity = 50
+| BV (1.0) = 59,510
+| BV (2.0) = ???
+}}
+
+
+
+==Description==
+
+Built by [[Blue Nose Clipperships]] of the [[Star League]], in [[2990]] the Great White was crippled by a rogue asteroid that heavily damaged the ship's K-F coils. Eve
+
+==Armament==
+The Great White is armed like a standard Eagle frigate, but replaces eight of its [[Naval Laser]]s with five [[NPPC]]s.
+
+==Cargo==
+
+Configured as standard except for six additional fighter bays, and two hundred tons extra fuel capacity to aid in independent operations.
+
+==Variants==
+
+The Great White is a unique vessel, and as such has no variants.
+==References==
+<references />
+
+
+[[Category:WarShipsCustom]]
+[[Category:Large WarShips]]

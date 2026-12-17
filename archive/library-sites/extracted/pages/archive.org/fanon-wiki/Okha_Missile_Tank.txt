@@ -1,0 +1,96 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Okha_Missile_Tank
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-27T04:20:14Z)
+TITLE: Okha Missile Tank
+
+[[File:Ohka Missile Tank (By Doug Chaffee & Chris Lewis).png|thumb|right|350px]]
+{{InfoBoxCombatVehicleCustom
+| image = 
+| name = <u>'''''Okha'' Missile Tank'''</u>
+| designer = Vallas
+| manufacturer = Luthien Armor Works<br>[[Draconis Combine]]
+| Mission = Fire Support Combat Vehicle <br>Militia Vehicle <br> Garrison Vehicle 
+| Type = Tracked
+| Cost = 468,000 C-Bills
+| mass = 30 tons
+| armor = [[Standard Armor]] <br> <u>Front</u>: 20<br> <u>Sides</u>: 17<br> <u>Turret</u>: 20<br> <u>Back</u>: 14
+| engine = [[ICE]] <br> Heat Sinks: 10 (Single)
+| speed = 54.0 km/h (Cruise) <br> 86.4 km/h (Flank)
+| Crew = 3
+| armament = <u>'''Weapons List'''</u>
+*1 x [[MRM|Medium Missile Launcher 20]]
+| BV (1.0) = ???
+| BV (2.0) = 477<ref>[https://forums.spacebattles.com/threads/if-we-turn-to-dust-battletech-si-complete.745945/page-3#post-57254263 SpaceBattles Forums story,  If We Turn To Dust's TRO: 3024]</ref>
+}}
+
+==<u>Description</u>==
+The '''''Okha'' Missile Tank''' was commissioned from Luthien Armor Works within a week of the surrender of the [[Capellan Confederation]] to the armies of the Federated Suns. [[Coordinator]] Takashi Kurita feared the results of adding the Confederation's industry and soldiers to the arsenals of the hated Davions, and began a buildup aimed at preventing the legions of the AFFS from simply rolling over the armies of the Dragon by weight of numbers.<br>
+
+As such the need was for a combat unit with enough effectiveness to be at least a useful adjunct to real fighting power, and an absolute maximum ease and speed of production. Luthien Armor Works delivered exactly what was asked of them - a light tank so minimalist that even the guidance packages were omitted from its main weapons.<br>
+
+----
+''Okha'' was conceived by the fan writer, Vallas for his duology of fan stories [[Tell The World That We Tried]] and [[If We Turn To Dust]].  He featured it in story's own [[Technical Readout: 3024 Tell The World That We Tried]].  The setting where technology advanced slightly quicker than in [[Canon]] thanks to the duology heroine recovering them. 
+
+----
+===<u>Deployment</u>===
+The 'Supported BattleMech Regiment' model Takashi Kurita's reforms pushed through across the DCMS permanently matched each 'mech regiment with an aerospace wing, a regiment of conventional frontline combat vehicles, three regiments of ''Ohkas'' and related derivatives, four battalions of conventional aircraft, and five regiments of foot infantry. Within five years, only a handful of regiments in the most secure backwaters of the Pesht District remained unconverted, and 'independent planetary militias' were beginning to appear equipped with the new tanks.
+
+The [[Free Worlds League]], at that point allied with the Combine, purchased several regiments of LRM-equipped ''Momobana'' tanks to evaluate their suitability for licensing, but they added considerable luxuries, like full-featured electronic suites, before putting them into service.
+
+==<u>Armament & Equipment</u>==
+
+The ''Ohka'' combines adequate mobility, a substantial number of missile tubes, and five and a half tons of standard armor, while being simple enough to build in converted tractor factories. Its tracks and steering are controlled with manual clutch-tillers, its turret-laying gear is adapted from a popular model of lawnmower, and its search sensors consist of the gunner-commander lifting his head above the turret hatch to locate a target and manually directing the narrow-focus targeting sensors in the correct direction. It is in every sense an expendable unit, down to the conscripts that man it - but in the right place and the right time, an ''Ohka'' can do tremendous damage. 
+
+Best known of the family of ''Ohka'', featuring the new a turret mounted [[MRM|Medium Range Missile Launcher]] with twenty tubes, feed with 12 rounds of ammo. 
+
+==<u>Variants</u>==
+; <u>''Okha'' Missile Tank, the "Momobana" (LRM)</u> :  This variant has the turret mounted weapon featuring a singular 15 tube LRM launcher and pair of Machine Guns split between the turret and front, BV2: 873. C-Bill: 1,733,600
+
+; <u>''Okha'' Missile Tank, the ''Ume AD'' (AA)</u> :  Mounting a single Autocannon 2 in the turret and a Machine Gun mounted forwards, with half ton of ammo for MG and 45 rounds for AC/2. BV2: 369
+
+; <u>''Okha'' Missile Tank, the ''Yanagi'' (Command)</u> : Light Mobile HQ vehicle, with single ton of communication gear for basic battlefield coordination. The Vehicle features pair of [[SRM|Six-Tubed Short Range Missile Launchers]] in the turret, with single ton of 15 rounds of ammo for both launchers:  BV2: 479
+
+; <u>''Okha'' Missile Tank, the ''Kashi'' (Artillery)</u> : Basic mobile artillery vehicle, designed haul a forward mounted Thumper Artillery Gun with two tons of ammunition for 40 rounds. Considerably slower than other variants of the ''Okha'' moving barely at maximum speed of 32 Kph. The vehicle was not terribly popular with FedSuns military having captured the factory preferring the vehicle towed Thumper over this vehicle mounted example.  BV2: 288
+
+==<u>Technical Information</u>==
+*Availability: [[Succession Wars Era|Late Succession Wars Era]]
+*Tech Rating: D/X-X-E-A
+*Total Cost: 468,000 C-Bills
+*Battle Value: 447
+
+==<u>Notes</u>==
+*Image Used is composite of ''Korvic'' Tank and the ''Harrasser'' Hover Tank.
+*The Technical available of this unit and it's variants by 3024, however some technology including MRM launcher did not appear until 3060s at most.  Should someone use the [[MegaMek]] file, remember to list this as unofficial/custom and set the year as far out as possible to avoid it not being playable.
+*Battle Value of this vehicle and it's variants differ due to the differences in builder programs used.  Wiki used the [[MegaMek|MegaMek Lab]] program and older [[Solaris Skunkworks]] was used to make this vehicle.  The files used to make them were unavailable, so the MegaMek Lab was used in it's place which is currently the most update file available.
+
+==<u>Downloads</u>==
+*[https://drive.google.com/file/d/14Upr-Uluf9FSYRDqlbs2ok1j6wMgsjMG/view?usp=drive_link Record Sheet for the ''Okha'' Missile Tank (MRM)]
+*[https://drive.google.com/file/d/1kyjjvLFcsy-runKZAoskpeNjMy1u5dNh/view?usp=drive_link Alpha Strike Data Card PDF for the ''Okha'' Missile Tank (MRM)]
+*[https://drive.google.com/file/d/1NZZ9Hm_yyfKFEPB--4MCfo7yhzRTIOJa/view?usp=drive_link MegaMek file for the ''Okha'' Missile Tank (MRM)]
+
+*[https://drive.google.com/file/d/1r2mfeOJS8lj0WizmIcb8R71g78RZ3a59/view?usp=drive_link Record Sheet for the ''Okha'' Missile Tank (LRM)]
+*[https://drive.google.com/file/d/1lZ71Ktt-G7ECqwGwyE-05G4KXx8Xh2xX/view?usp=drive_link Alpha Strike Data Card PDF for the ''Okha'' Missile Tank (LRM)]
+*[https://drive.google.com/file/d/1I8cl0IF3qGpOBaWboVI8O_U4gwl2K_3F/view?usp=drive_link MegaMek file for the ''Okha'' Missile Tank (LRM)]
+
+*[https://drive.google.com/file/d/15JWI9FFONrGZYBhTJhZsgAYFg9vNCBDW/view?usp=drive_link Record Sheet for the ''Okha'' Missile Tank(AA)]
+*[https://drive.google.com/file/d/1STf25DcPTJFAlKLkkm2_kcQogcNOQEib/view?usp=drive_link Alpha Strike Data Card PDF for the ''Okha'' Missile Tank (AA)]
+*[https://drive.google.com/file/d/1pSiPcLvIF7GF0ZKVE2y2f5OeSlAYv15W/view?usp=drive_link MegaMek file for the ''Okha'' Missile Tank (AA)]
+
+*[https://drive.google.com/file/d/1IGETgTlFO7N8sa5w7c6YuRlQyrjXk5S4/view?usp=drive_link Alpha Strike Data Card PDF for the ''Okha'' Missile Tank (Command)]
+*[https://drive.google.com/file/d/1fcT6dQi-YjQTiJvwutHgfrRMbBwzReic/view?usp=drive_link Record Sheet for the ''Okha'' Missile Tank (Command)]
+*[https://drive.google.com/file/d/14Ah1SK3OVMTbwfcv38C8GZvY47thGZY0/view?usp=drive_link MegaMek file for the ''Okha'' Missile Tank (Command)]
+
+*[https://drive.google.com/file/d/1zeg2VDZBZRtPwK453S5ANbUaBX2UXdoU/view?usp=drive_link Record Sheet for the ''Okha'' Missile Tank (Artillery)]
+*[https://drive.google.com/file/d/1Pp4Zx1tVNYoLRGeUmtEYcPBwZva1BTp7/view?usp=drive_link Alpha Strike Data Card PDF for the ''Okha'' Missile Tank (Artillery)]
+*[https://drive.google.com/file/d/1XUqytLM_lFXJOOuERGNK3rGn-tXiWQ1g/view?usp=drive_link MegaMek file for the ''Okha'' Missile Tank (Artillery)]
+
+==<u>References</u>==
+<references />
+
+==Bibliography==
+*[[Technical Readout: 3024 Tell The World That We Tried]]
+*[[Tell The World That We Tried]] (Fan Story)
+*[[If We Turn To Dust]] (Fan Story)
+
+[[Category:Combat VehiclesCustom|Okha]]
+[[Category:Tell The World That We Tried AU|Okha]]
+[[Category:Works by Valles|Okha]]

@@ -1,0 +1,70 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Steinerpanzer_A7_(Combat_Vehicle)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-05-22T20:14:06Z)
+TITLE: Steinerpanzer A7 (Combat Vehicle)
+
+[[File:Steinerpanzer A7 Combat Vehicle - by AsbestosFlamingo.jpg|frameless|right|450px]]
+{{InfoBoxCombatVehicleCustom
+| image = 
+| name = <u>'''''Steinerpanzer'' A7 Combat Vehicle'''</u>
+| designer = AsbestosFlamingo
+| manufacturer = Defiance Industries<br>[[Lyran Commonwealth]]
+| Mission = Fire Support Combat Vehicle <br>Militia Vehicle <br> Social General's private security vehicle
+| Type = Tracked
+| Cost = 86,922,150 C-Bills!!!
+| mass = 90 tons
+| armor = [[Heavy Ferro-Fibrous]] <br> <u>Front</u>: 106<br> <u>Sides</u>: 86<br> <u>Back</u>: 69
+| engine = [[XXL Fusion Engine]] <br> Heat Sinks: 20 (Double)
+| speed = 43.2 kph (Cruise) <br> 64.8 kph (Flank)
+| Crew = 3
+| armament = <u>'''Weapons List'''</u>
+*1 x [[Heavy Gauss Rifle]]
+*6 x [[Heavy Machine Guns]]
+| BV (1.0) = ???
+| BV (2.0) = 1,771<br>Role: Juggernaut
+}}
+
+==<u>Description</u>==
+''Steinerpanzer'' A7 Combat Vehicle, latest offering by Defiance Industries.<br>It is intended to support militia forces, while surviving long enough for reinforcements to arrive.
+
+----
+''Steinerpanzer's'' art and was designed by AsbestosFlamingo and posted on Reddit and pixiv. This is done as functional but written with humoristic overtones.
+
+----
+===<u>Manufacturer Introduction</u>===
+''""Ja. As per request, we put all our biggest loons in a separate department. Nein, I have no idea why they named themselves Spezialsonderforschungsabteilung Ludwig. Nein, I have no intent to ask. Be glad that they are now contained."''<br><br>''"Our plucky test driver and our brilliant chief junior researcher proudly present the latest and the greatest in the Lyran [[armor]] development: The Steinerpanzerwagen!"''
+
+''"This cutting edge Defiance technology now allows you to equip your planetary militia with a true wall of Steiner steel! Looks fetching on any military parade! Order now and receive a bonus year long supply of spare parts!"''<br><br>''""Nein, nein und NEIN! I will not forward this to the marketing! What sales potential? We are Defiance Industries, not Quickscell!""''
+
+==<u>Armament & Equipment</u>==
+The Steinerpanzer is intended for supporting planetary militias, while not frontline vehicle it meant to be withstand heavy assault while providing fire support.  Powered by a 360-rated Extra-extralight engine, expensive but light powerplanet allows vehicle to carry significant firepower, armor and gives the vehicle means of moving at a modest speed.   
+[[File:Steinerpanzer A7 TRO Profile - AsbestosFlamingo.jpg|thumb|Top Secret Breakdown on the Vehicle!]]
+The vehicle's hull is armored with 17.5 tons of Heavy Ferro-Fiborus armor, with extra armor place in front of the turretless vehicle. To add to it's robustness in combat, the vehicle was fitted with a 
+[[Armored Motive System]] which allows the vehicle to remain mobile design taking critical damage.  
+
+The ''Steinerpanzer's'' primary anti-weapon is armed with a forward mounted Defiance Hammerfist Heavy Gauss Rifle, with 4 tons of ammunition.  For anti-infantry weaponry, the vehicle has pair of Heavy Machine Guns mounted each of it's side and rear flanks. A single ton ammunition has placed in the center chassis for the Heavy Machine Guns.
+
+==<u>Technical Information</u>==
+*Availability: [[Dark Age Era|Late Dark Age Era]]
+*Tech Rating: F/X-X-X-E
+*Total Cost: 86,922,150 C-Bills
+*Battle Value: 1,771
+*Advanced Technology
+
+==<u>Design Quirks</u>==
+*Trailer Hitch
+*Hard to Pilot
+*Poor Performance
+
+==<u>Notes</u>==
+*; Design Note : ''Steinerpanzer'' A7 Combat Vehicle was originally posed on Reddit as more as a humoristic meme, but still function if not extremely expensive combat vehicle.
+
+==<u>Downloads</u>==
+*[https://drive.google.com/file/d/1oV2fKJ1A9qTTtykD-liXc4mXu2q2_5D_/view?usp=drive_link MegaMek File for the Steinerpanzer A7 Combat Vehicle]
+*[https://drive.google.com/file/d/14Upr-Uluf9FSYRDqlbs2ok1j6wMgsjMG/view?usp=drive_link Record Sheet for the Steinerpanzer A7 Combat Vehicle]
+
+==<u>External Link</u>==
+*[https://www.pixiv.net/en/artworks/144984268 Pixiv art page fr the Steinerpanzer]
+*[https://www.reddit.com/r/battletech/comments/1the19w/der_steinerpanzer/ Reddit Page for the Steinerpanzer]
+
+[[Category:Combat VehiclesCustom|Steinerpanzer]]
+[[Category:Works by AsbestosFlamingo|Steinerpanzer]]

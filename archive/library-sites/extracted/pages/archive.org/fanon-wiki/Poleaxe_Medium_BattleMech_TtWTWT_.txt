@@ -1,0 +1,61 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Poleaxe_Medium_BattleMech_(TtWTWT)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-11-27T04:21:02Z)
+TITLE: Poleaxe Medium BattleMech (TtWTWT)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Poleaxe BattleMech (Blender Art).png|226px]]
+| name = <u>''Poleaxe''</u>
+| designer = Valles
+| manufacturer = Kallon Industries
+| year of production = 3021
+| model = POL-4X
+| class = Medium
+| mass = 55 tons
+| chassis = Earthwerk GRF Standard
+| armor = <u>Kallon GuardStar Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 28/7<br> <u>R/L Torso (Rear)</u> 20/6<br> <u>R/L Arm</u>: 18<br> <u>R/L Leg</u>: 26<br>
+| engine = Core Tek 275 Fusion Engine
+| speed = <u>Regular & TSM Speeds</u><br>Cruise Speed: 54.0 km/h (64.8 km/h)<br>Flank Speed: 86.4 km/h (97.2 km/h)
+| jumpjets = Rawlings 55<br>Jump Capacity: 150 meters
+| armament =
+*1x[[Large Laser]]
+*2x[[Medium Laser]]s
+*2x[[Small Laser]]s
+*1xMace (Melee Weapon) 
+| BV (1.0) = 
+| BV (2.0) = 1,373
+}}
+
+==<u>Description</u>==
+In 3021, one of the first orders of business for the newly formed alliance between the Federated Suns and Lyran Commonwealth was to sit the finest minds available to Defiance Industries of Hesperus, Kallon Technologies, the University of Donegal, and the New Avalon Institute of Science down together in the same room to examine the question of providing both involved states with a Battlemech that would finally address the 'point blank' combat niche that had become increasingly common throughout the Succession Wars.<br> 
+
+The difference in available tools and technology between the participating states would lead to the adoption of two different designs, but many techniques and much institutional knowledge was shared between the participants to make the machine that the Sian Division troops who were issued the first prototypes would dub, with backhanded but genuine respect, ''The Davion Justice Device''.<br>
+
+This design uses [[experimental technology]] for this era due to the Mace & [[TSM]]. 
+
+The Mech design was created by [[category:Works by Vallos|Vallos]] for his fan story ''[[Tell The World That We Tried]]''.  The settle during the late [[Succession Wars Era]], introduced new designs as well change events which saw couple newer technologies introduced.
+
+==<u>Armament and Equipment</u>==
+The ''Poleaxe'' was deliberately designed as a high performance, difficult-to-handle specialist. Based on a Defiance-designed adaptation of the long serving ''Griffin'' chassis, it was fitted with computer systems programmed by experts drawn from the massive UOD system, and myomers developed in the secure labs of [[NAIS]]. Kallon, long a leader in anti-aircraft platforms and technologies, had noted the vulnerability of its flagship products to close attack, and was delighted to provide production space at its Talon complex.<br>
+
+The resulting machine has a hundred and fifty meter jump range, and a top speed of a hundred kilometers per hour, and is armed with an array of lasers in three sizes and a heavily reinforced, weighted pole designed to be wielded in both of the mech's mighty [[battlefists]]. A single hit from the massive melee weapon was described by one test pilot with the onomatapeia 'Whackety-SPLAT' for its
+ability to dismember a decommissioned ''Phoenix Hawk'' in one messy blunt impact, a joke widely adopted by the ''Poleaxe's'' users as the type spread throughout the AFFS.<br>
+
+==<u>Notable Pilots</u>==
+During the last phase of an extended engagement on the planet Harpster, Leftenant Carlie Pinter found herself and her POL-4X separated from the rest of her lance by the surviving half of a ''Galedon Regulars'' company. With a damaged leg actuator slowing any attempt to retreat, Pinter charged her mech into close contact with the Combine battlemechs, crushing the chests of two ''Panthers'' in as many blows of her machine's club, and decapitating a ''Dragon'' with the third. The remaining three Combine mechwarriors poured the full power of their weapons into Pinter's already-battered Poleaxe and came within seconds of destroying it entirely, before she used a jump-jet assisted leap to pounce on one remaining target, and her lancemates arrived to direct their own weapons into her tormentors' rear armor.
+
+==<u>Technical Notes</u>==
+Total Cost: 6,132,782 C-Bills<br>
+Battle Value: 1,373<br>
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1QK-0omR5tk7nM_wV-BpnncHOEphBv5Tt/view?usp=drive_link Downloadable PDF Record Sheet for the ''Poleaxe'' Mech]<br>
+[https://drive.google.com/file/d/1-jb7faTOi-n4N4e80uh5yDub2WtulrN3/view?usp=drive_link Downloadable MegaMek File for the ''Poleaxe'' Mech]<br>
+
+==<u>Notes</u>==
+*The Poleaxe conceived by Vallos, while only being featured brief mention at end it's book.
+
+==References==
+<references/>
+[[Category:Works by Valles|Poleaxe, POL-4X]]
+[[Category:BattleMechsCustom|Poleaxe, POL-4X]]
+[[Category:Tell The World That We Tried AU|Poleaxe, POL-4X]]

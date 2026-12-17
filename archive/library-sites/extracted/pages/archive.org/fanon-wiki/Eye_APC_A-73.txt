@@ -1,0 +1,37 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Eye_APC_A-73
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2019-11-03T23:38:56Z)
+TITLE: Eye APC A-73
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+|name=Eye APC A-73
+|designer=[[Karagin]]
+|manufacturer=[[Armscor Inc]] 
+|Mission=Armored Personnel Carrier
+|Type=[[Hovercraft]]
+|mass=15 tons
+|armor=[[Ferro-Fibrous]] 
+|engine=65 Atlantis Light Fusion
+|speed=162.0 km/h
+|Crew=1
+|armament=
+*2x[[Streak SRM-2]]
+*2x[[ER Small Laser]]s
+|BV (1.0)=260
+}}
+
+==Description==
+Built as replacement for the aging [[A100 APC]], the ''A-73 Eye'' is better in all regards. It has more firepower, carries more troops and is slightly faster.
+
+The cost went up, but the gain is well worth the extra spent. Built to fight along side the infantry it carries, the Eye has seen action both against the Karagin and in putting down minor uprisings among Co-Alliance colonies and as well as use by mercenary units that operate in and around the Co-Alliance borders as well as the areas of her allies and enemies.
+
+==Armament==
+The ''A-73 Eye'' is very lightly armed, using speed as its primary defense. With two forward [[ER Small Laser]]s clearing out any opposition infantry, the craft uses a [[Streak SRM-2]] on either side, to discourage any larger threats from approaching while unloading its infantry cargo.
+
+==Variants==
+Several variants of the ''Eye'' are around and most are modified as needed by their crews.
+
+==References==
+*[[Eye APC A-73/TRO|TRO]]
+*[http://www.heavymetalpro.com/forums/viewtopic.php?t=14799 Heavy Metal forum]
+[[Category:Combat VehiclesCustom]]

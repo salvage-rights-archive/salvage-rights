@@ -1,0 +1,102 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/CYTM28
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-01-30T01:56:58Z)
+TITLE: CYTM28
+
+[[File:Can you tell me where we can start again (cover art) Chapter Art.jpg|thumb|173px]]
+=Chapter 28=
+==Can you tell me where can we start over?==
+'''Ioto Galactic Enterprises office'''<br>
+'''Gibbs, Federated Commonwealth'''<br>
+'''3055'''<br>
+
+----
+
+''"Thank you for seeing me, Mister Zuiderwyck, I know you're a very busy man." '' Elizabeth greeted the CEO of Ioto Galactic Enterprises with a smile and a curtsey.<br>
+
+''"Miss Ngo..or should I call you 'your grace'? Your visit wasn't predicted."''  Seamus Zuiderwyck gave her a short nod, ''"What is this about?"''<br>
+
+''"I understand you've been in talks with Di Tron, and with Krupp."'' she said, ''"Di Tron for a joint production project, and Krupp of Terra for specific tooling.  I believe the Krupp contract projects to be worth 117 billion kroner."''<br>
+
+''"You have good information."'' he looked like he bit into a sour melon.  ''"I must commend your corporate espionage people."''
+
+''"I'll tell them you said <u>hello</u>.  I'm going to offer you a better deal."'' she said.  ''"How does fifty three million Kroner sound?"''
+''
+"That...that's less than half!"'' he scoffs<br>
+
+''"Well, it comes with strings." ''she explained<br>
+
+''"What doesn't?  What are yours?"'' he asks her<br>
+
+''"I need to borrow some of your engineers to design a ship for me...and I will need to own the design when it's finished.  In exchange for that, my people will get both the Alarion and Gibbs KF core facilities operating at 110% of design efficiency by...oh, let's call it 3058."''<br>
+
+''"Krupp said they can do it by 3060."'' he said.<br>
+
+''"Yeah, well, they have to get permission from [[Comstar]]."'' she said, ''"I don't."''<br>
+
+''"How big a ship?"'' he inquired<br>
+
+''"Compact core, Three hundred fifty to five hundred thousand tons, no drop collars but a good-sized fighter or shuttle bay, uniform weapons suite."'' she explained, ''"The mission is space superiority and the tactical doctrine is to work in tandem with other vessels of the type, as well as supporting the coming RX-79 '''Fox''' class from the FedSuns member state or eventually as a support and escort for the Cruiser design you're working up with Di Tron."''<br>
+
+''"You want...a Warship??"''<br>
+
+''"I want the design for a Warship." ''she countered, ''"For which, I will take a loss to make sure you're able to put the warships you already have designs for into production two years ahead of their projected schedule."''<br>
+
+''"How...why??"'' he asked<br>
+
+''"Because His Majesty told me, if I can build it, I can use it."'' she told him.  ''"It is my intent to go after the Clans.  His majesty will lift the draft exemption I'm under and let me serve the nation. If I can build a black-naval unit to serve the nation with."''<br>
+
+''"So, like those [https://www.sarna.net/wiki/Sea_Skimmer Hydrofoils] on Skye then."'' he said.<br>
+
+''"Sir, If I wanted that, I already have it."'' she said, ''"I want there to be no question of the fitness of the force I build for the Realm."''<br>
+
+''"Half rights, not exclusive."'' He said, ''"Your puppet company or Ioto, and nobody else.  Agreeable?"''<br>
+
+''"Agreed."'' she shook his hand.  ''"Let's get the contracts written."''<br>
+-----
+
+'''[<u>...moments later after signing the contracts</u>]'''<br>
+
+''"...major hurdle isn't the cores. Though once we're done, they won't even be a concern, but the sublight drive engines."'' said Zuiderwyck<br>
+
+Elizabeth looked at the specs on the ''RX-78'', and shook her head.  ''"This is stupid."'' she said, ''"We can build that."''<br>
+
+''"What?"'' he explained with disbelief<br>
+
+''"I said, we can build that-or at least the thrust unit of equivalent mass with equal performance already, the technology isn't hard.  The requirements here, they're not that demanding."''<br>
+
+Seamus's eyes widened, ''"You're wrong."''<br>
+
+''"No..." ''she walked over to a wall, and took the picture off of it, then extracted an eyeliner pencil.  ''"Look, see?"'' she started writing equations on the wall, with a crude diagram.<br>  
+
+----
+F_{\text{thrust}}=g_{0}\cdot I_{\text{sp}}\cdot {\dot {m}},
+
+where:
+
+{\displaystyle F_{\text{thrust}}}F_{\text{thrust}} is the thrust obtained from the engine (newtons or pounds force),
+
+{\displaystyle g_{0}}g_{0} is the standard gravity, which is nominally the gravity at Earth's surface (m/s2 or ft/s2),
+
+{\displaystyle I_{\text{sp}}}I_{\text{sp}} is the specific impulse measured (seconds),
+
+{\displaystyle {\dot {m}}}{\dot {m}} is the mass flow rate of the expended propellant (kg/s or slugs/s)
+
+----
+
+''"Nuclear rocketry isn't new."'' she added, ''"We use the right alloys and materials already for dropship, shuttle, and aerospace fighter engines. The only real constraint is the size of your output versus the fuel consumption rate, which can be adjusted using linear magnetic fields as part of the containment structure like so..."''<br>
+
+She drew an image, ''"Which is how a [https://www.sarna.net/wiki/Mammoth Mammoth]'s engines work."''<br>
+
+''"Where did you learn this?" ''he asked.<br>
+
+''"Extension courses."'' Elizabeth stated.  ''"None of this should be hard to manufacture or procure. Certainly not on the scale it's needs and your engineers can do an even better job than I can. So I have to wonder if someone isn't sabotaging your progress."''<br>
+
+''"I'll sell you the contract if you can prove you can build those engines, Miss Ngo...beyond the theoretical."''<br>
+
+''"Okay...but how about this instead; We'll build the tooling for you to build the engines.  That way, I'm not in competition with any of my other customers."'' she said.
+
+-----
+
+'''[[CYTM27|Previous Chapter]]''' - [[Can you tell me where can we start over?|Return to Story Index]] - '''[[CYTM29|Next Chapter]]'''<br>
+[[Category:Can you tell me where can we start over? Chapters]]
+[[Category:Works by CannonShop]]

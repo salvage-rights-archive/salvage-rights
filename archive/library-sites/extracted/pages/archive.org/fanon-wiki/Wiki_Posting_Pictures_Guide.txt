@@ -1,0 +1,80 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Wiki_Posting_Pictures_Guide
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-03-28T02:51:13Z)
+TITLE: Wiki Posting Pictures Guide
+
+[[File:Wiki Posting Pictures Guide (Cover Art).png|frameless|right|400px]]
+=='''''<u>Overview</u>'''''==
+
+This article is intended as a guide for new and current users to refer to as in posting pictures on this wiki.
+
+*; Guide Lines : Pictures uploaded to the wiki should be relevant to the subject it represent with a need for it to be here.  Editors/posters/uploaders should try to use existing images already on the wiki first unless necessary need for it. Duplication existing images should not be happening. So please check categories of [[:Category: Images]] and it's up categories for desired images or use image and media icon on the editor ribbon.
+
+ <u>CRITICAL AWARENESS</u> : '' This article is not to stifle anyone's creativity, <u>this is protect us as a community</u>.  A lot of FANDOM wikis do not do copyright information on their images. While there not been reports of images being pulled down or wikis being shutdown.  We need to safeguard this place.''<br><br>''Take this to heart! Images belongs to someone, they could be a fan, just like YOU.  That said, note who made it, where you got it from.  Screen Grab, say where you got it.  It's your own work.  BE PROUD you made it.  Say who made it. Read guidelines below and it' will be OKAY.''
+
+=== '''<u>Copyright</u>''' ===
+
+The essentials, the wiki tries very hard to avoid getting trouble with copyright of Intellectual property owners of images.  
+
+This is strictly a <u>non-profit wiki</u>, a fan site.  Intended to celebrate [[BattleTech]] and it's related things.  That said, all pictures must post at best of the abilities of the poster/uploader/editor who created the art and list copyright status.
+
+Typically, pictures are notes as <nowiki>{{fairuse}}</nowiki> ''[https://en.wikipedia.org/wiki/Fair_use Fair Use], Fair use is a doctrine in United States law that permits limited use of copyrighted material without having to first acquire permission  from the copyright holder.''.  Means anything we post here, we declare that we don't own it, if they don't like what we are doing with this image and they contact us, we pull it off the wiki.   
+
+If image belongs to '''YOU''' (as you made it fully) or '''you got permission''' from the '''artist''' to post it here.  The image when uploaded will be listed in it's file as <nowiki>{{permission}}</nowiki>  
+
+<u>Image Notes</u>:  This section is intended to declare this why it was uploaded, it's for non-profit, we don't own it!  owners can ask us to remove it!  Additionally, we note what changes were made if you wish or know.
+
+=== '''<u>Things to Do when Uploading</u>''' ===
+
+So When you upload a file / image, remember one thing; Make sure you call it something unique or add Parentheses to file name; Example  GiantMech (MWO or MechWarrior Online Version) or Hunter Tank (HBS version).  
+
+=== <u>Steps of Adding a Picture</u> ===
+*Step 1 Open a Duplicate Tab to conduct a search, See '''Step 4''' for the reason.
+
+*Step 2 Go to the Right handside, under column "Tools"
+
+*Step 3 Use cursor and choose the "Upload File"
+
+*Step 4 Choose Name for File, remember use Parentheses if you need unique.  '''<u>Remember there likely duplicates of this picture if it's popular or a [[canon]] design people like making images of.</u>'''  Make sure to search first. It is recommended by Wiki editors to use the Search bar on top of the page. Search is defaulted to look for articles, so second step is necessary. After search shows results, select Multimedia tab which will show images vs articles.  Miraheze.org current code <u>is not setup to easily find images while creating wiki page.</u>
+
+*Step 5 Use the Template Listed below and customize it to use in there.  At bare minimum, make sure the <nowiki>{{fairuse}}</nowiki> is being applied to file!
+
+*Step 6 Click the "Save button on the bottom right of the screen.
+
+*Step 7 Once done, and uploaded add a Category to this. Categories are important to find on the wiki, FANDOM codes get errors or upset if there no category.<br>There is existing list of categories exclusive to pictures, so it's easy to find them.  [[:Category:Fan_Art|Look in this category, for Fan Art]] and apply this to category.  If you know the artist's individual name (not the corporation who originally made it.) please add it. Sometimes this isn't done, but editors will try add it they can't figure it out later.  Add category for each writer or artist who works appear on this wiki.  
+
+*Step 8 Double Check the file info make sure there nothing wrong, you can still edit the text by click EDIT.
+
+*; Note : ''If there something wrong with the image or you wish to update it.  You can click up near bottom of the page where it will allow you remove or upload new version of the image.  Please don't delete unless you have to unless there really wrong with it.''
+
+----
+
+==='''Template'''===
+<pre>
+=== <u>Overview</u> ===
+{{Image summary
+| summary = (Name of Image)/Whatever is in it
+| artist = Who made it or organization
+| source = Where you got it from
+| licensing = fair use
+}}
+----
+{{fairuse}} <---This is a how it's image status applied.
+or 
+{{permission}} <----Use THIS one if someone told you it's OKAY to use this, they own it and made it or it's YOURS.
+
+===<u>Image Note</u>===
+*Image was uploaded for purposes of representation stories/fan made related subjects on the wiki. The Wiki does not own this image and it is subjected of being removed at the request of the current IP owner and publisher.
+
+*Image's texture was altered using free AI online program, imgkits.com with added missiles and gun fire
+
+[[Category:Pictures of (Subject)|Subject name]]
+[[Category:Works by (Artist's Name)]]
+</pre>
+
+----
+
+===<u>Notes</u>===
+* This article is not to stifle anyone's creativity, <u>this is protect us as a community</u>.  A lot of FANDOM wikis do not do copyright information on their images. While there not been reports of being pulled images or wikis being shutdown.  We need to safeguard this place.<br><br>''Take this to heart images belongs to someone, they could be a fan, just like YOU.  That said, note who made it, where you got it from.  Screen Grab, say where you got it.  It's your own work.  BE PROUD you made it.  Say who made it. 
+
+----
+[[Category:Wiki Reference|Picture Guide]]

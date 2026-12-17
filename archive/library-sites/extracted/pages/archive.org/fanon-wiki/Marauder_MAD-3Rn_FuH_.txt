@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Marauder_MAD-3Rn_(FuH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-05-13T18:42:07Z)
+TITLE: Marauder MAD-3Rn (FuH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Marauder (MWO Davion Guard - Bad weather).jpg‎‎|226px]]
+| name = Marauder
+| designer = evilauthor
+| manufacturer = General Motors
+| year of production = 
+| model = MAD-3Rn
+| class = Heavy
+| mass = 75 tons
+| chassis = GM Marauder Standard
+| armor = Valiant Lamellor Standard Armor<br><u>Armor Layout</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 35/10<br> <u>R/L Torso (Rear)</u> 17/8<br> <u>R/L Arm</u>: 22<br> <u>R/L Leg</u>: 18<br>
+| engine = Leenex 60 Fusion Engine
+| speed = 64.8 km/h
+| jumpjets = 
+| armament =
+*2x[[Particle Projector Cannon]]s
+*2x[[Medium Laser]]s
+*1x[[Autocannon|Class 5 Autocannon (AC/5)]]
+| BV (1.0) = 
+| BV (2.0) = Unspecified<ref>[https://forums.spacebattles.com/threads/battletech-fighting-uphill.956044/post-77808484 SpaceBattles.com - BattleTech Thread -  Marauder MAD-3Rn (Fighting Up AU) - BattleMech design]</ref>
+}}
+
+==Description==
+A refit of the popular, the ''Marauder'', the MAD-3R was mainstain of the [[Star League]] Regular army.  However, technology has marched on the Inner Sphere, leading to old classics being refitted to compete with the time.
+
+This [[advanced technology]] variant of the canon design was created by [[category:Works by evilauthor|evilauthor]] for his fan story ''[[Fighting Uphill]]''. His setting would allow higher technologies to be developed during the brutal [[Succession Wars Era]].
+
+==Armament and Equipment==
+Still powered by a Vhar 300-Rated Fusion Engine, the MAD-3Rn, has mixture of single and double strength [[Heat Sinks]], with 12 standard, and 4 Double using common adapters found in the 31st Century. It's hull is protected by 11.50 tons of Standard grade Armor, However refitters choose to give an usual layout heavier armor on it's arms than it's legs. 
+
+Like the classic MAD-3R, the 3Rn still houses PPC and Medium Laser in each of it's arms, while housing a classic Class 5 Autocannon in it's right torso, while housing ton of ammo in it's left.
+
+==Notes==
+*In Fighting UpHill, famous MechWarrior Natasha Kerensky would purchase the kit to refit her Star League "dumbdowned" version of the MAD-3R to a 3Rn since the ''Wolf's Dragoons'' were largely ignorant of the setting's advance technology being employed by the [[Inner Sphere]].
+
+==References==
+<references/>
+[[Category:Works by evilauthor]]
+[[Category:BattleMechsCustom]]
+[[Category:Fighting Uphill AU]]

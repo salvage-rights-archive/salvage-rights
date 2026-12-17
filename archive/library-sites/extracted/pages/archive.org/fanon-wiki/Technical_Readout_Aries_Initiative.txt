@@ -1,0 +1,73 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_Aries_Initiative
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-09-19T01:58:35Z)
+TITLE: Technical Readout: Aries Initiative
+
+{{InfoBoxProduct
+| image               = TRO Aries Initiative (Cover).jpg|300px
+| name                = Technical Readout: Aries Initiative
+| type                = Technical Readout
+| author              = 
+| development         = Derek King
+| primarywriting      = Derek King<br>Dave Queenan<br>John Blair<br><br>Luis Henrique<br>Couto Barbosa<br>Richard Jensen<br>Ross Hines<br>Tim Cooper<br>Todd Farnholtz
+| pages               = 124 
+| cover               = Austin Thompson<br>Raymond White
+| interiorart         = Austin Geiger<br>Ben Myers<br>Dale Eadeh<br>Marko Steffensen<br>Matthew Plog<br>Raymond White<br>Stephen Huda<br>Tim Cooper
+| illustrations       = 
+| publisher           = Derek King
+| productioncode      = Links
+*[https://www.dropbox.com/s/4e052njesbdjevd/Aries%20Initiative%20TRO%20%26%20Record%20Sheets.zip?dl=0&file_subpath=%2FTechnical+Readout+-+Aries+Initiative+Revised.pdf DropBox for the TRO Download Link]
+*[https://www.dropbox.com/s/4e052njesbdjevd/Aries%20Initiative%20TRO%20%26%20Record%20Sheets.zip?dl=0&file_subpath=%2FRecord+Sheets+-+Aries+Initiative.pdf Dropbox Link for the Record Sheet Book]
+| year                = September 18th, 2022
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Combat Vehicles<br>AeroSpace Fighters<br>BattleMechs
+| era                 = [[Dark Age Era|Alternate Dark Age Era]]
+| timeline            = 3149
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+=<u>'''Description'''</u>=
+'''Technical Readout: Aries Initiative''' (abbreviated '''TRO: AI'''), is a fan produced TRO created by owner of [https://ariesgamesandminis.com/index.php/technical-readout-aries-initiative.html Aries Miniatures], Derek King, whom front the project out pocket. The book is written like other Technical Readouts, comes in the form a military report of various [[units]] being fielded by Clans and Great Houses of the [[Inner Sphere]] to the current sitting [[Exarch]] of the [[Republic of the Sphere]], Devlin Stone in 3149.<br>
+
+This book features variants of existing designs and all-new units produced during the [[Dark Age Era]] these include;Combat Vehicles, BattleMechs/OmniMechs, and Aerospace Fighters.<br>
+
+Addition to the Technical Readout, the book comes as zip file which has a full Record Sheet book which includes sheets for all designs and variants featured in the book as well.
+
+The book was first published in September, 2022 and initially launch of the project on the Battletech.com/Forums in 2015.<ref>[https://bg.battletech.com/forums/fan-fiction/aries-games-miniatures-technical-readout/msg1038554/#msg1038554 TRO: Aries Initiative announced and initially updates when it was released seven years after project began.]</ref> 
+
+==<u>'''Canonicity'''</u>==
+In Battletech [[canon]] history, up til Dark Age Era (3085-3149), where in addition to [[Gray Monday]], the blackout of the [[HPG Network]] of Inner Sphere and its sequence events of all factions rearming from their nearly seventy years of peace, the unique moment of the return of the [[Clans]] of the Homeworlds.  In canon, Homeworld Clans have cut themselves off from the Inner Sphere due to fear loss of their cultural uniqueness and to recover from violent civil war known by only Clans themselves as [[Wars of Reaving]]. 
+
+==<u>'''Contents'''</u>==
+*Introduction
+===<u>'''Inner Sphere'''</u>===
+'''''Combat Vehicles'''''<br>Tobrok<br>Medium LRM Carrier
+
+'''''BattleMechs'''''<br>Ostrichmech OST-R<br>Varhunter VHR-2R<br>UrbanMech “Crossfire” UM-R63-CF<br>Kestrel KSL-X1<br>Impaler VMP-1X<br>Karura KAU-5RA<br>Hai<br>Ghostmaker TRG-X5
+
+'''''AeroSpace Fighters'''''<br>Taiyo TY-0<br>Jungjaein JNG-JY1N<br>Phantasm II PHN-T3<br>Befriare BFR-1E<br>Chordeilinae CHR-D3A<br>Hurricane HUR-1D
+
+===<u>The Clans</u>===
+'''''Combat Vehicles'''''<br>Trialist<br>Zoomer<br>Kefira<br>Edo-wa<br>Naja<br>Telipa<br>Dugite
+
+'''''BattleMechs'''''<br>Boyyi<br>Sidewinder<br>Tocho<br>Krait<br>Mingan<br>Pit Viper<br>Björn<br>Tau<br>Mikasi<br>Sköll<br>Suski<br>Taipan<br>Wulfgar<br>Gryphon<br>Tora<br>Italipas<br>Black Mamba<br>Haider<br>Canis III<br>Sobek<br>Pantaleon<br>Attor<br>Banshee IIC<br>Aries<br>Siorc Wolf
+
+'''''AeroSpace Fighters'''''<br>Aether<br>Themis<br>Shield Thane<br>Ckirihki<br>Boar<br>Shiku<br>Savior SVR-77J<br>Corona<br>Habu
+
+==<u>Notes</u>==
+*Derek King would front this initiative and ultimately fund the project.
+
+==<u>External Links</u>==
+*[https://ariesgamesandminis.com/index.php/technical-readout-aries-initiative.html Aries Miniatures Webpage for the combination of both Technical Readout & Record Sheets]
+ 
+
+==<u>Additional Download Links</u>==
+[https://drive.google.com/file/d/1Mkz2Mn96LfhCi-dkTdFquwwrn0B4DP0F/view?usp=sharing Wiki Cloud Download Link]
+
+==References==
+<references/>
+
+[[Category:Fan Technical Readouts|Aries Initiative]]
+[[Category:Works by Derek King|Aries Initiative]]

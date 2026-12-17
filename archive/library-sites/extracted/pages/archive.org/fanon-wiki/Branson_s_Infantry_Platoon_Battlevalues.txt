@@ -1,0 +1,90 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Branson's_Infantry_Platoon_Battlevalues
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T10:10:47Z)
+TITLE: Branson's Infantry Platoon Battlevalues
+
+{{SarnaFanon}}
+This might be Inaccurate by the newest rules.  If you find updated data - please feel free to update this list. 
+
+thanks!
+
+[[User:Dielgore|Dielgore]]
+
+
+Battle values for Infantry    
+
+
+=== Standard ===
+
+Jump Platoon:
+Move: 1/3
+-----------------------------------
+*Jump Platoon (Flamer) 51
+*Jump Platoon (Inferno) 71
+*Jump Platoon (Laser) 71
+*Jump Platoon (LRM) 87
+*Jump Platoon (MG) 62
+*Jump Platoon (Rifle) 46
+*Jump Platoon (SRM) 71
+
+Ground Pounders:
+Move: 1/1
+-----------------------------------
+*Heavy Platoon (Flamer) 28
+*Heavy Platoon (Inferno) 60
+*Heavy Platoon (Laser) 37
+*Heavy Platoon (LRM) 56
+*Heavy Platoon (MG) 31
+*Heavy Platoon (Rifle) 23
+*Heavy Platoon (SRM) 60 
+
+
+===Mechanized===
+Mechanized Vehicle:
+
+4.5 ton tracked / hover / wheeled APC
+*Move: 8/12 (ICE)
+*1 Crew: 
+*12 points of BAR 10 Armor (3/2/2/2/3T)
+*1 platoon Infantry Bay
+
+-----------------------------------
+
+*Mechanized Platoon (Flamer) 35
+*Mechanized Platoon (Inferno) 70
+*Mechanized Platoon (Laser) 42
+*Mechanized Platoon (LRM) 75
+*Mechanized Platoon (MG) 39
+*Mechanized Platoon (Rifle) 28
+*Mechanized Platoon (SRM) 70
+
+
+===Clan Standard ===
+
+-----------------------------------
+*Clan Heavy Point (Flamer) 28
+*Clan Heavy Point (Inferno) 60
+*Clan Heavy Point (Laser) 37
+*Clan Heavy Point (LRM) 56
+*Clan Heavy Point (MG) 31
+*Clan Heavy Point (Rifle) 23
+*Clan Heavy Point (SRM) 60
+*Clan Jump Point (Flamer) 51
+*Clan Jump Point (Inferno) 71
+*Clan Jump Point (Laser) 71
+*Clan Jump Point (LRM) 87
+*Clan Jump Point (MG) 62
+*Clan Jump Point (Rifle) 46
+*Clan Jump Point (SRM) 71
+*Clan Mechanized Point (Flamer) 35
+*Clan Mechanized Point (Inferno) 70
+*Clan Mechanized Point (Laser) 42
+*Clan Mechanized Point (LRM) 75
+*Clan Mechanized Point (MG) 39
+*Clan Mechanized Point (Rifle) 28
+*Clan Mechanized Point (SRM) 70
+*Clan Motorized Point (Engineer) 28
+
+=== [[Battle Armor]] ===
+
+*[http://www.sarna.net/wiki/Category:Clan_Battle_Armor Clan Battle Armor]
+*[http://www.sarna.net/wiki/Category:Inner_Sphere_Battle_Armor Inner Sphere Battle Armor]

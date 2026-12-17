@@ -1,0 +1,76 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Marine_Titan_(Assault)_DropShip_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-03-04T23:27:39Z)
+TITLE: Marine Titan (Assault) DropShip FCBC
+
+[[File:Titan II DropShip (TRO Project Nelson).jpg|thumb|right|300px]]
+{{InfoBoxDropShipCustom
+| name = '''Marine Titan (Assault)'''
+| Designer = 2ndAcr
+| manufacturer = Terran Hegemony (Periphery) <br> 
+| Use = Assault Troop Transport <br> Fighter Carrier <br> Boarding Vessel
+| Type = Military Aerodyne
+| Tech Base = Inner Sphere (Standard) 
+| Introduced = 2787
+| Mass =  12,000 tons
+| Structural Integrity =18
+| Length = 250 meters
+| Width = 162 meters
+| Height = 47.2 meters
+| Drive System = GM 750-A12 Standard
+| Safe Thrust = 4
+| Maximum Thrust = 6
+| Fuel =  480 tons (14,400)
+| Burn Rate = 1.84 per burn day
+| Armament = 
+*6 x LRM-20s
+*8 x AC/20s 
+*22 x Large Pulse Lasers 
+*10 x Medium Pulse Lasers 
+| Armor = 78 tons ferro-aluminum  <br> '''Fore:''' 294 <br> '''Sides:''' 284 (Each) <br> '''Aft:''' 258
+| Crew = 7 officers <br> 23 enlisted/non-rated <br> 8 gunners <br> 54 bay personnel <br> 448 Marines
+| Passengers = None
+| Heat Sinks = 195 [390] (Double Heatsink)
+| BV (1.0) = ???
+| BV (2.0) = 8,520
+}}
+
+
+==Description==
+The ''Marine Titan''-Class Assault DropShip is modified [[Star League]] ''Titan''-Class Fighter Carrier repurposed for Marine troops.
+
+This vessel was created by 2ndAcr, which it first appeared in book of his [[Fate Can Be Cruel]] fan universe, the [[Hegemony AU]]. 
+
+==Weapons and Equipment==
+Retaining the original Fighter Carrier's speed and it's [[Aerospace Fighter]] compliment. Hegemony engineers expanded the ship's assault abilities at the cost of it's cargo.  The ship's armor protection is increased considerably, being able handle incoming fire as it closes in to deliver it's troop compliment to the target.  Most significant change is the ship's mission to carry trained marines, which are dispatched via the increase compliment [[small craft]]. Additionally the ship's speed would see increase of speed over the original ship's maximum factor 4 of speed.
+
+===Weapon Placement===
+*;Nose : 3 - LRM-20 Launcher (180 rounds) <br> 12 - Large Pulse Lasers <br> 3 - Class 20 Autocannons (150 rounds)
+
+*;Right Wing/Left Wing Arcs :  1 - LRM-20 Launcher (72 rounds) <br> 5 - Large & 4 - Medium Pulse Lasers <br> 2 - Class 20 Autocannons (100 rounds)
+
+*;Aft : 1 - LRM-20 Launcher (180 rounds) <br> 2 Large & 2 Medium Lasers <br> 1 - Class 20 Autocannons (50 rounds)
+
+*;Ammunition : 66 rounds of LRM 20 ammunition (11 tons) <br> 80 rounds of AC/20 ammunition (16 tons)
+
+==Cargo==
+*Bay 1:  Fight Bay (6)           3 Doors   
+*Bay 1:  Fight Bay (6)           3 Doors   
+*Bay 3:  Small Craft (6)         2 Doors   
+*Bay 4:  Cargo (753.0 tons)      0 Door 
+
+==Notes==
+*Tech Rating/Availability: E/X-F(F*)-D-D
+*Total Cost Per Ship : 791,493,120 C-bills
+
+==Image Note==
+*Image use is not canon image of the ''Marine Titan''-Class Assault DropShip. The vehicle is Aerodyne (Aircraft) style ship, which was drawn as a refit of the ''Titan'', which some resemblance.
+
+==References==
+<references />
+
+==External Links==
+*[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648770/#msg1648770 Original posting of Marine Titan-Class Assault DropShip on Bg.Battletech.com's forums]
+
+[[Category:Works by 2ndAcr]]
+[[Category:Hegemony AU]]
+[[Category:DropShipsCustom]]

@@ -1,0 +1,162 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/DaVDe28
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-19T22:07:35Z)
+TITLE: DaVDe28
+
+[[File:DaVinci's Devils AU (Cover Art).png|right|350px|link=DaVinci's Devils AU]]
+='''''[[DaVinci's Devils AU]]'''''=
+==- Chapter 28 – A Cursed Chalice -==
+'''<<[[DaVDe27|Previous Chapter]]''' - <u>[[DaVinci's Devils AU#Chapter_Links|Return to Story Index]]</u> - '''[[DaVDe29|Next Chapter]]>>'''<br>
+
+-----
+'''03/01/3088'''
+
+Battles once more raged around the last piece of sovereign Pleiades’ Confederation within the maelstrom of the Melian Frontier. Confederate ESA had been denied resupply as Pirate Gun Brigs and Blakist Fighters manned and unmanned enforced their blockade of Cordoba. Elsewhere the Confederate Fleet and their Cutters had better success, but Blakist ''Kuan-Ti ''Assault Dropships under Lady Aster’s Command remained a threat.
+
+There were no signals of Rhoda but that didn’t matter to Commander Philip de Luca. Now in command of the last four ''Vanguard Mark II'' Land-Air Mechs that had been sidelined when he was grounded and put in the brig. Three other remaining ''Vanguard'' AeroWarriors had been put on fighter duty providing air cover to ''[https://www.sarna.net/wiki/Pleiades_Hussars Pleaides’ Hussar]'' and [https://www.sarna.net/wiki/Pleiades_Lancers Lancer] Battlemechs.
+
+Those Battlemechs were mostly bare now, rarely venturing outside the City Gates. P-ESA heavy weapon ammunition and spare parts had dwindled to nearly nothing, but neither were the Blakists attacking the walls. They held a tight siege and blockade sending their drones to sniff out saboteurs while allies cleared militia holdouts on Melian worlds.
+
+Philip passed a line of trucks from the Militia Readiness Office distributing crates of AX-22 bullpup Assault Rifles and other small arms to Confederate Citizens along with refresher training. Blakist machines continued their robotic assault in the tunnels below stymied only by heavily motivated and armed Taurian Militiamen and ''P-ESA Armored Drop Troopers''. They could only do so if they had ammunition and even deep bunkers were not endless.
+
+They needed time and to disrupt the Word of Blake’s operations and for that he would have to commit the ultimate sacrilege, disabling or destroying a [[Hyperpulse Generator]] complex.
+
+The mission briefing room was grim with Judge Henry Mannson looming before the projectors as MechWarriors, Pilots, Aero-Warriors, Tank or Infantry Platoon Leaders, and a former RCEC Combat Engineer turned University Professor were gathered around the holotable. Lights dimmed as the holotable projected a wireframe model that gradually filled in with terrain details from archived and current observations until it was a miniature representation of Cordoba’s HPG complex.
+
+Judge Mansson took a step back from the table,  “Professor Abioye, would you please begin our briefing?”
+
+“Certainly, Your Honor. As you are all familiar, Cordoba’s HPG complex, like others throughout the Periphery is a large walled town, completely self-sufficient and built to endure harsh conditions. ComStar’s Security Office removed their heavy weapon turrets at the request of Maia years ago, but the walls remain and complicate our efforts to disable their network architecture.
+
+Presently it is occupied by The Word of Blake’s ‘White Command’ which according to Commander de Luca and others centers around this ''Midgard'' [[Superheavy Tank]].<br>
+Current reports show that most of the Blakist Battlemechs that escorted this vehicle across The Black Tundra have been pushed forward under their ‘Red Commander,’ a man named Rowan according to Commander de Luca.
+
+‘Red Command’ currently encircles our walls while ‘White Command’ engages our forces in the tunnels below the hills. However, electronic signals gathered from loyal ComStar Chancery Operatives in Cordoba City suggests that ‘White Command’ is using the HPG as a control node for the robots currently assaulting us in the tunnels. Something like an ersatz Direct Tactical Analysis Computer. Exactly how they are doing this is unknown but presumably Blakists know these systems well and possess appropriate technology.
+
+Disabling this system is thus key to reducing pressure on our defenders and giving Maia time to summon reinforcements to relieve the garrison.”
+
+A Tank Commander rose their hand, “But Professor how will we get past Red Command and their Robots?”
+
+Judge Mansson stepped forward again, “You don’t need to, Commander de Luca’s Land-Air Mechs will do the end run. We need to clear the way and let them get past Red Command.”
+
+The holotable zoomed out showing the area between Cordoba City and the HPG. Beside the hills where construction debris was piled up the approach was a flat one across the Sunrise gravel plains. Beneath it were a series of occupied partially or completely underground settlements linked to the tunnel network feeding into Cordoba City. RADAR and other contacts were visible from atop the Arcology so were marked in real time on the holographic relief map.
+
+“As you can see the Blakists are not trying to hide their numbers. They want us to know we are outnumbered. By opening the gates, we will draw them toward us and create a window for Commander de Luca to launch from the Castle Roof and make best speed to the HPG. Doing so will invite fighter cover so we will need to keep Spectral and Pirate Pilots occupied during this operation. With his speed there is nothing else in the Blakist’s inventory that could keep pace with his Vanguard LAM.”
+
+Once more the HPG complex map appeared in sharp relief exposing its’ many pieces of communications infrastructure and utilities plant, “White Command feels safe, they only have a few defenders on the HPG Complex walls occupying the old turret barbettes.
+
+They base heavy artillery and anti-air weapons there, but Commander de Luca insists his AeroWarriors can mask themselves with the little terrain present limiting incoming fire.”
+
+Now it was Philip’s turn to speak he stood forward in a pristine uniform despite being court martialed and treated as a traitor almost a month ago. “Which is important because each of my Land-Air Mechs except one will be carrying two large bombs. So we have seven chances.
+
+Professor Abioye and Cordoba City Utilities have cobbled together a combination of a standard iron bomb ignitor along with compressed natural gas and molecular oxygen. While not as powerful as four tons of pentaglycerine or composition-eight this combination will damage the systems The Word of Blake are using to coordinate forces.
+
+Based on my personal knowledge and the Cordoba Chancery we have identified eight potential targets but four of them are critical ones. While most of the power infrastructure within the HPG complex is underground, some is exposed for easier servicing.
+
+Three transformers convert fission reactor outputs into power that ComStar sells into the grid. Destroying all of them will put the reactors into standby mode via safety interlock, disconnect the Sunrise Reaches, and put the facility on backup power until repaired.
+
+The fourth target is this high-speed mainframe switching complex to the east. It is protected by a heavy door but since it is not the main complex that door is not as sturdy as the one leading into the Sanctum that provides the brains to compute HPG coordinates.
+
+What it is responsible for is external connectivity to wired and wireless networks. So, by disabling it we can isolate the facility from its external networks, including those that lead into the tunnels. When disabled the underground forces will still be dangerous but would be disconnected from their controller.
+
+However, just hitting this system will not accomplish the same objective as the central computer core can be wired into external networks. The power transmission system must be taken out as those will render the whole complex inert and will result in blackouts as the HPG Complex powers much of the outlying Sunrise Reaches.
+
+Failing to do both will allow The Word of Blake to partially repair the facility or functionality within a week or so. Taking them all out will render the complex a non-factor for months and force the Word of Blake to tie a dropship into the grid to power it which reduces resupply.”
+
+He zoomed out from the facility showing the Starport and outer limit of the ComStar Enclave. “Backup signals could still be sent via these four radio and microwave antennae outside the walls. Surface and Above robots will still be capable of receiving communication when power is restored but the signals will not spread well underground.
+
+They are good targets but since they are not behind the walls or as well defended P-ESA reinforcements could disable them. My goal is to eliminate them on the way out. Once all our bombs are deployed my LAMs can transform into Aerofighter mode and return to Castle Falstaff under our own power. Are there any questions?” 
+
+----
+'''02/27/3088'''
+
+Cordoba City’s Gates clanked open as ''Pleiades’ Hussar'' and Lancer battlemechs took the lead with ''Manticores'' and other heavy armor following right behind. A bug-eyed Revenant Robot left forward for recon observed the sudden motion and skittered toward the safety of the hills on its’ four legs. As the last of the Battalion passed through the gate it closed behind them with a great thud that registered on their Mech’s seismic sensors.
+[[File:Manitcore Heavy Tank (MW5 Game Version).PNG|thumb|''Manitcore'' Heavy Tank]]
+Above them in Castle Falstaff Judge Mannson observed Red Command MechWarriors tentatively moving to engage his forces. At the HPG White Command was already aiming its’ guns toward their position and away from Philip’s route. “Ground team, prepare for incoming hostiles and fires.”
+
+Ground team ran toward the shelter of deadzone near the hills that made aiming artillery at them more difficult. Red Commander’s Black Hawk-KU and its’ heavy lance was on the move from Black Pine Castle to reinforce the lighter Blakist mechs compared to P-ESA’s heavy St. Ives sourced brawlers . P-ESA Missile Carriers saturated the area with explosives flushing out robots and other hostiles from their reoccupied positions.
+
+They met midway near one of the smaller gates into the city lasers slicing along, ballistics piercing, or missiles exploding upon armor. Redcap fought with his uncommon fury when his Black Hawk-KU joined the fray devastatingly effective with a Binary Laser and Crusader like Missile Omni-pod gauntlet around his mech’s hand.
+
+“Red Commander engaged. Air team Go!”
+
+Two Squadrons of Troika, Thrust, and Transit fighters flew from their hanger above Castle Falstaff. Two Manned Rusalka fighters on Combat Air Patrol were vectoring to engage the bandits. At the Cordoba Starport Castle Falstaff saw Tabanid Hive fighters taxiing for an ‘elephant walk’ across the wide aerodyne runway to join them. They leapt up in perfect formation and joined their compatriots as they began their dogfight. Heavier Scarab types were being disarmed of their heavy bombs for aerial combat but would soon follow. 
+
+“Lambda Flight you are on mission. Reach the objective before those Scarabs can take off.”
+
+Inside his Land-Air Mech cockpit, Philip could hear the jump jets that kept his four-ship of LAMs hovering on the deck after the fighters had given them space. The hands of their ''Vanguard'' Land-Air mechs had dexterity and control enough to use handheld weapons by design. Professor Abioye’s technicians crafted each of their seven bombs to fit that grip. Three Mark IIs held one in each hand while the Mark I had to use all its’ strength for a bomb.<br>
+“Roger that, Mannson. Lambda, we are on mission. Don’t drop your grenades.
+This is a sabotage mission not a bombing run.”
+
+[[Partial Wings]] expanded outward in the thin air atop Castle Falstaff. In this configuration they would not achieve positive lift, but they did slow descent as the Land-Air Mech’s thrusters pushed against Cordoba City’s dome. When they reached the right point, each launched themselves into the air, using that wing to glide onto the nearest hill; before racing down it and across the valley floor just above the squat Black Pines.
+
+Jump Jets blazed as the Vanguard Squadron masked their signature from White Commands Surface to Air Missiles. Revenant Drones and other Battlemechs from Red Command attempted to pursue or cut off the LAMs. None could even hope to catch them as they banked along the hills at high-speed bordering on recklessness. All stayed on course trusting the training they had received on Electra for this exact situation.
+
+Red Command Mechs attempted to block their path, but the AirMechs vaulted over them rather than engaging and risking their volatile cargos in a firefight. Since no P-ESA LAMs had been deployed since his last mission and the Blakists had plenty of fighters no Red Command unit had been issued flak ammunition. All attempts to hit them missed wide as the narrow machines raced onward in formation closely following terrain.
+
+Despite jamming Castle Falstaff had a powerful radio transmitter that cut through the noise. “Lambda Commander, you made it past the siege line. It’s a clear path to the HPG. Ground and Air teams are pulling back to cover your and their withdrawal.”
+
+“Roger, Lambda Flight bank left and throttle up. We are about to lose cover.”
+
+Philip shifted with the banking motion. Although simulated, he could the weight of the bombs his vehicle carried which moved with each maneuver his [[AirMech]] took. He leaned forward, the mech did the same adjusting its’ trim as ailerons moved under myomer control.
+
+The Sunrise Reaches and Cordoba Starport were wide open before him. Now his throttle was as well. Beneath him the AirMech’s Avionics computer pulled the vehicles’ legs up to reduce drag and its’ center of balance. Jump jets superheated Cordoba’s atmosphere before ejecting it out at high speed behind him in clouds of steam and fusion plasma.
+
+He could feel his reactor’s magnetron and heat sinks at work as the AirMech accelerated out of the valley like a missile. Within ten seconds he had cleared half the starport the AirMech’s sensor suite detected Scarab targeting systems. Before they acquired a positive lock his flight was already behind an DropPad exhaust berm before racing toward the HPG complex along the stone wall that marked the Starport’s perimeter.
+
+A pair of towed Mechanized Arrow IV ADA Launchers faced his formation. Their crews typing in commands as RADARs acquired a targeting solution before the system skewed the launch rails toward them. Two missiles leapt from rails, their rocket thrust kicking up dust and dissipating against the walls of ComStar’s Sacred Ground.<br>
+Each sought out the formation guided by an internal RADAR seeker. Chaff Pods engaged and spoofed the Air Defense Arrows which detonated above them with a thunderous concussion and cloud of shrapnel. “Switch positions.”
+
+Each ''Vanguard'' LAM had a chaff pod destruction of any part of a Land-Air Mech could result in it being stuck in its’ current form or denying it a superior form based on conditions. They were not stealthy, just fast and flew low to the ground which made them moderately difficult to engage with Arrow missiles optimized for higher altitude Fighter interception.
+
+Philip opened his LAM’s stance slightly increasing its’ RADAR cross-section to draw fire toward him as another brace of Air-Defense Arrows leapt from their rails. His defensive EWAR suite attempted to jam them and break the lock, but the Chaff Pod helped finish the job. Both missiles were drawn to the decoys, shredding them with hundreds of ball bearings from their fragmenting warhead.
+
+A laser rangefinder tied into the avionics suite marked the distance to the walls and safety from at least Air Defense Arrows for now. “They will have one more shot at us before we are in the clear. Lambda Four you are up.”
+
+Lambda Four did not have the same luck as his flight-mates, one missile followed Chaff and Decoys. The other hit true, detonating the bomb the Mark I carried in its’ hands. Wreckage was all that remained of the Air-Mech as it broke apart at high speed. Pieces flew into the air, breaking apart as they impacted gravel, shredding themselves before secondary fires ignited fueled by the fighter’s internal reserves.
+
+There was no time to mourn, only the mission. The AirMechs transformed to their Battlemech form after landing near the Arrow IV launchers. Once completed they leapt over the wall on the same jump jets that had given them such incredibly speed only moments ago. Inside the HPG complex there were the same types of machine gun armed robot dogs as there were surrounding Black Pine Castle. With their Clanspec ER Medium Lasers the robots were easy prey despite their speed.
+
+The great lumbering ''Midgard'' Serpent superheavy tank and its’ ''Bolla'', Typhon, and Black Mamba Serpentus progeny waited in the facility. Unlike on The Black Tundra the Hyperpulse Complex was filled with cover and that favored the Battlemechs of Lambda Flight. Blakists’ fire discipline limited their willingness to engage with heavy weapons at range lest they hit something valuable with the stray shot and accomplish the intended mission regardless. 
+
+No heavy weapons though didn’t mean no weapons. The ''Serpentus'' series like their ''Initiate'' Battlemechs featured Multi-Missile Launchers capable of firing Short Range Missiles in support of Light Infantry and robots doing the same or worse. In the case of Redcaps their Light SRM Launchers were packing Armor Piercing Tandem Charge Warheads.
+
+Light damage accrued quickly on a lightweight mech, and time was their most finite resource. Critical damage to Lambda Three’s legs resulted in the Vanguard Mark II being swarmed by Manei Domini infantry who leapt on him with their myomer prosthetic legs almost immediately.
+
+L-3 started his timer, twenty seconds to detonation.
+His payload wasn’t going to make it to the targets, but the blast effect would likely breach the switching complex’s door and take dozens of cyborgs to hell with him.
+
+Only four bombs left, still enough to accomplish the mission. Hostiles swarmed the facility, Blakist Redcaps and Pirate Troopers drawn up from the depths like angry ants.
+
+A massive fireball erupted near Lambda Three’s position damaging the switching complex bunker but not taking it offline. Lambda Two played chicken with Midgard as the superheavy tank fired missiles toward it rather than use the paired Gauss Rifles that could impact the transformers beyond it. L-2 started the first bomb's timer, thirty seconds, then leapt toward the other transformer.
+
+Migard’s ‘Fangs’ caught L-2 on the wing mid-air cleanly separating the arm containing the second bomb before sending him rolling across the ferrocrete like a discarded doll. The bomb landed away from the objective. L-2  trapped in Battlemech form after losing a wing, he crawled toward the bomb picking it up with his left hand, initiated its’ timer and ran it toward the objective.
+
+Gauss slugs punched through the fragile Vanguard Mark II sending it crashing into the transformer housing with its’ machine guts spread out onto the building. As the first bomb detonated, the second wasn’t far behind. Each causing an immense and immediate release of electrical energy arcing into the sky.
+
+Although the HPG complex was built to dampen EMP effect the Midgard Serpent and its’ progeny suffered a minor shutdown as energy flooded through their advanced electronics triggering faults. Philip leapt into the crater left by Lambda Three and initiated the timer on his first bomb, forty-two seconds, before rolling the bomb through the broken door into the switching center. A kick to the door frame partially caved it in, enough that if there was something capable of moving four tons in forty-two seconds it wouldn’t fit.
+
+“De Luca, you are running out of time those Scarabs are almost ready to lift off.”
+
+Philip jumped away, evading the enemy infantry who were least affected by the EMP surge moments ago. By the time he reached the transformer his first bomb detonated, the blast was kept within the bunker, but the roof caved in, so the explosion was effective and hollowing out the building. Only one more transformer remained and he had the last bomb.
+
+His sensors read that the ‘White Snakes’ were still offline. As much as he would have loved to finally end the Midgard Serpents reign of terror even this bomb wouldn’t accomplish that objective. The last timer was initialized, thirty seconds, long enough for him to escape this enemy as he placed the bomb beside the transformer housing.
+
+“All bombs deployed, de Luca RTB.”
+
+Philip leapt toward the walls and morphed his Vanguard into AirMech mode as he raced to escape the enemy. AirMech mode moved to Aerofighter mode. He hit the afterburners as soon as his mech’s legs locked into position trying to put as much distance between him, them, and the ground as he could. Every Blakist SAM battery tagged his position as he attempted evasive maneuvers to shake the seekers. With luck he managed to evade them sending the weapons into the gravel below.
+
+Scarab fighters were in the sky, sensors keying in on the low spec fighter flying in their combat area. Their powerful thrusters and weapons vectoring on the raid’s lone survivor.
+
+Another explosion erupted behind him followed by an additional surge of electrical energy. Hive fighters adapted to combat near nuclear weapons in space were immune to the effect unlike their manned Serpentus brethren. What happened was a massive blackout affecting the entire Sunrise Reaches as surface guide lights switched to battery power.
+
+Pulse lasers lanced across the Vanguard’s wings melting its’ armor composites as rivulets of metal cool in the icy air behind him. Philip trying to outfly machines which felt neither g-force nor fear once more. He clung to the nape of the earth riding his joystick and throttle hard at dangerous speed. He only had to make it close enough to avoid capture by Red Command. His fellow AeroWarriors tried to come to his aid, but they too were fighting such diabolical machines.
+
+Pushed to its’ limit the ''Vanguard'' fighter couldn’t take another hit. There wasn’t enough space or time to eject its’ pilot before the nose of the airplane was buried in the hills outside the city.
+[[File:Black Hawk KU (Desert - Papercraft - MW3 version).png|thumb|''Black Hawk-KU'' Heavy OmniMech]]
+Alerted by enemy presence in the vicinity an Ambush Revenant leapt toward the crash site. It pushed the gravel off the wreckage with its’ legs waiting for orders, a survivor, or salvage.
+
+Red Commander’s ''Black Hawk-KU'' and its’ Lance answered first.
+
+----
+'''<<[[DaVDe27|Previous Chapter]]''' - <u>[[DaVinci's Devils AU#Chapter_Links|Return to Story Index]]</u> - '''[[DaVDe29|Next Chapter]]>>'''<br>
+
+[[Category:DaVinci's Devils AU Chapters|Chapter 28]]

@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Stingbat
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-11-18T03:19:18Z)
+TITLE: Stingbat
+
+{{InfoBoxCombatVehicleCustom
+| image = 
+| name = Stingbat VTOL
+| designer = Flutter Designs, Inc.
+| manufacturer = [http://www.sarna.net/wiki/Cal-Boeing_of_Dorwinion Cal-Boeing of Dorwinion]
+| Mission = Strike, Harrasser, Cavalry
+| Type = VTOL
+| Cost = 
+| mass = 30
+| armor = Protech Light
+| engine = ICE 70
+| speed = 118.8
+| Crew = 2
+| armament = 1x[http://www.sarna.net/wiki/AC/10 AC/10]
+| BV (1.0) =
+| BV (2.0) = 
+}}
+
+
+==Description==
+After the [http://www.sarna.net/wiki/Filtvelt_Coalition Filtvelt Coalition] declared its independence from the [http://www.sarna.net/wiki/Federated_Suns Federated  Suns] in [http://www.sarna.net/wiki/3072 3072], it faced a problem: How could it equip its troops with effective weapons with its limited industrial base? Though the bulk of the weapons procurement programs went to 'Mechs and infantry, a small group of designers saw a solution in the old Cal-Boeing of Dorwinion VTOL plant on [http://www.sarna.net/wiki/Filtvelt Filtvelt].<ref>''Masters and Minions'', p. 47</ref> By designing a quick VTOL platform with a heavy weapon, they thought the Filtvelt Citizen's Militia could engage a heavier force at range and withdraw. This would allow the Citizen's Militia's limited supply of 'Mechs and vehicles to operate more effectively, as they would be engaging an already damaged foe.
+
+The biggest problem the designers faced was deciding on the weapon. Filtvelt had some ties to the Federated Suns, but with the Suns involved in the [http://www.sarna.net/wiki/Jihad Jihad], advanced technology weapons were reserved for [http://www.sarna.net/wiki/AFFS AFFS] units. [http://www.sarna.net/wiki/Rocket_Launcher Rocket Launcher]s were cheap, but lacked the damage potential the designers wanted. The answer came from the [http://www.sarna.net/wiki/Clan_Invasion Clan Invasion]. Many ''[http://www.sarna.net/wiki/Enforcer Enforcer]'' BattleMechs had their AC/10's replaced by the new [http://www.sarna.net/wiki/LB_10-X_AC LB 10-X AC], leaving a stockpile of functional Federated Autocannon/10's languishing in warehouses. Though not the newest or best autocannon on the market, the combination of range, damage potential, and (most important) price convinced the design team that they'd found the main gun. The fact that the Federated autocannon could use the special munitions developed by the Federated Suns provided another benefit.
+
+Though initially skeptical the Coalition Council was persuaded to back the venture when they realized that production at the Cal-Boeing VTOL plant would provide more jobs. Named after a pest that can kill the Filtvelt thunderbeast, the '''Stingbat's''' designers hope that the VTOL will be just as damaging to pirates.
+
+==Armament==
+The Stingbat can easily keep pace with most scout 'Mechs, and outrun heavier 'Mechs. To keep costs low, the designers chose to use an ICE engine. Capable of burning diesel, ethanol, or conventional fighter fuel, the Stingbat can deploy on any world in the Coalition with a light logistical tail. The heavy autocannon can cripple a scout 'Mech and inflict serious damage on larger 'Mechs, particularly when the Stingbat operates in pairs or groups of four. To make sure the Stingbat can remain in the fight, the designers provided an ammunition bay that can carry two tons of ammunition. This also allows a pilot to carry a ton of standard ammo and a ton of specialty munitions when they're available. One of the more interesting aspects is the autocannon mount: It basically bolts onto the bottom of the Stingbat's fuselage, allowing a technical crew to remove and replace the whole autocannon in a few minutes.
+
+To make the best use of existing resources, the Stingbat uses the same Protech Light Standard armor as used on the [http://www.sarna.net/wiki/Ferret Ferret scout VTOL]. As the Filtvelt Citizen's Militia has a limited supply of pilots, the Stingbat carries four and a half tons of armor. This allows the nose to withstand a close-range hit from even a [http://www.sarna.net/wiki/Heavy_Gauss_Rifle Heavy Gauss Rifle], while the sides can each withstand a [http://www.sarna.net/wiki/Gauss_Rifle Gauss Rifle] hit. The Stingbat's tail boom can withstand a hit from a [http://www.sarna.net/wiki/Large_Laser Large Laser]. The only real weakness is in the rotor system: Like all VTOLs the Stingbat can't carry much armor on spinning blades, but the designers maximized the armor protection.
+
+==Variants==
+Though not a true [http://www.sarna.net/wiki/OmniVehicle OmniVehicle], the Stingbat's single heavy weapon and ammunition bay were designed to be modified relatively easily. Many Stingbat crews add a single [http://www.sarna.net/wiki/Machine_Gun Machine Gun] with a half ton of ammunition at the expense of one ton of autocannon ammunition. As the main weapon takes up nearly half of the VTOL's weight, engineers have a lot of room to work with once it's removed.
+
+* Armored - This variant drops half the ammunition capacity and replaces it with an extra ton of armor.
+* Rocket Launcher - This variant carries nine 20 tube Rocket Launchers and an extra half ton of armor. It is most frequently used to attack slow moving ground vehicles.
+* LRM - This version replaces the autocannon and ammunition with a single [http://www.sarna.net/wiki/LRM-20 LRM-20] and three tons of ammunition.
+* Ballistic - This version uses an [http://www.sarna.net/wiki/Autocannon/5 Autocannon/5] with two tons of ammunition for long range hitting power. For anti-infantry work it mounts two [http://www.sarna.net/wiki/Taurian_Concordat Taurian-built] [http://www.sarna.net/wiki/Heavy_Machine_Gun Heavy Machine Gun]s with a ton of ammunition. An extra ton of armor improves protection.
+* Laser - An unpopular variant, this version carries a single [http://www.sarna.net/wiki/Large_Laser Large Laser] with five heat sinks. The remaining space is occupied by power amplifiers. Though it is popular with commanders, many crews feel it lacks the stopping power of the autocannon.
+
+There are also some modified Stingbats that use more advanced equipment:
+* Armored - This version of the Stingbat replaces the Protech Light with [http://www.sarna.net/wiki/Ferro-Fibrous_Armor Ferro-Fibrous Armor]. The Filtvelt Coalition would like to refit all Stingbats to this standard, but the cost is prohibitive.
+* LRM (Artemis) - This version uses a [http://www.sarna.net/wiki/LRM-20 LRM-20] with [http://www.sarna.net/wiki/Artemis_IV_FCS Artemis IV FCS] and two tons of ammunition.
+* LB 10-X - This version replaces the Federated Autocannon with an LB 10-X autocannon and an extra ton of armor.
+* "Sniper" Stingbat - This variant pairs a two-ton [http://www.sarna.net/wiki/Targeting_Computer Targeting Computer] with an [http://www.sarna.net/wiki/Autocannon/5 Autocannon/5]. The two ton autocannon ammunition bay is reduced to one ton, but a single [http://www.sarna.net/wiki/LRM-5 LRM-5] with one ton of ammunition is added for extra firepower.
+* Rotary AC/5 - This variant uses a single [http://www.sarna.net/wiki/Rotary_AC/5 Rotary AC/5]. The techs are having some difficulty keeping the Rotary AC/5 attached to the Stingbat; When firing at maximum rates for several minutes, the Rotary AC tends to work the bolts loose. An extra two tons of armor helps protect the Stingbat. (Engineers considered replacing the additional armor with a Targeting Computer, but this required the reduction of the RAC ammo bay to one ton as well as removing some armor. Stingbat crews unanimously opposed this change.)
+
+There are a few versions on the drawing board that use [http://www.sarna.net/wiki/Experimental_Technology Experimental Technology]. These variants have not yet seen production.
+* Chemical Laser - This version would use two [http://www.sarna.net/wiki/Clan Clan]-made [http://www.sarna.net/wiki/Large_Chemical_Laser Large Chemical Laser]]s as its main armament. A pair of [http://www.sarna.net/wiki/Chaff_Pod Chaff Pod]s provides additional defense.
+* Crew Protection - A modified "Sniper" Stingbat, this variant uses a [http://www.sarna.net/wiki/Combat_Vehicle_Escape_Pod Combat Vehicle Escape Pod]] and [http://www.sarna.net/wiki/Chaff_Pod Chaff Pod] to protect the crew. A single Autocannon/5 with one ton of ammunition provides firepower. The Combat Vehicle Escape Pod replaces the Targeting Computer and LRM system.
+* Extended LRM - This version would mount a single [http://www.sarna.net/wiki/Extended_LRM-15 Extended LRM-15] with twelve effective salvos (2 tons of ammunition).
+* ThunderBat - This version would carry a single [http://www.sarna.net/wiki/Thunderbolt_15 Thunderbolt 15] missile launcher with twelve missiles (three tons of ammunition.)
+
+==Notes==
+Cruising MP: 7
+Flank MP: 11
+Armor placement:
+Front: 27
+Left/Right: 17
+Rear: 9
+Rotors: 2
+==References==
+<references />
+
+
+[[Category:Articles by Mbear]]
+[[Category:Combat VehiclesCustom]]

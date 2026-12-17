@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/The_Naval_Archive
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-27T13:24:21Z)
+TITLE: The Naval Archive
+
+{{InfoBoxProduct
+| image               = Naval Archive (Cover Art).jpg
+| name                = The Naval Archive
+| type                = Technical Readout
+| author              = willis
+| development         = 
+| primarywriting      = 
+| pages               = 369
+| cover               = Colourbrand
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/18PszXo5xqfMlW_7Wv8D9a54TXtvxDqfX/view?usp=sharing Wiki Book Download Link] 
+| year                = November, 2019
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Warship Stats / Technical Readout
+| era                 = [[Star League Era]]
+| timeline            = 2750
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==Description==
+The '''Naval Archive''' is a Fan-Made book  (abbreviated '''TNA''') created by [[BattleTech]] Fan willis. Is collection of [[canon]] and fan-made [[Star League Era]] warships designs. The book is written as a weapon manufacture's guide.
+
+*Note from Author: The content was constructed using [https://www.sarna.net/wiki/BattleSpace Battlespace's] small craft rules, with a handful of modifications. Use at your own risk
+
+===<u>Summary</u>===
+Technical Readout with text only, which includes stats which can be made into record sheets.  Rule set used is older than currently used but should still be functional should someone add these to [[MegaMek|MegaMek Lab]].
+
+==Canonicity==
+This book features ships which canon and some that are not.  willis wrote this with his own flavor of canon, with additional original designs.
+
+==Contents==
+*Small Craft
+*Surveyalance
+*Destroyers
+*Frigates
+*Cruisers
+*Transports
+*Battleships
+
+==Notes==
+
+
+==External Links==
+*[https://bg.battletech.com/forums/aerospace/the-naval-archive/ BG.Forums Post of the announcement of the PDF/Fan Record Sheet book by willis]
+[[Category:Works by willis]]
+[[Category:Fan Source Books]]
+[[Category:Fan Technical Readouts]]

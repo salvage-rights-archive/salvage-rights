@@ -1,0 +1,83 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Argus_Heavy_OmniMech_(TFSR)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-12-11T00:11:47Z)
+TITLE: Argus Heavy OmniMech (TFSR)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Argus (Desert Oasis Area).jpg|250 px]]
+| name = <u>''Argus'' Heavy OmniMech</u>
+| designer = Outsider7724
+| manufacturer = Achernar BattleMechs (New Avalon)<br>Robinson Standard BattleWorks(Robinson)
+| year of production = 3062<br>Alternate Civil War Era
+| model = AGS-O
+| class = Heavy OmniMech
+| mass = 60 tons
+| chassis = OmniMech-[[Endo Steel]]
+| armor = StarGuard II Standard Armor<br><u>'''Armor Layout'''</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 26/9<br> <u>R/L Torso (Rear)</u> 18/6<br> <u>R/L Arm</u>: 18<br> <u>R/L Leg</u>: 24<br>
+| engine = [[XL Engine|XL 300 Fusion Engine]]<br>12 [[Double Heat Sinks]]
+| speed = 86.4 km/h
+| jumpjets = 
+| armament = <u>Prime Configuration</u>
+*x2 [[LRM-15]] w/ [[Artemis IV]]
+*x1 [[ER PPC]]
+| BV (1.0) = 
+| BV (2.0) = 1,618 (Prime Config)
+}}
+
+==Description==
+The ''Argus'' is a fast Heavy [[OmniMech]] built May 3062 at the direction of [[First Prince]] Victor Steiner-Davion of the Federated Suns.
+Nicknamed ''Argus-O'', the OmniMech is intended as a low-end Omnimech designed to operate as a moderately fast cavalry machine which could be utilized as a standard design for entirety of [[AFFS]].
+
+-----
+*Wiki Note:  The ''Argus-O'' was originally intended to be a [[canon]] OmniMech, but was cancelled as reworked as a Standard BattleMech with a fix weapons layout. This version the 'Mech came into being for a fan story. The design was conceived originally by [[:category:Works by Billy Boy Mark II|Billy Boy Mark II]] for his fan story ''[[The Federated Suns Reborn]]'' in it's unique Alternate Universe. The ''Argus-O'' was stated out by Outsider7724 based on Billy Boy Mark II's design aspirations.  B Configuration remains the same as 'Mech's B variant, as it was written up as being part of the cancelled OmniMech program.
+
+===Deployment===
+The ''Argus-O'' was built as part efforts to bolster the ranks of the army of the reborn [[Federated Suns]] and it was deployed among first of these mechs would find their way to the Robinson Rangers brigade and to the expanding Avalon Hussars brigade.<ref>[[FSRB_Chpt_10#May_3062]]</ref><br>
+
+-----
+
+==<u>Armament and Equipment</u>==
+Powered by a GM 300-rated Extra Light Fusion Engine on a standard frame. This gives the ''Argus-O'' modest high speed and enough room to fit out with up to 27 tons of [[OmniPod]]s.  The engine comes with standard 10 Double Heats. Normally, the ''Argus-O'' is not fitted with Lower-Arm [[actuators]] in either arm. This is so the arm mounted weapons may be flipped aimed to the rear.<br>
+
+;Primary Configuration : Intended as long range support, the Prime features pair of Artemis IV enhanced 15-Tube Long Range Missile Launchers in the left arm and right torso.  Backing up these weapons is single [[Particle Projector Cannon|Extended-Range Particle Beam Cannon]] in the right arm. The design carriers twelve Double Sinks to round out the 'Mech heat management system, which requires the MechWarrior to bracket fire their weapons should they strike with their full weapons load.
+
+<u>Ammunition</u>: The Prime carries 4 tons of Artemis IV LRM reloads in the Left Torso, with ammo in a [[CASE]] OmniPod.<br>
+
+===<u>Alternate Configurations</u>===
+*;Alternate Configuration A : The Alpha is close-range bodyguard unit for long-range and command 'mechs. This configuration features staggering six SRM 4 launchers split between the right & left arms. With 3 tons ammunition in CASE in the left torso. Backing up these weapons is right arm [[Large Laser]] and three [[Medium Lasers]] (1 in left arm, 1 in each side-torso), and head-mounted [[Flamer]] to handle infantry. BV (2.0) = 1,486, Cost: 14,537,000 C-bills<br>
+
+*;Alternate Configuration B :  Direct energy fire support design, intended fill in the for the classic ''Warhammer'' design. Fitted out five additional Double Heat Sinks, the Beta features two ER PPCs and standard Medium Lasers. To improve accuracy [[Targeting Computer]] BV (2.0) = 1,784,  Cost: 14,564,000 C-bills<br>
+
+*;Alternate Configuration C : Intended as dedicated missile fire-support design to compliment the ''Long Bow'' Assault 'Mech, the Charlie has pair of Artemis LRM 15 & LRM 5 launchers like the older design. Each pairing of launchers are fitted in the each upper arm actuactor. The launcher's ammo includes; two tons of LRM-15 Artemis IV & LRM-5 ammunition are fitted into a CASE in Left Torso. The Charlie's only back up weapons come in form of pair of standard Medium Lasers, one in the head and one in the right torso. (2.0) = 1,559 Cost: 15,304,000 C-bills<br>
+[[File:Argus (LRM Config - Mountains).jpg|300 px|Charlie Configuration of the ''Argus-O'']]<br>Charlie Configuration of the ''Argus-O''<br>
+
+==Technical Notes==
+*Total Cost: 15,344,000 C-bills (Base Line Chassis) - 15,344,000 C-bills (Prime) 
+*Battle Value: 1,069 (Base Line - No Weapons) 1,618 (Prime) BV2<br>
+
+==Notes==
+
+==External Links==
+
+*[https://drive.google.com/file/d/1LK6_F34TLxA3nd8PNpFYxwh7l7GMDueW/view?usp=sharing PDF Record Sheet for ''Argus-O Prime'']
+*[https://drive.google.com/file/d/13wySF1AL8NLg7sFSPL6gm32m0YvkICYJ/view?usp=sharing MegaMek File for the ''Argus-O Prime'']
+---
+*[https://drive.google.com/file/d/1HuJBrJA3RINJ7HbybbEqb0dNWk2mEAf0/view?usp=sharing PDF Record Sheet for ''Argus-O A'']
+*[https://drive.google.com/file/d/1uH8n2H6qHMIcuOvLBFF0b-QTo99Az7GD/view?usp=sharing MegaMek File for the ''Argus-O A'']
+---
+*[https://drive.google.com/file/d/13IcLVkbzc9_DX0d2GsBu_3L_ElWX2Mqw/view?usp=sharing PDF Record Sheet for ''Argus-O B'']
+*[https://drive.google.com/file/d/1OjT7GghmsMp6AZ02gFP2JuXDyBpPHSY0/view?usp=sharing MegaMek File for the ''Argus-O B'']
+---
+*[https://drive.google.com/file/d/1KnR10a2i1KEAGPMr0OY_81iHFi4_qI_2/view?usp=sharing PDF Record Sheet for ''Argus-O C'']
+*[https://drive.google.com/file/d/1ZTq-a_OQGnXWoZyZ0zj-wE3YT9K2MvbS/view?usp=sharing MegaMek File for the ''Argus-O C'']
+---
+==References==
+<references/>
+
+== Bibliography ==
+* ''[[The Federated Suns Reborn]]''
+
+[[Category:Works by Billy Boy Mark II|Argus, AGS-O]]
+[[Category:Works by Outsider7724|Argus, AGS-O]]
+[[Category:BattleMechsCustom|Argus, AGS-O]]
+[[Category:The Federated Suns Reborn AU|Argus, AGS-O]]
+[[Category:OmniMechs|Argus, AGS-O]]

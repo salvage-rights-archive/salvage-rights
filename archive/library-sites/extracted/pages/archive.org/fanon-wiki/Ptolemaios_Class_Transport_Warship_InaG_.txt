@@ -1,0 +1,100 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ptolemaios_Class_Transport_Warship_(InaG)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-01-14T02:13:59Z)
+TITLE: Ptolemaios Class Transport Warship (InaG)
+
+{{InfoBoxWarShip
+| image = [[File:CBS-70 Ptolemaios (in Space - Full Thrust - Gundam ship).png|thumb|left|400px]]
+| name = '''''Ptolemaios'''''-Class Small Transport (Warship)
+| Fan Universe Associated With =  [[It's not a Gundam AU]]
+| manufacturer = Unknown
+| Use = Small BattleMech Transport<br>Light Fire Support Vessel<br>Command Ship<br>Anti-Piracy Vessel
+| Tech Base = Inner Sphere Experimental 
+| Cost = 5,846,268,000 C-bills
+| Introduced = ????
+| Mass =  180,000 tons
+| Length = 251 Meters<br>Width: 84<br>Height: 74<br>
+| Sail Diameter = 45 meters
+| Fuel = 5,000 tons (25,000)
+| Burn Rate = 19.75
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 5
+| KF Drive Integrity = 6
+| LF Battery = No
+| Armament = '''Main Weaponry'''
+*x2 Class 35 Naval Lasers
+*x1 Naval PPC (Light)
+*x10 Heavy PPCs
+*x6 Large Pulse Lasers
+*x8 Medium Lasers
+*x16 Small Lasers
+| Armor = '''Ferro-Carbide Armor''' <br> Nose: 45 <br> Fore Side: 38/38 <br> Aft Sides: 33/33 <br>Aft: 23
+| DropShip Capacity = 4
+| Small Craft/<br>AeroSpace Fighters = 3 / 0 
+| Crew = 25 officer <br> 56 enlisted/non-rated <br> 9 gunners <br> 94 bay personnel <br> 10 Marines
+| Grav Decks = 1 (35 meters diameter)
+| Escape Pods/Life Boats = 10 / 10
+| Heat Sinks = 299 (598)
+| Structural Integrity = 50
+| BV (1.0) =
+| BV (2.0) = 10,006<ref>[https://forums.spacebattles.com/threads/its-not-a-gundam-battletech-gundam-si.1136329/page-46 Ptolemaios Small Transport - BV and Stats]</ref>
+}}
+
+==<u>Overview</u>==
+The '''''Ptolemaios'''''-Class Small Transport is a unique warship that mysterious appeared in the Periphery, under command officer claiming to be masked individual named "Exarch".<br>  
+
+First appearing in 3020s, unconfirmed eye witnesses reports claim this vessel same size of a large dropship and having ability to land on planet surfaces.  
+----
+
+A creation of Spktr Alpha, for his story, [[It's not a Gundam]].  The ship whom is taken the original Gundam based ship, has been blended tech from BattleTech and Gundam into the Alternate BattleTech universe.
+
+The ship it's self is a fluff vessel, this ship presented here is a Apocrypha representation. Thus not actual stats of the ship, however but it allows it to function on table top should anyone choose to use it.  
+
+==<u>Armament and Equipment</u>==
+The ship appears to be designed as small Mech transport, which has modest speed for vessel it's size.  The remarkable reports it uses something called a GDrive, which has anti-gravity abilities which makes it possible the ship can drop it's payload of Superheavy & normal sized BattleMechs to the surface.
+
+It's hull is protected by 180 tons of Ferro-Carbide Armor with focus of armor to the nose, thinning of armor belt to it's aft.
+
+The ship is lightly armed with series of Capital and Standard weaponry.  Remarkably, some of the standard weapons appear be nearly as strong as the Capital weapons if reports prove to be true.
+The ship's weapons array, is gear engage targets at long range, while more relying on it's assortment of [[Land Air 'Mech]]s from it's launch bays to hand threats close to the ship it's self.
+
+===<u>Weapon Placement</u>===
+*;Nose : x1 Naval PPC (Light) <br>  x4 Heavy PPCs <br> x2 Small Lasers
+
+*;Forward Right/Left Sides : x1 NL/35 <br> x2 Medium Lasers <br> x2 Small Lasers
+
+*;Broadside Right/Left :  x2 Heavy PPCs <br> x3 Large Pulse Lasers<br> x2 Small Lasers
+
+*;Aft Side Right/Left Sides : x2 Medium Lasers <br> x2 Small Lasers
+
+*;Aft : x2 Heavy PPCs <br> x2 Small Lasers
+
+==<u>Cargo</u>==
+*Bay 1: Mech (2)               1 Door
+*Bay 2: Small Craft (3)        1 Door
+*Bay 3: Superheavy Vehicle (5) 2 Doors
+*Bay 4: Cargo (42,921 tons)   1 Door
+
+==<u>Game Stats Breakdown</u>==
+Tech Rating: E/X-X-X-F<br>
+Total Cost: 5,846,268,000 C-bills<br>
+Battle Value: 10,006 (BV2)<br>
+
+==<u>Notes</u>==
+*<u>Wiki Note</u>: Variant was created in MegaMek Lab, included in-download links are Megamek file, PDFs of both Record Sheet & it's Alpha Strike Data Card
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1kNFMYDcVueMcjB05afKsE6HCz0Y_4eJe/view?usp=drive_link '''''Ptolemaios'''''-Class Small Transport - MegaMek File]
+*[https://drive.google.com/file/d/1g3FDeyCzj7RMDLJ3JL5I_FDgPFVhRNDD/view?usp=drive_link '''''Ptolemaios'''''-Class Small Transport - Record Sheet]
+*[https://drive.google.com/file/d/1CrQs9SnvzfeKLWwScBdxliy3y3IXy1XP/view?usp=drive_link '''''Ptolemaios'''''-Class Small Transport - Alpha Strike Data Card]
+
+==<u>Bibliography</u>==
+*[https://forums.spacebattles.com/threads/its-not-a-gundam-battletech-gundam-si.1136329/page-46 Original posting of the '''''Ptolemaios'''''-Class Mech Transport (Warship) ]
+*[[It's not a Gundam]]
+
+==<u>References</u>==
+<references/>
+[[Category:Works by Wrangler9033|Ptolemaios]]
+[[Category:Small WarShips|Ptolemaios]]
+[[Category:WarShipsCustom|Ptolemaios]]
+[[Category:It's not a Gundam AU|Ptolemaios]]

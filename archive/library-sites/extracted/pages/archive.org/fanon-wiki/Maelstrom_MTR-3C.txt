@@ -1,0 +1,57 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Maelstrom_MTR-3C
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-03-20T01:35:03Z)
+TITLE: Maelstrom MTR-3C
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Maelstrom MTK-3C (FCBC) (In Battlefield - Colorized).jpg|226px]]
+| name = Maelstrom
+| designer = 2ndAcr
+| manufacturer = Hegemony (Periphery)
+| year of production = 2975
+| model = MTR-3C 
+| class = Heavy
+| mass = 75 tons
+| chassis = Endo Steel Biped
+| armor = Ferro-Fiberous Armor
+| engine = Fusion 375 XL
+| speed = 86.4 km/h
+| jumpjets = None
+| armament =
+*2xER Large Lasers
+*4xER Medium Lasers
+| BV (1.0) = ???
+| BV (2.0) = 2,753<ref>[https://bg.battletech.com/forums/battlemechs/fate-can-be-cruel-part-two-72922/?all Bg.BattleTech Fan Design forms - Fate Can Be Cruel Part 2 - BattleMech designs]</ref>
+}}
+
+==Description==
+Designed as originally part of the ''Marauder''-Class of BattleMechs for the Star League, the '''Maelstrom''' was all but a footnote of designs planned but never built by the [[Star League]].  However, it wasn't end of the Mech. Largely unknown to the [[Inner Sphere]] and the descendants of the [[Star League Defense Force]] that became the [[Clans]], part of the Terran Hegemony and the original Star League Defense Force persists in Deep Periphery.  
+
+In deep Hegemony's factories, Hegemony Armed Forces (HAF) set out to bring the design to life.  With aid of Clan forces fleeing [[Clan Homeworlds]] from prosecution by the early leadership, they gave the hidden nation [[Clan Technology]].  With enhance weaponry equal to the Clans, the MTR-3C would be used by the Hegemony in its own army.<br>    
+
+This variant was created by fan writer, 2ndAcr, for his fan book [[Fate Can Be Cruel - Book Two]].
+
+==Armament and Equipment==
+Design using entirely Clan technology, the Hegemony's engineers would the Mech's original standard Endo Steel to lighter version. Powered by 375-rated Extralight Fusion, the 'Mech is able to keep up with most smaller designs at 86.4 km per hour. To manage the Mech's heat, the design was fitted out with 23 [[Double Heatsinks]].  Protecting it's armor hide is 12.5 tons of (Clan) Ferro-Fibrous Armor, with sizable amount of armor in the chest and legs with modest protection in it's arms other facings.
+
+Gone is the original design's arrangement of weapons in favor of all far reaching Extended Clan Lasers both of the large and medium classes. ER Large Leasers in mounted in the Mech's arms. The three of the ER Medium Lasers mounted in the Mech's Left Torso, with remainer in the right Arm with one of the Larges.
+
+Intended as advance unit for heavier forces of the Hegemony, the Mech fields addition to it's all energy arsenal electronic suite and Active probe to weed out hidden units attempting to ambush the Hegemony forces.
+
+==Design Quirks==
+*Good Reputation (1) 
+*No Torso Twist
+
+==Notes==
+*Tech Rating/Availability: F/X-F-D-D
+*Cost: 19,220,250 C-bills
+
+This 'Mech uses all Clan Technology.<br>
+
+==External Links==
+*[https://drive.google.com/file/d/15_tSerG3nYJ_uej3eQBAfd6K4DUM8U6h/view?usp=sharing MegaMek File for the MTK-3C Maelstrom]
+
+==References==
+<references/>
+[[Category:Works by 2ndAcr]]
+[[Category:Hegemony AU]]
+[[Category:BattleMechsCustom]]

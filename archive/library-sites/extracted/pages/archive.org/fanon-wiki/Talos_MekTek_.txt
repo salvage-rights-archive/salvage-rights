@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Talos_(MekTek)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T10:04:50Z)
+TITLE: Talos (MekTek)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:Talos.jpg|191px]]
+| name = Talos
+| designer = [[MekTek]]
+| manufacturer = [[Gibson Federated BattleMechs]]
+| model = TLS-1
+| class = Assault
+| mass = 80 Tons
+| chassis = SunStrider Standard
+| armor = Strasbourg Armaments' Bastion [[Reactive Armor]] w/ [[CASE]]
+| engine = Pitban 320 XL
+| speed = 64.8 km/h
+| jumpjets = None
+| armament = 
+*2 x [[Rotary AC/2]]s
+*2 x [[Rotary AC/5]]s
+*2 x [[Rocket Launcher 20]]s
+*1 x [[Laser Anti-Missile System]]
+| BV (1.0) = N/A
+| BV (2.0) = N/A
+}}
+
+==Description==
+In [[3062]], the [[Free Worlds League]] set out to experiment with a radical new 'Mech design built around the newly-developed [[Rotary Autocannon]].  The project, dubbed ''Talos'', gained its moniker from the legendary Greek "Man of Bronze" of the same name.  Resembling an overgrown ''[[Uziel]]'', the ''Talos'' is built upon a Standard frame with seventeen and a half tons of Strasbourg Armaments' new [[Reactive Armor]], giving the 'Mech incredible protection against ballistics- or missile-heavy opposition.  Inside, a Pitban 320 XL propels the ''Talos'' at 64.8 km/h, average for its weight.  The ''Talos'' is not initially configured for [[jump jet]]s, but has the necessary components for after-market installation.  
+
+Ironically, while this 'Mech was designed to be a never-before-seen threat on the battlefield, its production came after that of a Clan BattleMech with very similar features and design aim, the ''[[Deimos]]''.  
+
+==Armament==
+Designed primarily as a 'Mech that would endure in hot, [[heat sink]]-crippling environments, the ''Talos'' is armed with a setup of twin-linked Myrdon Tornado [[Rotary AC/2]]s and [[Rotary AC/5]]s, each with an additional ton of [[CASE]]-protected ammunition.  This allows the pilot to sustain a barrage of cannon fire at multiple ranges, although restraint must be exercised to keep the weapons from jamming.  To add close-combat punch, the ''Talos'' features two [[Rocket Launcher 20]] racks affixed to the shoulder joints, although carries no additional ammunition.  As a defensive measure, the ''Talos'' features a [[Laser Anti-Missile System]].
+
+==Variants==
+The ''Talos''' recent production has resulted in no widely-seen alternate configurations as of yet.
+
+==Bibliography==
+[[MechWarrior IV: Mercenaries]] MekTek ''MekPak'' Expansion
+
+[[Category:BattleMechsCustom]]

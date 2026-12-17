@@ -1,0 +1,36 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Langston_Qiáo
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-20T04:38:05Z)
+TITLE: Langston Qiáo
+
+{{InfoBoxCharacter
+|image1=[[File:LangstonQiao.png|300px]]
+|caption1=
+|title1=Langston Huàténg Qiáo
+|aliases=Skate
+|age=
+|date_of_birth=8 August 2988
+|died=
+|homeworld=
+|gender=Male
+|pronouns=
+|phenotype=
+|height=1.85 meters
+|weight=
+|eye_color=Brown
+|hair_color=Black
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations=*{{Sarna|Capellan_Confederation|Capellan Confederation}}
+*House Qiáo
+|organization=[[Qiáo's Cuirassiers]]
+|unit=
+|formation=
+|position/rank=
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle={{Sarna|Highlander|HGN-733P ''Highlander''}} "Swordfish"
+|mrbc_career_rating=Elite
+}}
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

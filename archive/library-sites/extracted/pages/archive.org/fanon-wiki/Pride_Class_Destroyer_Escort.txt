@@ -1,0 +1,132 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Pride_Class_Destroyer_Escort
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-10-18T16:37:02Z)
+TITLE: Pride Class Destroyer Escort
+
+{{InfoBoxWarShip
+| image = [[File:Pride Class Destroyer Escort (Under Thrust - Image).png|thumb|400px]]
+| name = '''''Pride-Class''''' Destroyer Escort<ref>[https://bg.battletech.com/forums/index.php?topic=76256.msg1796247#msg1796247 AlphaMirage posting on Forums for the stats for the Pride-Class Destroyer Escort]</ref>
+| Fan Universe Associated With = [[Alternate Timeline with Thanks]]
+| manufacturer = Homeworlds Clans (Company)<br>Various (Location)
+| Use = Escort <br> Missile Support <br> Combat Ship
+| Tech Base = Mixed Clan Experimental
+| Cost = 6,406,612,400 C-bills
+| Introduced = 30
+| Mass = 400,000 tons
+| Length = 390 Meters
+| Sail Diameter = 1,205 Meters
+| Fuel = 1,800 Tons
+| Burn Rate = 39.52
+| Safe Thrust = 4
+| Top Thrust = 6
+| Sail Integrity = 4
+| KF Drive Integrity = 10
+| LF Battery = No
+| Armament = Main Weaponry
+*x2 Class 35 Naval Autocannons
+*x8 Medium Naval PPCs
+*x4 Class 35 Naval Lasers
+*x16 Class 45 Naval Lasers
+*x6 Sub-Capital Laser/2 (IS)
+*x4 Sub-Capital Laser/2 (IS)
+*x4 Killer Whale Capital Missile Launchers
+*x4 Barracuda Capital Missile Launchers
+*x4 Piranha Class Sub-Capital Class (IS)
+*x5 Mantra Class Sub-Capital Missile Launchers (IS)
+*x8 Improved PPCs
+*x16 Improved Large Lasers
+*x12 Improved Large Pulse Lasers
+*x16 Anti-Missile System 
+*x4 Screen Launcher (IS)
+| Armor = Lamellor Ferro-Carbide armor.<br> <u>Fore</u>: 110<br><u>Fore-Left/Right</u>: 106/106<br><u>Aft-Left/Right</u>: 102/102<u>Aft</u>: 62
+| DropShip Capacity = 1
+| Small Craft/<br>AeroSpace Fighters = 4 / 10
+| Crew = 49 Officers <br> 266 Enlisted/non-rated <br> 98 Gunners <br> 40 Bay Personnel <br> 75. Marines
+| Grav Decks = 1 (120 Meters diameters)
+| Escape Pods/Life Boats = 0 / 20
+| Heat Sinks = 1600 [[Double Heat Sinks]]
+| Structural Integrity = 75
+| BV (1.0) =
+| BV (2.0) = 69,511
+}}
+
+==<u>Overview</u>==
+The '''''Pride'''''-Class Destroyer Escort is a Clan designed Warship, intended providing protection to Clan unarmed convoys of merchant traffic.<br> 
+
+This ship was used in two Alternate Universe, created by fan writer AlphaMirage.  Ship featured in this article, as main variant featured in his fan story [[Hidden Hope (Golden Lion AU)|Hidden Hope]], fourth entry in the [[Golden Lion AU]].  
+
+Both Class's appearances will be listed in this article, one has slightly different weapons arrangements.
+
+*; Wiki Technology Note: ''Due to nature each AU, the ship uses mix technologies which would already be considered extinct by Clan Standard technology or introduce earlier in [[canon]] the Battletech Timeline.''
+
+==<u>Known Ship History</u>==
+===<u>'''Golden Lion Lore'''</u>===
+The Clan Homeworlds are a dangerous place to be an unescorted JumpShip, Clan Mongoose and others regularly issue [[Trials of Possession]] for cargoes, crews, and dropships. With its extensive cageworks around the Hellgate system for Merchant and Warships Clan Hell's Horses needed a reasonable small escort ship to protect their merchant traffic from raiding Ghost Bear task groups from the Valkyrie Aerospace Galaxy. The ''Pride'' class Destroyer Escort was thus built in one of the smaller cages that otherwise would be building Merchant Jumpships. With its forward facing weaponry the SLS Pride and its sisters served as a superb escort for jumpships and the larger Hellgate Battlecruisers that could not withstand aerospace assaults by Ghost Bear and later Clan Wolf during the Wolf War. Post-Wolf War since it was already in production and the Horses' Cageworks were less affected by Wolf Raiders (unlike Mongoose or Ghost Bear) Clan Hell's Horses was in the lead position to take advantage of [[ilKhan]] Leo Shower's rearmament project to build up the Clan fleets where it would bulk out Clan Naval Stars alongside the Coriolis Corvettes and a steady stream of assault dropships manufactured by Clan Ghost Bear.
+
+----
+===<u>'''Katherine, White Wolf of Ragnarok Lore'''</u>===
+'''History '''- Unfettered by the economic constraints but respecting the danger of the post-Jihad Warlord era Clans Diamond Shark and Snow Raven endeavored to create an 'inexpensive' escort for their Potemkin Transports that could be manufactured in jumpship sized slips. Somehow Clans Stone Lion and Thundebird found out about the design process, stole the plans (or were given them by a third party, the Sharks suspect the FedSun's DMI while the Ravens blame LyrCom's Lohegrin), and began constructing the design before the Sharks and Ravens could.
+
+The first ship, the CSL ''Pride'', was launched from Clan Stone Lion's Csesztreg Cageworks in 3077 and immediately suffered complications with the Improved Clan-Tech weaponry and Hargel sold to them by the Diamond Sharks. Finding no solution to the problems the weapons were returned in pieces and along with the Hargel replaced with Federated Suns sourced ones. This was not the end of the problems however as 'bugs' (or 'birdies' as they called them) continued to creep into the system. Ever resourceful the Stone Lions tapped experts from the Lyran Commonwealth's Port Sydney Yards for troubleshooting. Amazingly this seemed to work and CSL ''Pride'' was cleared for full duty just in time for CTS ''Anguish'' to launch from Kirin Orbitalworks five months later which joined the Astarte Super-Battleship CSV ''Perigard Zalman'' as the only Warship built in the modern era without Snow Raven help.
+
+Unfortunately, the ''Anguish's'' Inner Sphere manufactured components were held up around Santiago IV by Clan Goliath Scorpion and the Thunderbird jumpship they were traveling on detained due to suspicion of Bandit Smuggling despite receiving pre-authorization. Only the personal intervention of Khan Magnus DelVillar (via [[HPG]]) persuaded Khan Kelton Myers to relent and allow the jumpship free passage up the Exodus Road.
+
+It was not until 3081 that the first 'Pride' class destroyer CSR ''Despair'' was released from Clan Snow Raven's Quatre Belle Yards, a year behind schedule. It celebration was short lived however as three months later CSL'' Ambition'' joined CSL ''Pride'' in the Stone Lion Touman much to the dismay of Khans Naomi Nagasawa and Broderick Sukanov. It was not until late 3081 that the CDS Hunger became the first Warship completed at the Diamond Shark's new Syrstart Yard in the Chainelaine Colonies.
+
+----
+==<u>Weapons and Capacities</u>==
+'''Armament''' - As a lightweight Warship the Pride class don't have a devastating punch against their peers however that does not mean they can be ignored. Two NAC/35s occupy the bow of the warship providing a pocket Warship killing blow. Five Manta Ray launchers support the bow guns providing Fast Attack Craft killing firepower for any commander willing to close. Each corner provides a quad NL/45, Screen Launcher, and Piranha missile launcher. The forward corners house paired Killer Whale launchers while the aft corners have triple SCL/2 mount for aerospace defense. Quad NL/35 and SCL/3s reinforce the aerospace defense in the vulnerable rear arc. Paired Barracuda and quad MNPPCs provide amidships protection in the broadsides. A total of 12 clantech Anti-Missile systems and other standard weapons protect against aerospace and missile attack.
+
+'''Additional Capabilities''' - A [[Star]] of Aerospace Fighters and two Points of Small Craft, typically ''Scarab'' Boarding Craft, along with 75 Marines are embarked aboard this destroyer. With 1.8 kilotons of fuel and 32.1 of cargo the Pride class are well provisioned for extended patrols and long escort missions up the [[Exodus Road]]. A small Naval Comm-Scanner Suite allows the ''Pride'' better awareness of impending threats to their escorted jumpships.
+
+A single [[dropship collar]] was added late to the design and the blueprints the Stone Lions and Thunderbirds acquired were only mostly complete. This flaw unfortunately makes it difficult to embark bulky cargo such as missiles. However, only the ''Pride'' which was built before this error was realized suffers for it and has led Stone Lions to brag they finished the ship before the birdbrains finished the blueprints.
+
+====<u>Weapon Placement</u>====
+*;NOSE - :  2 x Naval Autocannon (NAC/35 - 20 shots)<br>5 x Manta Ray Sub-Capital Missile Launchers (50 Manta Ray Missiles)<br>6 x Improved Large Pulse Lasers<br>2 x Anti-Missile System (96 shots)
+
+*;Front Right & Left (side) (per each firing arc) - : 4 x Class 45 Naval Lasers<br>2 x Killer Whale Capital Missile Launchers (15 Killer Whale Missiles)<br>2 x Barracuda Capital Missile Launchers (40 Barracuda Missiles)<br>1 x Piranha Sub-Capital Missile Launchers (50 Piranha Missiles)<br>1 x Screen Launcher (10 Shots)<br>4 x Improved Large Lasers<br>2 x Anti-Missile System (96 shots)
+
+*;BROADSIDE (side) Right & Left (per each firing arc) - : 2 x Barracuda Capital Missile Launchers (20 Barracuda Missiles)<br>4 x Naval PPC (Medium)<br>4 x Improved PPCs
+
+*;AFT Right & Left (per each per firing arc) - : 1 x Piranha Sub-Capital Missile Launchers (50 Piranha Missiles)<br>4 x Class 45 Naval Lasers + 3 x Sub-Capital Laser / 2s<br>4 x Improved Large Lasers<br>Screen Launcher (10 Shots)<br>2 x Anti-Missile System (96 shots)
+
+*;AFT - : 4 x Sub-Capital Laser / 3s<br>4 x Class 35 Naval Lasers<br>6 x Improved Large Pulse Lasers<br>2 x Anti-Missile System (96 shots)
+
+*; Ammunition: 576 rounds of Anti-Missile System [IS] ammunition (6 tons), 50 rounds of Manta Ray ammunition (900 tons), 40 rounds of Killer Whale ammunition (2,000 tons), 20 rounds of NAC/35 ammunition (20 tons), 40 rounds of Screen Launcher ammunition (400 tons), 40 rounds of Piranha         ammunition (400 tons), 40 rounds of Barracuda ammunition (1,200 tons)
+
+
+----
+====<u>Additional Equipment</u>====
+*[[Naval Comm-Scanner Suite|Naval Comm-Scanner Suite (Small)]]
+*600 tons of [[Armor|Ferro-Carbide Armor]].
+
+==<u>Cargo</u>==
+*Bay 1: Small Craft (4) with 2 doors 
+*Bay 2: Fighters (10) with 2 doors       
+*Bay 3: Cargo (43574.0 tons Cargo Capacity) with 1 doors
+
+----
+==<u>Technical Information</u>==
+Tech Rating / Availability: F/X-X-X-X<br>
+Total Cost: 6,419,412,400 C-bills<br>
+Battle Value: 69,511<br>
+
+==<u>Katherine AU Version</u>==
+*The ''Pride'' Class original version (launched 3077) weapon's arrangements slightly differs from the one featured in this article: 2x NAC/35, 5x Manta Ray, 16x NL/45, 4x Killer Whale, 4x Piranha, 4x Barracuda, 12x Improved Large Pulse Laser, 8x Improved PPC, 16x Improved Large Laser, and 12x Clan Anti-Missile System. This original version of the ''Pride'' has no Naval PPCs or Naval/ 35 Lasers.
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1rgruNMg-BLmFyCuziWcfUZRBhFURQoQc/view?usp=sharing Pride Class Destroyer Escort - MegaMek File]
+*[https://drive.google.com/file/d/1v4y6fw5O33I0VcueQjiGJM5HmQFVYxZa/view?usp=drive_link Pride Class Destroyer Escort - Record Sheet]
+*[https://drive.google.com/file/d/1O3VDRl6TjlTyZ_w0zp69srZe7kAEpprr/view?usp=sharing Pride Class Destroyer Escort - Alpha Strike Data Card]
+
+==<u>Notes</u>==
+*'''Image Note''' - The ''Pride'' Class Destroyer Escort's image was a computer generated image.
+
+==<u>Bibliography</u>==
+* ''[[Alternate Timeline with Thanks]]'' (AU)
+
+==<u>References</u>==
+<references/>
+[[Category:Works by AlphaMirage|Pride Class Destroyer Escort]]
+[[Category:Golden Lion AU||Pride Class Destroyer Escort]]
+[[Category:Small WarShips|Pride Class Destroyer Escort]]
+[[Category:WarShipsCustom|Pride Class Destroyer Escort]]

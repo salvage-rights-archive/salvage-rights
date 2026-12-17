@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Chelsea_Vandrel
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-19T09:22:22Z)
+TITLE: Chelsea Vandrel
+
+{{InfoBoxCharacter
+|image1={{#tag:tabber|
+3018={{{1|[[File:Chelsea3018.jpg|300px]]}}}
+{{!}}-{{!}}
+3025={{{2|[[File:Chelsea3025.jpg|300px]]}}}
+{{!}}-{{!}}
+3050={{{3|[[File:Chelsea3050.jpg|300px]]}}}
+{{!}}-{{!}}
+Pilot Suit={{{4|[[File:Chelsea suit.png|300px]]}}}
+}}
+|caption1=
+|title1=Chelsea Lucille Vandrel
+|aliases=Artemis
+|age=
+|date_of_birth=18 November 2999
+|died=
+|homeworld={{Sarna|Goderich}}
+|relatives=*[[Walter Vandrel]] <small>(father)</small>
+*Beverley Vandrel <small>(mother)</small>
+|gender=Female
+|phenotype=
+|height=1.68 meters
+|weight=
+|eye_color=Brown
+|hair_color=Black
+|profession=*{{Sarna|MechWarrior_(pilot)|MechWarrior}}
+*{{Sarna|Mercenary}}
+|political_affiliations=
+|organization=*Vandrel's Buccaneers <small>(3015—3018)</small>
+*[[Crowe's Bloody Buccaneers]] <small>(3018—3055)</small>
+|unit=
+|formation=
+|position/rank=*MechWarrior <small>(3016—3023)</small>
+*Master Sergeant <small>(3023—3036)</small>
+*Sergeant Major <small>(3036—3055)</small>
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle=*{{Sarna|Marauder|MAD-3M ''Marauder''}} "King Crimson"
+*{{Sarna|King_Crab|KGC-0000/KGC-000 ''King Crab''}} "Killer Queen"
+|mrbc_career_rating=Elite
+}}
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Works by Anonymous ONI agent]]

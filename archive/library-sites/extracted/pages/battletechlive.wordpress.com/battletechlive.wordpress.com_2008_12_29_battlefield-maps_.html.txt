@@ -1,0 +1,128 @@
+SOURCE URL: http://battletechlive.wordpress.com/2008/12/29/battlefield-maps/
+CAPTURE: 20090129183858
+
+Battlefield Maps « Battletech Live 
+
+ Battletech Live 
+
+ Online, Turn-Based Battletech - Development Logs
+
+ Home 
+
+ About 
+
+ Getting Started 
+
+ Milestones 
+
+ Battlefield Maps 
+
+ I am fed up with building maps by hand.  I’m saying “screw it” and starting work on a map editor.  Users will select a map resolution or free-form, then use a series of toggle buttons to determine what type of hex to place.  Clicking on the map position will then place the hex appropriately.  I’m going to build logic into the system so that it sets elevation of surrounding hexes accordingly so that there aren’t any gaps.
+
+ December 29, 2008 - 
+
+ Posted by 
+ Charles Shoults | 
+ Project Development |
+ |
+ No Comments 
+
+ No comments yet.
+
+ Leave a comment
+
+ Name (required) 
+
+ e-Maile-Mail (required - will not be published) 
+
+ Website 
+
+ XHTML: You can use these tags: <a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <del datetime=""> <em> <i> <q cite=""> <strike> <strong> 
+-->
+
+ Notify me of follow-up comments via email. 
+
+ « Previous | Next » 
+
+ About 
+
+ Battletech Live is the child project of Charles R. Shoults, a Creative department System Administrator in Sidney, Nebraska.  The project came about one day in 2006 during a chat session with an old friend in Oklahoma City.  Chris Butler and Charles Shoults were friends and former roommates and discussion moved toward finding a way to play the table top Battletech game even though High School friends now lived in different states.
+
+ Development began using Visual Studio 2005 from Microsoft and written for Visual Studio.  battletech.cshoults.com was created, hosted by Jatol.com and widely-used discussion forum was created for all persons involved to keep contact and share ideas.  Progress was made up to the point of having a working map, on which a 2D marker could be moved around and the range between hexes determined.  However, the project was eventually suspended, in part due to frustration over the limitations of the platform and also to the destruction of Jatol and the disappearance of it’s owner.  Now, without a home, the developer and creative consultants went into theory mode all wanted a way to remove the operating system from the equation.  Relying on .NET Framework and problematic updates just didn’t work.  A way needed to be found to open up the idea to Linux and Mac users as well as having an Internet-connected application for low-bandwidth environments.
+
+ About a year later, information about Adobe Air began to surface and the capabilities of Flash and Flex Builder began to rejuvinate the project.  Design work resumed as a basement project of a home server and was eventually moved to a registered domain and became http://www.battletech-live.net 
+
+ Categories
+
+ Select Category 
+ General 
+ Model Rendering Tests 
+ Project Development 
+
+ Pages
+
+ About 
+
+ 1. Flash Front End 
+
+ 2. Database Connections 
+
+ 3. Graphics Engine 
+
+ 4. Notifications 
+
+ 5. Mercenaries 
+
+ Opener 
+
+ Getting Started 
+
+ 1. The Registration Process 
+
+ 2. Logging In 
+
+ Milestones 
+
+ Meta
+
+ Log in 
+
+ Entries RSS 
+
+ Comments RSS 
+
+ WordPress.com 
+
+ December 2008 
+
+ S 
+ M 
+ T 
+ W 
+ T 
+ F 
+ S 
+
+ Jan » 
+
+   1 2 3 4 5 6 
+
+ 7 8 9 10 11 12 13 
+
+ 14 15 16 17 18 19 20 
+
+ 21 22 23 24 25 26 27 
+
+ 28 29 30 31 
+
+ Archives
+
+ January 2009 
+
+ December 2008 
+
+ Site info
+
+ Battletech Live 
+
+ Theme: Andreas04 by Andreas Viklund . Blog at WordPress.com .

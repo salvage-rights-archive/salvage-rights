@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Puck_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:39:09Z)
+TITLE: Puck (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Puck
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan Mech Works
+| model = Puc 1
+| class = light
+| cost = 2,183,440 C-Bills
+| mass = 20 tons
+| chassis = Endo Steel 
+| armor = Ferro-Fibrous
+| engine = 100 XL Fusion
+| speed = 
+Walk: 54.0 km/h
+Maxi: 86.4 km/h
+| jumpjets = 5
+| armament = 
+*2 SRM 4s
+*1 Medium Pulse Laser
+*2 ER Small Laser
+| BV (1.0) = 781
+| BV (2.0) = 780
+}}
+
+==Description==
+
+The Puck was named after the Fairy in William Shakespeare's ''A Midsummer Night Dream''.  This naming convention came about because of the amount of trouble the little mech caused during its development.
+
+In the first dozen or so battles the mech jockeys riding this mech decided to take the name of this mech serious, and through some weird luck the jockeys survived even though each and every one of them challenged a mech twice their size, not that the mechs survived in any kind of usable condition however.
+
+==Armament==
+
+The SRM 4's buried in the Puck's chest has enough ammo to maintain itself for a longer time then the Puck will either be in battle or survive battle.  If for some reason this mech survives long enough to empty its missile packs, it carries a pair of ER Small Lasers as backup weaponry.  As far as long range weaponry goes this Mech carries a Medium Pulse Laser.
+
+
+==Variants==
+
+The Puc 2 is a slight variant that exchanges the ER Small Lasers for another ton of SRM ammunition.
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

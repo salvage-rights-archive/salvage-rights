@@ -1,0 +1,66 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Cover
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2017-12-02T00:59:13Z)
+TITLE: Cover
+
+
+<nowiki>{{</nowiki>InfoBoxBattleMech 'Cover'
+|image=
+|name= Flashman - Force of Nature - 'cover'
+|manufacturer= custom
+|production year=
+|model= Force of Nature - 'Cover'
+|introduced=
+|class= Assault Mech
+|cost=
+|mass= 75 tons
+|chassis=Standard 7.5 tons
+|armor=13.5 tons (216)
+|engine= 375 xl
+|comsys=
+|T&T=
+|Gyros= 4 tons
+
+|heat sinks= double 10 [20]
+|speed=5/8
+|speed with MASC= 12
+|jumpjets=5
+|armament=SRM2 (Streak), LPL, PPC,ECM suite, Cargo bay
+|BV (1.0)=?
+|BV (2.0)=
+<nowiki>}}</nowiki> 
+
+
+
+==Description==
+
+
+==Weapons and Equipment==
+SRM2 (Streak)           RT        2         1.5 tons
+
+Guardian ECM Suite LT (r)   2           1.5 tons
+
+Ammo (SRM) 50      CT         1           1 ton
+
+Jump Jets (x1)         CT          1           1 ton
+
+Jump Jets (x2)         RL          2           2 tons
+
+Jump Jets (x2)         LL           2          2 tons
+
+Large Pulse Laser    LA          2          7 tons
+
+PPC                          RA          3          7 tons
+MASC                       R/LT       *           3.75 tons
+
+Cargo Bay                Head        *           0.75 tons
+==Variants==
+
+
+==References==
+<nowiki><references /></nowiki>
+
+
+==Bibliography==
+It is commonly known that the mechs Primus Adrienne Simms saw were drawn and one of them resembled the Flashman, sort of.  This was an attempt by a technician, unknown, to see if he could make one look like it.  It was done as an experiment.  Somehow it ended up being sold to Wolfie, Gen. Jaime Wolf on Outreach.  He liked it so mmuch he bought it on the spot.  20 million credits, not allowing you to walk it a step further.  Drew pistol.  20 million credits, Star League 'as is'.
+
+[[Category:BattleMechs|{{InfoBoxBattleMechCustom|name = 'Cover'|designer = unknown|manufacturer = unknown}}oAoAo

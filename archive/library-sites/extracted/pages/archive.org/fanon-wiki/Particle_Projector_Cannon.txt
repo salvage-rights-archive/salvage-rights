@@ -1,0 +1,27 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Particle_Projector_Cannon
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-02-14T04:25:40Z)
+TITLE: Particle Projector Cannon
+
+[[File:Example of a PPC firing.png|center|thumb|380x380px|Example of a Standard PPC fired, with lightning like discharge seen sent out.]]
+== Weapon Description ==
+The '''Particle Projector Cannon''' (abbreviated as the '''PPC''') is a [[canon]] type of long-range Energy weapon used in the [[BattleTech]] universe. This weapon unlike Lasers, projects a azur/blue-white color lightning bolt type stream of energy at it's designated target causing thermal and kinetic energy damage to the target.
+
+----
+
+Arguably the most powerful of the most common (original) energy weapons found in use in the [[Inner Sphere]]. The lightning-like projecting weapon was typical found on most [[unit|units]] that could handle the weight and heat of the weapon. It requiring a energy source such as [[Fusion]] engines or steady high energy source. 
+
+The standard PPC remains in use despite newer version of the weapons being developed which had better range versions of it rising, due to cost and commonality of the weapon which can still do respectable damage to target.
+
+<u>'''There are many variations of Particle Projector Cannon, such as'''</u>;<br><br> '''ER PPC''' - Extended Range Particle Projection Cannon which has better range than normal PPC which was further improved by the [[Clans]].<br><br> '''Snub-Nose PPC''' - A specialized close-quarters version, which has better accuracy up close while diminished long range capabilities.<br><br>'''Light PPC''' - (LPPC) A lighter, but long range version of the original PPC, offering size of a [[Medium Laser]] with equal damage of that weapon. <br><br>'''Naval PPC''' - (NPPC) [[Capital Weapons|Capital/Warship Scale weapon]], which is part of an extremely large family of PPCs found on WarShips or Space Defense Platforms, with devastating fire power.<br><br>'''Heavy PPC''' - This version of the standard PPC increases the damage to be able similar damage that of the Clan's version of the ER PPC.<br><br>'''Improve PPC''' - An early Clan prototype weapon which has better range and damage capabilities. Replaced by the '''Clan ER PPC'''.<br><br>'''Support Particle Projector Cannon''' - Infantry sized/scale version of the weapon which is typically towed military support vehicles. There are number of variations of Support PPC.  Unlike Mech-Scale versions, the Support PPC has a limit number of rounds it can be fired, while able damage [[Standard Armor]]. Typical these weapons used by Infantry Platoons as their secondary weapon requiring 1-2 troopers. Introduced in 2470, the '''Semi-Portable PPC '''or '''SP-PPC''' are large infantry type rifle used by elite troops prior to the 31st Century. The '''M-PPC''' (the '''Man-Portal PPC''') is a scaled down version of the vehicle-mounted S-PPC, this is a 31st Century innovation is able to be mounted on [[Battle Armor]] and [[exoskeletons]].
+
+Additionally, a Clan & Inner Sphere PPC can be enhanced further with the [[PPC Capacitor]].
+
+==Wiki Note==
+*This is a canon reference article, '''not a fan created weapon'''.
+
+==External Links==
+*[https://www.sarna.net/wiki/Particle_Projector_Cannon Canon article of the Particle Projector Cannon]
+
+[[Category:Canon]]
+[[Category:Weapons]]
+[[Category:Wiki Reference]]

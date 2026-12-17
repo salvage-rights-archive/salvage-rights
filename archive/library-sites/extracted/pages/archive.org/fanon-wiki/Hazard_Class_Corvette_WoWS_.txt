@@ -1,0 +1,122 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hazard_Class_Corvette_(WoWS)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-30T00:49:59Z)
+TITLE: Hazard Class Corvette (WoWS)
+
+
+{{InfoBoxWarShip
+| image = [[File:Pinto Corvette - (Front view underway at full thrust - Ironwinds Metal Miniature).png|thumb|left|300px]]
+| name = '''''Hazard'''''-Class Corvette
+| Fan Universe Associated With =  [[Revenants of the Star League AU]]
+| manufacturer = Christine Shipyards<br>(Churchstone  System)
+| Use = Escort<br>Patrol Ship<br>Picket Ship<br>Raider
+| Tech Base = Inner Sphere Experimental 
+| Cost = 5,001,930,000 C-bills
+| Introduced = 3144 (Approximately)
+| Mass =  160,000 tons
+| Length = 289 meters
+| Sail Diameter = 505 meters
+| Fuel = 25,000 (50,000 tons)
+| Burn Rate = 19.75
+| Safe Thrust = 5
+| Top Thrust = 8
+| Sail Integrity = 3
+| KF Drive Integrity = 5
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x2 Naval Light Particle Projection Cannons
+*x4 Capital Missile Launcher (Barracuda)
+*x3 Class 35 Naval Lasers
+*x2 Class 10 Naval Autocannons
+*x4 Class 20 Autocannons (Standard)
+*x15 ER Large Lasers
+*x10 Medium Lasers
+*x48 Small Lasers
+*x80 Machine Guns
+| Armor = '''Ferro-Carbide Armor''' <br> Nose: 21 <br> Fore Side: 18/18 <br> Aft Sides: 18/18 <br>Aft: 17
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 4 / 6 
+| Crew = 25 officer <br> 68 enlisted/non-rated <br> 38 gunners <br> 34 bay personnel <br> 28 marines    
+| Grav Decks = 1 (100 meters diameter)
+| Escape Pods/Life Boats = 16 / 16
+| Heat Sinks = 800 (1600)
+| Structural Integrity = 29
+| BV (1.0) =
+| BV (2.0) = 16,540<ref>[https://bg.battletech.com/forums/index.php/topic,80855.msg1968387.html#msg1968387 Hazard Class Corvette - BV and Stats]</ref>
+}}
+
+==<u>Overview</u>==
+The '''''Hazard'''''-Class Corvette is a upgrade variant of the venerable ''Pinto'' Class Corvettes produced for Major Periphery nations during the lead up to [[Periphery Uprising]].<br>  
+Constructed by the former far flung Pirate nation turn small Periphery nation. The ''Hazard'' Class  is intended for patrol & escort among it's roles.<br>  
+Five these ships were sold Director-General Helena Cameron's Star League in Exile in the Inner Sphere.<br>  
+
+Light Combatant, more gear for anti-ship/droship role. Design has broad array of capital weaponry. While it's anti-aerospace and point defense are heavily bolstered in comparison to other corvettes.
+
+----
+
+A creation of monbvol, the variant of the [[canon]] Pinto corvette vessel conceived by the Star League in Exile's SLDF as backbone of their fleet. The ship was introduced for the fan story [[Weapons of War Saga: The Final March]]. 
+
+==<u>Class History</u>==
+The ''Pinto'' Class Corvettes originally designed by the [[Rim Worlds Republic]], which ultimately led the Inner Sphere into chaos. The original ships of Pintos were sold across the Periphery nations.  However, the Star League prior yards in the former Republic being destroyed, had secured the plans for the ships.  While last of the original class would be salvaged during the Jihad (3067-3081), the isolated SLDF survivors would found a hidden nation known as ''Sons of Plunder'' and had constructed new production yard for the corvette.
+
+Completely new constructions, these new ''Pintos'' would  be produced in secret from the [[Inner Sphere]].  The most notable (and known) members of the class would be built in 3143-44. <br>  
+These ships were purchased by Director-General Helena Cameron from her sister, the leader of the former Sons of Plunder, Elizabeth Cameron. The former Star League colony had reestablish warship production yard for the ''Pinto'', resulting upgrades into what known as the ''Hazard'' Sub-Class.<br>  
+
+The ''Hazards'' would be employed during the Clan Invasion of 3142-3146 trying fend off the deep strikes to conqueror what remained of the Republic the Sphere and allied Inner Sphere powers.
+
+==<u>Canonity</u>==
+The ''Pinto'' Class Corvettes are canon, however this variant was never built.
+
+==<u>Armament and Equipment</u>==
+Using the design schematics of the original ''Pinto'', the ''Hazard's'' hull bolsters 92 metric tons of Ferro-Carbide, giving it a modest amount protection comparison to other corvettes built in the past.
+The ship's main power plant, allows it move swiftly in comparison to most ships employed by the SLDF in Exile's Navy.
+
+Like the ''Pinto'', the ship retains two [[squadron]]s of Aerospace Fighters and pair of [[small craft]]. The ship's cargo capacity is increased to few extra tons over it's predecessor.
+
+It's armament arrangement makes it a light general combatant with wide spread of weapons.  The ship's forward anti-warship/dropship weapon firepower comes from it's nose mounted Light Naval PPCs, and forward side mounted facing Class 35 Naval Lasers.  For it's anti-aerospace craft defenses is bolstered with five Extended-Range Large Lasers, backed up by 10 Medium Lasers. It's [[point defense]] weapons consist of 12 Small Lasers and 20 machine guns. The ship's broadside features hard hitting Class 10 Naval Autocannon with 5 additional ER Large Lasers and Class 20 Autocannons taking care anything small that may get too close.  While each of it's aft sides bolster's the ship long reaching weapons, namely it's twin Barracuda Capital Missile launchers and same array of point defense weapons mounted forward sides, namely Small Lasers and Machine guns. While the aft itself features a single Class 35 Naval Laser.
+
+===<u>Weapon Placement</u>===
+*;Nose : x2 Naval PPCs <br> x5 ER Large Lasers <br> x10 Medium lasers 
+
+*;Forward Right/Left Sides : x1 NL/35 <br> 12 Small Laser <br> 20 Machine Gun (1,800 shots)
+
+*;Broadside Right/Left : x1 Naval Autocannon/10 / NAC/10 (60 shots) <br> x2 AC/20 (100 shots) <br> x5 ER Large Lasers
+
+*;Aft Side Right/Left Sides : x2 Capital Missile Launcher (60 shots) <br> 12 Small Laser <br> 20 Machine Gun (1,800 shots)
+
+*; Aft : x1 NL/35
+
+<u>Ammunition</u>:<br>
+-120 rounds of NAC/10 ammunition (24 tons)<br>
+-7,200 rounds of Machine Gun ammunition (36 tons)<br>
+-200 rounds of AC/20 ammunition (40 tons)<br>
+-120 rounds of Barracuda ammunition (3,600 tons)<br>
+
+==<u>Cargo</u>==
+*Bay 1:  Small Craft (2)         2 Doors                                 
+*Bay 2:  Fighter (12)            4 Doors                               
+*Bay 3:  Cargo (11,012.50 tons)  1 Doors 
+
+==<u>Game Stats Breakdown</u>==
+Tech Rating:       Tech Rating: E/X-X-X-F<br>
+Total Cost:        5,001,930,000 C-bills (BV2)<br>
+Battle Value:      16,540 (BV2)<br>
+
+==<u>Notes</u>==
+*<u>Wiki Note</u>: Two variants were made, the one named HazardCorvette Alternate was chosen as the final candidate to become unit represented here.
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/18KUSsxJS5RTRATIPZ8mMTurX-NCoHT_I/view?usp=share_link HazardClass Corvette - MegaMek File]
+*[https://drive.google.com/file/d/1YghI9Kglftq9YYD3LpgfF5Oyqy-M4azN/view?usp=drive_link HazardClass Corvette - Record Sheet]
+*[https://drive.google.com/file/d/1LoQu-peV8ZD1EpTz2edLmEowfQTHwC_b/view?usp=drive_link HazardClass Corvette - Alpha Strike Data Card]
+
+==<u>Bibliography</u>==
+*[https://bg.battletech.com/forums/index.php/topic,80855.msg1945006.html#msg1945006 Original posting of the Hazard Class Corvette (alternate, revised version) ]
+*[[Weapons of War Saga: The Final March]]
+*[[Revenants of the Star League]]
+
+==<u>References</u>==
+<references/>
+[[Category:Works by monbvol|Hazard]]
+[[Category:Small WarShips|Hazard]]
+[[Category:WarShipsCustom|Hazard]]
+[[Category:Revenants of the Star League AU|Hazard]]

@@ -1,0 +1,285 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/AB_Chpt_18
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-12-24T18:46:23Z)
+TITLE: AB Chpt 18
+
+[[File:Aurigan Battleship (BattleTech CYOA SI) Cover Art.png|frameless|right|400px|link=Aurigan Battleship (BattleTech CYOA)]]
+
+'''<<<u>[[AB_Chpt_17|Previous Chapter]]</u>''' - '''[[Aurigan Battleship (BattleTech CYOA)#Chapter_Links|Return to Story Index]]''' - '''<u>[[AB_Chpt_I5|Next Chapter]]</u>>>'''<br>
+==<u>''Enterprise Arc'' - '''3.8'''<br><br>Chapter 18 - [[Aurigan Battleship (BattleTech CYOA)]]</u>==
+----
+==='''''<u>Organizing the Aurigan Sentinels</u>'''''===
+'''Cordia City, Coromodir VI'''<br>
+'''Aurigan Reach, Aurigan Coalition'''<br>
+'''20th January 3021'''<br>
+
+"So moving on from 'Mechs, I want to discuss other military productions," I say, bringing Lord Espinosa out of his thoughts.
+
+"Aerospace?" inquires Victoria's father and I hesitate.
+
+"Sort of?" I offer, "I was thinking of covering vehicles and a proposed [[combined arms]] doctrine first since it plays directly into the discussion we just had on 'Mechs, but I do have some aerospace stuff to cover."
+
+"Combat vehicles is an acceptable new topic," says Lord Espinosa, "Continue."
+
+"Well, I'm thinking of a combined arms doctrine for ACM as it has historically been successful," I say, "The SLDF made heavy usage of combined arms with their Independent Regiments being a mixture of tanks and 'Mechs, sometimes with ASFs too. They had the original Regimental Combat Teams and many of their Line Regiments had organic support.
+
+"And more modernly, there is the AFFS. The FedSuns used to have one of the worst militaries in the Inner Sphere until one of their Princes turned things around by implementing the modern version of the [[Regimental Combat Team]]. Now they are widely considered the most successful military in the Inner Sphere and it is because of the combined arms Regimental Combat Teams that they use."
+
+"It seems you've done your research on this," says Lord Espinosa, his words a statement rather than a question.
+
+"Yes, sir," I reply, "From my own research into how best to use and expand the ''Aurigan Sentinels'', I have determined that the advantages of combat vehicles over 'Mechs are twofold, specialization and relative cheapness. Taking advantage of those two things will be the best way to implement a combined arms doctrine.
+
+"The biggest value of a combat vehicle compared to 'Mech is the relative cheapness of it. They are cheaper and easier to make, allowing for greater production output and customer purchasing. They are also cheaper and easier to maintain, putting less of a burden on your techs. You can use an ICE engine instead of a fusion engine for even easier maintenance. Finally, they might require more crew, but the requirements of a tanker are lower than that of a MechWarrior. On top of that, learning how to crew a tank is easier and quicker than learning how to pilot a 'Mech.
+
+"Which leads into combat vehicles being better specialists. BattleMechs are generalists and while specializing them towards a certain task can be done, it is generally to be wasteful and over-specialized if taken to the same lengths that you can go with a vehicle instead. Speedy scouts and pure missile boats are considered good when applied to vehicles, but bad when applied to 'Mechs.
+
+"In this regard, I find there are three main roles where a specialized vehicle outperforms a specialized 'Mech. The first is scouts. A fast and nimble hovercraft will outperform 'Mechs in the same role outside of certain terrain types. The second is fire support, a vehicle is less disadvantaged by carrying a lot of heavy firepower to the exclusion of other aspects. The LRM Carrier is a good example of that. The third is infantry transport, something that vehicles can do while 'Mechs can't."
+
+"You have certainly thought things out," says Lord Espinosa neutrally, "With the theory laid out, I presume your plan to make use of it is coming up next?"
+
+"That's right," I confirm, "I've already had some experience with setting up a combined arms doctrine in the Aurigan Sentinels, a necessary borne of having to use six ''Fortress''-class DropShips. Due to limited assets, I've had to buy more vehicles to fill out the ranks."
+
+"Two companies of ''LRM Carriers'' from Quikscell and two companies of Vargrs from Ragnarok Engineering," comments Lord Espinosa, "All purchased from Mechdur."
+
+"That's right," I say, "At the moment, the ''1st Aurigan Sentinels'' and the ''2nd Aurigan Sentinels'' are going to have different vehicles, but that is due to the limited number of Alacorns I have. Those are irreplaceable LosTech and there is no hope of building any more in the foreseeable future. If there is ever a ''3rd Aurigan Sentinels'', their vehicle composition will have more in common with the 2nd than the 1st.
+
+"That said, the theory remains the same. One lance of fire support, be it ''Alacorns'' or ''LRM Carrier'', one lance of ''Manticores'' and one lance of supporting elements. The last of those consists of two ''Vargr'' APCs for the infantry platoons along with a ''Mobile HQ'' to coordinate the battalion and a MASH Truck for any casualties. I'm not sure how that'll work out, but I've fire support for the 'Mechs, ''Manticores'' are solid tanks and a lance to assist the operations of the battalion."
+
+"I'll certainly be interested in seeing how that works out for you," says Lord Espinosa, "You envision something similar for the ACM?"
+
+"''LRM Carriers'' and, to a lesser degree, SRM Carriers work as fire support and make up for a lack of missile boats in our 'Mech line up," I answer, "I favour the former, but that is mostly due to it being more likely to survive to be useful due to not needing to get up close. A SRM Carrier needs to get into close range while a LRM Carrier can sit back and let other units do spotting for it.
+
+"Other vehicles could work, but unlike the Missile Carriers, the Reach doesn't have any native production. The Canopians should be willing to sell us the ''Pike'' with its Light Autocannons, but we might have trouble getting the ''Schrek'' for its PPCs or the Partisan for its Medium Autocannons.
+
+"As for light scouts, I have a ''J. Edgar'' factory on Perdition. With its speed, it should serve as a speedy recon vehicle for heavier friendly forces as part of a combined arms doctrine. As far as combat goes, it is fairly lacking in regards to fire power, which is why the factory was for sale for me to buy. If we want a combat scout or a scout that can double as a skirmisher, we'll want to look into doing something like licensing the ''Pegasus''.
+
+"Otherwise, I suggest trying to get our hands on a Manticore license to set up domestic production of them. They are an excellent tank and for how much they cost to get and operate, the ACM will get a lot out of them. I see them as being our main line tank, acting the tank counterpart to our Medium 'Mechs despite the heavier tonnage.
+
+"Nora Engineering also has a ''Von Luckner'' license that the ACM could use. On paper, it is a nasty close range brawler that we could use. Perhaps by having lighter and faster elements bait the enemy into getting close? Or by assigning it as a bodyguard to something like the ''[[LRM Carriers]]'' to deter the enemy from getting close or punishing them if they do?
+
+"Another thing to look into," says Lord Espinosa, "Like with the 'Mechs, I'll have to do my own assessment, but from the sounds of it, you've done a good job of figuring how to fulfill the ACM's needs with what the Coalition has available to it. Are your aerospace plans up next?"
+
+"I suppose it makes sense to leave APCs until we cover infantry," I concede, "With Aerospace, do you want to start with the ASFs or the DropShips?"
+
+"What do you mean by DropShips?" demands Lord Espinosa sharply, leaning forward as he focuses his attention fully on me.
+
+"DropShips it is then," I say, "Considering how many ''Fortress''-class DropShips I have and well-known they are for being prone to breaking, I approached Semier Data Tron about sourcing spare parts. The CEO of Semier Data Tron responded with a proposal that I'm afraid is beyond me and would require you and High Lord Arano to be onboard, but I believe it will be in the interests of the Aurigan Coalition to accept."
+
+"And what is it that Semier Data Tron is proposing?" inquires Lord Espinosa.
+
+"In recent years, the construction of Fortress-class DropShips has ended, partially due to certain part suppliers going out of business and partially due to a lack of interest in the design," I tell him, "Semier Data Tron's CEO proposed that production of the Fortress-class be transferred to the Reach. Basically shipping over tooling and workers to set up an Aurigan branch of Semier Data Tron via the Terran Corridor and then down through the Suns."
+
+"That sounds too good to be true," muses Lord Espinosa, "What's the catch?"
+
+"There are two drawbacks," I answer, "First is that Semier Data Tron will need to be discreet. What they are doing will be legal and aboard the board, but the Archon might try and block it just to retain the possibility of making more Fortresses. Nevermind that it has been close to two decades since the LCAF last bought one.
+
+"The second drawback is that the Semier Data Tron wants some guarantee of profits from this. I find it understandable from their end of things, but they do want an agreement that the Aurigan Coalition will purchase some ''Fortress''-class DropShips. I would do it myself, but I lack the income and cash reserves for it right now so short of selling my ''Alacorns'' at premium prices or some other LosTech I would rather keep for now, I won't be able to afford it. Hence the need to get you and High Lord Arano onboard before this can go further."
+
+"I cannot speak for Tamati, but you certainly have my support, General Nora," says Lord Espinosa, only half paying attention to me as he has a calculating look on his face, "Tell me, what do you know of ship production in the Reach?"
+
+Other than the fact there isn't any, not much. The closest we have is a maintenance slip for JumpShips at Mechdur while Tyrlon has some shipyards that can repair and service DropShips, but not build new ones.
+
+"Only that it doesn't exist," I tell Lord Espinosa.
+
+"Not entirely true," replies Lord Espinosa, "Mechdur and Tyrlon both have limited capability to maintain existing vessels, but Lyreton, just on the edge of the Frontier, has the ability to make new DropShip.
+
+''Wait, what?''
+
+"Wait, what?" I blurt out, "How does that work? Lyreton is an independent world. How can they be independent if they can build DropShips?"
+
+"The Capellans abandoned Lyreton when their shipyards stopped being able to make Invader JumpShips," explains Lord Espinosa, "The local government tricked the Confederation into thinking all of their ship production was over and continued to build Unions and Leopards with newfound independence."
+
+"That still doesn't explain why the Capellans haven't reconquered them," I point out, "DropShip production would be enough to justify that."
+
+"I don't have all the answers, but I believe the Confederation doesn't care enough about the Periphery to investigate properly," replies Lord Espinosa as he leans back again, "For the same reason they didn't recognise the Coalition as a legitimate state, they probably don't care for rumours of a working shipyard in the Periphery.
+
+"The fact that Lyreton is unfortunately prone to civil conflict doesn't help. Nor does the fact the shipyards are slowly breaking down. When I was a boy, Lyreton could produce one Union and two Leopards per year. When I ascended to the Principe of Coromodir V, they could only make one Leopard per year and one Union per two years. At the current rate, they will be struggling to make any DropShips per year by the end of the decade and by the time that Victoria succeeds me, they likely won't be making Unions anymore."
+
+"Is the Aurigan Coalition doing anything to secure the Lyreton shipyards for ourselves?" I question, "With the memory core I found, restoration of the shipyards should be possible."
+
+"Tamati and I are in discussions with one of the Lyreton factions in regards to helping them win their civil war in exchange for joining the Coalition," answers Lord Espinosa, "Now regarding the ''Fortress''-class DropShips, I need you to put me in touch with Semier Data Tron. It will be costly, but House Espinosa can afford this one way or another and I will not let this opportunity slip by us."
+
+"I'll have Victoria handle passing things over," I tell him and he gives me a nod of approval, "Moving onto ASFs, I'm afraid it isn't my area of expertise so I'm a lot more limited here. At the moment, I'm looking into using my connections in Pinard Protectorates Limited to get access to their Thunderbird and ''Sabre'' licenses. I'm not sure how good they are as ASFs, but I do know that they aren't bad either. Trading some of my 'Mech licenses for ASF licenses should be doable. Assuming that we don't just settle for purchasing from the Taurians directly."
+
+"I can investigate matters of ASFs myself," says Lord Espinosa, "There is no reason why you need to do anything and you have already done much for the Reach. You are a true daughter of the Aurigan Coalition."
+
+"Thank you, sir," I answer, unable to keep myself from beaming under the praise of a man who could become the greatest monster in the Reach.
+
+"Now, I believe infantry are the last thing you have to cover," says Lord Espinosa and I take my cue to continue.
+
+"For infantry, I am focusing on turning all of the Aurigan Sentinels' infantry into heavy infantry aka soldiers in power armour," I say, "While there are logistical concerns with the power armour only having enough power for twenty-four hours, light infantry cannot compete with heavy infantry. The latter are all but immune to small arms and light infantry have to use anti-Mech grade weapons to effectively harm heavy infantry.
+
+"Likewise, 'Mechs and tanks have to target heavy infantry to take them out. Simply spraying machine gun fire is just as ineffective against [[power armor]] as it is against a 'Mech or tank. They have to concentrate it, which adds to the survivability and usefulness of heavy infantry."
+
+"So apart from costs and logistics, heavy infantry is superior to light infantry," muses Lord Espinosa, "Do you plan to give all infantry power armor? That can't be cheap."
+
+"I can spare some suits of power armor for your own people to test," I offer, "And as for upgrading all infantry, I don't know. Limited space aboard DropShips means that all offensive deployments will want to use heavy infantry over light infantry, but for defensive garrisons and militias? I don't know enough to say if the price of equipping them all with power armour is feasible or worth it."
+
+"Another thing that I can investigate," says Lord Espinosa, "You can handle looking into offensive usages of infantry with the Aurigan Sentinels and I'll explore the viability for usage across the ACM and planetary militias. Is that all?"
+
+"Only APCs left to cover," I answer, "I personally favor the ''Slepnir'' and ''Vargr''. While they are more expensive than more standard APCs, I feel the extra armour is worth it. I've actually got Ragnarok Engineering looking into making versions designed to carry heavy infantry specifically. Something for the ''Aurigan Sentinels'' to use and considering how much of the corporation I bought up along with the fact that they'll have at least one ready-made customer, I'll come up with something. Even if it is just a single production line."
+
+"Nothing for regular infantry?" inquires Lord Espinosa.
+
+"I'm looking to go full heavy infantry," I reply with a shrug, "Figuring out how light infantry works isn't something I'll need to concern myself with. Heavy infantry are better with heavy APCs, but I don't know what's best for light infantry."
+
+[[File:Aurigan Battleship (BattleTech CYOA SI) Cover Art.png|frameless|right|400px|link=Aurigan Battleship (BattleTech CYOA)]]
+
+'''<<<u>[[AB_Chpt_17|Previous Chapter]]</u>''' - '''[[Aurigan Battleship (BattleTech CYOA)#Chapter_Links|Return to Story Index]]''' - '''<u>[[AB_Chpt_I5|Next Chapter]]</u>>>'''<br>
+==<u>''Enterprise Arc'' - '''3.8'''<br><br>Chapter 18 - [[Aurigan Battleship (BattleTech CYOA)]]</u>==
+----
+==='''''<u>Organizing the Aurigan Sentinels</u>'''''===
+'''Cordia City, Coromodir VI'''<br>
+'''Aurigan Reach, Aurigan Coalition'''<br>
+'''20th January 3021'''<br>
+
+"So moving on from 'Mechs, I want to discuss other military productions," I say, bringing Lord Espinosa out of his thoughts.
+
+"Aerospace?" inquires Victoria's father and I hesitate.
+
+"Sort of?" I offer, "I was thinking of covering vehicles and a proposed [[combined arms]] doctrine first since it plays directly into the discussion we just had on 'Mechs, but I do have some aerospace stuff to cover."
+
+"Combat vehicles is an acceptable new topic," says Lord Espinosa, "Continue."
+
+"Well, I'm thinking of a combined arms doctrine for ACM as it has historically been successful," I say, "The SLDF made heavy usage of combined arms with their Independent Regiments being a mixture of tanks and 'Mechs, sometimes with ASFs too. They had the original Regimental Combat Teams and many of their Line Regiments had organic support.
+
+"And more modernly, there is the AFFS. The FedSuns used to have one of the worst militaries in the Inner Sphere until one of their Princes turned things around by implementing the modern version of the [[Regimental Combat Team]]. Now they are widely considered the most successful military in the Inner Sphere and it is because of the combined arms Regimental Combat Teams that they use."
+
+"It seems you've done your research on this," says Lord Espinosa, his words a statement rather than a question.
+
+"Yes, sir," I reply, "From my own research into how best to use and expand the ''Aurigan Sentinels'', I have determined that the advantages of combat vehicles over 'Mechs are twofold, specialization and relative cheapness. Taking advantage of those two things will be the best way to implement a combined arms doctrine.
+
+"The biggest value of a combat vehicle compared to 'Mech is the relative cheapness of it. They are cheaper and easier to make, allowing for greater production output and customer purchasing. They are also cheaper and easier to maintain, putting less of a burden on your techs. You can use an ICE engine instead of a fusion engine for even easier maintenance. Finally, they might require more crew, but the requirements of a tanker are lower than that of a MechWarrior. On top of that, learning how to crew a tank is easier and quicker than learning how to pilot a 'Mech.
+
+"Which leads into combat vehicles being better specialists. BattleMechs are generalists and while specializing them towards a certain task can be done, it is generally to be wasteful and over-specialized if taken to the same lengths that you can go with a vehicle instead. Speedy scouts and pure missile boats are considered good when applied to vehicles, but bad when applied to 'Mechs.
+
+"In this regard, I find there are three main roles where a specialized vehicle outperforms a specialized 'Mech. The first is scouts. A fast and nimble hovercraft will outperform 'Mechs in the same role outside of certain terrain types. The second is fire support, a vehicle is less disadvantaged by carrying a lot of heavy firepower to the exclusion of other aspects. The LRM Carrier is a good example of that. The third is infantry transport, something that vehicles can do while 'Mechs can't."
+
+"You have certainly thought things out," says Lord Espinosa neutrally, "With the theory laid out, I presume your plan to make use of it is coming up next?"
+
+"That's right," I confirm, "I've already had some experience with setting up a combined arms doctrine in the Aurigan Sentinels, a necessary borne of having to use six ''Fortress''-class DropShips. Due to limited assets, I've had to buy more vehicles to fill out the ranks."
+
+"Two companies of ''LRM Carriers'' from Quikscell and two companies of ''Vargrs'' from Ragnarok Engineering," comments Lord Espinosa, "All purchased from Mechdur."
+
+"That's right," I say, "At the moment, the ''1st Aurigan Sentinels'' and the ''2nd Aurigan Sentinels'' are going to have different vehicles, but that is due to the limited number of Alacorns I have. Those are irreplaceable LosTech and there is no hope of building any more in the foreseeable future. If there is ever a ''3rd Aurigan Sentinels'', their vehicle composition will have more in common with the 2nd than the 1st.
+
+"That said, the theory remains the same. One lance of fire support, be it ''Alacorns'' or ''LRM Carrier'', one lance of ''Manticores'' and one lance of supporting elements. The last of those consists of two ''Vargr'' APCs for the infantry platoons along with a ''Mobile HQ'' to coordinate the battalion and a MASH Truck for any casualties. I'm not sure how that'll work out, but I've fire support for the 'Mechs, ''Manticores'' are solid tanks and a lance to assist the operations of the battalion."
+
+"I'll certainly be interested in seeing how that works out for you," says Lord Espinosa, "You envision something similar for the ACM?"
+
+"''LRM Carriers'' and, to a lesser degree, SRM Carriers work as fire support and make up for a lack of missile boats in our 'Mech line up," I answer, "I favour the former, but that is mostly due to it being more likely to survive to be useful due to not needing to get up close. A SRM Carrier needs to get into close range while a LRM Carrier can sit back and let other units do spotting for it.
+
+"Other vehicles could work, but unlike the Missile Carriers, the Reach doesn't have any native production. The Canopians should be willing to sell us the ''Pike'' with its Light Autocannons, but we might have trouble getting the ''Schrek'' for its PPCs or the Partisan for its Medium Autocannons.
+
+"As for light scouts, I have a ''J. Edgar'' factory on Perdition. With its speed, it should serve as a speedy recon vehicle for heavier friendly forces as part of a combined arms doctrine. As far as combat goes, it is fairly lacking in regards to fire power, which is why the factory was for sale for me to buy. If we want a combat scout or a scout that can double as a skirmisher, we'll want to look into doing something like licensing the ''Pegasus''.
+
+"Otherwise, I suggest trying to get our hands on a Manticore license to set up domestic production of them. They are an excellent tank and for how much they cost to get and operate, the ACM will get a lot out of them. I see them as being our main line tank, acting the tank counterpart to our Medium 'Mechs despite the heavier tonnage.
+
+"Nora Engineering also has a ''Von Luckner'' license that the ACM could use. On paper, it is a nasty close range brawler that we could use. Perhaps by having lighter and faster elements bait the enemy into getting close? Or by assigning it as a bodyguard to something like the ''[[LRM Carriers]]'' to deter the enemy from getting close or punishing them if they do?
+
+"Another thing to look into," says Lord Espinosa, "Like with the 'Mechs, I'll have to do my own assessment, but from the sounds of it, you've done a good job of figuring how to fulfill the ACM's needs with what the Coalition has available to it. Are your aerospace plans up next?"
+
+"I suppose it makes sense to leave APCs until we cover infantry," I concede, "With Aerospace, do you want to start with the ASFs or the DropShips?"
+
+"What do you mean by DropShips?" demands Lord Espinosa sharply, leaning forward as he focuses his attention fully on me.
+
+"DropShips it is then," I say, "Considering how many ''Fortress''-class DropShips I have and well-known they are for being prone to breaking, I approached Semier Data Tron about sourcing spare parts. The CEO of Semier Data Tron responded with a proposal that I'm afraid is beyond me and would require you and High Lord Arano to be onboard, but I believe it will be in the interests of the Aurigan Coalition to accept."
+
+"And what is it that Semier Data Tron is proposing?" inquires Lord Espinosa.
+
+"In recent years, the construction of Fortress-class DropShips has ended, partially due to certain part suppliers going out of business and partially due to a lack of interest in the design," I tell him, "Semier Data Tron's CEO proposed that production of the Fortress-class be transferred to the Reach. Basically shipping over tooling and workers to set up an Aurigan branch of Semier Data Tron via the Terran Corridor and then down through the Suns."
+
+"That sounds too good to be true," muses Lord Espinosa, "What's the catch?"
+
+"There are two drawbacks," I answer, "First is that Semier Data Tron will need to be discreet. What they are doing will be legal and aboard the board, but the Archon might try and block it just to retain the possibility of making more Fortresses. Nevermind that it has been close to two decades since the LCAF last bought one.
+
+"The second drawback is that the Semier Data Tron wants some guarantee of profits from this. I find it understandable from their end of things, but they do want an agreement that the Aurigan Coalition will purchase some ''Fortress''-class DropShips. I would do it myself, but I lack the income and cash reserves for it right now so short of selling my ''Alacorns'' at premium prices or some other LosTech I would rather keep for now, I won't be able to afford it. Hence the need to get you and High Lord Arano onboard before this can go further."
+
+"I cannot speak for Tamati, but you certainly have my support, General Nora," says Lord Espinosa, only half paying attention to me as he has a calculating look on his face, "Tell me, what do you know of ship production in the Reach?"
+
+Other than the fact there isn't any, not much. The closest we have is a maintenance slip for JumpShips at Mechdur while Tyrlon has some shipyards that can repair and service DropShips, but not build new ones.
+
+"Only that it doesn't exist," I tell Lord Espinosa.
+
+"Not entirely true," replies Lord Espinosa, "Mechdur and Tyrlon both have limited capability to maintain existing vessels, but Lyreton, just on the edge of the Frontier, has the ability to make new DropShip.
+
+''Wait, what?''
+
+"Wait, what?" I blurt out, "How does that work? Lyreton is an independent world. How can they be independent if they can build DropShips?"
+
+"The Capellans abandoned Lyreton when their shipyards stopped being able to make Invader JumpShips," explains Lord Espinosa, "The local government tricked the Confederation into thinking all of their ship production was over and continued to build Unions and Leopards with newfound independence."
+
+"That still doesn't explain why the Capellans haven't reconquered them," I point out, "DropShip production would be enough to justify that."
+
+"I don't have all the answers, but I believe the Confederation doesn't care enough about the Periphery to investigate properly," replies Lord Espinosa as he leans back again, "For the same reason they didn't recognise the Coalition as a legitimate state, they probably don't care for rumours of a working shipyard in the Periphery.
+
+"The fact that Lyreton is unfortunately prone to civil conflict doesn't help. Nor does the fact the shipyards are slowly breaking down. When I was a boy, Lyreton could produce one Union and two Leopards per year. When I ascended to the Principe of Coromodir V, they could only make one Leopard per year and one Union per two years. At the current rate, they will be struggling to make any DropShips per year by the end of the decade and by the time that Victoria succeeds me, they likely won't be making Unions anymore."
+
+"Is the Aurigan Coalition doing anything to secure the Lyreton shipyards for ourselves?" I question, "With the memory core I found, restoration of the shipyards should be possible."
+
+"Tamati and I are in discussions with one of the Lyreton factions in regards to helping them win their civil war in exchange for joining the Coalition," answers Lord Espinosa, "Now regarding the ''Fortress''-class DropShips, I need you to put me in touch with Semier Data Tron. It will be costly, but House Espinosa can afford this one way or another and I will not let this opportunity slip by us."
+
+"I'll have Victoria handle passing things over," I tell him and he gives me a nod of approval, "Moving onto ASFs, I'm afraid it isn't my area of expertise so I'm a lot more limited here. At the moment, I'm looking into using my connections in Pinard Protectorates Limited to get access to their Thunderbird and ''Sabre'' licenses. I'm not sure how good they are as ASFs, but I do know that they aren't bad either. Trading some of my 'Mech licenses for ASF licenses should be doable. Assuming that we don't just settle for purchasing from the Taurians directly."
+
+"I can investigate matters of ASFs myself," says Lord Espinosa, "There is no reason why you need to do anything and you have already done much for the Reach. You are a true daughter of the Aurigan Coalition."
+
+"Thank you, sir," I answer, unable to keep myself from beaming under the praise of a man who could become the greatest monster in the Reach.
+
+"Now, I believe infantry are the last thing you have to cover," says Lord Espinosa and I take my cue to continue.
+
+"For infantry, I am focusing on turning all of the Aurigan Sentinels' infantry into heavy infantry aka soldiers in power armour," I say, "While there are logistical concerns with the power armour only having enough power for twenty-four hours, light infantry cannot compete with heavy infantry. The latter are all but immune to small arms and light infantry have to use anti-Mech grade weapons to effectively harm heavy infantry.
+
+"Likewise, 'Mechs and tanks have to target heavy infantry to take them out. Simply spraying machine gun fire is just as ineffective against [[power armor]] as it is against a 'Mech or tank. They have to concentrate it, which adds to the survivability and usefulness of heavy infantry."
+
+"So apart from costs and logistics, heavy infantry is superior to light infantry," muses Lord Espinosa, "Do you plan to give all infantry power armor? That can't be cheap."
+
+"I can spare some suits of power armor for your own people to test," I offer, "And as for upgrading all infantry, I don't know. Limited space aboard DropShips means that all offensive deployments will want to use heavy infantry over light infantry, but for defensive garrisons and militias? I don't know enough to say if the price of equipping them all with power armour is feasible or worth it."
+
+"Another thing that I can investigate," says Lord Espinosa, "You can handle looking into offensive usages of infantry with the Aurigan Sentinels and I'll explore the viability for usage across the ACM and planetary militias. Is that all?"
+
+"Only APCs left to cover," I answer, "I personally favor the ''Slepnir'' and ''Vargr''. While they are more expensive than more standard APCs, I feel the extra armour is worth it. I've actually got Ragnarok Engineering looking into making versions designed to carry heavy infantry specifically. Something for the ''Aurigan Sentinels'' to use and considering how much of the corporation I bought up along with the fact that they'll have at least one ready-made customer, I'll come up with something. Even if it is just a single production line."
+
+"Nothing for regular infantry?" inquires Lord Espinosa.
+
+"I'm looking to go full heavy infantry," I reply with a shrug, "Figuring out how light infantry works isn't something I'll need to concern myself with. Heavy infantry are better with heavy APCs, but I don't know what's best for light infantry."
+
+----
+==='''''Elizabeth Nora's Business Empire (3021)'''''===
+
+Founded and fully owns Nora Engineering as a privately-owned business.<br>
+-Orguss Industries has been fully bought out and merged into Nora Engineering.<br>
+-HardfordCo Industries has been fully bought out and merged into Nora Engineering.<br>
+-Lantren Corporation has been fully bought out and merged into Nora Engineering.<br>
+-Stormvanger Assemblies, Unlimited & Stormvanger Assemblies, Light Division have been fully bought out and merged into Nora Engineering.<br>
+-Alphard Trading Corporation Perdition has been fully bought out by Elizabeth when it was on the verge of bankruptcy and it is effectively a subsidiary business of Nora Engineering despite being nominally independent.<br>
+-Factory on Perdition for J. Edgar Light Hover Tanks is being refurbished and expected to be restored by the start of 3023 (200 Combat Vehicles per year)<br>
+-MLN-1B Merlin Factory on Coromodir VI that is a joint venture by Nora Engineering & Mountain Wolf BattleMechs. Factory is currently under construction and predicted to begin production in late 3022 (1 BattleMech per year) and enter full production in 3025 or 3026 (16 BattleMechs per year).<br>
+-MSK-8A Mackie Factory on Coromodir V by Nora Engineering that is funded by House Espinosa. Factory is currently under construction and predicted to begin production in early 3023 (1 BattleMech per year) and enter full production in 3025 or 3026 (10 BattleMechs per year).<br>
+-Nora Engineering has bought out several exoskeleton factories and their component factories on several worlds across the Aurigan Coalition to produce PA(L). There are currently two factories on Coromodir VI and one factory each on Coromodir V, Itrom, Guldra, Panyzr, Tyrlon, Smithon and Mechdur. Each factory is expected to be operational by the end of 3021 and producing between 20 and 30 PA(L) suits per month.
+-Nora Engineering has begun to get involved in producing assorted civilian electronics and hardware, primarily buying out old or run down factories to refit them to make use of the engineering data that Elizabeth found.<br>
+-Nora Engineering has acquired several ammunition factories for standard armour plating, SRMs, LRMs, autocannon shells and other consumables for Aurigan Sentinels with the intention of providing in-house production of supplies at cost for the mercenary unit.<br>
+--Licenses fully owned by Nora Engineering: Urbanmech, Javelin, Falcon, Blackjack, Cicada, Grasshopper, Stiker, Cyclops, J. Edgar & Von Luckner<br>
+--Licenses owned by Nora Engineering: Wasp, Stinger & Phoenix Hawk.<br>
+--Licenses shared with Nora Engineering: Mackie, Merlin & Highlander.
+
+CN9-AL Centurion Factory on Coromodir VI that is owned and run by Corean Enterprises, but Elizabeth has invested into it. Factory is currently under construction and predicted to begin production in late 3022 (1 BattleMech per year) and enter full production in 3024 or 3025 (20 BattleMechs per year)
+
+Elizabeth has heavily invested in Ragnarok Engineering and controls around 30% of its shares.<br>
+Elizabeth has heavily invested in Pinard Protectorates Limited and controls around 25% of its shares.<br>
+Elizabeth has heavily invested in LosTech, Inc and controls around 80% of its shares.<br>
+Elizabeth has invested in Taurus Majoris Mining and controls around 5% of its shares.<br>
+Elizabeth has invested in Pinard-Dicolais Electronics and controls around 5% of its shares.<br>
+Elizabeth has invested in Taurus Territorial Industries and controls around 1% of its shares.<br>
+Elizabeth has invested in Vandenberg Mechanized Industries and controls around 1% of its shares.
+
+Elizabeth has begun to support a multitude of minor mining, agricultural and other commercial businesses across the Aurigan Coalition, the independent worlds of the Aurigan Frontier and the worlds of the Taurian Concordat. She has begun to invest in developing and supporting the basic infrastructure of the Aurigan Frontier's independent systems and the worlds of the Taurian Concordat such as schools, hospitals and utility businesses.
+
+Working with House Karosas, Elizabeth has begun to offer merit-based scholarships for tertiary education across the Reach to generate a pool of skilled labor and professional expertise for Nora Engineering and the Aurigan Coalition.
+
+----
+==<u>Author's Chapter Notes</u>==
+;Word from the Author: ''And that's the end of this arc. Elizabeth discusses the non-Mech roles of the Aurigan Sentinels and the ACM. Vehicles for specialist roles to fulfil niches where a 'Mech would be overspecialised trying to do the same. ASFs is a matter of sourcing from the Taurians and Elizabeth is going all in on PA(L).''<br><br>''As for the DropShips, Lyreton has shipyards by Periphery standards in the HBS game and this is my attempt to reconcile that with the large number of Unions and Leopards in the game. So I'm going with old shipyards that are slowly degrading over time so that by the time the Helm Memory Core reaches the Periphery, the shipyards would be gone, especially with the regular civil wars.''<br><br>''With the Fortresses, at this point in time, there is no interest in them and that doesn't change until 3022 when the FedCom accords are signed. In this fic, the Aurigan Coalition has an interest and is a willingly customer so the Semier Data Tron is taking a gamble because they don't know their fortunes are going to change in a couple of years.''<br><br>''Anyway, the next update and arc will be Eizabeth being sent to retrieve the Argo.''
+
+----
+'''<<<u>[[AB_Chpt_17|Previous Chapter]]</u>''' - '''[[Aurigan Battleship (BattleTech CYOA)#Chapter_Links|Return to Story Index]]''' - '''<u>[[AB_Chpt_I5|Next Chapter]]</u>>>'''<br>
+
+[[Category:Aurigan Battleship Chapters|18, Chapter]]

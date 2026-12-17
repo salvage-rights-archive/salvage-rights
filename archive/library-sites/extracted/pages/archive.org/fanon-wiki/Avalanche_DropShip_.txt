@@ -1,0 +1,39 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Avalanche_(DropShip)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-25T18:35:27Z)
+TITLE: Avalanche (DropShip)
+
+{{SarnaFanon}}
+{{InfoBoxDropShipCustom
+| name = Avalanche
+| Designer = [[Carter-Jackson Industries]]
+| manufacturer = [[Carter-Jackson Industries]]
+| Use = Troop/Vehicle Transport<br>(primarily, rarely sees action as a 'Mech transport)
+| Type = Aerodyne
+| Tech Base = [[Inner Sphere]]
+| Introduced = 3138
+| Mass = 7000 tons
+| Length = Approximately 250 feet from nose to tail,<br>approximately 260 feet from belly to tallest point,<br>wingspan approximately 480 feet
+| Drive System = [[Star League]] V450 
+| Armament = *4 [[Heavy Gauss Rifle]]s
+*6 [[Large Laser]]s (4 facing front, 2 facing back)
+| Armor = 3500 tons, standard
+| Crew = 7 
+| Heat Sinks = 30 (double) 
+| BV (1.0) =
+}}
+[[File:DropShip.png|thumb|right|200px]]
+
+==Description==
+Simply built, easily maintained and reliable,the ship was first produced in 3138 by the newly formed [[Carter-Jackson Industries]]. The ship quickly found it's place as a transport for important individuals. With it's heavy weaponry, it's heavy armor, and it's speed, it serves as a very good transport for important figures. Also, myriad militaries have found it is a good ship to use to insert small groups of men, like a special ops team, and law enforcement agencies have found it useful as a gunship that can deposit a group of men, then provide cover for them as they do their job. Many commanders have also found use for it as an attack vessel, sending groups to attack their enemies exposed resources, poorly defended outpost, and they are good at ambushing enemy forces. With their heavy arms and armor, the transport can take on anything from infantry to a lance of [['Mechs]].
+
+==Armament==
+With it's armament of two [[Heavy Gauss Rifle]]s, and four [[Large Laser]]s, the transport can pack a deadly punch.
+
+==Cargo==
+The cargo bay of the ''Avalanche'' is large enough to handle one lance of heavy or assault-class BattleMechs, two lances of medium or light-class BattleMechs, a company of medium or heavy vehicles, a reinforced company of light vehicles, two platoons of larger Battle Armor, a reinforced company of medium-smaller Battle Armor, or up to almost a battalion's-worth of standard infantry.
+
+==Variants==
+Because production has started so recently, to date, no variants have been manufactured.
+
+==References==
+[[Category:DropShipsCustom|Avalanche]]

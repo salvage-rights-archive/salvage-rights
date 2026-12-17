@@ -1,0 +1,47 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Nike_(Custom_Mech)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:38:16Z)
+TITLE: Nike (Custom Mech)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Nike
+| designer = Underadarkhand
+| manufacturer = Nuvo Spartan Mech Works
+| model = NK1
+| class = Medium
+| cost = 11,261,500 C-Bills
+| mass = 50 Tons
+| chassis = [[Endo Steel]]
+| armor = [[Ferro-Fibrous]]
+| engine = 350 XL Fusion
+| speed = 
+Walk 75.6 km/h
+Max 118.8 km/h
+| jumpjets = 7
+| armament = 
+*2x [[Medium Pulse Laser]]s
+*1x [[Large Pulse Laser]]
+*1x [[Small Pulse Laser]]
+| BV (1.0) = 1,966
+| BV (2.0) = 2,048
+}}
+
+==Description==
+
+The ''Nike'' was designed by the Lost Clan Nuvo Sparta to be a recon killer.  It pulls this job off well considering its high speed and heavy armaments.  The downside to this 'Mech is that it's size makes it a little less than ideal for the role of recon killer.  Most recon 'Mechs run when they see this monster chasing after them.
+
+It did fit another role just as well if not better, that of the hit-and-run guerrilla.  Its nine tons of armor and all energy weapons payload makes it a great behind enemy lines fighter.
+
+==Armament==
+
+The ''Nike's'' main weapon, a Large Pulse Laser, is backed up by two Medium Pulse Lasers and a Small Pulse Laser.  This high heat producing payload is cooled by twelve double heat sinks that keep the heat down to a reasonable level.
+
+==Variants==
+
+A recent find in one of the older archives in Nuvo Spartan space shows that there was a small amount, of what has become known as the NK.5,  built.  The weapon systems that were replaced by the pulse lasers consisted of one ER Large Laser, three ER Medium Lasers, two ER Small Lasers and it carries fifteen double heat sinks to keep it cool.  It is unknown why this variant disappeared from the Lost Clan's Ranks.
+
+==References==
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

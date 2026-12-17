@@ -1,0 +1,78 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Zanbato_Assault_BattleMech_(BotH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-08-02T01:25:59Z)
+TITLE: Zanbato Assault BattleMech (BotH)
+
+{{InfoBoxBattleMechCustom
+| image = {{#tag:tabber| Main={{{1|[[File:Zanbato Assault Mech (BotH).png|266px]]}}} {{!}}-{{!}} In Combat={{{2|[[File:Zanbato Assault Mech - DCMS livery (BotH).png|266px]]}}} }}
+| name = <u>''Zanbato''</u>
+| designer = MarkWarrior
+| manufacturer = Wakazashi Enterprises<br>New Samarkand<br>(Draconis Combine)
+| year of production = 3020
+| model = ZNB-10
+| class = Assault
+| mass = 80 tons
+| chassis = Alshain 72 Fixer
+| armor = <u>Maximillian 42 Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 28/9<br> <u>R/L Torso (Rear)</u> 19/6<br> <u>R/L Arm</u>: 19<br> <u>R/L Leg</u>: 25<br>
+| engine = Pitban 320 
+| speed = <u>Regular Speeds</u><br>Cruise Speed: 43.2 kph<br>Flank Speed: 64.8 kph
+| jumpjets = Lexington Lifters<br>Jump Capacity: 90 meters
+| armament =
+*2x[[PPC|PPCs]]
+*3x[[Medium Lasers]]
+*1x[[SRM|SRM-4]]
+*2x[[Machine Guns]]
+*1x[[Flamer|Flamer]]
+| BV (1.0) = 
+| BV (2.0) = 1,876
+}}
+
+==<u>Description</u>==
+The '''''Zanbato'' Assault BattleMech''' is a project by the [[Draconis Combine]] to produce a new 'mech to combat the Age of War designs that were becoming more prominent during the tail end of the 3rd Succession War. The Zanbato was dreamt up by Wakazashi Enterprises as an answer to the Coordinator's problem request for a new design. The project took three years to develop and another two before the first prototypes were  deployed just in time for a resurgence in the [[3rd Succession War]].
+
+The ''Zanbato'' was designed by [[:Category:Works by MarkWarrior|MarkWarrior]] for his fan story, ''[[Blood on the Horizon]]''.
+
+-----
+===<u>History</u>===
+The Zanbato originated as an Wakazashi enterprises engineer's thought of taking a ''Panther'' and upscaling it to an assault mech's size. Unfortunately, while those projects proved unfruitful, the company had taken the plans and reworked them in time to present the new 'mech to Coordinator Takashi Kurita in 3015 when he requested new designs after the disastrous losses the Combine took during the Lyran Commonwealth's retaking of the Kessel system.
+
+-----
+==<u>Armament and Equipment</u>==
+The ZNB-10 ''Zanbato'', became known for being a capable command 'mech while also serving as a frontline combatant. Often called the Combine's ''[https://www.sarna.net/wiki/Victor Victor]'', the mech carries two PPCs as it's primary long-range armament. While a trio of Medium lasers, and an SRM-4 pack make up the medium-range armament of the 'mech. For infantry and close-quarters fights, a pair of machine guns and a flamer round out this 'mech's weapons. A trio of jump jets add extra mobility to the already maneuverable 'mech.
+
+Twin Lords-Light PPCs provide the primary long-range firepower, while three Victory-93R medium lasers and a Telos SRM-4 Pack make up the medium-range and can open up any holes made by the lasers and PPCs. For anti-infantry, a pair of Sperry Browning Machine guns and a Nimakachi flamer make up the difference.<br><br>It's chassis is protected by 11.5 tons of Maximillian 42 standard armor, while ammunition for the SRMs and Machine guns are fitted in the side torso along with it's PPCs.
+
+-----
+==<u>Variants</u>==
+*'''ZNB-10A''' : Alternated prototype version of the ''Zanbato'', the 10A drop it's top speed to 54 kph for increased armor to 15 tons. The SRM4 launcher changed to a larger SRM6, and increase of heat sinks to 23 to allow firing all weapons and move in combat with little worry of overheating.  BV2=1,700, Cost: 6,911,640 C-bills 
+
+-----
+==<u>Technical Notes</u>==
+'''Total Cost''': 8,092,740 C-bills<br>
+'''Tech Rating''': D/X-E-D-D<br>
+'''Battle Value''': 1,523<br>
+
+----
+==<u>Design Quirks</u>==
+*Battle Fists (LA)
+*Battle Fists (RA)
+*Cramped Cockpit
+*Exposed Actuators
+
+-----
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1TAIgaifiVw1-jI0AZzHZqjOkFwKXoyLt/view?usp=sharing Downloadable PDF Record Sheet for the ''Zanbato'' Assault Mech - Standard Variant]<br>
+[https://drive.google.com/file/d/1YdGziqSFLWRxdTEI7qCSJgbJTT4k5yJ0/view?usp=drive_link Downloadable MegaMek File for the ''Zanbato'' Assault Mech - Standard Variant]<br>
+
+[https://drive.google.com/file/d/1f78FY4TGuPqeUq0h45445jN6mT3WRp-T/view?usp=drive_link Downloadable PDF Record Sheet for the ''Zanbato'' Assault Mech - ZNB-10A Variant]<br>
+[https://drive.google.com/file/d/1SZs9KQORF_f_rR6ZmaI3UH3RuXkcEHA9/view?usp=drive_link Downloadable MegaMek File for the ''Zanbato'' Assault Mech - ZNB-10A Variant]<br>
+-----
+
+==<u>Notes</u>==
+*The ''Zanbato'' conceived by MarkWarrior. ZNB-10A variant designed by JinghisKhan.
+-----
+
+==<u>References</u>==
+<references/>
+[[Category:Works by MarkWarrior|Zanbato, ZNB-10]]
+[[Category:BattleMechsCustom|Zanbato, ZNB-10]]
+[[Category:Blood on the Horizon AU|Zanbato, ZNB-10]]

@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_3031
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-07-10T19:58:25Z)
+TITLE: Technical Readout: 3031
+
+{{InfoBoxProduct
+|image = TRO 3031 (Cover Art).JPG |150px
+|name = Technical Readout: 3031
+|type = Technical Readout
+|author = John Campbell
+|pages = Web-based
+|cover = John Campbell <br> Outsider7724 
+|illustrations = '''Fan Artist'''
+*John Campbell 
+|productioncode = [http://www.ci-n.com/~jcampbel/rpgs/battletech/techreadout/ Confederation of Worlds Military Information Network - TRO Link]
+|year = <br> 2005
+|content = General
+|era = Succession War Era <br> Civil War Era
+|timeline = 3031
+|series = The Confederation of Worlds AU
+}}
+
+=Description=
+'''Technical Readout: 3031''' (abbreviated '''TRO: 3130'''), is a fan produced TRO created by John Campbell for his  The Confederation of Worlds AU. In this book includes fan created BattleMechs, LAMs, Ultralight BattleMech, Aerospace Fighters, and Combat Vehicles.
+
+Included in this Online book included profiles written up by player produced BattleMechs using Technology levels found in [https://www.sarna.net/wiki/BattleTech_Master_Rules,_Revised_Edition BattleTech Master Rules, Revised Edition Book (BMR) Rules] and (then) [https://www.sarna.net/wiki/Maximum_Tech experimental rules found in the Maximum Tech]. Some Home brew rules "Level 4" can be found entries, that may not work for all players attempting to adapt them with Total Warfare came rules and their advanced rules.
+
+==Publisher's Description==
+{{quote|'' The statistics on units noted with asterisks have not been verified. CAFALL cannot vouch for their accuracy. Do not base critical tactical decisions on these numbers.''}}
+
+==Canonicity==
+The website TRO consists of mix of variants of canon classic designs such as the Phoenix Hawk, UrbanMech, etc, but also mixes completely new designs.
+
+==Contents==
+{{Stub}}
+
+==References==
+<references/>
+[[Category:Confederation of Worlds AU]]
+[[Category:Fan Technical Readouts]]
+[[Category:Works by John Campbell]]

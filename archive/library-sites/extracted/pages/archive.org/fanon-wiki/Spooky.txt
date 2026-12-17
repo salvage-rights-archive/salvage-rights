@@ -1,0 +1,48 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Spooky
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T14:49:56Z)
+TITLE: Spooky
+
+{{SarnaFanon}}
+{{InfoBoxCombatVehicleCustom
+| image = [[Image:*.***|191px]]
+| name = Spooky
+| designer = [[User:Porty1119|Porty1119]]
+| manufacturer = OPFOR Aerospace Ltd.
+| Model = AC-969U
+| Mission = Heavy Bombardment Gunship
+| Type = [[VTOL]]
+| Cost = 4,347,000 C-Bills
+| Introduced = 3059
+| mass = 100
+| armor = Skyshield
+| engine = Fuel Cell
+| speed = 150 km/h
+| Crew = 8
+| armament = [[AC/20]], [[Rotary AC/5]], [[LB 10-X AC]]
+| BV (1.0) = ???
+| BV (2.0) = 945
+}}
+
+
+==Description==
+
+Developed as a massive aerial gun platform able to withstand heavy damage, the Spooky represents the culmination of the OPFOR Hercules transport aircraft's variants. Introduced in 3059, only a few years before its test in large-scale combat during the [[Combine-Ghost Bear War]], the VTOL was originally procured by the AFFC in limited quantities for support of special operations teams. 
+
+
+==Armament==
+
+Possessing some of the heaviest weaponry ever mounted onto a VTOL, but strangely entirely reliant on ammunition, the Spooky is fitted with a massive [[AC/20]] and shotgun-like [[LB 10-X AC]], augmented by a rapid-fire [[Rotary AC/5]]. Some aircraft are fitted with wing racks for [[Rocket Launcher|Rocket Launchers]] in place of some autocannon ammunition, their inexpensive munitions providing a useful complement for the Spooky's heavier ordnance.  
+
+==Variants==
+
+AC-969B-Replacing the [[LB 10-X AC]] with a pair of [[SRM-10]] launchers flush-mounted to the fuselage, the Spooky-B is even further optimized for short-range combat.
+
+AC-969C-Developed for use at long range as it closes with its target, this variant of the Spooky replaces its [[AC-20]] with a [[Sniper Artillery Piece]] for extreme long-range attacks. 
+
+AC-969X CADENCE THUNDER- Originally designed for the [[AFFS]] special forces, the CADENCE THUNDER replaces its [[LB 10-X AC]] with a [[Guardian ECM Suite]], two [[Machine Gun|.50 caliber Gatling guns]] and an [[LB 5-X AC]] for long-range operations in support of commando teams.
+
+==References==
+<references />
+
+
+[[Category:Support VehiclesCustom]]

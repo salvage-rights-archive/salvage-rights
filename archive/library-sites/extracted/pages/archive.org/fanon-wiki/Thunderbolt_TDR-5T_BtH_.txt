@@ -1,0 +1,58 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Thunderbolt_TDR-5T_(BtH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-12-23T19:57:09Z)
+TITLE: Thunderbolt TDR-5T (BtH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Thunderbolt (in Desert).png|228px]]
+| name = <u>''Thunderbolt''</u>
+| designer = master arminas
+| manufacturer = Taurus Territorial Industries<br>Taurus
+| year of production = 3025
+| model = TDR-5T
+| class = Heavy
+| mass = 65 tons
+| chassis = Earthwerks TDR Standard
+| armor = <u>Ryerson 150 Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 30/11<br> <u>R/L Torso (Rear)</u> 24/6<br> <u>R/L Arm</u>: 20<br> <u>R/L Leg</u>: 29<br>
+| engine = Magna 260 Fusion Engine
+| speed = 64.8 km/h
+| jumpjets = 
+| armament =
+*1x[[LRM|LRM 15 Launchers]]
+*1x[[Large Laser]]
+*3x[[Medium Laser]]s
+*1x[[SRM|SRM 4 Launcher]]
+*1x[[Small Laser]]
+*2x[[Machine Gun]]s
+| BV (1.0) = 
+| BV (2.0) = 1,452<ref>[https://forums.spacebattles.com/threads/by-the-horns-a-battletech-alternate-universe.261450/page-192#post-80840245 SpaceBattles.com - BattleTech Thread -  Thunderbolt TDR-5T (By the Horns AU) - BattleMech design]</ref>
+}}
+
+==Description==
+Regional variant of the ancient ''Thunderbolt'' Heavy BattleMech, commissioned by the Taurian Concordat <br>
+
+This [[advanced technology]] variant of the canon design was created by [[category:Works by master arminas|master arminas]] for his fan story ''[[By the Horns]]''. His setting would see return of ancient [[WarShip]] and secrets to lost age of the Taurians. The ''Thunderbolt'', a practial commonsense variant by Tauians standards which are produced to bolster the defense of the Concordat's armed forces.<br>
+
+==Armament and Equipment==
+The ''TDR-5T'' is only marginally change machine from the [[Inner Sphere]] standard ''TDR-5S''. The machine remains powered by a VOX 260-Rated Fusion Engine which is given same speed other brethren have. 
+
+While the design retains the original's with thirteen tons of standard armor, which gives this now all-range fighter durability.
+
+Much of the standard original ''Thunderbolt's'' weaponry, the Taurians would make rearragement of the secondary weapons and ammunition placement.  While retaining it's traditional shoulder mounted 15 LRM Launcher, right arm Sunglow Type 2 Large Laser  and the 3 shoulder mounted Diverse Optics Type 18 Medium Lasers. However the LRM's 2 tons of ammo is moved to the right torso along with the SRM ammo, while reducing the Machine Gun ammo to half ton in the left arm where the weapons are housed.  New additions come in the form of a upgraded SRM launcher, now bolstering a Holly 4-Tubed launcher instead of the two in the center toros. A Small Laser is also mounted in the lower center torso as well.<br>The upgrades come at the price of a single Heat Sink, which forces the pilot to bracket fire (choose what weapons to fire) to avoid over heating the machine.
+
+==Technical Notes==
+Tech Rating/Era Availability: D/X-E-D-A (BV 1.0) / D/C-E-D-X (BV 2.0)
+Total Cost: 5,453,823 C-Bills (BV 1.0) 5,510,698 C-Bills (BV 2.0)<br>
+Battle Value: 1,352 ([[BV 1.0]] & [[BV 2.0|2.0]])<br>
+BattleForce Statistics<br>
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 14<br>
+4          3       3       1       0      3     1   Structure:  5<br>
+Special Abilities: SRCH, ES, SEAL, SOA, IF 1<br>
+
+==Notes==
+*This mech variant was created for fan story, [[By the Horns]]. The author used Heavy Metal Pro to create this design's stats, so some aspects of this maybe in correct. Battle Value 2.0 stats were inputed into [[MegaMek|MegaMekLab]] Battletech unit maker program. 
+
+==References==
+<references/>
+[[Category:Works by master arminas|Thunderbolt, TDR-5T]]
+[[Category:BattleMechsCustom|Thunderbolt, TDR-5T]]
+[[Category:By the Horns AU|Thunderbolt, TDR-5T]]

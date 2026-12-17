@@ -1,0 +1,71 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Simple_Scenario_Pack_(Scenario_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-04-10T20:45:43Z)
+TITLE: Simple Scenario Pack (Scenario Book)
+
+[[File:Simple Scenario Pack (Cover Art).png|frameless|right|300px]]
+{{InfoBoxProduct
+| image               = 
+| name                = '''Simple Scenario Pack'''
+| type                = Scenario Book
+| author              = Leevizer 
+| development         = 
+| primarywriting      = 
+| pages               = 10
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1QiSk8NrH_1bvOTd8_p_l4M5m3mkgYGH5/view?usp=drive_link Download Link]
+| year                = April 7th, 2024
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Tabletop Scenarios<br>Faction History <br> Character Profiles
+| era                 = Multi-Era / Flexible 
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Simple Scenario Pack''' is a Fan-Made created scenario book written by Leevizer. This a tabletop playable scenario book which does not have theme, but basic series of scenarios that can be played in a pickup game.
+
+<u>Summary</u>: ''The '''Simple Scenario Pack (SSP)''' is a set of six simple missions meant for relatively balanced pick-up games of Battletech. They are intended to bridge the gap between ‘deathmatch’-style pick-up play and fully narrative scenarios.''<br><br>''The missions in this pack are inspired by the published scenarios from Starterbooks and other Battletech products, in addition to the Instant Action scenario Pack by Victory Point Productions.''  
+
+The book was designed to be used in canon source books / scenario books, as well can be used with  [[Battletech: Instant Action]] supplement rules (by Rawbert413) for it's scenario tracks.  Like previous themed scenario books written by Leevizer, it also can be used with [https://www.sarna.net/wiki/Chaos_Campaign Chaos Campaign] / [https://www.sarna.net/wiki/Warchest_Point_System Warchest Points system], the scenario is design for [[lance]]/[[Star]] size forces.
+
+==<u>Contents</u>==
+* Introduction
+** Why should I use this pack?
+** How to use this pack?
+** Picking your forces
+** Picking your battlefield
+** Mission briefings
+** Mission selection
+** Mission selection table
+** Example Forces (Optional Eras based forces)
+* Scenarios
+** ''Assassination''
+** ''Base Assault'' 
+** ''Breakthough''
+** ''Diversionary Raid''
+** ''Patrol Ambush''
+* Recommended Rules
+** House Rules
+** Tactical Operations
+** Battlemech Manual
+
+==<u>Other Scenarios by Leevizor</u>==
+{{LezScenariosList}}
+
+==<u>DownLoad Links</u>==
+*[https://drive.google.com/file/d/10S5g1vSeJhUUskD7QIqZEQdP0YM5wc9B/view?usp=drive_link Author's Download Link]<br>
+*[https://drive.google.com/file/d/1QiSk8NrH_1bvOTd8_p_l4M5m3mkgYGH5/view?usp=drive_link Wiki's Backup Copy]
+
+==References==
+*[https://www.reddit.com/r/battletech/comments/1jts7ck/i_wrote_a_simple_scenario_pack_for_pickup_games/ Original Reddit post of Simple Scenario Pack]
+
+[[Category:Fan Source Books|Simple Scenario Pack]]
+[[Category:Works by Leevizer|Simple Scenario Pack]]
+[[Category:Scenario Books|Simple Scenario Pack]]

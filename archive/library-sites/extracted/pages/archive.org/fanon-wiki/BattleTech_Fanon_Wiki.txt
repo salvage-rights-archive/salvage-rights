@@ -1,0 +1,172 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/BattleTech_Fanon_Wiki
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-05-15T00:14:18Z)
+TITLE: BattleTech Fanon Wiki
+
+<!--
+
+
+--------------------------------------
+Welcome to the main page of this wiki!
+--------------------------------------
+
+When editing this page, please note a few things:
+
+* The inexperienced may want to check out the "How to help" section on the "community portal" article linked on the sidebar.
+* Remember this page is the most public face of the wiki - test edits are best done on a separate page.
+* Sections within "<! --" and "-- >" markers (without the spaces) - like this entire section - are hidden comments, and can be separated by several lines. Be sure not to break them.
+* We strongly recommend you do not change the <mainpage-leftcolumn-start /> style tags - these keep your page format safe from unexpected breaks - the left column is first, followed by the right column. See http://help.wikia.com/wiki/Help:Main_page_column_tags for more info.
+
+Please note that Wikia protection policy advises against the protection of this page unless it is the active target of vandalism.
+
+* Protecting the main page can do more harm than good, for example by preventing links being added.
+* See http://www.wikia.com/wiki/Protection for more info.
+
+
+-------------------------------------------
+The main page design code follows. Edit me!
+-------------------------------------------
+
+
+-->
+<!--
+---------- Start of left-column - title, contents, help - dynamic width -->
+[[File:BFW (Banner White).png|center|500px]]
+<mainpage-leftcolumn-start />
+<div style="text-align:center;"><br /><big>'''Welcome to {{SITENAME}}'''</big><br />We are a wiki dedicated to what started as a Tabletop Game, known as '''BattleTech'''.  A vast, war-plagued galaxy where armies fielding giant walking machines known as [[BattleMechs]], attempting to conquer or defend their worlds.<br><br>This wiki is where you can write Fanon about the popular BattleTech universe that [[Wiki_Content_Guide|anyone can edit]] <br><br>  The Fanon Wiki of BattleTech includes; Fan creations form Mechs, Stories, Sourcebooks, Home brewed Devices & designs, and more!
+
+[[Special:Statistics|{{NUMBEROFARTICLES}} articles]] since September 2008
+</div>
+
+
+{{HeadingA|Contents &nbsp; <small>([[Special:Allpages|view all pages]])</small>}}
+
+{{col-begin}}
+{{col-2}}
+; Destinations
+* [[:Category:MercenaryCommandsCustom|Mercenary Commands]]
+* Ground Units
+** [[:Category:Battle ArmorCustom|Battle Armor]]
+** [[:Category:BattleMechsCustom|BattleMechs]]
+** [[:Category:Combat VehiclesCustom|Combat Vehicles]]
+* AeroSpace Units
+** [[:Category:AeroSpace FightersCustom|AeroSpace Fighters]]
+** [[:Category:Small CraftCustom|Small Craft]]
+** [[:Category:DropShipsCustom|DropShips]]
+** [[:Category:JumpShipsCustom|JumpShips]]
+** [[:Category:WarShipsCustom|WarShips]]
+* [[:Category:Characters|Characters]]
+* [[:Category:Weapons|Weapons]]
+* [[:Category:Technology|Technology]]
+
+
+{{col-2}}
+; Fiction, Art, etc.
+* [[:Category:Fan Fiction|Fan Fiction / Stories]]
+* [[:Category:Fan Military Commands|Fan Military Commands]]
+* [[:Category:Fan Art|Fan Art]]
+* [[:Category:House Rules|House Rules]]
+* [[:Category:Fan Technical Readouts|Fan Technical Readouts & Record Sheets]]
+* [[:Category:Fan Alternate Universes|Fan Alternate Universes (AU)]]
+* [[:Category:Fan Source Books|Fan Scenarios & Source Books]]
+* [[:Category:Real People|List of Creators - Writers & Artists]]
+* [[:Category:Videos|Fan Made Films, Animated Art, and Video Blogs]]
+* [[:Category:Digital Content|Fan Made Digital Aids & PC Games]]
+* [[Glossary|Canon Glossary, References to the Canon BattleTech Universe]]
+* [[:Category:Websites|'''Websites''' - Including; Video Channels and Webpages created by Fans (past & present)]]
+{{col-end}}
+
+            '''<<<[[Wiki Content Guide|Main Guide to Adding Content to the BattleTech Fanon Wiki]]>>>'''
+
+
+{{HeadingA|What's new on {{SITENAME}}}}
+
+;9-30-2008/BattleTech Fanon Wikia created
+:As of today, 9-30-08 the BattleTech Fanon Wikia has been officially created!
+
+;10-12-2008
+:BT Fanon Wikia Sarna transfer almost completed!
+
+;10-6-2011
+:Fanon from [http://www.sarna.net/ Sarna.net] has been moved to this wiki.
+
+;3-1-2019
+:Additional Fan-Created Technical Readouts added. Reorganization of wiki, so it categories are better lined up, cleanup of some articles.
+
+;12-3-2020
+:Since 2019, 3-4 new current/live fan stories currently actively being written have been added. New materials for various fan projects, new and old, have been added.
+
+;10-7-2023
+:Fan projects still being added, not as many as used to. With (always) permission, fan stories & other projects being added from various sources.  Including; forums of bg.battletech.com & SpaceBattles.com.  However, there is only one person doing this, so its going slow.  Fans are free add their own content to the wiki as long it's not Rated R.
+
+;4-2024
+: Fan Stories continue to be gathered, SpaceBattles still has thriving fan content community, bg.battletech.com's forums is less so active due to draw down of players (people liking forums...)  Again, as the main editor of the Wiki, its up to fans coming to the wiki and contributing / archiving their projects here. There not been as many sourcebooks/TROs project made these past years, however, never give up on doing what you love!
+
+;9-2024 to 10-2024 : A wiki has been forked has been established new main site on Miraheze, while it's older location remains as backup as long as the hosting site remains. 
+
+{{HeadingA|Helping out}}
+
+To write a new article, just enter the article title in the box below.
+Use this template to help you make articles!
+
+<createbox>
+width=24
+break=no
+buttonlabel=Create new article
+</createbox>
+
+;Not sure where to start?
+
+*Find out more about the wiki on the '''[[Project:About|About]]''' page.
+*If you are new to wikis, check out the '''[[Wikia:Help:Tutorial 1|tutorial]]'''.
+*Check out '''[[w:c:help:Help:Starting this wiki|Help:Starting this wiki]]''' if you're setting up the wiki.
+
+;Need a Template to enhance your article?
+
+*This is guide to Infoboxes used for specific article!  - [[:Category:Templates|Infobox Templates]]
+
+
+;Adding content
+
+*Every wiki has two list of articles that need help called  '''[[:Category:Article stubs|"Stubs"]]''' and '''[[Special:Wantedpages|"Wanted Articles"]]'''. Don't be shy, get in there.
+*Uploading [[:Category:Images|images]] is another really easy way to help out - see the '''[[Special:Upload]]''' page!
+*You can find a list of useful templates on [[:Category:Templates]], some of which are documented on the '''[[Project:Templates|templates project page]]'''.
+
+;Talk and more...
+
+*Check out the '''[[Project:Community Portal|community portal]]''' to see what the community is working on, to give feedback or just to say hi.
+<mainpage-endcolumn />
+<!--
+
+==Latest activity==
+
+<activityfeed/>
+
+---------- Start of right-column - featured article, featured media - 300px width -->
+<mainpage-rightcolumn-start />
+{{HeadingB|Featured article}}
+
+[[Katherine Carter]] was born in the year 3087 on the planet Santana, and was a citizen of the Lyran Commonwealth.
+
+{{HeadingB|Featured media}}
+
+[[File:Marauder (In combat - Firing weapons in mountain range - Mek Tech MW3 - Papercraft).png|frameless|right|290px]]
+<mainpage-endcolumn /><br style="clear:both;" />
+<!--
+---------- Wikia Gaming Footer.  You can create and a local copy of the
+---------- Wikia Gaming Footer by using {{subst:w:Wikia Gaming Footer}},
+---------- then saving the page. -->
+{{w:Wikia Gaming Footer}}
+
+__NOTOC__ <!-- This removes the table of contents -->
+__NOEDITSECTION__ <!-- This removes the section edit links -->
+
+==Latest activity==
+
+<activityfeed/>
+
+------
+==<u>Note</u>==
+''MechWarrior, BattleMech, `Mech and Aerotech are registered trademarks of The Topps Company, Inc. All Rights Reserved.<br>Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.''
+
+[[Category:Templates|Infobox Templates]]
+[[Category:Browse]]

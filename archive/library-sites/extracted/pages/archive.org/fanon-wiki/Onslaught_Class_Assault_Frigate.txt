@@ -1,0 +1,80 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Onslaught_Class_Assault_Frigate
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-04-23T03:37:40Z)
+TITLE: Onslaught Class Assault Frigate
+
+{{InfoBoxWarShip
+| image = [[Image:Onslaught Assault Frigate (Delranes Fighting Ships 3061).jpeg|350px]]
+| name = '''''Onslaught''''' Class Assault Frigate
+| Fan Universe Associated With = [[Zhukov AU]] <br> [[Alternate Timeline with Thanks AU]]
+| Fan Project Associated With = [[Delranes Fighting Ships 3061]]
+| manufacturer = Invader Clans
+| Use = General Purpose 
+| Tech Base = Mixed Clan
+| Cost =
+| Introduced = 3067
+| Mass = 760,000 tons
+| Length = 767 meters
+| Sail Diameter = 1,119 meters
+| Fuel = 6,000 (15,000)
+| Burn Rate = 39.52
+| Safe Thrust = 5
+| Top Thrust = 8
+| Sail Integrity = 4
+| KF Drive Integrity = 16
+| LF Battery = Yes
+| Armament = '''Ship Weaponry'''
+*x2 [[Light Repeating Naval Gauss]]
+*x8 Medium NPPC
+*x6 Naval Laser/55 (NL55)
+*x54 Subcapital Laser/2
+*x40 ER Large Laser
+*x24 Class Hyper Assault Gaussrifle
+*x32 Laser Anti-Missile System (AMS)
+| Armor = [[Lamellor Ferro-carbide]]
+| DropShip Capacity = 2
+| Small Craft/<br>AeroSpace Fighters = 10/20
+| Crew = 56 Officers <br> 141 Enlisted/Non-Rated <br> 118 Gunners <br> 150 Marines/Battle Armor/Elementals <br> 90 Bay Personnel
+| Grav Decks = 1 (100 Meter diag.)
+| Escape Pods/Life Boats = 45 / 45
+| Heat Sinks =  2,250 (4,500)
+| Structural Integrity = 75
+| BV (1.0) =
+| BV (2.0) =
+}}
+
+==Overview==
+The ''Onslaught''-Class Assault Frigate is a [[WarShip]]. A high-speed large Frigate, designed conduct high speed runs on targets, utilizing pair unique Repeating Light Naval Gauss Rifles.  
+
+The ship was designed by Scientists working in New WarShip Program on jointly control Clan world of Tukkayid.  Originally intended as a Battlecruiser, but to avoid arms race. Clan Nova Cat scientist had modeled the ''Onslaught'' as the spiritual replacement for large [[SLDF]] ''Congress''-Class Frigate.  
+
+The ship was first used in the Alternate Time with Thanks AU and later entered into the Zhuhov AU.
+
+==Armaments and Capacities==
+Protecting the hull is 518 tons Lamellor Ferro-carbide armor, with nearly even protection with exception aft, which is down 10%. It's engines are create enough thrust to move the ship at speeds that of a speedy cruiser.
+
+The ships designed to attack target directly by the nose. The ship's primary fire power is from a pair of Repeating Naval Gauss Rifles (NP) or 'reapers' as they were sometimes known.  Supporting this would be two clusters of three naval pulse laser 55's from Clan Snow Raven.  Whilst mounted in the front left and right quarters of the ship the hull was shaped in such a way to allow all six lasers to fire over the bow, but only on limited arcs, the ships Captain would have to 'centerline' a target to allow all the lasers to engage. 
+
+Two turrets mounting Medium Naval PPC's would be mounted on each broadside but the ships other weapons would be clusters of Class 2 Sub Capital lasers.  The weapons had been used for decades by the Inner Sphere powers, the Clans had avoided the weapons but faced with the reality of large, tough and well armed assault dropships that could threaten a Warship. The sub capital weapons were seen as a viable alternative vs heavy capital ship weapons and their potency against dropships could not be denied. Notably, the ship's aft, there are two SubCapital bays of the class 2 SubCapital lasers
+
+The ship features strong arrays of ER Large Lasers, Laser AMS in all firing arcs.
+
+==Cargo==
+*Bay 1: Fighters (20)              10 Doors
+*Bay 2: Small Craft (10)           2 Doors
+*Bay 3: Cargo (46,477.00 tons)     1 Doors
+
+==Notes==
+*Its originally designed by Steve Cross for DragonCat's Alternate Timeline with Thanks AU.  He later featured it in his PDF Book, commissioning the art by Matt Plog. The ship is part of the [[Zhukov AU]].
+
+*The Repeating Naval Gauss Rifles are unique to the Alternate Time with Thanks, firing twice per turn.
+
+==Also See==
+*[[Delranes Fighting Ships 3061]] (Fan TRO)
+*[[Alternate Timeline with Thanks]] (Fan Books)
+
+==External Links==
+*[https://bg.battletech.com/forums/aerospace/onslaught-class-assault-frigate/msg1268951/#msg1268951 Original post for the Onslaught Assault Frigate, bg.Battletech.org forums]
+[[Category:Works by Steve Cross]]
+[[Category:Zhukov AU]]
+[[Category:Alternate Timeline with Thanks AU]]
+[[Category:Large WarShips]]

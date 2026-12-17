@@ -1,0 +1,88 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Forge_Modular_Yard_Station_(BtH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-02-04T04:40:21Z)
+TITLE: Forge Modular Yard Station (BtH)
+
+{{InfoBoxJumpShipSarna
+|title1=<i>Forge</i>-class Space Station
+|manufacturer=Taurian Concordat
+|production_year=2754
+|type=Mobile Military Repair Yard
+|tech_base=Inner Sphere
+|mass= 510,000 tons
+|length=812 meters
+|safe_thrust=0
+|max_thrust=0
+|fuel_(tons)=500
+|fuel_(days)=126.52
+|armament=8x ER Large Laser<br>8x AMS
+|armor=31.5 tons Standard
+|crew=4 Officers<br>15 Crew<br>3 Gunners<br>10 Bay Personnel
+|cargo=Bay 1: 2 Small Craft/Fighters<br>Bay 2: Cargo (37 tons)<br>Bay 3: Cargo (37 tons)
+|escape_pods/life_boats=5/0
+|sail_diameter=1,135 m
+|lf_battery=no
+|dropship_capacity=4
+|grav_decks=1x 140 m
+|image1=File:x.png|thumb|right|300px|title1=<i>Forge</i>-class Modular Yard Station
+}}
+
+
+==Description==
+The '''''Forge'' Class Modular Yard Station''' was built by the [[Taurian Concordat]] in late [[2500]]s design support mobile forces. Essentially modular repair station, which be attached to a JumpShip and transported where it needed.<br>
+
+This was created for the [[By the Horns]] fan story.
+
+==Background==
+For those of you who simply have to know the stats on that modular Station Aramis and his flotilla found with the Exile Fleet, I will post it below.  I call it the Forge-class; it was designed as modular repair/construction station that the TCN could rapidly move to forward areas to support combat operations.  However, as the Reunification War dragged on and on and on, most were lost--either destroyed or captured by the SLDF or the Davion Auxiliary Corps.  A few survived in the Hyades until the end, but all of those known to exist were destroyed afterwards by the SLDF.<br>
+
+Primarily, the Station is a Repair Yard, but provided that the components are available (or can be produced by the Factory Units, and NO, the FUs cannot, repeat cannot, produce a K/F core) a vessel can be assembled.<br>
+
+==Equipment and Capablities==
+===Facilities===
+Design to handle six Repair Facilties are Pressurized.  Even the ones for the JumpShips and WarShips.<br>
+
+The Station masses 510,000 tons (just half the size of an Olympus) but it isn't designed to be a recharge station.  Instead, it is comprised of six modules (each about 85,000 tons and outfitted with a K/F boom, so the entire station can be transported on six docking collars) with six separate factory units (1,700 tons each, giving the Station the production capacity of six Medium/Large Orbital Factories), 24 Small Craft, 80 Industrial 'Mechs, and six Pressurized Repair Facilities.<br>
+
+Four of the Repair Facilities are designed to accommodate only DropShips and are limited to vessels of 50,000 tons or smaller.   The fifth RF is larger and designed for JumpShips (and some small WarShips) of up to 300,000 tons, as well as any known DropShip.  The final RF is still larger and is able to hold a DropShip of any size, or a JumpShip of any tonnage, or a WarShip massing up to and including 650,000 tons (i.e., this means it can perform repair work on a Wagon Wheel or any smaller WarShip).
+
+===Weapons===
+The Forge class Stations are lightly armed (primarily with standard-scale weaponry, but includes several Barracuda Capital Missile Launchers as well) and features a good amount of capital-scale armor protection (with 1,529 tons of standard armor plating).  There are six docking collars (primarily to secure DropShips ferrying supplies and components aboard), 120 Marine Security personnel assigned, and over 700 factory/repair facility personnel assigned.
+
+==Cargo==
+*Bay 1 - Small Craft (24) - 6 Doors
+*Bay 2 - Factory Unit (6) - 1 Door
+*Bay 3 - Pressurized Repair Facilities (50,000 ton capacity)<br>Industrial 'Mechs (32) - 1 Door
+*Bay 4 - Pressurized Repair Facilities (300,000 ton capacity)<br>Industrial 'Mechs (12) - 1 Door
+*Bay 5 - Pressurized Repair Facilities (50,000 ton capacity)<br>Industrial 'Mechs (36) - 1 Door
+*Bay 6 - [[Cargo Bay|Cargo]] (15,412 tons) - 0 Doors 
+
+==Technical Notes==
+Total Cost:        58,005,514,640 C-Bills<br>
+Battle Value:      29,308<br>
+Cost per BV:       1,979,170.01<br>
+Weapon Value:      18,933 (Ratio = .65)<br>
+*Damage Factors:    SRV = 823;  MRV = 569;  LRV = 280;  ERV = 132
+*Maintenance:       Maintenance Point Value (MPV) = 115,329<br> (19,269 Structure, 78,120 Life Support, 17,940 Weapons)<br>Support Points (SP) = 198,297  (172% of MPV)
+*BattleForce2:      Not applicable<br>
+
+==Image Note==
+*Image used is a generic image. The vehicle is spheriod (rounded) style ship, where the similarities end.
+
+==Design Note==
+*Vehicle was created with Heavy Metal Aero, it is unclear stats match current rule requiements. Some information is missing.
+
+==References==
+<references />
+
+==External Links==
+*[https://forums.spacebattles.com/threads/by-the-horns-a-battletech-alternate-universe.261450/page-191#post-80825524 Original posting of Forge Class Modular Yard Station on SpaceBattles.com's forums]
+[[Category:Works by master arminas|Forge Class Modular Yard Station (Space Station)]]
+[[Category:By the Horns AU|Forge Class Modular Yard Station (Space Station)]]
+
+==References==
+<references />
+
+==Bibliography==
+
+
+[[Category:Space_Station_classes]]

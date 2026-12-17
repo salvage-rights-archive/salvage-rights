@@ -1,0 +1,167 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Shattered_Dawn_-_Technical_Readout:_2800
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-02-26T21:46:06Z)
+TITLE: Shattered Dawn - Technical Readout: 2800
+
+{{InfoBoxProduct
+| image               = TRO 2800 (Covert Art).JPG 
+| name                = Technical Readout: 2800
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = John "Takiro" Luther <br> Lee "Irose" Rosenberg <br> Joshua "Knightmare" Kessler <br> Gregory "Kit" Scholfield <br> Joseph "Liam" Craven <br> Stephen "Master Arminas" Bynum <br> Kurt "Dark Falcon" Akemann
+| pages               = 272
+| cover               = Unspecified
+| interiorart         = 
+| illustrations       = JP "Mighty Amobea" Sphagnum <br> Christopher "Siden Pryde" Peterson <br> Sillybrit 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1AXhgMNVTi7y3eWDAqQv9wpN-IZYs2iAW/view?usp=sharing Fanbook 5 Download Link] <br> [http://ourbattletech.com/obt-downloads/Fanbook_05_Technical_Readout_2800.pdf OurBattletech.com Download Link]
+| year                = 2008(?)
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Aerospace Technical Readout
+| era                 = Terran Republic / [[Succession Wars Era]]
+| timeline            = 2799
+| series              = Shattered Dawn AU
+| precededby          = [[Shattered Dawn - Mercenary Guild]]
+| followedby          = 
+}}
+
+==Description==
+'''Technical Readout: 2800''' is a Fan-Made created book which is part of the '''The Shattered Dawn Universe''''' created by Battletech Fans such as Kirk Alderfer and John Luther. This collaborate effort, in series of book's premise highlight on a "What If" theory. What if [[Star League Defense Force]] hadn't abandoned the Terran Hegemony, rebuilt it as Terran Republic. A nation that would standup and hold it's own during the onslaught of the devastating war for control of the once great Star League.''
+
+Technical Readout: 2800 (abbreviated TRO:2800), is in-universe intelligence report conducted by the newly formed Terran Republic. This book outlines Aerospace assets itself and other major powers in the Inner Sphere.  This book includes; From [[Aerospace Fighters]], [[SmallCraft]], [[DropShips]], [[JumpShips]], and mighty [[WarShips]].  
+
+Additionally, a Record Sheet Book has been created as well so player may use these vessels for own tabletop game. [[Shattered_Dawn_-_Technical_Readout:_2800#Record Sheets|See Link below]].
+
+*'''Note from Wiki Editor''':  Some ships listed in this fan book will share the same name as canon ones. This publication in some cases predates later ships officially published in [[canon]] Battletech books.
+
+==From the back cover==
+{{quote|'' FROM THE ASHES of the once mighty [[Star League]] an old nation has arisen once more. Surrounded on all sites by the five Great Houses of the [[Inner Sphere]] the survivors of [[Terra]] struggle to endure the onset of a great new war with only their highly refined diplomatic skills and superior scientific knowledge to help them avoid destruction.''}}
+
+==Contents==
+* Eclipse 
+* Introduction
+===JumpShips===
+* Cargo Class JumpShip
+* Courier Class JumpShip
+* Pioneer Class JumpShip
+* Vanguard Class JumpShip
+* Trader Class JumpShip
+* Scion Class JumpShip
+* Venture Class JumpShip
+* Leviathan Class JumpShip  
+===DropShips===
+* Princess Class Liner
+* Black Ball Class Freighter
+* Bellerophon Class Assault Ship
+* Cheetah Class Troop Ship
+* Dione Class Fighter Carrier
+* Anchorage Class Nautical Carrier
+* Dauntless Class Assault Ship
+* Victory Class Troop Carrier
+* Purveyor Class Civilian Transport
+* Warlord Class Assault Ship
+* Goliath Class Assault Carrier
+* Citadel Class Troop Carrier
+* Firebird Class Assault Ship
+* Juggernaut Class Assault Ship
+===WarShips===
+====Capellan Confederation (CCN)====
+* Confederation Class Transport
+* Ji Class Corvette 
+* Slava II Class Destroyer
+* Confucius Class Armed Transport
+* Chesterton Class Destroyer
+* Wind Dancer Class Frigate
+* Nightstalker Class Light Cruiser
+* Sword Class Cruiser
+* Andurien Class Battlecruiser
+* Boxer Class Cruiser
+* Liao Class Battlecruiser
+* Sun Tzu Class Battleship
+* Dragon Class Battleship
+====Draconis Combine (DCA)====
+* Himeko Class Corvette / Raider
+* Inoshishi Class Corvette
+* Same Class Corvette
+* Kujira Class Armed Transport
+* Kumo Class Destroyer
+* Kaze Class Destroyer
+* Nami Class Destroyer
+* Mogami Class Cruiser
+* Hokosaki Class Frigate
+* Atago Class Heavy Cruiser
+* Igarashii Class Battlecruiser
+* Hiei Class Battleship
+====Federated Suns (FSNS)====
+* Audacious Class Corvette
+* Daring Class Corvette
+* Sunburst Class Destroyer
+* Furious Class Destroyer / Carrier
+* Crecy Class Destroyer
+* St. George Class Transport
+* New Syrtis Class Fighter Carrier
+* Kirov Class Cruiser
+* Rodney Class Cruiser
+* Musketeer Class Battlecruiser
+* Emerald Class Battlecruiser
+* Iron Duke Class Battleship
+* Ascalon Class Battleship
+====Free Worlds League (FWLN)====
+* Guardian Class Corvette
+* Libertad Class Corvette
+* Fulbaum Class Destroyer
+* Vester Class Destroyer
+* Aristotle Class Transport
+* Themistocles Class Destroyer / Carrier
+* Stewart Class Destroyer
+* Alexander Class Destroyer 
+* Dido Class Frigate
+* Sian Class Battlecruiser 
+* Varyag Class Battlecruiser / Carrier
+* Aeneas Class Cruiser
+* Nemesis Class Carrier
+====Lyran Commonwealth (LCN)====
+* Dinesen Class Destroyer
+* Viking Class Transport
+* Valkryie Class Destroyer
+* Icarus Class Frigate
+* McQuiston Class Fleet Replenishment Ship
+* Balmung Class Frigate
+* Brandenberg Class Heavy Cruiser
+* Gauntlet Class Heavy Cruiser
+* Arcturus Class Battlecruiser
+* Tharkad Class Battlecruiser
+* Banshee Class Carrier
+* Commonwealth Class Battlecruiser
+* Tirpitz Class Battleship
+* Thor Class Battleship
+====Terran Royal Navy (TRN)====
+* Vulcan Class Tender
+* Catalyst Class Tanker
+* Genesis Class Corvette
+* Dewey Class Destroyer
+* Bainbridge Class Destroyer
+* Defender Class Cruiser
+* Mercy Class Hospital Ship
+* Republic Class Frigate
+* Newgrange Class [[YardShip]]
+* Sovremenyy Class Battlecruiser
+* Royal Sovereign Class Battleship
+
+==Record Sheets==
+*[https://drive.google.com/file/d/1PcVrDlglRB0RCFvOVYQP0IG0JdYEAL_p/view?usp=sharing Shattered Dawn - Record Sheet: 2800 (FanPack 01) - Record Sheets for TRO: 2800]
+[[File:Shattered Dawn - RS 2800 Cover.JPG|thumb|right|172px]] 
+Additionally, the Technical Readout was produced with companion Record Sheet Book.
+
+==Notes==
+This Technical Readout / Record Sheet book was created using Heavy Metal Pro as means making record sheets, thus using older rules set which the ships featured in this product '''maybe''' no longer compatible with current game rules.  They should be usable enough, only with minor issues.
+
+------
+[[Category:Shattered Dawn AU]]
+[[Category:Fan Technical Readouts]]
+[[Category:Record Sheets]]
+[[Category:Works by Lucen Dacier]]
+[[Category:Works by Takiro]]
+[[Category:Works by master arminas]]

@@ -1,0 +1,99 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Riga_III_(Transport)_FCBC
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-22T18:50:02Z)
+TITLE: Riga III (Transport) FCBC
+
+{{InfoBoxWarShip
+| image =[[image:Riga Class Frigate Mini - Painted by wackrabbit.jpeg|300px]]
+| name = '''''Riga-Class''''' Transport Frigate (2786)
+| Fan Universe Associated With =  [[:Category:Hegemony AU]] / [[Fate Can Be Cruel|Fate Can Be Cruel - Part 1]]
+| manufacturer = The Hegemony <br> Hegemony Armed Forces <br> Terran Hegemony (Periphery)
+| Use = Armed Transport <br> Long-Range Operations <br> General Combatant 
+| Tech Base = Inner Sphere Advanced
+| Cost = 48,443,686,480 C-bills
+| Introduced = 2800
+| Mass = 750,000 
+| Length = 693 meters
+| Sail Diameter = 1,375 meters  
+| Fuel = 10,560 tons (26,400)
+| Burn Rate = 39.52
+| Safe Thrust = 3
+| Top Thrust = 5
+| Sail Integrity = 5
+| KF Drive Integrity = 16
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x6 Naval Auto Cannon 30
+*x8 Naval Auto Cannon 25
+*x4 Naval PPC (Heavy)
+*x16 Naval PPC (Light)
+*x2 Capital Missile Launcher (Killer Whale)
+*x8 Naval Laser 55
+*x16 Naval Laser 45
+*x48 Large Pulse Laser
+*x48 Small Pulse Laser
+| Armor = ferro-carbide armor
+| DropShip Capacity = 15
+| Small Craft/<br>AeroSpace Fighters = 4 / 18 
+| Crew = 46 Officers <br> 149 Enlisted/non-rated <br> 78 Gunners <br> 56 Bay Personnel <br> 112 Marines
+| Grav Decks = 2 (1 - 140 meter * 1 - 65 meters diameter)
+| Escape Pods/Life Boats = 31 / 20
+| Heat Sinks = 3800 (7600) [[Double Heat Sinks]]
+| Structural Integrity = 70
+| BV (1.0) =
+| BV (2.0) = 128,290<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-two-70854/msg1650539/#msg1650539 Fate Can Be Cruel Part 2 - BV and Stats]</ref>
+}}
+
+==Overview==
+The '''''Riga III'''''-Class Transport Frigate is a canon [[WarShip]], however slightly redesign produced in the [[Fate Can Be Cruel]] Fan-Story set in the [[Hegemony AU]]'s [[Succession Wars Era]].  This variant of the original ship introduced in 2800, created by 2ndAcr. 
+
+Originally a frontline combatant, the Riga was designed to to undertake long range missions due to it's sizable cargo bays and heavy reliance on energy based weaponry. However, with formation of the Hegemony and seclusion of the its nature, Riga was needed for other duties.  Transport for it's troops and other assets in and around Hegemony's secretive locations.
+
+Like many designs from the [[Star League Era]], the Riga was discarded, while Hegemony would repurposed it.  Taking away from it's cargo capacity, the ship was made into Transport Frigate, retaining it's original weaponry. However, the ship's Cargo capacities reduction would give way to 13 additional DropShip collars, being able move regiments of troops and other things needed by Hegemony Armed Forces, the HAF.
+
+Additionally, the ships of the class would receive a further upgraded variant to increase it's jump capacity.
+
+==Armament and Equipment==
+The Riga Transport in the service of the Hegemony operating in service HAF only differs very little from it's original Riga III upgrade. These Rigas would be noted as being upgraded with additional equipment at the expense of the ship cargo capacity. Including a small Naval Comm-Scanner Suite, allowing to "spot" enemy vessels for other friendly ship with same Suite. Mobile [[HPG]] to allow commuication with HAF Bases and Hegemony home worlds. It would still retain its the LF Battery, gives the ship the ability, once charge, to make second Jump through Hyperspace without recharge.
+
+Like the Riga III Frigate, design still has a blend of anti-capital ship weaponry, with blend of long range hitting Naval PPCs and Naval Lasers, where in closer range a Riga could finish destroying its target with it's Naval Autocannons.
+
+The ship has also dedicated Laser bay with blend of Large and Small Pulse lasers to handle conventional fighters that may not be destroyed at longer ranges with Riga III's capital weapons.
+
+===<u>Weapon Placement</u>===
+*NOSE - 2 x NPPC (Heavy), 2 x NL/55, 2 x NAC/30, and 3 Large Pulse Lasers w/ 3 Small Pulse Lasers
+*Front Right & Left SIDE (per each firing arc) : 3 x NPPC (Light), 3 NL/45, 2 x NAC/25, and 3 Large Pulse Lasers w/ 3 Small Pulse Lasers.
+*BROADSIDE (side) Right & Left (per each firing arc) : 3 x NPPC (Heavy), 3 NL/55, 2 x NAC/30, and 3 Large Pulse Lasers w/ 3 Small Pulse Lasers.
+*AFT Right & Left (per each per firing arc) :  3 x NPPC (Light), 3 NL/45, 2 x NAC/25, and 3 Large Pulse Lasers w/ 3 Small Pulse Lasers.
+*AFT - 3 x NPPC (Light), 3 NL/45, 2 x NAC/25, and 3 Large Pulse Lasers w/ 3 Small Pulse Lasers.
+
+The ship carries 400 rounds of NAC/25 ammunition (240 tons) and 300 rounds of NAC/30 ammunition (240 tons).
+
+===<u>Equipment</u>===
+The Riga's hull armor was doubled to 800 tons of ferro-carbide armor verses standard Riga's III Frigates 440 tons of armor. With 10% more armor on it's front, while the side arcs are moderately armor the aft armor are evenly covered.
+
+==Cargo==
+* Bay 1 - Small Craft (4)                 - 2 Doors
+* Bay 2 - Fighters (18)                   - 6 Doors
+* Bay 3 - Cargo (61483.0 tons)           - 1 Doors
+
+==Notes==
+*Tech Rating/Availability: E/X-X-F-F
+
+*This variant of the original ''Riga III'' Frigate (2780) was originally posted on the official BattleTech Forums as part of the Fate Can Be Cruel - Part I fan story series.
+
+==Variants==
+*Riga III Class SS Transport Frigate (2828) - Upgrade of Transport Frigate, with adding of Slip Stream Technology, increasing it's range to 480 light years in range. Additionally the ship was given 5 lithium-fusion batteries as part of it's enhanced range and ablitity to immediate jump.  Additionally the newly developed Autonomous Tactical Analysis Computer (ATAC) would be fitted on the ship to help it manage the ship's more complicated Slip Stream / Hyperspace Jump technologies.  These improvement would come as a cost a further reduction in it's cargo capacity to 16633.0 tons. BV 133,990.<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-two-70854/msg1654051/#msg1654051 Bg.Battletech post for the Riga III SS Transport Frigate.]</ref>
+*[[Riga (Frigate) FCBC|Riga Class Frigate]] - Base line Frigate upgrade of the older Riga Class, with newer Star League upgrades.
+*Riga II Class Destroyer - Based on the original Riga II, this is a aerospace carrier, which sometimes referred to as Destroyer/Carrier.
+*Riga III Class Frigate - Started as a refit of the Riga III, however retaining most of its weaponry and equipment.
+*Riga III Class Frigate (2800) - Refit of the baseline Star League refit. Less costly in Battle Value.
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-two-70854/msg1650539/#msg1650539 Fate Can Be Cruel Part 2 - BV and Stats AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part I]''
+*''[[Fate Can Be Cruel - Book Two]]''
+
+==References==
+<references/>
+[[Category:Large WarShips]]
+[[Category:Hegemony AU]]
+[[Category:Works by 2ndAcr]]

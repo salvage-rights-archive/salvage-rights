@@ -1,0 +1,542 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WP3025_Chpt_2-3
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-12-15T03:05:39Z)
+TITLE: WP3025 Chpt 2-3
+
+[[File:Praxis Wings (Chapter Cover Art).png|frameless|right|400px|link=Winged Praxis (Battletech 3015 CYOA)]]
+'''<<[[WP3025 Chpt_2-2|Previous Book]]''' - <u>'''[[Winged_Praxis_(Battletech_3015_CYOA)#Chapter_Links|Return to Story Index]]'''</u> - '''[[WP3025 Chpt_2-4|Next Chapter]]>>'''<br>
+==<u>Chapter 3 - [[Winged Praxis (Battletech 3015 CYOA)]]</u>==
+=='''Book 2 - Sparks of Ambition​'''==
+----
+==='''''<u>Meanwhile in the Coyote's Mad Scientist Lab</u>'''''===
+'''Jumpship ''Walter Benjamin'', Nadir Jump Point'''<br>
+'''[https://www.sarna.net/wiki/Adherlwin Adherlwin System,  Magistracy of Canopus]'''<br>
+'''20 July 3015'''<br>
+----
+
+Natan jerked in surprise as the hatch he had been reaching to open rang like a gong, vibrating against its seals.
+
+"What the…" he breathed in wonder, leaning forward to throw it open and check on the compartment's occupants before his starside experience caught him and he checked the telltales. The door's sensors showed an anomalous pressure spike, but no fire or hazardous chemicals, and other than the spike, atmospheric pressure was holding steady.
+ 
+He turned the wheel to undo the locking system and shouldered the door open, intent on figuring out just what had happened, only for his inner ear to rebel. Gorge rose in his throat as his legs failed him. It was as if gravity had become unsteady. Had the spin systems failed?
+ 
+No, that couldn't be it. Even if you ignored the fact that this jumper acted like it was fresh from the Star League yards, he would be seeing gravity's effects on other objects. No, it was just him. And there hadn't been any chemical warning…he swallowed the bile threatening to escape with a shuddering effort. "Wilhelm!"
+ 
+A silver haired man poked his head around an open door frame, eyes framed by black-rimmed glasses, an 'o' of surprise on his lips. "Natan," said the man, accent betraying his Lyran origin. "Is it that time already?"
+ 
+"What the hell is going on?" asked the Cowboy, leaning against the wall for support.
+ 
+"Oh, right!" Wilhelm disappeared into the compartment, and suddenly, something Natan hadn't been consciously aware of disappeared.
+ 
+The Mechwarrior's nausea receded, and he found his legs far more responsive to his commands. There was that nearly imperceptible touch that informed him he was in spin grav, rather than feeling the tug of a planet, but that was old hat.
+ 
+"Here," said the older man, reappearing. He pulled a pair of electronic earplugs out of a pocket on the lab coat he wore. "You should wear these, just in case."
+ 
+Natan did as instructed, noticing that the engineer he had busted out of a Lyran prison camp was wearing a pair of his own. "So what was that?"
+
+"I'm having some focusing issues with the sonic cannon," admitted the Lyran. "The scatter has some…unpleasant effects."
+ 
+"You're not kidding," said the Cowboy. "But it's working?"
+ 
+"To a point." The engineer waved him in to see the prototype weapon. The collection of energy and sonic systems sat on a test rig sized for a medium laser. "But that was expected. We were working off known technology, and this workshop is a dream for developmental work. I don't think I can get it to do anything against modern armor, at least not without seriously scaling it up, but I might be able to get some effect against some of the more expedient solutions militias and Periphery powers are forced to adopt."
+ 
+Natan whistled. "You really think so?"
+ 
+"A blast wave in atmosphere is little more than a sound wave writ large, my friend." The Lyran waved to the device. "Though expecting this to make that happen repeatedly is ambitious at best. No, I was thinking of exploiting the resonant properties of homogeneous armoring schemes."
+
+"To transmit the tone through the barrier?" asked the mechwarrior.
+ 
+"I had been thinking to try and shatter it, or the points it would be mounted to," admitted the older man. "But that very well may be worth investigating. In any case, it will deliver a sonic stun effect at range, along with some concussive effect close in. If I'm not mistaken, it should have a similar reach to a flamer of similar mass and volume."
+ 
+"That's impressive," said Natan. "How's the power draw?"
+ 
+"Significant," said the engineer. "And before you ask, yes, it does produce some heat. The drivers are myomer based rather than electromagnetic. Gives a higher peak output and is much more damage tolerant."
+ 
+"How much?"
+ 
+"Somewhere in the light laser range, perhaps closer to a pulse model." Wilhelm moved over to a computer hooked up to the prototype. "At least for the moment."
+
+"Sounds like it could be a solid one-for-one swap for a [[flamer]]," noted Natan.
+ 
+"Yes, so long as you're willing to do the work of removing the reactor tap and plasma ducting," said the Lyran, typing as he spoke. "Hardly an insignificant modification. And you might note that we already have sonic defenses," he tapped the earplugs, "available on the market."
+
+"These work against it if you're in front of it?" asked the Cowboy. It seemed ludicrous that a pair of earplugs could defend you against the effects of a mech-mounted weapon.
+ 
+Wilhelm laughed. "I wouldn't care to try it, particularly at short range," he admitted. "But it should mitigate things somewhat. It's the ultra-high frequencies that do most of the work of knocking a man out."
+ 
+"I suppose it would be dead weight on an airless world too," mused Natan.
+ 
+"Not much I can do to fix that," said the engineer cheerfully. "Now, if only I could fix this scatter issue, I could send this for an initial production run."
+ 
+"Do you have to?" asked the mechwarrior, scratching the back of his neck. "Because it occurs to me that it'd be pretty hard for infantry to try and climb on a mech and plant a charge if they're falling all over the place like I was earlier."
+ 
+His older friend cocked his head to the side. "What do you mean?"
+ 
+Natan folded his arms. "Well, most infantry run from mechs. Which makes sense. They're terrifying and can kill you without much effort. But there's people out there who train in anti-mech tactics. Jump troopers, people who use adhesive grapple rods, madmen who do it barehanded…" he shook his head. "Anyway, they place satchel charges on the mech and detonate them. You can cripple an actuator that way."
+ 
+"Ah!" said Wilhelm. "That was what you did to that Commando before swinging over to the Dervish we stole."
+ 
+Natan smiled, remembering hanging onto the wire as the ''Commando's'' cockpit exploded behind him, taking a particularly brutal camp officer with it. "That's the idea," he admitted. "The big difference is that I did it to a mech that was still powering up. Some of these people do it to mechs that are actively fighting."
+ 
+"I see…" The engineer looked off into the distance. "That would be more difficult with a disrupted [https://en.wikipedia.org/wiki/Vestibular_system vestibular system]."
+ 
+"It's still probably worthwhile trying to figure out a way to fix it," said Natan. "So we can operate alongside infantry that don't have earplugs. But it might be a nice feature to retain for cases where you really want it."
+ 
+"Yes," said Wilhelm. "And I still need to clean up the focus if I'm to apply the resonance techniques I was considering." He clapped his hands together. "Well, no point in keeping at this for the moment. This will require a new approach I'm sure, and I expect you're here to drag me out of my sanctuary to get something to eat, yes?" He started powering down the test stand.
+ 
+"For my sins," laughed the younger man. "It's an excuse to not be in another damn simulation."
+ 
+"Has it been so excessive?" asked the [[Lyran]].
+ 
+"Maybe?" asked Natan. "I know that we've got a long way to go really coming together as a unit, and I'm still struggling with aerospace combat."
+
+"I have faith you'll master it." Wilhelm closed the computer. "It has been my experience that you tend to excel at action."
+ 
+"All I know is I'm getting real sick of that 'Unit Destroyed' text," said the younger man. "Is Ilsa not joining us?" he asked, looking around for the blonde teenager.
+ 
+"No," said her father. "I'm afraid she's still fascinated by the promise of the open-cycle engine supercharger I've been tinkering with since you've known me."
+ 
+"She's working on that?" Natan blinked. "Didn't the engine spit plasma arcs the last time you attempted a test?"
+ 
+"In all the wrong directions," said the other man, running a hand through his hair and leaving a streak of dark grease against the silvering hairs. "I decided that if she's going to follow in my footsteps, she ought to do things right. She apprenticed on the ''Stingray'' rebuild, and unless I miss my guess, she's elbows deep in the ''Corsair'' right now."
+ 
+"That's one way to get practical experience, I suppose." Natan did his best to set aside the part of him that objected to a teenage girl being thrown in with the rough and tumble techs of CMC. There were a full ten machines needing overhaul between the fighters and the mechs, and all willing hands were needed. Besides, Ilsa had been in the prison camp with them…and it wasn't like she hadn't seen some of the aftermath of the border war either. "So," he said, changing the subject, "anything else you've come up with in your sanctuary of mad engineering while I've been running drills?"
+ 
+"As a matter of fact, there is," admitted Wilhelm as they left the lab. "Your friend the Colonel asked me about the possibility of suspended air-to-air weapons for our fighters, and I think there may be something that can be done."
+ 
+"Really?" asked Natan. "I thought there wasn't much point in it. Seeker heads are too weak to deal with electronic defenses or something."
+ 
+"That's the general understanding," said the engineer as they came to the hatch that marked the boundary between the workshop 'cargo compartment' and the jumpship proper. "But I've been looking into some of the lostech electronic warfare suites, along with the Artemis and Streak systems, and I have some ideas that might make them viable."
+ 
+Natan levered the hatch open, supervising the older man as he made the transition into zero gravity, before following himself. "You'll have to fill me in over lunch."
+ 
+"Certainly!" Wilhelm made to push off in the wrong direction to the mess hall, corrected silently by Natan. "Now, do you understand how the Artemis IV package works?"
+ 
+"Not at all," said the Cowboy. "But let's get food first, yeah?"
+ 
+"Yes, yes," said the other man as they floated down the spine of the jumpship. "I suppose that would make sense…"
+ 
+Natan shook his head fondly, and shepherded the older man off to his lunch.
+
+----
+
+==='''''<u>Conveying new orders</u>'''''===
+'''Dropship ''Raoul Wallenberg'', Nadir Jump Point'''<br>
+'''Adherlwin System,  Magistracy of Canopus'''<br>
+'''20 July 3015'''<br>
+
+[https://www.sarna.net/wiki/Ana_Maria_Centrella Anna Maria Centrella] scowled to herself as she made her way to the dropship simpod center. When she had been given the job of serving as House Centrella's liaison to Colectivo Mercenario de Coyote, she knew it wasn't going to be easy, per se. Working with Leaguers never was. But it was critical. The mercenaries had already thrown local Crimson politics into chaos with their opening a military academy ex nihilo right in the middle of the capital of the Magistracy, not to mention that mess with so-called 'patriots' trying to kill their Colonel and his lovers on the steps of a church and the ''Coyotes'' hunting down every involved person they could find, also not to mention giving the Human Health Administration access to [[SLDF]] bioweapons for research…
+ 
+It was almost enough to make a woman forget that CMC was also a regimental formation equipped with what was almost certainly [[lostech]] and with their own integrated starlift in the Periphery.
+ 
+Their connection with what had been an up and coming Girin house was just gilding the lily, really.
+ 
+Being chosen to be her Magestrix's personal representative was quite the honor, really. She just wished that [https://www.sarna.net/wiki/Kyalla_Centrella Kyalla] hadn't given the ''Coyotes'' full independent command rights. It had made things awkward. If she could have been inserted as their MAF liaison officer, she'd have some authority to lean on, other than hoping a bunch of Leaguers would recognize what the name Centrella meant. Kyalla had been more than generous enough with compensation, support, and salvage after all, they could have accepted a minder.
+ 
+She blew out a breath, smoothing out the creases in her forehead and adopting a pleasant expression. More with honey than vinegar after all. It was critical for House Centrella that this new player remained aligned, and she would do what was needed to make that happen. She tapped the door plate and walked through, nodding to one of the fully armored marines that stood inside the door. She did her best to repress her shudder at seeing her distorted reflection in the smooth faceplate of the mercenary's helmet. It never failed to remind her of a cliche shot in wartime drama and horror tri-vids.
+ 
+Still, if the reflection was anything to go by, she'd barely blinked. The marine nodded to her and stepped aside, allowing her access to her objective. Colonel Zalman sat at a desk part way around the compartment, taking notes as he watched an array of screens that painted him with multicolored flickering lights. His customary armored longcoat hung off the back of his chair along with his gunbelt, leaving him clad in a somewhat rumpled flightsuit. Thankfully, his obstructionist wife was nowhere to be seen.
+ 
+He didn't look up as she approached, attention remaining fixed on the screens, the corner of his lip caught gently in his teeth as he concentrated on their feed, stylus tapping against his noteputer's screen. Anna took a moment to smooth the tails of her subtly embroidered tunic, reflecting on how unnatural it felt for so much to be placed on the shoulders of such a young man. It was unfair for so much to be asked of him, though she knew he wouldn't thank her for saying so.
+[[File:Gideon -Duster- Zalman (WP Character Picture).jpg|thumb|Colonel Gideon "Duster" Zalman, commander of the CMC]]
+"Colonel Zalman," she said, drawing his attention away from the screens with a jerk.
+ 
+"Lady Centrella," he greeted her, coming to his feet and inviting her to join him on his side of the desk. Once she got there, she was unsurprised to see feeds from inside the simpods, eight screens displaying the display from battlemech cockpits, with a picture in picture in the upper corner showing an image of the warrior in the pods. Two more screens appeared to show the HUDs of low-flying aerospace fighters, again with the images of warriors in the upper corner, though only their eyes could be seen over the oxygen masks over their faces. Another larger screen showed the units' positions on a topographic map. Two more screens were left dark, which matched a pair of open simpods. "Barak and Kfir Lance are getting their turn in the barrel," he said by way of explanation
+ 
+"And these two?" she asked, pointing at the ASF-looking displays.
+ 
+"That's Maus and Dyejob," he smiled. "Adir 3 and 4. I put them in for practice and to try and balance things out between Barak and Kfir."
+
+As Anna watched, the two 'ASF' displays transitioned to something more akin to the battlemech HUDs the others sported. Some of the Coyotes' LAMs, she realized.
+
+ Zalman frowned. "I've told them once, I've told them a hundred times. Airmech mode is where you can get the best utility out of a LAM." His fingers twitched towards what looked like an intercom circuit, but he held himself back.
+ 
+"Are you not going to say something?" asked Anna, sitting down.
+ 
+"Mistakes are the best time to learn," he said, sitting back down himself. He rubbed his beard. "Besides, there's niche cases for flipping into battlemech mode. I'm still feeling out best practices myself. Might be they spotted an opportunity I haven't seen."
+[[File:Awesome (In the badlands by Philbobagginzzz.png|thumb|''Awesome''  Assault 'Mech]]
+Anna was honest enough to admit she was only a passable mechwarrior, but it looked like the LAMs were setting up in a cluster of heavy woods to try and ambush the heavier forces, which made sense to her. She wouldn't want to take on a pair of ''Awesomes'' escorted by a ''Thunderbolt'' and one of those Marik ''Wolverines'' in her ''Shadow Hawk'' head on either.
+ 
+That being said, it wasn't as if the other [[lance]] wasn't impressive either. A ''Crusader, Orion, Trebuchet,'' and another of those laser Wolverines was nothing to sneeze at. Even as Anna thought as much, she could see the lances popping up on each other's sensors, resolving from emissions vectors into contact blips. Faster than she would have believed, the sensors delivered enough data to the warbooks that the mechs type classified their opposite numbers, though that could have been an artifact of the simulator setup.
+ 
+"Hmmm." Zalman tapped his chin with the stylus. "I might owe Hikaru an apology. This ought to be interesting in any case."
+ 
+Anna watched as the LRM armed mechs of ''Kfir Lance'' took a knee and launched 60 LRMs at the heavier lance which replied with 30 of their own. To her surprise, the lead ''Awesome'' raised its right arm and lashed out with a [[PPC bolt]] at what looked like extreme range, tagging the Trebuchet as it rose from firing, blasting into the armor on its left breast.
+ 
+"[https://www.spanishdict.com/translate/good%20shot! Buen tiro], Doc," commented the mercenary as the LRM trails wove a tangle of smoke trails between the two forces.
+[[File:Trebuchet (in Lava Field - MWO).png|thumb|''Trebuchet'' Medium 'Mech]]
+Anna watched as the ''Trebuchet'' pilot twisted aside from the missiles, explosions chipping the armor on the medium fire support mech as a few found their marks despite the evasion. At the same time the ''Thunderbolt's'' HUD seemed to vibrate and some of the twisting smoke trails that drove in at it terminated in flashbulb-like pops. The pilot twisted, bringing up the mech's left arm to try and shield more critical components from the missile storm, a tactic which appeared to pay off as the few missiles that made it to attack range slammed into the large slab of armor that covered the mech's shoulder.
+ 
+''Kfir lance'' turned left and attempted to hold the range open, showering their opponents with missiles as ''Barak'' did their best to close, showing some surprisingly accurate long-range beam fire. Both lances were putting on quite the display of maneuvering talent. Despite the hits Anna had seen traded, not one of the Coyotes had lost their feet, dipping in and out of cover and stands of trees almost at will. All of the mercenaries seemed to be having a good time, and if her lip reading was any judge, they were trading creative profanities with each other over comms.
+
+"They're certainly…enthusiastic." she offered.
+ 
+Zalman laughed. "That's one way to describe the shooting," he said, then nodded. "And Trinity Worlders in general, si." He tapped his nose with a finger and pointed at the screen. "Time for the LAMs."
+ 
+Anna looked back at the overall situation display. ''Kfir Lance'' was suffering under the fire of their opponents as the range closed and more of Barak Lance's energy weapons came into range. The Trebuchet reeled, a massive explosion throwing it forward as fire vented from its back, arm spinning away as the LRM rack was torn into scrap. Amazingly, the mech stayed in one piece, blazing away ineffectually with a light laser that must have taken some damage if the flickering beam was anything to go by.
+[[File:Crusader (Unseen version by SU-SMD).jpg|thumb|''Crusader'' Heavy 'Mech]]
+Anna would have thought it was a fluke, but something similar happened to the ''Crusader'' as the ''Thud'' and ''Wolverine's'' heavy lasers cut into it as it soared on non-standard jump jets, the Wolvie's beam piercing its savaged left torso. The blast was too much for the ''Crusader'', which smashed into the ground, unbalanced by the fireball which disarmed it, but the mech was still moving, and hadn't turned itself into metallic confetti like ''Crusaders'' were so prone to.
+ 
+Zalman winced. "Ouch." He clucked his tongue. "Might need to see about a temporary lockout on a landing like that to simulate the impact shock. Still, Dama Muerte's got em."
+ 
+"What do you mean?" asked Anna. The Canopian turned to the mercenary. "She must be reaching CLG."
+ 
+He shook his head. "A bit beyond it, actually, when you consider how she and Rance are looking. But she's got a reserve." He pointed to the LAMs, which had laid doggo the whole time.
+ 
+Suddenly, it all came together. Anna saw how ''Kfir Lance's'' flanking movement had drawn Barak Lance to shift their backs towards the LAM's hide and over a ridge which would shield the speedy units' approach from sensors and weapons fire. "Yes. I see what you mean."
+ 
+"Probably could have done it better with mobility from the beginning," said the colonel. "Woulda presented a dilemma to Doc earlier, and that's always good, but getting a couple of fresh units in the enemy's rear is always a good thing." He scribbled something on his [[noteputer|noteputer's]] screen. "But I imagine you didn't come to watch our simulator training," he said, turning to her.
+ 
+She shook her head with a rueful smile. "I didn't." She revealed a Comstar courier package. "This just caught up with us."
+ 
+"That's cutting it tight," he said, accepting the sealed package. "Is this from the [[Magestrix]]?"
+ 
+"As I understand it, you have a number of messages in there, including at least one from the Magestrix and from Colonel Van Dame," said Anna. "I wouldn't be surprised if you found messages from your family and employees back on Canopus as well."
+ 
+He raised an eyebrow. It seemed like he realized that those messages ending up in the same package meant that the Magestrix had offered to foot the bill for Comstar's rapid delivery services. She kept a pleasant smile on her face as he cracked open the seal.
+ 
+"I'm grateful," he said, rifling through the hardcopy messages, at least one message header prompting his eyes to pop wide.
+ 
+"I also had some information about the situation on Borgan's Rift. I thought since we are so close to jumping we should strategize how you will present yourself to the Baronessa." Anna frowned, "Actually, how close are we to jump?"
+ 
+The tones of 'impending gravity shift' playing over the intercom answered her.
+ 
+"Pretty close," said the mercenary diffidently. Zalman's eyes flicked back to the screens, and he frowned. Things had become a bit of a bloodbath. Only one of the [[LAMs]] and one of ''Kfir Lance'' were left standing, both worse for wear. "Have to review that later," he muttered, then keyed the mic. "Muy bien, Coyotes! We'll debrief in a little while, but in the meantime, take three and prepare for urban combat against the computer. Unknown strength, unknown composition." He typed on the simulator's control panel, bringing up a menu of scenarios. Choosing one, he loaded it into the system, setting it to trigger on a timer.
+ 
+"Can they hear the gravity warning?" asked Anna. "In the pods, I mean?"
+ 
+Zalman chuckled. "Nope." He smiled devilishly. "Ought to make for a good surprise."
+ 
+The [[Canopian]] found herself sharing in his amusement. "I imagine it might!" she laughed.
+
+"So," he said, sobering a bit, "you said you'd gotten some [[intel]] on Borgan's Rift? Did we get a TO&E on the household guards and militia?"
+ 
+Anna shook her head. "[[Comstar]] doesn't seem to think it is worth asking about, and with the churn that anti-pirate operations imply…"
+ 
+"Anything they had would be out of date anyway," said the man, completing the thought. "Not surprising, but disappointing."
+ 
+"The latest had her with a [[company]] of mechs alongside some [[combat vehicles|modern armor]] and air assets. There's also reports of locally manufactured units, though whether that's in household troops or militia hands is unclear." Anna felt the room start to tilt and gravity start to weaken. The gravity carousel system was spinning down and retracting the cable that the dropship had spun about on to simulate gravity.
+ 
+"Wait," said Zalman, voice sharpening. "Isn't the militia a MAF formation?"
+ 
+Anna folded her hands together in an attempt to maintain her composure. It was the rare jumpship in the Periphery that had a gravity carousel. Most were lucky to have a functioning grav deck. As a consequence, she had never really gotten used to the way that gravity shifted as the ship rigged for jump. "It is," she said. "But while the Magestrix is responsible for her government providing for the general defense, the MAF is administered by the local nobility in practice…assuming one of the MAF's maneuver units is not present."
+ 
+"Meaning the Magestrix could be sending materiel that just disappears into house troop stockpiles…or that the militia might as well be house troops."  The man looked disgusted.
+ 
+"Without HPGs, it's how things have to be," explained Anna. "We don't have the luxury of having them on every planet out here."
+ 
+"No, I get it," he said. "I just don't like it." The mercenary quirked a smile. "Besides, it's not like every world in the Inner Sphere has a HPG either." He rubbed his beard contemplatively, then looked over at his warriors in their pods.
+ 
+Anna could see that things were not going well for the ''Coyotes''. The shifting sense of gravity was translating to the simulated mechs, making them stumble drunkenly about, even as opposing armor and infantry forces took advantage of their disorganization, showering them with autocannon fire and [[Infernos|Inferno missiles]]. More than a few of the mech warriors were yelling directly at the camera that was recording them. Oddly, neither of the LAM pilots seemed to be having any trouble. Both of them had switched over to fighter mode and were orbiting the battlefield. It didn't appear that either of them were fazed by the diminishing gravity.
+ 
+"Clever," said the mercenary as he noticed the same thing. "Wonder if we can tweak that to work in the other modes too." He scribbled a note. "Something for Fassbender's copious free time," he said, sarcasm dripping from his words.
+ 
+"What we do have is [[MRB]] contract records," said Anna, feeling better as the gravity had nearly dwindled away. "Serena Tompkins has acquired the services of three mercenary units. All of them are on retainer contracts." She offered him papers with the relevant details.
+ 
+He took the papers and looked over them. "''Frankie's Fusiliers''. Looks like a hard-luck group. A retainer contract was probably a godsend to them. Two bugs, a ''Firestarter'', and…" his face twisted and he nearly spat the next two words. "A ''Rifleman''."
+ 
+Anna's brow furrowed. Hadn't the man's unit specifically brought a ''Rifleman'' of their own to Borgan's Rift? She was drawn out of her thoughts by a low whistle.
+ 
+"Two assault mechs? Apparently ''Liam's Lancers'' have been doing well. A Pixie and a Shad aren't bad backup either." He flipped through a few papers. "Now how is she swinging the cost for them on retainer as well?"
+ 
+"She is a planetary noble," pointed out Anna. "That is not an inconsiderable amount of resources."
+ 
+Zalman gave her a doubting look. "If she had enough for that, she could see about growing her household guard. It's not like she doesn't have a pressing need for firepower with the pirate infestation."
+ 
+"Sometimes mechs are just not available to buy," she pointed out. "This might be a way to grow her forces. Retainer contracts can be a path towards bringing mercenaries into a household guard…or into vassalage."
+ 
+He frowned. "How would that work here? What with the Crimson Council and patents needing to be confirmed?"
+ 
+Anna couldn't help her eyes widening. She hadn't expected that. "Much like any other Girin patent," she explained. "Since it would be subordinate to a Froness's holdings, the patent would likely be approved without argument. Should it lapse, it would return to the Magestrix's holdings. If that happened, she'd almost certainly restore it to the Froness in question."
+ 
+"Is that Froness exclusive?" he asked.
+ 
+"It is, though any noble could assign a manager with noble-like privileges over her holdings. Why?"
+ 
+Zalman laughed. "I'm cursed with curiosity," he said, returning his attention to the papers, then whistled. "That's some heavy metal." His eyes narrowed as he started pouring over the MRB profile for ''the Dead Hands''.
+ 
+Anna looked on with interest. She'd only skimmed the pages on the fighter squadron. She'd never had the chance to fight or even really train alongside [[ASFs]] other than getting recon reports from a air lance of ''Sabres'' and listening to them carve up some airbreathing planes far before they could get to the battlefield. "I thought that contract looked overly generous," she said. "But I'll admit I don't know much about ASFs."
+ 
+"It's a lot of money," said the mercenary. "But it's probably on par. A Stuka, Thunderbird, Stingray, Lightning, and two Chips is a lot of firepower." He shook his head. "I'm just not sure why she hired them." He folded his arms and patted the papers against his shoulder as he thought.
+ 
+"Could a fighter-based pirate band have moved in?" suggested Anna.
+ 
+"Maybe, but I've got to imagine there would be a lighter, and cheaper, unit to hire. Besides, she wouldn't need to hire them on retainer for that, just a defensive campaign, or maybe just a simple pirate hunt." He shook his head. "A unit like this is more for interdicting dropships. They'll do aerospace superiority fine and you can argue for them in the strike role, but this screams dropper chopper to me."
+ 
+"So?" she asked.
+ 
+"Well, that implies that she wants to cut off the pirates from getting off world. Which is a way to squeeze them economically. Even if she can't intercept each and every dropship that lifts, she can make it risky. But that's almost certain to prompt reprisals on-world." He frowned. "There really isn't a percentage in it for her."
+ 
+"Baronessa Serena Tompkins," said Anna with exaggerated precision, "Is proud, ambitious, and not highly thought of for her intelligence." At the colonel's smile she went on. "She is somewhat outspoken about certain of the Magestrix's policies. She feels that the Magestrix overreaches in her social programs. Too much interference in the operation of the market." She gave the man a telling shrug.
+ 
+"So why ask for help?" Zalman asked. "Especially if she's going to shell out for mercenaries of her own?"
+ 
+"I don't know," she said. "But perhaps she expected to be blown off, then to solve the crisis on her own terms. After all, no one could have expected you to show up with such a potent force. Even if the Magestrix decided to help, it would likely have been with whatever MAF forces could be spared, or a small mercenary unit. Likely a few lances, perhaps a company. Not enough to move the needle on Borgan's Rift."
+
+"Do you think it would have worked?" he asked, eyes narrow.
+
+"No, but I don't think it matters," she replied. "What matters is if Baronessa Tompkins thinks it would work."
+ 
+A grim look settled over his face. "Claro," he said. "So, what do you suggest?"
+ 
+"I know you're contracted to the Magestrix, and that you have independent command rights," she said. "But I think it will be important to placate her. She's likely to feel like her rights are being trampled on with Adelman Prospecting having free license for lostech hunting, without her getting the usual cut. Having a mercenary unit on-world with more power than her personal troops? She'll feel like her authority is under attack."
+ 
+"I'm not compromising on salvage terms," he said. "Or giving up command rights. But I can play nice."
+ 
+Anna heard the unspoken 'to a point' loud and clear. "She can't set her own troops against you without being in open rebellion against the Magistracy," she soothed. "But she can make things very difficult through restricting access to logistics and infrastructure. Disparaging comments in the local media could also make it difficult to work with the local civilians."
+ 
+"And I'm sure it would make it hard to work with the militia, since she's got them under her thumb." Zalman sighed. "Not to mention the household troops." He let go of the papers, which very nearly hung in the air. "It'd be better to have local knowledge," he said grudgingly. "And I don't mind supporting what efforts they already have ongoing."
+
+"That's a start," said Anna as a 'thunk' reverberated through the room and the last vestiges of gravity fell away as their collar locked back onto the jumpship. "Shall we strategize on how to handle the Baronessa?"
+ 
+"Suppose we better," he replied. He keyed the intercom. "Alright people, good work, especially with that nasty trick. Secure for jump stations. We'll debrief after."
+
+"You're not going to have us go through the jump in the middle of a hostage rescue sim?" asked an older man's voice over the speaker.
+ 
+"I mean, if you want to," replied Zalman with a grin at the chorus of voices raising objections and profanity at the offer. "Yeah, didn't think so." He hit a control and pods opened up around the room. Mercenaries poured out, exchanging rude gestures and congratulations, bantering back and forth as they swung themselves out the door. He checked his noteputer. "Well, we've got a princely 45 minutes before we're scheduled to jump. Feel up to planning how to handle the Baronessa?" He grabbed his gunbelt and coat, bundling them together with the computer before launching himself at the door.
+ 
+"I suppose we'd better," said Anna, following. It was as much uninterrupted time as she'd been able to schedule with the man so far, and it seemed like they were pulling in the same direction for once. She steadfastly ignored the armored marines following in her wake.
+
+----
+==='''''<u>Wish to be elsewhere than here</u>'''''===
+'''Dropship ''Raoul Wallenberg'', Planetary Transfer Burn'''
+'''Borgan's Rift System, Magistracy of Canopus'''<br>
+'''31 July 3015'''
+
+Jai hummed to himself as he looked over the tableaux he'd set up. If he was honest, a division head's quarters in a ''Fortress''-class dropship was not the most romantic setting in the whole of the Inner Sphere, even if it was nearly Star League fresh. But that was what he got for following his boyfriend into service with a mercenary company, though how anyone could expect to end up here when they'd signed with a scrappy little airlance was beyond him.
+[[File:Fortress DropShip (Approaching Planet)(by2D 3D Cartoons).png|thumb|''Fortress'' Class Dropship thrusting toward a planet]]
+Going from untrained assistant tech and ad hoc head of security to commander of a company of power armored marines was a surprise as well. After all, he hadn't even realized that power armor was something the Star League had fielded, or anything more than a Solaris fancy. And yet, here he was, taking advantage of turnover maneuvers to schedule an EVA boarding drill to coincide with the fighter wing's live training…and spend a little quality time with his boyfriend before he and his personal platoon shifted back to the Bernard Goldstein, or Comrade Bernie, as all the Trinity Worlders called it.
+ 
+Which was why he was sitting here on Kalpit's bunk in a fresh set of BDUs, lights low, and a table full of his boyfriend's favorite 'Regulan' SLDF rations ready to flash-cook on the table, along with a precious bottle of Shaahee Ambar he'd bartered with Lt. Kundaraju for. He wasn't sure if the Regulan pilot knew what he planned to do with it…but hopefully nothing would come of it if he did.
+ 
+Where was Kalpit? Jai smoothed his moustache as he looked about the cabin, trying to busy his mind with something he could make that little bit more perfect. He couldn't do anything about the gravity as the dropships meandered along at half a G, but frankly being in lower gravity than normal had intriguing possibilities. Kalpit, like most techs, was stronger than he looked, but Jai was a big man. A lower gravity opened up opportunities.
+
+The door hissed open.
+ 
+"We'll get it done, gringo," said a Trinity-accented man's voice. "Mechs are pain, but the really tricky stuff is done."
+ 
+Kalpit snorted, silhouette backlit by the corridor lights as he leaned against the doorframe. "Yeah, that CASE is a real pain. I'm glad we were able to get all of the mechs cycled through the workshop. Wasn't sure that was going to be possible."
+ 
+"With the way that Lyran cabron was bitching?" said the Southwesterner, "Si, por poco. Got it done, though."
+
+"We did. Are your as…aztechs scheduled, Monty?"
+ 
+Jai could hear the eyeroll in the other man's voice. "Come on man, you know it's Zuma."
+
+"Wasn't sure if that was just for Southwesterners," said Kalpit apologetically.
+ 
+"Name's a name, gringo." said the other man, sounding like he was shrugging. "But yeah, I've got them watching over the armor techs and mechwarriors as they do the easy bits. Don't want them breaking anything and leaving us mierda escondida to run down."
+
+"I still find it hard to believe mechwarriors are willing to do astech work," said Kalpit, yawning a bit.
+
+"Eh, we've all had to wrench on an agromech at some point or another. Lots of the tech crew is probably hoping they might get the chance to sit whatever salvage we pick up."
+ 
+"Are you?" asked Kalpit. Jai could hear the worry in his voice.
+
+"Santa Guadalupe, no," said the other man. "I like fixing them. Driving them is a pain. Leave that to the young and dumb. I'm gonna go grab some grub. Hasta luego."
+ 
+"Y tu," replied Kalpit.
+
+"The gringo learns!" exclaimed the other man as his voice rounded a corner.
+ 
+Jai let out a breath he didn't realize he'd been holding. His boyfriend slumped in a way that shouldn't be possible in half a G and turned towards the bed Jai sat on as the door closed. It took a good few seconds before Kalpit recognized that Jai was there.
+ 
+"Jai!" exclaimed the shorter man, wobbling on his feet.
+ 
+Jai hopped up to catch him. "Whoa, careful!"
+ 
+Kalpit put his arms around the infantryman, rumpling the BDUs, and probably staining them with coolant. Jai didn't care, simply enjoying the feeling of his boyfriend in his arms. "You didn't tell me you were coming," said the tech, rubbing his cheek against Jai's chest with an absent smile.
+ 
+"I wanted to surprise you," said Jai, sitting back and drawing Kalpit down to the bed. "You look dead on your feet, lover."
+ 
+Kalpit tried to laugh, but it came out as almost a groan. "I told the Colonel we could upgrade two lances of Ariahai Company, and my people are paying for it. I've got to be in there with them every step of the way." He looked over at the camp table. "Is that korma?"
+ 
+"Is it that bad? Don't we have those automated workshops?" Jai let Kalpit lay down, and triggered the ration packs' heaters. A wonderful aroma of spices filled the air, and he turned back to his boyfriend, who looked like he was melting into the bunk. Cooking accomplished, he stretched his hands. His boyfriend needed a massage.
+ 
+"They're the only reason we're able to do them," groaned Kalpit into the pillow. "All but one of them is a Class E refit. Damned CASE." He moaned as Jai's hands worked at his muscles. "But each one is around 200 hours of work. If we didn't have such a strong tech section, and the mechwarriors weren't helping, there's no way we'd be ready in time." He arched his back as Jai pressed at his sacrum. "As it is, we're grabbing the armor techs to keep on timeline, and the Colonel's constant shuttling back and forth with the LAMs is making things worse. Every hour of flight time on those is maintenance time I can't put towards Barak and Kfir Lances."
+ 
+Jai made understanding noises. "I guess that makes my complaints about my training schedule seem like small potatoes."
+ 
+"The big problem is so much of this trip is transfer burns. If we could just let the workshops run it could handle the whole thing with nothing more than oversight and feeding it materials, but as it was, we could only use it for the CASE. That Lyran didn't even want to let us do that much, but we needed it for that system. Hey,"  Kalpit said, looking back over his shoulder. "You haven't given me a kiss yet. You should fix that."
+ 
+"Yes, sir." said Jai with heat in his voice, leaning down to address his mistake. He closed his eyes and lost himself in his boyfriend's lips, reveling in the feeling of Kalpit rolling over under him and pulling him closer with an insistent hand on the back of his head. "Am I forgiven, sir?" he asked when Kalpit let him finally come up for air, staring into his lover's dark eyes.
+ 
+"We'll see," growled Kalpit, running his hand along Jai's jaw, then he suddenly fell back with an anguished look on his face.
+
+"What's wrong?" Jai's eyes went wide. Had Kalpit hurt himself?
+ 
+"I wish you had told me you'd be here," said Kalpit with a sigh. "If I'd known, I'd have tried to keep a little energy." He gave Jai an apologetic look. "I'm not sure how much I'm going to be up for, honey." He ran a hand along Jai's side. "I'm so glad to see you, but I'm surprised I'm awake right now."
+ 
+Jai kept himself from frowning by an act of will. So much for the chance to play in half G. He had been so looking forward to what Kalpit could do to him. Still…
+ 
+He handed his boyfriend the ration pack, heat cycle completed. "Here. Eat." He smiled at Kalpit, reaching for the fasteners on the tech's coveralls his lover wore. "I'll see what I can do to make things better before you fall asleep," he said, pulling the garment down Kalpit's body and licking his lips.
+ 
+"Trying to wake me up?" teased Kalpit as Jai ran his fingers along his legs.
+
+"I'll take whatever you can give me," said Jai, inhaling his lover's scent with a smile and kissing his way lower. "But I just want to make you feel good." He gasped as Kalpit's calloused fingers, greasy with mech lubricant, threaded their way through his hair.
+
+"You always do," said Kalpit with a growl.
+ 
+Any thought of disappointment fled Jai's mind. There was nowhere else he'd rather be in the Sphere at that moment than right there, making his lover forget about the job that he'd be facing again all too soon. He set to his task with a will.
+
+----
+==='''''<u>Waking to a grumbling Lover</u>'''''===
+'''Dropship ''Giora Even'', Planetary Transfer Burn'''
+'''Borgan's Rift System, Magistracy of Canopus'''<br>
+'''8 August 3015'''
+
+Terri groaned at the sounds of muffled words.
+ 
+"This is ridiculous. Nearly twenty new worlds she's claiming."
+
+"Of course she's taking advantage of the chaos. You can't tell the future, dear."
+ 
+"Yeah. That'd be nice if I could." There was a pause. "Fifteen years, and on her own."
+ 
+"Who says she'll secede?"
+ 
+"She pretty much has. Remember that ass**** Pinker? All she needs to do is declare that she is. Anton and Janos can't stop her."
+
+"She seems to be doing just fine inside the League."
+
+"Fair point."
+[[File:Teresa -T-bone- Tomlinson (PW Character Picture).jpg|thumb|Terri "T-Bone" Tomlinson]]
+Terri stretched in her bunk as the voices of Gid and Diane filtered into her awareness. She had slept much better since they had shifted ''Skull'' and ''Crossbones squadrons'' on the GE. True, things had been better when they were waiting for the drives to recharge at Adherlwin and they could take advantage of Gid's quarters on the JumpShip, but things weren't too bad on the GE. After all, the CAG's quarters matched the captain's berth for cubage. It was still a stretch to fit all three of them into the bunk with anything approaching comfort, with someone often decamping to Terri's squadron leader's cabin to get some decent sleep. Normally it was whichever woman ended up on the outside, shoulder over the rim of the bunk, but on a couple of memorable mornings, it had been Gid who was missing upon wakeup, something which Terri still felt odd about. She wished that she had Gid's wife's poise when that occurred. The older woman reacted with little more than a mild disappointed expression, which was a far sight less embarrassing than Terri's shocked throwing herself from the bunk the first time it had happened. But who could blame her? Waking up in the arms of the wife of her love's arms was disconcerting to say the least.
+ 
+"Is it so much to ask for things to be predictable?"
+
+"What does that tell you?"
+ 
+"That I'm an idiot. Or at least let me remember the details of Helm, come on."
+ 
+Apparently she was the last to wake up today, she realized, looking about the compartment and finding herself alone. The others must be in the adjoining office. The head was too small for conversation. Well, at least the kind that involved words, anyway. She yawned and sat up in the .91 G that the dropships were burning at to allow the unit's reflexes to acclimate to Borgan Rift's surface gravity. It still felt light, but that was the starside traveler's burden. Forever feeling like gravity, light, and the atmosphere was just a bit off from the world you had been born on.
+ 
+"Stop it. You know it's not–"
+ 
+"My fault, yeah, yeah. Let me feel bad about the state of the Sphere for a bit."
+
+"So long as you keep in mind you didn't strike the match."
+ 
+Terri frowned. Had she slept through an alarm? She'd never been prone to that sort of thing. Her father would have never allowed it in his children. Blinking sleep out of her eyes, she found the chrono.
+ 
+''Ah.''
+ 
+She wasn't sleeping late. The other two were up early. Very early. Terri stood and threw on a synthsilk robe, padding over to the hatch and tapping the control plate.
+[[File:Diane -Vixen- Zalman nee Virgil (WP Character Picture).jpg|thumb|Diane "Vixen" Zalman, wife of Gideon Zalman]]
+Gideon sat behind the desk in what was supposed to be Vixen's chair, shirtless and scowling fixedly down at a collection of noteputers, vidnovels, and hardcopies. His redheaded wife sat perched on a side table, clad only in SLDF silkies and a t-shirt. It was a look she pulled off far better than anyone had a right to. One of her bare legs stretched out to poke Terri's lover with a teasing toe.
+ 
+Terri buried the roiling flash of emotions in the pit of her stomach. "What is he fixed on this time?" she asked, directing the question at the redhead, who drew her leg back.
+ 
+"News," said the other woman, the single word carrying their understanding of Gid's new habit of obsessing over reports on the politics and conflict across the Sphere. Terri hadn't remembered him spending any time with the newswires at LMS, anyway.
+ 
+Gid started and looked up in surprise. "Terri! I thought you were asleep."
+ 
+"I was," she said, raking her fingers through her blonde hair as she walked over to the desk, musing to herself that she would probably need to trim her hair a day before touchdown for best effect. The undercut on the other hand…that was probably best addressed immediately. She might be able to wait until she trimmed her hair, but she could do it today and touch up before they landed. That would be better. "Then I woke up. People talking, bed empty…"
+ 
+He kissed her as she bent down to see all of what he was reading, but as much as there was real warmth in it, it was short. Yep, he was fixated. She looked over the reading materials covering the desk.  It wasn't all newswires. There was the message with updated parameters and preferences from the Magestrix, there was the MAF warning report forwarded by Colonel Van Dame about FWL instability along the border, along with updates on MAF mobile force redeployments and a current MIM analysis of the rimward League political and military activity. A message log of the negotiations with Serena Tompkins regarding her wish to place a liaison officer with CMC, 'polite suggestions' about how CMC might best address the pirate menace on the planet, and the protocols and minutes of a receiving ceremony sat on a far corner of the desk from Gid, vidnovel teetering on the edge of being dumped in the wastebin. A history text on Borgan's Rift was covered almost entirely by reports on Projects DROR, SHAFRIR, and LECTURE, which sat next to reports on the status of unit maintenance and the ongoing modification project on Ariahai's battlemechs.
+ 
+With a deskful like this, she'd be tempted to spend some time with the newswires too. Shame they were so full of bad news.
+
+"Sorry about that." said Gid.
+ 
+"I'm used to it," she said with a dismissive gesture, poking through one of League focused reports.
+
+"We don't like it, mind," put in Vixen. "But we're used to it." Terri nodded at the older woman's words.
+
+The man gave an exasperated sigh. "It's not like the paperwork doesn't have to be done," he objected.
+ 
+"Sure," admitted the redhead freely. "But it's not like you're focusing on that right now." She gave him a sharp look that seemed to communicate something, though Terri had no idea what.
+ 
+Rather than examine the feelings that brought up, she spoke up instead. "Besides, making command decisions when tired is a bad idea. People get stupid when they don't have enough sleep."
+ 
+Gid raised an eyebrow. "Was that something they taught you at LMS?"
+ 
+Terri nodded, reminding herself that the Jewboy had not been picked out for command track and hadn't gotten all of the training she had received, despite Cliffhanger's best efforts. "It was, though my father tried to drum that lesson into us early as well." She bit her lip, thinking. "I think I probably have the chart for various stimulants and their effectiveness drop-off points and rates in my files somewhere."
+ 
+"That could be useful." said her lover with a considering look.
+ 
+"I'll try and find it. But one of the other things is that stimulants should only substitute for sleep in emergencies."
+ 
+"Psychotropics are, in fact, psychotropic," said Gideon, leaning back and crossing his arms. "My poor sleep habits aside, and I promise I'll try and do something about that, but can we take as read that I'm unlikely to go to sleep for a while?" He looked back and forth between the two women, getting nods from both of them.
+ 
+"Did I hear you two talking about Helm?" asked Terri, who didn't see anything about the backwater on the desk.
+ 
+Gid coughed. "Yes. Apparently there's rumors of a lostech cache there?"
+ 
+Terri rolled her eyes. "Yeah, the motherload if it existed. We've talked about it before Gid, remember?" She smiled fondly as he shook his head. He had a lot on his mind lately. "It was a staging point for [[Kerensky's Exodus]], they think. The Kuritans came to try and grab everything he left behind, and when they couldn't find anything, they blasted everything to glowing rubble." She shook her head. "Every once in a while someone gets foolish or desperate enough to go looking. No one's found a thing. It's a money pit. If Captain Rose is arguing that you should go looking there, she's wrong." She shrugged. "House Marik likes to use everything but the spaceport as a landhold to dangle in front of promising mercenary units, but you can do better than that," she said, hinting at the Trinity. "Why? Was there news from there?"
+ 
+"If there was, it didn't even make it into the wires," said Vixen. "The news from the League is focused on Janos's proposed truce and the reactions to it."
+ 
+"And the Duchy of Andurien's expansion," put in Gid. "Though the truce news did push the mess in Regulus off the front page."
+ 
+"The war bogging down was always going to do that," pointed out Terri. "I'm still surprised the Captain-General got Earl Eastwick to side with the need for a truce. Every time I've ever met him, it's been nothing but the need to secure our Lyran border by force. Especially with the Seventh Lyran Guards having just kicked us off of Denebola, I find it hard to believe that he's happy about suing for peace."
+ 
+"Noooooo," drawled Vixen. "You think he enjoys his political faction being called Katrina Steiner's whipped dogs?"
+
+Terri chuckled at the other woman's sarcasm. "No, I don't think he does." She gave an airy wave. "I imagine my father's been quite happy to be on as many painkillers as he is and out of the line of fire." His messages to her, if he'd sent any, hadn't made it to them.
+ 
+"What do you make of the chances of a treaty going through?" asked Gideon. "Given Katrina's troubles, I mean."
+ 
+Terri pursed her lips and thought about it. "Well," she said, "it doesn't help matters. Frederick Steiner is really taking the Skye situation in hand, which would help her position, but it feels like the only thing he's more intent on than serving Cherenkov up defeats is lambasting her for not taking advantage of the League's weakness…at least when he isn't attacking her military reforms and the policy of taking away Lyran units' jumpships for economic development. Meanwhile, Kelswa might be all for freeing up the units on our border, but he's been at odds with her for a while, and he's been erratic at best. Not to mention those rumors of Iris Steiner colluding with Alessandro…"
+ 
+"I don't believe that," said Gid. "Feels like a tabloid story."
+ 
+"Maybe," said Terri. "But the fact that people are talking at all is still trouble. And you can't tell me Alessandro might not want to rehabilitate his image."
+ 
+"That'd take a trick," said Vixen, to nods from the other two.
+ 
+"What do you make of the Nondi Steiner news?" asked Gid.
+ 
+"She's going to be pissed?" offered the redhead. "I would be."
+ 
+"What news?" asked Terri. "I hadn't heard anything."
+ 
+"There was a suspicious shuttle accident. Her husband's in a coma. Two of her sons are dead," explained Gideon, shuffling through the files to hand her the news story in question.
+ 
+Terri skimmed it. The Lyran officer was already blaming the [[Draconis Combine]]. There weren't any quotes of her swearing blood vengeance, but she wouldn't be surprised if the woman had done so in private. "I imagine that will push her towards the treaty," she said, giving the other two an apologetic look. "I really don't have any more insight on this than you, Diane." She tapped the noteputer speculatively. "I guess more likely than not, the Lyrans will go for the truce? There's going to be argument against it but they'll probably take it."
+ 
+"That just feels wrong," said Diane.
+
+"I don't think the [[Captain-General]] is going to get as much as he's hoping out of it, though." said Terri.
+ 
+"What do you mean?" asked Gideon, giving her his full attention.
+ 
+"Well, the point would be to free up units from the Lyran border," she said. "And with [https://www.sarna.net/wiki/Anastasius_Focht Frederick Steiner] beating the drum for invading us and most of the objections probably coming from the border systems, how many worlds and provinces do you think will invoke the Home Defense Act?" She shrugged expressively.
+
+"True enough," said Gideon, rolling the idea around in his head. "The Trinity would keep forces close just for piracy reasons, honestly."
+ 
+"Not everywhere is so close to the Circinans, hubby," pointed out Vixen. "But yeah, probably."
+ 
+"There's definitely some people who will like it," said Terri. "Peace is popular on a lot of worlds, and plenty of those are ones the Captain-General probably wants in his camp. But I don't think he's going to get a lot more units by this move, and it is probably going to burn more political capital than it brings in." She rocked her head back and forth. "Of course, I'm not on Atreus, and I'm working off the same information everyone has from the news. It might look very different there." She sighed. "Can we talk about something other than our home continuing to tear itself apart?"
+ 
+Her lover gave a bitter laugh. "Sure, we can talk about how the Davions are bringing internment camps and firing squads back into style."
+ 
+"What?" yelped Terri.
+ 
+"Capellan March troops are cracking down on border worlds. They claim the Maskirovka are using the local population to aid and abet sabotage and other activities. It's ugly," said Gid. "At least one of the newly conquered worlds had the commander on the spot have the local population 'temporarily' be declared enemy combatants. All of them."
+ 
+Terri winced, clutching her hands to her chest. There wasn't a Great House that hadn't trafficked in atrocity over the Succession Wars. She knew that. But that didn't mean she didn't feel the wound in her soul when she heard about a new one, a current one. Especially when… "I wish I was surprised."
+ 
+"What do you mean?" asked Gideon, very quietly.
+ 
+"Romano Liao's Citizen's War Doctrine," she said. "By calling on the citizens to help resist, either through support or through guerilla warfare, she's made them a military target." She blew out a breath. "And from what I've heard, there's a lot of hate for the Confederation in the Capellan March, made worse by the chauvinism that comes from winning most of the time." She gave the other two a bleak look. "There's probably some Feddie officers who just used it as an excuse to throw their power about. Others might have been hit by the Mask and are reacting. Others might be at their wits end trying to secure a world that resists them when they're used to people who are happy to just change a flag and get on with their lives."
+ 
+The other two matched her bleak look. "Not that it matters to the people on those worlds," said Gideon. It wasn't a question.
+ 
+"No," agreed Terri. Silence dragged out.
+ 
+A clap broke it. "Alright," said Vixen. "We need to be thinking of something else, and I'm closed for business after talking about politics and atrocities. So, flightsuits. CAG says it's time for a little free-for-all in the sims." She stood and headed out the door into the sleeping area.
+
+Terri nodded slowly. To her surprise, as she did, she found she felt better, nodding more freely and decisively. The prospect of a three-way dogfight felt like just the thing to drive all thoughts of the state of the Inner Sphere far out of her mind. She turned to leave but turned back, realizing that Gid was still staring at the desk.
+ 
+"F***ing mess," he mumbled under his breath. "All of this."
+ 
+She put a hand on his shoulder, and he looked up at her, offering a weak smile. She returned it and inclined her head to where she could hear his wife rummaging through her locker. "Shall we?"
+ 
+"Alright," he said with a nod of his own. "Let's fly."
+
+----
+*;<u>Notes from the Author</u> : ''A last little check in with the Coyotes before landfall. What an incredibly prepared CO Gideon is, huh?''<br><br>''This quick turnaround time on a chapter brought to you by my brain's wish to find anything other to do than work on the grad school paper it needs to. I fucking love executive function deficits.''<br><br>''Anyway, the details of Barak and Kfir lances' refits, along with rules for Project LECTURE's prototype will follow at a later date, though feel free to speculate given the evidence provided in the chapter. I'm curious to see if anyone gets close.''<br><br>''Anyway, the details of Barak and Kfir lances' refits, along with rules for Project LECTURE's prototype will follow at a later date, though feel free to speculate given the evidence provided in the chapter. I'm curious to see if anyone gets close.''
+
+----
+'''<<[[WP3025 Chpt_2-2|Previous Book]]''' - <u>'''[[Winged_Praxis_(Battletech_3015_CYOA)#Chapter_Links|Return to Story Index]]'''</u> - '''[[WP3025 Chpt_2-4|Next Chapter]]>>'''<br>
+[[Category:Winged_Praxis Chapters|2-3]]

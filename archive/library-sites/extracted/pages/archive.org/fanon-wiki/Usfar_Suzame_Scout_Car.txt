@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Usfar_(Suzame)_Scout_Car
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-06-04T20:43:58Z)
+TITLE: Usfar (Suzame) Scout Car
+
+[[File:Usfur Suzume Scout Car - Drawn by AsbestosFlamingo.png|frameless|right|450px]]
+{{InfoBoxCombatVehicleCustom
+| image = 
+| name = <u>'''''Usfar (Suzame) ''Scout Car'''</u>
+| designer = AsbestosFlamingo
+| manufacturer = Cairo Enterprises<br>Aligers (World) [[Draconis Combine]]
+| Mission = Scout<br>Harasser<br>Raider
+| Type = Hover
+| Cost = 563,150 C-bills
+| mass = 25 tons
+| armor = [[Standard Armor]] <br> <u>Front</u>: 10<br> <u>Sides</u>: 6<br> <u>Back</u>: 6<br> <u>Turret Front</u>: 6<br><u>Rear Turret</u>:6
+| engine = [[ICE]]
+| speed = 129.6 kph (Cruise) <br> 194.4 kph (Flank)
+| Crew = 3
+| armament = <u>'''Weapons List'''</u>
+*1 x [[Medium Laser]]
+*1 x [[HMG|Heavy Machine Gun]]
+| BV (1.0) = ???
+| BV (2.0) = 307<br>Role: Scout
+}}
+
+==<u>Description</u>==
+'''''Usfar (Suzame) '''''Scout Car, was originally developed by Cairo Enterprises in the Draconis Combine as fast scout and harrasser.
+
+----
+''Usfar (Suzame)'s'' art and stats was designed by AsbestosFlamingo and posted on Reddit. He has been given permission to post the tank on the wiki.
+
+----
+===<u>Manufacturer Introduction</u>===
+''Entering production in 3140, the Usfur (Suzume in the DCMS proper) is a light hover scout requested specifically by the ''[https://www.sarna.net/wiki/Arkab_Legion Arkab Legion]''. Only manufactured on the Azami Worlds, it only started to proliferated into the wider DCMS use after 3150. Around two thirds of the production run still is earmarked for the Arkabi use, although there are plans for the Pesht Motors to pick up the manufacturing as well.''
+
+==<u>Armament & Equipment</u>==
+The ''Usfar (Suzame)'' is fast scout hover combat vehicle, the vehicle is not intended for direct combat with an opposing force. The ''Usfar'' origin can be traced Cario's early vehicle where it's engineers got their inspiration from a vehicle that had served the  [[Azami Worlds]] in distant past know as the ''[https://www.sarna.net/wiki/Sand_Devil_(Combat_Vehicle) Sand Devil]''. Designers choose a 170-rated Fuel Cell power plant to make up for light armor.
+[[File:Usfur Suzume Scout Car - Stats - Drawn by AsbestosFlamingo.png|thumb|Technical Specs for the ''Usfar'' Scout Car and it's variants]]
+The vehicle's hull is armored with 2.5 tons of standard armor, with slightly more armor place in the front, while remaining armor is evenly layered from it's sides and turrets.
+
+While the ''Usfar's'' design is not meant for direct combat, it does not cannot defend it's self. So the it's designed to be flexible with directing it's firepower at any giving target in any direction.  To do so the vehicle is fitted with [https://www.sarna.net/wiki/Vehicular_Dual_Turret two turrets], both with 360 degrees turn radius.  For it's main firepower, the rear turret is fitted with a Medium Laser.  While It's front has every short ranged but powerful Heavy Machine gun, feed by half ton ammunition.
+
+==<U>Variants</u>==
+*; Usfar (Suzame) 3139 Prototype Hover Car : Early version of the ''Usfar'', this prototype was slightly faster than standard model. The major difference aside from speed where in place of the Heavy Machine Gun. uses a standard machine gun in the Front turret, with half ton ammunition. '''BV2 ''': 325, Cost of 606,900 C-bills
+
+==<u>Technical Information</u>==
+*Availability: [[Dark Age Era|Early Dark Age Era]]
+*Tech Rating: D/X-X-X-E
+*Total Cost: 563,150 C-bills
+*Battle Value: 307
+*Technology Level: Standard (IS) [3140]
+
+==<u>Design Quirks</u>==
+Note: This is for all variants<br>
+*Easy to Maintain
+*Extra Crew Seat
+
+==<u>Notes</u>==
+*; Design Note : ''Usfar (Suzame) ''Scout Car was originally posed on Reddit.
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/1gRBPLEVbOAgZCBg957OToD8aEJmvTMkE/view?usp=drive_link MegaMek File for the Usfar (Suzame) Scout Car - HMG]
+*[https://drive.google.com/file/d/1RcgtZqv47CKv_VPrZ6bAAew_ItExekCJ/view?usp=sharing Record Sheet for the Usfar (Suzame) Scout Car - HMG]
+
+*[https://drive.google.com/file/d/1gRBPLEVbOAgZCBg957OToD8aEJmvTMkE/view?usp=drive_link MegaMek File for the Usfar (Suzame) Scout Car - MG]
+*[https://drive.google.com/file/d/1rF2Gdv_a2irxtLXHIy85FUBkEUaz_Uy7/view?usp=drive_link Record Sheet for the Usfar (Suzame) Scout Car - MG]
+
+==<u>External Link</u>==
+*[https://www.reddit.com/r/battletech/comments/1tnaqac/char_m35/ Reddit Page for the Usfar (Suzame) ]
+
+[[Category:Combat VehiclesCustom|Usfar (Suzame)]]
+[[Category:Works by AsbestosFlamingo|Usfar (Suzame) ]]

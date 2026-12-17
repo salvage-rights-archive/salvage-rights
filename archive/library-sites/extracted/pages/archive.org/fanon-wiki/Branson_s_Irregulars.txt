@@ -1,0 +1,405 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Branson's_Irregulars
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-03-12T21:20:20Z)
+TITLE: Branson's Irregulars
+
+{{SarnaFanon}}
+[[Image:BransonsIrregInsig.gif|Insignia of Branson's Irregulars|right|300px]]
+{{InfoBoxMercenaryCommand
+|image= [[Image:BransonsIrregInsig.gif|Insignia of Branson's Irregulars|300px]]
+|caption=''Illegitimi non carborundum''
+|title=Bransono's Irregulars
+|othernames=The Irregulars
+|founder=Robert Branson
+|datefounded=3087
+|datedissolved=
+|datedestroyed=
+|hq=Wasat (Free Worlds League)
+|commander=Captain Robert Branson
+|size=Combined Arms Company ('Mech & Combat Vehicles)<br>Infantry Battalion
+|affiliation=House Marik
+|status=Active<br><u>Skill Level</u>: Green
+|dragoonrating=
+}}
+
+==Unit Motto==
+''Illegitimi non carborundum''<br>"Don't let the bastards grind you down..."<br>
+
+== Unit History ==
+The genesis of the '''the Irregulars''' lies with its commander Robert Branson
+
+===<u>Wasat</u>===
+The chaos of the collapse of the [[Free Worlds League]] has allowed a lot of chaos across border worlds like Wasat.  Branson's Irregulars was brought in under under contract by the locals to assist the Wasat Militia in stabilizing the planet.
+
+* Feb, 3087, Wasat: Having finally learned the location of the prison housing the former ''Wasat Militia'' (formerly in service to House Marik) the resistance asks Branson and Drake to lead their lances on a strike against the compound.  The fight is bloody, but in the end the compound is subdued and the militiamen freed.  
+
+* April, 3087, Wasat: The resistance is fed intelligence that some 'clan tech' has landed on planet and is being transported via a supply convoy to a local factory and power station outside of the capital.  The opportunity for improved technology is too good to pass up, and despite heavy guard - Branson's team once again rushes into combat.   A successful crushing of the opposition resulted, and Branson's Irregulars was also able to destroy power centers for the base.
+
+==<u>Unit Notes</u>==
+Branson's Irregular's is a company-sized mixed unit of [[BattleMech]]s, [[Combat Vehicle|Armor]], and [[Branson's Infantry Plattoon Battlevalues|Infantry]].
+
+The Assault lance,[[Drake's Renegades]], is operated by [[Drake Martin]]
+
+==Combat Unit Patches==
+
+{| border=1 valign="top"
+|-
+|[[Image:bransonsirregulars-command.jpg|200px|thumb|Branson's Command Lance|left]]
+||
+|[[Image:bransonsirregulars-AlphaArmorCompany.jpg|200px|thumb|Alpha Armor Lance|left]]
+||
+|[[Image:bransonsirregulars-baseshield.jpg|200px|thumb|Irregulars|left]]
+||
+|[[Image:drakesrenegades-baseshield.jpg|150px|thumb|Drake's Renegades Lance|left]]
+|}
+
+= Command Tree =
+
+.
+{{familytree/start}}
+{{familytree |CMD | | | | | | | | | | | | | | | | | | | | | | |CMD=Major Robert Branson}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |)|UNIT|-|FIRELANCE1 |-|FL2|-|FL3|-|FL4| | | | | | | | | | | | | | | |UNIT='''Fire Lance<br />(Command Lance)'''|FIRELANCE1='''MJR Branson'''<HR> 2LT Frost"y" <HR> [[Anvil]] ANV-BC|FL2=2LT Montana <HR> [[Valkyrie]]|FL3=2LT Maxim <HR> [[Valkyrie]]|FL4=2LT Khan <HR> [[Javelin]]}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |)|UNIT|-|SCOUTLANCE1 |-|SL2|-|SL3|-|SL4| | | | | | | | | | | | | | | |UNIT='''Scout Lance'''|SCOUTLANCE1='''1LT Braag'''<HR> [[Legionnaire]]|SL2=2LT Pathfinder<HR> [[Talon]]|SL3=2LT Windwalker<HR> [[Fireball]]|SL4=2LT Jimbo <HR> [[Locust]]}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |)|UNIT|-|ASSKICKLANCE1 |-|AL2|-|AL3|-|AL4| | | | | | | | | | | | | | | |UNIT='''Assault Lance'''|ASSKICKLANCE1='''1LT Drake'''<HR> [[Marauder]]|AL2=2LT Axe<HR> [[Hatchetman]]|AL3=2LT Shea<HR> [[Jagermech]]|AL4=2LT Tokin Ma<HR> [[Warhammer]]}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |)|UNIT|-|v|-|UNIT2|-|ATL1|-|ATL2|-|ATL3|-|ATL4| | | | | | | | | ||UNIT='''Alpha Armor'''|UNIT2=Fast Attack Lance|ATL1=SGT Jones<HR> [[Scimitar]] Medium Hover Tank|ATL2=SGT Smith<HR> [[Scimitar]] Medium Hover Tank|ATL3=CPL Sanders<HR> [[Savannah Master]]|ATL4=CPL "Crazy" Eddie<HR> [[Savannah Master]]}}
+{{familytree |!| | | | |!| | | | | | | | | | | | | | | | | |}}
+{{familytree |!| | | | |`|-|UNIT2|-|TL1|-|TL2| | | | | | | | | | | | | ||UNIT2='''Battle Lance'''|TL1='''1LT Baker'''<HR> [[Partisan Air Defense Tank]]|TL2=SGT Pierce<HR> [[Galleon]] Light Tank}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |)|UNIT|-|v|-|BAI1| | | | | | | | | | | | | | | | | |UNIT='''Infantry'''|BAI1=2LT Elemental Hodgens <HR> (3)Wolf Battlearmor}}
+{{familytree |!| | | | |!| | | | | | | | | | | | | | | | | |}}
+{{familytree |!| | | | |)|-|LIL1|-|LIL2|-|LIL3|| | | | | | | | | | | | | | | |LIL1='''1LT Peters'''<HR> Laser Platoon|LIL2=SSG Mack<HR> Laser Platoon|LIL3=SSG Ermey<HR> Laser Platoon}}
+{{familytree |!| | | | |!| | | | | | | | | | | | | | | | | |}}
+{{familytree |!| | | | |`|-|SRML1|-|SRML2| | | | | | | | | | | | | |SRML1=SSG Dixon<HR> SRM Platoon|SRML2=SSG Roberts<HR> SRM Platoon}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |!| | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree |`|UNIT|-|SUPPORTLANCE1 |-|SPL2|-|SPL3|-|SPL4| | | | | | | | | | | | | | | |UNIT='''Support'''|SUPPORTLANCE1='''Astech 1LT Dante'''<HR> [[Tracked Recovery Vehicle]]|SPL2=2LT Medtech "Doc" Mills <HR> [[Mobile Medical Vehicle]]|SPL3=Astech WO1 Tony<HR> [[Hover Recovery Vehicle]]|SPL4=Astech WO1 Greggors<HR> [[Hover Recovery Vehicle]]}}
+{{familytree | | | | | | | | | | | | | | | | | | | | | | | |}}
+{{familytree/end}}
+
+= Fire / Command Lance =
+
+"Branson's Inner Circle" 
+
+The core of the group.
+
+{| border=1 valign="top"
+|-
+| {{infoBoxMechWarrior
+| image = [[image:richardbranson.jpg|150px]]
+| mechwarrior name = Robert Branson
+| mechwarrior nickname = Commander Branson
+| birth year = 30??
+| death year = ?
+| planet of origin = [[New Earth]]
+| gunnery skill = 3
+| piloting skill = 4
+| unit rank =  Commander
+| unit affiliation = [[Branson's Irregulars]]
+| preferred battlemech = [[Anvil]] ANV-BC<br />(Command Console Seat)
+| BIO = Test page
+}}
+
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:Frosty.jpg|125px]]
+| mechwarrior name = James Frost
+| mechwarrior nickname = Frosty
+| birth year = 30??
+| death year = ?
+| planet of origin = [[Wasat]]
+| gunnery skill = 3
+| piloting skill = 4
+| unit rank =  Mechwarrior
+| unit affiliation = [[Branson's Irregulars]]
+| preferred battlemech = [[Anvil]] ANV-BC (Pilot)
+| BIO = Test page
+}}
+
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:PhoibeMadirson.jpg|150px]]
+| mechwarrior name = Phoibe Madirson
+| mechwarrior nickname = Maxim
+| birth year = 3061
+| death year = ?
+| planet of origin = [[New Avalon]]
+| gunnery skill = 3
+| piloting skill = 4
+| unit rank =  Mechwarrior
+| unit affiliation = [[Branson's Irregulars]]
+| preferred battlemech = [[Phoenix_Hawk_LAM]]
+| BIO = Phoibe is unusual among MechWarriors in that she is also a skilled Aerospace pilot.  She obtained this training with the Davion Guard on New Avalon in a rare design known as a Land Air Mech, which could convert between a Mech and an Aerospace Fighter.  About two years ago the LAM training program was cut as it was considered economically unfeasable.  She resigned from the Davion Guard in protest, and ultimately left the Federated Commonwealth.
+}}
+
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:MontanaWildhack.jpg|125px]]
+| mechwarrior name = Montana Wildhack
+| mechwarrior nickname = Montana
+| birth year = 30??
+| death year = ?
+| planet of origin = [[Sierra]]
+| gunnery skill = 4
+| piloting skill = 5
+| unit rank =  Mechwarrior
+| unit affiliation = [[Branson's Irregulars]]
+| preferred battlemech = [[Valkyrie]]
+| BIO = Test page
+}}
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:KhanMohaddisMechwarrior.jpg|150px]]
+| mechwarrior name = Khan Mohaddis
+| mechwarrior nickname = Khan
+| birth year = 3065
+| death year = ?
+| planet of origin = [[Wasat]]
+| gunnery skill = 4
+| piloting skill = 5
+| unit rank =  Mechwarrior
+| unit affiliation = [[Branson's Irregulars]]
+| preferred battlemech = [[Wasp]]
+| BIO = Test page
+}}
+||
+
+
+}}
+|}
+
+= Assault Lance =
+
+[[ Drake's Renegades ]]
+
+This group of heavy hitters, likes their beer, and listens to ancient 21st century music known as rocking rolling stones, while pounding out hits on the enemy. 
+
+{| border=1 valign="top"
+|-
+| {{infoBoxMechWarrior
+| image = [[image:drakemartin.jpg|150px]]
+| mechwarrior name = Drake Martin
+| mechwarrior nickname = Captain Drake
+| birth year = 30??
+| death year = ?
+| planet of origin = [[Terra]]
+| gunnery skill = 2
+| piloting skill = 5
+| unit rank =  Lieutenant
+| unit affiliation = [[Drake's Renegades]] of [[Branson's Irregulars]]
+| preferred battlemech = [[Legionnaire]]
+| BIO = Stub
+}}
+
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:Axe-RobbyFeliciano.jpg|150px]]
+| mechwarrior name = Robby Feliciano
+| mechwarrior nickname = Axe
+| birth year = 30??
+| death year = ?
+| planet of origin = [[Wasat]]
+| gunnery skill = 2
+| piloting skill = 5
+| unit rank =  Mechwarrior
+| unit affiliation = [[Drake's Renegades]] of [[Branson's Irregulars]]
+| preferred battlemech = [[Hatchetman]]
+| BIO = stub
+}}
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:Mechwarrior.jpg|150px]]
+| mechwarrior name = Tokin Ma
+| mechwarrior nickname = Tokin
+| birth year = 30??
+| death year = ?
+| planet of origin = [[Wasat]]
+| gunnery skill = 3
+| piloting skill = 5
+| unit rank =  Mechwarrior
+| unit affiliation = [[Drake's Renegades]] of [[Branson's Irregulars]]
+| preferred battlemech = [[Warhammer]]
+| BIO = Test page
+}}
+||
+
+| {{infoBoxMechWarrior
+| image = [[image:SheaOMalley.jpg|150px]]
+| mechwarrior name = Seamus O'Malley
+| mechwarrior nickname = Shea
+| birth year = 3040
+| death year = ?
+| planet of origin = [[Rigil Kentarus]]
+| gunnery skill = 2
+| piloting skill = 5
+| unit rank =  Mechwarrior
+| unit affiliation = [[Drake's Renegades]] of [[Branson's Irregulars]]
+| preferred battlemech = [[Jagermech]]
+| BIO = Test page
+}}
+|}
+
+= Aerospace Lance =
+
+{| border=1 valign="top"
+|-
+| {{infoBoxAeroTechPilot
+| image = [[image:snake.jpg|150px]]
+| pilot name = M. J. Higgins
+| pilot nickname = Snake
+| birth year = 3048 
+| death year = ?
+| planet of origin = [[Wasat]]
+| gunnery skill = 4
+| piloting skill = 5
+| unit affiliation = Wasat Aerospace Corps 
+| unit rank =  2nd Lieutenant
+| preferred aerospace unit = [[Sabre]]
+| BIO = Test pilot
+}}
+||
+| {{infoBoxAeroTechPilot
+| image = [[image: NikkiLiMechwarrior.jpg|150px]]
+| pilot name = Nikki Li
+| pilot nickname = Ajax
+| birth year = 3070
+| death year = ?
+| planet of origin = [[Wasat]]
+| gunnery skill = 4
+| piloting skill = 5
+| unit affiliation = Wasat Aerospace Corps 
+| unit rank =  2nd Lieutenant
+| preferred aerospace unit = [[Centurion]]
+| BIO = Test pilot
+}}
+
+|}
+
+= Vehicle Lance =
+
+{| border=1 valign="top"
+|-
+| {{infoBoxVehiclePilot
+| image = [[Image:DriverCrazyEddie.gif|Illustration of "Crazy" Eddie|150px]]
+| pilot name = Johann Edward Smith
+| pilot nickname = Crazy Eddie
+| birth year = 3063
+| death year = ??
+| planet of origin = [[Rigil Kentarus]]
+| gunnery skill = 5
+| piloting skill = 4
+| unit affiliation = [[Drake's Renegades]]/[[Branson's Irregulars]]
+| unit rank =  Pilot
+| preferred vehicle = [[Savannah Master]]
+| BIO = Born in the chaos of the beginings of the fedcom war, Eddie's
+parents spent several war torn years desperately trying to survive.  
+When he was eight, his father was killed in a local riot.  Starving and
+desperate, his mother signed on as a menial worker with a merc unit
+passing through.  To earn his keep - Eddie spent his days in the mech bay, learning the art of repair.
+As a tech for [[Drake's Renegades]] he has been trying out his hand as a tank driver and general vehicle operator.
+}}
+|}
+
+= Costs =
+
+Tables of misc costs for the unit
+== Weapons ==
+
+{| cellspacing="0" cellpadding="0" border="0"
+| align="CENTER" |
+
+{| cellspacing="0" cellpadding="3" border="1"
+| align="right" | '''Clan Medium Pulse Laser - '''
+| align="right" | 60,000
+|-
+| align="right" | ''' - '''
+| align="right" | 0,000,000
+|}
+|}
+
+== Jumpships and Travel ==
+===== Combat Jumps =====
+
+Only Normal Jumps and Surgical Strike Jumps are actually used to intentionally launch battles. These are the only Jump types that can be used to reinforce a planet that is under attack (within the 18 hour window).
+
+{| cellspacing="0" cellpadding="0" border="0"
+| align="CENTER" |
+
+{| cellspacing="0" cellpadding="10" border="1"
+| '''NORMAL JUMP''' – 60 LY to an ally planet, an unassigned planet or one of your own. In the case of enemy planets all of them at 30 LY or less can be jumped to. If there are none within 30 LY the range is extended to find the closest one out to the full 60 LY. This is done for each enemy unit with planets within the 60 LY range. Normal jump types include All Raids, Recon, Pass Through, and Planetary Assault jumps. The [http://www.netbattletech.com/nbt-hc/dbase/map/starmap.php Dynamic Starmap] lists all legal jumps from each planet. If the planet’s owner does not have you marked as an ally there is a 15% chance that you will go unnoticed. If not, a Trespass Dispute will result.
+|-
+| '''SURGICAL STRIKE JUMP''' – Merc ability only. 120 light year limit. The Surgical Strike Jump is an Attack jump. It is designed to get a Merc Jumpship behind enemy lines for a specific battle or purpose, and then back out to friendly space. Thus, once the battle is reported (win or lose) the Merc Jumpship is automatically returned to the planet of origin. In and out. Planetary Assaults may NOT be launched with this jump type. This is a Round-Trip Ticket.
+
+* '''Exception''' – The Surgical Strike jump may also be used by a Merc to jump into an allied system that is within the 18-hour battle window. It is '''not''' a round-trip ticket in this case. This is used so that a Merc could Merc Jump to the nearest Charge Station, and then jump up to 120 ly into an allies system to reinforce that planet against a PA or Raid launched against it.
+|}
+|}
+
+===== Non-Combat Jumps =====
+
+The remaining jump types are used to transport Jumpships and ‘Mechs throughout the galaxy. None intentionally result in league battles. None of these Jump types will work to a planet that is under attack. Exception: Special Jumps will ALWAYS work to a unit’s own Capital planet, under attack, locked down or not.
+
+{| cellspacing="0" cellpadding="0" border="0"
+| align="CENTER" |
+
+{| cellspacing="0" cellpadding="10" border="1"
+| '''PIRATE POINT JUMP''' – Allowed only to Pirate and Periphery units. 120 light year limit (2 jumps), not seen upon entrance to the system jumped to. There are however, some penalties/costs for these highly specialized jumps. Costs are high and they also have a 35% chance of coming out slightly out of place and being seen by the owner of the system. This results in a Trespass Dispute. The Pirate jump is NOT an Attack jump. It is a Stealth Pass Through jump type and will result in a Trespass Dispute battle if detected. A Pirate jump also has the ability to steal a jump charge from an enemy Charge Station, thus enabling the Pirate to continue jumping, if the stealth jump is successful. PPJ’s cannot interact with Battle Planets, even as a point of origin.
+|-
+| '''MERC CONTRACT JUMP''' – Allowed only to Merc Units. Jump is a One Way Ticket. In order to use this jump the Merc unit must be under contract to another unit. The jump can be to any planet in the contracting unit’s space. The contracting unit must designate the Merc unit as an ally. You may use the Merc Jump to return to your current Hiring Hall at any time (provided you have the funds and your Jumpship is recharged and not locked into a battle). 500 ly distance limit.
+|-
+| '''CLAN HOMEWORLD JUMP''' – Allowed only to Clan Units. Jump is a One Way Ticket. This jump is designed to get the incoming clans into the Inner Sphere. The origin planet must be clan owned, as must the planet of destination. The owner of the destination planet must have declared the jumping unit as an ally. 500 ly distance limit. The Clan Jump will only target planets above the Tukayyid Truce Line at present, though you may jump '''from''' planets below the line.
+|-
+| '''PERIPHERY LINK JUMP''' – Designed to give Periphery units access to the full circle of Periphery Space. If a Periphery Unit decides to use this type jump, then they are allowed to jump into the space of any other Periphery unit as long as they have to set as an ally (Military or Full Alliance). You may also jump to a Vacant Periphery units space as well. This jump is a One Way Ticket. This jump type is also used by Pirate units to jump to any Unassigned planet on the map. 500 ly distance limit.
+|-
+| '''COMGUARD DEPLOYMENT''' – Only usable by ComStar type units. Designed to allow reinforcement of ComGuard forces throughout the Inner Sphere. Destination planet must have ComStar forces present for jump to be legal. 500 ly distance limit.
+|}
+|}
+
+
+==== Jump Types & Costs: ====
+
+{| cellspacing="0" cellpadding="0" border="0"
+| align="CENTER" |
+
+{| cellspacing="0" cellpadding="3" border="1"
+| ''''''
+| align="center" | '''Light'''
+| align="center" | '''Medium'''
+| align="center" | '''Heavy /Flag'''
+| align="center" | '''Transport'''
+|-
+| align="right" | '''Normal Jump - '''
+| align="right" | 100,000
+| align="right" | 300,000
+| align="right" | 500,000
+| align="right" | 50,000
+|-
+| align="right" | '''Clan / Merc / Periphery Jumps - '''
+| align="right" | 20,000,000
+| align="right" | 60,000,000
+| align="right" | 100,000,000
+| align="right" | 10,000,000
+|-
+| align="right" | '''Pirate Point Jump - '''
+| align="right" | 300,000
+| align="right" | 900,000
+| align="right" | 1,500,000
+| align="right" | 150,000
+|-
+| align="right" | '''Surgical Strike Jump - '''
+| align="right" | 5,000,000
+| align="right" | 15,000,000
+| align="right" | 25,000,000
+| align="right" | 2,500,000
+|}
+|}
+
+
+[[Category:Fan Mercenary Commands|Branson's Irregulars]]

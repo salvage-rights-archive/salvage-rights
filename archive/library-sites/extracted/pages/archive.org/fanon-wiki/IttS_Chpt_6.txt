@@ -1,0 +1,114 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/IttS_Chpt_6
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-05-25T20:42:17Z)
+TITLE: IttS Chpt 6
+
+[[File:Indifferent to the suffering (Cover Art).png|frameless|right|385px|link=Indifferent to the Suffering]]
+'''<<[[IttS_Chpt_5|Next Chapter]]''' - <u>'''[[Indifferent to the Suffering#Chapter_Links|Return to Story Index]]'''</u> - '''[[IttS_Chpt_7|Next Chapter]]>>'''<br>
+==[[Indifferent to the Suffering]]<br><u>- Chapter 6 - </u>==
+----
+'''Spider Moon'''<br>'''Kowloon, Star League Lyran Dependency'''
+
+"They're taking their time, because they're being thorough.  Destroy key manufacturing and maintenance facilities, destroy transport and communication links.  Do that first, then start on the planetary defenses.  These Clans aren't ------------ around with trying to occupy with a viable opponent nearby, and they're aiming at recovery assets first."  General Buhallin sat down.  "So do you have something or not, Baroness?"
+
+Elizabeth Ngo Second, raised her eyes.  "I have one prototype, we need a minimum of four of them to be viable, assuming any of it works the way the materials and geometry insist it should.  But you're going to need to convince them to use it correctly or it's going to be a lot of resources spent for nothing."
+
+"What can the one prototype do alone?" he asked.
+
+"Die stupidly if it's run the way the fleets are currently running.  You have to use a Taurian Solution or it won't do what it's supposed to do."
+
+"The outer sections have to be run depressurized in combat.  That means the gunnery crews and deck crews are going to need to be in full pressure suits once combat begins.  To do that, they have to train for hard vacuum.  Because those outer decks are armored 'kernels' around an armored core, sheathed in protection on both inner and outer facings.  Among other things, you can't fit a [[dropship collar]] through that without compromising the citadel's protection.  Each segment has its own internal power and thermal distribution grid, isolated from the rest of the ship, with isolation structures covering the sensor and maneuvering thruster runs.  With me so far?"
+
+"Why?"
+
+"To limit the impact of enemy heavy weapons to isolated sections, an ablation layer between the segments and cutoff valves and disconnectors so that when enemy fire breaches through an outer section?  It blows off leaving a fresh layer of untouched armor below it.  To make sure each section of outer segments lasts as long as possible, we've got a bigger version of CASE wrapping ammunition magazines and the magazines next to the weapons inside each section separately.  Anything that takes out a gun, takes out its ammo, no chain-fires inside the hull, see?"
+
+The holoimage appeared.  "The forward flight decks are self-contained, with a protection layer between them, and deck crew quarters.  Also with ammunition stored in the same general section in [[CASE]] employments.  A hit to the bomb magazine blows out the magazine, not the ship.  I located the command functions in the interior citadel of the core section.  No more 'the enemy used my [[CIC]] as a landing deck' problems like what happened to Dire Wolf in thirty fifty.  A suicide runner would have to break through thousands of tons of structure, and multiple layers of armor to pull that stunt."
+
+"The armament?"
+
+"Ends up needing to be pretty light, because volume matters.  We tried to give the actual gunnery positions a bit wider arc of fire than they really should have.  The volume issues mean low-heat weapons for your main gunnery and guided missiles in the tubes because those can't swivel.  The [[point defenses]] had to be laid down on the outer belt, sorry about that.  And the cooling issues means they can't be energy-based antimissile systems.  You're going to need ammunition, and it's going to need a support vessel following to restock if it survives an engagement.  But it should be tougher, enough to maybe bleed one of those blue-shield battlewagons."
+
+The full reveal image looked like nothing so much as a heavily ribbed octagonal prism tapering to a point on each end, the drives nested in recessed position, and the [[Jump Sail]] rig was clearly designed to retract into fairings along the length.
+
+"Where are the cooling towers?"
+
+"Bonus points for the obvious," Elizabeth said.  "To give you wider fields of fire with the main guns, we had to turn them parallel to the ship's axis of thrust, and it won't survive re-entry as a result.  No fins to ride the shockwave.  This ship literally can't afford to get OrBom close to an inhabited world.  It'll crash, even on a max of two point five gees of hard thrust."
+
+"And repair?" he asked.
+
+"Self repair stores in every section, plus the modular construction means trading sections shouldn't take more than a few days at most unless the Citadel's breached, in which case the whole ship's a writeoff anyway."  Her voice was dull, toneless.  "Which it will be, if it goes in alone anyway.  This is a ship to hammerlock them into pose so ships with the big guns can finish them off.  Most of the main and secondary batteries are Light Naval Gauss or SubCapital Gauss weapons.  The point defenses are a light-gauss equivalent weapon slaved to an oversized AMS traverse system with its own onboard sensors and a link to the main fire control computer in the ship's Core Citadel.  It'll likely shred a heavy fighter squadron at one eighty kilometers, or engage a capital missile of Barracuda class at just over eighteen."
+
+The view spread out showing the 'Core citadel'.  "This contains your jump core, jump controller, Naval Comms Scanner Systems and Naval C3 installations along with CIC and helm functions.  I designed it to survive more fire than a ''McKenna'', if you use it the right way.  I can't make miracles, General.  I can't change physics...  But I can influence mechanical layout.  Instead of a single toroid to power everything, main power is distributed along the central axis in parallel, with alternate routing.  The thrust units are pre-packaged items also, and have their own feeds and cooling.  You lose one, you lose one.  We can replace it from stores for the Mammoth class, but it's going to take losing a significant number of them to lose movement entirely."
+
+The image shrank and gained an illustration.  "The broadside batteries, aside from the missile systems, are sponson mounts.  That is, they can fire directly forward, or directly aft, supplementing the nose or stern mounts, which can in turn traverse to fire broadside.  It's not quite a perfect solution, but fighting in three dimensions instead of two, means you make some compromises for layout.  In this case, nose, forward arc, broadside and stern overlap from the broadside.  From the forward nose, both forwards and both broadsides overlap.  It ain't perfect, but it works in testing to give you the equivalent of a cruiser's broadside on a destroyer's mass displacement and volume.  You just can't bomb cities on the ground with it, and it can't carry ground troops."
+
+"The Admirals will never go for it."
+
+"This is the answer unless Intelser can get me schematics on their magical magnetic shielding," she stated.  "I need those because the frequency modulation is damned near infinite, but only a finite number of methods can penetrate it.  And all this data you've brought me?  Doesn't tell me what they're using, or how it's being managed.  Without that, I can't design a counter that lets the Star League keep using irreplaceable relics as front line combatants.”
+
+------
+<br>
+saKhan Jordan Sukhanov glared at his Khan.  "This?  This is what?  A fantasy?"
+
+"Gee, I thought you would be pleased, Jordan," Khan Stirling McKenna was getting on in years.  "You have been agitating and advocating for something like this since you were a plotting little fetus in the test tube!"
+
+"It is not our design… is it?"
+
+"Neg.  This is General Buhallin's little experiment's work.  The question I have is, does your Bloodhouse have a Warrior bold enough to take it on a proving trial?  Because if you do not, the ilKhan is going to give it to a Jade Falcon!"  She paused, her mocking sneer replaced by a thoughtful expression.  "Unless there is something you see fundamentally wrong with it besides being designed by a little drug addicted defective Freebirth.  IS there something wrong with it?"
+
+He frowned.  "You think there is."
+
+"Aff," she said.  "Otherwise I would challenge and claim it for myself.  What do you see wrong with the design?"
+
+"We have nobody trained to crew it using this doctrine," he said flatly.  "It violates many well-known and well-established operational concepts.  The quality of the work cannot be trusted either.  And the armor is an inferior material to Ferro Lamellor…  And the structure itself is overbuilt.  She could make it more viable as a line combatant by sacrificing some of the thrust for additional plating, and deleting some of the barriers between segments to allow fitting heavier weapons batteries with better cooling."
+
+Stirling nodded along with her much-younger SaKhan's analysis.  "But?"
+
+"The basic concepts look sound, the choke point is going to be quality Warriors and quality technicians.  The other defects are it will be cramped, because the emphasis on damage control assumes a larger force of techs and trained Damage Control personnel.  To meet her stated crewing numbers, the Warriors aboard, would have to accept duty and training in damage control and maintenance tasks right alongside the lower castes."  He shrugged.  "It will not work otherwise for long."
+
+"That is what I see wrong with it too," she said.  "Find a crew and report to the Spider Moon facility, train them in this… Chalcas system to make it viable.  That is the First Lord's command."
+
+"You already won the right to test it.  You were playing with my reactions!"
+
+"Aff.  Prove we can make it work, or prove it will be a failure.  Snow Ravens must dominate the Naval Service.  For our future," she told him.  "YOU get along with freebirths better than most.  You also accept Chalcas practices where more conservative officers will not, therefore, you will lead this on arrival."
+
+The saKhan nodded.  "It will be so, win or lose."
+
+------
+<br>
+The first to face the Annihilators was the Scorpion Empire.
+
+They were convenient and an easy target for the Annihilators.
+
+The survivors were the first to bring warning to the new Star League, but the warning was too little and not taken seriously enough until too late.
+
+Now what remained?  It had become something of a holy mission to prevent a repeat of what happened in the Empire.
+
+So every Clan that would take them, the new SLDF, the Scorpions worked their way into them and would preserve what remained.
+
+Whereas the Annihilators wanted to cleanse ALL the taint.  That even included the true history of the Old Star League.  Which meant they would not stop until they got to Terra or someone forced them to stop.
+
+It also came with an unusual open mindedness to approach problems in non-traditional ways.  Ways that still met opposition.  Even in the face of the threat they all now faced.
+
+Sam Yeh didn't really remember the Scorpion Empire in person.  She'd been born there, and brought to the Star League before she had learned to speak on her own.  "It looks… where are the cooling towers?"
+
+Sasha Foster crowded next to her at the viewing port.  "Where are the windows?" she asked.  "That is the better question.  There is almost no indicator of where the front is, and no sign of where the command deck might be."  Sasha was a half-caste from the [[Raven Alliance]], a Trueborn mother and a freebirth father.  Like Sam, she'd barely passed her trial of position for a second-line role.
+
+Like Sam, and she'd found, most of the Naval Warriors on the transport routed here, she had come within a narrow hair's fraction of being demoted to the Technician Caste.
+
+There were also some Techs who'd been offered a chance to join the Warrior Caste for this.  They want something specific with us.<br>"Buried in the middle," one of the locals also aboard the transport stated.  Trau Ngien was a native of the Kowloon system.  "Behind everything else.  Windows are a hole in your structural integrity, and not much good in space.  That one, has telescopes and connections instead.  Screens in the CIC."
+
+"How would you know?"
+
+"My family's involved in the build,” Trau said.  "My parents worked on that ship.  I have sisters and brothers who worked the yard when Lady Ngo put in the order two years ago.  Nobody is going to be parking an aero fighter inside the command center at ramming speed because it's buried behind armored decks."
+
+Up close, the surface seemed to be striated, corded, with tumorous lumps between low ridges.  No place for much heraldry, the dull black-gray hull was almost unpainted.
+
+Unlike the Warriors, Trau was a dedicated technician.  Also unlike them, he'd actually survived a fight with the Annihilator Clans.
+
+That he'd survived by being born of Belta stock from refugees was beside the point.  Even being able to endure an hour unprotected in hard vacuum was no replacement for not having to do that, and his survival had been a very near thing.
+
+----
+'''<<[[IttS_Chpt_5|Next Chapter]]''' - <u>'''[[Indifferent to the Suffering#Chapter_Links|Return to Story Index]]'''</u> - '''[[IttS_Chpt_7|Next Chapter]]>>'''<br>
+
+[[Category:Indifferent to the Suffering Chapters|06, Chapter]]

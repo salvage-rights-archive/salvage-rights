@@ -1,0 +1,42 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Bushmaster
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T14:44:05Z)
+TITLE: Bushmaster
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Bushmaster COIN Mech
+| designer = ???
+| manufacturer = Kallon Industries
+| model = BSH-M16
+| class = Light
+| cost = 2,670,890 C-Bills
+| mass = 25
+| chassis = ???
+| armor = Ferro-Fibrous
+| engine = Kallon 120
+| speed = 97.2 km/hr
+| jumpjets = N/A
+| armament = [[Rotary AC/5]],2x [[Machine Gun]],3x [[Flamer]]
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+
+Designed for urban operations against infantry and other light 'Mechs, the Bushmaster is effectively worthless against anything heavier than 20 tons. It is primarily employed by militia and small mercenary groups, mostly due to its low cost and utility against guerrilla fighters.
+
+
+==Armament==
+
+Primarily armed with a massive Rotary AC/5 that occupies fully half its body weight, the Bushmaster also mounts three flamers in its right arm, and two Minigun [[Machine Guns]] under the cockpit. Only the autocannon provides meaningful capability against armored targets, and jams quickly, leaving the Bushmaster vulnerable to tanks and all other 'Mechs. 
+==Variants==
+ 
+BSH-M16B- Replacing the [[Rotary AC/5]] with a pair of [[SRM-6]] launchers, two tons of ammunition, and a [[Medium Pulse Laser]], this variant of the Bushmaster is far more reliable and effective against vehicles, though its anti-infantry ability is reduced. Operating in packs, it is more than capable of destroying medium 'Mechs. 
+
+==References==
+<references />
+
+
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

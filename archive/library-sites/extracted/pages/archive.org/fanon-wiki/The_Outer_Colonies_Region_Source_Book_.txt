@@ -1,0 +1,106 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/The_Outer_Colonies_Region_(Source_Book)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-12T00:26:24Z)
+TITLE: The Outer Colonies Region (Source Book)
+
+[[File:The Outer Colonies Region (Source Book) Cover Art.png|frameless|right|318px]]
+{{InfoBoxProduct
+|image =
+|name = The Outer Colonies Region
+|type = Online Sourcebook
+|author = Starbug
+|pages = 
+|productioncode = 
+|year = April 2011
+|content = Online Sourcebook 
+|era = '''[[Succession Wars Era|Alternate Succession Wars Era]]'''
+|timeline = 3046/3066
+|series = The Outer Colonies Region
+|precededby =
+|followedby = 
+|development         =
+|primarywriting      = Starbug/JA Baker  
+|cover               =
+|interiorart         = 
+|illustrations       = 
+|publisher           = 
+|ISBN10              = 
+|ISBN13              = 
+|MSRP                = 
+}}
+
+==Description==
+'''The Outer Colonies Regions''' (TOCR) is a fan made Online Sourcebooks written & produced by long time Battletech player/fan, Starbug (Also known as JA Baker). 
+
+The source is based on premise of a book that comes into hands of mysterious conspiracist whom is trying expose information to the public at large.  The book itself is about a far flung and lost ego-political component of the Star League whom survived it's parent nation demised.  The book is written as a review of this nation-state in Deep Periphery and its current status as of 3046 unbeknownst public at large except for the mystery broker of information and rumor known as Starling.<br> 
+
+Originally published on [[Our Battletech (Website)|OurBattletech.com]], the sourcebook originally published as a Forum oriented book was written in segments.  It will posted here in same manner on the wiki.<br>
+
+-----
+===<u>Introduction</u>===
+''"Here is a little something that surprised even me: it seems that somewhere out in the [[Deep Periphery]], past the [[Chainelane Isles]] and the Hanseatic League, so far off the map it's almost into the realms of there be dragons!, there may well be a little corner of the old [[Star League]] still running along like the last 300 years never happened. I only know about this place because a contact of mine 'acquired' a book about it during a card-game with some independent prospectors in the employ of [[Interstellar Expeditions]], out on Cyclops Station, and thought it might interest me. It was printed on high quality paper, and has the look and feel of a High School text book. Normally I wouldn't even look twice at something like this, but my contact insisted it was legitimate, and I've learnt to trust her instincts on this sort of thing.''<br>''So, just who are these so-called Outer Colonies? And where did they come from?''<br>''That, as ever, is the 64,000 [[C-Bill]] question..."''<br><br>''-Starling''<br>
+
+
+-----
+
+==<u>Canonicity</u>==
+The book is set canon universe where a non-canon/periphery colonies were established by Star League before its demised. While in in isolation, have no effect as of yet on the Inner Sphere or the Clans (Star League descendants) development until book touches on.<br>
+
+-----
+==<u>Chapter Links</u>==
+{| class="wikitable"
+|+<u>The Outer Colonies Region</u> | <u>The Outer Colonies Region Chapters</u>
+|-
+| [[TOCR-1|Introduction - History]]<br>
+| [[TOCR-2|Outer Colonies Defense Force - Army]]<br>
+| [[TOCR-3|Outer Colonies Defense Force - Navy]]<br>
+| [[TOCR-4|The Knights Templar]]<br>
+| [[TOCR-5|The Outer Colonies - Planetary Listings]]<br>
+| [[TOCR-6|The Brotherhood Of The Blood]]<br>
+| [[TOCR-7|3065 Update]]<br>
+| [[TOCR-8|The Marshals]]<br>
+| [[TOCR-9|To Leadership Meet]]<br>
+| [[TOCR-10|NewsFast]]<br>
+|-
+| [[TOCR-11|The Hark Corporation]]<br>
+| [[TOCR-12|Foreign Relations]]<br>
+| [[TOCR-13|Outer Colonies Defense Force Commissioned & Enlisted Rank]]<br>
+| [[TOCR-14|Important Battles & Campaigns]]<br>
+| [[TOCR-15|The New Americas]]<br>
+| [[TOCR-16|The Gothic Empire]]<br>
+| [[TOCR-17|Tournament of Shadows (Short Story) Pt 1]]<br>
+| [[TOCR-18|The Privilege of Command (Short Story)]]<br>
+| [[TOCR-19|Tournament of Shadows (Short Story) Pt 2]]<br>
+| [[TOCR-20|Tournament of Shadows (Short Story) Pt 3]]<br>
+|-
+| [[TOCR-21|Clan Wolverine Touman (3065)]]<br>
+| [[TOCR-22|Chapter 22]]<br>
+| [[TOCR-23|Chapter 23]]<br>
+| [[TOCR-24|Chapter 24]]<br>
+| [[TOCR-25|Chapter 25]]<br>
+| [[TOCR-26|Chapter 26]]<br>
+| [[TOCR-27|Chapter 27]]<br>
+| [[TOCR-28|Chapter 28]]<br>
+| [[TOCR-29|Chapter 29]]<br>
+| [[TOCR-30|Chapter 30]]<br>
+|-
+|}
+
+*<u>Wiki Note 1</u>: - Book is being published in pages / chapters verses the subject manner.  It will Be listed by name on this index page for the sourcebook. Individual posting of Mech/Ship/Combat Vehicle/Fighter designs will be in a form of stand alone articles linked to their intended pages.  Many of the designs were made using highly customized design program which allowed manual adjustments. Due to rule changes, many are no longer possible to make.
+
+==<u>Wiki Note</u>==
+*Note 2: The book was ported here with permission of Starbug/JA Baker many years ago but not til recently it began the process of being ported here.
+*Note 3: The source book was not published in one release, but in chapter style posts on the OurBattletech.com's Forums.  Thus they are broken up as they are here. If possible they will be collected into one style book if possible.
+
+==<u>Related Links</u>==
+*[[The Privilege of Command (A TOCR Story)|The Privilege of Command (Short Story)]]
+
+==<u>External Links</u>==
+[https://obtforum.com/forum/parallel-universes/the-outer-colonies-region/msg11437/#msg11437 Original posts for The Outer Colonial Region sourcebook]<br>
+[https://bg.battletech.com/forums/index.php/topic,4077.msg91813/topicseen.html#msg91813 Copy of the The Outer Colonial Region sourcebook on bg.Battletech.com/forums] (Good Link)
+
+----
+[[Category:Fan Source Books|Outer Colonies Region, The]]
+[[Category:Works by Starbug|Outer Colonies Region, The]]
+[[Category:Works by JA Baker|Outer Colonies Region, The]]
+[[Category:Outer Colonies AU|Sourcebook]]
+[[Category:The Outer Colonies Region Chapters]]

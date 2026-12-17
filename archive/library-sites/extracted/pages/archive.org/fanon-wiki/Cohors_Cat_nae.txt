@@ -1,0 +1,28 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Cohors_Catēnae
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-20T01:58:03Z)
+TITLE: Cohors Catēnae
+
+{{InfoBoxMercenaryCommand
+|unitlogo=
+|logocaption=
+|unitcolors=
+|colorscaption=
+|caption=
+|title=''Cohors Catēnae''
+|othernames=
+|founder=Nigel Sheffield
+|datefounded=3057
+|datedissolved=
+|datedestroyed=
+|hq={{Sarna|Baccalieu}}
+|commander=*Nigel Sheffield <small>(3057—3123)</small>
+*[[Arlowe Sheffield]]<br/><small>(3123—3148)</small>
+*[[Markus Sheffield]] <small>(3148—)</small>
+|size=Has hovered around two {{Sarna|BattleMech}} {{Sarna|Inner_Sphere_military_structure#Battalion|battalions}} since roughly 3085, with attached aerospace, conventional armor, {{Sarna|Battle_Armor|battle armor}}, and conventional infantry assets
+|affiliation={{Sarna|Marian_Hegemony|Marian Hegemony}}
+|status=Active as of 3152
+|dragoonrating=
+}}
+The '''''Cohors Catēnae''''', Latin for "Cohort of the Chain", was a {{Sarna|Marian_Hegemony|Marian Hegemony}}-aligned {{Sarna|Mercenary|mercenary}} command based on {{Sarna|Baccalieu}}. Established by Nigel Sheffield in 3057, since their very inception the principle purpose of the ''Cohors Catēnae'' has been to conduct raids into systems around the Marian Hegemony to illegally abduct individuals as a means of fueling the Hegemony's lucrative slave trade. A ruthless, unscrupulous individual with a keen business acumen and a reasonable degree of talent behind the controls of a {{Sarna|BattleMech}}, by virtue of these traits Sheffield was able to quite effectively muscle his way into this competitive Marian slaving market, and built himself a small but potent sphere of influence within the Hegemony, with the ''Cohors'' serving as his personal army. Nigel would reign as ''Magna Dominus'' or "Grand Master" of the ''Cohors Catēnae'' for over 60 years before finally passing the torch to his son [[Arlowe Sheffield|Arlowe]] in 3123, in whom he had cultivated the same cutthroat and opportunistic behavior that had ensured his own success.
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

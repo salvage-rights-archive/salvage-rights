@@ -1,0 +1,49 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Archer_ARC-2W-MML_(FuH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-09-13T19:33:40Z)
+TITLE: Archer ARC-2W-MML (FuH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Archer (MWO version - Desert).jpg|226px]]
+| name = <u>''Archer''</u>
+| designer = evilauthor
+| manufacturer = Earthwerks 
+| year of production = 
+| model = ARC-2W-MML
+| class = Heavy
+| mass = 70 tons
+| chassis = Earthwerks Archer Standard
+| armor = <u>Maximillian 100 Standard Armor w/ CASE<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 33/10<br> <u>R/L Torso (Rear)</u> 24/6<br> <u>R/L Arm</u>: 22<br> <u>R/L Leg</u>: 26<br>
+| engine = VOX 280 Fusion Engine
+| speed = 64.8 km/h
+| jumpjets = 
+| armament =
+*2x[[LRM|LRM 10 Launchers]]
+*2x[[MML|MML 7 Launcher]]
+*2x[[Medium Laser]]s
+| BV (1.0) = 
+| BV (2.0) = 1,452<ref>[https://forums.spacebattles.com/threads/battletech-fighting-uphill.956044/page-7#post-77830300 SpaceBattles.com - BattleTech Thread -  Archer ACR-2W-MML (Fighting Up AU) - BattleMech design]</ref>
+}}
+
+==Description==
+A custom refit built Wolf's Dragoon's commanding officer Jamie Wolf, the ''Archer'', is a missile based fire support 'mech. Advanced technology found in this alternate 31st Century using technology Clans had yet seen before.<br> Colonel Wolf, a [[Clan Wolf]] officer & MechWarrior on a secret recon mission, needed a design that fit in to what was being used in 3009 era.  He himself found it satifying having new launchers which could switch from one type launcher to another at moment's notice.<br>
+
+This [[advanced technology]] variant of the canon design was created by [[category:Works by evilauthor|evilauthor]] for his fan story ''[[Fighting Uphill]]''. His setting would allow higher technologies to be developed during the brutal [[Succession Wars Era]].
+
+==Armament and Equipment==
+The modified Archer is powered by VOX 280-Rated Fusion Engine which is given same speed other brethren have. However, standard Arch was loaded with new technologies.  
+Fitted out with thirteen tons of standard armor, gives this now all-range fighter durability it's name has been long associated with. While retaining it's traditional shoulder mounted LRM Launchers, these wwould be downgraded to a 10-tube variety. However each LRM 10 is teamed with new 7 Tubed Multi-Missile Launcher, enabling it's pilot to augment its long range missile fire from 20 missiles per volley to 34.  Each of launchers are paired in each side torso. Pair of Medium lasers, found in each of the Archer's arm.  
+
+Two tons of LRM ammunition is split between the two torso, along with 3 tons of missile bays for the Multi-Missile Launcher. Governing the head load is 10 Double Heat Sinks. Should luck shot hit the Archer's ammunition bin, CASE has been fitted in each of the side torsos.<br>
+
+==Technical Notes==
+Total Cost: 6,337,973 C-Bills<br>
+Battle Value: 1,452<br>
+
+==Notes==
+*In Fighting UpHill, this Archer is pilot by protagonist Jamie Wolf, and it's unclear this is a one-off design or standard variant/field refit. 
+
+==References==
+<references/>
+[[Category:Works by evilauthor|Archer, ARC-2W-MML]]
+[[Category:BattleMechsCustom|Archer, ARC-2W-MML]]
+[[Category:Fighting Uphill AU|Archer, ARC-2W-MML]]

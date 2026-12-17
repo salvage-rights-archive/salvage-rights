@@ -1,0 +1,401 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Crowe's_Bloody_Buccaneers
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-10T02:39:51Z)
+TITLE: Crowe's Bloody Buccaneers
+
+{{InfoBoxMercenaryCommand
+|unitlogo=[[File:Crowes bloody buccaneers.svg|250px]]
+|logocaption=
+|unitcolors=
+|colorscaption=
+|title=
+|othernames=
+|founder=*[[Walter Vandrel]] <small>(as Vandrel's Buccaneers)</small>
+*[[Bayard Crowe]] <small>(as Crowe's Bloody Buccaneers)</small>
+|datefounded=*2989 <small>(as Vandrel's Buccaneers)</small>
+*3018 <small>(as Crowe's Bloody Buccaneers)</small>
+|datedissolved=
+|datedestroyed=
+|hq={{Sarna|Goderich}}
+|commander=*[[Walter Vandrel]] <small>(2989—3018)</small>
+*[[Bayard Crowe]] <small>(3018—3052)</small>
+*[[Halvorson Crowe]] <small>(3052—3096)</small>
+*[[Greyson Crowe]] <small>(3096—3141)</small>
+*[[Adam Crowe]] <small>(3141—)</small>
+|size='''Peak size (November 3067):'''
+*One full {{Sarna|BattleMech}} {{Sarna|Inner Sphere military structure#Regiment|regiment}}
+**Two active {{Sarna|Inner Sphere military structure#Battalion|battalions}}
+**One reserve battalion
+*One battalion of {{Sarna|Infantry#Mechanized Infantry|mechanized infantry}} security forces
+*One reinforced {{Sarna|Inner Sphere Battle Armor Organization#Mercenaries (general)|company}} of {{Sarna|Battle armor|battle armor}} troops
+*One reinforced {{Sarna|Aerospace fighter|aerospace}} {{Sarna|Wing (Formation)|wing}}
+**One {{Sarna|Corsair (Aerospace Fighter class)|CSR-V14 ''Corsair''}} command {{Sarna|Inner Sphere military structure#Lance|lance}}
+**One {{Sarna|Centurion (Aerospace Fighter class)|CNT-1D ''Centurion''}} {{Sarna|Squadron|squadron}}
+**One CSR-V14 ''Corsair'' squadron
+**One {{Sarna|Shilone|SL-17R ''Shilone''}} squadron
+**One {{Sarna|Chippewa|CHP-W7 ''Chippewa''}} squadron
+*13 {{Sarna|DropShip|DropShips}}
+**Six {{Sarna|Leopard (DropShip class)|''Leopard''-class}}
+**Three {{Sarna|Leopard CV (DropShip class)|''Leopard CV''-class}}
+**Four {{Sarna|Union (DropShip class)|''Union''-class}}
+***One command model
+*Three {{Sarna|Invader|''Invader''-class}} {{Sarna|JumpShip|JumpShips}}
+*Approximately 1,500 non-combat support and administrative personnel
+|affiliation=No formal ties with any major political power
+*Traditionally supported by and in good standing with the {{Sarna|Federated Suns}}/{{Sarna|Federated Commonwealth}}
+**Sometimes rocky but generally good relations with {{Sarna|House Davion}}
+**Primarily supported the {{Sarna|Allies (FCCW)|Allies}} during the {{Sarna|FedCom Civil War}}
+*Strong informal ties to and traditionally in good standing with the {{Sarna|Free Worlds League|Free Worlds League}}
+*Middling relations with the {{Sarna|Lyran Commonwealth|Lyran Commonwealth/Lyran Alliance}} and {{Sarna|House Steiner}}
+*Traditionally in poor standing with the {{Sarna|Draconis Combine}}, the {{Sarna|Capellan Confederation}}, the {{Sarna|Taurian Concordat}}, and the {{Sarna|Clans}}
+**Lukewarm relations with the {{Sarna|Rasalhague Dominion|Ghost Bear/Rasalhague Dominion}}
+**Notable ties with {{Sarna|Clan Sea Fox}} by the late {{Sarna|BattleTech eras#Dark Age|Dark Age}}
+|status=Active as of 3152
+|dragoonrating=B+
+}}
+'''Crowe's Bloody Buccaneers''' was an {{Sarna|Inner Sphere}} {{Sarna|Mercenary|mercenary}} command formed at the tail end of the {{Sarna|Third Succession War}}, originally by [[Walter Vandrel]] as '''Vandrel's Buccaneers'''. Under the leadership of Vandrel, the outfit made a respectable name for itself during its first few decades, coming to comprise more than a full {{Sarna|BattleMech}} {{Sarna|Inner Sphere military structure#Company|company}} by 3018, when Vandrel was killed in the [[Battle of Ensirion]]. Rather than dissolve, the Buccaneers decided to offer [[Bayard Crowe]], a young {{Sarna|MechWarrior (pilot)|MechWarrior}} of the {{Sarna|22nd Avalon Hussars|Twenty-second}} {{Sarna|Avalon Hussars}} who placed his career on the line to help aid the Buccaneers during the battle and ultimately saved them from outright total destruction, a place as their new commander. Crowe accepted, changing the name of the outfit with the {{Sarna|Mercenary Review and Bonding Commission|Mercenary Review Board}} to Crowe's Bloody Buccaneers to reflect both the change in leadership and the losses they had suffered.
+
+Under Bayard's leadership the Buccaneers flourished, gaining an impressive degree of fame and renown in just a few short decades. By the outbreak of the {{Sarna|Clan Invasion}}, the Bloody Buccaneers comprised nearly two entire {{Sarna|BattleMech}} {{Sarna|Inner Sphere military structure#Battalion|battalions}} as its main force along with an assortment of security forces and a small army of support personnel, and by the start of the {{Sarna|FedCom Civil War|FedCom Civil War}} would even possess several {{Sarna|JumpShip|JumpShips}}. While Bayard would retire from command of the outfit at the Clan Invasion's end in 3052, the Bloody Buccaneers would continue on over the next century, passing down command to the eldest Crowe descendant each time leadership has changed hands, with each inheritor proving to be a capable leader and MechWarrior in their own right.
+
+Unfortunately, the Buccaneers would suffer greatly during the {{Sarna|Jihad}}. While the Buccaneers would not join the {{Sarna|Allied Mercenary Command}}, mostly thanks to having minimal affairs in the {{Sarna|Chaos March}}, [[Halvorson Crowe]] would nevertheless align himself against the {{Sarna|Word of Blake}} after witnessing his father Bayard's death at the hands of Blakist invaders during their brazen attack on {{Sarna|New Avalon}} in December of 3067. Like the AMC in the preceding years, this would paint a target on the backs of the Buccaneers, and the Blakists would hire mercenaries of their own to target and harass the company. While the Buccaneers would survive the conflict, they would be reduced to roughly half the strength they possessed at its outset by the end.
+
+Halvorson would do his best to rebuild the Bloody Buccaneers back up after the Blakists were defeated, and retired himself in 3096, passing on leadership to his own son, [[Greyson Crowe|Greyson]]. Times would become difficult once again, however, as the {{Sarna|Republic of the Sphere}} did its best to starve out much of the Inner Sphere's mercenary business, and lower-paying peacekeeping and policing contracts would gradually come to be the bread and butter of the Buccaneers' business during these years. To maintain profitability, Greyson would reluctantly downsize the company significantly, but he would also look to {{Sarna|Clan Sea Fox}}, who over the decades prior had become increadingly eager to do business with the Inner Sphere. By doing odd jobs and helping to market the Clan's products and services to other mercenary outfits, the Buccaneers were able to curry favor with the Sea Foxes, which they would then use to secure better rates on their own transactions with the Clan. This in turn allowed the Buccaneers to become increasingly flush with high-end Clan technology, allowing them to slowly build up a small core cadre of elite forces with top-of-the-line equipment to dedicate towards taking on more dangerous and better-paying high-profile contracts with which to supplement their usual peacekeeping work.
+
+In 3132, the Inner Sphere's {{Sarna|Hyperpulse Generator|hyperpulse generator}} faster-than-light communications grid would be sabotaged by an unknown force in an event that came to be known as the {{Sarna|Blackout}}, plunging the Inner Sphere into the {{Sarna|BattleTech eras#Dark Age|Dark Age}}. Thankfully, the A-class HPG on the Buccaneer's base world of operations, {{Sarna|Goderich}}, would be among the few left unaffected, allowing them to fare better than many in this new era. The turmoil caused by the Blackout would also ignite new conflicts across the Inner Sphere, revitalizing the mercenary trade as these conflicts made contracts plentiful once more. Even so, the Buccaneers continued their dealings with Clan Sea Fox, even as mistrust between the two parties festered as the more liberally-minded Buccaneers increasingly clashed with the authoritarian nature of the Sea Foxes' Clan culture. An ailing {{Sarna|Mercenary Review and Bonding Commission|MRBC}} lacking in proper neutral oversight would also make negotiating contracts in this era a particularly difficult and potentially perilous endeavor, but the Buccaneers' size, resources, and firmly entrenched relationships with its primary clients would nevertheless allow allow the Buccaneers to maintain a steady stream of reliable work from mostly trustworthy employers, as well as to further solidify a burgeoning reputation as being among some of the premier mercenaries of the southeastern Inner Sphere.
+
+==Colors & Heraldry==
+[[File:CBB Colors 1.png|220px|thumb|left|A {{Sarna|Centurion (BattleMech)|CN9-A ''Centurion''}} in the standard colors of the Bloody Buccaneers.]]
+As Vandrel's Buccaneers, the company's standard BattleMech heraldry consisted of a pale brown base with stone grey markings. When rebranding the outfit as the Bloody Buccaneers, Bayard Crowe had the grey replaced with a vibrant, arterial blood red. The arrangement and placement of the markings was left up to the preference of the individual MechWarrior, subject to the approval of administrative-level staff. Later on, this policy would be extended to {{Sarna|Aerospace fighter|aerospace fighters}} and {{Sarna|Battle armor|battle armor}}.
+
+Lance commanders were permitted to use two shades of red as well as more extensive markings, once again subject to the approval of administrative staff. Bayard also chose to allow members of his personal command lance to mark their BattleMechs in this fashion, and this tradition would be carried on by his successors.
+
+Finally, company and squadron commanders were permitted to add white markings.
+<br/>
+<br/>
+<br/>
+
+
+==Composition History==
+<tabber>
+3015=
+'''Vandrel's Buccaneers''' (Expanded Company/Veteran/Reliable)
+*CO: Colonel [[Walter Vandrel]]
+*Heavy Command Lance
+**Colonel Walter Vandrel — ''{{Sarna|Zeus|ZEU-6S Zeus}}''
+**Lieutenant Andrew Robinson — ''{{Sarna|Thunderbolt|TDR-5S Thunderbolt}}''
+**MechWarrior Winston Hewitt — ''{{Sarna|Wolverine (BattleMech)|WVR-6R Wolverine}}''
+**MechWarrior [[Booker Harris]] — ''{{Sarna|Warhammer|WHM-6R Warhammer}}''
+*Heavy Lance
+**Captain Killian Norberth — ''{{Sarna|Archer|ARC-2R Archer}}''
+**Master Sergeant Samuel Matthieson — ''{{Sarna|Orion|ON1-K Orion}}''
+**MechWarrior Nathaniel Murphy — ''{{Sarna|Grasshopper|GHR-5H Grasshopper}}''
+**MechWarrior Owen Taggart — ''{{Sarna|Shadow Hawk|SHD-2H Shadow Hawk}}''
+*Medium Lance
+**Lieutenant Jorge González — ''{{Sarna|Griffin|GRF-1N Griffin}}''
+**Master Sergeant Rebecca Worton — ''{{Sarna|Centurion (BattleMech)|CN9-A Centurion}}''
+**MechWarrior Gordon Selsworth — ''{{Sarna|Hunchback|HBK-4H Hunchback}}''
+**MechWarrior Cynthia Katzwell — ''{{Sarna|Blackjack (BattleMech)|BJ-1 Blackjack}}''
+*Reconnaissance Lance
+**Lieutenant Shawn Underwood — ''{{Sarna|Phoenix Hawk|PXH-1D Phoenix Hawk}}''
+**Master Sergeant Belinda Hershell — ''{{Sarna|Firestarter (BattleMech)|FS9-H Firestarter}}''
+**MechWarrior Stephen Tanner — ''{{Sarna|Spider|SDR-5V Spider}}''
+**MechWarrior Marcus Bernstradt — ''{{Sarna|Locust|LCT-1M Locust}}''
+
+|-|
+3020=
+'''Crowe's Bloody Buccaneers''' (Expanded Company/Veteran/Reliable)
+*CO: Colonel [[Bayard Crowe]]
+*Heavy/Assault Command Lance
+**Colonel Bayard Crowe — ''{{Sarna|Black Knight|BL-6-KNT Black Knight}} / {{Sarna|BattleMaster|BLR-1G BattleMaster}} / {{Sarna|Atlas (BattleMech)|AS7-D Atlas}}''
+**Captain Killian — Norberth ''{{Sarna|Archer|ARC-2S Archer}} / {{Sarna|Highlander|HGN-733 Highlander}}''
+**Master Sergeant [[Booker Harris]] — ''{{Sarna|Warhammer|WHM-6R Warhammer}} / {{Sarna|Awesome|AWS-8Q Awesome}}''
+**MechWarrior [[Chelsea Vandrel]] — ''{{Sarna|Marauder|MAD-3M Marauder}} / {{Sarna|King Crab|KGC-0000 King Crab}}''
+*Heavy Lance
+**Captain Jorge González — ''{{Sarna|Champion|CHP-2N Champion}}''
+**Master Sergeant Nathaniel Murphy — ''{{Sarna|GHR-5H Grasshopper}}''
+**MechWarrior Thomas Malcolm — ''{{Sarna|Thunderbolt|TDR-5S Thunderbolt}}''
+**MechWarrior Cynthia Katzwell — ''{{Sarna|JagerMech|JM6-A JagerMech}}''
+*Medium Lance
+**Lieutenant Rebecca Worton — ''{{Sarna|Wolverine (BattleMech)|WVR-6R Wolverine}}''
+**Master Sergeant Guillaume Renaud — ''{{Sarna|Centurion (BattleMech)|CN9-A Centurion}}''
+**MechWarrior Spencer Forrest — ''{{Sarna|Kintaro|KTO-18 Kintaro}}''
+**MechWarrior Terence Coleman — ''{{Sarna|Trebuchet|TBT-5N Trebuchet}}''
+*Medium Lance
+**Lieutenant Hugh Masterson — ''CN9-AH Centurion''
+**Master Sergeant Fen Re — ''{{Sarna|Enforcer|ENF-4R Enforcer}}''
+**MechWarrior Wendy Newton — ''{{Sarna|Shadow Hawk|SHD-2H Shadow Hawk}}''
+**MechWarrior Christina Childs — ''{{Sarna|Blackjack (BattleMech)|BJ-1 Blackjack}}''
+*Reconnaissance Lance
+**Captain Shawn Underwood — ''{{Sarna|Phoenix Hawk|PXH-1D Phoenix Hawk}}''
+**Sergeant Major Belinda Hershell — ''FS9-H Firestarter''
+**MechWarrior Leon Alberquet — ''{{Sarna|Commando|COM-2D Commando}}''
+**MechWarrior Marcus Berstradt — ''{{Sarna|Locust|LCT-3V Locust}}''
+
+|-|
+3025=
+'''Crowe's Bloody Buccaneers''' (Battalion/Veteran/Reliable)
+*CO: Colonel [[Bayard Crowe]]
+
+:'''Battalion Command Lance''' (Lance/Veteran/Reliable)
+:*Colonel Bayard Crowe — ''{{Sarna|Black Knight|BL-6-KNT Black Knight}} / {{Sarna|BattleMaster|BLR-1G BattleMaster}} / {{Sarna|Atlas (BattleMech)|AS7-D Atlas}}''
+:*Master Sergeant [[Chelsea Vandrel]] — ''{{Sarna|Marauder|MAD-3M Marauder}} / {{Sarna|King Crab|KGC-0000 King Crab}}''
+:*Master Sergeant [[Andrei Chekhov]] — ''{{Sarna|Catapult|CPLT-C1 Catapult}} / {{Sarna|Stalker|STK-3F Stalker}}''
+:*Sergeant Major [[Booker Harris]] — ''{{Sarna|Warhammer|WHM-6R Warhammer}} / {{Sarna|Awesome|AWS-8Q Awesome}}''
+
+:'''Battle Company Alpha''' (Company/Veteran/Reliable)
+:*Heavy Command Lance
+:**Major Killian Norberth — ''{{Sarna|Archer|ARC-2S Archer}} / {{Sarna|Highlander|HGN-733 Highlander}}''
+:**Sergeant Major Nathaniel Murphy — ''{{Sarna|Grasshopper|GHR-5H Grasshopper}}''
+:**MechWarrior Violet Winter — ''{{Sarna|Shadow Hawk|SHD-2H Shadow Hawk}}''
+:**MechWarrior Spencer Forrest — ''{{Sarna|Kintaro|KTO-18 Kintaro}}''
+:*Heavy Lance
+:**Lieutenant Thomas Malcolm — ''{{Sarna|Thunderbolt|TDR-5S Thunderbolt}}''
+:**Master Sergeant Cynthia Katzwell — ''{{Sarna|JagerMech|JM6-A JagerMech}}''
+:**MechWarrior Terrence Coleman — ''{{Sarna|Centurion (BattleMech)|CN9-A Centurion}}''
+:**MechWarrior Elijah Lang — ''{{Sarna|Trebuchet|TBT-5N Trebuchet}}''
+:*Medium Lance
+:**Lieutenant Abhishek Tamboli — ''{{Sarna|Wolverine (BattleMech)|WVR-6R Wolverine}}''
+:**Master Sergeant Florence Engel — ''{{Sarna|Hunchback|HBK-4P Hunchback}}''
+:**MechWarrior Reynold Muller — ''{{Sarna|Griffin|GRF-1N Griffin}}''
+:**MechWarrior Frida Stroud — ''{{Sarna|Crab|CRB-20 Crab}}''
+
+:'''Battle Company Bravo''' (Company/Veteran/Reliable)
+:*Heavy Command Lance
+:**Captain Jorge González — ''AWS-8T Awesome''
+:**Sergeant Major Rebecca Worton — ''{{Sarna|Champion|CHP-2N Champion}}''
+:**MechWarrior Samuel Paulsen — ''WHM-6D Warhammer''
+:**MechWarrior Milo Grant — ''{{Sarna|Valkyrie|VLK-QA Valkyrie}}''
+:*Heavy Lance
+:**Lieutenant Guillaume Renaud — ''WHM-6R Warhammer''
+:**Master Sergeant Lukas Vollermann — ''TDR-5S Thunderbolt''
+:**MechWarrior Miles Morgan — ''{{Sarna|Dragon|DRG-1N Dragon}}''
+:**MechWarrior Jules Sandoval — ''{{Sarna|Quickdraw|QKD-5A Quickdraw}}''
+:*Medium Lance
+:**Lieutenant Ewan Montague — ''{{Sarna|Enforcer|ENF-4R Enforcer}}''
+:**MechWarrior Alexei Kopalyev — ''WVR-6M Wolverine''
+:**MechWarrior Amanda Tambor — ''{{Sarna|Whitworth|WTH-1 Whitworth}}''
+:**MechWarrior Francisco Gutiérrez — ''GRF-1N Griffin''
+
+:'''Reconnaissance Company''' (Demi-Company/Veteran/Reliable)
+:*Demi-Company
+:**Captain Shawn Underwood — ''{{Sarna|Phoenix Hawk|PXH-1D Phoenix Hawk}}''
+:**Lieutenant Belinda Hershell — ''{{Sarna|Firestarter (BattleMech)|FS9-H Firestarter}}''
+:**Master Sergeant Leon Alberquet — ''{{Sarna|Commando|COM-2D Commando}}''
+:**MechWarrior Olaf Steegensson — ''{{Sarna|Jenner|JR7-D Jenner}}''
+:**MechWarrior Dylan Ward — ''{{Sarna|Locust|LCT-1E Locust}}''
+:**MechWarrior Franz Richtofen — ''{{Sarna|Javelin|JVN-10F Javelin}}''
+
+|-|
+3039=
+'''Crowe's Bloody Buccaneers''' (Reinforced Battalion/Veteran/Reliable)
+*CO: Colonel [[Bayard Crowe]]
+
+:'''Battalion Command Lance''' (Lance/Elite/Reliable)
+:*Colonel Bayard Crowe — ''{{Sarna|Black Knight|BL-6-KNT Black Knight}} / {{Sarna|BattleMaster|BLR-1G BattleMaster}} / {{Sarna|Atlas (BattleMech)|AS7-D Atlas}}''
+:*Sergeant Major [[Chelsea Vandrel]] — ''{{Sarna|Marauder|MAD-3M Marauder}} / {{Sarna|King Crab|KGC-0000 King Crab}}''
+:*Sergeant Major [[Andrei Chekhov]] — ''{{Sarna|Catapult|CPLT-C1 Catapult}} / {{Sarna|Stalker|STK-3F Stalker}}''
+:*Captain [[Booker Harris]] — ''{{Sarna|Warhammer|WHM-6R Warhammer}} / {{Sarna|Awesome|AWS-8Q Awesome}}''
+
+:'''Battle Company Alpha''' (Company/Elite/Reliable)
+:*Heavy Command Lance
+:**Major Jorge González — ''AWS-8T Awesome''
+:**Lieutenant Lukas Vollermann — ''{{Sarna|Champion|CHP-2N Champion}}''
+:**Sergeant Major Theodore Morshower — ''WHM-6D Warhammer''
+:**MechWarrior Pierre Marchand — ''{{Sarna|Hatchetman|HCT-3F Hatchetman}}''
+:*Heavy Lance
+:**Lieutenant Elijah Lang — ''STK-3H Stalker''
+:**Master Sergeant Randall Bushnell — ''{{Sarna|Thunderbolt|TDR-5SS Thunderbolt}}''
+:**MechWarrior Emmett Winslow — ''{{Sarna|Trebuchet|TBT-5N Trebuchet}}''
+:**MechWarrior Emiiio Garcia — ''{{Sarna|Ostsol|OTL-4D Ostsol}}''
+:*Medium Lance
+:**Lieutenant Florence Engel — ''{{Sarna|Hunchback|HBK-4P Hunchback}}''
+:**Sergeant Major Alexei Kopalyev — ''{{Sarna|Wolverine (BattleMech)|WVR-6M Wolverine}}''
+:**MechWarrior Frida Stroud — ''{{Sarna|Crab|CRB-20 Crab}}''
+:**MechWarrior Alec Reyes — ''{{Sarna|Trebuchet|TBT-5N Trebuchet}}''
+
+:'''Battle Company Bravo''' (Company/Veteran/Reliable)
+:*Command Lance
+:**Captain Rebecca Worton — ''{{Sarna|Banshee (BattleMech)|BNC-3S Banshee}}''
+:**Sergeant Major Aaron Grant — ''TDR-5S Thunderbolt''
+:**MechWarrior Lewis Thurgood — ''{{Sarna|Quickdraw|QKD-5A Quickdraw}}''
+:**MechWarrior Felix Vernier — ''WVR-6R Wolverine''
+:*Heavy Lance
+:**Lieutenant Abhishek Tamboli — ''{{Sarna|Grand Dragon|DRG-1G Grand Dragon}}''
+:**Master Sergeant Horatio Vance — ''{{Sarna|Orion|ON1-VA Orion}}''
+:**MechWarrior Class Franklin Portsmith — ''{{Sarna|Rifleman|RFL-3N Rifleman}}''
+:**MechWarrior Pierre Aguillard — ''{{Sarna|Vulcan (BattleMech)|VL-5T Vulcan}}''
+:*Medium Lance
+:**Captain Cynthia Katzwell — ''RFL-3N Rifleman''
+:**Master Sergeant Jens Dufort — ''{{Sarna|Shadow Hawk|SHD-2H Shadow Hawk}}''
+:**MechWarrior Francisco Gutiérrez — ''TBT-5N Trebuchet''
+:**MechWarrior Andrew Ferdinand — ''{{Sarna|Panther|PNT-9R Panther}}''
+
+:'''Battle Company Charlie''' (Company/Regular/Reliable)
+:*Command Lance
+:**Captain Guillaume Renaud — ''{{Sarna|Cyclops|CP-10-Q Cyclops}}''
+:**Master Sergeant Alexis Frank — ''GHR-5H Grasshopper''
+:**MechWarrior Raymond Hoover — ''{{Sarna|Centurion (BattleMech)|CN9-A Centurion}}''
+:**MechWarrior Blake Beauregard — ''{{Sarna|JagerMech|JM6-A JagerMech}}''
+:*Medium Lance
+:**Lieutenant Spencer Forrest — ''{{Sarna|Kintaro|KTO-18 Kintaro}}''
+:**Master Sergeant Richard Weller — ''CN9-AL Centurion''
+:**MechWarrior Sean Mitchell — ''{{Sarna|Dervish|DV-6M Dervish}}''
+:**MechWarrior Clint Sanderson — ''{{Sarna|Vindicator|VND-1X Vindicator}}''
+:*Medium Lance
+:**Lieutenant Nathaniel Murphy — ''WHM-6R Warhammer''
+:**Master Sergeant Abdirizak Longowski — ''SHD-2D Shadow Hawk''
+:**MechWarrior Anne Polk — ''TBT-5N Trebuchet''
+:**MechWarrior Griffith Sturrock — ''CN9-A Centurion''
+
+:'''Reconnaissance Company''' (Expanded Company/Elite/Reliable)
+:*Command Lance
+:**Major Shawn Underwood — ''{{Sarna|Phoenix Hawk|PXH-1D Phoenix Hawk}}''
+:**Sergeant Major Dylan Ward — ''{{Sarna|Locust|LCT-1E Locust}}''
+:**MechWarrior Stewart Redmoor — ''{{Sarna|Flea|FLE-15 Flea}}''
+:**MechWarrior Morgan Sherwood — ''{{Sarna|Commando|COM-1D Commando}}''
+:*Reconnaissance Lance
+:**Captain Belinda Hershell-Underwood — ''{{Sarna|Wolfhound|WLF-1B Wolfhound}}''
+:**Sergeant Major Kyle Green — ''{{Sarna|Firestarter (BattleMech)|FS9-H Firestarter}}''
+:**MechWarrior Michael Rickenbacher — ''COM-1D Commando''
+:**MechWarrior William Owens — ''{{Sarna|Javelin|JVN-10F Javelin}}''
+:*Reconnaissance Lance
+:**Lieutenant Leon Alberquet — ''{{Sarna|Raven|RVN-1X Raven}}''
+:**Master Sergeant Natasha Tupolev — ''FS9-H Firestarter''
+:**MechWarrior Franz Richtofen — ''JVN-10N Javelin''
+:**MechWarrior Anton Fontagne — ''COM-2D Commando''
+:*Reconnaissance Lance
+:**Lieutenant Olaf Steegensson — ''{{Sarna|Jenner|JR7-D Jenner}}''
+:**Master Sergeant Samuel Watkins — ''{{Sarna|Cicada|CDA-3C Cicada}}''
+:**MechWarrior Ryuko Masada — ''{{Sarna|Spider|SDR-5D Spider}}''
+:**MechWarrior Peter Thorpe — ''LCT-3V Locust''
+
+|-|
+3050=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Bayard Crowe]]
+
+|-|
+3053=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Halvorson Crowe]]
+
+|-|
+3061=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Halvorson Crowe]]
+
+|-|
+3067=
+'''Crowe's Bloody Buccaneers''' (Regiment/Veteran/Reliable)
+*CO: Colonel [[Halvorson Crowe]]
+
+|-|
+3076=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Halvorson Crowe]]
+
+|-|
+3081=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Halvorson Crowe]]
+
+|-|
+3100=
+'''Crowe's Bloody Buccaneers''' (Reinforced Battalion/Veteran/Reliable)
+*CO: Colonel [[Greyson Crowe]]
+
+|-|
+3133=
+'''Crowe's Bloody Buccaneers''' (Reinforced Battalion/Elite/Reliable)
+*CO: Colonel [[Greyson Crowe]]
+
+|-|
+3142=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Adam Crowe]]
+
+|-|
+3147=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Adam Crowe]]
+'''First Battalion''' (Battalion/Elite/Reliable)
+:'''Battalion/Regimental Command Lance "Galleon"''' (Lance/Elite/Reliable)
+:*Colonel Adam Crowe — ''{{Sarna|Black Knight|BL-6-KNT Black Knight}} / {{Sarna|BattleMaster|BLR-1G BattleMaster}} / {{Sarna|Atlas (BattleMech)|AS7-D Atlas}}''
+:*MechWarrior [[Annika Tomaszewski]] — ''{{Sarna|Marauder|MAD-11D Marauder}} / {{Sarna|Nightstar|NSR-10D Nightstar}}''
+:*Master Sergeant [[Santos Laurent]] — ''{{Sarna|Archer|ARC-7C Archer}} / {{Sarna|Stalker|STK-9F Stalker}}''
+:*Captain [[Jens DuBois]] — ''{{Sarna|Victor|VTR-12D Victor}}''
+
+:'''Battle Company Able''' (Company/Elite/Reliable)
+:*Command Lance "Alpha"
+:**Lieutenant Colonel Felix Vasquez — ''{{Sarna|Atlas III|AS7-D3 Atlas III}}''
+:**Sergeant Major Terrence Warner — ''{{Sarna|Dragon Fire|DGR-9D Dragon Fire}}''
+:**MechWarrior Kamal Dewasiri — ''{{Sarna|Mad Dog (Vulture)|Vulture T}}''
+:**MechWarrior Emily Stojanovski — ''{{Sarna|Nightsky|NGS-7S Nightsky}}''
+:*Heavy Battle Lance "Beta"
+:**Lieutenant Charles Mansfield — ''{{Sarna|Warhammer IIC|Warhammer IIC}}''
+:**Master Sergeant David Hollowell — ''{{Sarna|Timber Wolf (Mad Cat)|Mad Cat T}}''
+:**MechWarrior Roger Crenshaw — ''{{Sarna|Rifleman|Rifleman C 3}}''
+:**MechWarrior Evan Vanderbilt — ''{{Sarna|Trebuchet|TBT-9N Trebuchet}}''
+:*Heavy Cavalry Lance "Gamma"
+:**Lieutenant Dae-Hyun Ju — ''{{Sarna|Gargoyle (Man O' War)|Man O' War C}}''
+:**Master Sergeant Ismael Khalil — ''{{Sarna|Flashman|FLS-10E Flashman}}''
+:**MechWarrior Sarah Meyer — ''{{Sarna|Falconer|FLC-8R Falconer}}''
+:**MechWarrior Oscar Orwell — ''{{Sarna|Shadow Hawk IIC|Shadow Hawk IIC}}''
+
+:'''Battle Company Baker''' (Company/Elite/Reliable)
+:*Command Lance "Alpha"
+:**Major Xiǎoqīng Wǔ — ''{{Sarna|Regent|Regent A}}''
+:**Sergeant Major Vivek Sandhu — ''{{Sarna|Mad Dog Mk IV (Vulture Mk IV)|Vulture Mk IV Prime}}''
+:**MechWarrior Casey Jurgen — ''{{Sarna|Carronade|CRN-7M Carronade}}''
+:**MechWarrior Victoria Grant — ''{{Sarna|Valkyrie|Valkyrie C}}''
+:*Heavy Battle Lance "Beta"
+:**Lieutenant Ingvar Gunnarsson — ''BLK-NT-5H Black Knight''
+:**Master Sergeant Martin Carver — ''{{Sarna|Quickdraw|QKD-9G Quickdraw}}''
+:**MechWarrior Aizat Umarov — ''{{Sarna|Bushwacker|BSW-X4 Bushwacker}}''
+:**MechWarrior Ariela Ben-Shahar — ''{{Sarna|Centurion|CN10-B Centurion}}''
+:*Cavalry Lance "Gamma"
+:**Lieutenant Amako Hamuera — ''{{Sarna|Viper (BattleMech)|VP-8 Viper}}''
+:**Master Sergeant Wyn Mattix — ''{{Sarna|Black Hawk (BattleMech)|Black Hawk 3}}''
+:**MechWarrior Zache North — ''{{Sarna|Hunchback|HBK-6S Hunchback}}''
+:**MechWarrior Roland Verninac — ''{{Sarna|Adder (Puma)|Puma A}}''
+
+:'''Battle Company Charlie''' (Company/Veteran/Reliable)
+:*Command Lance "Alpha"
+:**Captain Armand D'Amboise — ''{{Sarna|Awesome|AWS-11H Awesome}}''
+:**Sergeant Major Michelle Darmouth — ''{{Sarna|Warhammer|WHM-8R Warhammer}}''
+:**MechWarrior Fajar bin Aslam — ''{{Sarna|Catapult|CPLT-C5A Catapult}}''
+:**MechWarrior Trenton Sellers — ''{{Sarna|Wolfhound|WLF-6S Wolfhound}}''
+:*Heavy Battle Lance "Beta"
+:**Lieutenant Inessa Myshelova — ''{{Sarna|Guillotine|GLT-7M Guillotine}}''
+:**Master Sergeant Alang Pao Lue — ''{{Sarna|Thunderbolt|TDR-9NAIS Thunderbolt}}''
+:**MechWarrior Aryat Galiev — ''{{Sarna|Crusader|CRD-8R Crusader}}''
+:**MechWarrior Calvin Brockhouse — ''{{Sarna|Crab|CRB-27b Crab}}''
+:*Cavalry Lance "Gamma"
+:**Lieutenant Morteza Askari — ''{{Sarna|Wolverine (BattleMech)|WVR-11M Wolverine}}''
+:**Master Sergeant Uzma Zaheer — ''{{Sarna|Black Hawk-KU|BHKU-OG Black Hawk-KU}}''
+:**MechWarrior Benoît Lémery — ''{{Sarna|Lynx (BattleMech)|LNX-9Q Lynx}}''
+:**MechWarrior Nancy Rivera — ''{{Sarna|Raijin (Fujin)|RJN-301-F Fujin}}''
+
+:'''Reconnaissance Element "Cutter"''' (Lance/Elite/Reliable)
+:*Captain Sean Teller — ''{{Sarna|Javelin|JVN-12N Javelin}}''
+:*Sergeant Major Franklin Kaspersky — ''{{Sarna|Gunsmith|CH11-NG Gunsmith}}''
+:*MechWarrior Tabitha Tomlin — ''{{Sarna|Firefly|FFL-5A Firefly}}''
+:*MechWarrior Cameron Duvall — ''{{Sarna|Ostscout|OTT-8J Ostscout}}''
+<br/>
+'''Second Battalion (Reserve)''' (Battalion/Regular/Reliable)'''
+:'''Battalion Command Lance''' (Lance/Veteran/Reliable)
+:*Lieutenant Colonel Michael Underwood — ''{{Sarna|Marauder II|MAD-6A Marauder II}}''
+:*Captain Sonya Ashraf — ''ARC-4M2 Archer''
+:*MechWarrior Shawna Feldman — ''{{Sarna|Helios (BattleMech)|HEL-3D Helios}}''
+:*MechWarrior Calvin Copperfield — ''{{Sarna|Chameleon|CLN-8V Chameleon}}''
+|-|
+3151=
+'''Crowe's Bloody Buccaneers''' (Partial Regiment/Veteran/Reliable)
+*CO: Colonel [[Adam Crowe]]
+</tabber>
+
+[[Category:Organisation]]
+[[Category:Crowe's Bloody Buccaneers]]
+[[Category:Anonymous ONI agent]]
+[[Category:Fan Mercenary Commands]]
+[[Category:MercenaryCommandsCustom]]
+[[Category:Works by Anonymous ONI agent]]

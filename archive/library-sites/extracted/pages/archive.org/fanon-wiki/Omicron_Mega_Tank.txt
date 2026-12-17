@@ -1,0 +1,34 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Omicron_Mega_Tank
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-01-23T19:41:19Z)
+TITLE: Omicron Mega Tank
+
+[[File:M98a3 behemoth superheavy railgun tank updated by duskie 06 d89l1mp-pre.jpg|thumb|441x441px]]
+
+{{InfoBoxCombatVehicleCustom
+|name = '''<u>Mega Tank</u>'''
+|designer = Bloody Plates corp
+|manufacturer = Bloody Plates corp
+|Mission = everything
+|Type = Tank
+|cost = Unknown
+|mass = 200 tons
+|armor = <u>Armor Layout</u><br>Contranium Plates (Outter layer)<br>Pig Iron Metal platting (3rd most inner)<br>Gold Platting (second most inner)<br>star metal with diamond weave<br>(most inner layer of armor)
+|engine = Cold Fusion Reactor<br>(With 200 thousand horse power or more)
+|speed = 98KMH
+|Crew = 2
+|armament = 
+*2X Dark Matter Railguns,
+*1X Minigun,
+*Large Pulse Laser Turrets
+|BV (1.0) = 1.5
+|BV (2.0) = 1.5
+}}
+
+==Brief Description==
+The Mega Tank Is a Deadly Device It Has The Arsenal.
+
+The Omicron mega Tank Is Made out of similar material as the mechs but all this Tank has is 2 Dark Matter Cannons in the railgun,2 large pulse laser turrets,one minigun.
+
+[[Category:Combat VehiclesCustom]]
+[[Category:Omicron Fan Universe]]
+[[Category:Works by Ursenal1111]]

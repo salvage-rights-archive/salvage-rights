@@ -1,0 +1,40 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Fortis
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T12:28:03Z)
+TITLE: Fortis
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Fortis
+| designer = [[User:Djuice|Djuice]]
+| manufacturer = [[Krupp Armament Works]]
+| model = FRT-1X
+| class = Assault
+| cost = 32,366,508 Cbills
+| mass = 85 tons
+| chassis = Bergan MX II Standard
+| armor = Durallex Light FF 
+| engine = Edasich Motors 340 XL 
+| speed = 64.5 kph (107.5 kph)
+| jumpjets = None
+| armament = * 2 Grizzard 210 Gauss Rifles
+* 1 Garret-Guardian Interface 2B Guardian ECM Suite
+| BV (1.0) = ???
+| BV (2.0) = 2,922
+}}
+
+==Description==
+
+Featuring a vast number of advance technology throughout the [[Inner Sphere]], such as the recently recovered [[Null Signature System]] and the extremely limited [[Chameleon Light Polarization Shield]], coupled with a [[Guardian ECM Suite]] makes this 85 tons beast nearly invisible on all sensors. To enable to quickly close in or rapidly retreat it's powered by a Edasich Motors 340 XL Fusion engine with gives it a top running speed of 64.5 kph, while it's also equipped with an Earthwerks MASC System 3 [[MASC|Myomer Accelerator Signal Circuitry]] & a [[Supercharger]] which it allows it to run up to 107.5 kph. This sudden boost of speed allows it to escape for even the fastest [[Medium BattleMech]]s.
+
+It's primarily designed for headhunting operations, while it can also operate as a long range stealth sniper. Manufactured on [[Terra]] by the [[Word of Blake]] in extremely limited quantities, this rare and expensive BattleMech can only be piloted by their elite [[Manei Domini]] soldiers. 
+
+==Armament==
+
+Mounting only two Grizzard 210 [[Gauss Rifle]]s with two reloads per gun, it does not operate far from base as it is totally reliant on it ammunition. With no other weapons for back-up if it runs out of ammunition the operator must use its stealth & speed to retreat back to base or he/she can perform a solo rapid night raid on an enemy base to acquire more ammunition for it's guns.
+
+==Variants==
+
+No known variants at this time.
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

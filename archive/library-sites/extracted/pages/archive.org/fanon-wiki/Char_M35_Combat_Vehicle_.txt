@@ -1,0 +1,78 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Char_M35_(Combat_Vehicle)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-05-27T23:05:23Z)
+TITLE: Char M35 (Combat Vehicle)
+
+[[File:Char M35 Combat Vehicle - Drawn by AsbestosFlamingo.png|frameless|right|450px]]
+{{InfoBoxCombatVehicleCustom
+| image = 
+| name = <u>'''''Char M35'' Combat Vehicle'''</u>
+| designer = AsbestosFlamingo
+| manufacturer = Schneider Interstellaire<br>[[Federated Suns]]
+| Mission = General Purpose Combat Vehicle <br>Militia Vehicle vehicle
+| Type = Tracked
+| Cost = 1,470,563 C-bills
+| mass = 65 tons
+| armor = [[Standard Armor]] <br> <u>Front</u>: 51<br> <u>Sides</u>: 32<br> <u>Back</u>: 32<br> <u>Turret</u>: 45
+| engine = [[ICE]]
+| speed = 43.2 kph (Cruise) <br> 64.8 kph (Flank)
+| Crew = 3
+| armament = <u>'''Weapons List'''</u>
+*1 x [[AC/5|Class 5 Autocannon]]
+*1 x [[AC/20|Class 20 Autocannon]]
+*1 x [[Machine Guns]]
+| BV (1.0) = ???
+| BV (2.0) = 1,771<br>Role: Brawler
+}}
+
+==<u>Description</u>==
+'''''Char M35''''' Combat Vehicle, was originally developed by Schneider Interstellaire.<br>It was intended local defense for House Davion worlds, however the vehicle potential would increase it's popularity lead to it's export beyond FedSun space.
+
+----
+''Char M35's'' art and was designed by AsbestosFlamingo and posted on Reddit. 
+
+----
+===<u>Manufacturer Introduction</u>===
+''Delivered for the first time in late 3035, M35 is an offspring of a less known manufacturer from the Davion space specialized in construction and agricultural equipment.''<br><br>''Designed as a bog standard and remarkably unremarkable vehicle for local territorial defense forces, M35 managed to proliferate outside of its country of origin if mostly because the original manufacturer isn't known for being very picky about whom they will be selling their manufacturing licenses.''<br><br>''Which led to at least one instance of a mild scandal when the manufacturing rights were picked by the Colonial Tractors only for the Colonial Tractors to further license the tank to the Taurus Territorial Industries.''<br><br>''The tank was upgraded twice in the official Bis and Ter iterations.  Number of minor modifications like the Periphery homebrew Quater configuration exist as well.''
+
+==<u>Armament & Equipment</u>==
+The Char M35 is a general purpose tank meant for planetary militias.  Built based on civilian tractor based vehicles to military standards.  While not fastest among combat vehicles, the tank is able keep ace with infantry forces it's supporting with it's 195-rated Internal combustion engine.
+[[File:Char M35 Combat Vehicle -Stats - Drawn by AsbestosFlamingo.png|thumb|Technical Specs for the M35 and it's variants]]
+The vehicle's hull is armored with 12 tons of standard armor, with slightly more armor place in front in the turret. While remainer of the armor is evenly applied to rest of the vehicle. 
+
+The ''Char M35's'' designed to handle all targets both close-range and at range. Long range firepower is handled by a Class 5 Autocannon mounted in the turret. The weapon is allotted with single ton of ammunition.  While in close range firepower comes from it's Class 20 autocannon with two tons ammunition.  For anti-infantry deterrence, a single machine gun is mounted in turret with half-ton of ammo.
+
+==<U>Variants</u>==
+*; Char M35 Bis : First of the new variant, introduced decades after the original. The ''Bis'' has it's original Class 5 autocannon changed out for a [[RAC/5|Class 5 Rotary Autocannon]] with 2 tons of ammo.  It's ICE engine is replaced by a Fuel Cell powered motor, which retains the speed of the original.  While the original Class 20 Autocannon is retained, it's ammunition capacity is increased to 3 tons or 15 rounds fire.  Armor protection is slightly increase due to weight savings with newer equipment, with addition of CASE. '''BV2 ''': 1,209, Cost of 2,497,275 C-bills
+
+*; Char M35 Ter : Second  of the new variant, introduced decades after the Bis. The ''Ter'' most significant change from the earlier Bis is change it's armor to Ferro-Fibrous while retaining CASE. The AC/20 is changed for a longer-ranged yet still potent Class-20 Thunderbolt missile with three tons of ammunition. '''BV2 ''': 1,403, Cost of 3,124,275 C-bills
+
+==<u>Technical Information</u>==
+*Availability: [[Succession Wars Era|Late Succession Wars Era]]
+*Tech Rating: D/X-E-D-D
+*Total Cost: 1,470,563 C-bills
+*Battle Value: 914
+*Technology Level: Introductory (IS)
+
+==<u>Design Quirks</u>==
+Note: This is for all variants<br>
+*Hard to Pilot
+*Poor Performance
+
+==<u>Notes</u>==
+*; Design Note : ''Char M35'' Combat Vehicle was originally posed on Reddit.
+
+==<u>Download Linkss</u>==
+*[https://drive.google.com/file/d/1gQ60pu0ttEi8HOv-cztEjiRlAmC1f07h/view?usp=drive_link MegaMek File for the Char M35 Combat Vehicle]
+*[https://drive.google.com/file/d/1S40xAVXsA2indNhGw1vM2TapOVxidSoT/view?usp=drive_link Record Sheet for the Char M35 Combat Vehicle]
+
+*[https://drive.google.com/file/d/1g5uqB3ABHORkzQ5WPOyHDJnW7kG9Jo0x/view?usp=drive_link MegaMek File for the Char M35 Bis Combat Vehicle]
+*[https://drive.google.com/file/d/1NGdJtsg7loloHxbH6YcFnZsJfBkoZcXq/view?usp=drive_link Record Sheet for the Char M35 Bis Combat Vehicle]
+
+*[https://drive.google.com/file/d/1dvZnsYqqp8ghrkIJUEk44Isfo1MnFCaP/view?usp=drive_link MegaMek File for the Char M35 Ter Combat Vehicle]
+*[https://drive.google.com/file/d/1VKxnVDJBnoh_VF1nBOmd4SObVh-rLshD/view?usp=drive_link Record Sheet for the Char M35 Ter Combat Vehicle]
+
+==<u>External Link</u>==
+*[https://www.reddit.com/r/battletech/comments/1tnaqac/char_m35/ Reddit Page for the Char M35]
+
+[[Category:Combat VehiclesCustom|Char M35]]
+[[Category:Works by AsbestosFlamingo|Char M35 ]]

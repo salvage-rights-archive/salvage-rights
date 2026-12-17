@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/UrbanMech_(FuH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2021-09-10T19:16:17Z)
+TITLE: UrbanMech (FuH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:UrbanMech (In Combat).png‎‎|226px]]
+| name = UrbanMech
+| designer = evilauthor
+| manufacturer = Orguss Industries
+| year of production = 3006
+| model = UM-R60-VS
+| class = Light
+| mass = 35 tons
+| chassis = Republic-R Standard
+| armor = <u>Durallex Medium Standard Armor - Armor Layout</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 15/4<br> <u>R/L Torso (Rear)</u> 10/4<br> <u>R/L Arm</u>: 10<br> <u>R/L Leg</u>: 14<br>
+| engine = Leenex 60 Fusion Engine
+| speed = 32 km/h
+| jumpjets = Pitban 6000<br>60 meters Range
+| armament =
+*1xPlasma Rifle
+*2xSmall Pulse Lasers
+*1xSmall Laser
+*1xGurdian ECM Suite
+| BV (1.0) = 
+| BV (2.0) = 822<ref>[https://forums.spacebattles.com/threads/battletech-fighting-uphill.956044/#post-77789662 SpaceBattles.com - BattleTech Thread -  UrbanMech UM-R60-VS (Fighting Up AU) - BattleMech design]</ref>
+}}
+
+==Description==
+Storied defender of dense populations, the ''UrbanMech'', began as a defender of [[Star League]] cities. Over the centuries of brutal war, their numbers dwindle leaving larger numbers of the light 'Mech in the [[Capellan Confederation]].
+
+This [[advanced technology]] variant of the canon design was created by [[category:Works by evilauthor|evilauthor]] for his fan story ''[[Fighting Uphill]]''. His setting would allow higher technologies to be developed during the brutal [[Succession Wars Era]].
+
+==Armament and Equipment==
+Forged technologies developed by the [[Star League]], UM-60R-VS not unlike previous ''UrbanMech'' design save it can not be seen easily.  Using [[Void Signature]] system, the UM-60R-VS can melt away from view of the enemy while closing in at it's diminutive speed. Retaining the original design's low powered 60-Rated Fusion Engine, the UM-60R-VS has enough power to power it's ultra stealthy systems, which are mated with [[ECM Suite|Guardian EMC Suite]]. The hull of the 'Mech is protected with 6 tons of standard armor, while each of it's sections has components of the Void Signature system.
+
+The UM-60R-VS's main primary weapon is it's [https://www.sarna.net/wiki/Plasma_Rifle Plasma Rifle], mounted right arm position in place of older Class 10 Autocannon.  The ammo dependant weapon, the gun has twenty rounds fire housed in the right torso. The remaining arsenal weapons is dedicated to close-range fighting with two Small Pulse Lasers mounted in the left arm, while a standard Small Laser is placed in the head.
+
+==Notes==
+
+==References==
+<references/>
+[[Category:Works by evilauthor]]
+[[Category:BattleMechsCustom]]
+[[Category:Fighting Uphill AU]]

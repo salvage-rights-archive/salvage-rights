@@ -1,0 +1,301 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/THEL-11
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-06-04T21:58:29Z)
+TITLE: THEL-11
+
+[[File:The Human Element (Cover Art) Chapter Art.png|right|350px|link=The_Human_Element_(Literally)]]
+='''''[[The Human Element (Literally)]]'''''=
+==- Chapter 11 - ==
+<<'''[[THEL-10|Previous Chapter]]''' - <u>[[The_Human_Element_(Literally)#Chapters|Return to Story Index]]</u> - '''[[THEL-12|Next Chapter]]>>'''<br>
+-----
+'''Point view of Marcus Osei'''<br>
+'''City of Anvelt'''<br>
+'''[https://www.sarna.net/wiki/Smithon Smithon System]'''<br>
+'''March 30th, 3025'''
+
+The spaceport was a wide structure, hosting a half dozen landing pads for various DropShips. Launch towers gleaming against the evening sky.
+
+At least, that's what I could see from where we'd landed.
+
+I could also see and hear the explosions, mechs and tanks duking it out over the complex refueling infrastructure the depot hosted.
+
+The Spears weren't on the frontline, of course. That was reserved for ''Mika's Marauders'', the player character mercenary group from [https://en.wikipedia.org/wiki/BattleTech_(video_game) HBS's Battletech].
+
+No, we had a different objective. The capture of the port's command and control centers on the tall cliffs above.
+
+Our vehicles roared forward, myself in the Command Van, as our APCs and vehicles swarmed the compound.
+
+The order was simple. Clear the area of any Directorate infantry and secure the region.
+
+Ironically, this was the first time we were properly facing enemy infantry.
+
+Every other time, we had been on the defensive. We'd held the angles of attack, the high ground, the static machine gun nests.
+
+Now, our infantry was on the offensive. Clearing buildings, hidey holes and corridors. It took no more than half an hour, and we'd taken the main control centers and surrounded the facility.
+
+Soon we announced our victory over the facility making it clear that the port was surrounded. Many had surrendered, but not all.
+
+For those that hadn't, we'd prepared a surprise.
+
+"...you are all now prisoners of war. Your custody will be handed over to the Arano Restoration, and they have assured me that you will be treated with dignity for the duration of your incarceration."
+
+My words rang out across the room, hundreds of soldiers handcuffed before me. Some looked at me with hatred in their eyes. Others looked despondent.
+
+Some, however...
+
+"WHAT??" "SPEAK UP!!" "OH GOD I'M BLIND!"
+
+A choking sound made me turn my head, seeing the Restoration liaison standing there, eyes wide with what seemed to be horror.
+
+Which confused me. What was there to be horrified by?
+
+The liaison turned to me. "What... what did you do to them?" he asked, voice shaking.
+
+"We call it the overwhelming disorientation doctrine, focusing on the strategic deployment—"
+
+"A shit load of [https://en.wikipedia.org/wiki/Stun_grenade flashbangs]."
+
+My head snapped in Jun's direction. He shrugged. "What? It's true."
+
+"But where's the professionalism? The pizzazz? The tacticool!"
+
+"Our squads bet money on if they could throw flashes through the air vents. I think we're past being professionals..."
+
+The liaison asked, then, in the way people couldn't look away from car crashes. "Did they pull it off?"
+
+Jun snorted. "Yeah, Squad 8 has a former Skye Basketball player. The others are bitching about losing their cookie rations."
+
+"You give your mercs cookies?"
+
+"Of course!" I snapped. "We're mercenaries not monsters."
+
+"We don't get cookies..." the liaison muttered.
+
+"Skill issue," I responded, already leaving as Amara took over the room.
+
+The port's command tower held a wide array of screens. The Many were mismatched, wiring
+stuffed into consoles that look centuries old.
+
+Mostly because it was. This port was an old Star League base. Just about every ounce of net value had been stripped from the place, even the screens in the command center.
+
+Outside, through the window I saw the ''Newgrange'', a ''Union''-class Dropship. Its geometric hull cut a stark contrast to the wild rocky landscape of Anvelt, and the sharp mountains behind it.
+
+"Sir, ''Newgrange ''is hailing us."
+
+I nodded to the tech, turning towards the screens. In seconds, it lit up, the face of Samuel Ostergaard the 2nd appearing before me.
+
+<<"This is Captain Sam Guard of the ''Newgrange'', why has the refueling stopped? We want to leave this warzone.">> His voice was laced with fear, partly performative, partly real.>
+
+Instead of replying normally, I decided I'd throw him off.
+
+I laughed.
+
+It was really more of a chuckle, but it was enough to confuse the man.
+
+<<"Wha-are you laughing? Please, you need to let us go!">>
+
+"God, you look a whole lot like your father, you know?"
+
+His eyes widened, and I could see the people in the background of the shot stiffen.
+
+"Samuel Ostergaard the 2nd. Of all the people to see on the other end of this screen, never would I have thought it to be you. Regardless, I will lay before you two choices."
+
+<<"The first, of course, is that you surrender. The second is that you try to run. Given the fuel line is still connected, my 'Mech toting friends down in the valley would find it quite easy to simply target the fueling depot and destroy it. The resulting explosion would rip your ship apart.">>
+
+He stared at me, mouth agape in shock. It made sense. Destroying Dropships was a '''big no-no''', especially in the [[Periphery]] where they weren't as common.
+
+<<"...no, no you wouldn't. In fact, you couldn't!">> his eyes alighted, a solution in hand "fuel depots have automatic safety systems in place. If an explosion were to occur, the fuel lines would automatically be cut!"
+
+"How advanced do you think this place is, Ostergaard? Oh, sure, the bones are Star League. But that depot? That's Aurigan. They built it, and let me tell you they did some shoddy work. Forget automatic systems, they've practically made it all out of levers and pulleys!"
+
+I laughed again, hoping to build up a dissonance between us. He's stressed, yet I must look calm, jovial even. It deprives one of hope, seeing their enemy happy when they are not.
+
+<<"...you're lying.">> He said simply, jaw set and eyes steeled with that classic [[Taurian]] stubbornness I was so familiar with. Without another word, he cut the communication, screen winking to static.
+
+I stared at it for a bit before turning to Diaz, who'd shown up during the conversation.
+
+"The fuel line. It has a pressure booster, yes?"
+
+She nodded.
+
+"Could you cycle the pressure enough to rupture the ''Newgrange's'' internal tanks?"
+
+Her eyes widened. "...I don't know exactly, but even a depot like this could output enough pressure."
+
+"Do it."
+
+The plan was simple. Liquid hydrogen, on which Dropships run, doesn't compress easily. By cycling the pumps faster, we could create a kinetic shockwave down the pipes. All of that energy would end up in the ''Newgrange's'' fuel tank.
+
+Her and the rest of the techs hurried around the room, panels blinking and curses flying around as they tore the place apart. Some panels were outright removed in order to get at the wiring beneath, but within a minute it had been done.
+
+"Hail the ''Newgrange''."
+
+It took another two minutes, but eventually, Ostergaard's face appeared once more, this time anger visible.
+
+"Wow, look who it is. Why so angry? I thought we'd given you what you wanted, yes?"<br>
+<<"You crazy bastard! That shockwave could've ripped the fuel tank apart!">>
+
+"And the next one will, if you don't surrender. The techs are already working on it. It only takes maybe thirty seconds to do it. Can you detach faster, I wonder? Are you willing to risk it?"
+
+<<"Goddammit man, you're a Taurian aren't you!? You'd kill your own countrymen!?">>
+
+"I love my country, but I'm not blind to its failings. And given the Concordat seems to be working on the side of the Directorate, a brutal dictatorship, I have no qualms here."
+
+<<"But Perdition–!">>
+
+"Is the most unconvincing ploy of all time! God, it's insulting how easily the Protector fell for that shit!"
+
+He blinked, surprised at my anger, but I wasn't paying attention anymore. This had been pissing me off for a while.
+
+"The Restoration are fighting a brutal civil war and SOMEHOW, SOMEWAY find the time and effort to gas a CONCORDAT WORLD! A nation with absolutely zero stakes in any of this that could crush them like an ant! But NO, the Directorate just said the name Davion ONCE and all of the sudden the Protector is yapping like a rabid animal, ready to jump right into it!"
+
+I turned and kicked the chair behind me, sending it skidding into the wall. "Holy SHIT it pisses me off. The absolute stupidest false flag operation of all time!"
+
+The room was silent as I stood there, huffing as the anger bled out of me. To my side, Amara materialized, handing me a carton of apple juice while the others startled at her appearance.
+
+"Thank you." I said, sipping on the treat. Couldn't bring many of them, unfortunately, so I reserved my favorite drink for times of stress.
+
+After draining the carton, I turned back to Ostergard. "Apologies for the outburst. The current Protector's policies are a point of contention for me.
+
+Before he could respond, I leaned forward, voice losing any semblance of posterity.
+
+"If you do not surrender, your DropShip will be destroyed. Your crew will be killed. Are you willing to risk their for this, Samuel Ostergaard? Look them in the eye and tell them you'd let them die for this."
+
+He stopped then, and I watched as his eyes flicked past the camera, presumably doing just that. With a heavy sigh, and gritted teeth, he spoke.
+
+<<"...we surrender. Powering down now.">>
+
+I nodded. "Understood. Troops will begin boarding shortly. You will be handed over to the Aurigan Restoration as prisoners of war. All things considered, you can expect a swift repatriation home."
+
+----
+<br>
+I watched as the ''Newgrange'' was inspected, its crew held in trucks off to the side while my people scrambled around the vessel, every cargo bay opened to trawl through every inch.
+
+12 whole Battlemechs and two Aerospace fighters, alongside many metric tons of weapons. It was quite the haul.
+ 
+The fighters were a ''Lightning'' and ''Seydiltz'', while the battlemechs consisted of two heavy and one medium lance.
+
+{| class="article-table"
+|+ '''Inventory Report of the ''Newgrange'''''
+! Asset Type !! Model !! Quantity !! Unit Cost !! Total Cost ||
+|-
+| DropShip || Union Class, Standard ||   1 || 271,714,080 C-bills || 271,714,080 C-bills ||
+|-
+| Aerospace Fighter  ||  Lightning, LTN-G15 ||   2 || 2,442,708 C-bills || 4,885,416 C-bills ||
+|-
+| Heavy BattleMech  ||  Marauder, MAD-3R ||   2 || 6,635,125 C-bills || 13,270,250 C-bills ||
+|-
+| Heavy BattleMech  ||  Archer, ARC-2R ||   2 || 6,384,973 C-bills || 12,769,946 C-bills ||
+|-
+| Heavy BattleMech  ||  Warhammer, WHM-6R ||   2 || 6,070,984 C-bills || 12,141,968 C-bills ||
+|-
+| Heavy BattleMech  ||  Thunderbolt, TDR-5S ||   2 || 5,413,760 C-bills || 10,827,520 C-bills ||
+|-
+| Medium BattleMech  ||  Griffin, GRF-1N ||   1 || 4,957,107 C-bills || 4,957,107 C-bills ||
+|-
+| Medium BattleMech || Wolverine, WVR-6R ||   1 || 4,827,682 C-bills || 4,827,682 C-bills ||
+|-
+| Medium BattleMech || Shadow Hawk, SHD-2H ||   2 || 4,539,382 C-bills || 9,078,764 C-bills ||
+|-
+|}
+<br>
+In total? 241,130,913 C-Bills in pure, unadulterated profit. Sure, the 70% contract requirement meant this wasn't 100% of the money I could've made, but it's still so much I couldn't even imagine it.
+
+And, it seems, the Restoration couldn't either.
+
+"You can't seriously expect us to pay you that much?" the liaison said, eyes wild with confusion.
+
+"It's in the contract, I don't know what else to say" I shrugged. If they couldn't pay, even better. I'd be able to take the ship and sell it off for even more money. The cost of refurbishing it to suit the Spears wasn't worth it, not to mention it would result in less cargo space overall, which we relied on for ordnance like the mines and such.
+
+Before they could get angrier, Kamea arrived, entourage in tow. Specifically, the titular Mika of Mika's marauders. A very tall woman, with pale skin, bright blue eyes, and a jawline so sharp it could cut diamond.
+
+"Whats going on over here?" Kamea demanded, seeing the liaisons panic.
+
+"We're discussing salvage payments regarding–"
+
+"THEY WANT A QUARTER BILLION!!" screamed the liaison, throwing his hands up in the air as though done with life.
+
+The High Lady turned to me. "Are you serious about this, Commander Osei?"
+
+"Of course, Lady Arano. The contract states that salvage includes that gained by the surrender of enemy forces to the Spears. The Newgrange surrendered to the Spears, and it was the Spears that secured it. Therefore, totalling up the cost of all the 'Mechs, fighters and the ship itself, we come to a total cost of 241,130,913 C-Bills in total."
+
+For a moment, the sheer number seemed to break Kamea a bit, shock evident before she schooled her expressions.
+
+"You must know, Commander, that such a price is beyond what the Restoration can pay. We're in the midst of a civil war, and the salvage payments previously given were the extent of what we're capable of."
+
+"Then I'll just take the salvage" I said, shrugging it off "I'm sure I can find some buyers. Andurien's got a Separatist movement in the midst, I'm sure they'd take it off my hands."
+
+Kamea's eyes narrowed, maybe out of anger, maybe in thought. Regardless, my mind had been made. The profits from this haul were enormous, equal only to the annual gross revenue of Polaris as a whole. Not the profits, of course, but the revenue before costs.
+
+I would be a fool not to–
+
+"Land. I'll give you land."
+
+I stared at her. She stared back.
+
+"...what kind of land."
+
+"Any kind you want, on any planet in the Reach. I did my research, you own a consumer goods company. You'd get tax breaks for years."
+
+Now it was my turn to narrow my eyes. On one hand, a quarter billion C-Bills was right there. On the other hand, this was a prime chance for corporate expansion…
+
+"I accept…on two conditions."
+
+Her relief seemed to freeze in the air at that.
+
+"First, I want at least 10 million for this haul."
+
+"Second, when you win this war, I'm going to send you the finest rug my company has ever produced in your house colors and emblem. I want it displayed in the grandest hall of your castle, and whenever someone asks you tell them it's a Polaris rug."
+
+"...huh?"
+
+Kamea's mouth was agape once more, though why I couldn't say, while behind me I could hear Diaz snickering. That damnable girl, she always laughed for absolutely no reason!
+
+At that moment, an epiphany came to me. "Oh!" I exclaimed "You need a sample, of course. Amara, bring the rug from my office, my custom one."
+
+"Of course, sir."
+
+The High Lady had shaken off her confusion at that point. "No, there's no need for a…sample at the moment. I accept."
+
+"I see…I'll have the sample sent to your transport, then. Now, let's get a contract written up quickly. I'm hungry and was told this port has quite the spice rack, so we're all getting chicken tikka masala!"
+
+-----
+'''PoV Kamea Arano'''<br>
+'''3 hours later'''
+
+Back in her personal bunk, Kamea practically collapsed into her bed.
+
+The day had been brutally exhausting for her, as the past few years had been overall. The war strained her, and those around her to the limit.
+
+And yet, never was it more tiring to deal with anyone than Marcus Osei. He seemed to flip between ideological paragon, ruthless mercenary, and clueless dolt seemingly at random.
+
+It didn't help that the rest of his company were strange as could be! They'd stuffed over 400 people into the mess hall of the facility, working rotating shifts to cook enough tikka masala for everyone, alongside the lemon rice.
+
+And all the while, she'd been surrounded by weirdos. Half of them were clinically insane, the other half clinically stupid! I mean, who gets that close to a 'Mech? ''Hetzers'' aren't meant for that!
+
+Not to mention, some of them were just straight up former intelligence officials. One of them openly admitted he'd been Maskirovka at one point! Though apparently he'd left early because, according to him, 'they didn't let me drift the spy cars', and now he was a ''Saladin'' pilot!
+
+It was awful. The food was good, but that barely assuaged her aching spirit.
+
+Still, she had only a few hours to rest, so it was best to get to bed quickly.
+
+As she prepared, something caught her attention. A cylindrical package in the corner of her room, left there by a crewmate. She'd forgotten about it in her exhaustion.
+
+On the side, the bright purple/blue star of Polaris was clear, with a small handwritten note saying '''''only the best, at Polaris! -Marcus Osei''.'''
+
+Opening the package, she retrieved a sizable rug. It was too long for her quarters, cramped as they were but she managed to unfold it about two thirds of the way.
+
+It was blue, for the most part. Deep and light tones alike created the impression of the ocean itself. She could almost make out the waves.
+
+Yet, above that, shone golden stars, sailing across the ocean, trails of light streaking behind them.
+
+And the texture. It was impossibly soft to the touch, thick yet not so thick that it would hide dirt or stains. And it smelled, like, well, the ocean.
+
+"Godammit…" She muttered "the rugs are actually good."
+
+----
+*; Chapter Note from the Author: ''"Yo. I ran the numbers. The Union, converted to carry Marcus's current load of stuff, would leave him with 500 tons less of cargo, give or take. Combined with the cost of refurbishment and all that, it's not something he'd take."''<br>''"Yo this capitalism thing is kinda sick"'' '''-Diamond Sharks [[Battle of Tukayyid|post-Tukayyid]]'''''
+
+----
+<<'''[[THEL-10|Previous Chapter]]''' - <u>[[The_Human_Element_(Literally)#Chapters|Return to Story Index]]</u> - '''[[THEL-12|Next Chapter]]>>'''<br>
+
+[[Category:The Human Element Chapters|Chapter 11]]

@@ -1,0 +1,58 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hejjihoggu
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T16:10:08Z)
+TITLE: Hejjihoggu
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[Image:*.***|191px]]
+| name = Hejjihoggu (Hedgehog) 
+| designer = ???
+| manufacturer = ???
+| model = ???
+| class = Heavy
+| cost = 8,328,125
+| mass = 75 tons
+| chassis = Standard
+| armor = Standard 7.5 tons
+| engine = 300 Fusion
+| speed = 3/5/3
+| jumpjets = Standard
+| armament = 
+* 1 [[LRM 5]]
+* 1 [[MRM 40]]
+* 1 [[Medium Pulse Laser]]
+* 1 [[ER Medium Laser]]
+* 1 [[C3 Slave]]
+* 1 [[Guardian ECM]]
+* 2 [[A-Pod]]s
+* 2 [[Flamer]]s 
+| BV (1.0) = 1407
+| BV (2.0) = ???
+}}
+
+Basically a sneaky design. Uses smoke-missiles with quad to get +1 to hit while it slowly walks towards enemies. Once there it releases a nasty surprise- an MRM 40. It also has c3, beagle probe, guardian ECM, one medium pulse and one ER medium laser.  
+
+==Description==
+
+Basically a cheap mass produced heavy 'Mech meant to serve as a heavy workhorse in the [[Draconis Combo]]. The 'Mech represents an innovation in low-tech anti-Clan tactics by negating the range advantage through the use of smoke. A group of ''Hejjihoggu'', with their ECMs and smoke can thus "sneak" up on the Clans longer ranged 'Mechs from relative safety. 
+
+It can also serve well as an ambush type 'Mech, kept hidden and unleashed at specific times. It uses a standard fusion engine with a low rating to remain relatively cheap (it costs about as much as a 3025 'Mech. ) 
+
+
+==Armament==
+
+1 MRM 40 w/4 tons of ammunition.
+
+1 Medium Pulse Laser
+
+1 ER Medium Laser
+
+1 LRM-5 w/ 1 ton standard, 1 ton smoke
+
+1 Guardian ECM
+
+2 A-Pods
+
+2 Flamers
+
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

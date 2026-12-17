@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Veritas_Assault_BattleMech_(BotH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-10-08T00:26:43Z)
+TITLE: Veritas Assault BattleMech (BotH)
+
+{{InfoBoxBattleMechCustom
+| image = {{#tag:tabber| Main={{{1|[[File:VER-1TS Veritas Assault BattleMech (Picture).png|266px]]}}} {{!}}-{{!}} In Combat={{{2|[[File:VER-1TS Veritas Assault BattleMech (Weapons fire) 2.png|266px]]}}} }}
+| name = <u>''Veritas''</u>
+| designer = MarkWarrior
+| manufacturer = Taurus WarWorks<br>Samantha (Taurian Concordat)
+| year of production = 3007
+| model = VER-1TS
+| class = Assault
+| mass = 95 tons
+| chassis = Standard
+| armor = <u>Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 45/14<br> <u>R/L Torso (Rear)</u> 31/9<br> <u>R/L Arm</u>: 31<br> <u>R/L Leg</u>: 39<br>
+| engine = 285 Fusion
+| speed = <u>Regular Speeds</u><br>Cruise Speed: 32.4 kph<br>Flank Speed: 54 kph
+| jumpjets = None
+| armament =
+*2x[[PPC|PPCs]]
+*2x[[LRM|LRM-10s]]
+*3x[[Medium Lasers]]
+*1x[[SRM|SRM-6]]
+| BV (1.0) = 
+| BV (2.0) = 1,876
+}}
+
+==<u>Description</u>==
+The '''''Veritas'' Assault BattleMech''' is a periphery built BattleMech, at first glace by a casual observer it appears to be mix of a ''Warhammer'' upper portion with a ''Marauder's'' lower half.   However, with further inspection the design is in fact a fusion of the long-lost ''Talos'' and ''Toro'' Class BattleMechs.  A mixture of two would give birth to a entirely new class of assault 'Mech. A rare new design during time period of the Inner Sphere, when technology development new designs are scant and rare.
+
+The genesis of the design is owed company ''The Marksman'' mercenary company, whose escort mission of explorers in the [[periphery]] uncovers a lost [[Taurian Concordat]] colony which had gone dark during the [[Reunification War]]. The merc had uncovered forgotten designs BattleMech designs and means to manufacture them. By using this discovery, the engineers of TaurianWar Works would regain techniques and the means give life to a lost design.
+
+----
+
+The ''Veritas'' was designed by [[:Category:Works by MarkWarrior|MarkWarrior]] for his fan story, ''[[Blood on the Horizon]]''.
+
+-----
+
+==<u>Armament and Equipment</u>==
+Possibly the toughest of BattleMechs to be fielded in early 3000s, the ''Veritas'' is protected by 18 tons of standard armor which is nearly evenly placed across the 'Mech components. The design maintains a modest speed, with a 285-rated fusion engine.
+
+The ''Veritas'' is armed like a [https://www.sarna.net/wiki/Brawler Brawler], armed for long range and short range combat, leveraging it's armor protection so can employ it range of weapons.  The design's long range weapon comes in the form of a pair arm mounted PPCs and should mounted ten-tubed long-range missile launchers with three tons of ammunition.   It's intermediate and short range weapons include a trio of [[Medium Lasers]] and single six-tube short-range missile launcher.  The launcher's single ton ammunition with the 'Mech LRM ammo are housed the right torso. The two of the  Medium Lasers fitted in the left torso and remaining laser is co- axed in barrel-shaped lower arm actuator.<br>
+
+----
+
+==<u>Variant</u>==
+
+*;VER-1TS (Marksman) : Custom variant developed by the Marksman mercenary company approximately 3013, would field it's own custom variant of the design. Gone is the standard LRM & SRM launchers, these missile weapons are replaced with newly developed Multi-Missile Launcher. Five MML-5 Launchers are positioned 3 right torso, two in the left. Two tons ammunition are placed in the right torso with typical a ton dedicate for LRM ammo and ton to SRM ammo. To make room for these launchers, armor protection is reduced to 17 tons shaving 2-3 point armor platting from arms, legs and from all three forward facing torsos each. BV2: 1,785, Cost: 8,993,400 C-bills
+
+==<u>Technical Notes</u>==
+'''Total Cost''': 6,132,782 C-Bills<br>
+'''Tech Rating''': D/X-E-D-D<br>
+'''Battle Value''': 1,876<br>
+
+-----
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1TAIgaifiVw1-jI0AZzHZqjOkFwKXoyLt/view?usp=sharing Downloadable PDF Record Sheet for the ''Veritas'' Mech - Standard Variant]<br>
+[https://drive.google.com/file/d/17UMtOyb1kH3bUPpYcpZCL1zGahH85MMp/view?usp=sharing Downloadable MegaMek File for the ''Veritas'' Mech - Standard Variant]<br>
+
+[https://drive.google.com/file/d/1uPY0CV2Iei5iwAKIHyM6jppQ6exBDa9p/view?usp=sharing Downloadable PDF Record Sheet for the ''Veritas'' Mech - Marksman Variant]<br>
+[https://drive.google.com/file/d/1223lzLrMpMYn3-SD4kt4_SWEZcDV25-j/view?usp=sharing Downloadable MegaMek File for the ''Veritas'' Mech - Marksman Variant]<br>
+-----
+
+==<u>Notes</u>==
+*The ''Veritas'' conceived by MarkWarrior
+-----
+
+==References==
+<references/>
+[[Category:Works by MarkWarrior|Veritas, VER-1TS]]
+[[Category:BattleMechsCustom|Veritas, VER-1TS]]
+[[Category:Blood on the Horizon AU|Veritas, VER-1TS]]

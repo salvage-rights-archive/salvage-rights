@@ -1,0 +1,101 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Technical_Readout:_Shadows_of_War
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-09-16T01:17:35Z)
+TITLE: Technical Readout: Shadows of War
+
+{{InfoBoxProduct
+| image               = TRO Shadows of War (Cover).jpg
+| name                = Technical Readout: Shadows of War 
+| type                = Technical Readout
+| author              = 
+| development         = 
+| primarywriting      = Javier Antón Novella <br> Agustín Sieiro <br> Ángel Sala 
+| pages               = 78
+| cover               = Alex Iglesias
+| interiorart         = 
+| illustrations       = Anthony Scroggings <br> David Gómez <br> Eric Ou <br> Justin Nelson <br> David White <br> Alex Iglesias <br> Matt Plog, <br> Agustín Sieir.
+| publisher           = 
+| productioncode      = [https://www.dropbox.com/s/nmpvpspajtfcfgp/TRO-%20Shadows%20of%20War%20%28English%29%20E1.pdf?dl=0 Download Link]
+| year                = June 17th, 2015
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = General 
+| era                 = Succession Wars Era <br> FedCom Civil War Era <br> Jihad Era
+| timeline            = 3080
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==Description==
+'''Technical Readout: Shadows of War''' (abbreviated '''TRO: SoW'''), is a fan produced TRO created by a group of International Battletech fans. The book is written as in-universe Military Reference Guide to new and prototype Mechs and Combat Vehicles not seen canon from multiple eras. 
+
+The publication was printed in two editions, Spanish and English, with associated Record Sheets book using [http://www.solarisskunkwerks.com/ Solaris Skunk Werks]. 
+
+The book covers most general and experimental types introduced during the Jihad canon time period, including Superheavy BattleMechs, primitive, and Support Vehicles posing as primitive vehicles.
+
+==Publication Description==
+'''Get into the Shadows!'''
+
+''It appeared that peace arrived in 3080 after many years of war. Finally, information could be gathered about units that fought in the Jihad. These unknown designs have arisen from the shadows. We have also received more data regarding the fall of the Star League, with new units that fought in that war.''
+
+''The '''Technical Readout Shadows of War 1.0''' is the translated version of a much bigger Spanish Fan-Made TRO. You will enjoy mechs of all eras, combat vehicles and unusual units.''
+
+
+==Canonicity==
+This book is purely fan-based, however features some artists whom have created canon images for units found in Battletech canon.
+
+==Contents==
+*Introduction/Credits/Table of Content
+*Shadows of War [Short Story]
+*Table of Content
+===Combat Vehicles===
+*Atila (VTOL) [Jihad]
+*Horus (VTOL) [Jihad]
+*Cannas (WIGE) [Jihad]
+*Hestia (Hover) [Star League]
+*Drude (Wheeled) [Star League]
+*Lorix (Wheeled) [Jihad]
+*Manta Ray (WIGE) [Jihad]
+*Dinju (WIGE) [Jihad]
+*Piton (Tracked JumpTank) [Jihad]
+*Sprinter (Tracked) [Star League]
+*Bandua (Tracked) [Jihad]
+*Crótalo (Tracked JumpTank) [Jihad]
+[[File:Spitfire LAM (by David White).jpg|thumb|300px|Spitfire LAM]]
+===BattleMechs===
+*Caribdis (Light) [Star League]
+*Minuteman (Medium) [Star League]
+*Ifasteio (Medium) [Star League]
+*Spirit Vision (Clan Medium) [Clan Golden Age]
+*Mosquito (Medium) [Star League]
+*Temujin (Medium) [Star League]
+*Flammenwerfer (Heavy) [Jihad]
+*Lavi (Clan Heavy) [Jihad]
+*Ookami (Heavy) [Star League]
+*Maus (Assault) [Jihad]
+*Pershing (Assault) [Jihad]
+*Polaris (Assault) [Star League]
+*Akula (Clan Assault) [Jihad]
+*Mouro (Assault) [Star League]
+*Musashi (Assault) [Jihad]
+*Pitcairn (Assault) [Jihad]
+*Storm Giant (Assault) [Clan Golden Age]
+*Spitfire (Medium LAM) [Star League]
+*Reaper (Medium LAM) [Star League]
+*Super Longbow (SuperHeavy BattleMech) [Jihad]
+*Strela (Support FixWinged Vehicle) [Star League]
+
+*Shadows of War - Size Reference Chart
+
+==External Links==
+*[https://www.dropbox.com/s/jn5wbpjq6olumr4/TRO%20Shadows%20of%20War%20Record%20Sheets.rar?dl=0 Record Sheets for TRO: Shadows of War]
+*[https://www.dropbox.com/s/cjdpek20f4rh4em/TRO-%20Shadows%20of%20War%204%C2%AA%20Edici%C3%B3n.pdf?dl=0 Spanish-Language version of TRO: Shadows of War] - This version features additional units not published in the English Version.
+
+
+==Notes==
+*This Technical Readout was original started as project in 2011 principally with Spanish based Battletech fans and moving t 
+
+==References==
+<references />
+[[Category:Fan Technical Readouts]]

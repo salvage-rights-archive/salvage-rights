@@ -1,0 +1,59 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Stalker_Assault_Battlemech_(BSC)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-06-10T00:15:48Z)
+TITLE: Stalker Assault Battlemech (BSC)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:STK-3W Stalker (BSC).jpg|220px]]
+| name = <u>'''''Stalker''''' Assault BattleMech</u>
+| designer = ErikModi
+| manufacturer = [[Clan Wolverine]] Refit
+| year of production = 3050
+| model = STK-W3
+| class = Assault
+| mass = 85 tons
+| chassis = Titan H1 Endo-Steel Chassis
+| armor = '''Valiant Lamellor Standard Armor'''<br> <u>Head</u>: 9<br> <u>CT/CTR</u>: 39/12<br> <u>LT/RT/LTR/RTR</u>: 27/8<br> <u>Arms</u>: 26<br> <u>Legs</u>: 32
+| engine = 255 XL Fusion Engine
+| speed = 64.0 km/h
+| jumpjets = 
+| armament =
+*2x Clan Arrow IV Artillery Missile Launchers
+*3x Clan [[Medium Pulse Laser]]s
+| BV (1.0) = ???
+| BV (2.0) = 2,355
+}}
+
+==Description==
+The '''''Stalker''''' is an ancient Assault BattleMech that has served the armies of the Inner Sphere since early years of [[Star League Era]], from 2594. The W3 is a refit mix of Clan Technology, conceived by Chief Mech Tech Ho-Yin Svenson of [[Clan Wolverine]].  
+
+The Clan Chief Tech, had been impressed by reports received by the Clan's [[Watch]] of [[Capellan Confederation]] adapting the old ''Catapult'' Heavy 'Mech into artillery firing fire support 'Mech.  Wanting to reinforce his Clan's Beta Galaxy's newly formed [[Cluster]], he acquired five ''Stalker'' Assault "mechs and refitted these ancient behemoths in dedicated artillery 'mechs.  His Cluster's commander, [[Star Colonel]] Lilly McEvedy, was none too pleased of newly created machines, due to growing nature of her warriors wanting meet Clan's enemy in-close quarters combat. Despite this, she ordered them to be assigned to Cluster's Quake [[Star]].<ref>[[BSC8|Best Served Cold - Chapter 8]] - Chief Tech introduces his Star Colonel to his newly created ''Stalker'' variant.</ref>
+
+This is a early (what if) variant which was design was created by fan writer, ErikModi, for his fan book [[Best Served Cold (Light AU, Clan Wolverine)|Best Served Cold Fan Story]].
+
+==Armament and Equipment==
+The ''W3'' is at best a mix tech assault 'mech refitted with mix of advanced Clan & Inner Sphere basic Technologies. These ''Stalkers'' retain much same speed as they did when they were first built hundreds years ago. However, slow they remain, at the 'Mech's heart is a Clan 340 Rated Extra-Light Fusion Engine. The expensive engine was used to allow for it's to be adapted for it's new role to carrying heavy artillery to the field. 
+
+While not intended for direct contact with the enemy, Chief Mech Tech increased the original design armor protection to fifteen and half tons of Valiant Lamellor standard plate, increasing it's odd of the ancient machines to survive should enemy catch up to it. While much the same equipment was retain from the old design, including 21 Single [[Heat Sink]]s. Only add one additional heat sink to the 'Mech's original twenty.
+
+New to the ''Stalker'' is it's new weapons, pair of 15 ton Arrow IV Artillery Missile Launchers, each mounted in a side torso of the machine. Feeding the beast's devastating weapon is 4 tons of Arrow Missiles. While only 15 volleys of fire can be fired, which he deemed sufficient for Cluster's purposes which includes mix of Homing and Non-Guided Arrow missiles rounds.
+
+While not intended for direct combat, the Chief added three Clan tech Medium Pulse Lasers to massive nose of the machine to allow some direct fire weapons should their position come under attack.
+
+==Notes==
+*Tech Rating: F/X-X-E-D
+*Cost: 20,844,258 C-bills
+
+==External Links==
+*[https://drive.google.com/file/d/10hmNuWl-gKTZNhHViYbETkAzB8WcEtLn/view?usp=sharing MegaMek File for the STK-W3 Stalker] 
+*[https://drive.google.com/file/d/1aWsD3NCwDKa_Vm3F7R8Vm2TWti_4t_os/view?usp=sharing PDF Record Sheet for the STK-W3 Stalker]
+
+==Wiki Note==
+*Outsider7724 created the MegaMekLab File for this mech, originally Mech's stats were originally purely fluff (story based).
+*Design Note: Originally, While not specific on the 'Mechs aspects in the story, it was limited mix tech variant with weapons and engine only changed to Clan Technology. This in keeping with spirit of the story as these were first described as it was still Inner Sphere Mech with Clan Tech added on. The story notes that the Wolverines do add include equipment , however given it role as a fire support 'mech, Clan Chief MechTech didn't go crazy with clan resources into designing them. He didn't take into account Clan Wolverine's behaviors (aka wanting get in the face of a enemy verses safe distance given how little armed they are.) However, author replied (year later) and presented stats he had conceived which more pure Clan Tech variant. 
+
+
+==References==
+<references/>
+[[Category:Works by ErikModi|Stalker]]
+[[Category:Light AU, Clan Wolverine|Stalker]]
+[[Category:BattleMechsCustom|Stalker]]

@@ -1,0 +1,93 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Force_Command_Primer
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-09-21T00:45:28Z)
+TITLE: Force Command Primer
+
+[[File:Force Command Primer (Cover Art).png|frameless|right|450px]]
+{{InfoBoxProduct
+| image               = 
+| name                = BATTLETECH: Force Command Primer
+| type                = Sourcebook / Rule Book
+| author              = Dustin Stoddart<br><br>(Photos and miniatures) by Dustin Stoddart,<br>[[:Category:Works by Porble|porble]], and MIKEATRON!<br><br>(Original artwork) by<br>Henry "Hansclaw" Aponte,<br>Dmitriy Leonovich,<br>Jayden Morris, Yi Ngo,<br>and Maxim Timofeev.
+| development         = 
+| primarywriting      = 
+| pages               = 81
+| cover               = 
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1MPoGAumqld82ylZE--o3WKXOKc3QWuCO/view?usp=drive_link Game Rule Book Download Link]
+| year                = September 17th, 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Game Play Rulebook
+| era                 = Any
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Force Command Primer''' is a Fan-Made Rule book (abbreviated '''FCP''') written and developed by Battletech fan Dustin Stoddart.  The book is designed for as a flexible, GM-less Campaign System for Classic Battletech ([https://www.sarna.net/wiki/Total_Warfare Tabletop Rules]).
+
+----
+===<u>Author's Description</u>===
+''The Force Command Primer empowers players to tell their own stories about teams of big stompy robots and the people inside of them. You will be given a starting budget, and prompted to assemble a scrappy force that’s grounded in the BattleTech universe. They’ll be led by a compelling custom character, and engage other player-controlled forces in consequential missions as they navigate the galaxy in their very own DropShip.''<br><br>''Each game you play represents a high-stakes deployment for your force, and informs how their personnel, hardware, finances, and reputation are impacted during one in-game “month”.
+Between games, you’ll spend money on repairs, haggling for new units, modifying your signature DropShip, and more–without getting too bogged down in the minutiae of things like fuel costs.''
+
+*;'''Wiki Editor Note''': This is a [https://en.wikipedia.org/wiki/Living_document LIVING DOCUMENT] as of this writing.  Current downloadable document is version 0.6.  The book is being updated still. Wiki maintains copy, but downloaders should use the <u>Author's Link</u> due to it being updated.  Permission has been granted by the author to allow the wiki to link this project here.
+
+-----
+==<u>Downloading Link for Book</u>==
+[https://drive.google.com/file/d/1huRjdQ0BmOMlqRCqf4-PsS8GN_1vjab0/view?usp=drive_link Download Link for BattleTech: Force Command Primer]
+
+[https://drive.google.com/file/d/1tx67OpU37EK_96y3H3CMtSXdnfDiVpgZ/view?usp=drive_link Wiki Cloud download <u>Backup</u>]
+
+==<u>Contents</u>==
+* Table of Content
+* Introduction
+* Force Creation
+** Force Overview Sheet
+** Defining Your Leader
+** Defining Your Force
+** Inciting Incident
+** About DropShips
+** Selecting DropShip
+** Acquiring Units
+* Mission Generation
+** Contracts
+** Piracy
+** Choosing Objectives
+** Sample Objectives
+** Commander Agenda
+** Deployment Options
+** Acquiring Units
+** Controlling, Scanning, and Holding<br>Aerospace Support
+* Mission Rewards
+** Payout<br>Skill Progression<br>Salvage<br>Reputation
+** Clan Honor
+** Component Values
+* Force Maintenance
+** Unit Maintenance
+** Personal Maintenance
+** Repair Costs
+** DropShip Upgrades
+** Acquiring New Units
+** Acquiring a New DropShip
+** Selling Assets
+** Going into Debt<br>Garrison Duty & Rest
+* Force Building
+* Aerospace Fighters and Dropships
+
+===<u>Video</u>===
+Video Introduction to the Source Book materials<br><br>{{#ev:youtube|_RJ58S-p6qU|600|center}}
+
+==<u>External Links</u>==
+*[https://drive.google.com/file/d/1huRjdQ0BmOMlqRCqf4-PsS8GN_1vjab0/view?usp=drive_link Author's Main download Site for Sourcebook]
+
+*[https://www.reddit.com/r/battletech/comments/1njsj51/a_flexible_gmless_campaign_system_for_classic/ Reddit Post of Battletech Force Command Primer]
+
+[[Category:Fan Source Books|Force Command Primer]]
+[[Category:Works by Dustin Stoddart|Force Command Primer]]
+[[Category:Rule Books]]

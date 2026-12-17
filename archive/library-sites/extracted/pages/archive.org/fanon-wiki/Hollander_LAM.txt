@@ -1,0 +1,60 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Hollander_LAM
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-29T03:11:29Z)
+TITLE: Hollander LAM
+
+{{InfoBoxBattleMechCustom
+| image = {{#tag:tabber| AirMech Mode={{{1|[[File:Hollander LAM (Air Mech mode hovering in a valley - Front view - by Stretch5678).png|266px]]}}} {{!}}-{{!}} In Fighter Mode={{{2|[[File:Hollander LAM (Fighter Mode - Front View mountain valley - by Stretch5678).png|266px]]}}} }}
+| name = <u>''Hollander LAM''</u>
+| designer = Stretch5678
+| manufacturer = KC Mechwork
+| year of production = 3050
+| model = BZK-LAM
+| class = Medium
+| mass = 45 tonsx
+| chassis = Standard LAM
+| armor = <u>Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 45/14<br> <u>R/L Torso (Rear)</u> 31/9<br> <u>R/L Arm</u>: 31<br> <u>R/L Leg</u>: 39<br>
+| engine = 180 Fusion
+| speed = <u>Mech Speeds</u><br>Mech: Cruise Speed: 43.2 kph<br>Mech: Flank Speed: 64.8 kph
+| jumpjets = Special:  90 Meters
+| armament =
+*1x[[Gauss Rifle]]
+| BV (1.0) = 
+| BV (2.0) = 1,876
+}}
+
+==<u>Description</u>==
+The '''''Hollander LAM'' Medium BattleMech''' is a unique design, intended as a airborne sniper/fire support design intended to be used in the wake of the [[Clan Invasion]].
+
+It was designed by [[:Category:Works by Stretch5678|Stretch5678]] after crafting his own unique miniature. 
+
+==<u>History</u>==
+
+Following Clan Nova Cat's capture of the ''Wasp/Stinger'' LAM factory in 3050, other facilities in the Inner Sphere attempted to make up for the loss by retooling their own lines, basing their designs on partial plans smuggled out of Irece by former employees.
+
+KC Mechworks took seven years trying to recreate the ''Wasp'' LAM before finally getting a design capable of takeoff and successful transformation, albeit significantly heavier. 
+
+{{#tag:tabber|In Mech Mode={{{1|[[File:Hollander LAM (Mech mode on ground - Side view - by Stretch5678).png|266px]]}}} {{!}}-{{!}} Firing in Fighter Mode={{{2|[[File:Hollander LAM (Fighter Mode firing - by Stretch5678).png|266px]]}}} {{!}}-{{!}} Firing in Fighter Mode={{{3|[[File:Hollander LAM (Air Mech mode Landing - Front view - by Stretch5678).png|266px]]}}} }}
+
+==<u>Armament and Equipment</u>==
+Seeing the lack of heavy fire support options among existing LAM designs, and looking to the ''Hollander'' for inspiration, KC Mechworks took to the seemingly-foolhardy task of mounting a full-size Inner Sphere Gauss Rifle onto the fragile body of an LAM. While the result is expensive yet vulnerable, its ability to shoot and relocate is second to none. The Gauss Rifle ammo consists of 2 tons of ammunition.
+
+Using the Wasp LAM's specs, including it's 180-Rated Fusion Engine, the design excels in it airmech mode where it its fastest. The design is protected by 5 tons of standard armor focus on it's torsos and legs, while the arms rear facing are marginally covered.<ref>[https://www.reddit.com/r/battletech/comments/1epvqkp/hollander_lam_printed_and_painted/#lightbox Original design with record sheet]</ref>
+
+
+==<u>Technical Notes</u>==
+'''Total Cost''': 3,450,565 C-bills<br>
+'''Tech Rating''': E/X-X-F-F<br>
+'''Battle Value''': 1,391<br>
+
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/12oqFUvBOfOm1-fC2fBPVbr5Ibqnrqlwj/view?usp=sharing Downloadable PDF Record Sheet for the ''Hollander LAM'' Mech]<br>
+[https://drive.google.com/file/d/15lcSqJ_oUFA9OW2ix8ZUzxYxedhSt2TH/view?usp=sharing Downloadable MegaMek File for the ''Hollander LAM'' Mech]<br>
+
+==<u>Notes</u>==
+*The ''Hollander LAM'' conceived by Stretch5678
+
+==References==
+<references/>
+
+[[Category:Works by Stretch5678|Hollander LAM, BZK-LAM]]
+[[Category:BattleMechsCustom|Hollander LAM, BZK-LAM]]

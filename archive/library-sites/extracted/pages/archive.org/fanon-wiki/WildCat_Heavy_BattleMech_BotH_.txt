@@ -1,0 +1,87 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/WildCat_Heavy_BattleMech_(BotH)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-01-26T01:30:23Z)
+TITLE: WildCat Heavy BattleMech (BotH)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:WLD-CA2 WildCat BattleMech (BoTH) Colorized.png|266px]]
+| name = <u>''WildCat''</u>
+| designer = MarkWarrior
+| manufacturer = Taurus WarWorks<br>Samantha (Taurian Concordat)
+| year of production = 3007
+| model = WLD-CA1
+| class = Heavy
+| mass = 70 tons
+| chassis = Standard
+| armor = <u>Standard Armor<br><u>Armor Layout</u></u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 24/7<br> <u>R/L Torso (Rear)</u> 19/5<br> <u>R/L Arm</u>: 15<br> <u>R/L Leg</u>: 21<br>
+| engine = 280 Fusion<br>Heat Sinks = 10
+| speed = <u>Regular Speeds</u><br>Cruise Speed: 43.2 kph<br>Flank Speed: 64.8 kph
+| jumpjets = None
+| armament =
+*1x[[PPC|PPCs]]
+*2x[[LRM|LRM-5s]]
+*1x[[Medium Laser]]
+*1x[[SRM|SRM-6]]
+| BV (1.0) = 
+| BV (2.0) = 1,258
+}}
+
+==<u>Description</u>==
+The '''''WildCat'' Heavy BattleMech''' is a [[periphery]] built BattleMech, designed in 3015 by [[Taurian Concordat]] and the mercenary company, the ''Marksman''.
+
+Easily recognized by the same leg and missile launcher chassis that was reflected in the ''[[Veritas Assault BattleMech (BotH)|Veritas]]'', the ''Wildcat'' followed the design philosophy that defined Taurus Warworks at this time. Keeping it simple and   efficient in terms of armament, the Wildcat (Though it had a reputation for overheating) was an effective second-line mech and became an excellent candidate for upgrades once WarWorks had received the engineering core that Katrina Steiner had gifted the Marksman.
+
+===<u>Design History</u>===
+An unintentional 'mech design that came about because of an accidental approval, the Wildcat was first manufactured in the remnants of a [https://www.sarna.net/wiki/Talos_(BattleMech) Talos] factory that had been dug out by Taurus Warworks. In 3013, an engineer did the math and work in his spare time to configure the 'mech, and then on a drunken bender, sent the plans and the approval request on to his supervisor. By the time everything had settled and people had untied the paperwork, the first ''Wildcat'' prototype had come off the line, and seeing as this was another opportunity to make money, Taurus Warworks kept the line going. Although, seeing as it was not a mainline product, they merely manufactured a short company a year and the spare parts to maintain the units they sold.
+
+The ''Wildcat'' was not received well in the Taurian Concordat. The heavy 'mech market was already fully saturated, and WarWorks had issues finding local buyers. Fortunately, the [[Free Worlds League]], [[Magistracy of Canopus]], and various mercenary groups were willing to step in and purchase the Wildcat from the Taurian Manufacturer. By 3025, the 'mech was in use throughout many of the Successor States of the Inner Sphere, it was mainly seen on the Periphery Border handling pirates, and several       mercenaries modified and made use of variants to great effect in the wars that came after.
+
+----
+
+The ''WildCat'' was designed by [[:Category:Works by MarkWarrior|MarkWarrior]] for his fan story, ''[[Blood on the Horizon]]''.
+
+-----
+==<u>Armament and Equipment</u>==
+Building on the success of the resurrected ''Toro'', questionable ''Quasit'', and newly designed ''Veritas''; the ''Wildcat'' is a smaller cousin to the ''Veritas'', and uses a shared parts scheme. Mounting a [[PPC]] and pair of LRM-5s, the ''Wildcat'' is capable of engaging at long range before closing in and delivering a medium and short range punch with its [[AC/10]], [[SRM-6]], and [[medium laser]]. A solid ten tons of armor keeps the ''WildCat'' in the fight for as long as possible.<br><br>Additionally, the Mech carries 2 tons of ammunition for it's autocannon, while single ton for the short-ranged missile rack which are housed in the right torso. Increasing need the keep the design at range from potential threat from closing in.<br>However, it's 280-rated Fusion Engines help propels the ''WildCat'' from danger or maintain more armored designs. 
+
+----
+
+==<u>Variants</u>==
+
+*;WLD-CA2 (Lostech) : Originally a field refit made by the ''Marksman'' after their first field tests of the new design. The CA2 refit of the Wildcat made use of [[Star League Technology|advanced technology]] that the ''Marksman'' had available. from their original salvage of the [[BoTH Chpt 53|Artru research facility]]. Replacing the AC/10 and PPC with a pair of [[ER large lasers]] and the missile launchers with a pair of [[MML|MML7s]]. Using the weight savings, they upped the number of sinks to 14 and the armor by two tons. BV2: 992, Cost: 5,301,733 C-bills
+
+*;WLD-CA2 (NattyKat) : A one-off prototype built by the Marksman aboard the Phoenix after being given the plans for the ''Wildcat'', this 'mech was eventually given to [https://www.sarna.net/wiki/Natasha_Kerensky Natasha Kerensky] for her personal use. Mounting an [[extralight fusion engine]] and 14 double heat sinks. The 'mech pushes a cruising speed of 54 kph for speed, with a maximum of 86 kph. Mounting a pair of Extended-range large lasers, a pair of 'medium lasers, six LRM-5s, and a pair of machine guns for up close work. For armor, it has twelve tons of [[Ferro-Fibrous]] with [[CASE]] to prevent any ammunition detonations from causing catastrophic BV2: 1,559, Cost: 6,615,833 C-bills
+
+===<u>Gallery</u>===
+<gallery>
+File:WLD-CA1 WildCat BattleMech (BoTH) Black & White.png|WLD-CA1 Standard Model
+File:WLD-CA2 WildCat BattleMech (BoTH) Black & White.png|WLD-CA2 Lostech Variant
+File:WildCat BattleMech NattyK Variant (BoTH) Black & White.png|WLD-CA2 "NattyKat" custom variant
+</gallery>
+
+==<u>Technical Notes</u>==
+'''Introduction Year''': 3015<br>
+'''Total Cost''': 6,041,233 C-Bills<br>
+'''Tech Rating''': D/X-E-D-D<br>
+'''Battle Value''': 1,876<br>
+
+-----
+==<u>Download Links</u>==
+[https://drive.google.com/file/d/1zm1HnEIpN29bbkW5JDioNg_h0KHJ7S_X/view?usp=drive_link Downloadable PDF Record Sheet for the ''WildCat'' Mech - Standard Variant]<br>
+[https://drive.google.com/file/d/1rsE0Wj1wSG8QzkOrGLS8VDz2IiQg7oYY/view?usp=drive_link Downloadable MegaMek File for the ''WildCat'' Mech - Standard Variant]<br>
+
+[https://drive.google.com/file/d/15gI3FbAC3U74euyo3TFfmuQkEoBJXGf-/view?usp=drive_link Downloadable PDF Record Sheet for the ''WildCat'' Mech - Marksman Variant]<br>
+[https://drive.google.com/file/d/161gMjM0Rnby9lmWC5KRkEsT9vWyHV7dU/view?usp=drive_link Downloadable MegaMek File for the ''WildCat'' Mech - Marksman Variant]<br>
+
+[https://drive.google.com/file/d/1O4QGMQ3llDGKGjiVTqXNnqZBAlpsWKA1/view?usp=drive_link Downloadable PDF Record Sheet for the ''WildCat'' Mech - Custom Variant]<br>
+[https://drive.google.com/file/d/1Kf45BqqP0QeUXFc5lKYPRFFfDJSKIq7O/view?usp=drive_link Downloadable MegaMek File for the ''WildCat'' Mech - Custom Variant]<br>
+
+-----
+==<u>Notes</u>==
+*The ''WildCat'' conceived by MarkWarrior
+-----
+
+==References==
+<references/>
+[[Category:Works by MarkWarrior|WildCat, WLD-CA1]]
+[[Category:BattleMechsCustom|WildCat, WLD-CA1]]
+[[Category:Blood on the Horizon AU|WildCat, WLD-CA1]]

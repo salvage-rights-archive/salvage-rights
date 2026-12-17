@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Rivet_Joint
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-07-11T00:51:24Z)
+TITLE: Rivet Joint
+
+{{SarnaFanon}}
+{{InfoBoxASFCustom
+| image = 
+| name = Rivet Joint Heavy EW Aircraft
+| designer = ???
+| manufacturer = Northrop Industries
+| model = RVTJ-135A
+| Class = Very Heavy
+| Tech Base = Inner Sphere
+| Introduced = 3060
+| mass = 100
+| structural integrity = ???
+| frame = ???
+| power plant = 240 XL Engine
+| Fuel = ???
+| armament = [[Medium Pulse Laser]]<br>[[Improved C3 Computer]]<br>[[Beagle Active Probe]]<br>[[ECM Suite]]<br>[[TAG]]
+| communications system = UNICOM 876EW
+| tracking & targeting system = Raytheon ATM-978EW
+| heat sinks = 4 Heat Sinks
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+
+==Description==
+
+The first non-combat aircraft developed by Northrop, the Rivet Joint is a multirole electronic support aircraft based on the Spectre. It is fitted with an [[Improved C3 Computer]] and [[TAG]] to aid friendly units, as well as a [[Beagle Active Probe]] and [[ECM suite]].
+==Armament==
+
+Absolutely not intended to be anywhere near a combat zone, the Rivet Joint mounts a single [[Medium Pulse Laser]] in its tail to deter hostile fighters, though its lifespan when enemy fighters have penetrated its screening force is extremely short.
+
+
+==Variants==
+
+RVTJ-135B- The aircraft's sole variant, designed to skirt the borders of enemy airspace, the B-model replaces its Improved C3 Computer and TAG with a Sigint (Signals Intelligence) suite and an SRM-6 under each wing. 
+==References==
+<references />
+
+
+[[Category:Small CraftCustom|{{PAGENAME}}]]

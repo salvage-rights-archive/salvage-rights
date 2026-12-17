@@ -1,0 +1,70 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Builder_Yardship
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2020-09-21T20:03:30Z)
+TITLE: Builder Yardship
+
+{{InfoBoxWarShip
+| image =[[image:Liparius_class_mobile_shipyard_(by_Matt_Plogg_2016).jpg|300px]]
+| name = '''''Builder-Class''''' YardShip
+| Fan Universe Associated With =  [[:Category:Hegemony AU]]/[[Fate Can Be Cruel|Fate Can Be Cruel - Part 1]]
+| manufacturer = Star League / Rim Worlds Republic
+| Use = Fleet Support Vessel <br> Construction <br> Repair Ship
+| Tech Base = Inner Sphere Advanced
+| Cost = 15,898,116,000 C-bills
+| Introduced = 2776
+| Mass = 550,000 
+| Length = Unspecified
+| Sail Diameter = Unspecified  
+| Fuel = 4,000 tons (10,000)
+| Burn Rate = 39.52
+| Safe Thrust = 2
+| Top Thrust = 3
+| Sail Integrity = 4
+| KF Drive Integrity = 12
+| LF Battery = Yes
+| Armament = '''Main Weaponry'''
+*x15 Naval Laser 35
+*x40 Large Pulse Laser
+*x40 Small Pulse Laser 
+| Armor = Ferro-Aluminum Armor
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 12 / 0 
+| Crew = 32 officers <br> 123 enlisted/non-rated <br> 33 gunners <br> 60 bay personnel <br> 500 passengers <br> 56 marines  
+| Grav Decks = 2 (2 = 100 meter diameter)
+| Escape Pods/Life Boats = 70 / 70
+| Heat Sinks = 700 (1400) [[Double Heat Sinks]]
+| Structural Integrity = 30
+| BV (1.0) =
+| BV (2.0) = 12,093<ref>[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648739/#msg1648739 Fate Can Be Cruel Part 1 - 1st Post- BV and Stats]</ref>
+}}
+
+==Overview==
+The '''''Builder'''''-Class [[YardShip]] is a Auxilary type [[WarShip]] used to support active naval assets belonging to the Star League. Created by 2ndAcr, the ship was designed and produced in the [[Fate Can Be Cruel]]/[[Hegemony AU]]'s Terran Hegemony (Periphery).  
+
+The ship came about as orphaned Star League forces operating in the [[Outworlds Alliance]] formed alliance with worlds in forgotten by the Alliance in further reaches of the Nation's colonial region and needed to relieve stress placed on their sole ''Newgarge''-Class YardShip. Conceived by Rear Admiral Delvaney in 2775, the ''Builder'' Class was intended less costly alternative to the bigger Newgarge, while still being able handle majority tasks needed within the Hegemony's newest claimed space without need for escort.<ref>[FCBC_-_2775#April_to_July FCBC Year Chapter 2775 - April to June - Builder class specifics are proposed.]</ref>  
+
+Starting to enter service in 2776, these ships would go on to serve the Terran Hegemony (in Exile) turn the Hegemony in years to come helping build budding new nation in deep periphery.
+
+==Armament and Equipment==
+By no means considered a combat ship of any kind, the Builder's were built with economics in mind to only focus on it's primary missing supporting SLDF and later Hegemony Armed Forces, and the nation in general. With only a maximum thrust of 3, the ships are not terribly fast, nor well armored with exception of against light forces.  The ship's 270 tons of Ferro-Aluminum Armor enough armor handle minor attacks from capital grade weapons.
+
+While not frontline combatant, the ship mounts number of Class 35 Naval Lasers; two forward sides, 3 each Broadside, and three in it's aft firing arc.  Supporting the ship in anti-aerospace fighter defense and point defense, is large number of Large and Small Pulse Lasers in all but it's front firing arcs.
+
+For the ship's primary mission of the ship, ship utilizes 1 million ton weight capable unpressurized Repair facility and drydock. For various job, the ship's yard works, are able to access 165,754 tons Cargo spaces for supplies and other materials. 
+
+==Cargo==
+*Bay 1:  Standard Repair Facility (Unpressurized) (1,000,000) 1 Door   
+*Bay 2:  Small Craft (12)        2 Doors   
+*Bay 3:  Cargo (30000.0 tons)    0 Doors   
+*Bay 4:  Cargo (135754.0 tons)   2 Doors   
+
+==Notes==
+
+==Bibliography==
+*''[https://bg.battletech.com/forums/aerospace/fate-can-be-cruel-part-one-70851/msg1648739/#msg1648739 - AeroSpace/Fan Designs and Rules - Fate Can Be Cruel - Part I]''
+*''[[Fate Can Be Cruel - Book One]]
+
+==References==
+<references/>
+[[Category:Small WarShips]]
+[[Category:WarShipsCustom]]
+[[Category:Works by 2ndAcr]]

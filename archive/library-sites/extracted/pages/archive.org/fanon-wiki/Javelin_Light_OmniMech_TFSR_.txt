@@ -1,0 +1,92 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Javelin_Light_OmniMech_(TFSR)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-12-11T00:20:25Z)
+TITLE: Javelin Light OmniMech (TFSR)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Javelin (In front of waterfalls - Alex Iglesias MWO version).png|250 px]]
+| name = <u>''Javelin'' Light OmniMech</u>
+| designer = Outsider7724
+| manufacturer = Achernar BattleMechs (New Avalon)<br>Robinson Standard BattleWorks(Robinson)
+| year of production = 3062<br>Alternate Civil War Era
+| model = JVN-O
+| class = Light OmniMech
+| mass = 35 tons
+| chassis = OmniMech-[[Endo Steel]]
+| armor = <br>StarGuard II Standard Armor<br><u>'''Armor Layout'''</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 16/5<br> <u>R/L Torso (Rear)</u> 13/6<br> <u>R/L Arm</u>: 11<br> <u>R/L Leg</u>: 14<br>
+| engine = <br>[[XL Engine|XL 210 Fusion Engine]]<br>10 [[Double Heat Sinks]]
+| speed = 97.4 km/h
+| jumpjets = 
+| armament = <u>Prime Configuration</u>
+*x2 [[SRM|SRM-6]]
+*x2 [[ER Medium Laser]]s
+| BV (1.0) = 
+| BV (2.0) = 1,034 (Prime Config)
+}}
+
+==<u>Description</u>==
+The ''Javelin'' is a fast Light [[OmniMech]] built 3062 as part of [[First Prince]] Victor Steiner-Davion's initiative to modernize Armed Forces of the Federated Suns.
+Better Known as ''Javelin-O'', this OmniMech is intended as a middle-end cost Omnimech designed which mimics the original and other flexibility that benefits from design that can be reconfigured for any situation. 
+
+-----
+*<u>Wiki Note</u>:  The ''Javelin-O'' was originally intended to be a [[canon]] OmniMech, but was cancelled as reworked as a Standard BattleMech with a fix weapons layout. This version the 'Mech came into being for a fan story. The design was conceived originally by [[:category:Works by Billy Boy Mark II|Billy Boy Mark II]] for his fan story ''[[The Federated Suns Reborn]]'' in it's unique Alternate Universe. The ''Javelin-O'' was stated out by Outsider7724 based on Billy Boy Mark II's design aspirations.  
+
+----
+===<u>Deployment</u>===
+The ''Javelin-O'' was second Davion-designed OmniMechs deployed by the AFFS, a turn around under the regime of the [[Archon-Princess]] whom military administration of the Federated Commonwealth shunned costs of OmniMechs for cost saving of more traditional standard/fixed designs.
+
+-----
+
+==<u>Armament and Equipment</u>==
+Modeled from the classic JVN-10D, the ''Javelin-O'' is powered by a GM 210-rated Extra Light Fusion Engine on a Endo-Steel frame. This arrangement retains the standard fixed configuration model's speed. The design is protected by 7 tons of standard armor, giving it good protection for 'Mech of its weight class. Additionally, the design is able to carry 13.5 tons of [[OmniPod]]s of weapons & equipment.
+
+;Primary Configuration : Intended as Close range combatant, the Prime features pair of 6-Tube Short Range Missile Launchers in the left arm and right torso.  Backing up these weapons is  pair of Extended-Range Medium Lasers, with one in each arm, retaining the hand actuator. The design carriers ten Double Sinks to round out the 'Mech heat management system, which requires the MechWarrior to bracket fire their weapons should they strike with their full weapons load.
+
+<u>Ammunition</u>: The Prime carries 2 tons of SRM reloads, which are split in 1 ton allotments in the Left & right torsos, both ammo bins are protected [[CASE]] OmniPods.<br>
+
+===<u>Alternate Configurations</u>===
+*;Alternate Configuration A : Modeled after the "Fire Javelin", JVN-11D. The A Configuration features three close-range Medium Pulse Lasers in right torso, and pair of Extended-Range Medium Lasers, each fitted 'Mech's arms in place of the hand actuator. Six "OmniPodded" Jump Jets are added to give it added mobility, while a C3 Slave Unit allows it to be spotter for longer range 'Mechs. Three additional Double Heat Sinks are fitted to help cope with the heat. BV (2.0) = 843, Cost: 7,029,225 C-bills<br>
+
+*;Alternate Configuration B : Similar to the Prime, the B has more accurate weapons in the form of pair of 4-Tubed Short Range Missile Launchers.  Pair of ER Medium Lasers placed with one in each of the side torsos along with each of the Streaks. To assist in scout actions, Active Probe is fitted in one the OmniPod in the left torso. Two tons of ammunition is placed in a CASE protected ammo bin in the right torso. BV (2.0) = 967,  Cost: 7,469,888 C-bills<br>
+
+*;Alternate Configuration C : Close-Range anti-infantry configuration, the design features machine gun array in the right torso with three standard machine guns with a Flamer fitted in the head. Also feature is a pair of Extended Range Medium Lasers found in the left torso. One ton of Ammo is found in the center torso. (2.0) = 798 Cost: 6,831,591 C-bills<br>
+
+*;Alternate Configuration D : Long-Range energy based attack design, the Delta is fitted with then three brand new Light PPCs, with one in the center and one per torso. Backing up the Light PPCs is a pair of standard Medium Lasers mounted in the arms. Unlike other configurations, this one does not feature any Jump Jets (2.0) = 1,030 Cost: 7,193,813 C-bills<br>
+
+*;Alternate Configuration E : All-Range Design, the Echo is fitted with pair of 7-Tube Multi-Missile Launchers, with one in the each of the side torsos. Pair of standard Medium Lasers mounted in the arms rounds out the configuration. (2.0) = 1,030 Cost: 7,193,813 C-bills<br>
+
+==Technical Notes==
+*Total Cost: 7,429,388 C-bills (Prime) 
+*Battle Value: 1,034 (Prime) BV2<br>
+
+==Notes==
+
+==External Links==
+
+*[https://drive.google.com/file/d/14-oaWS3kk02uREQbIclAz5_N7XtI-N6s/view?usp=sharing PDF Record Sheet for ''Javelin-O Prime'']
+*[https://drive.google.com/file/d/1vqXrwAvIhml4N2dykbvtD_zlbDs17jsQ/view?usp=sharing MegaMek File for the ''Javelin-O Prime'']
+----
+*[https://drive.google.com/file/d/1aqK3xO45iGTtqau0Mc-UFL8OZLQEAdjo/view?usp=sharing PDF Record Sheet for ''Javelin-O A'']
+*[https://drive.google.com/file/d/1dRg_fLmfojr-PzF-_eAuqgoGB7xgYraF/view?usp=sharing MegaMek File for the ''Javelin-O A'']
+----
+*[https://drive.google.com/file/d/1NKHTB2gvJv5J8RLOCCRIrwwrvmcdugC8/view?usp=sharing PDF Record Sheet for ''Javelin-O B'']
+*[https://drive.google.com/file/d/1Fg-XoT7F2pWQz8AFHXf9bAuPQ3sY0xaz/view?usp=sharing MegaMek File for the ''Javelin-O B'']
+----
+*[https://drive.google.com/file/d/1BoVQUqJPVFpXazm-FCPUXzVKJm-uljyu/view?usp=sharing PDF Record Sheet for ''Javelin-O C'']
+*[https://drive.google.com/file/d/1BfQhLuzEE3V-4j6H916p0zdzabS4gbSh/view?usp=sharing MegaMek File for the ''Javelin-O C'']
+----
+*[https://drive.google.com/file/d/1pUSHUoa-Ot5hGIqBeL28j-Ca22LeKuTk/view?usp=sharing PDF Record Sheet for ''Javelin-O D'']
+*[https://drive.google.com/file/d/15fbrpqR8rRyyIDuk7bBB5jxYskFsp5M5/view?usp=sharing MegaMek File for the ''Javelin-O D'']
+----
+*[https://drive.google.com/file/d/1p-8nSMMUiZ3jpaEKJd3A-aDuqh-p_qnB/view?usp=sharing PDF Record Sheet for ''Javelin-O E'']
+*[https://drive.google.com/file/d/1JPm6fFIJPYE1Fb4j9mBANk5yEejen12l/view?usp=sharing MegaMek File for the ''Javelin-O E'']
+==References==
+<references/>
+
+== Bibliography ==
+* ''[[The Federated Suns Reborn]]''
+
+[[Category:Works by Billy Boy Mark II|Javelin, JVN-O]]
+[[Category:Works by Outsider7724|Javelin, JVN-O]]
+[[Category:BattleMechsCustom|Javelin, JVN-O]]
+[[Category:The Federated Suns Reborn AU|Javelin, JVN-O]]
+[[Category:OmniMechs|Javelin, JVN-O]]

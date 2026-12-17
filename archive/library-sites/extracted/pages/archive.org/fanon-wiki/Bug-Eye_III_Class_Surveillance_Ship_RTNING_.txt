@@ -1,0 +1,129 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Bug-Eye_III_Class_Surveillance_Ship_(RTNING)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-05-26T19:07:37Z)
+TITLE: Bug-Eye III Class Surveillance Ship (RTNING)
+
+{{InfoBoxWarShip
+| image = [[File:Bug-Eye III Surveillance Ship WoB (Side View - RTNINGS).png|400px]]
+| name = '''''Bug-Eye III''''' Stealth Surveillance Ship
+| Fan Universe Associated With = [[:Category:Iron Father Series|Iron Father Series]]
+| manufacturer = Blake's Light Shipping (Company)<br>Shipyards of Turbline (Location)
+| Use = Surveillance <br> Strike Vessel <br> Special Forces Transport <br> Multi-Role Stealth Vessel
+| Tech Base = Inner Sphere Experimental
+| Cost = 6,759,846,600 C-bills
+| Introduced = 3100
+| Mass = 25,000 tons
+| Length = 129 Meters <br> Width: 86 meters
+| Sail Diameter = 1,405 Meters
+| Fuel = 200 Tons (2,000 Points)
+| Burn Rate = 2.82
+| Safe Thrust = 5
+| Top Thrust = 8
+| Sail Integrity = 3
+| KF Drive Integrity = 20
+| LF Battery = Yes
+| Armament = Main Weaponry
+*x2 Tele-Operated Killer Whale<br>Capital Missile Launchers
+*x1 Class 20 Standard Autocannon
+*x1 ER Partical Projection Cannons
+*x2 ER Large Lasers
+*x4 Laser Anti-Missile Systems
+| Armor = Lamellor Ferro-Carbide Armor (10 tons)<br> <u>Nose</u>: 5<br><u>Fore-Left/Right</u>: 5/5<br><u>Aft-Left/Right</u>: 4/4<u><br>Aft</u>: 3 
+| DropShip Capacity = 0
+| Small Craft/<br>AeroSpace Fighters = 2 / 0
+| Crew = 12 Officers <br> 50 Enlisted/non-rated <br> 3 Gunners <br> 46 bay personnel <br> 12 Passengers <br> 6 Battle Armor (ComStar/Word of Blake) 
+| Grav Decks = 1 (20 Meters diameters)
+| Escape Pods/Life Boats = 0 / 0
+| Heat Sinks = 167 (334) [[Double Heat Sinks]]
+| Structural Integrity = 20
+| BV (1.0) =
+| BV (2.0) = 5,581
+}}
+
+==<u>Overview</u>==
+The '''''Bug-Eye III''''' Stealth Surveillance Ship unique shadowy recon / strike vessel developed by the survivors of the Word of Blake / Manei Domini in the 31st Century.<br> 
+
+The ship was introduced as part of the [[Returnings]] fan story universe by shopsmart, whom created the background for the ship, Ship designed by Outsider7724.
+
+==<u>Known Ship History</u>==
+Based on the original Hegemony Armed Force's and later Star League Defense Force's ''Bug-Eye'' Class Surveillance Ship first operating in 2620. The dropship sized JumpShip/Capital Ship would be rended obsolete by the Clans and vanish from the Inner Sphere with no known remaining examples.   However, after their exile, the Word of Blake would soon gain access to resources to create it's spirtual successor. 
+
+------
+===<u>Notable Vessels</u>===
+*WoBS ''Blake's Eye'' - Launched in 3145 approximately
+*WoBS ''Blake's Ear'' - Launched in 3145 approximately
+*WoBS ''Blake's Mouth'' - Launched in 3145 approximately
+
+===<u>Deployment</u>===
+Created for spying on the Inner Sphere when The Word of Blake was long thought dead.  A spy and strike role was made for this vessel for when the day came that the Word was to reveal themselves again.
+
+The ''Bugeye III'' was an ambitious project with access to Turblines vast germanium phenomea.  Started about five years after access to Turbline was accomplished, the difficulty in producing sub compact drives resulted in only three of these ships being produced thus far.  ''Blake's Eye, Blake's Ear,'' and ''Blake's Mouth.''  ''Blake's Ear'' and ''Blake's Mouth'' were assigned to Terran system operations while Blake's Mouth was assigned to a secret mission only Heres Domini knew about.  The results of the missions these under took were key to Terran infiltration and invasion.<br>
+
+----
+===<u>Weapons and Capacities</u>===
+The ''Bugeye III'' was built with experimental stealth armor upgraded to capital level status.  Only one such vessel was discovered in [[Terra]] and was accidental by Clan forces.  Effective counter measures have yet to be developed against this little monster.  First strike capability was designed into the ''Bugeye III'' where it would haul ass out of the system.  With the Word's NBC doctrine, it was equipped with two Tele-Operated Killer Whale launchers and other added as anti-meteor capabilities.  Anti-missile systems were added as an emergency after thought.  Due to it's nature, the ship is not intended for direct combat, only 10 tons of special variant Lamellor Ferro-Carbide Armor fitted for it's protection.
+
+Two automated small craft bays were intended for infiltration and extraction missions.  Finally six battle armor marine units are kept on board in the unlikely case it is boarded.  Minimal crew is assigned to the ''Bugeye III'' for extended missions for easily a year or two.  Small craft have been known to have extra food and stocks kept aboard to maximize every space on the ship.
+
+Crews living onboard aside from 12 Officer Quarters, 5 Standard Crew Quarters, remain in Steerage.
+
+The Bug-Eye while operating over worlds it's surveying, uses it's advanced Imagers to maximize mapping of a target's infrastructure and support Special Ops teams on the ground.
+
+====<u>Weapon Placement</u>====
+*;NOSE - : 1 x ER PPC <br>2 x Tele-Operated Killer Whale Capital Missile Launchers (30 Killer Whale Missiles)<br> 2 x Laser Anti-Missile System
+
+*;Front Right & Left (side) (per each firing arc) - : 1 x ER Large Laser
+
+*;AFT - : 1 x AC/20 Autocannon (30 Shots) <br> 2 x Laser Anti-Missile System
+
+----
+====<u>Additional Equipment</u>====
+*[[LF Battery]] - Allows for second jump when charged.
+*1 x Satellite Imager (High-Resolution Imager)
+*1 x Satellite Imager (Look-Down Radar)
+*1 x Naval Comm-Scanner Suite (Large)
+*1 x Satellite Imager (Infrared Imager)
+
+==<u>Cargo</u>==
+*Bay 1: Battle Armor (CS) (6) - 1 Door
+*Bay 2: ARTS Small Craft (2) - 2 Doors        
+*Bay 3: Cargo (1168.5 tons Cargo Capacity) with 1 door
+----
+*<u>Wiki Note:</u>: This ship stealth capacities is handled by unique Design Quirk. Please see Capital Armor Stealth in Design Quirks
+
+===<u>Design Quirks</u>===
+*Capital Stealth Armor (See below)
+*Improved Communications
+*Accurate Weapon (Tele-Operated Capital Missile Launcher Bay) 
+*Unstreamline
+*Prototype
+*Difficult to Maintain (Capital Stealth Armor)
+) 
+;*Capital Stealth Armor (Design Quirk - Positive) : Unique Word of Blake invention based on the development of the Vehicle Stealth Armor scaled up. While Active, a ship equipped with this armor (based on Lamellor Ferro-Carbide) will make dedication at ranges difficult. SRV (+1), MRV, (+2) LRV (+3), ERV (Impossible). This device must have active Naval Suite to operate. Should this device be destroyed, Capital Stealth Armor ability to make it difficult to target is negated. Only passive armor protection will be uneffected. Due to it's nature, the cost maintaining this device is high, Points: 4 obtain, but creates Difficult to Maintain (Design Quirk) 4.  Only Elite Word of Blake techs may negate this difficulty.
+
+
+----
+==<u>Technical Information</u>==
+'''Tech Rating / Availability''': F/X-X-E-F<br>
+'''Total Cost''': 6,759,846,600 C-bills<br>
+'''Battle Value''': 5,581
+
+==<u>Variants</u>==
+*; ''Bug-Eye II'' : Recreation of the original Bug-Eye, maintaining storage. Used early version of the Capital Stealth Armor, Prototype Capital Stealth Armor with capacities +0/+1/+2.  Design had no capital weaponry, larger Special Ops crew, however the design was not satisfied, only prototype scrapped.
+
+==<u>Download Links</u>==
+*[https://drive.google.com/file/d/13xakC0OsLpFxqTw6qiTMBxUCNJSjW_CL/view?usp=drive_link Bug-Eye III Class Surveillance Ship 2806 - MegaMek File]
+*[https://drive.google.com/file/d/1nDOVZ786uJZgWaoywH0M7X0qbIzZHKgB/view?usp=drive_link Bug-Eye III Class Surveillance Ship 2806 - Record Sheet]
+
+==<u>Notes</u>==
+
+*'''Image Note''' - The ''Bug-Eye III'' Class Surveillance Ship's image was a computer generated image which was re-arranged / composite with other CGI images.
+
+==<u>Bibliography</u>==
+* ''[[:Category:Iron Father Series|Iron Father Series]]'' (AU)
+
+==<u>References</u>==
+<references/>
+[[Category:Works by shopsmart|Bug-Eye III Class Surveillance Ship]]
+[[Category:Iron Father Series|Bug-Eye III Class Surveillance Ship]]
+[[Category:Small WarShips|Bug-Eye III Class Surveillance Ship]]
+[[Category:WarShipsCustom|Bug-Eye III Class Surveillance Ship]]

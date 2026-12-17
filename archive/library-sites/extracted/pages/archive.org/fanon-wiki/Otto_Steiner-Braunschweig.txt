@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Otto_Steiner-Braunschweig
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2024-08-23T06:01:54Z)
+TITLE: Otto Steiner-Braunschweig
+
+{{InfoBoxCharacter
+|image1=
+|caption1=
+|title1=Otto Steiner-Braunschweig
+|aliases=
+|age=
+|date_of_birth=23 March, 2963
+|died=30 April, 3020
+|homeworld=Verneigung
+|relatives=Helga Steiner-Braunschweig <small>(spouse, née Steiner)</small>
+|gender=Male
+|phenotype=
+|height=
+|weight=
+|eye_color=
+|hair_color=Blonde
+|profession=
+|political_affiliations=*{{Sarna|Lyran_Commonwealth|Lyran Commonwealth}}
+**{{Sarna|Tamar_Pact|Tamar Pact}}
+**House Steiner-Braunschweig
+|organization=
+|unit=
+|formation=
+|position/rank={{Sarna|Nobility#Lyran_Commonwealth/Alliance|Duke}} of Verneigung
+|tactical_callsign=
+|personal_callsign=
+|mech/vehicle={{Sarna|Zeus|ZEU-5S ''Zeus''}} "Götterdämmerung"
+|mrbc_career_rating=
+}}
+'''Duke Otto Steiner-Braunschweig (von Verneigung)''' was a {{Sarna|Lyran_Commonwealth|Lyran}} {{Sarna|Nobility|nobleman}} and the ruler of the small merchant hub world of Verneigung in the {{Sarna|Tamar_Pact|Tamar Pact}}, on the Lyran border with the {{Sarna|Draconis_Combine|Draconis Combine}}. A member of the Lyran Commonwealth's ruling {{Sarna|House_Steiner|Steiner family}} and distant relative of the {{Sarna|Archon_of_the_Lyran_Commonwealth|Archon}} by marriage to his wife Helga, Duke Steiner-Braunschweig was the patriarch of the cadet branch House Steiner-Braunschweig.
+
+In 3020, {{Sarna|Lyran_Intelligence_Corps|Lyran intellgence}} discovered that Duke Steiner-Braunschweig had been allowing Kuritan intelligence access to restricted data and locations on Verneigung and other worlds nearby, in exchange for data on the location of {{Sarna|Star_League_Defense_Force|SLDF}} caches in the coreward {{Sarna|Periphery}}. In response the Lyrans hired a {{Sarna|Mercenary|mercenary}} company, [[Crowe's Bloody Buccaneers]], to kill the traitorous Duke as he attempted to flee Verneigung.
+
+In truth, the Duke had been set up by {{Sarna|ROM}} agents operating within both Lyran Intelligence and the Kuritan {{Sarna|Internal_Security_Force|Internal Security Force}}. Obsessed with expanding a personal collection of rare and extinct {{Sarna|BattleMech|BattleMechs}}, Steiner-Braunschweig had been tracking the activities of {{Sarna|ComStar|ComStar's}} {{Sarna|Explorer_Corps_(ComStar)|Explorer Corps}}, and was subsequently marked for assassination by Verneigung's local {{Sarna|Precentor}}.
+
+After his death, rule over Verneigung was taken over by his widow, Helga Steiner, who would drop the surname of her late disgraced husband.
+
+==Trivia==
+*The Duke is named for <span style="plainlinks">[https://gineipaedia.com/wiki/Otho_von_Braunschweig Otho von Braunschweig]</span>, the incompetent leader of the short-lived Lippstadt League in the Japanese space epic ''[[wikipedia:Legend of the Galactic Heroes|Legend of the Galactic Heroes]]''.
+[[Category:Characters]]
+[[Category:Anonymous ONI agent]]

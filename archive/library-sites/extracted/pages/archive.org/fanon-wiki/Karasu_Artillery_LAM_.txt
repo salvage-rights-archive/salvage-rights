@@ -1,0 +1,37 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Karasu_(Artillery_LAM)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2015-02-04T18:44:00Z)
+TITLE: Karasu (Artillery LAM)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| name = Karasu (Raven)
+| designer = 
+| manufacturer = ???
+| model = LAM
+| class = Medium
+| cost = 9,592,175
+| mass = 55 tons
+| chassis = Standard
+| armor = Standard 11 tons
+| engine = 165 XL
+| speed = 3/5/4
+| jumpjets = Improved
+| armament = 1x Arrow IV w/ 5 tons of Ammo
+
+1x C3 Slave
+| BV (1.0) = 740
+| BV (2.0) = ???
+}}
+
+==Description==
+
+Simply put, it is a [[LAM]] that can launch Arrow 4 Missiles. It can land to avoid Anti-Air Fighters, or take off to avoid more direct combat oriented BattleMechs. It can also get to places fast to deploy its Arrow 4s, either for fire support (note: being linked to a [[Draconis Combo]] gives this 'Mech some serious fire support capabilities) or to bombard fixed positions. It is vulnerable when facing a group of faster opponents so must be guarded. Keep it near the ''[[Shikoku]]'' and ''[[Kitsune]]'' when things get rough.
+
+It is especially good for a C3 network of 'Mechs. And it can also use standard munitions to take out immobile targets.
+
+==Armament==
+
+1x Arrow IV Launcher (LT/LA) w/ 5 tons of ammo.
+
+1x C3 Slave.
+[[Category:BattleMechsCustom|{{PAGENAME}}]]

@@ -1,0 +1,96 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Victor_Assault_OmniMech_(TFSR)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2022-12-11T05:36:15Z)
+TITLE: Victor Assault OmniMech (TFSR)
+
+{{InfoBoxBattleMechCustom
+| image = [[File:Victor Assault Mech (Red Raiders - MWO Style).jpg|250 px]]
+| name = <u>''Victor'' Assault OmniMech</u>
+| designer = Outsider7724
+| manufacturer = New Independence Weaponry (Quentin)<br>Tao Mechworks (Styk)
+| year of production = 3071<br>Alternate Jihad Era
+| model = VTR-O
+| class = Assault OmniMech
+| mass = 80 tons
+| chassis = Modified Alshain Class 920<br>OmniMech-[[Endo Steel]]
+| armor = Durallex Heavy Armor<br><u>'''Armor Layout'''</u><br> <u>Head</u>: 9<br> <u>Center (Rear)</u>: 33/10<br> <u>R/L Torso (Rear)</u> 25/7<br> <u>R/L Arm</u>: 20<br> <u>R/L Leg</u>: 28<br>
+| engine = [[Fusion Engine|260-Rated Fusion Engine]]<br>10 [[Double Heat Sinks]]
+| speed = 46 km/h Walk <br>64 km/h (Run)
+| jumpjets = 
+| armament = <u>Prime Configuration</u>
+*x1 [[Gauss Rifle]]
+*x3 [[ER Medium Lasers]]
+| BV (1.0) = 
+| BV (2.0) = 2,097 (Prime Config)
+}}
+
+==<u>Description</u>==
+The ''Victor'' is a flexible Assault [[OmniMech]] built May 3070 at the direction of [[First Prince]] Victor Steiner-Davion of the Federated Suns.
+Nicknamed ''Victor-O'', the OmniMech was part of series of conversions of standard or classic BattleMechs re-imaged into modular designs.
+
+Development of the 'Mech began in June of 3070, which began 13 month development/design process until it's trials in May 3071.<ref>[[FSRB_Chpt_200#Developments_in_Industry|Federated Suns Reborn Chapter 200, Developments in Industry]], entry notes 'mech age by May 3070 and when development began.</ref>  However, initial trials showed issues with ammunition feeds to the right arm's main weapon.  It won't not be until September that design would over come these issues with the second prototype.<ref>[[FSRB_Chpt_212#Developments_in_Industry|Federated Suns Reborn Chapter 200, Developments in Industry]], entry notes 'mech age by May 3070 and when development began.</ref>
+
+The ''Victor-O'' was designed as team leader design, utilizing C3 Computer technology to support other units sporting C3. 
+
+-----
+*<u>Wiki Note</u>:  The ''Victor-O'' was originally fluff was conceived originally by [[:category:Works by Billy Boy Mark II|Billy Boy Mark II]] for his fan story ''[[The Federated Suns Reborn]]'' in it's unique Alternate Universe. The ''Victor-O'' was stated out by Outsider7724 based on Billy Boy Mark II's design aspirations.  
+
+-----
+===<u>Deployment</u>===
+The ''Victor-O'' was built as part efforts to bolster the ranks of the army of the reborn [[Federated Suns]] and it was deployed throughout the Armed Federated Suns Forces by February 3072<ref>[[FSRB_Chpt_242|Chapter 242, February 3072]], 3rd Ceti Rangars officers discusses the Victor OmniMech</ref><br>
+
+-----
+
+==<u>Armament and Equipment</u>==
+Powered by a GM 320 Rated Fusion Engine on a modified Alshain Endosteel frame. The ''Victor-O'' while retains the original design's speed and power plant, the standard Fusion Engine and Endo-steel structure in particular. The older layout allows for better odds of survival verse using Extra Light Fusion Engine. The Assault OmniMech is protected by 13 tons of Durallex Heavy standard armor.<br>
+The design has a 33.5 Ton [[OmniPod]] capacity.
+
+;<u>Primary Configuration</u> : Generalist in design, the ''Victor-O's'' main gun comes in form of a long range Gauss Rifle mounted in the OmniMech's right arm.  It's secondary weaponry, are three Extended Range Medium Lasers split between the design's side torsos, two right torso, one in the left. A [[Targeting Computer]] is added to improve the accuracy of onboard weapons. Four standard [[Jump Jets]] in OmniPods are fitted in to legs to return the 'Mech to give it the same tactical movement as the original design.
+<u>Ammunition</u>: The Prime carries 3 tons of Gauss Rifle reloads in the right torso OmniPods.<br>
+
+Addition to it's weaponry, the ''Victor-O'' is fitted out Guardian ECM and C3 Computer [Slave] to link to other C3 Network computers.<br>
+
+===<u>Alternate Configurations</u>===
+*;<u>Alternate Configuration A</u> : The Alpha is intended to be a Command 'Mech, housing C3 Master Computer for Lance size formation. Not intended to close-in on enemy force, the 'Mech's weaponry features three right arm actuator [[ER Large Lasers]], with pair of [[Medium Lasers]] in the right torso, and [[flamer]] for some protection from infantry mounted in the head. Like all C3 equiped 'Mechs, this configuration retain's the Prime's ECM Suite. BV (2.0) = 1,811, Cost: 14,711,775 C-bills<br>
+
+*;<u>Alternate Configuration B</u> : A Close-Quarters combatant configuration which harkens back to the original VTR-9B, sporting right arm mounted Pontiac 100 Autocannon/20. Supporting the 'Mech at longer ranges includes a left arm single ER Large Laser and ER Medium. While having second ER Medium Laser in the head. The Design feature four additional double rated heat sinks.  CASE is mounted in the right torso to prevent the Autocannon's 4 tons of ammunition explosion to cascading rest of the 'Mech. BV (2.0) = 1,759,  Cost: 11,040,900 C-bills<br>
+
+*;<u>Alternate Configuration C</u> : Sniper Configuration, the 'Mech sports three [[Targeting Computer]] guided Extended-Range Larger Lasers right arm, with single Flamer in the left torso. The Configuration has C3 Slave in the head and six additional Double Heat Sinks. (2.0) = 1,559 Cost: 15,304,000 C-bills<br>
+
+*;<u>Alternate Configuration D</u> : Mix-Range Fighter, the D Configuration is fitted with single [[Heavy PPC]] in the right arm, and two ER Medium Lasers split between Right Arm and the Left Torso.  For close range combat, the Victor has a Mech scaled Sword.  To allow the design to close with the enemy, a Pod-mounted [[MASC]] is fitted to the engine for short bursts of speed. (2.0) = 1,840 Cost: 13,808,400 C-bills<br>
+
+==<u>Technical Notes</u>==
+*Total Cost: 9,299,400 C-bill (Base Line Chassis) - 11,774,400 C-bills (Prime) 
+*Battle Value: 1,001 (Base Line - No Weapons) 2,097 (Prime) BV2<br>
+*Tech Rating: E/X-X-E-D
+
+==Notes==
+
+==<u>External Links</u>==
+----
+*[https://drive.google.com/file/d/1YaC8BecjTRocsFxMhP6oo8-aXXWrGt5-/view?usp=share_link PDF Record Sheet for ''Victor-O Prime'']
+*[https://drive.google.com/file/d/16VTgt7Gart42E9-XJ93pgaUA0oAPojhh/view?usp=share_link MegaMek File for the ''Victor-O Prime'']
+----
+*[https://drive.google.com/file/d/1B_0pxq4cYDsrhWaUSrpRDdJXUR2BZGdg/view?usp=share_link PDF Record Sheet for ''Victor-O A'']
+*[https://drive.google.com/file/d/1PwSWH86EkdOKaB2O0PhDmZ040fl1tVsV/view?usp=share_link MegaMek File for the ''Victor-O A'']
+----
+*[https://drive.google.com/file/d/1UjmNmUxIKVub5d_ktY_temUY4Ap5wjVO/view?usp=share_link PDF Record Sheet for ''Victor-O B'']
+*[https://drive.google.com/file/d/1gEWssugSWpGQEuLEsmiw0bFydvXVlOu8/view?usp=share_link MegaMek File for the ''Victor-O B'']
+----
+*[https://drive.google.com/file/d/11-e3ZZIuhM2MesBqWagzH8YAxNjxb4eD/view?usp=share_link PDF Record Sheet for ''Victor-O C'']
+*[https://drive.google.com/file/d/1CJ2JvotgSj9-aZLvlFfeMOe0_e0CCUap/view?usp=share_link MegaMek File for the ''Victor-O C'']
+----
+*[https://drive.google.com/file/d/1gRCZCAmztHRnY2iReYd5axdYhGZtF7xE/view?usp=share_link PDF Record Sheet for ''Victor-O D'']
+*[https://drive.google.com/file/d/1u6gd_18jyl4_87RELUaKgg9yoGWIV0re/view?usp=share_link MegaMek File for the ''Victor-O D'']
+----
+
+==References==
+<references/>
+
+== Bibliography ==
+* ''[[The Federated Suns Reborn]]''
+
+[[Category:Works by Billy Boy Mark II|AVictor, VTR-O]]
+[[Category:Works by Outsider7724|Victor, VTR-O]]
+[[Category:BattleMechsCustom|Victor, VTR-O]]
+[[Category:The Federated Suns Reborn AU|Victor, VTR-O]]
+[[Category:OmniMechs|Victor, VTR-O]]

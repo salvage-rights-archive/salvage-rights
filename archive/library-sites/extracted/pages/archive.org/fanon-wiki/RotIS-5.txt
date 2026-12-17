@@ -1,0 +1,541 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/RotIS-5
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-01T20:59:09Z)
+TITLE: RotIS-5
+
+[[File:Raiders of the Inner Sphere (Cover Art).png|frameless|right|350px|link=Raiders of the Inner Sphere]]
+==<u>[[Raiders of the Inner Sphere]]<br> - Chapter 5 - </u><br><br>'''''Haven Remade'''''==
+'''<<[[RotIS-4|Previous Chapter]]''' - <u>[[Raiders_of_the_Inner_Sphere#Chapters|Return to Story Index]]</u> - '''[[RotIS-6|Next Chapter]]>>'''<br>
+
+'''''LosTech''', the portmanteau of Lost and Tech(nology), has become the catch-all term for the multitude of technologies, inventions, and knowledge that have been lost in not only the Succession Wars, but the Star League Civil War as well. During the Succession Wars, the only remnants of LosTech were what factories still remained, the relics still in the hands of the Great Houses and museums, and the contents of Star League Caches, still hidden throughout the Inner Sphere and the Periphery. So catastrophic was the lost knowledge, that entire worlds, even when not put to the sword, were lost as the lifegiving technologies of the Star League failed and no replacement could be found. And since the end of the Second Succession War, when the depth of what was lost was finally realized, efforts have been constantly underway to recover these lost treasures.'' 
+ 
+''Yet, when the time came that technologies once thought lost began to return, it was not from a Star League cache, or Inner Sphere scientists rediscovering the secrets to their production, but from beyond the Deep Periphery. A place long considered to be the home of barbaric societies and those who fell long behind the Inner Sphere. A belief which was shattered entirely by the Terrans and their technological prowess.''
+ 
+''They brought with the technologies not only comparable to the Star League at its height, but those that were radically different and entirely beyond. It would be this technological bounty, and the forgotten world of Dumassas, where humanity would begin the long climb to the summit it had fallen from, and climb higher forever more.''
+ 
+''And it was my humbling honor to have not only borne witness to it, but to have been a critical part of the Terran-Dumassas Agreement. Not just as a Governess, but as a mother, knowing that for once, I knew my children would be able to ascend to greater heights than I had. ''
+ 
+'''-Excerpt from Public Broadcast on Dumassas by Former Governess of Dumassas'''- ''Victoria Nica, 3050, March 6th.''  
+ 
+''"You know, way back when we first got thrown out to planet dumbass, I ain't gonna lie, old Tychus Findlay was shitting himself a little bit. See, old Mengsk, that's the 'evil emperor' back home, turned my suit into a prison. Supposed to kill me on his say so, so when that alien crap brought us here, I thought I was dead. Course, I wasn't, and finally managed to peel the damn thing off me.'' 
+ 
+''Kids, listen to your parents when they tell you to take your bath. You don't know how good it feels to be clean after being able to wash for months. I swear, I think by the time I got out, the water was turning black! HAHAHAHA-Oh, sorry kids, boss mans yelling at me, says I shouldn't be saying that kind of stuff, heh.''
+ 
+''Now, where was I? Oh yeah, course after we showed up, upstanding citizen that I am, seeing planet Dumbass being attacked by pirates, well, I couldn't exactly let that stand could I? So there I was, dropping down from the dropship, wait, you kids call them dropshuttles. Whatever, so I drop down with my old chaingun, headed up to the manor, and then I kicked down the door and let her rip. Turned them all into swiss cheese! Ha!''
+
+''You know, after fighting Confederates, the Dominion, them spooky Protoss, and nasty-ass Zerg, it was disappointing how easy everything was. Anything short of a needle gun or a cannon ain't busting through CMC, y'know?''
+
+'''<<Muffled yells can be heard off-camera>>'''
+
+''Calm your britches! Fine, I'll start moving onto the interesting stuff. Was a long time before we got into a fight with someone other than pirates. You know, I wasn't always an upstanding citizen. Once upon a time I was a bandit, robbing trains, banks, and armored convoys. Yessir, ol'Tychus was a proper outlaw. Jimmy and me, was must have robbed just about every bank there was in the Sector, yeah, good times. But we never kidnapped anyone, or stole the food from their tables, only things I ever stole was money, booze, and ammo. These pirates, fighting them felt good. For once I could shoot people and actually feel better for doing it. I only ever done one noble thing in my life before that, and that was when I took the rap for both Jimmy and me. Tychus Findlay; bane of pirates, and liberator.'' 
+ 
+''Wasn't too long after that, I thought about what I should do for myself, then someone told me about Solaris, and well, you know me. I had to come and check it out. Figures that after I left all of the action would come to Planet Dumbass.'' 
+ 
+'''-Excerpt from an interview with Tychus Findlay. Solaris Grand Champion. (Retired.)'''
+ 
+''"You foolish Immortal Warrior! None can ever withstand the Claws of the Dragon!" Someone who could not look more Draconis Combine if they tried laughed up at the heroic Lyran hero. "The Dragon's Rain shall come and wash away all our deaths with fire!"''
+ 
+''"What do you mean?" The Immortal warrior, shirt hanging off his body fetchingly due to a previous explosion, "Tell me you snake scum, what do you mean!"''
+
+''It is at this point the roar of an ASF's engine becomes audible. The Draconis warrior clad in a kimono underneath combat armor laughed again, "WE SHALL ALL DIE IN DRAGONFIRE! FOR THE GLORY OF THE DRAGON!"''
+ 
+''The Immortal warrior slugged him in the face, knocking the foul DCMS spy out cold. "We need to get moving, that could be here any second and I do not want to be in the blast radius."''
+ 
+''The Immortal Warriors' Stalwart Companion, the Solaris champion and hero of the Commonwealth Tykus Finelay mused at the cunning Immortal Warrior's words. "Ya know, I'm not so sure about."''
+ 
+''Clad in the finest Battle Armor the Lyran Commonwealth could provide for a fight like this, Inner Sphere Standard Battle Armor, the burly merc walked over to a Davionist Blackjack the Immortal Warrior had downed earlier in the scene by cleverly exploiting it's habit of dropping armor plates and throwing a satchel charge into it's interior for a phenomenal explosion.''
+ 
+''"Tykus! We need to leave! That Angel Fighter… is carrying a Nuke!"''
+ 
+''"Well, you know what they say…" Tykus Finelay of Tykus' Troublemakers mused, reaching down and putting hands on the Blackjack's AC/2. He then, with the power only found in Lyran manufacturing and drawing strength from his friend, the Immortal Warrior, ripped the Class 2 Autocannon from it's mounting and held it up to the sky. "Never send an angel…"''
+ 
+''The AC/2 roared and it's cassette of flak rounds flew through the sky, the ASF was shredded with the last thing it's pilot (wearing nothing but a DCMS pilot's gi and kamikaze headband) saw was a single shell coming directly for it's cockpit, "...To do a devil's job."''
+ 
+''The fighter spiraled off into the distance, crashing with the double flash of a nuclear explosion as the Draconis bomb detonated prematurely.''
+ 
+''Tykus Finelay held his cigar up into the air and a split second later, the blast wave hit, the hot air lighting the tip and with contemptuous ease, he brought the lit cigar to his mouth and took a drag.''
+ 
+'''-Excerpt From the Novelization of the mid-season special "The Immortal Warrior And Tykus' Troublemakers. Pulled from syndication for a time due to legal worries about gaining permission for the Solaris Champion's likeness, but later conversations and, quoted, "They had me rip a mech gun off a mech and shoulder fire it, of course I'm supportive of that showing!" reversed these fears and it became one of the most popular episodes until "The Immortal Warrior and Operation Birddog" was released.''' 
+
+''Terran Manufacturing, specifically their capacity of in-fielding manufacturing, is quite literally, virtually second to none. This includes the Star League at their height, with the sole exception being the Newgrange-class Yardship, and even then, the Terrans outshine this technological marvel of Star League engineering. While the Terrans possess what many consider to be the norm for manufacturing, with their factories and refineries, matching, and some argue, even surpassing the Star League's automated factory lines, it is their in-field capability that they possess no equal. Every Terran military base is designed, from doctrine, to facility, to logistics, to be able to manufacture, supply, maintain, and repair its forces, with the primary limitations being personnel and resources.'' 
+ 
+''From the Command Center, which processes raw resources into usable feed-stock, to the Barracks, Factories, and Starports, which all manufacture the tools and machines of war for the Terran armed forces, a Terran force can quickly expand from a simple outpost into a full-fledged army group in a matter of weeks. Complete with infantry, mech, and tank regiments, along with VTOL and aerospace assets. Tanks can and have quite literally rolled out of factories, two at a time, and were engaged in combat not thirty-seconds after.'' 
+ 
+''This capacity is not restricted to their military forces, rather, it is a ubiquitous part of Terran civilization. The same technologies that can see a Forward Operating Base established in days or weeks, can also be used to establish a new colony within the same time frame. The Command Center produces both feed-stock and pre-fabricated parts, with Barracks and Factories producing more complex equipment that a colony may need.'' 
+ 
+''All of this is backed by what many consider to be one of the Cornerstones of Terran industry; the humble Space Construction Vehicle, or SCV. This IndustrialMech is capable of constructing these structures, virtually alone so long as they possess the sufficient materials.''
+ 
+''That this level of power projection and escalation, which was perhaps a dream of the Star League,  was achieved not by the Terran Hegemony, but by the outcasts and prisoners of the defunct Terran Alliance, beggared belief. So much so, that every polity which encountered the Terrans did not believe, not until they themselves bore witness to it. Whether it be as observers, or as foes.''
+ 
+'''-Excerpt from Terran Manufacturing, and its Impact upon the Inner Sphere.''' - ''NAIS Publishing, 3048 (Mandatory Reading for all NAIS students and staff, and AFFS Officers above the rank of Captain, by order of First Prince Hanse Davion, 3048. Citing; "There cannot be a repeat of the Crucis March Incident."''
+
+------
+===<u>Chapter 5-1</u>===
+'''Presidential Manor'''<br>'''State Room'''<br>
+'''New Keyes City'''<br>
+'''Dumassas, Independent Periphery World'''<br>
+'''July 14th, 3018'''<br>
+
+Governess Victoria Nica was the picture of prim nobility, prim and proper, in a fashionable if practical dress that allowed its wearer to run and dump the garnishment on demand. At least on the surface. Internally was a different story, cackling madly in disbelief. All because of the individuals before her, and what they had just offered. To her credit, not an iota of this was expressed on her face. "I believe this is going to be a recurring phrase when I am speaking with your people, but could you please repeat that? Such an offer is, if you'll pardon my being blunt, entirely fantastical and beyond belief."
+ 
+In the state room, the governess was joined not just by her usual guards, but four individuals from the Raiders, or as they had clarified, Terrans. A surprise but one easily explained away as simply a replacement term for human. To be a Terran, was to be a human, in the most simplest terms. Their ancestors had been part colonial expedition, part penal colony. Launched by the [[Terran Alliance]], though they hadn't known the name, their colony fleet had arrived more than fifty thousand light years from Terra. The colonists, having been selected from a diverse array of people, and from a time where the nations of Terra still held sway over one's identity, it was decided they would simply refer to themselves, not by their old allegiances, but as Terrans. Victoria had told them of the potential confusion that may arise from such appellation, and the preconception of being wealthy. Even now, [[Terra]] was one of the richest worlds, being the cradle of humanity, and the capital world of [[ComStar]].
+ 
+Returning to the five, they could not have been more diverse, professionally speaking, if they had tried. Mr. Raynor had joined them again, sans armor, and in a simple shirt and vest, if with a rather large holster and accompanying revolver. To his right was a Mr. Matthew Horner, in a rather impressive looking dress uniform, though lacking in any ribbons or medals. Mr. Raynor's Second-in-Command, and an accomplished commander in his own right, according to Raynor.
+
+Standing behind all of them, and sticking out more than a ''Charger'' in an [[Assault Lance]], was Mr. Tychus Findlay, still in his power armor, and the one who had kicked down her terrace door.
+ 
+Further to the right was the most terrifying looking, yet oddly warm of the individuals, a massive hulk of a man, squatter than his compatriots. His left arm was replaced with an industrial looking claw-wrench combination. Yet when he had introduced himself as the ''Hyperion's'', and by extension the ''Raiders' '', Chief Engineer, it had been with such a friendly tone, Victoria was reminded of her grandfather before he passed. Though she had to admit she felt a mote of irritation at his oil-stained clothing rubbing against the felt-lined chair.
+ 
+Then there was the most out of place individual; Dr. Ariel Hansen. Dressed in a simple outfit overlaid with a lab coat, the doctor was a stark contrast to all her peers, yet was perhaps the second most important here. According to the doctor's own statements, she could be considered the leader of the civilians among the Raiders, and was an exceptional doctor across several disciplines in her own right! While both were of considerable interest to the Governess, the former was what held her attention. Especially because of what had just been proposed.
+ 
+"Of course, Governess Victoria. Our proposal is for my people to settle the area around the Hub, and expand outward from there. We also request to be provided with local knowledge, information, education, and any technical information you are willing to share, along with providing access to supplies and loans as needed. The supplies, of course, being paid for, either in trade goods, services, or other payment. We would also be granted mining rights to the rest of the system, and in exchange, return ten percent of all resources mined as either processed material or profits, whichever is requested.
+ 
+In exchange, my people are willing to open our manufacturing capacity to your people. So long as they are provided with the materials needed, whether it be as scrap or raw materials, for the manufacturing process, and the blueprints needed. In addition my people will begin working on the reclamation of the irradiated zones, starting from those closest to the city and Hub and expanding outward. In addition to this, my people are willing to provide structures, along with the training and education to maintain them, to your people entirely. Further expanding on education, your people would be allowed access to our medical knowledge, and some of our technical knowledge.
+ 
+Additionally, I propose a joint project between our peoples; the construction of a new starport to both Inner Sphere and my people's standards, one outside of the Hub itself, to expand the facilities, and as an experiment of both our people's knowledge and expertise.
+ 
+This is what I offer for my people to be allowed to settle on your world, governess." As the doctor finished, Victoria was in abject, if well concealed, shock. The terms that the doctor was offering were utterly ridiculous, and if real, not something she could reject. The medical and technical knowledge alone was something that she expected to need to negotiate for, not be freely offered right away! Then there were the mining rights and reclamation offers.
+ 
+Her people had no issue with supplying themselves with the metals and minerals needed for their remaining factories or for their needs, but it was far short of allowing for any grand projects. Several of the mines established during the [[Star League]] were still rich in ores and minerals. The primary issue being that they lacked the means to extract it efficiently and process the ore in large quantities. Most of the ores and minerals extracted went straight towards ammunition production, and maintaining the city itself.
+ 
+Any expansion to the city was materially expensive, and between the ammunition, the maintenance and repairs of the city, and needing to maintain the militia, meant it was difficult at the minimum. Not to mention the irradiated zones around her city that made expansion all the more difficult, but with the doctor's offer…she said it so matter of factly as though it wasn't an issue in the least. The offer was incredibly generous, in fact it was too generous. Dumassas had everything to gain from this deal, and in her view, was one-sidedly well in her favor. Regardless of the unspoken fact that if Dumassas were to become a new home to these people, her world and people would gain the attention of all Five of the Great Houses. Possibly even becoming a battleground as contested as Hesperus II! Yet, even with that dark shadow hanging over the deal, Victoria knew she would be a fool on par with Richard Cameron, the Second if she were to turn them down! Then there was the other aspect she had noticed.
+
+"Your offer is very generous, doctor, more so than I could ever believe was possible, and I have no issues with the terms as they are. The finer details can be discussed in depth later, but I do have some reservations, and some questions, if you do not mind?"
+
+"Of course, Governess Victoria." Doctor Hansen gave a slight nod. "What are your concerns?"
+ 
+"For starters, I wish to know why you refer to your offer as your people, not we? I had assumed that you were part of Mr. Raynor's organization? Is that not the case?"
+ 
+The doctor shook her head, "Not at all, my people are under the protection of James, but we are independent colonists. My people, including myself, are all colonists who left or were abandoned by our governments, and more recently, were joined by political prisoners of the Terran Dominion. I was chosen as leader of my people, though not by my choice, you understand."
+ 
+"Good leaders rarely are those that sought power, Doctor. I have many more questions but most can wait until later. Though, I must ask then, just how many people are you looking to settle on Dumassas? And why are you choosing to settle here, near my city? With such generous terms, no less. Considering your origins, which you just informed me of, your people do not seem like they would be willing to fall under my authority. And there is the rest of the planet upon which you could have chosen as your new home, or any world beyond mine."
+ 
+"That is correct, Ma'am. My people would remain independent, but we will uphold our agreements. I do not believe we can trust any government to have authority over us without our being part of it." When the governess nodded in understanding, Hansen continued, "In terms of people, with the recently liberated prisoners, there are approximately two hundred thousand individuals we are looking to settle."
+ 
+Victoria's mind boggled at the number. Two hundred thousand people, looking to settle on her world. While it wasn't a large number compared to a planetary population on most worlds, and even here there were still many times that, it was that they would be settling all at the same time that was incredible. Yet they would also be independent, and taking the brief history of their Terran Dominion and Confederacy, it was little wonder they would remain so.
+ 
+The governess nodded, prompting the doctor to continue. "As for our reasons for settling on your world, in simple terms, my people are tired, governess. I am tired. My people have been on the run for months, trying to find a new home to settle, and each time we came with a hair's breadth of annihilation, were it not for the ''Raiders''. Now we have found a world that is far away from the horrors of our home sector. While you do have your own problems with the pirates and this Succession War, it is a far cry from what my people have endured." The doctor sighed, "This is perhaps the best opportunity my people have had to find safety and possibly a permanent home. However, it is not as generous as you may believe. My people will need much in the way of supplies, and our needs will likely tax your city until we can begin to establish ourselves."
+ 
+"But your technology, once word of your people's existence spreads-" The governess's words died in her throat as the Doctor's gaze locked with hers, Hansen's eyes burning with an intensity the governess had never seen before.
+ 
+"I know what my people will face settling here, Governess. And what the scavengers and so-called Lords will seek. My people have suffered enough, all of them. If any try to threaten the lives we build here, they will find no quarter."
+
+----
+===<u>Chapter 5-2</u>===
+<br>
+Raynor stepped forward, placing a hand on Ariel's arm. "I think she understands, Ariel." The doctor leaned back into her chair, allowing the commander to proverbial step forth. "And that leads to my proposal. My boys and girls all intend to head back home if and when we can. We had some unfinished business when we misjumped. But until that time, we need somewhere we can rest and resupply."
+ 
+"And you wish for Dumassas to be that world. I must be frank, Mr. Raynor, with your possession of nine warships, even if only three of them have any worthwhile combat capability, I would find it difficult to reject any kind of arrangement. Though unlike anyone else, I believe you will be fair. What is your offer?"
+ 
+"The ''Raiders'' will make this our primary world, so we'll be dedicating people and resources to protecting the planet, and all the people on it. Including establishing a permanent base and manufacturing center, to maintain and expand our standing forces. The main thing we're asking from you, Governess, is just the allowance, and some cooperation as we get my people settled." The terms of the offer had been discussed thoroughly and in-depth, both among the ''Raiders'' and the civilian fleet before this meeting. The general consensus by both parties had been that Dumassas would be their best hope for the short-term, and possible long-term future. In a worst case scenario, the Terrans were hopeful that they would be in a position to once again leave their home for greener pastures.
+ 
+"So we would be entirely reliant on your protection then?"
+ 
+"For a while, but I'm willing to make sure your people, and Ariel's, can protect yourselves if my people and I ever find a way home. There are a lot of folk counting us back home, and a lot of lives are counting on us. This includes the knowledge so you can expand your defenses as needed. Matt can explain better."
+ 
+Horner rose from his chair, clearing his throat before starting: "To start with, we'll be building a series of advanced warning systems, both planetside and beyond orbit. They will be backed up by a number of anti-orbital defenses, coordinated by a Planetary Fortress. While the ''Raiders'' will be the primary operators, we will be training both your people and Ariel's in their operation and all other aspects. Furthermore, we will begin assessing the viability of establishing an orbital platform in geo-synchrous orbit, for additional defenses and shipyards for our battlecruisers. Though the latter will not be for some time due to the resources demanded for such an endeavor." Horner noted that the Governess, who thus far had managed to maintain an outwardly calm demeanor, was now openly slack-jawed. "We are also willing to provide additional tools and resources to augment your planetary forces and defenses otherwise, though I must state that our top of the line gear will not be on the table, as will certain other technologies. In regards to the Salvage," Victoria listened intently, wondering just how much they would take. "The ''Raiders'' will take the following: the two ''Blackjack'' mechs, one of the ruined ''Locusts'', the ruined ''Commando'', and the ''Union''-class dropship. Along with what spare parts and munitions already stocked onboard the dropships compatible with them."
+[[File:Mule Cargo DropShip (Loading Cargo at spaceport - Dana Knutson version).png|thumb|''Mule'' Class Cargo DropShip]]
+The look on Victoria's face all but proclaimed that the Raider's take was significantly less salvage than she was expecting. That left her with the bulk of the salvage, including the operational salvage, two of the dropships, and the jumpships. Between the ''Mule'' for cargo and the ''Leopard'' to provide escort, among other roles, Dumassas would probably be in a better position than it had been since before the HPG Crisis decades ago. The ''Raider'' XO took a breath before he continued. "And lastly, the Raiders will be installing a ComSat station on Dumassas, and eventually be placed under your authority, Governess. It will include both a planetary station, and a booster satellite."
+ 
+The governess was perplexed. A ComSat station? The name sounded similar to ComStar, but surely it couldn't be that? "I beg your pardon, but what is a '[https://starcraft.fandom.com/wiki/ComSat_station ComSat]'?"
+ 
+"A ComSat station is what we utilize for FTL communications. The station that we are offering is one of the more basic colonial models. It can only reach anywhere between twenty-five and fifty lightyears on its own, though it is still capable of maintaining real-time communications, if limited. When working in conjunction with the Booster Satellite array, the range can be extended to approximately one hundred and fifty and two hundred lightyears for real-time communications, and half again for one-way transmissions."
+ 
+"You would offer all this, for just a base?" The governess's voice betrayed her disbelief, Raynor noted, unable to accept that he and the Raiders would be so generous. The series of successive shocks probably left her feeling a little poleaxed by now.
+
+"We are, and we're both getting the better end of the deal here. Your people get the protection of the ''Raiders'', Ariel's people finally have a place to call home after some clean-up, and my Raiders have somewhere to put our feet up. And we all get to learn from each other and enjoy whatever we can share. So what do you say, governess?"
+ 
+For a moment the governess said nothing, "In the interest of returning the honesty you have shown thus far, allow me to return in kind." The confused looks the Terrans shared only made her smile, "I was fully prepared to hand over total dominion of Dumassas and her people over to you. Indeed, I even had papers drawn up for that purpose, with the only caveat being my family and I being allowed to retain our personal fortune, or failing that, at least transportation to the [[Taurian Concordat]]." Victoria removed a stack of papers from her desk, placing them before her.
+ 
+Raynor, for all his experience and ability to bounce back from almost any shock and surprise, for once simply stared, jaw dropped in surprise. "Hey, whoa! Hold on now, no one here is saying anything about me taking over anything! Why would you even think that? I have a hard enough time just herding around my band of misfits as it is!"
+
+"I don't know, Jimmy. Between being a Marshall and the Leader of the Raiders, just how hard could it be for you to start being a governor?" Tychus snarked, clearly enjoying his best friend's discomfort.
+ 
+"As much as I hate to say it, I have to agree with him, Commander. I think you would be a capable leader if it came down to it." Horner added, in a rare moment of agreement with the convict. "We've all followed you this far. You haven't given us a reason to doubt you, yet."
+ 
+"Hey, at least you can't be any worse than those Kel-Morian bastards or Mengsk!" Swann joined in, "Just don't go turning full despot on us, and I think we'd all be fine!"
+ 
+As Raynor glared at each of them in turn for this betrayal, trying to decide who would first pay for this betrayal, Ariel also joined in. "They're right, Jim. You're a leader, you care for those you lead, and those you protect. You've given my people a future several times over."
+ 
+"Do not be so surprised, Mr. Raynor. As your friends have said, and from one leader to another, you are indeed, quite the individual. My grandfather, and my parents both taught me of great leaders of the past. Individuals such as General [[Aleksandr Kerensky]], Marantha Calderon, Jocasta Cameron, and [https://www.sarna.net/wiki/James_McKenna James McKenna], and like them, you have something commander, shared by all great leaders. Not only do you possess a will of fire that allows you to take on any and all challenges, and if not emerge victorious, then to ensure the survival of those who follow you, but also the ability to inspire. A fire that makes individuals willing to follow you straight through the gates of hell, time and again. During the Age of War, and since the start of the [[Succession Wars]], such handover of authority was not beyond the norm. Indeed, our situation would have been quite unusual, only in the sense that it was done peacefully and with only the stroke of the pen, without the inclusion of hostilities between our people. By all these measures, Mr. Raynor, it is little wonder that I would have turned Dumassas over to you, if you had asked."
+ 
+James Raynor, for one of the few times since that fateful day on [https://starcraft.fandom.com/wiki/Mar_Sara Mar Sara] he had met Michael Liberty and encountered the Zerg, was speechless. As he looked to his friends, while Tychus was smirking in that cock-sure way of his, all of them looked back with utter surety in their eyes, almost daring him to try and refute it, and were all ready to shoot down any argument he could have made. With a sigh and a shrug, he looked back to the Governess. "Well, lucky for all of us, I'm not asking for that. I didn't form the Raiders to be a conqueror, it was to unseat a tyrant and fight for freedom. Everyone is welcome to follow and leave as they want, but I don't want to be a governor or a king. That's a brighter future, but it ain't meant for folks like me. But as for the Agreement?"
+ 
+Governess Victoria Nica rose, leaving her chair and heading to her liquor cabinet. Making two trips, she set out a number of glasses, before pulling a full decanter of amber liquid at the top. As she poured a shot for each glass, she spoke; "This bottle was from my several times great grandfather, back when the Star League fell. My grandfather told me the story of how it was promised for each governor and governess that this amaretto would be special." Stoppering the bottle, she gave a glass to each of the others present. "Made on Dumassas by the original colonists, and to be consumed for the most extraordinary occasions, with the hope for a better future. The last time it was opened was when the Star League Civil War ended, and hope was had for a better future, for a time." Taking her own glass, she looked Raynor in the eye. "I share this drink in hopes that, unlike that time, Dumassas truly does see a grander future than ever before. Mr. Raynor, Doctor Hansen, with the power of my station, I accept your offer. Welcome to Dumassas." Everyone raised their glass and drank, and felt not only the smooth burn of the drink, but the fires of hope.
+
+----
+===<u>Chapter 5-3</u>===
+'''''Hyperion'' - Cantina'''
+'''Dumassas System'''<br>
+'''Nadir Jump Point'''<br>
+'''Four Hours since the Terran-Dumassas Agreement was signed.'''
+
+Word had spread throughout the fleet, across the Raider ships and the Terran Refugees, of the agreement, of their new home, and possibility of a final and lasting refuge. And parties erupted throughout the fleet, regardless of whether it was the ''Hyperion'', the stolen battlecruisers, or the refugee fleet.
+ 
+The Cantina aboard the Hyperion was no different, with the main floor a party as the drinks and food flowed freely. Above them, in what was usually Tosh's normal place, Raynor and Horner sat by themselves, the pair less exuberant than the rest of the crew. A bottle of Jim's favorite Scotty Bolger's Old No. 8 Whiskey, and Coromid Amaretto between them. Despite the party, the two could talk normally, and not be overheard.
+
+"So, when should we start calling you 'Governor Raynor'?" Matt joked as he drank from his glass. "Or should that be 'King Raynor'?"
+ 
+"Oh for the love of...really, Matt?" Jimmy deadpanned at his 2IC, as glares seemed to just bounce off the man.
+ 
+Setting down his glass, Horner sat up straight, appearing to all as a straight-laced no nonsense officer. "As your second-in-command, it would be remiss of me not to point out the opportunity before you, sir." For a moment, the two just sat there, Horner looking dead ahead, and Raynor giving him a deadpan gaze…before the pair burst into laughter.
+ 
+Slowly though, the laughter died down as both men looked towards the party going on below them. The cheers and hollers from below were not shared by the two of the now most powerful men of the Inner Sphere.
+ 
+"Did we make the right decision, Matt? To stay here on Dumassas? With what the Governess told us, and what the men learned from the locals…" The marines, marauders, medics, and other soldiers who had deployed to the planet reported back a wealth of information, much of it corroborating the governess' recount of the Inner Sphere's history, of many atrocities she had not mentioned, and of the current status quo.
+ 
+"We've painted a target on this planet and everyone on it? We didn't really have a choice, sir. Not after the reports came in." Even before Raynor had come back up from the planet the first time, the entire fleet, Raider and Civilian, had scrambled to assess all of the Warp Cores onboard. The diagnosis had been bleak; over a third of the civilian fleet had damaged Warp Cores, found only after a more intensive maintenance check by their engineers. The similar, but worse damage to the Hyperion had been found on all of the battlecruisers, minus the Kraken, which miraculously came out undamaged. The final assessment had been that the damaged cores had to be babied, lest they suffer a catastrophic failure; leading to a jump limit of forty lightyears per jump, and of one jump every twenty-four hours. It had been a few months since the mission on Typhon XI to recover the artifact, and longer still since the colonists had set foot on solid ground. Not that he was going to tell the governess that. "Not to mention the near mutiny we had after the announcement."
+ 
+At the end of the discussion of what could nominally be called Raynor's Inner Circle, it had been decided that they would try to get as best of a consensus as they could from the civilian fleet as to the decision of whether to stay or go. The details of their new situation had been truncated as best as they could, and then shared throughout the fleet, with follow-up questions answered with a more detailed report. The civilians had been told they could have two days to relay their preference to Ariel and Horner. It took less than twelve hours before both were being flooded by messages and hails, all but demanding that both they and Raynor do whatever it takes to allow the civilians to settle the planet. And if they didn't, then the civilians would land on the planet themselves, and to hell with the consequences.
+ 
+"Maybe we didn't," Raynor replied, as he refilled his glass, "but that doesn't change the fact that we're placing the biggest target on these people's backs in their entire history. Once word gets out, everyone will be gunning for this planet." Raynor's words were tinged by concern and regret, the situation still not sitting well with the veteran Terran. This fact had been one of the greatest factors in determining whether the Terrans would go or stay on this world, before it had been overruled by the civilians. Staying on Dumassas meant setting up the full spectrum of Terran military infrastructure. From Supply Depots, Barracks, and Command Centers, to Starports, Armories, and Planetary Fortresses, to ensure the Terrans would be able to fight off any attack against their people. Then there was the opportunity to construct more permanent fortifications the ''Raiders'' had the plans for but never constructed, due to a lack of both need and time. Ion Cannons for anti-orbital defenses, elevated ground for bunkers and static defenses, and emplaced artillery. And still Dumassas provided more opportunity, if they stayed, to build facilities that they could never afford to build without a permanent home. Orbital platforms for defense, shipyards for construction and repair, and static production facilities for their war material. Infrastructure that they couldn't afford to build and then be forced to abandon later without massive losses, even if just in resources, let alone time and manpower. A proper shipyard and static factory would finally allow the Raiders to give a total overhaul and thorough maintenance of the Hyperion for the first time since the end of the Brood War.
+ 
+Unbeknownst to Horner though, was the fact that Ariel had confided in Raynor of the possibility of Dumassas not being a permanent home. The civilian leader took her responsibility for her people seriously, and was more than willing to abandon the planet if it became necessary in the future. Only a handful of Ariel's own captain-equivalents were aware of the plans; to repair and refurbish every single ''Hercules'' colony ships, construct more of the same, and even rearm the ''Hestia's Hearth''; the ''Kraken''-class, as soon as possible, for a possible evacuation. The good doctor was more than willing to evacuate as many of the locals alongside her own, if they had the room. For now it was only a contingency plan, but one that left a sour taste in the Rebel Commander's mouth.  The regret in his tone was replaced by derision as he added, "We're the best chance for any of these 'Great Houses', in helping claim that damned throne of theirs."
+ 
+"And it's why we are dedicating everything we have to protecting this planet, sir. With the agreement between us, the civilians, and the Governess, we have more than enough reason to dedicate everything we can to make sure Dumassas is as unassailable as possible.  If any of these 'Great Houses' try to take what isn't theirs, the men and women are ready, as is the ''Hyperion'', sir." Horner reassured his commander, "And we have the time. The governess told us that she doesn't expect another merchant Jumpship to pass through the system for at least several months. And we have the resources on hand to build at least sufficient anti-orbital defenses, and enough stockpiled material to give even the Dominion pause without sufficient support."
+
+"And then? What happens when we run out of Minerals and Vespene? We're going to need to either find more catalytic elements, or some alternatives."
+
+"And we'll be ready, sir." This time, Horner pulled out a datapad, putting it down in front of Raynor. "I've found some potential sources for both resources, and catalytic elements in the system. It's too soon to tell, but it seems promising. I've also received some messages from our people, something about 'Blue and Gold Diamonds'." Try as he might to read the report, the Marshal's eyes just rolled over the words, unable to focus. He set the pad aside.
+ 
+Raynor rubbed his forehead. "I've been reading too much today. I swear the words are all jumbled up."
+ 
+Horner laughed, "Well, we've always got tomorrow. Drink up Marshal, it's high time we joined the party. I think I see someone fiddling with your jukebox." Sure enough, down below someone had found a ladder and were setting it up directly beneath said jukebox.
+ 
+"Like Hell they are!"
+
+----
+===<u>Chapter 5-4</u>===
+'''The Hub - Former Star League Logistics Hub'''<br>'''Six Weeks since the signing of the Terran-Dumassas Agreement'''
+
+In one of the hangars, Terran work crews were finalizing the connection of a Terran Fusion Reactor to the hangar's power grid.  "Alright, let's try it." Mora Kerensky called out. One of the workmen pulled the breaker, flooding the interior of the hangar in light. "Well I'll be, more than a hundred years without maintenance or care, and they still work." Seeing the piles of garbage, scrap, and detritus brought in by wildlife, the ''Hyperion'' engineer sighed. "Alright boys, let's start the clean-up here! And remember what the boss said; you find anything that looks like parts, bring it out to the command center and they'll sort it out there!" As the crews started clearing out the hangar, separating the material for recycling, Mora left the hangar.
+ 
+As she stepped outside, Mora Kerensky, looked at the hub in appreciation. The Hub, once abandoned for decades, was beginning to recover. The work had begun a month ago, and already the Hub was a far cry from its former self. Much of the damage and decay had been removed and repaired. The crater that had been turning into a small lake was no longer there. Filled in and paved over with fresh concrete, connecting the four landing pads once again. Three of the landing pads were currently occupied by the captured pirate dropships. All three with all doors open, crews moving in tools and moving out whatever loot was inside, by both Terrans and Locals, with said drops having only been moved to the pads in the last week, now that the last bits of ferrocrete had hardened. In fact, many of the locals were operating their own version of the ubiquitous SCV that they called industrial mechs. Mora went over to one of many impromptu parking lots, before grabbing one of the many ATVs lying around the HUB, and driving off at a sedate pace. Looking at the local mechs as she drove by, she recalled their designations.
+ 
+''Quasits, Powerman,'' and ''Busters'' they called them, with each design far closer to the human form than the humble [https://starcraft.fandom.com/wiki/SCV_(StarCraft) SCV], but more limited in scale. They could lift heavy loads, they had greater dexterity in many ways than an SCV, they had more manipulators, but that was their limit compared to the SCV, with its multitude of multi-capable tools. Still though, every little bit helped, and the locals were more than happy to pitch in.
+ 
+'Probably the idea of working with new tech is getting them so giddy.' Mora thought to herself. She laughed quietly as she remembered how people had first reacted when the Raiders and the Colonists first started work on the Hub and the new colony.
+
+----
+===<u>Chapter 5-5</u>===
+'''Hub'''<br>'''Four Weeks Ago'''
+
+"So…how much longer we going to be standing around here for?" One of the locals, a hiring manager for the main labor union, looked at his watch. "We've been here for about an hour already."
+
+Mora just sat back in her folding chair, a nice ice cold thermos on the ground next to her. "They'll be here, just another couple of minutes."
+ 
+"Lass, that's what you said ten minutes ago. And I've got hundreds of men and women in need of work that you promised they'd have." The hiring manager, a tall hulking mass of a man in work clothes, stepped over Mora, casting a shadow over the Terran. "And I don't have time for false promises. We've all got families to feed and bills to pay so-what's that noise?"
+ 
+A faint rumble could be heard in the air, slowly growing in volume and bass with each passing second. And it seemed to be coming from above. As people craned their heads up, looking for the source, Mora grabbed her thermos and held it tight. "I'd suggest all you boys and girls grab anything you don't want flying off." A few did indeed grab what they brought with them, mainly toolkits and lunchboxes, but most didn't. Soon, the rumble became a growl, and then-
+ 
+"Oh what in the cinnamon toast fuck is that there?!" One of the locals called out, "Over there you numbskulls! 2 o'clock high!" As everyone turned to look in the direction, a stream of invectives started to stream from all those gathered. Mora, on the other hand, just cackled at the reactions.
+
+High in the skies above, streaking down towards the hub, buildings could be seen falling from the sky. Then, as the rocket thrusters beneath activated, people gasped or started cursing more inventively. Mora snorted when she heard someone yell: "WHAT IN THE YON FUCK?!"
+
+As Mora looked up, she whistled. "They really aren't holding anything back." A quartet of barracks, three factories, and a command center were coming down. All eight structures blasting their rocket engines as they slowed their descent before maintaining a safe altitude above. The structures moved out across the Hub, the barracks landing next to each of the landing pads, away from the craters. The factories each going near one of the three main clusters of structures. The command center moving towards the area between the Hub and the open wilderness beyond, the future core of the new colony.
+ 
+As the Command Center cut its engines, dropping to the ground with an almighty thud, Mora rose from her chair. Looking  towards the locals, all of whom were slack-jawe-no wait, at least three of them had fainted, Mora smiled. Mora slapped the supervisor on the back, making them stumble forward, "So, you ready to get started?"
+
+----
+<br>
+Mora had tried and failed to suppress another laugh at the memory as she continued traveling down the road. It took most of the first day to convince everyone that yes, what they had seen had just happened. Yes, it was real. No, it's not unusual for Terrans. And yes, it's about as common as the battlemechs that the Inner Sphere had. Even now, six weeks later, it was still happening as random people alone, in pairs, and groups came to the Hub to look and gawk at the work being done. Mora noted an elderly lady with a camera in hand heading in the direction of the Command Center. Thinking nothing of it, she waved as she drove past, receiving one in return.
+ 
+Following the screams of 'bullshit' and similar sentiments, they had gotten to work. First teaching the locals about the barracks, how to enter and exit them of all things, and all the amenities they offered. What little of the latter there were at least. Then the real work began, with SCVs, IndustrialMechs, and power tools.
+ 
+First to go had been the structures that had not weathered that test of time or battle. Office buildings, housing structures, and others that had long since been broken and decayed were now gone. Their interiors thoroughly cleared, then demolished, their remains sorted, and moved for recycling at the command center's forges or reused elsewhere.
+[[File:Cameron Star (Insignia of the Star League).png|thumb|Star of Cameron]]
+The overgrowth that covered much of the Hub had been cleared away, revealing the ancient SLDF works and their extensive nature to the world once more. And the Cameron Star, covered in vines and growth for centuries, was now once again shining in Dumassas's sun.
+ 
+Terran structures, both pre-fabricated and constructed, now replaced them. New office structures for administration and logistics, supply depots for storage of materials and, well supplies, until needed, and many housing structures for both those laboring to restore the Hub, and those who would later be permanent residents. Of course, the first new structure had been a bar and grill. That had been built within the first hour of the SCVs arriving. And that wasn't all.
+
+A new dedicated ComSat station was already operational, providing real-time contact with the Terran fleet anywhere in the system and several lightyears beyond. Sensor towers and missile towers lined the perimeter of the Hub, and dotted the interior of the area, with lines of bunkers along key access points and avenues. The bunkers themselves had received yet a new upgrade; automated Shrike Turrets.
+ 
+Before the Terrans had come to the Inner Sphere, Stettmann had Fortified the bunkers with his research on the Zerg. And now, they had received the other upgrade the young scientist had foregone to finalize the Fortification research. Stettmann had been possessed by a manic energy in the first weeks since they had arrived, not only finalizing the development of the ''Shrike'' turrets, but also the Ultra-Capacitors from his Protoss research. Though it was a recent development, so recent in fact, as Mora continued her walk, she could see an SCV and a Powerman installing a Shrike Turret on a bunker. Additionally, rumor had it that the manic energy had faded, and Stettmann was largely back to his usual self. Still, the sight of both Terrans and locals working together warmed her heart. It reminded Mora of back home, on Meinhoff, when the infestation was first thought of as a plague and everyone came together to try to help through the storm. She hoped it would be the same here, and for now it was, and with any luck with others of the Inner Sphere as well. Yet, it was a stubborn hope after everyone had been informed of just where they ended up, the recent history, and current situation.
+ 
+Most everyone was shocked, and rightly so. Being so far from what used to be home, but the fact that almost everyone was a refugee in one way or another helped soften the blow. The other being their newly founded security in the form of the ''Hyperion''. Unlike back in Koprulu where the Dominion had hundreds if not thousands of battlecruisers, both old and new designs and builds, and the Kel-Morians with their cruiser fleets, and the Umojans with their own battlecruiser fleets, it added up to potentially tens of thousands when accounting for the Terrans alone! To say nothing of the enigmatic Protoss or terrifying Zerg.
+ 
+Yet here, the ''Hyperion'', was unique; unique in existence, in status, and in power. The sole known warship still in existence, and she wasn't trudging along with centuries of poor repairs behind her! The ''Hyperion'', by her existence alone, may have invited trouble on her own, but provided security by the same measure. If anyone tried to take Dumassas, or the Hyperion, they would be met by the same firepower that had held off and driven back the Zerg, the Protoss, and the Dominion! But that wasn't all of course, and was the reason she was heading for the last unoccupied landing pad, thankfully it wasn't too far with the ATV, even at the sedate pace she was traveling.
+ 
+Just as she was reaching the pad, a pair of Medivac dropships came down from overhead, slowing down before landing on the pad. At the edge, almost two dozen people stood waiting, a mix of those in local garb and those of SCV operators. Parked on the other pads were the three dropships procured from the pirates, with each dropship surrounded and covered by both locals and Terran engineers and technicians as they tried their best to repair the ships. As the Medivacs shut down their engines, their bay doors opened, revealing their contents: packed to the brim with powered-down SCVs.
+ 
+"Alright, new SCVs are here. Cueball! Get the shinies over here so we can start training them!" One of the foremen called out to their crew, who were waiting away from the landing pad with a group of local Dumassas workers. As Mora dismounted the ATV, she blinked as the sun shone off of the head of one of the locals, the aforementioned 'Cueball' most likely. Blinking the spots away, she smirked as it became clear just who the locals were, and it wasn't the clothes. The Terrans moved towards the SCVs at a relaxed pace, while the locals ran for the SCVs like children unwrapping presents at Christmas.
+
+"Oya! Remember this is training day! So don't break them!" As Mora approached the foreman, he didn't bother to turn before addressing her. "Hello, ma'am. I'm guessing there's been no issues with the reactors?"
+ 
+"Indeed, they're powering the interior lights of the structures for now. It's the only thing I am currently comfortable with powering for the moment. The rest will have to wait until we get a more thorough lookover, we have enough items on our worklist as it is."
+ 
+"You mean the salvage?" The foreman pulled out a pipe and pouch of tobacco, along with a tool-ring. Packing the pipe with an experienced hand, he added, "Speaking of which, the boys found something special."
+ 
+Mora let out a groan as she rubbed her forehead. Ever since the reclamation of the Hub and the irradiated zones had started, the former of which really needed a new name in her opinion, they had been finding scraps upon scraps of what the [[SLDF]] and the Succession Wars had left behind. More of the former than the latter. Well, she called it scrap, but the locals called it 'salvage'. Apparently anything and everything could be remotely useful, and thus valuable for the Inner Sphere and Periphery. Chunks and pieces of what they called [[Ferro-Fibrous Armor]] and [[Endo-Steel]] structure, and other armor components classified as 'Standard armor'. And then there was the rest of the salvage. Weapons and components. Both broken, and both in abundance. Nearly everything that had been found, had been found buried under the dirt or beneath a mountain of rubble. What hadn't been buried, was found within structures that had their entryways collapse, or otherwise blocked off by rubble. They had found as many parts buried as they found discarded within the structures, basically discarded trash. And this was just the tip of the iceberg. And the least headache inducing. Least these were just pieces and components.
+ 
+Pieces of mechs had been uncovered as well, all of them buried deep in the dirt, both in the area and around the Hub and the irradiated zones. The remains were detected after the first Sensor towers had gone up and carefully dug up by SCVs. They had nearly lost an SCV and its driver when some unexploded ordnance had gone off. Not enough was found to build even just one of the machines, only the limbs and portions. But the locals had gone nuts as each was discovered, and in most cases, reassembled. The list so far included; ''Spiders'', a ''Mercury'', ''Phoenix Hawks'', ''Crabs'', ''Catapults'', and even a Highlander. From first to last, there had been fewer and fewer pieces discovered to reassemble, to the point where for the ''Highlander'', they had only managed to assemble a right arm and the better part of two right legs. Whereas for the ''Spider'', they had enough parts to mostly assemble several, albeit in a nonfunctional state. In fact, they had not managed to find enough parts for a complete torso unit for any of the aforementioned mechs. Accordingly, as it were, considering Inner Sphere practices dating back to the ''Mackie'', the first Battlemech, of salvaging fallen units. Apparently, priority had been given to what could be quickly repaired.
+ 
+This was in addition to what they had found in the hangars and the underground warehouses.
+While most of them had been empty, aside from the aforementioned scrap and mechanical remains, one had been found hermetically sealed. The sealed hangar itself had been found behind a mountain of rubble, which after it had been cleared away, revealed a faded tri-foil painted upon the doors.
+ 
+That had immediately gotten the Marines involved, and after sealing off the area around the door with a basic quarantine tent, opened the hangar and found just what had been isolated from the isolated world for at least several decades: an immense ''[https://www.sarna.net/wiki/Saturn_Harvester Saturn Harvester]''. The reason why it had been abandoned was obvious to the marines inside, with their suits' Geiger counters ticking more rapidly the closer they got to the automated harvester/food processor.
+ 
+Said hangar was still sealed off, this time under a quarantine tent as the Harvester, and everything else inside the hangar was thoroughly cleansed of radiation.
+ 
+"And just what did they find now?" Mora could already feel the headache as the locals, and some of the ''Raider'' engineers, would be begging for first dibs on it, whatever it was.
+[[File:Crab (In Snowy Woods - MW5 Nexus Mod version).png|thumb|''Crab'' Medium 'Mech]]
+"They found a torso, it was buried pretty deep too. Based on the indentation in the ground, and the tank they found on top of it; looks like the tank crew crashed into the mech and shoved it into a crater." Taking a pull from his pipe, he continued, "After they managed to get the tank off it, an old ''Merkava'' if you can believe it, from the Reunification War. Armor's all gone, limbs too. Blown off, torn off, or salvaged, can't right tell, but they're pretty excited. The cockpit is largely intact, minus the pilot chair, and the fusion reactor looks like it might still be operable."
+ 
+"Wonderful…I'm going to have to let the boss know about this. Just…keep them from doing anything drastic with it, would you?" As Mora started thinking about just how many people she would have to contact about this, she realized something. "Just…what mech did they recover?"
+
+"Uh…it's a ''Crab''; CRB-27b." The foreman took a long pull from his pipe, speaking as he exhaled, deepening his voice considerably, "Is now a bad time to tell you they already decided to try and attach some limbs and are now looking for a chair to go with it?"
+
+-----
+
+===<u>Chapter 5-6</u>===
+'''Hyperion'''<br>'''Bay 11: Inner Sphere Research'''<br>'''August 12th, 3018'''
+
+The hydraulic doors hissed open, allowing the Raider's namesake to enter Bay 11, now repurposed for study. Entering the bay, few noticed him, engrossed in the objects before them. The repurposed Bay was a hive of activity as ''Hyperion'' engineers were dissecting the salvage they had acquired from the pirates. One corner of the bay was dedicated to samples of weapons recovered and removed from the various pirate machines, both intact and destroyed samples. Another was crowded by portable hoists, all holding up plates of armor, along with a Marine and Marauder, who were having way too much fun testing the plates. One of the Marauders let out a belly laugh as he punched at a plate with his gun-gauntlets.
+ 
+The majority of the bay was dominated by gantries, holding up their biggest trophies. The pair of BJ-1 ''Blackjack'' Battlemechs on opposite walls of the hangar, facing each other. Their armor completely stripped from their frames, allowing the engineers access to their inner-workings.
+ 
+To the side of 'Comedy' was a LCT-1S ''Locust'', while opposite, next to 'Tragedy' was a COM-1P ''Commando''. The ''Locust'' was held up by gantries, one of the legs on the floor beneath it, the entire chassis riddled with bullet holes from Goliath autocannons, and in far better state than its companion. The ''Commando'' was a blackened wreck, on the wrong end of a [https://starcraft.fandom.com/wiki/Siege_tank Siege Tank] barrage. Its limbs were little more than scrap but for the right leg, and the torso ripped open from an internal explosion. All of them thoroughly disarmed and any unexploded ordnance stored in a container floating in space, the crate itself tethered to the ship.
+ 
+Finding his target, he closed in before calling out, "Swann, you wanted me to see something?" It wasn't often that his Chief Engineer would call him down for anything, as the man preferred to surprise his Commander more often than not. And, perhaps disconcerting, the man had sounded excited.
+ 
+"Hey, Chief!" Swann turned from his workbench, sitting next to a giant brick of metal with wires protruding around it. "Glad you came down, cowboy, these 'spheroids' have got some interesting tech but it's uh…pretty weird."
+
+"Just what do you mean by weird?" Raynor raised an eyebrow at his engineer. Coming from someone like Rory Swann, it was a highly unusual statement. The rebel commander had personal seen the man study and understand just about anything the Dominion, Kel-Morians, or Umojans could make, and then reverse-engineer it.  "It's tech, Swann. Human tech. And I've seen you make sense of some Protoss technology."
+ 
+Swann waved his hand back and forth, "That ain't what I'm talking about. I know what they told us about their history, but it don't right explain the tech in these…Battlemechs, they call them. Their computer systems?" Swann gestured to a pile of computer parts piled up in a crate without a care. "It's not just outdated, but it's downright ancient to everything we got. Even my grandmother grew up with better tech than this. I mean it's powerful at what it does, and it can take a beating, but any novice engineer could replace it with stuff you'd find in a junkyard." The Chief engineer rose from his chair as he walked towards one of the workstations.
+ 
+"I get the sense there's more than just some junk computers that's throwing you off."
+ 
+"And that'd be this." Swann tapped his claw against the block of metal and protruding wires. "This particular part is part of a man-machine interface. It's similar to what's in the CMC, but more primitive, and more advanced. It's a hell of a lot bigger for one, but there's a lot more data being fed in both directions. We could probably learn a few things from this. And this is just the start of it."
+ 
+"Hit me, Swann. What are we looking at? According to the locals, these 'Battlemechs' are pretty much the main-stay of every military, mercenary outfit, and two-bit pirate crew in known space, so with our luck, it won't be long before we're fighting one again."
+ 
+"Yeah, I know. First is the armor," The pair of them walked over to where the armor panels were being tested, the Marine and Marauder turned and saluted their commander, who returned it. "This stuff is pretty interesting, it ain't like our neo-steel. It's composite armor; titanium, boron-nitride, polymers, and even good old-fashioned real steel. But that's just the start of it. They make it ablate, I assume you know what that means?"
+ 
+"No one likes a smart-ass, Swann, yeah I know what it means. Means this stuff erodes whenever it gets hit, probably takes away a lot of the energy whatever it gets hit by." Looking at the armor plate, Raynor could see the dents in the plate, and on the floor, a small pile of metallic flakes in various sizes. "So just how good is this stuff then? The armor plate looks pretty thin as it is." And from the looks of it, this particular sample, which looked like it only had a thickness of maybe a ten centimeters, had been pulled from one of the Blackjacks.
+ 
+"It's good, but I ain't about to suggest we start replacing our neo-steel and vanadium for it. But it might be good for our bunkers and defensive structures." Swann gripped the panel in his power-claw before squeezing, the hydraulics hissing. When the claw opened, more flakes of material drifted to the floor, including beyond where the power-claw had gripped the armor. "As far as our standing forces, we're just going to have to hit them a lot more often is the main thing. Unless we're using Diamondbacks."
+ 
+"What about them? We lost one of our pilots during the battle." And neither of the two Diamondbacks had managed to nail a kill, nor, by the reports, any significant damage.
+ 
+Swann snorted, "And that's why you have me. We're going to have to be smart about our forces going forward, chief. The Diamondback and the Crucios both hurt the ''Blackjack'', but they did it in different ways. Even with the Maelstrom rounds, The siege cannon just peeled away a lot of the armor. This stuff, when our siege tanks hit it, the energy from the shell doesn't stay where it hits. It spreads out, letting the rest of the layers ablate the energy. One more shot and it'd properly scrap the entire thing, but it'll take a beating." Swann smacked the plate for emphasis, "Good news is, when we do hit, we'll be hitting a lot more than just where we aimed at. Still need to run some tests on the plasma cannons though, my gut's telling me that I'm missing something here. But the Diamondback, its railguns punched straight through the armor." Swann pointed at another armor plate, this one with a decent sized hole through it. "These guys are big through, so even punching through, doesn't mean we'll hit anything important, and we're not going to be punching through with every shot. We'd have to hit them enough times until we break something they need. Thing is, even if we don't, we'll still be peeling away a decent chunk of the armor every time." As Raynor studied the perforated plate, new tactics and ideas quickly began formulating. Drawing inspiration from his experience against all of his opponents; Terrans, Protoss, and even the Zerg. 'Concentrated fire' and 'varied ordinance' came to mind. Raynor pressed a finger around the entry hole, feeling the metal made smooth from the impact and heat.
+ 
+"Thanks for the update, Swann, but what are the chances of us building something like these battlemechs? Or repairing the ones we have? We're not exactly going to be hiding, but not having any of these 'mechs, we're going to stick out further than we already were." Prior to the meeting with the governess, it was decided that until Egon could find them a way home to Koprulu, they were going to have to make the best of the situation here. For the colonists, that meant a permanent colony on the world, and everything they would need to make sure they stayed independent, no matter who came. For the ''Raiders'', it meant expanding as much of their arsenal as they can with whatever they could find in the Inner Sphere.
+
+While a lot of their tech was simply better than what they had seen so far from the Inner Sphere,  there was still potential to be had. One of the local military vehicles, a ''Hetzer'', was something with potential. The locals called it a piece of crap whose only redeeming feature was its speed and single massive gun, a Quikcell Class-20 autocannon. But even by their standards it was incredibly cheap and simple. Redesign it with Terran tech, and it might make a decent part of a QRF.
+ 
+And there was that which potentially bested Terran engineering: laser weaponry. Development of laser technology had largely stagnated back in the Koprulu Sector, being a powerful, but rare and expensive piece of technology. Terran Lasers had a massive power requirement, needing their own dedicated reactor, or capacitor arrays, which only grew the more range you needed. Among Terrans, the lasers were largely found in civilian applications, with massive dedicated reactors such as the Drakken Mining Laser, or extremely short-range, such as those found on Mineral mining drones. For the majority of Terran history, the only militarized lasers could be found on the battlecruisers, powered by the ship's reactor. It wasn't until 2485 that the first laser weapons aside from the battlecruisers were fielded on the Wraith, and its burst lasers. The burst lasers had the range, dumped all their energy in a quick burst, and were lightweight enough for a fighter, however, all of that came at the cost of punch. If it weren't for the fact that the burst lasers didn't require ammunition, they probably would have been replaced with autocannons or gauss rifles. Compared to the Inner Sphere lasers, it was clear that the Sphere had matured their laser technology considerably.
+
+"Well that's part of why I called you down here, plus I got something to show you, and I think you're going to like this." This time, Swann headed for the door to an adjoining cargo bay, with Raynor following suit. "You remember when the Goliath first came out?"
+ 
+"Yeah, I do. I was just a kid then, but everyone was going on about how it was the start of a new age, and that it was just the first of mechanized combat walkers. People were going on about all kinds of designs and roles these things would have, even had videos of a couple of prototypes." Raynor pulled out his box of cigarettes before lighting one up, "But nothing ever came out, what happened?"
+ 
+"People made promises, and then they realized they had to pull solutions out of their ass is what happened." Swann replied, "They couldn't make something that wasn't too costly or fragile. You had to pick between paying the same price as a half dozen Arclites, or something that snapped if you looked at it funny." Swann's secondhand ire was clear in every word he said as they walked. "Before you ask, the Viking's different. Same thing with the Odin. The Viking's got a lot of light-weight parts, but it's not going to carry enough guns to fight everything it wants and it's slow on the ground. The Odin and Thor just super-sized everything to make it 'cheap' enough to work. It's all about compromise. We weren't going to be seeing a lot of new designs anytime soon, Jim."
+
+"Let me guess, you found something that's going to change that?" As they entered the cargo-bay, Raynor found it near empty but for a crate with an attached cable of some kind, a generator, a battered Crucio hull, and a control console surrounded by thick steelglass, the same stuff used in the Thor's canopy. Kachinsky was standing next to the console. "What's all this, Swann?"
+ 
+"Well we were running tests when we found something interesting. These battlemechs don't just use hydraulics, or anything like what we got. Instead they got something they call Myomer; artificial muscle fibers. And well, you gotta see it." As the pair stood behind the Steelglass, Swann signaled Kachinsky. The engineer activated the console, sending electricity surging to the myomer bundle wrapped around the crate handle. The synthetic muscles contracted, shrinking onto themselves massively, yanking the crate clean off the ground, smashing it against the Crucio hull. With another signal from Swann, Kachinsky cut the power, the myomer expanding rapidly back to its original length. "Nice, ain't it?" Swann was grinning from ear to ear, "Still got to be studied before we do anything with it, including just how the hell to make it, but it's been giving me a lot of ideas."
+ 
+Swann's smile fell with the next bit of news, "But that's the bad news. I can't make heads or tails how they made this stuff. Without it, we can't build battlemechs like everyone else is going to be using. Hell, I'm going to have trouble fixing up the ones we got." Gesturing for James to follow, they returned to the workshop, on the small platform at the back of the bay. "You see the one that looks like the Goliath's cousin? The humanoid model? They call them the ''Locust'' and ''Commando''. I can rebuild their endostructure, and probably replace their armor with neosteel, but without myomer, I'll be experimenting for weeks at least trying to make them work. I've sent some samples to the labs, maybe Sparky can figure out how to make them." Referring to Stetmann.
+ 
+"But what about these other two? They don't look like they'd need much work."
+ 
+Swann laughed, "Yeah, if we strip one of them for parts. Both of them are missing cockpits. We're going to have to replace all of the armor plate on the front, and then there's some internal components that need replacing, including weapons and a heat-sink." Raynor turned his head towards the engineer. Even for Swann, seeing as these mechs had only gotten on the ship a few days ago, this was fast. Swann pointed a thumb at a pair of technicians talking, one of them gesturing towards the Locust. "I talked to one of the Assistant Mech Techs we rescued from the pirates. They've been getting me acquainted with these machines, and the pirate ships should have some parts on-board, but not enough for a full-repair. We're going to have to make a new cockpit. On the bright-side, these MechTechs are more than willing to help." When the Raiders had made a full count of all the crew on the pirate dropships, they'd found more slaves than pirates! The bridge crew? Almost half were slave labor. The battlemech technicians, or MechTechs and their assistants, the AsTechs? Only four out of the nearly twenty onboard were pirates, and nearly all of the AsTechs were slaves. And all of them had jumped at the opportunity to put their hard learned skills to work with pay and benefits.
+ 
+Raynor shook his head at Swann's excitement. He'd seen just what his Chief Engineer could do when he got excited. The Hyperion was in better shape than she'd been under Mengsk thanks to Swann. "Keep me updated, and let me know if you need anything. With the credit from the governess, we'll be able to get whatever we need from the locals."
+ 
+"Speaking of which, you going down to talk to the Doc, yet? She's been asking about you?" Before Raynor could fire back, the door opened and Tychus walked through. "Well here's a surprise, what are you doing in my cargo bay? Last I checked you never leave the bar if you don't have to."
+ 
+Tychus didn't reply with his usual wit, actually avoiding looking at either Swann or Raynor. Almost like the former Heaven's Devil was nervous. "I, uh…got something I need to tell you, partner. It's about how I got out of prison."
+ 
+Raynor's senses were on high alert. Tychus had been tight-lipped as to the circumstances of how he managed to get out of prison. An impressive feat considering he had been in cryo-sleep for most of his sentence. Whoever it was, had managed to get Tychus back his personal suit of armor, customized for his use and size. Then there was the other 'feature' Matt had told him about; of the suit being rigged to shut down all his organs on a switch.
+ 
+"I know about the suit, Tychus." The convict actually stepped back in surprise, "I figure whoever helped you bust out of prison was keeping a close eye on you. Matt confirmed it a while back, some kind of transponder, who's got a gun to your head, Tychus?"
+ 
+Tychus didn't reply for a moment, looking down before taking a breath. "I made a deal with the Devil, Jimmy. Mengsk came down personally and unfroze me. Gave me a choice; stay frozen, or join you, and kill Kerrigan. He knows something, but he just told me; 'You'll know your opportunity, Prisoner 626.'" Tychus actually shuddered, his armor trembling in concert.
+ 
+"MENGSK?!" Raynor bellowed, "You made a deal with that bastard?!" He pulled out his revolver, thumbing back the hammer and aiming it at Tychu's unprotected face. "What the hell were you thinking, Tychus! What the hell did you tell them?!"
+ 
+"I swear, I ain't told him nothing!" Tychus yelled back, his visor still up. "I just wanted my freedom, Jimmy. He made a good offer. Kill the bitch, and I earn my freedom. I didn't even have to be a rat, just a gun. He ain't got nothing from me."
+ 
+Raynor just glared at his friend, drawing upon his memories of their shared history, and his experience as a Magistrate and Rebel, trying to find any hint of deception. The revolver was held steady, aimed right between Tychus's unflinching eyes. With a sigh, Raynor lowered the revolver, before thumbing the hammer back to safe and holstering the gun. "Alright, Tychus. I'll believe you, but no more secrets. So why now? You had months to say something before today. What's changed?"
+ 
+"Aww come on, Jimmy, you're smarter than that. We aint home no more." Tychus grinned, "In fact, we ain't even in the right time or space. Even if we were in the right time, well, I figure old Mengsk is so far away, he couldn't even get a signal through to blow my pretty little head off even if he wanted to. Heh. Damn fantasy nonsense is good for something I guess." Turning towards Swann, he asked: "Think you can take my cell off of me?"
+ 
+Swann just looked Tychus, or more specifically, his custom CMC-300, up and down. "You've been nothing but poison since you got on this crate, but no one, not even you, deserves to have Mengsk holding a gun to their head. I'll figure it out, don't you worry about that." Swann promised with the glee of an engineer certain of their ability to trounce the work of another they considered fourth-rate trash.
+ 
+"Hey, whoa!" Raynor held out his hands, terror in his voice, "You going to do it here? Tychus is probably a walking gas chamber now!" Referring to the fact that, since Tychus had found Jimmy on Mar Sara, and even before that, Tychus hadn't bathed for months.
+
+"Heh, better hold your nose, Boss." Tychus guffawed, "Been stuck in this armor since I got out of prison, and my body's itching for a good clean. Maybe you can get one of the ladies to start a bath for me?"
+ 
+The next week, word begin to spread of all of the engineers onboard walking around with gas-masks, either on their hips or wearing them. When asked, their only response was: "Findlay."
+
+----
+
+===<u>Chapter 5-7</u>===
+'''New Keyes City'''<br>'''Governess Motorcade'''<br>'''October 3rd, 3018'''
+
+A motorcade of an armored limo, a relic dating back to the Reunification War, rumbled down the road, itself flanked by eight escort vehicles; two on each side. A pair of ''Scorpion'' light tanks and six armored cars, the latter each armed with a pintle-mounted machine gun.
+ 
+"Owen, is this really necessary?" Victoria asked her long time personal aide, Owen Burnett. "I mean, it's been over two months since the pirates came."
+ 
+"My apologies, ma'am, but I'm afraid this was not your decision to make." Owen adjusted his glasses before reading from his datapad. "While we have captured nearly all of the pirates, there are still a handful who remain unaccounted for. Also, you were overruled quite thoroughly, if you recall." Owen's face didn't change an iota, but Victoria just knew he was smirking at her. "The young misters and miss were quite insistent, after all."
+ 
+"As were you," Victoria shot back, "Don't think I haven't noticed how you were part of this little conspiracy as well." Owen Burnett had been with Victoria since before she was married, and was not only her aide, but oldest and most trusted friend. An incredibly talented man, his competence and skill was only surpassed by his stiff and wooden personality. Since she had become governess, and he her aide, she had not seen his composure crack in the slightest. Least until he came back after her rescue by Mr. Raynor. He had been inspecting the militia's combat vehicles when the pirates had come, and done his best to return. When he all but smashed his way into her office after Mr. Raynor had gone, Owen had been the most disheveled she had ever seen him. And that was saying something. "You didn't even protest when the kids all but demanded this."
+ 
+Owen coughed, "Yes, well, the young masters and lady did have a point, after all." Referring to the Governess's children."
+ 
+"Owen, little Tatiana can barely speak!" Tatiana, her only daughter, had only turned three last month, while her twin sons, Edmund and Cristo, had turned ten this year.
+ 
+"Yes, and she presented a very strong argument against traveling with only a light detail." Owen gave a small smile before returning to his usual wooden exterior. "Currently, the damaged portions of the city and factories have been fully repaired. The recovered battlemechs are currently under refit and repairs at the vehicle depot, however progress has been slow. The lack of battlemech technicians has led to numerous delays, even with the aid of the captured technicians." Dumassas did not have any battlemech technicians, or really anyone who worked with battlemechs, with the exception of those with the pirates. They had partially resolved the issue by offering reduced sentences to those techs, in exchange for their work and teaching Dumassas citizens. "Of the mechs we recovered, the ''Stinger'', ''Wasp'', and a ''Locust'' are ready for operations, and are currently training potential recruits. The training has been… difficult, due to a lack of simulators, but they are eager. The other mechs are being used as training tools while they are being repaired."
+ 
+"And the ''Thunderbolt''?" Out of all the mechs they had received, two of them had been absolute wrecks, thanks to the Terrans and their formidable ''Crucio Siege Tanks''. The ''Jenner'' had been an absolute loss, according to the cooperative Techs, beyond anyone's ability to salvage minus the factory that produced it. The ''Thunderbolt'' on the other hand…
+ 
+"I'm afraid, Ms. Nica, that it has been determined that we lack the parts to effect even partial repairs. Many of the critical components were obliterated by the concentrated artillery barrage. The techs believe it is still salvageable, but is currently beyond our capacity to do so." The matter of fact delivery of the news didn't make it sting any less. The heavy mech would have been an incredible boon for her planet, even without the Terrans adding to its defenses. Owen, seemingly reading her mind as was usual, added, "I understand you may be feeling vulnerable from the absence of the Raider fleet, but Mr. Raynor has assured us that at the first call, they will return." The Terran fleet, as much as nine ships with only three of them armed could be called a fleet, had departed a few days ago. They had something about searching for 'minerals and catalytic elements' for their industry in the asteroid belt and nearby systems away from the FedSuns border.
+ 
+"I recall, Owen. It's simply that I feel highly vulnerable without them." As she looked up to the sky through the window, she couldn't help but recall how she felt, "It's incredible, isn't it? Scarcely a few weeks pass, and their warships have gone from being a daunting prospect hanging over our heads, to an auspicious sight, offering a feeling of safety like nothing else."
+ 
+"I do understand the sentiment, but if no incidents are to occur, they will not be back for a matter of weeks, if not months." The ''Raiders'' had made it clear that the resources they needed would be best found and obtained if their search proved fruitful. Whatever those resources were, Dumassas had been found wanting, and so the search. Additionally, they were searching for an asteroid to tug back to serve as the basis for their first orbital platform. Both instances required significant time to do so. Sighing, she waved to Owen to continue on.
+ 
+"In regards to the Terrans on-world, Dr. Hansen reports construction of the colony to be proceeding on schedule. The third of the bio-domes have been completed, with the fourth and fifth currently underway. They have been upholding their end of the bargain thus far, according to all reports from our people." Yet it was one more surprise added to the pile, and honestly, the governess doubted there was much that could shock her anymore. When she had agreed to the colony for the Terran refugees, she had expected them to be using prefabricated housing and local labor for more permanent housing. Instead they had constructed what amounted to a small town already on their own, all of it with just their IndustrialMechs and their Command Center.
+
+A Command Center, that was also a storage depot, smelter, and forge, to list a few capabilities. In short, materials went in, pre-fabricated parts came out. Already several thousand colonists had permanent homes, and the first Biodome had been delivered as promised. The biodome, built inside what used to be a heavily irradiated zone from the Succession Wars. The Terrans having also long since begun the process of reclaiming the irradiated zones closest to the Hub, city, and colony. Between the reclaimed land and the biodome serving as a climate controlled greenhouse, Dumassas was as prosperous as it once was before the FedSuns raids. Perhaps even more so.
+ 
+"And as you can see, they have also begun to trade with our people." And Owen was being quite literal, as the ATVs escorting her motorcade were all Terran made ''Mohican All-Terrain Vehicles''. The single occupant ATVs were simple to repair, and even simpler to operate. And were so durable as to be usable for ramming if desired. And it was just one among many, between the personal vehicles, trucks, and even genuine hover-vehicles that did not use air cushions. "Thus far, the people have been very receptive to the Terrans, and no problems have arisen. Though there have been some…strange purchases from the Terrans. Just yesterday, there was a request for delousing powder and…multiple bottles of scent remover and floral fragrances. It was purchased through the credit system. As for our people, this morning saw the delivery of the first shipment of medical supplies and technologies for our ownership and ammunition have been delivered. If this arrangement were to continue, however, Dumassas may recover to pre-Amaris levels of industry."
+
+"And that would be something beautiful to behold, wouldn't it, Owen? Remember when we were kids, we dreamed of taking back our world from the radiation? Recovering enough losTech to rebuild and prosper?"
+ 
+"Indeed, Ms. Nica, I do recall. And I must be honest, this was one of the methods we dreamed of, if in a roundabout fashion." Owen deadpanned, though both passengers knew the other was smiling. The moment passed as Owen returned to his datapad, "Now, to review our current schedule for today; we are on our way to the Hub to meet with the Terran supervisor on the ground, a Ms. Mora Kerensky. Apparently she wishes to know of your thoughts on the current progress at the worksite. Afterwards, will be the assessment of our new dropships. If the crews are on schedule, we should be able to begin loading cargo within the week." Referring the Mule and Leopard that the Raiders had not taken as salvage.
+ 
+As Owen continued to speak, Victoria couldn't help but worry how long it would take before word got out, outside of their plans.
+ 
+-----
+<br>
+
+Back at the Hub, an individual snapped a picture of a group of SCVs constructing a missile turret. As a red light began to flash minutely, the individual opened up the camera, removing the memory card. As they reached into their bag, the memory card joined several others in a secure container, replaced by a new and empty card. Slotting the new card into the camera, the individual continued to explore the Hub and the growing Terran colony, taking pictures of everything they could find.
+
+-----
+==='''''<u>Side Story: Dumassas-Terran(Koprulu Agreement)</u>'''''===
+<br>
+Dumassas-Terran(Koprulu Agreement)
+ 
+Concluded; July 24th, 3018
+ 
+The Signatories of this Agreement,
+
+Haven Refugees, Represented by Doctor Ariel Hanson
+ 
+Raynor's Raiders, Represented by Commander James Eugene Raynor
+ 
+Dumassas, Represented by Governess Victoria Nica,
+ 
+In a desire to foster relations between each, hereby agree to the following;
+ 
+'''<u>Article 1: General Agreements</u>'''
+ 
+All signatories are open to free-trade agreements, with individual self-applied restrictions of certain trade-goods.
+ 
+All signatories agree to a policy of mutual-defense; in the event should any hostile forces engage Dumassas, Haven, or Raider forces on, in orbit, or the system of Dumassas. Restrictions on the application of WMDs, including but not limited to; Nuclear, Biological, and Chemical weapons being applicable and denied as a First Strike option by all forces. Such application is hereby restricted to retaliatory strikes only.
+ 
+Free travel is to be allowed by citizens of all signatories between any and all regions, with the exception of military facilities. Access to military facilities by other Signatories is restricted, requiring coordination between the visiting and operating forces unless otherwise agreed upon hereafter.
+ 
+All citizens will hereby fall under the jurisdiction of the signatory in which any and all crimes are committed. Signatories of the accused citizens will be granted full access and involvement in any and all criminal investigations, prosecution, and defense of accused individuals. Criminal punishments will be solely the power of signatory jurisdiction, with the signatory of the accused allowed to file for appeals. Exception of Capital Punishments, which require the agreement of both Signatories; Jurisdictional and Accused.
+ 
+Crimes committed against a Signatory's citizen, while they are inside another Signatory, the injured citizen's Signatory will be granted the option of harmed citizen's signatory to determine punishments in the event of a guilty verdict.
+ 
+The Agreement shall now and forever be open to Amendment, hereafter, with the denial to any and all Signatories of altering this power.
+ 
+'''<u>Article 2: Haven Agreement:</u>'''
+ 
+The Signatory Haven agrees to provide the following to the Signatory Dumassas:
+ 
+1. Manufacturing capacity of Haven opened to use by Dumassas.<br>-  1. Contingent upon provision of blueprints, scrap materials, raw materials.
+2. Technical, and Medical services and knowledge<br>-  1. Limitations on Technical knowledge to exclude War Materials.
+3. Reclamation of Star League Logistics Hub (Hereafter the Hub), and of irradiated zones.<br>-  1. Hub is to be cooperatively owned by All Signatories, with Haven having primacy.<br>
+4. Multipurpose Dome structures to be constructed and then turned over to Dumassas.<br>
+5. Repair Services to be provided at cost for Dumassas infrastructure and military forces damaged/destroyed in pirate attack.<br>
+6. Joint-infrastructure projects<br>-  1. Starports to be constructed within the Hub and nearby to New Keyes City.
+
+'''<u>Article 3: Raider Agreement</u>'''
+ 
+The Signatory Raynor's Raiders agrees to provide the following to Signatories Dumassas and Haven:
+ 
+1. Dumassas to be granted Primacy status in all contracts and negotiations involving either Dumassas or Haven.<br>
+-  1. Military equipment on limited basis to Dumassas, contingent upon friendly relations being maintained.<br>
+- 2. Current generation equipment is restricted and excluded from this agreement.<br>
+--   1. Dumassas and Haven consent to restricting sale and use to their own standing forces. Total restriction of sale of any and all Terran military technologies to non-Haven sources.<br>
+-- 2. Determination of Terran Military Technologies to be determined by Terrans.<br>
+3. Training to be provided to both forces.<br>
+4. The establishment of an Early Warning System (planetary, orbital, and system) and eventual handover to Dumassas and Haven.<br>
+5. The establishment of Anti-Orbital defenses (planetary) on Dumassas, with eventual handover to Dumassas and Haven.<br>
+6. The establishment of a Multi-purpose Orbital Platform over Dumassas.<br>
+-  1 .Ownership to be shared between all Signatories, with Primacy to Raynor's Raiders.<br>
+-  2. Functions to include but not limited to:<br>
+--  1. Orbital shipyard<br>
+--  2. Orbital factories<br>
+--  3. Resource extraction and refinement<br>
+7. Construction, training in usage of, and eventual turnover of Command Center and ComSat station.<br>
+-  1. Includes construction of Booster Satellite Array over Dumassas.
+
+'''<u>Article 4: Dumassas Agreement</u>'''
+ 
+The Signatory Dumassas agrees to provide the following to Signatories Haven and Raynor's Raiders:
+
+1. Settlement rights to the region around the Hub for Haven civilians.<br>
+2. The recognition of Haven, the settlement, and its people as independent from the authority of Dumassas.<br>
+3. First Refusal to Haven and Raiders for any and all materials recovered during the reclamation of the Hub.<br>
+4. Technical and medical knowledge and technologies to be shared.<br>
+5. Mining rights to all other worlds and resources within the Dumassas system.<br>
+-  1. Dumassas to receive 10% of all mined resources, on a monthly basis.<br>
+-  2. Percentage determined if refined or raw materials requested.<br>
+Granting a Landhold to Raynor's Raiders<br>
+-- 1. Raynor's Raiders to be given authorization to construct a full military installation, up to but not limited to Castle Brian standards if so desired.<br>
+6. To serve as Mediator, negotiator, point-of-contact, and other requested roles between Signatories Haven and Raynor's Raiders with Inner Sphere and Periphery nations as needed/requested.<br>
+7. Full cooperation and providing aid, assistance, and supplies to both Signatories during Settlement period as needed.<br>
+- 1. Limitation of aid to purchase at cost or providing loans.
+
+'''<u>Article 5: Salvage</u>'''
+ 
+The Signatories Dumassas and Raynor's Raiders agree to the following Salvage Agreement:
+
+Signatory Dumassas to receive:
+1 ''Invader''-class Jumpship<br>
+1 ''Leopard''-class Dropship<br>
+1 ''Mule''-class Dropship<br>
+1 ''Thunderbolt'', TDR-5S<br>
+1 ''Jenner'', JR7-D1P<br>
+1 ''Commando'', COM-1P<br>
+2 ''Locusts'', LCT-1V<br>
+1 ''Commando'', COM-1D<br>
+1 ''Wasp'', WSP-1D<br>
+1 ''Stinger'', STG-3G<br>
+
+Signatory Raynor's Raiders to receive:<br>
+1 ''Union''-class Dropship<br>
+2 ''Blackjacks'', BJ-1P<br>
+1 ''Commando'', COM-1D<br>
+1 ''Locust'', LCT-1S<br>
+
+704.9 Million C-Bills<br>
+
+C-Bills to be provided as Credit to Raynor's Raiders<br>
+Dumassas to provide service of utilizing C-Bills on behalf of Raynor's Raiders at their request.<br>
+First usage of Credit: purchase of supplies and materials from Dumassas.
+
+All Signatories agree to abide by this Agreement.
+ 
+Signed by (and DNA [[Verigraph]] included)
+ 
+''Ariel Hanson''
+ 
+''James E. Raynor''
+ 
+''Victoria Nica''
+
+----
+
+=='''''<u>Chapter Notes</u>'''''==
+*; Author's Chapter Notes: ''Well all, here it is, almost 15000 words, with several scenes being expanded weeks after I first written them.''<br><br>''I imagine there will be many of you who are disappointed at the decision of the Terrans to stay, rather than go deeper into the Periphery.''<br><br>''I have presented my in-universe logic as best as possible, but I will reiterate them here, and also, my own justification.''<br><br>''The Terrans have to take into consideration their civilization population. A population who has been like those in the fleet in Battlestar Galactica fleeing the Cylons. Given a chance to settle on a world where they don't have to worry about the Protoss or Zerg at all?? Even the threat of the Federated Suns and the ongoing Third Succession War isn't enough dissuade them, seeing as they would see such a threat to be vastly lesser and easier to handle than what they are running from. That and running would take a major toll, seeing as it isn't a quick jump and run anymore for the Hercules colony ships. If the Hyperion, a workhorse Behemoth-class battlecruiser, who was upgraded by the Umojans, served with the Sons of Korhal, was presumbly repaired and upgraded during that time and then under the command of Raynor after he stole it, suffered damage, how could some colony ships not??''<br><br>''The Kraken-class didn't simply because it was extremely overbuilt even for its time (side-story on it to be posted later), and from its military to civilian history, was upgraded with multiple redundancies and protections because it was such an old ship, its operators wanted to make sure it would be fine.''<br><br>''Outside the in-story reasons, I had my own personal considerations as well. Namely this would be the easiest and best option for me personally to write an interesting and entertaining story. Taking them deeper into the periphery, perhaps someone else could write that story, but not me. I just couldn't see what I could write about that wouldn't end with "and then they waited it out before going home with just some new tech." Again, this is just me personally, not saying that it couldn't be. Just that I couldn't.''<br><br>''Also, the Dumassas-Terran Agreement, if it seems excessively one-sided? It largely is, at first glance.''<br><br>''Dumassas gets access to what they would consider to be losTech, future tech, and the protection of warships and a private army.''<br><br>''And the Terrans get...what, a home?? Well for the Terrans this is extremely enticing. As stated above, a place they can safely settle, relax, and finally recover, and very quickly is desirable on its own. But then further support from Dumassas as well, and not having to start from scratch alone??''<br><br>''But Dumassas doesn't get out of this easily either. They will be on the hook to the Raiders and Terrans for the debts, the details of this debt being in a side-story entry I'll be posting shortly after this.''<br><br>''Most of the stuff is just handing over things that will endear all parties to each other, and make sure the planet can and will be safe and protected. Neither the Raiders nor Haven refugees are the type to try and bleed Dumassas, and Dumassas isn't stupid enough to try and filch the Terrans.''<br><br>''But the crux of this agreement is, is that both sides are going to be highly dependent on the other. Along with the fact that, basically, Dumassas is the Terran Hegemony to the Raider's being the SLDF.''<br><br>''If anyone has any other questions, please be patient as I will be trying my best to get to them as I can. If there are enough that I need to answer with a  WoG, I'll make an information threadmark and mass-response.''<br><br>''Also, I will be posting the details of what Dumassas can produce in greater detail at a later today, and later today, will be posting the Terran upgrade trees the Terrans possess.''<br><br>''But they won't be formatted like a story for either. Just a straight info-dump''
+
+'''<<[[RotIS-4|Previous Chapter]]''' - <u>[[Raiders_of_the_Inner_Sphere#Chapters|Return to Story Index]]</u> - '''[[RotIS-6|Next Chapter]]>>'''<br>
+
+[[Category:Raiders of the Inner Sphere Story Chapters|05, Chapter]]

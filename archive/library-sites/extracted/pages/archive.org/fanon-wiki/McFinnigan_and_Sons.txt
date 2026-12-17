@@ -1,0 +1,130 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/McFinnigan_and_Sons
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-06-24T18:42:20Z)
+TITLE: McFinnigan and Sons
+
+[[File:McFinnigan and Sons bk.jpg|thumb|300x300px|McFinnigan and Sons Unit Patch]]
+{{InfoBoxMercenaryCommand
+|image=
+|caption=nó teaghlaigh (gaelic for Family Business)
+|title=McFinnigan and Sons
+|othernames=
+|founder=Kelly McFinnigan
+|datefounded=
+|datedissolved=
+|datedestroyed=
+|hq=
+|commander=Kelly McFinnigan, CO<br>James Fletcher, XO<br>
+|size=Reinforce Company<br>(4 Lances)
+|affiliation=None
+|status=Active (3029)
+|dragoonrating=
+}}
+
+==<u>Unit Description</u>==
+The '''''McFinnigan and Sons''''' is a Reinforced Company size mercenary command, best known being having family oriented camaraderie.
+
+;<u>Wiki Note</u>: The McFinnigan and Sons is the featured unit in the Fan Story, [[A Warrior's Family|A Warrior's Family]] written by HFC05 from Bg.BattleTech.COM/forums.
+
+----
+===<u>Unit History Highlights</u>===
+----
+====<u>Draconis March</u>====
+The ''McFinnigan and Sons'' Company was contacted in 2028/2029 as a training unit for nobles on Klathandu IV.
+The local nobily on planet had not like the idea of their families being "pressed into service" for newly formed [[FedCom]].
+''McFinnigan'' company began training notabilities military members to better defend Klathandu IV, when trouble arrived.
+
+By August 2029, the [[Draconis Combine]]'s regiments had invaded the planet, pressing the mercenary command into service beyond it's training contract.
+However, fight to fend of the Combine the invading ''9th Benjamin Regulars'' had gone badly.  The ''Raman Draconos March Militia'' (RDMM) was force to go guerilla warfare as when their initial planet drop, their leadership was killed.  ''1st FedCom'' Regiment, newly formed arrived soon after however their efforts were flagging as well. The newly minted regiment would suffer for it's lack of skills.
+
+Draconis March Lord, Sandoval would soon inquire of whom McFinnigan worked for and prompted to leave the planet.  Having seen flagging [[FedCom]] & Militia Marches struggle against the ''9th Benjamins'', McFinniagan recruited some of the soldiers before getting caught guerilla warfare soon to come.<br>
+
+===<u>Unit Insigna</u>===
+Unit Insignia: Celtic knot with three loops around a Harp, a Skull and a Mace<br>
+Motto: nó teaghlaigh (gaelic for Family Business)
+----
+===<u>Basic Composition</u>===
+''McFinnigan and Sons'' Company consists of four lances of BattleMechs, making it reinforced company. His sons, hold leader positions in most of the force's lances, save new recruit from Klathandu IV whom taking command of the Recon Lance.
+----
+
+===<u>Officers</u>===
+
+Unit Commanding Officer: Kelly McFinnigan<br>
+Unit Executive Officer: James Fletcher<br>
+Lance Leader (Assault Lance): Kelly McFinnigan<br>
+Lance Leader (Pursuit/Raid Lance): Patrick McFinnigan<br> 
+Lance Leader (Fire Support Lance): Fiona McFinnigan<br>
+Lance Leader (Recon Lance): Harold Calahad<br>
+Medical Doctors: Jackson Morgan (MDMS), Leslie Morgan (MDGP)<br>
+Master Pilot: Matthew Mitchellin<br>
+Master Mech Tech: Eric Heilezberg<br>
+Master Trainer: Yorik Tomax<br>
+Quartermaster: Jessica Lan<br>
+Legal and MRB Relations: Roweyna McFinnigan<br>
+
+-----
+=== <u>Unit Composition</u> ===
+
+'''''McFinnigan and Sons Mercenary Company'''''<br>
+Reinforced Company/Regular/Reliable<br>
+CO: Kelly McFinnigan<br>
+
+<u>Unit Summary</u>:
+----
+====<u>Assault Lance "Anvil"</u>====
+HGN-733 Highlander - Pilot: Kelly McFinnigan<br>
+CP-10-Z Cyclops - Pilot: James "Fletch" Fletcher<br>
+AWS-8Q Awesome - Pilot: Yorik Tomax<br>
+STK-3F Stalker - Pilot: Jin-seon Jessica "Ajumma" Lan<br>
+<u>Unit Summary</u>: Lead Formation<br>
+
+-----
+
+====<u>Pursuit/Raid Lance "Dullahans"</u>====
+DRG-1G Grand Dragon - Pilot: Patrick "Shillelagh" McFinnigan<br>
+WVR-6M Wolverine - Pilot: Gerald "Grizzly" Villon <br>
+KTO-18(Modified*) Kintaro - Pilot: Tatyana "Volchitsa" Fletcher<br>
+VLK-QA Valkyrie - Pilot: David Lee<br>
+<u>Unit Summary</u>: Mixed Weight class of Fast 'Mechs<br>
+
+----
+
+====<u>Fire Support Lance "Hammer"</u>====
+M6-A JagerMech - Pilot: Fiona "Guardian Angel" McFinnigan<br>
+CPLT-C4 Catapult - Pilot: Eugene "Crow" Harrison<br>
+TBT-5N Trebuchet - Pilot: Rolph Horsteng<br>
+DV-6M Dervish - Pilot: Dillon "Big D" Rowel<br>
+<u>Unit Summary</u>: Fire Support formation, with mix heavy & medium 'Mechs
+----
+
+====<u>Recon Lance</u>====
+GRF-1N Griffin - Pilot: Harold "Haphazard" Calahad
+VLK-QA(Modified**) Valkyrie - Pilot: Anastasia Vallois
+FS9-H Firestarter - Pilot: William "Joker" Cameron
+JR7-D Jenner - Pilot: Marietta Marie Rose "Mags" Camacho<br>
+
+<u>Unit Summary</u>: Medium & Light Machines, recruits from .<br>
+----
+
+====<u>Supporting Assets</u>====
+'''''Naval Asset- McFinnigan and Sons Company'''''<br>
+DS ''Tir na nOg'', ''Excaliber'' Class Combined Arms DropShip (Regular) <br>
+DS ''Phaidin'', ''Leopard'' Class 'Mech Carrier DropShip (Regular) <br>
+
+<u>Unit Summary</u>: No JumpShips
+-----
+
+==<u>Company Notes</u>==
+; KTO-18 Kintaro (Volchitsa) Modifications:<br>- Removal of LRM5 and Ammunition<br>- Additional Jump Jets to left and right torsos<br>- Additional Armor to front left and right torsos
+
+; VLK-QA Valkyrie (Vallois) Modifications: <br>Original Sync Tracker Targeting and Tracking system and Lynx-Shur communications system replaced with: Vallois Solutions experimental Agile Adaptive Aperture (AAA) Synthetic Radar Array, Vallois Solutions Targeting and Tracking systems, and Vallois Solutions Comms package. ( <u>Wiki Note</u>: This experiment fluff modification for this unique design quirk essentially gives the MechWarrior a -1 to hit.
+-----
+
+==References==
+<references/>
+
+==Bibliography==
+*''[[A Warrior's Family]]''
+*''[https://bg.battletech.com/forums/fan-fiction/a-warrior-s-family/msg1610763/#msg1610763 bg,battletech.com- Story Thread ]''
+
+[[Category:Works by HCF05|McFinnigan and Sons Company]]
+[[Category:Fan Mercenary Commands|McFinnigan and Sons Company]]

@@ -1,0 +1,31 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Qiáo's_Cuirassiers
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2026-04-07T21:44:01Z)
+TITLE: Qiáo's Cuirassiers
+
+{{InfoBoxMercenaryCommand
+|image=
+|caption=
+|title=Qiáo's Cuirassiers
+|othernames=
+|founder=Aleksandr Qiáo
+|datefounded=2893
+|datedissolved=
+|datedestroyed=
+|hq=*{{Sarna|Algot|Algot V}} <small>(2893—3006, 3135—)</small>
+*{{Sarna|Kurragin}} <small>(3006—3135)</small>
+|commander=*Aleksandr Qiáo <small>(2893—2922)</small>
+*Stepan Qiáo <small>(2922—2949)</small>
+*Hàoyǔ Qiáo <small>(2949—2988)</small>
+*Oscar Qiáo <small>(2988—3019)</small>
+*[[Langston Qiáo]] <small>(3019—3055)</small>
+|size=*75% of full Regiment strength as of 3145
+*90% of full Regiment strength as of 3151
+|affiliation=*Independent with strong ties to the {{Sarna|Capellan_Confederation|Capellan Confederation}} <small>(2893—3087)</small>
+*Capellan Confederation <small>(3087—)</small>
+**{{Sarna|Capellan_Confederation_Armed_Forces|Capellan Confederation Armed Forces}} <small>(3087—)</small>
+***{{Sarna|Citizens'_Honored|Citizens' Honored}} <small>(3087—)</small>
+|dragoonrating=B+
+}}
+'''Qiáo's Cuirassiers''' was a {{Sarna|Capellan_Confederation|Capellan}}-aligned {{Sarna|Mercenary|mercenary}} command established in 2893 by Aleksandr Qiáo, a veteran of the {{Sarna|1st_Ariana_Fusiliers|First Ariana Fusiliers}}.
+[[Category:Anonymous ONI agent]]
+[[Category:Works by Anonymous ONI agent]]

@@ -1,0 +1,111 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/ABKoS_Chapter_25
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-02-14T21:38:36Z)
+TITLE: ABKoS Chapter 25
+
+[[File:The_Adventures_of_Beer_Keg_of_Science!_(Cover).jpg|thumb|373px]]
+==Chapter 25<br><br>[[The Adventures of the Beer Keg of Science!]]==
+[[ABKoS Chapter 24|Previous Chapter]] | [[The Adventures of the Beer Keg of Science!|Return to Story Index]] | [[ABKoS Chapter 26|Next Chapter]]
+===Uncharted Brown Dwarf System, 15 Light-Years from Stettin===
+-----
+<br>'''Main Computer, NMS ''Beer Keg of Science!'''''<br>
+
+[T = Indeterminate]<br>
+
+[Jump Complete]<br>
+[T = Jump + 5.0 sec]<br>
+[System Autostart: SDS-MAC_M-4.1.3159.BKoS]<br>
+[SDS-MAC_M-4.1.3159.BKoS Online]<br>
+[KF Drive…OK]<br>
+[Transit Drive…OK]<br>
+[Weapons Systems…OK]<br>
+[External EW Sensors…EM Interference from jump clear in T = J+30 sec]<br>
+[External Optical Sensors…OK.]<br>
+[Navigation Check…EM spectrum from local star matches 92.36% expected from target brown dwarf.  Stellar drift calculations indicate expected arrival time within 94.5% accuracy. Both outside normal acceptable margins of error, continuing to monitor.]<br>
+[Internal Sensors…OK]<br>
+[Crew Vitals…Warning! Crew vital signs indicate significant TDS symptoms among 100% of crew and passengers.]<br>
+[Crew unresponsive. Continuing to attempt communications.]<br>
+[“''This is getting to be ridiculous.''”]<br>
+
+-----
+<br>'''Primary Med Bay, ''NMS Beer Keg of Science!'''''<br>
+
+
+Lieutenant Commander Alan Cottle’s head felt like he’d been on a week-long bender, fell on his head, got back up, went on another bender, then decided to sleep off his hangover in a centrifuge with a hammer juggler.<br>
+
+Distantly, Cottle could hear the sound of sirens, and a disembodied voice trying to get his attention.  As his head cleared, he managed to croak out a reply.  ''“Mac, did anyone ever tell you, you have the voice of a songbird slowly drowning in tar?”''<br>
+
+{“''So noted.  Incoming casualties.  TDS cases – fewer severe cases, but universal across the crew''”}<br>
+
+“''Ain’t that the truth,” Cottle rasped.  “Williams, you still alive over there?''”  As the chief medical officer unbuckled himself from his seat, he swept his eyes across his med bay, looking for his assistant.<br>
+
+“''For certain values of alive,''” replied Lieutenant SG Arthur Williams.  “''I’ll get a triage team together, as soon as I triage our triage team.  Was it just me, or was that significantly worse than last time?''”<br>
+
+His head still swimming, but with work to do, Cottle replied, “''Worse?  My brain feels folded, spindled and mutilated.  If we weren’t about to be bombarded with TDS cases, I’d say I need a drink, and a smoke, but I feel like I’ve been drinking for two weeks straight anyway.''"<br>
+
+“''Doc, you don’t smoke.''”<br>
+
+“''I know,''” Cottle agreed.  “''That’s what worries me.  All right, time to get to work, then''.”<br>
+
+-----
+'''Bridge, NMS ''Beer Keg of Science!'''''<br>
+
+''“Well,”'' Mo O’Brien-Howard croaked out, ''“that whole experience sure did suck.  Just to check, though, did we all just…”''<br>
+
+''“Meet beings of phenomenal cosmic power, in their own living space, more or less?”'' Lea Carpentier asked from the captain’s seat.  “Yes, Mo.  Yes, we did.  We’ve got more important things to worry about right now.  Crew status?”''<br>
+
+{“''Med Bay has started triage, Captain.''”} Mac, the ship’s AI chimed in.  {“''Physically, better than last time.  Mentally…we’re all remembering things.''”}<br>
+
+''“We, Mac?  You should’ve been asleep.”''<br>
+
+(“''Someone wanted to talk.''”}
+
+“''Got it.  Table it for now.  Damage control?''”<br>
+
+{“''In the green.''”}<br>
+
+Lea shook her head.  “That seems unlikely.”<br>
+
+From his station, Rozhenko shrugged. ''“I have to concur, though, Captain.  We’re showing green at my station.”''<br>
+
+''“OK, then.” '' Lea pressed a button on the arm of her console.  ''“Bridge to Engineering.  Reno, still with us down there?”''<br>
+
+”''Everything’s just sunshine and frakkin’ puppies, Captain.  I don’t mean that literally, though.''”<br>
+
+“''Good to hear''.”  Lea closed the channel.   “''And, now, for perhaps the most important question.  Bridge to [[CIC]].''”<br>
+
+“''CIC, Kirk here.''”<br>
+
+“''Oh good.  James, would you be so good as to ask Lieutenant Howard if he would be so kind as to figure out what universe we’re in?''”<br>
+
+”''Captain, this is Howard.  Already on it.  The good news is we’re no longer in the same universe as Stettin.  The bad news is I’m not sure we’re in ours, either.''”<br>
+
+“''Comms traffic?  [[Fax]], [[HPG]], anything?''” Lea asked.<br>
+
+From his station, Ensign Phoenix shook his head.  ''“I’m not able to spin up the HPG, Captain.  It’s like there’s too much interference still.  And traffic on the Fax network is…I can’t make heads or tails of it.  It’s all jumbled, hopelessly corrupt, and out of order.  I don’t think I could get a signal through there and even have it comprehensible an AU away, let along light years.”''<br>
+
+Mo frowned.  ''“That’s nothing like it was over Stettin.”''<br>
+
+''“No, ma’am,”'' Phoenix agreed.  ''“It’s also nothing like it was before we jumped to Stettin, either.  That was noisy, but nothing like this.”''  He keyed in a sequence on his panel, routing the data to Mo’s station, as well as to Bob’s station down in CIC.<br>
+
+''“This is…”'' Mo started.  ''“…what the hell is this?  We’re still where we expected to be, right?”''<br>
+
+{“''We appear to be.''”} Mac agreed, with a hint of uncertainty.  {“''At least, we’re 15 light-years from Stettin, heading towards Niops.''”}
+
+Lea frowned.  ''“So, to sum up, we may or may not be in our universe.  We can’t contact home, so we’ll be showing up in a Niops system that may or may not be ours, in a cruiser capable of nuclear surface bombardment.  At least some of us on the crew remember being in contact with weakly godlike entities in the space between universes, who warned us this might happen.  Am I missing anything notable?”''<br>
+
+{“I'' visited a recreation of a pub in Chicago with an entity who went by the name Uriel.  Or Mr. Sunshine.''”}  Mac added helpfully.<br>
+
+''“Accorded Neutral Territory,”'' Lea asked, enunciating the capital letters.<br>
+
+{“''That’s the place, yes.''”}<br>
+
+“''Oh good,''” Lea replied drily, “''someone else resonating with the same other universe as me.  Anyone else?''”<br>
+
+”''You know, if if this isn’t our universe,''” Kirk added from CIC, ”''then there might be another ‘us’ here, right?''”<br>
+
+''“Duly noted.”''<br>
+
+--------------------
+
+[[ABKoS Chapter 24|Previous Chapter]] | [[The Adventures of the Beer Keg of Science!|Return to Story Index]] | [[ABKoS Chapter 26|Next Chapter]]
+[[Category:Beer Keg of Science Chapters|25]]

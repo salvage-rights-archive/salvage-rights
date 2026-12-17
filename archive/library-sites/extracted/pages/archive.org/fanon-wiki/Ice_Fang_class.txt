@@ -1,0 +1,72 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ice_Fang_class
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2023-10-29T21:36:47Z)
+TITLE: Ice Fang class
+
+{{InfoBoxWarShip
+| image = ???
+| name = Ice Fang class
+| manufacturer = Snow Raven Yards
+| Use = Frigate
+| Tech Base = Clan
+| Cost = ??? C-bills
+| Introduced = 2948
+| Mass = 750,000
+| Length = 697 m
+| Sail Diameter = ???
+| Fuel = 2,500 tons
+| Burn Rate = 39.52
+| Safe Thrust = 1.5G
+| Top Thrust = 2.5G
+| Sail Integrity = 5
+| KF Drive Integrity = 15
+| LF Battery = Yes
+| Armament =1 x Heavy Naval Gauss
+<br>4 x Medium NPPCs
+<br>4 x NAC 30s
+<br>10 x NL55s
+<br>14 x NL45s
+<br>12 x ER PPCs
+<br>40 x Large Pulse Lasers
+<br>24 x Anti-Missile Systems
+| Armor = 600 tons of Lamellor Ferro-Carbide
+| DropShip Capacity = 3
+| Aerospace Fighter Capacity = 10 with 5 launch doors
+| Crew = 308
+| Elementals = 25
+| Passengers = 30
+| Grav Decks = 1
+| Escape Pods/Life Boats = 12/18
+| Heat Sinks = 3,522 Double Heat Sinks
+| Structural Integrity = 40 
+| Cargo Capacity=179,918 tons
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+
+The Ice Fang class was a frigate model designed by the shipwrights of Clan [[Snow Raven]]. After the success of the Nightlord class the clan's designers turned their attention to creating smaller warship models with the Ice Fang the first to reach production. While not as common outside Clan Star Raven's fleet as the Nightlord Clan Coyote and Clan Ghost Bear each possess several, and Clan Wolf, Clan Jade Falcon, Clan Diamond Shark and Clan Nova Cat each have or have had the vessels in their Touman.
+
+
+
+
+==Armament==
+For Anti-warship purposes the Ice Fang class has a single heavy Naval Gauss Rifle, and pairs of NL55s and NL45s in the nose. The fore and aft left and right bays each contain a Medium Naval PPC and two NL45s while each broadside bay carries a NAC 30, and 3 NL55s. Finally the aft bay contains 2 NL55s and 4 NL 45s Each bay also carries 2 ER PPCs, and 5 large pulse lasers for use against hostile fighters, along with 3 anti missile systems for point defense
+
+==Cargo==
+
+Fully loaded the vessel carries one Star of 10 aerospace fighters with 5 launch doors and 179,918 tons of cargo
+
+
+==Variants==
+The prototype [[Lava Fang class]] Frigate was initially an Ice Fang that was modified during construction to serve as a test bed for a number of new laser based technologies.
+
+==What if Warships remained active version==
+
+the history of the Ice Fang class remains much the same until the 3050s when the strength of the warship fleets of the Inner Sphere and the need for warships to patrol the occupied zones lie to all of the invading clans seeking to obtain warships that could be constructed quickly with Ice Fang production tripling by 3062 nd the number of Clans equipped with the vessel growing to a dozen.
+
+==References==
+<references />
+
+[[Category:WarShipsCustom]]
+[[Category:User: Roguestar]]

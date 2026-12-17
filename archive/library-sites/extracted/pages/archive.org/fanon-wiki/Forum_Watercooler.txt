@@ -1,0 +1,28 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Forum:Watercooler
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2009-05-15T01:14:17Z)
+TITLE: Forum:Watercooler
+
+<div class="forumheader">'''Forums:''' [[Forum:Index|Index]] > {{PAGENAME}}</div><br />
+
+Welcome to the Watercooler.  This is a place for community discussion about this Wikia.  To add a new topic, please type the title in the box below and click "Add new topic". You can include forum pages in categories as for other pages.
+
+[[Special:Recentchangeslinked/Category:{{PAGENAME}}|View recent changes for this forum]] | [[:Category:{{PAGENAME}}|View alphabetic list of topics]]
+
+----
+<table width="100%"><tr><td><!-- You could create (or transclude) a forum header here --></td><td width="50%"><createbox>
+break=no
+prefix=Forum:
+preload=Template:Forumheader/{{PAGENAME}}
+buttonlabel=Add new topic
+</createbox></td></tr></table>
+<table class="forumlist" width="100%"><tr><th class="forum_title" align="left">Topic</th><th class="forum_edited" align="left">Last Edit</th><th class="forum_editor" align="left">Last Author</th></tr>
+<forum>
+namespace=Forum
+category={{PAGENAME}}
+shownamespace=false
+addlasteditor=true
+historylink=true
+cache=false
+</forum></table>
+
+[[Category:Forums]]

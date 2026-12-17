@@ -1,0 +1,44 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Warthog_(Aerospace_fighter)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2011-10-06T13:07:09Z)
+TITLE: Warthog (Aerospace fighter)
+
+{{SarnaFanon}}
+{{InfoBoxASFCustom
+| image = [[Image:*.***|191px]]
+| name = Warthog Heavy Assault Fighter
+| designer = ???
+| manufacturer = Northrop Industries
+| model = WTH-G617A
+| Class = Heavy
+| Tech Base = Inner Sphere
+| Introduced = 3055
+| mass = 75
+| structural integrity = ???
+| frame = ???
+| power plant = 240 XL Engine
+| Fuel = ???
+| armament = [[Rotary AC/5]],6x [[SRM-6]] 
+| communications system = UNICOM 776
+| tracking & targeting system = Raytheon ATM 868
+| heat sinks = 15 Double Heat Sinks
+| BV (1.0) = ???
+| BV (2.0) = 1901
+}}
+
+
+==Description==
+Developed in [[3062]] for the [[Free Rasalhague Republic]], the Warthog is a heavy ground-attack [[Aerospace fighter]]. Intended solely for anti-vehicle and [[BattleMech]] operations, it is equipped with a massive quantity of short-ranged firepower. The fighter's distinctive twin tails, and massive wing load all confer massive firepower and heavy armor, making the Warthog the bane of armor crews and 'Mech pilots alike. 
+
+==Armament==
+Designed for pure short-range firepower, the Warthog mounts a [[Rotary AC/5]] in its nose, with three podded [[SRM-6]]s under each wing.
+
+==Variants==
+WTHG-617B- This variant of the Warthog is designed for short-range accurate fire over longer-duration air support missions, and replaces four SRM-6 pods with four [[Medium Pulse Lasers]] and twelve [[Napalm Bomb]]s.
+
+WTHG-617H- Extremely popular in Periphery states, the Warthog-H is extremely simple to resupply. It replaces four [[SRM-6]] pods with sixteen [[Rocket Launcher-10|ten-shot Aircraft Multiple Rocket Pods.]] BV-1953
+
+==References==
+<references />
+
+
+[[Category:AeroSpace FightersCustom|{{PAGENAME}}]]

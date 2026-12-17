@@ -1,0 +1,77 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ace_Combat:_Conversion_Rules_for_MechWarrior_Destiny_RPG
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-04-06T00:54:26Z)
+TITLE: Ace Combat: Conversion Rules for MechWarrior Destiny RPG
+
+[[File:Ace Combat - MW Destiny Aerospace Rules (Cover Art).png|frameless|right|450px]]
+{{InfoBoxProduct
+| image               = 
+| name                = 
+| type                = Rulesbook
+| author              = @allaruscustodes<br>Wild-Cat144
+| development         = 
+| primarywriting      = 
+| pages               = 25
+| cover               = WildCat-144
+| interiorart         = 
+| illustrations       = 
+| publisher           = (Fan-made product)
+| productioncode      =  [https://drive.google.com/file/d/1OaKrVCY6NjZRhej0pQcE3LAatSJJhz9Z/view?usp=drive_link Rule Book Download Link]
+| year                = 2025
+| ISBN10              = 
+| ISBN13              = 
+| MSRP                = 
+| content             = Conversion Rules for Game Play
+| era                 = Any
+| timeline            = 
+| series              = 
+| precededby          = 
+| followedby          = 
+}}
+
+==<u>Description</u>==
+'''Ace Combat: Conversion Rules for MechWarrior Destiny RPG''' is a Fan-Made book  (abbreviated '''AC:MWD''') also known as '''''Destiny: Ace Combat''''' created by Battletech fans @allaruscustodes and Wild-Cat144.
+
+This rules book contain homebrewed rules intended character creation and game play of Aerospace Combat in '''[https://www.sarna.net/wiki/MechWarrior:_Destiny MechWarrior Destiny RPG system.]'''  
+
+*;'''Wiki Editor Note''': This is a [https://en.wikipedia.org/wiki/Living_document LIVING DOCUMENT] as of this writing.  Current downloadable document is Beta version which subject to change.  The book is being updated still. Wiki maintains copy, but downloaders should use the Author's Link due to it being updated.  Permission has been granted by the author to allow the wiki to link this project here.
+
+==<u>Downloading Link for Book</u>==
+[https://drive.google.com/file/d/1wY9rxaAWDBxEdx-Rnbawk9nmyzuPS9-Z/view?pli=1 Download Link for MW Destiny: Ace Combat Rules]
+
+==<u>Contents</u>==
+* Table of Content
+* Character Creation!
+**1: Create a character theme 
+**2: Choose experience Level 
+**3: Assign Attribute Points 
+**4: Assign Skill Points
+**5: XP Progression 
+**6: Choose Traits
+**7: Choose Special Piloting Ability 
+**8: Choose Weapons And Inventory Items 
+**9: Choose Hardware 
+**10: Create character background
+* Available Fighters
+** Armor And Internals
+** Aircraft Weapons 
+** Aircraft Equipment
+* Aircraft Combat Rules
+** Weapons Attacks
+*** Radar Lock on
+*** Anti-ECM Scan:
+** Aircraft Movement
+*** Safe Thrust
+*** Max Thrust
+*** Moving from Hex to Hex
+*** Angels 
+** Aircraft Maneuvers
+*** Basic Maneuvers
+*** Aircraft Advance Maneuvers
+
+==<u>Related Articles</u>==
+* [[Rubal 3025 (Campaign Book)]]
+
+[[Category:Fan Source Books|Ace Combat]]
+[[Category:Works by @allaruscustodes|Ace Combat]]
+[[Category:Works by WildCat-144|Ace Combat|]]
+[[Category:Rule Books]]

@@ -1,0 +1,615 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Free_Trader's_Guide_to_the_Inner_Sphere_(Katherine-verse)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-06-28T19:07:18Z)
+TITLE: Free Trader's Guide to the Inner Sphere (Katherine-verse)
+
+[[File:Free Trader's Guide to the Inner Sphere (Cover Art).png|frameless|right|400px]]
+{{InfoBoxProduct
+| image               = 
+| Series Name         = Free Trader's Guide to the Inner Sphere (K-Verse)
+| type                = RPG Suppliment
+| author(s)           = AlphaMirage
+| primarywriting      = 
+| Fan Sourcebooks     = 
+| No# Books in series = 
+| Fan Stories         = 
+| Source Hyper Link   = 
+| First Published     = Feburary, 2021
+| content             = Analyst of Space Commerce/Trade their use.
+| era                 = [[Civil War Era]] <br> [[Jihad Era]]
+| timeline            = 3072-3090
+| series              = Katherine
+| precededby          = 
+| followedby          = 
+}}
+
+==Description==
+'''Free Trader's Guide to the Inner Sphere''' is a in-universe publication written by fan writer, AlphaMirage.  This is essay of background and in-sight of proper use of space trade for new members of the organization.
+
+While the in-fiction reflects the current state of the Inner Sphere in AlphaMirage's [[Katherine-verse AU]], it does convey information on game play usage of space trade in [[BattleTech]] as a tabletop game. 
+
+==Canonicity==
+The book is not canon in sense of the Katherine-verse AU's version of the events after 3050. It differs greatly with historical events past that date.  With various of the Civil War, the early/shorter Jihad, 2nd Star League surviving beyond the Jihad. Additional AU-exclusive nicknames for canon items.
+
+<u>However</u>, game play analyst is valid and considered to be functional correct for game play use for any setting. has it[s own classification on the use of existing trade with physical equipment & how its properly used with some liberities not covered by canon sources.<br>
+
+==Content==
+===Concerning JumpShips at large===
+
+Since the initial colonization of Mars, mankind has engaged in interplanetary trade. Despite the vast difference between points the fundamentals are the same. Space is mostly empty so any goods need to come from somewhere and go to somewhere else often passing through several way stations along the way. JumpShips and the HPGs enable the Imperial Great Houses and Clans without them mankind would be in a benighted and isolated species.<br>
+
+The creation of JumpShips meant that mankind was no longer confined to Sol. Now humanity occupies more than two thousand worlds worthy of being marked on maps with a hundred or so in the deep periphery. Innovation over the years created the dock collar system enabling even larger DropShips to be carried from system to system. Like any piece of transport infrastructure if it is not moving its not making money.<br>
+
+A jump core's basic charge cycle is dependent on star type but the average is 178 hours when using a sail or roughly more than a standard week. Thus a JumpShip can execute 49 jumps per standard year traversing up to 1470 LY, slightly less than the distance from [[Luthien]] to the [[Pentagon Worlds]]. This is using the standard method and it works well enough but is rather slow and thus not very economical under present conditions for all but the most expensive cargos.<br> 
+
+During the [[Star League era]] many recharge stations of various sizes were created to speed along JumpShips, some were built around dim stars, others above major hubs sometimes in both standard points. These were expanded during the [[Civil War Era|FEDCOM era]] but the [[Jihad]] has damaged many of them. With access to a recharge station a JumpShip's safe cycle time can be reduced to 123 hours. This enables a normal JumpShip to move 2130 LY, enough to go from Terra to Strana Mechty with time left over to go to the Pentagon Worlds twice.<br>
+
+Most JumpShips run something called a burner combining the best of both worlds. Recharge stations are only located on high volume routes and charge a steep price per dock collar even if you get a slot. So while more jumps are conducted they cost more and are limited to certain routes and times. It is possible for an experienced crew to bring the cycle time down to 150 hours with an increase in fuel consumption, by 50% for a normal JumpShip and doubling for ''Swift'' JumpShips, using their on-board reactors. Thus the standard calendar for free traders becomes 58 jumps per year regardless of stellar type. While this method uses a great deal of fuel hydrogen is ubiquitous and with cheap fusion power abundant while jump collars are neither.<br>
+
+JumpShips themselves are amazing feats of engineering. Each is precision crafted to almost impossible to imagine standards only legible in scientific notation. Some have survived into the modern era but when built are given a century of useful life. With careful maintenance some endured the [[Succession Wars]] as there was no other option at the time to replace them, [[Clan Sea Fox]] still operates ''Leviathan'' Class JumpShips dating back to the Exodus Fleet for bulk transport.<br> 
+
+In this present Quatre Belle Naval Yards and Syrstat Shipwrights leverage technology thought lost to restart production and reconnect planets lost during the Jihad. The Clan Cageworks and JumpShips operate closer to the former [[Draconis Combine]] and [[Capellan Confederation]]. Now only the Trinity States follow this model of total government control.<br> 
+
+These ships are expensive pieces of state hardware but they rarely stay so although they all can be impressed into national service in a dire emergency. The Great Houses commission their creation at a 25% markup with bond issues. It may seem small but a lowly Merchant nets the Shipyard hundreds of millions in profit. There they remain for the first 30 years of their operational life, most often in military service where they are worked hard and abused more than a little. After that they are leased to shipping syndicates or large well-connected corporations like Defiance or Irian where they serve another 30 years. After this lease ends their owners sell them off for half what the Great Houses paid and take another lease as age starts to take its toll and operating costs increase (by 5%).<br>
+
+This second lease is either a 20 or 40 year term to a smaller shipping group, corporation, or group of nobles. These frequently run high volume routes in safe spaces as the terms are more demanding. The most popular one is the Terran Transfer Route from Chesterton to Solaris through Tikonov servicing the FEDCOM trade. Another is the [[Free Worlds League]] and Draconis Combine trade through the Irian-Dieron Axis through Talitha.<br>
+
+Losing the Grand Republic was one of the biggest body blows to the Capellan Confederation as this corridor produced the majority of their foreign income. Sun-Tzu Liao and The Word of Blake's campaign to reclaim this corridor had some of the fiercest fighting during the Jihad. Despite all of this the Grand Republic had mostly returned to its pre-Jihad state after a mere two years and continues to fiercely defend its independence from its former Capellan masters.<br>
+
+At the end of the century of service a JumpShip is often resold a third (or fourth if a 20 year term) time to non-profits, lesser nobles, mercenaries, or periphery states. The proceeds reinvested by their former owners into another ship. Maintenance costs are elevated (to 7.5%) but the jump collar cost is competitive. In fact the standard 'slow' calendar is less expensive thus these jumpmasters principally service the further reaches of the Great Houses and Periphery far from any recharge stations.<br>
+
+====<u>Notable JumpShip Classes & Their Roles</u>====
+While there are many types of JumpShips this regards commercial vessels. These are sub-divided into three main categories based on intended use, Express, Circuit/Cycler, and Direct/Liner.
+
+The '''Executive''', formerly known as '''Explorer''' class, JumpShip is a VIP transport. These vessels principally move nobles around capital worlds or high value individuals to Solaris. Each of these areas has wealthy customers visiting many properties relatively close by that can pay for premium service or privacy. Its 10 First Class Cabins and private shuttle bay provide that in spades.<br>
+
+'''Swift''' class JumpShip, formerly known as the '''Scout''' class, are almost always found in service to the Great Houses. Their fast charge (80% normal) and low emergence signature makes them ideal for covert deployments and a single DropShip is enough for raids. Larger corporations use them for emergencies (or at high charters) and as backup to more profitable vessels. Smaller groups survive by running high profit routes. The Magistracy of Canopus’ ''Radiance Starliner'' combines a Princess DropShip with a Swift JumpShip taking well to do tourists on unforgettable vacations on major tourist worlds inside state owned resorts.<br>
+
+
+'''Circuit''' ships visit each once per circuit. These are often centered on a pair of regional capitals. Four JumpShips typically run this route ensuring quarterly visits to each world. Reducing or increasing the number of ships can alter the period but rarely below 2 months where more direct methods with larger JumpShips start becoming competitive.<br>
+
+
+The '''Liberty''', formerly known as '''Invader''', Class is not only the most common JumpShip it is also a marvelous Circuit trader. It's three collars and relative light weight provides maximum efficiency for a low volume vessel. Most basic bulk cargoes carried aboard smaller transports become unprofitable past 3 jumps so the Invader will often release and pick up a new DropShip at each stop.<br>
+
+
+A venerable classic the '''Tramp’s''' four collars provide incredible versatility and volume but at higher cost. Indeed, it is one of the most expensive jump vessels to operate losing out to all but the Swift class throughout its lifetime. Despite that it is a reliable design and almost all of them are old enough to be paid in full. These private traders typically service a tighter Circuit of fewer than 12 worlds taking advantage of the rule of three.<br>
+
+
+'''Direct or Line''' vessels operate between several planets shuttling DropShips between them as they pass. These ships will transit between world twice or more during the circuit. Suspected traffic and overall length will determine how many or of what type of JumpShip is used. Normally at least two vessels run these routes meeting in the middle and exchanging any DropShips going opposite directions with space stations providing transloading services. Traffic needs to be heavy to be worthwhile, at least monthly, often biweekly.<br>
+
+
+'''Nebula''', formerly '''Merchant''', class ships are the smallest of their type. Two docking collars makes it expensive to transit on but are just large enough where older ones often operate as Charters. Their cost per collar is competitive with the larger but less efficient Tramp. This limits profitable routes to around five planets capable of exporting (or importing) small volumes of high value goods to one another. These are similar to Circuits and a Nebula Line often feeds into or connects higher volume routes that need regular trade.
+
+The '''Star Lord’s''' six collars make it among the most competitive freighter class. Its hanger bay and luxurious passenger accommodations make them popular for less affluent nobles or businessmen that still want to travel in comfort and style rather than packed in steerage quarters on higher capacity vessels. With the collar capacity of two Liberty class vessels and a similar cost per collar they regularly collect and distribute DropShips to more distant thus less competitive Hubs. Their rarity is being corrected as SelaSys Inc repairs its yards post-Jihad and Boeing Interstellar builds up capacity to expand production as trade volume increases.<br>
+
+'''Leviathans''' have plied the space between worlds for centuries and show no sign of stopping. Spared the destruction of the [[Reunification War]] most of these vessels left with [[General Kerensky|Kerensky’s]] [[Exodus Fleet]] although some remained in private hands. Completely unsuited for military service the design was further spared destruction during the Succession Wars. However, none were built during that time so the class fell into near extinction after being stripped for spares. Clan Diamond Shark and Snow Raven brought many of these with them from the [[Clan Homeworlds]]. Syrstart Shipwrights have decided to begin building them once adding to their already brisk parts business. Eight docking collars provide twice the moving rate of a Tramp but at much lower cost due to better initial design. A 2% better maintenance efficiency and no debt certainly help.<br>
+
+Mighty '''Monolith''' transports, the largest of the standard core JumpShips, serve as the prime mover of space traffic. With nine collars they move immense amounts of cargo relatively inexpensively only beaten by the ''Star Lord'' for cost. This scale allows goods that normally would not be profitable to become so. However, they are incredibly expensive to maintain and thus need every collar full or will rapidly hemorrhage money. This dependence limits routing and most remain in government service or mothballed. Idled yards like those of Rashpur-Owens Interstellar have been tasked with producing parts for export.<br>
+
+====Notable DropShips & Smallcraft types / roles====
+
+No discussion of JumpShips would be complete without DropShips whose job it is to take cargo to market. Everything from the tiny ''KR-71'' Smallcraft to lumbering ''Behemoths'' move cargo through space the same way. For easy discussion these are divided into four types,<u> Shuttles, Lighters, Exchange, and Bulk</u>.<br>
+
+*''<u>Wiki Note</u>: Smallcraft are not necessary mention in this section, as the original author has mixed them in with bigger DropShips. Wiki has inserted smallcraft in this section not to confuse newer players what these vehicles are.''<br>
+
+<u>Shuttlecraft</u>: This is a type of Smallcraft which are very tiny for larger spacecraft most are the size of an Aerospace fighter. Typically used in trade between small stations within a system. The majority never jump beyond their initial transit to a location. Those that do are used to transport miscellaneous goods to ship’s crews.<br>
+
+''KR-71'' and ''ST-46'' shuttles are functionally similar but mechanically different. The ST has more passenger capacity while the KR has more fuel and cargo. Either can land on a planet and lift off again making them the primary transport to moon bases or orbiting platforms. More commonly they are used as a fast way to move long distances on a planet through a sub-orbital hop.<br>
+
+The ''S-7A'' smallcraft are entirely space-bound, their weak structure, lack of lifting surfaces, and small engines make room for a larger cargo bay. These are the most efficient shuttle by cargo weight and frequently used as refueling and replenishment ships.<br>
+
+''K-1'' Dropshuttles are used as larger version of the KR and ST series. Indeed, a ''K-1'' combines cargo and passenger capacity so well that most JumpShips and space stations use it in lieu of smaller shuttles.<br>
+
+<u>Lighters</u>: These are defined as ships with fewer than 5 kilotons of cargo capacity. Their small volume limits the types of cargo hauled to only valuable goods for short trips. However, they can very cheaply transport goods from a planet to a jump point. There they transfer cargo to or from a space station or larger DropShip freighter. This cargo is taken to its final destination leaving the larger freighter to continue its trek while the Lighter returns to base.<br>
+
+Aging ''Manatees'' Cargo DropShips still serve in the Inner Sphere centuries after its creation. With slightly more than a kiloton of cargo it is typically used as a freighter for orbital mining concerns. As its weekly cargo burden is comparable to market rates for hydrogen it often serves light duty as a fuel tanker and resupply ship. Unless carrying an unusually valuable cargo it is just not profitable to transit on a docking collar.<br>
+
+''Danais'' DropShips while comparable in size, shape, and cargo capacity to the ''Union'' Cargo variant are slightly more expensive to operate. This is principally due to the huge surplus market in ''Union'' parts and added shuttle bays and weapons in a ''Danais''. Both ships are just large enough to profit from a jump if carrying valuable cargos or on a discounted docking collar. Many, particularly the Danais, operate as small factory ships providing essential skilled labor and limited shuttle freight to remote areas.<br>[[File:MW2 Dropship Re-entry.jpg|thumb|''Danais / Union'' Class DropShip in re-entry.]]
+
+''Buccaneers'' or ''Beacon'' are quick and handy DropShips often operated from fixed planetary star ports further driving costs down. When not transferring goods to a jump point, they transport cargos around a planet taking full advantage of their aerodyne construction. This versatility ensures they are very common sights at a jump point although rarely occupying a collar unless being moved to a new home.<br>
+
+<u>Exchange</u>: These DropShips are those with between 5 and 20 kilotons of cargo. This also includes passenger ships which often carry cargo secondary to their ticket fees. They are so named because these are frequently exchanged from jump collars while Bulk transports are more likely to go one way. Their cargo volume allows diverse selection of goods while still being small enough for the circuit market.<br>
+
+''Monarch'' Class Passenger DropShips are the first-class star liners of the Inner Sphere providing comfortable long duration quarters for up to 266 passengers. Their small passenger capacity makes the tickets very expensive but most Great Houses subsidize transit for less well to do citizens seeking fortune abroad. Due to high operating costs a Monarch Captain has to supplement their income with the onboard casino, entertainment, and premium products from the hold.<br>
+
+Demilitarized ''Condors'' see regular use as second-class star liners of the [[Inner Sphere]]. These are often House surplus as large infantry formations rarely deploy in the modern era. Even lightly used ones are more affordable to purchase and operate than a well-used ''Monarch''. With 450 passengers in steerage quarters and only 7 stewards comfort and service are at best tertiary concerns. Small rooms, sparse facilities, poor food, and almost no space for luggage are expected during the trip.<br>
+
+''Mules'' Cargo DropShips are as ubiquitous as they are usable, with almost 8 kilotons of cargo capacity the added burden of jumping is spread out more evenly. While not as efficient as larger vessels they are competitive due to lower expenses. More importantly they almost always travel full and ‘Mule-loads’ are jargon for accumulator station masters along a Circuit.<br>
+
+The ''Jumbos'' were the former standard for cargo transport during the [[Age of War Era|Ages of Exploration and War]]. Few have been constructed over the past several centuries but many still remain in service as they share parts with their modern cousin, the ''Mule'', and nearly all are paid off. These vessels skirt the line between exchange and bulk carriers as many transport large quantities of cheap goods but rarely raw materials.<br>
+
+Until the [[Clans]] returned, there were no ''Colossus'' Class Military DropShips in use throughout the Inner Sphere. These ancient troop carriers were demilitarized during the Exodus and served as the Clan’s heavy lifters. Massive and robustly constructed they are expensive to operate but with a 1000 passenger capacity and more than 8 kilotons of cargo the cost is spread to a more acceptable level. [[Clan Diamond Shark]] operates the majority of these vessels with at most two dozen and the [[Nova Cats]] operate fewer than a half dozen from their once large merchant fleet.<br>
+
+<u>Bulk</u>: This type of DropShip are those with more than 20 kilotons of cargo and are the most efficient way to transport large volumes of goods assuming they are filled. Their sheer size however precludes their use for most planetary transits. Most end up serving as temporary commercial or industrial hubs on their own serving a similar role as space stations though retain their jump mobility.<br> 
+
+''Mammoth'' Class Cargo DropShips are the most cost-effective way to transport large masses of cargo. With up to 37 kilotons of cargo some serve as a home station for orbital construction and mining projects. The rest move large volumes of cargo picking up and dropping loads at space stations where it is then ferried down the gravity well to a planet by Lighters. These are often paired with Nebula jump lines to reduce costs and ensure plentiful cargo.<br>
+
+''Aqueduct'' DropShips are unique creatures, originally designed as massive fuel tankers for the vast fleets of SLDF warships they still perform that role however they do it for recharge stations. An Olympus recharge station will burn through immense amounts of fuel when operating at maximum output not counting any they sell from their bunkers. Over a year the reactors will burn nearly 26 kilotons of hydrogen or 2k less than a full Aqueduct’s hold. When not transiting recharge stations Aqueducts serve as mini-accumulation station refueling Burner JumpShips and DropShips while providing a small amount of excess cargo capacity for planetary trade. On busy routes it is possible to make a healthy profit without paying jump collar costs.<br>
+
+The ''Behemoths'', the largest DropShip in existence are hideously expensive to maintain and thus very limited. Its approximately 76 kiloton cargo hold could completely consume many lesser ships. It is in fact so large that when docked to a JumpShip it blocks a second DropShip collar. This incredible volume penalizes it on a cost per collar basis.<br>[[File:Armed Behemoth DropShip (Deep Space).png|thumb|A Militarized version of the ''Behemoth'']]
+
+However, no other vessel is quite as capable as a ''Behemoth''. One can become a crucial part in major merchant or industrial operations using their fleet of shuttlecraft to service whole developed worlds, even systems as a roaming space station. While there are more ''Mammoths'', a ''Behemoth'' gives its operators greater flexibility to remain in remote corners of a star system longer with regular resupplies so they can make more money.<br>
+
+Since the bulk carriers operate as space stations, we will move the discussion on to them and what purpose they can serve in the transport network.<br>
+
+====<u>Notable Space Stations Types & Roles</u>====
+
+''Accumulator stations'' are low cost space stations often found partway through distant Circuits. The basic design is like that of the ''Snowden Mining Station''. These serve as cargo warehouses, rest areas, and resupply depots providing ship’s crews with goods but more importantly access to information. Many worlds still lack [[HPG]] access but any world with a space station certainly is large enough for one. These small outposts are lifelines for a JumpShip in need of spare parts, fuel, food, or fresh crew and often have a detachment of House military or police on call to investigate unusual sightings or piracy. More than 40 kilotons of mass is unclaimed and is just as likely to be a local business as a warehouse or grav deck giving the station a small-town feel.<br>
+
+''Lighthouse'' class stations (Small Habitat) are located at mildly industrial worlds. They mass the same as a Nebula JumpShip but have a pressurized yard for maintaining DropShips up to ''Mammoth'' size with a ready stock of spare parts although lack onboard fabrication facilities. They carry 50% more cargo than the Accumulator station so are often located at the start or end of smaller circuits. As a light industrial center, they lack some of the comforts of home, but a DropShip crew can berth comfortable aboard them while their vessel is being serviced, have plenty to do, and enjoy some R&R or privacy. These often carry a garrison or at least have a unit passing through.<br>
+
+''Canal'' class stations (Large Habitat) are relatively uncommon but incredibly useful. These stations serve as JumpShip repair depots with their own workshops and access to a heavily industrialized planet. Often located above regional capitals and on a large Line their unpressurized yards are large enough to service a Tramp. The Succession Wars were very costly to ''Canal'' class stations as they are strategic assets, but many are in the process of being rebuilt or replaced. One of the station collars is typically occupied by an assault DropShip for protection.<br>
+
+Small JumpShip crews can only do so much maintenance while on the move the majority of their time is spent patching and jury-rigging systems enough to complete the loop before putting the ship in the yard for a time. Thousands of shipyard crew live aboard in spacious quarters and the transient population can reach up to thirty thousand waiting for the next outbound vessel. A ''Canal'' station also carries two hundred thousand or so tons of cargo mixing fabrication with parts and containers to be loaded on incoming transports.<br>
+
+''Olympus'' class recharge stations are the largest space stations costing more than 12 billon and represent a massive investment and liability for a Great House. It is an investment that pays off quickly however if managed properly. The Olympus combines an unpressurized JumpShip yard with two pressurized DropShip yards which are always occupied and have long waiting lists. Eight energy storage batteries consume immense amounts of power to fast charge jump drives. Spared aggression during the Succession Wars many nevertheless succumb to disrepair as spare parts, skilled technicians, and money became scarce. The ones that remain are often above major capitals or along narrow trade routes.<br>
+
+Unlike smaller yards though these are high throughput low comfort operations more akin to airports. Crews are worked hard to ensure maximum efficiency and the batteries along with their associated infrastructure leave little space for creature comforts. ''Monarch'' or ''Princess'' Passenger DropShips often dock to them however providing their services as floating hotels for transient populations, more comfortable space for the crews, and making money off the spread.<br>
+
+----
+==<u>Logistics</u>==
+Now we move to the mind boggling art of logistics. The Inner Sphere during the Star League era relied on a series of interconnected and dependent supply chains protected by vast fleets of SLDF warships. In the wake of the Succession Wars these were shredded and for a long time interstellar trade became the domain of military operations and dire need rather than trade.
+
+Following the rediscovery of the Helm memory core that changed dramatically. Factories once idled for lack of parts or knowledge could be restarted. Their outputs once more flowed up and across the stars. Fleets of mothballed spacecraft kept for irreplaceable spares could once more be reactivated delivering vital goods to places that had regressed to the 20th century in their absence. 
+
+The Clan Invasion spurred a massive increase in interstellar trade between the Successor States and a new Star League. The Free Worlds League was the largest beneficiary revitalizing a moribund state riven by discord. It is no surprise then that they were the largest supporters of the Second Star League becoming the arsenal and fleet both of war and trade for the Inner Sphere against the Clans. FEDCOM's fracture and the falling out of Katherine and Victor Steiner-Davion threw much of this into disarray as crucial Terran adjacent worlds were separated and fought over for most of a decade.
+
+Presently the Inner Sphere has almost completely returned to Star League standards for transport. No longer are Great Houses hoarding JumpShips, using them as political bludgeons against upstart nobles or to carry out raids for scraps. Post-Jihad Warships have fallen out of favor as anything other than vanity projects. Modern powers find assault and carrier DropShips or sub-capital armed arsenal ships more effective and reinvested in JumpShip construction to replace losses sustained during the Jihad. 
+
+The Clans retain the largest active warship fleet although many were mauled during the Jihad and mothballed, deemed too expensive to repair but irreplaceable. Such was the case with most of the House Fleets. The Asta Accords post-Jihad limit the active fleet for each House and Council of Clans. No one has reached that limit yet but it is in place. 
+
+Atrocities committed by the ''Eriynes'' to Taurus and Alshain and other Blakist Warships during that time left a bitter taste in even the most hawkish League spacer. Diamond Shark ''Potemkins'' now carry DropShips from Sol's Titan Yards, mostly repaired a decade after the invasion, to the Chainlaines or customers throughout the Inner Sphere rather than Warriors bent on its conquest.
+
+It is important to remember the history of these events as they continue to have ripple effects on the whole Inner Sphere and as a free trader being aware of your surroundings is key. Opportunity is everywhere out there if you are looking and you should be cause military cargo is the most profitable kind but that is detailed later.
+
+We will start with how you make money as a Jumpship Captain.
+ 
+Step 1 – Have all your collars full<br>
+Step 2 – Show up on time<br> 
+Step 3 – Get on the best routes<br>
+Step 4 – Don't blow out the core cause you failed any of the above and try to make it up on volume<br>
+
+We will start with defining a term that I will use later on when we discuss cargo in detail. Burden is the most important. It is basically how much work your collars or cargo have to do in order to break even. 
+
+As a free trader breaking even is the bare minimum I expect of you. Anything more than that is profit and cash in the bank for a slow period or yard time, most JumpShips need to go in the yard for 2 months every year fixing things that break along the way. While you should pay your crews well, and I'm serious it is literally the lowest expense you have, fuel costs far more, giving them a share of any extra will incentivize them to work harder or complain less along the way, either works for me.
+
+*;Step 1 : Empty collars are dead weight and you have either eat it or pass it along to your DropShip. Good business says you should sell out your slots ahead of time along whatever route you are running. If you are serving as a charter that is part of the negotiation.<br><br>Sometimes a DropShip is not where it is supposed to be however. With any luck its Captain contacts you ahead of time and pays a small late fee from escrow funds often 10%. This sucks but it gives you an opportunity to pick up a different ship along the way. Don't let these Captains sucker you by waiting until jump time but some money is better than none so if you have to give them a discount do it. Often you can come to some arrangement between businessmen but get it in writing in case you end up in arbitration.
+
+*;Step 2 : This is the second most important thing to know as a Captain. Show up on time, terms allow some flexibility if you encounter difficulty but time is money and you can throw off a schedule by not being where you need to be when you say you will be. Dropship Captains are counting on you to arrive as agreed and be ready to depart on time, and they talk to each other. If you get a reputation as unreliable you might see your cost per collar take a hit. Schedules can be altered but this is one of the strongest cases for a mixed sail-burner route as it gives you options.
+
+*;Step 3 : The best routes come in two shapes but they share the same thing profit. A remote Circuit is just as likely to be profitable as a short Line. It all comes down to who is hanging on and what they are carrying. Chartering for a time will earn you more on average as they can typically make up for volume with a premium. Charters are highly competitive though and make sure to do some research on the client and ask for a large down payment. Once they are on your collar they are your responsibility and Admiralty Court is not somewhere you want to end up.
+
+*;Step 4 – DO NOT CRACK THE FRAKIN CORE : Core damage is every Jump Captain's nightmare, the thing makes up most of your dead-weight and is a large portion of your maintenance. It is literally the reason your ship exists, treat it with respect. 
+
+KF cores are incredibly expensive and hard to repair, trying to eke out a fast charge route with the reactor sounds tempting right up until you fry the hyper-delicate electronics that transit you through space almost instantly. Shipwrights give each Jumpship a century of useful life and while they can run more than that maintenance increases as it ages. 
+
+This is why there are three distinct periods of life for a Jumpship, the first 60 years are the most profitable with it going down over time as things break down. Aged JumpShips still operate because they have been treated well. Nothing except the nearly LosTech ''Newgrange'' Class Yardships operated by the Clans can bail you out if you break down that way. The best you can hope for is selling it for salvage but the germanium requires so much processing to transport you will be lucky to make back a thousandth of the purchase price.
+
+Collar Costs per jump are detailed below. I have also attached a far to in depth breakdown of how I figured the number out. 
+
+The next entry will be on DropShips and how they interact with JumpShips.
+
+===<u>DropShip & JumpShip Operations</u>===
+Dropships, as much as some Jumpships Captains might look down on them, are more than just mobile shipping containers. Numerous, politically connected, and with better PR their Captains are the ones hustling cargo and dealing with customers. Failing to respect that will find a jumpship put off a Circuit and into the unpredictable world of Charters unless they repair their reputation.
+
+Friendly rivalry and jibes are thus limited to off-channel chatter in wardrooms and mess halls. Some Dropship Captains are modern renaissance men and women in the same league as famous mariners of ancient Terra, others ruthless businessmen akin to mafiosas, or simply reliable upper middle class professionals. Everything moves with them and many end up in civilian leadership positions upon retirement so building a relationship early on could pay dividends. 
+
+They are the ones that deal with all the paperwork and tariffs when the day is done and funds settled. Jump Captains and Station Masters exist to service droppers not the other way around, and they know it. The interface with space and planet has a massive tome of arcane laws dating back to the early 22nd century and beyond. Keep reading up on this in your off time as it has some useful loopholes that you can argue in arbitration or court during a dispute. 
+
+Basically all spacecraft are subject to the laws of their flag state just like any prior naval vessel. Their Captains do not need to be citizens of said state and all citizens aboard are subject to the law of their home states. Additionally all must adhere to the 26th Century Law of Occupation which boils down to this, within a 50,000 kilometer radius sphere to a station all craft follow the rules of that station's flag. These almost always fly the flag of their respective planetary government although there are exceptions, typically in border areas with a long history of changing hands.
+
+Obviously Great Houses and their toadie Zaibatsus and shipping cartels proudly fly the flag of their respective state. Were it not expressly forbidden they would be broadcasting patriotic messages across every jump point extolling their own virtues and crowding out useful frequencies. Fortunately the Signals Neutrality Act of 2717 and professionalism between spacers prevents that from happening everywhere but the Trinity Alliance. 
+
+Smaller groups and Free Traders register their ship with whomever they like. Many with COMSTAR during the Succession Wars seeking their neutral status, lucrative contracts, and importantly parts and yard time. This worked perfectly well for spacer crews with little affinity for planetary government. Post-REVIVAL the Order took major hits on all fronts until it became nothing but ashes on Terra.
+
+Modern Free Traders often flag with the Outworld's Alliance (OAS), Clan Diamond Shark (CDS), or go straight to the Second Star League (SSL). Each asks for a modest registration fee, the occasional discounted collar, low taxes, and maintain legal diplomatic contact with all five Successor States. 
+
+The Magistracy of Canopus (MOC) and St Ives Compact (SIC) were also popular Flags of Convenience for anyone expecting to do business in the Combine which refused to honor Outworld's neutrality treating Alliance flagged vessels as 'hostile' for most of its history. St Ives with its large financial industry and backing of the Federated Suns was a prime choice during its short existence but since the Trinity Alliance solidified both have become less...understanding.
+
+Before we continue we will go back to basics. Since the mid-20th century nearly all cargo has been transported in intermodal containers. These are standardized among all transport types and measures enforced throughout the Star League era, tradition and ease of use keep it in service. 
+
+Containers come in three sizes; each referred to as 'ergonomic units;' because they are easy to handle and simple to construct. Widely available they are constructed of a variety of materials but aluminum and hard plastics with steel frames are the most common type. Their weight is typically somewhere between 2 and 5% of the total rated mass with larger containers having smaller percentages thanks to the square cube law
+
+L(ight)EUs mass 10 tons, M(edium)EUs mass 30 tons, H(eavy)EUs mass 60 tons. One of each is referred to as a 'hundred-weight' and ships are classed based on how many of these they carry. Any cargo larger than an HEU is billed a full 'hundred-weight' even if it is merely 65 tons due to stacking problems in those bays precluding additional containers. This is one of the many reasons the Successor States prized 55-ton battlemechs, they are more cost efficient to ship.
+
+The exact details of how many of each type don't matter to anyone but your Loadmaster, whose job it is to keep your ship in trim. Liquids are stored in buffered tank boxes protecting them from damage and providing a means to transfer its contents while remaining just as easy to handle. 
+
+Any leftover tonnage is scattered about as break bulk (non-containerized) and often left for crew use. Freight forwarders deal with all the details of how things make it into the container and back out again. Unless you are looking for more headaches stick to moving EUs through space, it's simpler.
+
+There are three places you pick up and drop off cargo, in space, within a bay, or on a planet. Each has their own complexities. 
+
+Space to Space transfers are common but always awkward. If you can imagine whales mating you are most of the way there. The larger vessel be it station or ship maintains a steady course with no thrusters. The smaller vessel, lets call her its 'mate,' will actively move around them to the collar. Once the ships are within ten meters docking collars from both sides will extend and meet in the middle. Space Stations have large grappling arms helping to stabilize the ship to the station. 
+
+If no collar is available containers do come in a type known as 'Null-G modified.' This effectively turns it into a satellite with its own RCS thrusters for adjustment and propulsion. These are then reeled in slowly after a cable is attached or piloted remotely until it is grappled under a shuttle, on the back of a rover, by a station's robotic arms, or Zero-G modified Loadermechs.
+
+On Spheroid ships the docking collar is on the nose, on Aerodynes it is in the Dorsal (Top) plane. Once joined cargo is transferred in a safe pressurized environment right into the holds along a cable way that functions much like an elevator car. Unfortunately the largest holds are often opposite the collar as most ships are optimized for ground offloading. 
+
+All ships maintain a nose hold capable of carrying a tenth of their cargo mass with elevators for internal transfer for just this use. It's primary purpose is as a crumple zone in the event that you screw up and 'bump' into something. Don't do that always have a spotter!
+
+Within a shuttle bay (or on truly massive asteroid bases a dropship can fit in) the transfer process is just as easy. Most occur like regular StS transfer but at the same time a shuttle can just wait and have the ship burn slowly till they match speeds and intersect. They always dock nose out, as their main thrusters only work in one direction. This conveniently puts the cargo ramp closest to the ship or station. Crew using industrial exoskeletons then off-load the break bulk and transfer it to the holds.
+
+On a planet there are two types of planetary facilities you will encounter, with any luck you will land at a well appointed starport with comprehensive facilities. The staff will then take over after the Captain signs on the dotted line although they have likely done so already prior to touching down. 
+
+These comprehensive facilities include a wide range of specialty vehicles loaded right from the ship's cranes or their own forklifts. Small trucks will then move containers to warehouses for further shipping. These are common on any industrial world and interface directly into regional infrastructure.
+
+Industrial Transfer Stations are found within industrial zones where they handle that area's elevated need for planetary and interplanetary shipping. While not as comprehensive as a planetary starport servicing an entire world they are capable of more than the ship's crew or those with less equipment.
+
+If neither of these are available you will have to unload your own holds with whatever is at hand, including maybe your hands. Less industrialized worlds or remote facilities rarely have an established starport beyond a patch of desolate likely disintegrating ferrocrete stable enough to land on. These will require your crew or the locals (hopefully you having a shipping agent worth their salt on-world) to take containers out and establish a temporary hub. 
+
+Shipboard overhead cranes take containers to the deckplates. From there I have seen everything from steel frames bolted together pulled by teams of oxen or tractors to modern Battlemechs carry them down ramps to the surface. Once outside these are unloaded, turning into break bulk, and carried to their final destination. 
+
+Unloaded containers can be refilled and stowed again or sold off to the locals to prevent carrying deadweight or replace worn out containers. A reasonable market price is 100/ton of capacity but a mostly new one (or desperate folk) can go for almost twice that. Most prefab colonies are made of these, LEUs serve as silos, sheds, or stables, MEUs as workshops and offices, and HEUs can be adapted into adequate family residences.
+
+Now we conclude this part with a discussion on maintaining that dropship. There are two ways to calculate maintenance costs, first is Deadweight (the standard way) and the second Liveweight (or modified). Deadweight is a measure of the dropship's total tonnage, Liveweight is a measure of the dropship's tonnage minus its cargo capacity (that is everything else). 
+
+These two metrics are vastly different for a simple reason, money. The SLDF in its infinite wisdom and bigger budget defined maintenance based on Deadweight. Think of it as Federated Boeing Interstellar wants to sell you that precision engineered gasket with a life cycle of three years every year 'just in case'. In reality those three years can probably be extended to five or you can use a lesser part without that FBI logo on it. 
+
+Indeed during the scarce times of the Succession Wars the same part could last a decade or more with little loss of function. Those times changed the measurement out of necessity, instead spare parts were allotted on Liveweight effectively acknowledging that cargo bays don't really need spare parts. Since most of a freighter's mass is in its cargo that means that you really need to prioritize everything else. Things like the engine, life support, hull integrity, and the like are a higher priority for parts. 
+
+Modern Dropship Captains don't want to go all the way back to those desperate times. Times where the atmosphere smelled funky and you were afraid a loose bolt on a cargo door could change trim and cause a tumble into oblivion. So the real answer is somewhere in the middle but like many other things this is determined on a ship to ship basis. Top end ships carrying expensive cargo can keep it factory new for decades but then there are some less concerned with comfort than cash.
+
+Attached is a breakdown of the dropships covered above and some examples for prime movers. The next segment will be on the cargo itself, what is worth carrying how far and in what way.
+
+
+====<u>USIIR (Universal Social-Industrial Index Rating) Codes</u>====
+The First Star League loved its acronyms as much as its giant Warships and tyranny. Its Successors are little different and with minor exception still follow its lead. This is true with the USIIR code of planetary classification which have been preserved as tradition and for ease of use. 
+
+Defined by five different factors within a range of A-F with A being the highest, F being the lowest. They are 
+Technological Sophistication (TS) – This measure determines the likelihood of encountering advanced technology among the locals. An A class world is awash in the latest and greatest technologies while an F class world gets by on inferior artisan goods.<br>
+
+*;'''Industrial Density (ID)''' : Ever since the Industrial Revolution industrialization has enabled humanity to accomplish tasks once thought impossible. An A rated world is intensely industrialized with modern production capabilities while an F rated world still have artisans practicing rediscovered handicrafts.
+
+;'''Raw Material Dependence (RMD)''' : Many elements are difficult to find or refine requiring advanced techniques and expensive equipment to obtain. This is particularly true with anything over Iron in the Periodic Table. Noble gases and metals, specialty materials for advanced alloys, and radioactive minerals enriched or otherwise are all included in this chart.<br><br>This measure is limited to planet access only so these might be found in system and traded interplanetary rather than interstellar ensuring plentiful work for bulk carriers. Powerful industrial worlds like Hesperus II have to import many of their raw materials as their own supplies become less economical to extract while their factories continue to churn out immense volumes of finished goods<br><br>An A rated world is entirely self-sufficient at its current consumption and possibly even trades the excess while an F rated world is heavily reliant on imports. Either are likely on a major trade Line or will be shortly.
+
+;'''Industrial Output (IO)''' : The IO measure determines how much the planet’s industry produces based on their sophistication and industrialization. These goods can then be traded or remain on world. An A rated planet produces an abundance of goods while an F rated world cannot keep pace with local demand.<br><br>These goods are not necessarily high value however and market forces keep either of these in line unless they are ordered to overproduce for some reason. With recovered technology and less demand for military hardware on Great House budgets capital is becoming available to finance more factories built where there is a shortage. Areas once heavily reliant on common goods are investing in tooling for higher quality goods to make up the difference in lost trade.
+
+;'''Agricultural Dependence (AD)''' – Much like industrial output this is a measure of the abundance of agricultural commodities on world. A rated worlds export produce (in a stabilized and concentrated form) across the stars while an F rated world is reliant on food imports. Any world so reliant on interstellar trade for food died out during the Succession Wars and commodity crops are not very profitable to ship (thus waste resources growing) so a low and high score in this rating is very unusual.
+
+With a general idea of what a world is like now we look deeper into what is reasonable to ship across the stars. These are divided into four basic categories.
+
+Information is the simplest thing to move. In areas lacking regular HPG access jumpships bring news and media to the people. You can beam these down or take the shuttle (or dropship) and sell the media directly to the people in a physical or digital form. The Captain typically assigns the youngest crewman to figure out what the latest trend is going to be and source it for them in a digital form before undergoing a Circuit. They will also send out the Navigator, Chief Engineer, and/or First Officer (all typically the oldest and most experienced Spacers) to find media of greater interest to more ‘mature’ customers.
+
+Line operations are often on well-trodden paths with HPG access so this is rarely an option except with large files that would be expensive or impossible to transmit that way (or with only niche interest). However, running a Line gives a Captain and crew a better idea for the tastes of their customers so they can curate their offerings better. With shorter trips the media can also be much newer and constantly changing. 
+
+Cutting deals with media distributors is easy money for a ship’s crew, as is advertising. Since these goods are effectively weightless, they are highly profitable. Executive crews regularly ink deals with these companies during the slow season as their wealthy customers are highly desired by major retail chains. 
+
+Information is refreshed as often as possible throughout the trip as you don’t want to show up when a fad is already faded. Selling market information to the next ship in line or a broker brings in some extra cash or is a nice way to build a good reputation.
+
+Goods have been discussed at some length already, the goal of any seller is to add no more than 25% of the cost of a good in shipping. This limits many options for profit but like all rules there are exceptions, direly needed (or highly controlled) goods can fetch up to 200% their value in shipping costs.
+
+Stock and trade of a freighter cargo is going to be factory produced goods, commercial or industrial vehicles, and rare minerals. Base commodity materials are just not profitable to ship and don’t make it to the jump point. Oddball cargo like art, exotic animals, LosTech artifacts, and personal watercraft are out there but require a certain eye to realize profit.
+
+The most profitable goods have always been military equipment as they are both high tech and lightweight. Gun running remains a viable if risky business to be in, particularly with higher end equipment. Spare parts are always in high demand as are fusion engines of all sizes. Consumables such as ammo and armor regularly flow out to remote supply depots on civilian ships mixed in with other cargoes. 
+
+New 'Mechs and combat equipment are always transported aboard a factory owned and escorted vessel to a distribution point where a military transport takes it to its new unit. Don’t try to muscle into that business you will get hurt. 
+
+Mercenary 'mechs do however often ship on freighters as do IndustrialMechs of all kinds (even SecurityMechs) so these are good cargoes to have. They will be accompanied by a marine or police detail hanging out in the bay for a time ensuring it gets to its destination.
+
+People are the next thing that moves across the stars but are honestly the worst cargo. They get in the way of regular operations for your crew, smell, and use up valuable water and food while looking completely stupid while translating in microgravity. Plus, someone has to watch them, make sure they eat and drink, and importantly keep out of the Engineering decks. 
+
+There is always a passenger demanding to speak to the Captain about some inane issue only they have that the Chief Steward, whose job it is to deal with them, is not high enough for their liking. It takes a special dropship Captain to deal with the interpersonal issues of so many people confined and bored. 
+
+That said don’t let them do that, run a casino, hire a good chef, bring on premium goods and sell them at inflated prices, and give them microgravity experiences. You have a captive audience which you can make a lot of money off of during their transit so do that and it might be worth the headache.
+
+Businesses combine all of the above. Some worlds lack the basic infrastructure to progress or have only temporary need for some special service. This could be anything from vehicle mechanics to agricultural consultants to engineers, teachers, lawyers, and doctors. A dropship is a self-contained nomadic vessel already moving along a predictable path and arrangements can be made in advance which is something every businessperson dreams of. 
+
+Importantly unlike common passengers businesspeople are more likely to follow the Captain’s orders. They do after all have their own affairs to attend to rather than hampering your ship’s operations. Once groundside (or in space) they engage in whatever business they can find. Almost always they have their own vehicles or prefab structures (if they don’t contract with locals) to operate out of until it is time to leave and move on.
+
+Another excellent thing to do is to set up a factory within the dropship itself. There are already personnel accommodations, warehouse space, fusion power plant, and other utilities onboard. Why not turn it into a production center? 
+
+The most famous of these were deployed during operations BULLDOG and SERPENT to support the SLDF’s invasion of Huntress where they served as mobile repair deports. However, there have always been vessels capable of building prefab towns, operating as sawmills, refineries, and smelters, or constructing major utilities on worlds that the locals would not be able to accomplish natively.
+
+Many bulk carriers operate in this fashion. Their immense volume allows for a variety of complex processes to be built in and the cheap operating costs allow greater profitability. This is particularly useful for space mining or construction operations where a station might not be feasible due to lack of apparent gravity for processes that require it or the transient nature of its occupation.
+
+Attached is a list of the market price for a variety of goods as well as a way to calculate the added expense of shipping it one jump on every type of Jumpship.
+
+====<u>Things To Look For in Trade</u>====
+{{stub}}
+
+===<u>Trade/Ship & Organization Personnel Classification</u>===
+{{stub}}
+
+===<u>Major Trading Guilds of the Inner Sphere</u>===
+No Free Trader will make it if he fails to manage his crew, ship, and organization correctly. The majority of dropships have fewer than 6 major officers. The Jumbo and Behemoth have more as an artifact of the Star League era where the SLDF ordered observers be berthed in prime quarters on Free Trader ships for 'accounting' purposes. Not only that but they had the audacity to charge the ship for their services. Today those berths are mostly occupied by the Captain's guests or businessmen either traveling or operating out of that ship as both the Jumbo and Behemoth often have renters.
+
+Standard space operations are conducted on a 12-hour clock with 6-hour duty shifts off-set to one another by two hours. This schedule ensures new personnel are always rotating in and others can get adequate rest.
+
+There are five major departments on any freighter overseen by an officer, on smaller ships these roles are held solely by petty officers overseeing ratings and often combined.
+
+The Captain obviously commands the ship and the buck stops with them. Ultimately nothing goes on without them knowing about it, but their attention is focused on the actual business and everything outside. This leads to a lot of paperwork as the Captain manages what is going to happen next for the ship. On smaller ships they also are in charge of Astrogation and Piloting.
+
+First Mates or Executive Officers (depending on Great House) controls everything aboard the ship. They manage departments and ensure that everything and everyone is getting what they need and doing what they are supposed to. Captain and First Mate work intimately together. On a small vessel they are often the Loadmaster.
+ 
+Astrogation and Piloting are often shared between two individuals, but on smaller vessels are one or absent. On a Jumpship with its meager thrusters the Navigator is the Second Mate, behind only the First Mate in importance, as accurate calculations are crucial to the ship. On a dropship this is frequently reversed many lack Navigators at all relying on automated systems and beacons for directions.
+
+Most vessels are equipped with capable automated systems for either, but no spaceman should trust the computer implicitly and humans always remain in control. Machines are good for plotting options but are always isolated from flight control for security reasons.
+
+A Chief Engineer's job is ensuring the power plant and utilities operate within acceptable levels. They often supervise the largest number of ratings and on smaller vessels might be the only certified Fusion Tech in the crew. They work with other Officers to ensure parts and manpower are available and warn them when something is looking odd that could affect operations.
+
+The Loadmaster is responsible for all cargo and transfer machines ensuring that trim is maintained particularly before liftoff. Often they also manage the ship's chest of premium items, foodstuffs, and vital life support supplies. If this ship is not a passenger liner, they are also the Chief Steward in charge of crew comfort.
+
+On passenger liners the Chief Steward and their staff are responsible for their care and deal with any issues that arise between passengers and/or crew. These are typically jolly folk, always willing to hand out a coupon to ease over something problematic, or capable of the great feat of mass misdirection to keep the passengers out of the crew’s way.
+
+Aboard many vessels that are not owner operated there is a Shipmaster’s Agent. These individuals are representatives of the Ship’s Owner, that is the group oo individual that holds the Vessel Register. While it would be suspected that the Agent and Captain wouldn’t get along that is rarely the case. Captains can demand a new agent if they find their current one…unsuitable. While Captains are often well versed in legal terms an Agent is often more so and will serve as their Advocate. 
+
+The Agent’s employer can be anyone from a noble, often a Baron for a Dropship, or Count for a Jumpship, or the shipping group or co-op that holds the Ship’s Register. They make themselves useful by coordinating cargoes and yard space, paying the vendors and crew even bailing them out of a Station’s brig after too much partying, ensuring no illegal cargo is being carried that might attract attention, and otherwise being helpful and unobtrusive while looking out for the owner’s economic and legal interests.
+
+Finally, there is the Flight Surgeon, ensuring the crew stays in good condition. Ships can call in for medical support to locals but sometimes they are in the middle of space with no one around but their own medics. Smaller ships have a Paramedic for their needs, large passenger liners often have a few to deal with any unforeseen issues in addition to the Surgeon and their assistant. Often a Jumpship Captain will ensure that at least one of their dropships has a Flight Surgeon should one be needed. All Stations have an onboard one as well for regular checkups and prescriptions in addition the station’s needs.
+
+Below these Department Officers are Petty Officers helping manage the ship. These are less needed on a civilian ship than a military one as crew size is smaller and needs less intense. However, studies show that with more than 3 dedicated reports efficiency drops dramatically so with larger crews Petty Officers fill the void. Experienced Petty Officers oversee specific sub-systems, often holding certificates in at least two which they alternate with another during a standard day (2 Watch Cycles).
+
+Below them are Ratings coming in five grades with 1 (Able Spaceman) being the least experienced. Besides providing general labor they cross-train between departments until they find what their own talent is. All Ratings are familiar enough with the equipment on board to recognize hazards and take immediate corrective action. Once they choose a track, they can continue to specialize ultimately becoming Petty Officers or Specialists.
+
+Specialists typically leave mobile service to take up residence at a Cageworks (for Jumpships) or Shipyard (for Dropships) repairing or constructing new vessels. Pay is better and hours more regular with a greater chance to have a ‘normal’ relationship with the world. While it may seem like a loss for a Ship’s Captain to lose a Specialist it is ultimately a gain. You can always visit them when you need yard-time knowing they will keep you flying on.
+
+<u>Presently there are four major Free Trade Guilds throughout the Inner Sphere</u>;
+
+*;'''United Outworlders Corporation''' : This organization manages the Alliance Aerospace Registry Board, a private cooperative that organizes the largest collection of Free Traders besides Clan Diamond Shark. Since they brokered a deal with the Snow Ravens (who the Sharks are oddly hostile too) the AARB has grown into the most diverse organization of its type running a large portion of Circuit Trades in Anti-Spinward Space. With greater security thanks to the Raven’s agreement with the Avellars UOC are at the forefront of trade between the Star League member states, although Alpheratz has no interest in joining the Second Star League due to lingering resentment for its originator. The Snow Ravens have also declined the invitation extended to them for membership in the new Clan Council on Kerensky’s Vision.
+
+*;'''Sea Fox Ventures''' : They control the Clan Council’s largest Merchant Fleet, their claim to fame is access to the ''Potemkins'' and Titan Yards giving them immense Line capabilities. With an almost complete stranglehold on the high volume Terran Transfer Corridor they run service from Chesterton all the way to Kerensky’s Vision servicing the most industrialized corridor of planets along the way and Clan Council Space. Based out of the Chainelaine colony of Far Reach the Diamond Sharks are making waves in the Inner Sphere but few friends.
+
+'''Spinward Shipping''' is a consolidation of former Lyran Commonwealth and Free Worlds League shipping interests. Damaged during the Jihad they have found a new calling and service their respective states down into the growing [[Marian Hegemony]], a client state of the Commonwealth. This greatly irritates the Trinity State of The Magistracy of Canopus, its long simmering rival on the Rim whom it has accused of many crimes against humanity. Thus far nothing has come of it, but formal protests have been lodged to Atreus and Tharkad. Trinity State refusal to ratify the Second Star League after the Jihad has complicated matters.
+
+Left in last place is the Second Star League’s own Free Trade Guild. Without a large fleet of its own thanks to the Word of Blake’s negligent residency the 2nd Star League FTG is relying on smaller independent Charters to remain afloat. They provide supplemental trade to Draconis Combine space whose state-owned fleet was heavily damaged during the Black Dragon Uprising. The Combine Government considers the Snow Ravens possibly hostile and perilously close to New Samarkand, Franklin Sakamoto’s new capital, so has once more flagged Alliance vessels ‘of great interest’.
+
+====<u>Depths of Black</u>====
+Space comes in two depths, shallow and deep. Shallow Black is less than two months away from a populated world. This includes planet-moon systems, orbital facilities, and most of the dropships and jumpships that ply these areas.
+
+Deep Black is beyond that. Truly massive star systems exist around Blue-White Giants and other large stars with stable jump points and planets above these stars that far away from one another. The space between stars is rife with conspiracy theory concerning Secret SLDF or Word of Blake facilities and House military bases, lost colonies, private and experimental science stations, HPG and dead drop satellites, black sites, and bolt-holes can be anywhere in space completely inaccessible without the right jump coordinates.
+
+====<u>Space Stations and Closed Habitats</u>====
+Once these were thought of as the future of humanity until the invention of the KF FTL Drive and the resulting planetary colonization of the Inner Sphere and Periphery. They come in a limitless variety but boil down to several different classes. Closed Habitats are often built underground to protect their inhabitants from debris and radiation. Space Stations use water and ‘storm shelters’ for security and health as well.
+
+Their operations are very similar to any other spacecraft. Someone has to make sure air, water, food, and power keep flowing while keeping people and equipment healthy. The Reactor is often of a Nuclear Fission type (typically Gas Cooled) rather than Fusion as a space station doesn’t need the extra power for thrust or require much fuel bunkerage. Fuel Cells provide backup power and in some very small versions are the primary source of energy.
+
+While the Inner Sphere is full of habitable worlds (or close enough for Star League era terraforming to work) there are enough that are outright hostile to permanent habitation. Whether it is an icy moon, inside a rocky asteroid, or a remote station far in the Deep Black there are people that want or need to live there. As you go further from the primary population center the drop off is however exponential as costs increase dramatically as more resilience needs to be built in. 
+
+Modern Habitats rarely have more than 15,000 people aboard and these are only to support truly massive undertakings. The old Star League’s [[DoME]] made extensive use of these for its megaprojects and even created some that could be transported aboard a docking collar like an overgrown dropship (folded up). Only the Clans retain the ability and desire to create these. Most are instead assembled from in-system resources for in-system needs and abandoned or scrapped when their useful lives end.
+
+These Habitats are well-equipped to care for and maintain their populations with grav decks, aeroponic gardens, and everything one might expect to find in a small town. Most are closed to outsiders and treated as corporate or government property. Those that do allow outsiders to come in subject them to extensive searches, often an interview, medical tests, and assign a security minder ensuring they are not ill or arrive with ill intent. Cleanliness is taken incredibly seriously as any disease will rapidly overtake the station and has potential to become a serious issue.
+
+Often a system inhabited only by orbitals is to small for COMSTAR, or before and after it The Star League (1st or 2nd), to note on maps. These are effectively remote mining operations based out of a more populous world nearby. Jumpships are thus their only link to the outside world and corporations pay to put them on a circuit hoping that whatever they yield is worth it in the end. When the operations go bust the stations are left behind while the people return to their homeworld. There is no census as they are regularly shifted but assume that these small operations number in the thousands.
+
+While space is open fortresses still have a place protecting planets like Gibraltor protected the Mediterranean. In the modern era they are more widespread as capital and sub-capital weapons become more available increasing their capabilities. A fortress station is either equipped with these weapons or used as a launch platform for aerospace fighters and gunships rarely both. They are located around state and regional capitals along with major industrial worlds always in close orbits. 
+
+Capable of mounting thick armor (or being deep underground) they are still relatively fragile and immobile limiting tactical options. They are however strategic assets potentially allowing a world or facility to resist a small invasion force long enough for relief to arrive unless the enemy brings overwhelming firepower. Many shipyards are protected by these platforms ensuring the many billions spent to modernize them from raiders were not wasted.
+
+''Aphrodite Station'', the last M-9 ''Pavise'', was one of the largest of this type and took the combined efforts of the Hellions and 2SLDF to bring down costing the clan almost all their Warships in order to compromise the Sol SDS network.
+
+Jump Ports are the most common station a Free Trader will find themselves on, located above (or below) a medium income planet they provide essential services that incentivize travel to their world. These range from the standard triple R (Repair, Resupply, Rest) to communication, accommodation, and representation for corporate officers and shipping brokers. Often these services are subsidized by the planetary government to drum up trade volume and it always seems to work. The largest of these the one megaton Olympus Recharge stations are always hopping with business (and pleasure).
+
+Factory stations are uncommon while industrial closed habitats are more so. This is particularly true in Clanspace where the worlds were less hospitable to human life. 
+
+Major aerospace industrial worlds still use ground-based facilities for almost all major construction, shuttling the components up in sub-kiloton transporters (''SKiTTers'') before conducting final assembly in space. Of the few that require stations are the Core Forge which manufactures compact or regular cores for Warships or Jumpships respectively and an Endo-Steel Foundry which uses microgravity to create a unique crystal structure into the metal which is then formed into shapes. Vessels are constructed (and repaired) in a facility known as The Cage, a metal cage with high tensile fabric around it. This protects the workers from outside harm and the space around from stray parts.
+
+The most common is a Refinery/Smelter Station processing ice, gases, and ore gathered from asteroids and moons into more concentrated and economically useful forms. Many orbital version are copies of the Taurian Concordat’s ''Snowden ''Mining Station and operated by huge industrial firms within the same system. Closed Habitats use rovers and temporary camps to harvest materials taking them back to a central facility for processing just like the orbital version.
+
+====<u>Oddballs</u>====
+*;'''SKiTTers (Sub-Kiloton Transporters)''' : These small dropships are uncommon outside of specialized roles as they are limited in payload and not worthwhile to transit. Small craft are more widely produced, less expensive to maintain and operate, and easier to transport, but cannot carry more than 70 tons in payload. SKiTTers fill the void between a K-1 and a Manatee or the similarly ancient Saturn. This class is becoming more interesting as planets look toward new threats above and sub-capital weapons that can be mounted aboard become more widespread. Despite being dropships, they are relatively quick and easy to assemble and comparably inexpensive to operate.<br><br>Almost all however are produced and used internally by Shipyards transporting components from ground stations to orbital assembly platforms or as small tugs and working platforms in space. This typically means they are aerodyne to increase safety for the crew and make it easier to load oversized pieces.
+
+*;'''Tugs''' : There are a number of Tugs in service throughout the Inner Sphere. Most operate with fleet supply ships to rescue crews and salvage damaged military vessels. Civilian ships operate in Jumpship yards and aboard recharge stations pushing much lighter civilian vessels or space stations around.<br><br>What all three types in common use have are large engines, ample fuel, a solid pushing plate, reinforced nose, and grapple attachment to disperse the force. Like all dropships Tugs dock nose to nose with their target, unlike all dropships though they have thrust vectoring for more complex turnovers rather than relying on RCS which they also have lots of. 
+
+*; '''Military Tugs''' : These type of ships are principally attack ships when not serving tender duty their job is to close with enemy spacecraft latch on and take control. The Clans have modernized versions of the Type 96 Elephant while 2SLDF and Inner Sphere House Fleets uses the <u>Type 97 Octopus</u>. Both mass 15 kilotons and can push a destroyer sized craft at decent fractional gees.<br><br>The most common civilian type is the ''Burro'', a Mule variant whose cargo is replaced with a tug adaptor, more powerful engines (to 4/6), and shop space. Normally at least one Burro is available at an Olympus recharge station to push ships toward a recharge station for a cable charge (or docking) or for servicing a vessel in distress. For larger jumpships like the Monolith and Leviathan two are needed to make much progress but they are handy enough for ''Liberty(or Invader)'' ships.<br><br>To service the massive ''Mjolnir'' Class Battlecruisers Archon Katherine Steiner-Davion commissioned the ''Gargantuan'' class of super tugs. ''Gargantuans'' are ''Behemoths'' with massive engines (an extra ''Mjolnir'' engine actually), big fuel bunkers, and a reinforced structure capable of wrestling with the 1.25 megaton ship. With the loss of all megaton plus Warships post Jihad and no plans to restart production on the crushingly expensive ''Mjolnirs'' the class is mothballed and looking for a purpose. Several investment groups were looking into the viability of using them to push asteroids around for mining but after the Eriynes’ bombardment of Taurus and Alshain with an asteroid the risk is simply to great that no one was willing to underwrite them.
+
+===<u>Astrogation</u>===
+
+''Do you ever look up at the black velvety darkness and wonder what all the stars are doing? ''
+
+Of course you do. We all do. It is hard not to be amazed at the size of the universe from the observation deck of your jumpship or dropship.
+
+Our little slice of the universe known as the Inner Sphere is but one of many sectors in the Milky Way, even Clanspace is relatively close and it takes almost a year to get there via jumpship. To get from the former Rim World’s Republic world of Megiddo, among the most Anti-Spinward worlds on a map, to the world of Randis on the edge of the Orion Rift, and very Spinward, is a distance of 1321 Light years. Almost 44 jumps which would also require almost a year to traverse in a single jump ship. We mentioned before the [[Exodus Road]] to Terra is almost 2100 Light Years from the [[Clan Homeworlds]] but from Earth to Hellespont the furthest Rimward colony of the principal Taurian Concordat, not including some of the Far Looker colonies beyond, is another 560 Light Years or nearly 19 more jumps.
+
+Beyond these points you fall off the map and into ‘here there be dragons territory.’ The Deep Periphery is a realm of mystery, wonder, and danger. Signs of human colonization, viable colonies, and even small nations outside the HPG network exist thousands of light years beyond the furthest extent of the Inner Sphere. Some such as the Delphi Compact, Hanseatic League, and Jarnfolk maintain contact through intermediaries. Each is reliant on tramp freighters running routes far beyond the border for vast amounts of wealth. The life of a Deep Periphery free trader can be worth it but going out that far is not for everyone. You need a sharp mind, quick trigger finger, and backup to survive out there, not that those aren't nice to have anywhere you go.
+
+You don't have to range very far outside the core worlds to notice that some jump routes are rather sparse. Big pockets of empty space exist in every Successor State according to COMSTAR maps. Many abandoned worlds settled during the Star League era still exist and some even having thriving yet isolated communities. Being removed from the map doesn't mean they are unoccupied, off-limits, or otherwise but be very careful if there are satellite beacons in place to warn off visitors, many of those are there for good reason. The Order leaves off many worlds too small for regular HPG service or off the routes of its chartered carriers. Still it provides the best value for its navigational data subscription. 
+
+Other sources such as government archives, navigator guilds, or organizations specializing in such works, such as Interstellar Expeditions, can help fill out your jump computer's catalog with new potential customers. Some particularly enterprising trade groups buy and jointly operate small dropships, often a ''Manatee'' or ''Danais/Unity'', to serve as a resupply node giving out the coordinates to friends willing to take a shortcut through such voids of settled space.
+
+Speaking of the jump computer the mathematics behind KF jumps is simply baffling to the outsider and even some crew. It a decade for a gifted individual to become proficient in the multidimensional equations that the computer does for you. Of course you don't want to rely on the computer as they limit it to the Zenith and Nadir points and any computer can be fickle, particularly if you haven't maintained or updated it in a while. If you want to use pirate or non-standard points, you need to do it long hand then check it through the jump computer. These non-standard procedures are where the navigator really earns their healthy salary.
+
+Pirate points are very interesting, formed when gravitational forces neutralize one another at Lagrange points. This neutralization allows for a brief window to execute a successful jump translation but can be very dangerous to jump into. You are at the very least looking at a military patrol sent out to board your ship at worse; you enter a Trojan asteroid cluster. Pirate points are thus too high risk for an average free trader unless you know the system well and clear it with the orbital protection teams ahead of time.
+
+Non-Standard points are far more useful for an average free trader. These points are any valid jump point outside of the standard Zenith and Nadir and form a sphere beyond the stellar proximity limit. Many of these fall where gas giants are common in solar systems at least on the planetary horizon. However, they put you out of position for common services and spaceborne infrastructure. I would only recommend you only use them if you are meeting someone there to conduct 'legitimate business' in private or are seeking out icy colonies or mining concerns in these areas.
+
+====<u>Stellar Star Classes</u>====
+
+There are six main star types that are occupied in the Inner Sphere. Astronomers subdivided them into colors based on their surface heat despite all looking white in visible light they are;
+
+{| class="article-table"
+|-
+|'''M – Red''' | '''K – Orange''' | '''G – Yellow''' | '''F – Yellow-White''' | '''A – Blue-White''' | '''B - Blue'''
+|-
+|}
+
+There are others such as neutron stars, pulsars, and other oddities along with multi-star system but none of these interests a Free Trader as most are uninhabitable. Therefore, unless you have a group of Niops Astronomers or Interstellar Expeditions onboard, avoid them as they are a greater liability than asset. These stars are further divided into different sizes and intensities identified by numbers with 0 being the hottest and frequently largest stars and 9 being cooler, smaller ones.
+
+These roughly break the distinct classes of stars with a G0 yellow star closer to an F9 yellow-white star than a G9. As stars increase in size their jump proximity limit and thus dropship transit time increases dramatically from two days for a tiny M9 to months for a giant B0. The most habitable stars are from K3 to F8 taking from 5 to 12 days in transit from the standard points.
+
+M-type stars often have tidally locked worlds or large belts of planetoids that might make for viable subterranean colonies. What they often do have is a fuel station as the weak light from these small stars slows the jump core recharge cycle when using a sail. So you have to use the power plant or wait several more days until the core recharges when transiting.
+
+Lower F, A, and B-type stars often have high radiation flux that makes for a greater number of non-habitable planets with long transit times. These stars often serve as resupply and rally points with many House military or Exodus Road staging areas positioned around such stars. Their higher light intensity allows a jumpship to recharge faster than it normally would. A stop at a lower order B class star can achieve the same efficiency as using your engines to recharge the jump core at no cost of fuel. At the proximety limit there is a reduced exposure to the flux and intense solar winds but still they are elevated and be certain your radiation shelter is stocked in the even of a solar storm.
+
+This sometimes leads to colonies forming on the outer edges of these systems beyond their proximity limit so that non-standard points become the usual rather than the normal Zenith and Nadir which are used for transiting vessels. Of course the inhabitants likely only share this information with those they trust as they could easily see their moon colonies invaded by pirates hoping to prey on unsuspecting merchant ships.
+
+Planing your route is thus fraught with quandaries. Sticking to bright stars ensures you don't have to use fuel to recharge your engines and can make better time but at the cost of potential customers. This may be worth it if you are in a hurry or operating an older poorly maintained jumpship in the Deep Periphery. 
+
+However, the smart move is to follow the map drawing as close to a line between your destinations as possible. This may leave you slowed occasionally but as long as you have fuel you can use the engines to recharge around some dim star. What you will be doing however is working a route with cargo to be picked up and delivered, and that is the goal of a Free Trader.
+
+===<u>The History and Traits of the Belters</u>===
+
+Since the 20th century humanity has had at least a transient population of people who choose not to live their whole lives on a habitable rock. Since the late 21st century there have been permanent populations living in the narrow passages of spacecraft, rendering megatons of asteroid rock into space stations, or burrowing deep into ice to make it their home. The life of a Spacer (for those that live aboard spaceships obviously) or Belter (those that live within asteroid habitats or distant, dark space stations) is not an easy one but like any niche people and their organisms have exploited it to their own benefit. Centuries of divergence, isolation, and no small amount of genetic engineering has created a population that has adapted to this alien environment as much as any of the Clan phenotypes but so much more.
+
+Many of the original Belters were recruited from populations on Earth with promises of hazardous but high paying jobs by the Terran Alliance. The ones from high altitude areas as diverse as the South American Andes, Swiss Alps, and the Himalayas of Southern Asia thrived through a complex series of cultural and biological factors. Although these are the oldest populations, they are not alone, and others were or have been supplemented by the same germ line genetic engineering first employed in the 23rd century. Some were even incorporated into the Clan’s Aerofighter phenotype and found in the native Tanite populations prior to the Clan’s conquest of them.
+
+This engineering increased resistance to radiation induced cancers and reconfigured some genes related to vitamin and salt processing, reduced hair formation, better cardiac and blood health, and fine-tuned muscle, and bone formation for zero-g. Belters ingest a wide variety of supplements to augment their otherwise very healthy diet of aquaponically grown fish, fruit, algae, and vegetables and mandated exercise. Some of which is shared with the fruit bats they keep as pets and to trigger proper immune development in an otherwise very clean environment. Among these is a bioavailable form of strontium which replaces some of the calcium, also heavily supplemented, in their bones artificially increasing their density and reducing the risk of breaks. 
+
+Artificial selection on such a wide scale and some engineered solutions such as the expanded use of grav decks for pregnant women dramatically improved the viable birthrate and lifespan among Belter populations. The Belter population rapidly expanded, increasing the manpower their TA sponsors could call upon. Other supplements are used in their small security forces to ensure the small but mighty Belters, who maintained the Warrior traditions of their native populations particularly the Gurkha, can serve as an equal to the ‘Common Dirtbag.’ 
+
+Some Belters served in the Terran Alliance’s Colonial Marines and alongside their Spacer counterparts in Alliance Global Navy. They were rarely incorporated into the feudal mostly ground-bound militaries of the Great Houses. With the Free World League’s Clan related expansion of Aerospace production, they found a place as pilots and marines equal to any among the Clans. Though none fought the Clans directly instead fighting alongside the Nova Cats and 2SLDF in limited numbers. Post-Jihad the 2SLDF prefers the more reliable Belters and Clanners for operations finding the new groups of Post-Warlord era Great House soldiers ‘troublesome.’
+
+The Age of Exploration was not kind to the Belter populations as new virgin worlds were constantly being settled and their resources exploited at lower cost. With access to so many resources their mineral extraction and processing industries suffered. The engineering and artisan craftsmanship they would later be known for were still restricted by the Terran Alliance. 
+
+The Ryan Ice Ship Cartel, formed by a Spacer entrepreneur, grew rich and cut into the Belter’s profitable ice mining operations that fueled colonization and terraforming drive. Spacers enjoyed the advantage of gravity and natural sunlight and required no major adjustments to retain normal human function. Spacers ferried colonists and soldiers throughout the ever-expanding Human Sphere growing rich enough to begin purchasing their own ships and investing in shipyards to expand their number. 
+
+When the Terran Alliance fell to be replaced by the Terran Hegemony Belters were further reduced in prominence as Hegemony troops were more numerous than even the growing population of Belters. Belter crews served on the early Warships of the Hegemony but rapidly found themselves sidelined by higher prestige colonies. 
+
+With little need for terrestrial resources or a drive for growth with all of space at their fingertips Belter populations faded into the background forming Communities among themselves while the Star League rose to power aided by its vast fleet of Warships. These Communities formed greater Confederations that existed principally as medium to exchange culture, information, and ‘genes’ and lacked any kind of supreme executive. This was particularly true in the Outworlds Alliance that resisted Star League aggression only to be occupied by AFFS troops under the orders of the SLDF.
+
+Stephan Amaris’ coup created a crisis for the Hegemony’s Belter Confederation. Amaris had been working with groups of Belters in the Periphery. These would interestingly form the nucleus of what would later become the Canopian Pleasure Circus and contribute to the Taurian Far Looker movement principally among the Adaptor, Inheritor, and Arcologist faction. However, there was no mistaking his intentions were not in their Communities interest. Lacking any kind of native defense industry or a large military they remained neutral and hiding along the system edges far from the recently activated Caspar SDSs.
+
+When Kerensky liberated Terra and cut a deal with the Minister of Communication Jerome Blake to form COMSTAR there was finally some hope for the Terran Belters. It was only during this period when Terra was restricted but before it was fully locked down that the Confederation covertly acquired and spread its engineering skills. 
+
+With the breakdown of the Star League and its associated industries the Scavenger Days and Succession Wars came. Interstellar and Interplanetary craft were abandoned or mothballed in droves more valuable as sources of spares than functioning machines. Planetary industries were destroyed along with the once great shipyards that had enabled humanity’s expansion beyond its initial pale blue dot. This suited the Belters just fine who were mostly self-sufficient and with their support of the Blessed Order safe from ROM.
+
+Many Belters served COMSTAR over the centuries of its existence although few fully brought into the Toyama mysticism that gradually expanded among its ranks. It is likely, though unconfirmed, that they operate a limited but parallel HPG network to communicate among themselves as they rarely come within thirty light minutes of a settled world. Whether this was disabled during the Blackout is equally unknown and Belter Captains are not forthcoming with any answers. Much Belter history among the Succession Wars is unknown as no one bothered to travel out to the outer planets they congregated at and those that did often reported that Belter’s were uncharacteristically unwelcoming. 
+
+Sporadic reports of diseases spread from and hostilities with fellow scavengers turned them off to outsiders. That is not to say that Spacers were not rescued and treated well by their Belter counterparts if they suffered a system failure in the deep black. This mutual respect is observed between those in extreme environments throughout history regardless of ethnic or national differences. Those cultures and the Belters are not exempt and often share gifts between groups even something as small as new holovids is greatly appreciated. 
+
+Belter craftsmen create the finest specimens of precision metalwork (the Hyades Community) and delicate jewelry (the Trznadel Community) in the Inner Sphere due to sheer access and to gain foreign currency enabling further expansion. The liquidity crisis post-Jihad was a huge boon to the Terran Community as large stores of silver, gold, and platinum rounds stockpiled over centuries and hidden from Amaris and ROM could be quickly made available to the Second Star League. 
+
+What they received in exchange remains unknown, but because of this the Second Star League was able to prevent the complete collapse of the Inner Sphere’s economy. With the future of the C-bill (now Communications) in doubt until every HPG can be brought online other Belter communities have been providing banking services with their very secure and increasingly well-guarded, by surplus Power Armor, Assault Dropships, Aerospace Fighters, and curiously a few Celestial LAMs, metal stores.
+
+----
+==<u>Monetary Theory and Interstellar Markets</u>==
+
+'''Money'''
+
+Specifically, what it is, who uses it, and why?
+
+Since the first formal markets were invented in pre-history humanity has been exchanging something for something else. Typically, this revolved around some kind of standard that could be set to a commodity, ancient civilizations used grain and more advanced ones used precious metals. This caused no end of trouble and wars. These types of commodities backed currencies still exist on many underdeveloped planets within the Inner Sphere. It wasn’t until the 20th Century that monetary theory, global trade, and international services really took off and consumed humanity’s attention.
+
+Throughout humanity’s early days of spaceflight and planetary governments this trend continued starting with the Terran Alliance, humanity’s first planetary government. With the Outer Reaches Rebellion, subsequent coup by James McKenna and foundation of the Terran Hegemony, then subsequent Star League, many of the foundations for the Inner Sphere’s modern economies were formalized. 
+
+The modern interstellar standard exchange truly crystallized with the first Hyperpulse Generator signal in 2630. Finally, there was a low cost, high throughput manner of transmitting information between inhabited planets. The Great Houses rejoiced because they had been reliant on courier ships jumping between far flung worlds within their empires for almost 300 years. A process that took a very long time and made interstellar trade difficult. Interstellar trade is still difficult but for different reasons now.
+
+First Lord of the Star League, Nicholas Cameron, thus created the first C(ameron)-Bill which would be used for accessing this HPG technology and upon which all other currencies within the Star League could be exchanged. As the HPG system began to develop and more systems were deployed throughout the Inner Sphere ground rules and its rate were established by the Ministry of Communication. 
+
+It’s successor COMSTAR retained most of these and added a few of their own. Phi Branch refusing to wire any money but the C(OMSTAR)-bill through their network was the most contentious. This meant that interstellar trade was easiest to conduct in C-bills as House Bills required a fee to be turned into and returned as House Bills. 
+
+However, Imperial Authorities would only accept their taxes in House Bills thus they had to pay COMSTAR to get access to their own taxes in their own bills. The only other option was transferring physical bills or commodities across the stars. That however still would have earned COMSTAR money as they owned the largest interstellar shipping fleet in the Inner Sphere and were the financier for almost every jumpship in existence. As a supposed infringement on Imperial Sovereignty this earned COMSTAR the ire of the Great Houses, but what else could they do but accept it?
+
+Having a standard exchange to all currencies and ample physical currency/commodities on hand COMSTAR’s C-bill was an incredibly soft power advantage for the Order. While they could manipulate markets that would damage their trustworthiness and neutrality making them less desirable partners. Thus, the Order mostly preferred arbitrage, buying low and selling high. By doing this COMSTAR provided a massive buffering effect on interstellar trade while helping stabilize planetary markets. With local information on planetary conditions and close relationships with leaders the Precentors could leverage the futures markets of a thousand worlds and redistribute commodities where they were needed most, at a profit. Holding onto warehouses of goods also kept their (or friendly) freighter holds as full as possible plus the fact that they could do so without being taxed on their property and capital gains helped as well. 
+
+Although the C-Bill [now (Clan) Council] is the gold standard of exchange there are numerous other types of money in circulation throughout the Inner Sphere. House Bills are commonly used for interplanetary or internal trade within an empire with many people never even seeing a ‘blueback’ as the C-bill is known. For this they serve perfectly well as regional (in the several planet sense) or planetary banks can operate where COMSTAR choses not to, at a consumer level as their fees are high and terms onerous.
+
+Keeping a world in even Imperial currency is sometimes difficult though unless you have regular interstellar trade coming to your world. Planetary governments will issue their own currency (P-bills) for internal trade if they have a shortage of off-world currency coming in or would prefer to incentivize (or trap) local spending. COMSTAR does not normally accept P-bills beyond what it can use locally so these worlds must sell commodities to them or acquire House bills to transmit their taxes or pay for imports that are priced in C-bill equivalents. P-bills can only be used on that world or for things from it while having a typically unfavorable exchange rate set by agreement between Treasuries. These are rated from D to AAA based on how well the planetary economy is doing and whether they are paying their debts to off-world bankers.
+
+Major corporations do the same in the places they have authority, circulating something known as ‘scrip’ which can only be used internally within that company to purchase goods or services they provide. Scrip is normally distributed in company towns and is a sort of non-voting stock coupon/credit. Some of the larger interstellar corporate scrip such as Irian, LAW, or Nashan can even draw a favorable exchange rate on par with AAA P-bills.
+
+The Clans utilize the Purchase of Goods and Services (POGS) voucher which also acted as a type of scrip. Commonly known as ‘Work Credits’ this standardized, time-dependent, and codex linked, credit entitled the individual access to a certain value of goods produced by the centrally planned economy and available from a central exchange. 
+
+However, the value of these goods was never truly fixed and often subject to wild fluctuations within the [[Enclave]] or over time. Meanwhile an individual’s ‘work credit’ remained consistent and non-transferable outside the issuing Clan Enclave and subject to review for any reason. Thus, commodity and inter-Clan trading was conducted ‘awkwardly’ by an abstract ‘K’ (for Kerensky) value agreed upon by both parties.
+
+While it was not discovered until the [[Wars of Reaving]] the Merchant Caste of several Homeworld Clans had been engaged in market manipulation and ‘cooking the books.’ Slight imbalances put supply and demand out of balance to maximize an enclave’s economic output while concealing this fact from Warrior oversight through arcane accounting practices. This unfortunately left most Clanners short of some less ‘profitable’ goods such as food or clothing, while more ‘profitable’ ones such as refined metals or complex manufactured goods were incentivized. 
+
+Any created beyond the centrally planned (and often very manipulated) allotment or which ‘failed’ quality control remained with the Merchants. These were in turn exchanged through Dark Caste or Society contacts with Deep Periphery groups such as the [[Hanseatic League]] and [[Jarnfolk]] or with the Second SLDF’s Huntress garrison for luxury goods or other contraband. Lootera quickly became a major smuggler’s port as Great House and other well-heeled enterprises were willing to pay big money for Clan manufactured goods even if they had to wait a long time for shipment. Some of the product was also used to pay Dark Caste to silence opposition from the Scientists and Technicians who could bring this manipulation to their Warrior superiors while rewarding those that cooperated.
+
+When this was discovered, there was a massive purge in the Homeworlds that exacerbated the already fragile post-Reaving economy. To this day almost ten years after those events they have still not recovered while the Sphere Clans are thriving despite suffering massive damage during the Jihad after abandoning the ‘old ways’ in favor of greater integration with the Second Star League and Inner Sphere.
+
+--------
+==<u>The Price of Peerage</u>==
+==='''Assets and Liabilities of the Neo-Feudal Order'''===
+'''Lecture from the New Avalon College of Political Science (and [https://server6.sarna.net/wiki/A_Time_of_War_Companion AToW Companion])'''
+
+Even during the initial Age of Exploration a Neo-Feudal order was developing as the Terran Hegemony and Terra’s national influence faded in her colonies replaced by local powerbrokers. The invention of the Hyperpulse Generator (HPG) Superliminal comms system was groundbreaking but still the Hegemony and later Star League Armed Forces could not be everywhere. 
+
+Local authorities frequently exercised internal security/peacekeeping operations on their own behalf. Due to the relative slow speed of jumpship travel and interplanetary dropship transit it was ultimately more economical to grant these authorities greater autonomy in exchange for loyalty to a larger Imperial system much as it was during Terra’s long history of such arrangements. 
+
+Houses McKenna and later Cameron ‘privatized’ many operations with these feudal lords who ultimately grew into the Great Houses after the Star League fell.
+
+The Great Houses, and to a lesser extent Periphery states, have long relied on peerage networks granting influential individuals and great (typically Mech)warriors extraordinary privileges to manage fiefs or endowments in exchange for taxes or service to the Great House. Nearly all land and many areas of space are claimed by the various Successor States and leased or granted to the peerage or representative governments depending on local customs.
+
+There are seven Ranks in the peerage so while not all Great Houses use the same terms they are represented in the responsibility and duty to their immediate Superior known as their Liege-Lord (who in turn serves an Overlord of their own ultimately leading to the Sovereign) whom they swear Oaths of Fealty to, promising to serve in whatever capacity is requested of them. No individual can serve more than one Liege at a time, changing Lords is thus complicated if not impossible.
+
+Knights are the lowest rank of nobility; they typically owe allegiance to a Baron but could pledge fealty to other nobles (except the Viscount or Baronet) or even directly serve the Sovereign (making them a ‘Royal Knight’). A Knighthood is individual, not inheritable, a Knight’s child and heir can potentially earn that Title if they continue in service to their Lord. There is no maximum number of Knights a Baron could support yet rarely are there more than seven as a Barony is only so large. Higher lords can support as many Knights as their revenue allows.
+
+Knightly ‘Manors‘ are typically established hamlets large enough to reach a critical threshold of tax revenue necessary to fund a Knight. Knights may also be directly endowed with a piece of profitable enterprise such as a Mill or granted dividends through stocks entrusted to them from an investment portfolio in lieu of direct taxation to do the same. The Knight Martial is the most common variant, granted sufficient income via these stock dividends or a salary paid from Scutage (‘Shield Tax’) paid by other Lords for the purchase and upkeep of military equipment such as a Battlemech but little else. 
+
+A Baronet is the heritable version of a Knight but cannot knight another themselves to their service. This title is granted by a Count or Duke to exceptional individuals they want to keep in their service or as a prize for exceptional courage (or more commonly ‘generosity’). The most common types of Baronets are of the Dropship Owner or Rural Landholder variety. When they are found on the battlefield it is more often as an Armor or Aerospace Commander as they are responsible for raising a Militia or the protection of their Dropship.
+
+Barons are the connective tissue of the Neo-Feudal Order, responsible for stewarding many state business enterprises, managing large tracts of land, and commanding the core of an Imperial Military. They are administrators, warriors, diplomats, and businesspeople. Their Liege-Lords thus grant them great autonomy to properly manage these duties. This autonomy does lead to some unscrupulous Barons taking advantage of their position as there are fewer nobles above them than below that might hold them to account. Barons can owe fealty to the Sovereign directly, or a Count or Duke.
+
+A Viscount is an esteemed position granted by a Successor State Sovereign themselves and frequently selected from their pool of Royal Knights. They are a more powerful version of that same title, including the non-hereditary aspect. The title of Viscount rarely stays in a family as the appointment is much more meritocratic or given as an honor for valorous and loyal service. 
+
+Viscounts are responsible for managing the city-states linked to major industrial concerns (such as Imperial Arsenals or Shipyards) beyond the control of lesser nobles on behalf of their Sovereign. Much like the Baronet they defend this domain directly, commonly leading a large military force with Royal Knights serving alongside them. They are rightfully seen as a threat to upstart Barons and would be called upon to enforce a Sovereign’s Order on a rebellious Lord if necessary.
+
+Much less common than Barons or Viscounts are Counts, often the highest ranking noble on a planet as few worlds possess populations that require greater authority. Those Counts that take to the battlefield regularly and show great competence can be raised to Marquess by the Duke they serve. Most Counts however are administrators as their warrant of duty is broader and more time consuming. It is more likely that a Count is a Jumpship Owner that pays Scutage to the Sovereign while serving as a Courtier, High Judge, or Ministerial Official on the Throne World or a Landholder with a Baron ‘Marshal’ charged with overseeing the defense of their County. Counts undertaking military service to their Duke or as officers in the Imperial Military leave their other duties to a Seneschal, Spouse, or their Children.
+
+For the final ranks of the peerage, there are two very intertwined titles. We will start with the Duke, the highest rank beside Grand Duke, who is still a Duke. This title carries power that rivals but never surpasses a Sovereign’s who is also typically a Duke in their own right. A Grand Duke oversees a slightly larger or more prosperous Duchy that is an enabler of the Imperial Great House they serve. Dukes commonly control multiple worlds on their own, space vessels, megacorporation (such as Defiance Industries or Irian), or a world with important industry and robust populations. Keeping Dukes on your side is the principal concern of a Sovereign as they are entrusted with great power and bringing them to heel would be immensely expensive and destructive to the greater Empire.
+
+The Marquess title is not inheritable, they are instead appointed by a Duke to oversee a March. and due to its massive responsibility, there is only ever one per Duchy. They are the operational commander of a Ducal House’s Forces. Though the Duke remains Commander-in-Chief of their Vassals they have many duties and responsibilities beyond the battlefield . A Marquess often possesses a high rank, typically Colonel or perhaps a Brigadier General, within the Imperial Military by virtue of prior military service even if they are not vested with the ultimate command authority of those troops within that Duchy. 
+
+Due to the military threat they pose, a Sovereign rarely appoints a Marquess as the Commander of the Imperial Military within that Duchy; except for the Draconis Combine as a Marquess is equivalent to a District Warlord, as they could easily turn those forces around and be a threat to the Throne, like those same District Warlords often are.
+
+------
+==='''A Noble’s Estate Portfolio, Line by Line'''===
+There are six principal line items that a Noble concern themselves with in their budget.
+<u>Taxes, Infrastructure, Staff, Supplies, Defense,</u> and their <u>Discretionary Funds</u>
+
+Only the Sovereign or Federal/Imperial Government doesn’t have to pay taxes to itself. Instead, the government can issue bonds which it must eventually repay, lesser nobles can also access these financial tools through their Overlord. Knights and other nobles pay taxes to their Liege-Lords in the form of levies to maintain higher-domain government infrastructure or policy in addition to service in other ways. As many nobles often serve as officers in the military some of that comes back in the form of their salary but not all of it. The expected contribution is a fifth of their fief or vassals’ revenue although in times of extraordinary need it can increase to nearly a third.
+
+Another expected contribution is in the form of infrastructure investments within a noble’s dominion. Such a thing can be anything from a Duke modernizing a planetary Starport to Barons’ obsession with railroads or something as simple as new water pipes for a Knightly Manor. Higher nobility can and often do provide funds to their vassals help defray costs for expensive infrastructure (like a factory, mine, or airport) beyond a local landlord to benefit their broader landholding although the upkeep of such a piece of infrastructure ultimately falls heavily on the local government/vassal.
+
+Nobles, as the foundation of the Great Houses’ Neo-Feudal governments, are expected to and swear that they shall invest into their domains. Failure to do so will eventually result in a loss of title or privileges as their Liege sees them as a poor caretaker of the fief they steward. An Owner failing to reinvest in a Dropship or Jumpship resulting in the valuable vehicle to decay will certainly see them cast down and possibly thrown in jail for neglecting critical state assets. A minimum sixth of revenue is expected to be invested in upkeep or growth of infrastructure.
+
+Since the nobility are major components of an imperial government, they provide government services (post, power, water, courts, etc…) within their domain to a basic acceptable standard. Any deficiency is expected to be paid for by their Liege who must maintain their own dominion in good standing with their Overlord. A Liege may find issue with this arrangement in time if a vassal is constantly in need and might remove and eventually replace them with a more competent or less problematic one. Staff and Supplies covers those needs and are expected to consume forty percent of revenue. 
+
+Defense funds are rather self-explanatory; monies paid to House Troops, Men-at-Arms, or Mercenaries protecting a demesne from hostile attack or internal security threats. House forces are not necessarily the day-to-day law enforcement of a demesne as that is mostly covered alongside a noble portfolio’s general upkeep. These House troops exist in a semi-separate chain of command from the regular military as their loyalty lies with their patron or sponsor. This ensures that if the Imperial Military goes to war there is a garrison force on hand to either reinforce or protect the rear line from hostile raiders.
+
+Finally, we have discretionary funds meant for the personal use of a noble. These cover that nobles’ personal expenses and salary, demesne level expenses, etc… While a noble lives a privileged life in comparison to many others they do have obligations to the community they serve, and this is their bonus. Good Lords return a portion of it as endowments in the arts, commissioning statues, sponsoring cultural events, etc… Others use it to purchase additional ‘Security Forces’,  go on vacation in the Magistracy of Canopus, or maintain their mistresses on some other world than their own.
+
+*; Author's File for Article : [[File: Price of Peerage (AlphaMirage).pdf|Price of Peerage (File) - Will down load when Clicked]]
+
+----
+==<u>'''Exploration and Exploitation of Asteroid Ores and other Space Based Resources'''</u>==
+'''Essay from a student at NAIS College of Mining/Metallurgy, Circa 3080'''
+
+Ever since Project-Lowell the human species has been utilizing in situ space based resources for large terraforming or economic projects. These have taken many different forms to the many thousands of anonymous asteroids that Terra’s Belters have turned into finished artisan products. Oceans of hydrocarbons have been sucked from gas giant moons likes Saturn’s Titan or the regolith of many industrialized moons fueling factories throughout the Inner Sphere. 
+
+Many early planetary settlements were intentionally formed around mining outposts or agricultural concerns that don’t have sufficient year-round demand for complex high-tech processing plants. They did have quarterly need though and could stockpile during the off-season in anticipation of the return of these mobile industries.
+
+Early on some entrepreneurs decided that if there wasn’t sufficient demand for year round industry that there was a near-magical vessel with its own advanced built in infrastructure, the common Dropship. These factory ships proliferated throughout the Terran Hegemony’s colonies bootstrapping industry on the expanding borders of the Inner Sphere. Extremely mobile these Dropships were a core contributor to the growth of humanity across the stars. Ultimately the Periphery was reached and many worlds were developed beyond the limited tonnage processing that a Dropship could generate. These factory dropships were gradually phased out by being assigned on circuits serving underdeveloped worlds.
+
+Most of these vessels faded alongside Jumpships and other high tech industrial concerns over time until they were only found in COMSTAR’s service. COMSTAR carried the flame utilizing these vessels and their prescience to anticipate and manipulate market demand while maximizing profit for the Order. Ultimately with the return of the Helm Data Core the Great Houses were able to deploy these vessels once more, using them as COMSTAR once had, as mobile market troubleshooter and space resource harvester. Something that was severely lacking during the technical nadir of the late Succession Wars. Now that industrial production of processed goods increased the economy slowly recovered to almost reach its maximum during the High Star League..
+
+One of the keenest troubles for bootstrapping industry on underserved worlds is a lack of grid-level electric generation, something that a dropship has in abundance. Severe damage to electrical generation and distribution infrastructure and major war industries during the Civil War and Jihad has still yet to be repaired on many worlds limiting their ability to reindustrialize and restore a lost quality of life. 
+
+A lack of metal smelting and working necessary to rebuild what was lost has many Foundry Ships currently being deployed throughout the Federated Suns and elsewhere to assist in rebuilding this infrastructure by transforming raw ore or ingots into immediately useful intermediate goods. By the time economic triage and repair is completed that Ship has already lined up its’ next destination.
+
+This is particularly true where there is a high demand of Aluminum as Iron, as Steel or itself, or even modern Bronze alloys can be worked with much less advanced technology and sufficient knowledge well enough to rebuild a larger more advanced foundry.. What cannot be easily replaced though is the electrically demanding Aluminum electro-smelter or semiconductor fabs. Unlike semiconductors though the vast tonnage of Aluminum demanded precludes cost efficient interstellar shipping.
+
+
+Attached to this essay is my business proposal based on an independent Aluminum harvester meant to operate on marginal worlds. With common Aluminum ores assaying 30-60% Al content the daily production of roughly 33 tons would require the six mining vehicles bring in at least 10 tons of material each day before the smelter processes it into raw metal and rollers create aluminum plate for later use. This requires an incredible amount of electricity, equivalent to a dedicated natural gas power station that might power a large city, plus it would still have enough excess power to run its regular systems and recharge the batteries of the mining vehicles 
+
+The presumption is also that the end user of this metal is nearby, within two jumps and requires a planetary transit and a total of four jump collars. This does take an estimated 60 days during which production of aluminum is halted for safety reasons but allows the crew to rest and conduct deep maintenance or just get some much needed R&R. After selling their production, restocking, and completing annual preventative maintenance the crew will set out again and continue their work.
+
+*; Author Note : All block design was conducted via the Industrial Tycoon's Handbook
+
+*; Author's File for Article : [[File: Dropship Harvester Document (AlphaMirage).pdf|Dropship Harvester (File) - Will down load when Clicked]]
+
+-----
+=='''<u>Jump Circuit Economics, Interstellar Trade by the Numbers</u>'''==
+'''Essay by (then remote MBA student) Katherine Steiner-Davion, Brewer College of Business, University of Tharkad, 3053'''
+
+Many are astounded that most of the Inner Sphere managed to survive the Succession Wars with so few Jumpships which according to the 3050 COMSTAR Census number approximately 2,200 of various types. However, they fail to realize that while interstellar trade was the foundation of the Star League’s power that the Feudal Lords of the Successor States could transition and did make themselves Autarkic within the greater Successor State even if not within every planetary system. 
+
+The breakdown in trade and destruction of vessels during the First and Second Succession Wars caused untold casualties and economic harm. However, evolution functions in economies as much as ecosystems. Those WORLDs that couldn’t produce everything they needed for their populations within their entire SOLAR SYSTEM died. It was that simple. Macroeconomics is often as cold as predation and as necessary a force to remove the ‘unfit’. While it is tragic to think of some worlds succumbing to hunger and disease in darkness it is heartening that more simply moved to more sustainable systems.
+
+How the Great Houses managed to retain so much of their former empires is far more interesting. While during the Star League era Jumpships were so abundant they could be used wasted, that was not the case during the Succession Wars. Dropship collars rationed as the precious commodity they are. Jumpships eventually protected by all to prevent the collapse of humanity as an interstellar species. 
+
+Nevertheless, even in the most remote corners of the Successor States a planet could reasonably rely on a quarterly jumpship to bring essential supplies and spare parts ordered via COMSTAR’s HPG network. Only the most remote or far flung worlds charter biannual or annual visits at high cost from the predatory Hanseatic League, peculiar, nomadic Jarnfolk, or Deep Periphery Traders that often moonlight as pirates. Unfortunately, this is often just extortion, and these fragile worlds must trade great treasure or themselves for the goods they cannot produce for the people to survive.
+
+Closer to the interior and more prosperous worlds along major trunk lines this can approach biweekly or weekly transits. Drawing off these major trunk lines that run through and between the Successor States are a series of Circuits. These efficient routes conduct trade using Jumpships owned by higher level Nobles such as Counts or major interstellar shipping syndicates such as Isesaki or Irian. These carry Dropships owned by Barons and Baronets or smaller firms contracted to the syndicates. 
+
+Along these circuits are jump point stations concentrated on worlds with long planetary transit times or high traffic volume. By placing these transshipment stations in these systems dropships can go to the station offload inbound cargoes and restock with cargoes meant for customers down the line. This maximizes the utilization rate of jumpships as they do not need to wait for a dropship to return and can be the ‘elevator’ that producers can sell to. Due to their preference for arbitrage, possession of the largest jump-capable fleet in the Inner Sphere, and HPG network many of these stations are owned and operated by COMSTAR’s White Star Lines who rent out cargo space if requested.
+
+It is through the efficient utilization of our jumpships that interstellar trade connects the Successor States and it is their inefficient use of their very same limited if still large jump fleet that has slowed the Clans for our benefit. Transporting any base commodity or simple product becomes unprofitable past two or three jumps. Manufactured goods can perhaps double that, enough for a long if reasonable supply chain for all but the most valuable components such as Battlemech gyros, fusion engines, and other high end military commodities or core infrastructure products.
+
+Attached to this essay are two case studies from the Draconis March of the Federated Suns. A middle income region with a mix of high tech worlds and those that have suffered from the constant predation of DCMS raids. These unfortunate worlds only remain viable due to massive subsidies from the AFFS and New Avalon Ministry of Ways and Means and owe the Sandoval family dearly for their support in times of trouble.
+
+*; Author's File for Article : [[File: Jump Circuit Economics (AlphaMirage).pdf|Dropship Harvester (File) - Will down load when Clicked]]
+
+=Notes=
+
+[[Category: Fan Source Books|Free Trader's Guide to the Inner Sphere (Katherine-verse)]]
+[[Category: Works by AlphaMirage|Free Trader's Guide to the Inner Sphere (Katherine-verse)]]
+[[Category: Katherine-verse AU|Free Trader's Guide to the Inner Sphere (Katherine-verse)]]

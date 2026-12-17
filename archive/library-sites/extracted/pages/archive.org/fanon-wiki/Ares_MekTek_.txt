@@ -1,0 +1,45 @@
+SOURCE URL: https://battletechfanonwiki.miraheze.org/wiki/Ares_(MekTek)
+CAPTURE: 20260702 (dump of 2026-07-02; revision 2025-05-26T21:51:49Z)
+TITLE: Ares (MekTek)
+
+{{SarnaFanon}}
+{{InfoBoxBattleMechCustom
+| image = [[File:Ares (MechWarrior 4 by Mektek).png|291px]]
+| name = Ares/Lion
+| designer = Mektek
+| manufacturer = Irece (Planet)
+* Clan Jade Falcon 
+* Clan Nova Cat
+| model = Primary
+| class = Heavy OmniMech
+| cost = 11,710,953 C-Bills
+| mass = 60 Tons
+| chassis = ???
+| armor = Ferro-Fibrous, 11 Tons
+| engine = ???
+| speed = 115kph
+| jumpjets = 4
+| armament =  '''<u>Prime Configuration</u>'''
+* 1 x Clan [[Heavy Large Laser]]
+* 1 x Clan [[Heavy Medium Laser]]
+* 1 x Clan [[Medium Pulse Laser]]
+* 2 x Clan [[Small Pulse Laser]]
+* 1 x [[ATM 12|ATM 12 Medium Range Missile System]]
+* 4 x Light Machine Gun
+| BV (1.0) = ???
+| BV (2.0) = ???
+}}
+
+==Description==
+The '''''Ares''''' is a deadly new OmniMech being fielded by Clan Jade Falcon.  The ''Ares'' was designed to win Trials as well as battles, and so it excels at duels.  Strangely enough, the prototype was captured by Clan Nova Cat during a [[Trial of Possession]], they are currently manufacturing the Ares (Nova Cat designation - Lion) at their main factory on Irece in the Inner Sphere holdings.
+
+==Armament==
+Protected with 11 tons of Ferro-Fibrous Armor, with focus Intermediate & close-range combat. Utilizing array Of Heavy Large and Medium Lasers for it's brute firepower, backed up by trio of Small Pulse Lasers and single Medium Laser. While limited at long range, the mech uses flexible 12-tube Advanced Tactical Missile system, to be able switch from long range or short range attacks and being able to choose type warheads.  Arounding it's weapons, is four Light Machine guns to handle unarmored infantry and hit unarmored/crippled machine to finish it's criticals exposed to lighter weapons.
+
+==Alternate Configurations==
+????
+
+==References==
+*[https://www.nexusmods.com/mechwarrior4/mods/5 Mechwarrior 4 Mercenaries Mektek Mekpak 3.02b]
+
+[[Category:BattleMechsCustom|Ares (MEKTEK)]]
