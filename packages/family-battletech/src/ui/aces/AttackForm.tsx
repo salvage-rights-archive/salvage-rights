@@ -16,8 +16,10 @@ import {
   hasPilotEdge,
   combatOf,
   heatAfterAttack,
+  firedRear,
   flakAt,
   flakTarget,
+  rearCut,
   heatAt,
   physicalBlock,
   indirectDamage,
@@ -86,11 +88,13 @@ interface RollBlockProps {
   areaEffect?: boolean;
   /** FLK damage at this range against a flak target (ASCE p. 78). */
   flak?: number;
+  /** With the REAR trade: this REAR attack's damage value, which the forward attack will lose (Companion p. 19). */
+  rearTrade?: number;
   apply: Apply;
 }
 
 /** The roll and its result, then Record: the damage is staged on the target and the attacker is done. */
-export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, flak = 0, apply }: RollBlockProps) {
+export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, flak = 0, rearTrade, apply }: RollBlockProps) {
   const multi = game.rules.multipleAttackRolls && kind !== "physical";
   const critical = game.rules.criticalRolls === true;
   const rolls = Math.max(1, Math.ceil(damage));
@@ -166,6 +170,7 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
       ...(heat > 0 && kind === "weapon" ? { heat } : {}),
       ...(areaEffect ? { areaEffect: true } : {}),
       ...(flak > 0 && kind === "weapon" ? { flak } : {}),
+      ...(rearTrade !== undefined && kind === "weapon" ? { rearTrade } : {}),
     };
     const rec: AttackRecord = multi ? { ...base, rolls, successes, natural12 } : { ...base, roll, natural12: natural12 && hit, ...(kind === "physical" ? { attackerDamage: hit ? attackerOnHit : attackerOnMiss } : {}) };
     apply((g) => recordAttack(g, rec));
@@ -270,7 +275,10 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
   const distance = Number.parseFloat(distanceText);
   const indirect = kind === "indirect";
   const physical = kind !== "weapon" && !indirect;
-  const rearAvailable = currentRear(attacker.play, attacker.card) !== null;
+  const trade = game.rules.rearTrade === true;
+  const cut = rearCut(game, attacker.id);
+  // With the REAR trade, a unit that has fired REAR this turn has only its forward attack left.
+  const rearAvailable = currentRear(attacker.play, attacker.card) !== null && !firedRear(game, attacker.id);
   const usingRear = kind === "weapon" && rearAvailable && rearAttack;
   const heats = tracksHeat(attacker.card);
   const maxOv = currentOv(attacker.play, attacker.card);
@@ -283,7 +291,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
   ];
   const spotter = spotters.find((u) => u.id === spotterId);
   const tn = usable ? attackTn(attacker, target, indirect ? "indirect" : physical ? "physical" : "weapon", physical ? 0 : distance, flags, physical ? kind : undefined, spotter) : undefined;
-  const wd = usable && !physical && !indirect ? weaponDamage(attacker, distance, usingRear ? 0 : ov, usingRear) : undefined;
+  const wd = usable && !physical && !indirect ? weaponDamage(attacker, distance, usingRear ? 0 : ov, usingRear, usingRear ? 0 : cut) : undefined;
   const ind = indirect ? indirectDamage(attacker) : undefined;
   const damage = !usable ? 0 : physical ? physicalHit(attacker, target, kind).toTarget : indirect ? (ind?.total ?? 0) : (wd?.total ?? 0);
   const costs = usable && physical ? physicalHit(attacker, target, kind) : undefined;
@@ -332,7 +340,9 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
           {rearAvailable && kind === "weapon" && (
             <label className="bt-check" htmlFor="atk-using-rear">
               <input id="atk-using-rear" type="checkbox" checked={rearAttack} onChange={(e) => { setRearAttack(e.target.checked); }} />
-              Use the REAR special: REAR damage, TN +1 for ground units, no Overheat, no forward attack this turn
+              {trade
+                ? "Use the REAR special: REAR damage, TN +1 for ground units, no Overheat; a forward attack may follow this turn, losing the REAR damage (Alpha Strike Companion p. 19)"
+                : "Use the REAR special: REAR damage, TN +1 for ground units, no Overheat, no forward attack this turn"}
             </label>
           )}
           {pntApplies && (
@@ -397,6 +407,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
                 heat={wd !== undefined ? heatAt(attacker, distance) : 0}
                 areaEffect={flags.includes("area-effect")}
                 flak={wd !== undefined && target && flakTarget(target) ? flakAt(attacker, distance) : 0}
+                {...(trade && usingRear && wd !== undefined ? { rearTrade: wd.base + (wd.minimal ? 1 : 0) } : {})}
                 attackerOnHit={costs?.toAttackerOnHit ?? 0}
                 attackerOnMiss={costs?.toAttackerOnMiss ?? 0}
                 apply={apply}

@@ -244,9 +244,11 @@ export const flakTarget = (u: Pick<GameUnit, "card" | "play">): boolean =>
   AS_UNIT_TYPES.some((t) => t.code === u.card.type && t.aerospace) || (canFly(u.card) && isAirborne(u.play, u.card));
 
 /** The damage a weapon attack deals at a distance with an Overheat, from the unit's current values; a REAR attack uses REAR figures and no OV. */
-export function weaponDamage(u: GameUnit, distance: number, ov: number, rear = false): WeaponDamage {
+export function weaponDamage(u: GameUnit, distance: number, ov: number, rear = false, cut = 0): WeaponDamage {
   const bracket = rangeBracket(distance);
-  const raw = rear ? rearAt(currentRear(u.play, u.card), bracket) : damageAt(toTable(u), distance);
+  const card = rear ? rearAt(currentRear(u.play, u.card), bracket) : damageAt(toTable(u), distance);
+  // The REAR trade takes its points off the forward value before any Overheat is added (Alpha Strike Companion p. 19).
+  const raw = !rear && cut > 0 ? Math.max(0, card - cut) : card;
   const minimal = raw > 0 && raw < 1;
   const base = minimal ? 0 : raw;
   const ovAdds = !rear && (bracket === "S" || bracket === "M" || (bracket === "L" && u.card.specials.some((s) => s.code === "OVL"))) ? Math.max(0, ov) : 0;
@@ -408,6 +410,8 @@ export interface AttackRecord {
   heat?: number;
   /** Damage the attacker takes (Charge, Death from Above). */
   attackerDamage?: number;
+  /** With the REAR trade on: this is a REAR attack, and its REAR damage value, which the unit's forward attack this turn loses (Companion p. 19). */
+  rearTrade?: number;
   /** The attacker's FLK damage at this range: a single-roll weapon attack that misses by 2 or less still deals it to a flak target (ASCE p. 78). */
   flak?: number;
   /** Why there is no attack, in our words. */
@@ -518,6 +522,9 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   };
   const sides = { player: { ...game.sides.player, units: game.sides.player.units.map(stageOn) }, automated: { ...game.sides.automated, units: game.sides.automated.units.map(stageOn) } };
   lines.unshift(logLine(game, attackLine(game, { ...r, damage }), COMBAT_CITE.steps.cite));
+  if (game.rules.rearTrade === true && r.rearTrade !== undefined && r.kind === "weapon" && attacker) {
+    lines.push(logLine(game, `${attacker.name} fired REAR and may still attack forward this turn, ${String(r.rearTrade)} less damage there.`, "Alpha Strike Companion p. 19"));
+  }
   let decks = game.decks;
   if (attacker && game.decks.decks.some((d) => d.unitId === attacker.id)) {
     const cycled = cycle(game.decks, attacker.id, (id) => [...game.sides.player.units, ...game.sides.automated.units].some((u) => u.id === id && inPlay(u)));
@@ -528,7 +535,10 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   const next: AcesGame = rolledRider ? bumpRollCount({ ...game, sides, decks }) : { ...game, sides, decks };
   return addLog(
     withCombat({ ...next, sight: emptySheet() }, (c) => {
-      const rest = { ...c, done: { ...c.done, [r.attackerId]: { weapon, ov: r.ov ?? 0, ...(r.targetId && r.kind !== "none" ? { target: r.targetId } : {}) } } };
+      const keepsForward = game.rules.rearTrade === true && r.rearTrade !== undefined && r.kind === "weapon";
+      const rest = keepsForward
+        ? { ...c, rearSpent: { ...(c.rearSpent ?? {}), [r.attackerId]: Math.max(0, r.rearTrade ?? 0) } }
+        : { ...c, done: { ...c.done, [r.attackerId]: { weapon: weapon || c.rearSpent?.[r.attackerId] !== undefined, ov: r.ov ?? 0, ...(r.targetId && r.kind !== "none" ? { target: r.targetId } : {}) } } };
       if (pntSpent > 0 && targetUnit) rest.pntUsed = { ...(c.pntUsed ?? {}), [targetUnit.id]: (c.pntUsed?.[targetUnit.id] ?? 0) + pntSpent };
       delete rest.active;
       return rest;
@@ -900,3 +910,9 @@ export const summarize = (game: AcesGame): GameSummary => ({
   player: sideSummary(game.sides.player.units),
   automated: sideSummary(game.sides.automated.units),
 });
+
+/** With the REAR trade: the damage a unit's forward attack loses this turn for the REAR attack it made, or 0. */
+export const rearCut = (game: AcesGame, unitId: string): number => combatOf(game).rearSpent?.[unitId] ?? 0;
+
+/** With the REAR trade: the unit already fired REAR this turn and has only its forward attack left. */
+export const firedRear = (game: AcesGame, unitId: string): boolean => combatOf(game).rearSpent?.[unitId] !== undefined;
