@@ -119,7 +119,8 @@ export function transformModes(record: MechRecord, catalog: Catalog): TransformM
         figures: [
           { label: "Safe Thrust", value: String(safe) },
           { label: "Maximum Thrust", value: String(up15(safe)), how: "Safe Thrust times 1.5, rounded up" },
-          { label: "Structural Integrity", value: String(other.si), how: "the shuttle frame's, as the class builds it (section 3.2)" },
+          { label: "Structural Integrity", value: String(other.si), how: "the center torso's internal structure, as a Land-Air 'Mech's (IO:AE p. 102)" },
+          { label: "Armor", value: "this sheet's", how: "the Small Craft's free armor is the frame, this sheet's internal structure; the plating is the same in both modes" },
           { label: "Fuel", value: `${String(other.fuelTons)} tons` },
         ],
       });
