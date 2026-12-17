@@ -2,12 +2,14 @@
 import { Fragment, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
 import type { Solaris7Work } from "../../data/solaris7-bays";
-import { threadOf } from "../../data/solaris7-threads";
 import HexapodRules from "./HexapodRules";
+import { BuiltMark } from "./ArchaeologyTiles";
+import { rowBuilt, workBuilt } from "./archaeology";
+import ExtendableTurretRules from "./ExtendableTurretRules";
 
-/** The team's write-up that goes with a work, where we built its rules into the app: by `author/work id`. */
-const HOUSE_RULES: Readonly<Record<string, ComponentType>> = {
-  "Thunder/6-legged-mechs": HexapodRules,
+/** The team's write-ups that go with a work, where we built its rules into the app: by `author/work id`. */
+const HOUSE_RULES: Readonly<Record<string, readonly ComponentType[]>> = {
+  "Thunder/6-legged-mechs": [HexapodRules, ExtendableTurretRules],
 };
 import type { EquipmentRow } from "../../rules/catalog";
 
@@ -58,7 +60,10 @@ export function EquipmentEntry({ row }: { row: EquipmentRow }) {
   return (
     <details className="ft-entry">
       <summary>
-        <span className="ft-entry__name">{row.name}</span>
+        <span className="ft-entry__name">
+          {row.name}
+          {rowBuilt(row.id) && <BuiltMark />}
+        </span>
         <span className="ft-entry__meta">{`${KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}, ${rulesLevelText(row)}`}</span>
       </summary>
       <div className="ft-entry__body">
@@ -73,7 +78,10 @@ export function ArmorEntry({ armor }: { armor: ArchaeologyArmorMapping }) {
   return (
     <details className="ft-entry">
       <summary>
-        <span className="ft-entry__name">{armor.sourceName}</span>
+        <span className="ft-entry__name">
+          {armor.sourceName}
+          <BuiltMark />
+        </span>
         <span className="ft-entry__meta">{`Armor type, maps to ${armor.catalogName}`}</span>
       </summary>
       <div className="ft-entry__body">
@@ -94,18 +102,21 @@ export function ArmorEntry({ armor }: { armor: ArchaeologyArmorMapping }) {
 }
 
 export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author?: string }) {
-  const thread = author === undefined ? undefined : threadOf(author, work.id);
-  const HouseRule = author === undefined ? undefined : HOUSE_RULES[`${author}/${work.id}`];
+  const houseRules = author === undefined ? [] : (HOUSE_RULES[`${author}/${work.id}`] ?? []);
   return (
     <details className="ft-entry ft-bay-work">
       <summary>
-        <span className="ft-entry__name">{work.title}</span>
+        <span className="ft-entry__name">
+          {work.title}
+          {workBuilt(work) && <BuiltMark />}
+        </span>
         <span className="ft-entry__meta">
           {`${work.kinds.join(" · ")}${work.postedWhen === "" ? "" : ` · ${work.postedWhen}`}`}
         </span>
       </summary>
       <div className="ft-entry__body">
         <p>{work.summary}</p>
+        {work.built !== undefined && <p className="ft-built-note">{`Built and in the game: ${work.built}`}</p>}
         <Fields
           fields={[
             { label: "Kinds", value: work.kinds.join(", ") },
@@ -120,21 +131,15 @@ export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author
           <a className="bt-button bt-button--secondary" href={work.originalUrl} target="_blank" rel="noreferrer">
             Original thread
           </a>
+          {work.waybackUrl !== undefined && (
+            <a className="bt-button bt-button--secondary" href={work.waybackUrl} target="_blank" rel="noreferrer">
+              Archive.org copy
+            </a>
+          )}
         </p>
-        {thread !== undefined && (
-          <section className="ft-thread" aria-label={`${work.title}, the thread in full`}>
-            <h4>The thread in full, as posted</h4>
-            {thread.map((post, i) => (
-              <article key={`${post.author}-${String(i)}`} className="ft-thread__post">
-                <p className="ft-thread__by">{`${post.author}, ${post.posted}${i === 0 ? "" : " (comment)"}`}</p>
-                {post.text.map((line, j) => (
-                  <p key={j}>{line}</p>
-                ))}
-              </article>
-            ))}
-          </section>
-        )}
-        {HouseRule !== undefined && <HouseRule />}
+        {houseRules.map((HouseRule, i) => (
+          <HouseRule key={i} />
+        ))}
       </div>
     </details>
   );

@@ -1,7 +1,7 @@
 // Solaris7 as a family of its own: what the site was, and a tile for each author's bay. Each tile opens that author's page.
 import { Link } from "react-router";
 import { SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
-import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta } from "./archaeology";
+import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta, bayBuilt } from "./archaeology";
 import { Fields } from "./ArchaeologyEntries";
 import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import "../classic.scss";
@@ -32,7 +32,8 @@ export default function Solaris7Page() {
             to: bayHref(bay.author),
             name: bay.author,
             meta: bayMeta(bay.works),
-            emblem: <BayEmblem author={bay.author} />,
+            emblem: <BayEmblem author={bay.author} built={bayBuilt(bay)} />,
+            built: bayBuilt(bay),
           }))}
         />
       </section>

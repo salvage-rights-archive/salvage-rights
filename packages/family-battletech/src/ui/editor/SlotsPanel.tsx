@@ -14,6 +14,9 @@ import { hostRule } from "../../rules/checks";
 import type { OnEdit } from "../EditorPage";
 import Picker from "./Picker";
 
+/** The weight formulas of the items that hold other mounts: the turrets. */
+const TURRET_WEIGHTS: ReadonlySet<string> = new Set(["turret-tons", "extendable-turret-tons"]);
+
 /** The record sheet's arrangement from the width of five columns up: one string per row of the grid, a location's lower-case
  * code naming its place and a dot an empty one. The head sits over the center torso and each leg under its side torso (a
  * quad's front legs take the arms' columns). Each band is six slots tall: the arms and torsos span two bands, the head one,
@@ -245,7 +248,9 @@ export default function SlotsPanel({
     const size = row?.amount;
     const rule = hostRule(row, record.editionId);
     const bay = LAM.bombBays.ids.includes(mount.equipmentId ?? "");
-    if (!size && !rule && !bay) return null;
+    // A weapon may go in a turret: any mount whose weight is worked out from what it holds (a canon turret or the fan-made extendable one).
+    const turrets = row?.kind === "weapon" ? record.mounts.filter((m) => m.id !== mount.id && TURRET_WEIGHTS.has(String(catalog.byId(m.equipmentId ?? "")?.tons))) : [];
+    if (!size && !rule && !bay && turrets.length === 0) return null;
     const hosts = rule ? record.mounts.filter((m) => m.id !== mount.id && rule.host.test(m.equipmentId ?? "")) : [];
     return (
       <>
@@ -311,6 +316,31 @@ export default function SlotsPanel({
               {hosts.map((host) => (
                 <option key={host.id} value={host.id}>
                   {`${host.name}${host.location ? `, ${locationName(host.location)}` : ""}`}
+                </option>
+              ))}
+            </select>
+          </span>
+        )}
+        {turrets.length > 0 && (
+          <span className="bt-field bt-slot__field">
+            <label htmlFor={`turret-${mount.id}`}>{`${mount.name} is in`}</label>
+            <select
+              id={`turret-${mount.id}`}
+              value={turrets.some((t) => t.id === mount.linkedTo) ? mount.linkedTo : ""}
+              onChange={(event) => {
+                const to = event.target.value;
+                onEdit((draft) => {
+                  const target = draft.mounts.find((m) => m.id === mount.id);
+                  if (!target) return;
+                  if (to === "") delete target.linkedTo;
+                  else target.linkedTo = to;
+                });
+              }}
+            >
+              <option value="">No turret</option>
+              {turrets.map((turret) => (
+                <option key={turret.id} value={turret.id}>
+                  {`${turret.name}${turret.location ? `, ${locationName(turret.location)}` : ""}`}
                 </option>
               ))}
             </select>

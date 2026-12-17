@@ -6,7 +6,6 @@ import { AMMUNITION } from "../data/equipment/ammunition";
 import { OTHER } from "../data/equipment/other";
 import { WEAPONS } from "../data/equipment/weapons";
 import { HEXAPOD_CLASSIC_RULES, HEXAPOD_CREDIT, HEXAPOD_LEGS } from "../data/hexapod";
-import { threadOf } from "../data/solaris7-threads";
 import { RULESETS, rulesetOf } from "../data/rulesets";
 import { convertClassicMech } from "./as-convert-all";
 import { applyCrit, hullDownCost } from "./as-play";
@@ -110,11 +109,8 @@ describe("the hexapod in Alpha Strike and Aces", () => {
 });
 
 describe("the bay entry and the credit", () => {
-  it("keeps Thunder's thread in full, and credits the idea to Thunder", () => {
-    const thread = threadOf("Thunder", "6-legged-mechs") ?? [];
-    expect(thread.map((post) => post.author)).toEqual(["Thunder", "Prince", "Thunder", "Prince"]);
-    expect(thread[0]?.text).toContain("I: must lose 2 legs to loose that bonus, like a quad losing 1 leg.");
-    expect(HEXAPOD_CREDIT).toMatch(/Thunder's idea.*We only write the rules out/);
+  it("credits the idea and its mechanics to Thunder, in our own words", () => {
+    expect(HEXAPOD_CREDIT).toMatch(/game mechanics are Thunder's idea.*our own words/);
     expect(HEXAPOD_CLASSIC_RULES.map((rule) => rule.letter).join(" ")).toMatch(/A.*C.*B.*D.*F.*G.*M.*H, I.*J.*K/);
   });
 });

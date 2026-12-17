@@ -1,13 +1,19 @@
 # House rule: the hexapod (six-legged 'Mech)
 
-**The six-legged 'Mech is Thunder's idea.** Thunder posted it on the Solaris7 forum on 2 August 2020
-("6 Legged mechs", http://solaris7.com/thread/6-legged-mechs/). We only write the rules out in full and
-build them into the app, so that others can use them. If you use this rule, please credit Thunder.
+**The six-legged 'Mech and its game mechanics are Thunder's idea.** Thunder posted it on the Solaris7
+forum on 2 August 2020 ("6 Legged mechs"). If you use this rule, please credit Thunder.
 
-Thunder's thread is kept word for word in Thunder's bay (Fan TROs > Archaeology-TRO > Solaris7 >
-Thunder > 6 Legged mechs), with the comments under it. The rules below keep Thunder's letters. Where
-we filled a gap or made a choice, the line starts with **Ours:**. The app reads them from
-`packages/family-battletech/src/data/hexapod.ts`.
+- Original thread: http://solaris7.com/thread/6-legged-mechs/
+- Internet Archive copy: https://web.archive.org/web/20260516075618/http://solaris7.com/thread/6-legged-mechs/
+
+We link the thread rather than copy it. Game mechanics are not copyrightable, so the rules below restate
+Thunder's mechanics in our own words. Thunder's fluff is Thunder's, so the fluff in the app is our own,
+written in Technical Readout style. The fixes where a rule left a gap, and the Alpha Strike and Aces
+rules, are ours too.
+
+The entry sits in Thunder's bay (Fan TROs > Archaeology-TRO > Solaris7 > Thunder > 6 Legged mechs).
+The rules below keep Thunder's letters. Where we filled a gap or made a choice, the line starts with
+**Ours:**. The app reads them from `packages/family-battletech/src/data/hexapod.ts`.
 
 In the app the body is called **Hexapod (six-legged)**. It is Fan-made, so every Classic edition offers it
 on the Fan-made (Custom) rules level.
@@ -69,5 +75,5 @@ carry over. The converter gives the card the **HEX** special (our code, not a pr
 - The Classic map board plays rules A (no partial cover), B, C, D, F, G, H, I, K, M and O. Rule J
   (jettison) is left to the players: mark the leg destroyed.
 - Alpha Strike and Aces cards carry HEX. The table applies the hull down cost and the first MP hit.
-- MegaMek has no six-legged body. The MegaMek file export writes a quad and warns that the middle legs
-  are left out.
+- MegaMek has no six-legged body, so the app will not download a hexapod for MegaMekLab: the button is
+  replaced by a note saying why.

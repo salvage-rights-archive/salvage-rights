@@ -8,8 +8,20 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
     kind: "added",
+    title: "Green checks in the Archaeology-TRO",
+    text: "Every Archaeology-TRO entry we have built into the game now carries a green check. A site or an author's bay whose entries are all built turns its emblem green, so you can see at a glance what is playable and what is still only archived.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
+    title: "Pop up and fire: the extendable turret",
+    text: "In the same Solaris7 thread as the hexapod, Thunder sketched a turret that lifts its guns a level above the 'Mech. We wrote it out as a Fan-made item for any 'Mech in any edition: 20 percent of its weapons' weight, 2 slots in the head or a torso. Link the weapons to it under each weapon's Actions. Raised, its guns fire as if a level higher, and enemies can only hit what they can see. The idea and its mechanics are Thunder's; the fluff, the gap fixes and the Alpha Strike and Aces rules are ours. The map board does not raise it yet, and MegaMekLab cannot take it.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
     title: "Six legs: Thunder's hexapod walks again",
-    text: "Thunder posted rules for a six-legged 'Mech on the Solaris7 forum in 2020. The thread now sits in full in Thunder's bay under Archaeology-TRO, followed by the rules written out for play. Set the rules level to Fan-made (Custom) in any edition and pick Hexapod (six-legged): six legs with an arm's structure, a 1D6 roll for which leg a hit strikes, one level tall, cheaper climbing, half damage from a fall. The editor, the record sheet and its paper doll, the Classic map board and the Alpha Strike and Aces cards (with the HEX special) all know it. The idea is Thunder's; we only wrote it out so others can use it.",
+    text: "Thunder posted rules for a six-legged 'Mech on the Solaris7 forum in 2020. Thunder's bay under Archaeology-TRO links the thread and its Internet Archive copy, then gives the rules in our words with our own Technical Readout fluff. Set the rules level to Fan-made (Custom) in any edition and pick Hexapod (six-legged): six legs with an arm's structure, a 1D6 roll for which leg a hit strikes, one level tall, cheaper climbing, half damage from a fall. The editor, the record sheet and its paper doll, the Classic map board and the Alpha Strike and Aces cards (with the HEX special) all know it. The idea is Thunder's; we only wrote it out so others can use it.",
   },
   {
     date: "2026-12-17",

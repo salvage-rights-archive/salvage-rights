@@ -610,6 +610,13 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { "tandem-rotor": { perWeight: 10_000 } },
   },
   {
+    // The extendable turret (Thunder's idea, data/extendable-turret.ts rule B): 10,000 for each ton of the turret, the rate TO:AUE p. 223 charges a
+    // 'Mech turret. The price is the team's ruling; Thunder gave none.
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { "extendable-turret": { perWeight: 10_000 } },
+  },
+  {
     // TechManual pp.292-293 (Industrial Equipment): searchlight (mounted), ejection seat (IndustrialMech), extended fuel tanks, communications
     // equipment, and the cargo bays a 'Mech may carry, each per ton of the item's weight where the table says "per ton".
     cite: { book: TM, page: 292 },

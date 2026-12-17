@@ -254,6 +254,12 @@
   background: var(--sr-secondary-bg);
   color: var(--sr-on-secondary);
 
+  // Everything in the site or bay is built and in the game.
+  &--built {
+    background: var(--sr-ok);
+    color: var(--sr-bg);
+  }
+
   &--bay {
     clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
     font-family: var(--sr-font-tag);
@@ -310,27 +316,6 @@
 
 .ft-entry__body h5 {
   margin: var(--sr-space-3) 0 0;
-}
-
-// A Solaris7 thread in full: each post as posted, its spacing kept.
-.ft-thread {
-  max-width: 70rem;
-  margin: var(--sr-space-3) 0;
-
-  &__post {
-    margin-top: var(--sr-space-3);
-    padding-top: var(--sr-space-2);
-    border-top: var(--sr-border) solid var(--sr-line);
-
-    p {
-      margin: 0 0 var(--sr-space-1);
-      white-space: pre-wrap;
-    }
-  }
-
-  &__by {
-    font-weight: 700;
-  }
 }
 
 // The team's write-up of a fan rule, after the thread it comes from.
@@ -437,4 +422,17 @@
   margin: var(--sr-space-2) 0 0;
   padding-left: var(--sr-space-4);
   color: var(--sr-ink-muted);
+}
+
+// The green check of an entry or a family that is built and in the game.
+.ft-built {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-inline-start: 0.35em;
+  color: var(--sr-ok);
+}
+
+.ft-built-note {
+  color: var(--sr-ok);
+  font-weight: 600;
 }

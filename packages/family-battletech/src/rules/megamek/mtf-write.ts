@@ -2,6 +2,7 @@
 // 2026-12-06 against the 4,295 files of mm-data); each location's lines are the record's own slot layout, with the fixed parts, the
 // structure and armor slots and the items named as MegaMek names them. A resolved OmniMech configuration marks its pods "(OMNIPOD)".
 // What reads it back is `fromMtf` (rules/mordel-files.ts); the corpus test checks that a file read, written and read again is the same.
+import { EXTENDABLE_TURRET_IDS } from "../../data/extendable-turret";
 import { quirkOf } from "../quirks";
 import { quirkWarnings, unitQuirkWords, weaponQuirkWords, written } from "./quirks";
 import type { Catalog } from "../catalog";
@@ -81,11 +82,13 @@ const clanArmor = (type: string, record: MechRecord): boolean => {
   return base === "clan" ? true : base === "inner-sphere" ? false : clanPart(type, record);
 };
 
-/** MegaMek has no hexapod (the team's fan-made six-legged 'Mech, data/hexapod.ts): the file is a quad without the middle legs. */
-function hexapodWarnings(record: MechRecord): string[] {
-  if (record.configuration !== "hexapod") return [];
-  const middle = record.mounts.filter((m) => m.location === "MLL" || m.location === "MRL").map((m) => m.name);
-  return [`MegaMek has no six-legged body, so this hexapod is written as a quad: its middle legs${middle.length > 0 ? ` and what they hold (${middle.join(", ")})` : ""} are left out, and its legs keep a quad's structure in MegaMek.`];
+/** Why a 'Mech may not go to MegaMek at all, or undefined. MegaMek has no six-legged body, so a hexapod (data/hexapod.ts) is never exported
+ * (owner, 2026-12-17): a quad file would drop its middle legs and change its structure. */
+export function mtfBlocked(record: Pick<MechRecord, "configuration" | "mounts">): string | undefined {
+  if (record.configuration === "hexapod") return "MegaMek has no six-legged body, so a hexapod cannot be downloaded for MegaMekLab.";
+  const turrets: readonly string[] = EXTENDABLE_TURRET_IDS;
+  if (record.mounts.some((m) => turrets.includes(m.equipmentId ?? ""))) return "MegaMek has no extendable turret, so a 'Mech that mounts one cannot be downloaded for MegaMekLab.";
+  return undefined;
 }
 
 /** The order MegaMek writes the locations in, for each body. */
@@ -106,8 +109,9 @@ function fixedLine(label: string): string {
 }
 
 export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string; text: string; warnings: string[] } {
-  // MegaMek has no six-legged body: a hexapod is written as a quad, and a warning names what is left out.
-  const body = ORDER[record.configuration] ? record.configuration : /quad/.test(record.configuration) || record.configuration === "hexapod" ? "quad" : "biped";
+  const blocked = mtfBlocked(record);
+  if (blocked !== undefined) throw new Error(blocked);
+  const body = ORDER[record.configuration] ? record.configuration : /quad/.test(record.configuration) ? "quad" : "biped";
   const locations = ORDER[body] ?? [];
   const omni = record.omni !== undefined;
   const pods = new Set(omni ? record.mounts.filter((m) => !(record.omni?.baseMountIds ?? []).includes(m.id)).map((m) => m.id) : []);
@@ -262,7 +266,7 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record), ...powerPackWarnings(record), ...hexapodWarnings(record)] };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record), ...powerPackWarnings(record)] };
 }
 
 /** A .mtf holds one engine: the packs on the shelf of a reverse OmniMech (rules/power-packs.ts) stay behind. */

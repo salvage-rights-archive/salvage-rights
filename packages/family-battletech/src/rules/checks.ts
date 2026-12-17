@@ -43,6 +43,7 @@ import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
+import { EXTENDABLE_TURRET_CITE, EXTENDABLE_TURRET_IDS } from "../data/extendable-turret";
 import { hasPowerPacks, installPack, powerPackFindings, withoutPowerPacks } from "./power-packs";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
 import { equipmentItems, mascOf, movementPenalty, rowOf, stemOf, TSM_ROWS, tsmOf } from "./walk";
@@ -2008,7 +2009,32 @@ export const EDITION_CHECKS: Check[] = [
   { id: "minimum-ammo", editions: "all", run: minimumAmmoCheck },
   { id: "one-per-unit", editions: "all", run: onePerUnitCheck },
   { id: "level-three", editions: "all", run: levelThreeCheck },
+  { id: "extendable-turret", editions: "all", run: extendableTurretCheck },
 ];
+
+/** The extendable turret (data/extendable-turret.ts rule B): one to a location, weapons only, each in the turret's location and none split. */
+function extendableTurretCheck({ record, catalog }: CheckInput): Finding[] {
+  const ids: readonly string[] = EXTENDABLE_TURRET_IDS;
+  const turrets = record.mounts.filter((m) => ids.includes(m.equipmentId ?? ""));
+  const out: Finding[] = [];
+  const cite = EXTENDABLE_TURRET_CITE;
+  const seen = new Set<string>();
+  for (const turret of turrets) {
+    if (turret.location !== null) {
+      if (seen.has(turret.location)) out.push(finding("extendable-turret", "error", `A location holds one extendable turret; ${turret.name} is a second in the ${locationName(turret.location)}.`, { where: { mountId: turret.id }, cite }));
+      seen.add(turret.location);
+    }
+    const held = record.mounts.filter((m) => m.linkedTo === turret.id && m.id !== turret.id);
+    if (held.length === 0) out.push(finding("extendable-turret", "warning", `${turret.name} holds no weapon: link the weapons it lifts to it, under each weapon's Actions.`, { where: { mountId: turret.id }, cite }));
+    for (const m of held) {
+      const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+      if (row?.kind !== "weapon") out.push(finding("extendable-turret", "error", `${m.name} is not a weapon, and an extendable turret holds weapons only.`, { where: { mountId: m.id }, cite }));
+      else if (splitOf(m)) out.push(finding("extendable-turret", "error", `${m.name} is split between locations, and an extendable turret holds no split weapon.`, { where: { mountId: m.id }, cite }));
+      else if (m.location !== turret.location) out.push(finding("extendable-turret", "error", `${m.name} is linked to ${turret.name} but is not in its location; put it in the ${turret.location === null ? "turret's location" : locationName(turret.location)}.`, { where: { mountId: m.id }, cite }));
+    }
+  }
+  return out;
+}
 
 const NO_LAYOUT: Layout = { supported: false, locations: [], slots: {}, unplaced: [], conflicts: [], overflow: [], partSlots: [] };
 

@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import type { ArchaeologySite } from "../../data/archaeology-tro";
 import { expand } from "../../rules/catalog";
-import { FAN_TRO_HOME, siteById } from "./archaeology";
+import { FAN_TRO_HOME, siteBuilt, siteById } from "./archaeology";
 import { ArmorEntry, EquipmentEntry, Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { SiteEmblem } from "./ArchaeologyTiles";
@@ -50,7 +50,7 @@ export default function ArchaeologySitePage() {
     <div className="sr-page ft-page">
       {back}
       <div className="ft-banner">
-        <SiteEmblem id={site.id} />
+        <SiteEmblem id={site.id} built={siteBuilt(site)} />
         <div>
           <h1>{site.title}</h1>
           <p className="ft-banner__meta">{site.meta}</p>
