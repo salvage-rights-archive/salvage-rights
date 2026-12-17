@@ -165,9 +165,9 @@ export const setPlay = (table: TableState, index: number, play: PlayState): Tabl
 export function critRow(card: AsCard, roll: number): { roll: number; kind: CritKind; text: string } {
   const kind = critKind(card.type, "asce", roll);
   const table = AS_CRIT_TABLE_OF[card.type];
-  const name = table === "mech" ? "'Mech" : table === "proto" ? "ProtoMech" : table === "vehicle" ? "Vehicle" : "";
+  const name = table === "mech" ? "'Mech" : table === "proto" ? "ProtoMech" : table === "vehicle" ? "Vehicle" : table === "aerospace" ? "Aerospace" : table === "dropship" ? "DropShip" : "";
   const row = name ? `row ${String(roll)} of the ${name} table` : "every critical is a Weapon Hit";
-  return { roll, kind, text: `Critical roll ${String(roll)}: ${AS_CRIT_EFFECTS[kind].label} (${row}, p. 50)` };
+  return { roll, kind, text: `Critical roll ${String(roll)}: ${AS_CRIT_EFFECTS[kind].label} (${row}, p. ${table === "aerospace" || table === "dropship" ? "187" : "50"})` };
 }
 
 /** Our words for a Motive Systems Damage roll: the movement letter's modifier, the total and the row (ASCE p. 51). */

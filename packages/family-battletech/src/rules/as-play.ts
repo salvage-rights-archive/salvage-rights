@@ -28,7 +28,7 @@ export interface PlayState {
   /** 0 to 4; 4 is shutdown (ASCE p. 53). */
   heat: number;
   /** Critical hits that stack by count. Move impairments are in `moveHits`, in the order they came. */
-  crits: { engine: number; fireControl: number; weapon: number };
+  crits: { engine: number; fireControl: number; weapon: number; /** Aerospace Crew Hits (ASCE p. 187). */ crew?: number; /** A DropShip's one Thruster Hit. */ thruster?: number };
   moveHits: MoveHit[];
   /** Where a vehicle's first engine hit came among the others, so its halving is applied in the order received (ASCE errata v7.02, p. 51
    * "Multiple Modifiers"): how many Weapon Hits and how many move hits had landed before it. Absent: it comes after all of them. */
@@ -131,6 +131,28 @@ export const tagRange = (card: Pick<AsCard, "specials">): number => (card.specia
 const typeOf = (card: AsCard) => AS_UNIT_TYPES.find((t) => t.code === card.type);
 export const tracksHeat = (card: AsCard): boolean => typeOf(card)?.heat === true;
 const isVehicle = (card: AsCard): boolean => card.type === "CV" || card.type === "SV";
+/** Fighters, small craft and DropShips: the units with Thrust and the aerospace critical tables (ASCE p. 187). */
+const isAero = (card: AsCard): boolean => ["AF", "CF", "SC", "DS", "DA"].includes(card.type);
+const isDropShip = (card: AsCard): boolean => ["SC", "DS", "DA"].includes(card.type);
+
+/**
+ * Thrust after engine and thruster hits (ASCE p. 187). A fighter's first engine hit halves it, rounded down, at least 1 lost. A
+ * DropShip's or small craft's first takes 25% of the card's Thrust and the second 50%, rounded normally, at least 1 lost. A Thruster
+ * Hit takes 1 more. The last engine hit leaves 0.
+ */
+export function aeroThrust(state: PlayState, card: AsCard): number {
+  const base = card.move.find((m) => m.mode === "a")?.inches ?? card.move[0]?.inches ?? 0;
+  const hits = state.crits.engine;
+  let t = base;
+  if (isDropShip(card)) {
+    if (hits >= 3) return 0;
+    if (hits >= 1) t = base - Math.max(1, Math.round(base * (hits === 1 ? 0.25 : 0.5)));
+  } else {
+    if (hits >= 2) return 0;
+    if (hits === 1) t = base - Math.max(1, base - Math.floor(base / 2));
+  }
+  return Math.max(0, t - (state.crits.thruster ?? 0));
+}
 const isBuilding = (card: AsCard): boolean => card.type === "BD";
 
 // ---- Damage values -------------------------------------------------------------------------------------------------------
@@ -264,7 +286,7 @@ export function currentSpecials(state: PlayState, card: AsCard): AsCard["special
 }
 
 /** The target number added to every weapon attack by Fire Control Hits: +2 each, not on physical attacks (ASCE p. 50). */
-export const fireControlModifier = (state: PlayState): number => 2 * state.crits.fireControl;
+export const fireControlModifier = (state: PlayState): number => 2 * state.crits.fireControl + ((state.crits.crew ?? 0) >= 1 ? 2 : 0);
 
 /** Overheat the unit may use: its card value, none when it does not track heat, is shut down or is destroyed. */
 export function currentOv(state: PlayState, card: AsCard): number {
@@ -319,6 +341,8 @@ export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant
   const demon = spas.includes("speed-demon") && !AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace);
   const tandem = hasTandemRotor(card);
   return card.move.map((m) => {
+    // Thrust: the aerospace critical hits act on it, not the ground rules (ASCE p. 187).
+    if (isAero(card) && m.mode === "a") return { ...m, inches: state.shutdown ? 0 : aeroThrust(state, card) };
     const damaged = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
     // The air acts on what the damage leaves (rules/atmosphere.ts): thin air slows a VTOL, WiGE or hover and may ground a VTOL.
     const hit = damaged > 0 ? asAtmosphereInches(m.mode, damaged, tandem, state.atmosphere).inches : damaged;
@@ -449,8 +473,28 @@ function critEffect(w: Work, kind: CritKind): void {
     case "engine":
       s.crits.engine += 1;
       if (s.crits.engine === 1) s.engineAfter = { weapon: s.crits.weapon, move: s.moveHits.length };
-      if (s.crits.engine >= 2) s.destroyed = true;
-      note(w, "engine", s.destroyed ? "A second engine hit: the unit is destroyed." : "An engine hit.", "p. 50");
+      if (s.crits.engine >= (isDropShip(card) ? 3 : 2)) s.destroyed = true;
+      note(w, "engine", s.destroyed ? (isAero(card) ? "The last engine hit: Thrust 0, it crashes and is destroyed." : "A second engine hit: the unit is destroyed.") : isAero(card) ? "An engine hit: Thrust is cut." : "An engine hit.", isAero(card) ? "p. 187" : "p. 50");
+      return;
+    case "fuel":
+      s.destroyed = true;
+      note(w, "fuel", "A fuel hit: the unit crashes and is destroyed.", "p. 187");
+      return;
+    case "thruster":
+      if ((s.crits.thruster ?? 0) >= 1) return;
+      s.crits.thruster = 1;
+      if (aeroThrust(s, card) <= 0) s.destroyed = true;
+      note(w, "thruster", s.destroyed ? "A thruster hit leaves 0 Thrust: it crashes and is destroyed." : "A thruster hit: 1 Thrust lost.", "p. 187");
+      return;
+    case "crew-hit":
+      s.crits.crew = (s.crits.crew ?? 0) + 1;
+      if (s.crits.crew >= 2) s.destroyed = true;
+      note(w, "crew-hit", s.destroyed ? "A second crew hit: the crew is killed and the unit destroyed." : "A crew hit: +2 to its weapon attacks and Control Rolls.", "p. 187");
+      return;
+    case "door":
+    case "kf-boom":
+    case "docking-collar":
+      note(w, kind, kind === "door" ? "A door hit: one cargo bay's doors no longer work." : "No effect in standard play.", "p. 187");
       return;
     case "ammo":
       if (AS_AMMO_SAFE.some((code) => has(card, code))) return;

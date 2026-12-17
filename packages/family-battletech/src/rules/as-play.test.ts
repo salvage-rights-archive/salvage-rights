@@ -331,3 +331,37 @@ describe("submerged units (ASCE pp. 48-51)", () => {
     expect([end.state.destroyed, end.events.map((e) => e.id)]).toEqual([true, ["sunk"]]);
   });
 });
+
+describe("aerospace critical hits (ASCE p. 187)", () => {
+  const fighter = card({ type: "AF", tmm: null, move: [{ inches: 7, mode: "a" }] });
+  const dropship = card({ type: "DS", tmm: null, move: [{ inches: 4, mode: "a" }], ov: 0 });
+
+  it("fighters and DropShips roll on their own tables", () => {
+    expect([2, 4, 12].map((r) => critKind("AF", "asce", r))).toEqual(["fuel", "engine", "crew-killed"]);
+    expect([2, 7, 9, 12].map((r) => critKind("DS", "asce", r))).toEqual(["kf-boom", "thruster", "door", "crew-hit"]);
+  });
+
+  it("a fighter's engine hit halves its Thrust and the second crashes it", () => {
+    const one = applyCrit(newPlayState(fighter), fighter, "engine").state;
+    expect(currentMove(one, fighter)[0]?.inches).toBe(3);
+    expect(applyCrit(one, fighter, "engine").state.destroyed).toBe(true);
+  });
+
+  it("a DropShip loses 25% then 50% of its Thrust, crashes on the third engine hit, and takes one Thruster Hit only", () => {
+    let s = applyCrit(newPlayState(dropship), dropship, "engine").state;
+    expect(currentMove(s, dropship)[0]?.inches).toBe(3);
+    s = applyCrit(s, dropship, "engine").state;
+    expect([currentMove(s, dropship)[0]?.inches, s.destroyed]).toEqual([2, false]);
+    s = applyCrit(s, dropship, "thruster").state;
+    s = applyCrit(s, dropship, "thruster").state;
+    expect(currentMove(s, dropship)[0]?.inches).toBe(1);
+    expect(applyCrit(s, dropship, "engine").state.destroyed).toBe(true);
+  });
+
+  it("the first crew hit adds 2 to weapon attacks, the second kills the crew; a fuel hit destroys", () => {
+    const once = applyCrit(newPlayState(dropship), dropship, "crew-hit").state;
+    expect(fireControlModifier(once)).toBe(2);
+    expect(applyCrit(once, dropship, "crew-hit").state.destroyed).toBe(true);
+    expect(applyCrit(newPlayState(fighter), fighter, "fuel").state.destroyed).toBe(true);
+  });
+});
