@@ -2,7 +2,7 @@
 // are given in (`Roll2d6`) so the page can roll for the player or take what was typed. The unit rules are in as-play.ts.
 import { AS_BASIC_KILL_VP, AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
-import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
+import { applyEndPhase, canFly, critKind, isAirborne, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
 import type { Autorotation, MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { proportionalSchedule } from "./aces-deck";
 import { formatDamage } from "./as-unit";
@@ -53,6 +53,8 @@ export interface TableState {
   initiative?: TableInitiative;
   /** Kill scoring for the game (ASCE p. 127). Absent: basic kills and nothing entered. */
   score?: TableScore;
+  /** Optional Engine Explosions (ASCE pp. 161-162): a unit destroyed with 3 or more points to spare rolls 2D6 and explodes on a 12. */
+  engineExplosions?: boolean;
 }
 
 const MODE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
@@ -233,6 +235,9 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
     const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true, inWater: u.inWater === true, skill: skills[index] ?? 4 });
     for (const event of [...noted, ...result.events]) last.push({ index, event });
+    if (table.engineExplosions === true && !u.play.destroyed && result.state.destroyed && canExplode(card, u.play) && overkill(u.play) >= 3) {
+      last.push({ index, event: explosionEvent(card, roll()) });
+    }
     const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}) };
     const to = u.changing;
     if (!to || result.state.destroyed || result.state.escaped) return kept;
@@ -349,3 +354,52 @@ export function scoreTable(table: TableState, own: readonly AsCard[]): ScoreSumm
 
 /** Keeps the kill scoring on the table. */
 export const withScore = (table: TableState, score: TableScore): TableState => ({ ...table, score });
+
+// ---- Optional Engine Explosions (ASCE pp. 161-162) -----------------------------------------------------------------------------
+
+export const ENGINE_EXPLOSION_CITE = "ASCE pp. 161-162";
+
+/** Damage beyond what the unit had left, from the hit that destroys it; 0 when no hit destroys it. */
+export function overkill(play: PlayState): number {
+  let left = play.armor + play.structure;
+  for (const hit of play.staged) {
+    if (left > 0 && hit.damage >= left) return hit.damage - left;
+    left -= hit.damage;
+  }
+  return 0;
+}
+
+/** Any non-infantry unit on the ground can explode; airborne units and aerospace craft cannot. */
+export function canExplode(card: AsCard, play: PlayState): boolean {
+  if (card.type === "CI" || card.type === "BA") return false;
+  if (["AF", "CF", "SC", "DS", "DA", "JS", "WS", "SS"].includes(card.type)) return false;
+  return !(canFly(card) && isAirborne(play, card));
+}
+
+/** Blast damage at a distance in inches: the Size (x2 LG, x3 VLG, x4 SLG) within 2", half to 4", a quarter to 6", rounded down. */
+export function explosionDamage(card: AsCard, distance: number): number {
+  const has = (code: string): boolean => card.specials.some((s) => s.code === code);
+  const size = card.size * (has("SLG") ? 4 : has("VLG") ? 3 : has("LG") ? 2 : 1);
+  if (distance <= 2) return size;
+  if (distance <= 4) return Math.floor(size / 2);
+  if (distance <= 6) return Math.floor(size / 4);
+  return 0;
+}
+
+function explosionEvent(card: AsCard, value: number): PlayEvent {
+  if (value !== 12) return { id: "explosion-roll", text: `Engine explosion roll: ${String(value)}. Destroyed without a fireball.`, cite: ENGINE_EXPLOSION_CITE };
+  const [near, mid, far] = [explosionDamage(card, 2), explosionDamage(card, 4), explosionDamage(card, 6)];
+  return {
+    id: "explosion",
+    text: `Engine explosion roll: 12. The engine explodes: every unit, structure and terrain within 2" takes ${String(near)}, from 2" to 4" ${String(mid)}, from 4" to 6" ${String(far)}, as area-effect damage regardless of cover.`,
+    cite: ENGINE_EXPLOSION_CITE,
+  };
+}
+
+/** Turns the optional Engine Explosions on or off. */
+export const withEngineExplosions = (table: TableState, on: boolean): TableState => {
+  const next: TableState = { ...table };
+  if (on) next.engineExplosions = true;
+  else delete next.engineExplosions;
+  return next;
+};

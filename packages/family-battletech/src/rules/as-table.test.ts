@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { newAsUnit } from "./as-unit";
 import { crippled } from "./as-play";
 import type { PlayState } from "./as-play";
-import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative, killValue, scoreTable, withScore } from "./as-table";
+import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative, killValue, scoreTable, withScore, overkill, explosionDamage, withEngineExplosions } from "./as-table";
 
 const card = (armor: number, structure: number) => ({ ...newAsUnit("x").card, armor, structure, ov: 1 });
 const dice = () => 7; // a roll of 7 is no critical hit on any table
@@ -136,5 +136,29 @@ describe("kill scoring at the table (ASCE p. 127)", () => {
     expect(scoreTable(table, cards)).toEqual({ ours: 0, theirs: 5, losses: [{ index: 0, vp: 5 }] });
     table = withScore(table, { method: "pv", kills: [{ type: "BM", pv: 41 }, { type: "CV", pv: 25, self: true }], selfDestroyed: [0] });
     expect(scoreTable(table, cards)).toEqual({ ours: 54, theirs: 15, losses: [{ index: 0, vp: 15 }] });
+  });
+});
+
+describe("optional Engine Explosions at the table (ASCE pp. 161-162)", () => {
+  const mech = { ...card(1, 2), type: "BM", size: 3, move: [{ inches: 10, mode: "" }] };
+
+  it("the blast falls off with distance and grows with LG, VLG and SLG", () => {
+    expect(explosionDamage(mech, 1)).toBe(3);
+    expect(explosionDamage(mech, 3)).toBe(1);
+    expect(explosionDamage(mech, 5)).toBe(0);
+    expect(explosionDamage(mech, 7)).toBe(0);
+    const big = { ...mech, size: 4, specials: [{ code: "VLG", values: [] }] } as unknown as typeof mech;
+    expect([explosionDamage(big, 2), explosionDamage(big, 4), explosionDamage(big, 6)]).toEqual([12, 6, 3]);
+  });
+
+  it("only a kill with 3 or more points to spare rolls, and only with the rule on; a 12 explodes", () => {
+    let table = stageHit(newTable("f", [mech]), 0, { damage: 6 });
+    expect(overkill(table.units[0]!.play)).toBe(3);
+    expect(endTurn(table, [mech], () => 12).last.some((l) => l.event.id === "explosion")).toBe(false);
+    table = withEngineExplosions(table, true);
+    expect(endTurn(table, [mech], () => 12).last.some((l) => l.event.id === "explosion")).toBe(true);
+    expect(endTurn(table, [mech], () => 7).last.find((l) => l.event.id === "explosion-roll")?.event.text).toMatch(/without a fireball/);
+    const close = withEngineExplosions(stageHit(newTable("f", [mech]), 0, { damage: 5 }), true);
+    expect(endTurn(close, [mech], () => 12).last.some((l) => l.event.id.startsWith("explosion"))).toBe(false);
   });
 });
