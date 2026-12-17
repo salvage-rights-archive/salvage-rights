@@ -5,10 +5,12 @@
 import { Fragment, useState } from "react";
 import type { ReactNode } from "react";
 import { Link } from "react-router";
-import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
+import { CREDIT_NOTE, PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import { PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
+import { PLEIADES_SUITS } from "../../data/pleiades-suits";
+import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -60,6 +62,13 @@ function mechKind(spec: PleiadesMechSpec): string {
   return spec.unitType === "industrialmech" ? "IndustrialMech" : "BattleMech";
 }
 
+/** What the part ids of the figures are called. */
+const PART_NAMES: Readonly<Record<string, string>> = {
+  xl: "XL", "xl-clan": "Clan XL", single: "single", double: "double", "double-clan": "Clan double", "ferro-fibrous": "ferro-fibrous", "ferro-fibrous-clan": "Clan ferro-fibrous", hardened: "hardened",
+  standard: "Standard fusion", ice: "Internal combustion", "fuel-cell": "Fuel cell",
+};
+const partName = (id: string): string => PART_NAMES[id] ?? id;
+
 function mechFields(spec: PleiadesMechSpec): FanTroField[] {
   const fields: FanTroField[] = [
     { label: "Type", value: `${mechKind(spec)}, ${String(spec.tons)} tons` },
@@ -68,10 +77,11 @@ function mechFields(spec: PleiadesMechSpec): FanTroField[] {
   ];
   if (spec.cost !== undefined) fields.push({ label: "Cost", value: `${spec.cost.toLocaleString("en-US")} C-bills` });
   fields.push(
-    { label: "Engine", value: `${String(spec.engine)}${spec.engineType === undefined ? "" : ` ${spec.engineType.toUpperCase()}`}` },
-    { label: "Heat sinks", value: String(spec.heatSinks) + (spec.heatSinkType === undefined ? "" : ` ${spec.heatSinkType}`) },
-    { label: "Armour", value: `${spec.armorFactor} points${spec.armorType === undefined ? "" : `, ${spec.armorType}`}` },
+    { label: "Engine", value: `${String(spec.engine)}${spec.engineType === undefined ? "" : ` ${partName(spec.engineType)}`}` },
+    { label: "Heat sinks", value: String(spec.heatSinks) + (spec.heatSinkType === undefined ? "" : ` ${partName(spec.heatSinkType)}`) },
+    { label: "Armour", value: `${spec.armorFactor} points${spec.armorType === undefined ? "" : `, ${partName(spec.armorType)}`}` },
     { label: "Jump jets", value: String(spec.jump) },
+    ...(spec.umu === undefined ? [] : [{ label: "Underwater MP (UMU)", value: String(spec.umu) }]),
     { label: "Source post", value: spec.book },
   );
   return fields;
@@ -85,7 +95,7 @@ function vehicleFields(spec: PleiadesVehicleSpec): FanTroField[] {
   if (spec.year !== undefined) fields.push({ label: "Year", value: String(spec.year) });
   if (spec.cost !== undefined) fields.push({ label: "Cost", value: `${spec.cost.toLocaleString("en-US")} C-bills` });
   fields.push(
-    { label: "Engine", value: spec.engine === "ice" ? "Internal combustion" : "Standard fusion" },
+    { label: "Engine", value: partName(spec.engine) },
     { label: "Cruise", value: String(spec.cruise) },
     { label: "Turret", value: spec.turret ? "Yes" : "No" },
     { label: "Armour", value: `${String(spec.armorTons)} tons, ${String(points(spec.armor))} points` },
@@ -95,12 +105,30 @@ function vehicleFields(spec: PleiadesVehicleSpec): FanTroField[] {
   return fields;
 }
 
-function Notes({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec }) {
-  const note = spec.family === "vehicle" ? spec.note : undefined;
+function suitFields(spec: PleiadesSuitSpec): FanTroField[] {
+  return [
+    { label: "Type", value: `Battle armor, PA(L), squad of ${String(spec.troopers)}` },
+    { label: "Year", value: String(spec.year) },
+    { label: "Battle Value", value: `${String(spec.bv.squad)} the squad, ${String(spec.bv.suit)} a suit` },
+    { label: "Ground MP", value: String(spec.ground) },
+    { label: spec.motive.kind === "vtol" ? "VTOL MP" : "Jumping MP", value: String(spec.motive.mp) },
+    { label: "Armour", value: `${String(spec.armor)} points a suit, standard (basic)` },
+    { label: "Equipment", value: `Two armored gloves, ${spec.fuelTank === true ? "a fuel tank, " : ""}${String(spec.missionKg)} kg of mission equipment storage` },
+    { label: "Source post", value: spec.book },
+  ];
+}
+
+type AnySpec = PleiadesMechSpec | PleiadesVehicleSpec | PleiadesSuitSpec;
+
+function Notes({ spec }: { spec: AnySpec }) {
+  const own = spec.family === "mech" ? spec.overview : spec.note;
+  // Every design carries the credit line; the page has said it above, so only what a note adds to it is shown.
+  const note = own?.replace(CREDIT_NOTE, "").trim();
+  const slips = spec.family === "battlearmor" ? undefined : spec.slips;
   return (
     <>
       {note !== undefined && note !== "" && <p className="bt-hint">{note}</p>}
-      {spec.slips?.map((slip) => (
+      {slips?.map((slip) => (
         <p key={slip} className="bt-hint">
           {slip}
         </p>
@@ -117,32 +145,49 @@ function PostLink({ name, post }: { name: string; post: string }) {
   );
 }
 
-function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec }) {
-  const fluff = PLEIADES_FLUFF[spec.book];
+/** The Classic pages of each kind of design: its editor and its record sheet. */
+const PAGES = {
+  mech: { editor: "/battletech/classic/editor", sheet: "/battletech/classic/sheet" },
+  vehicle: { editor: "/battletech/classic/vehicle-editor", sheet: "/battletech/classic/vehicle-sheet" },
+  battlearmor: { editor: "/battletech/classic/battlearmor-editor", sheet: "/battletech/classic/battlearmor-sheet" },
+} as const;
+
+function metaOf(spec: AnySpec): string {
+  if (spec.family === "battlearmor") return `Battle armor, PA(L), ${String(spec.year)}, BV ${String(spec.bv.squad)}`;
   const kind = spec.family === "mech" ? mechKind(spec) : `Vehicle, ${motiveLabel(spec.motive)}`;
   const year = spec.year === undefined ? "" : `, ${String(spec.year)}`;
+  return `${kind}, ${String(spec.tons)} t${year}, BV ${spec.bv.toLocaleString("en-US")}`;
+}
+
+function DesignEntry({ spec }: { spec: AnySpec }) {
+  const fluff = PLEIADES_FLUFF[spec.book];
   const id = encodeURIComponent(pleiadesDesignId(spec));
-  const classicHref = spec.family === "mech" ? `/battletech/classic/editor?id=${id}` : `/battletech/classic/vehicle-editor?id=${id}`;
+  const classicHref = `${PAGES[spec.family].editor}?id=${id}`;
   const alphaStrikeHref = `/battletech/alpha-strike/unit?id=${id}`;
   return (
     <details className="ft-entry">
       <summary>
         <span className="ft-entry__name">{spec.name}</span>
-        <span className="ft-entry__meta">{`${kind}, ${String(spec.tons)} t${year}, BV ${spec.bv.toLocaleString("en-US")}`}</span>
+        <span className="ft-entry__meta">{metaOf(spec)}</span>
       </summary>
       <div className="ft-entry__body">
         <p className="ft-links">
           <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={classicHref}>
             Open in Classic
           </Link>
-          <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
-            Alpha Strike card
+          <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Record sheet`} to={`${PAGES[spec.family].sheet}?id=${id}`}>
+            Record sheet
           </Link>
+          {spec.family !== "battlearmor" && (
+            <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
+              Alpha Strike card
+            </Link>
+          )}
           {fluff !== undefined && <PostLink name={spec.name} post={fluff.post} />}
         </p>
         {fluff !== undefined && <PostFluff name={spec.name} fluff={fluff} />}
         <h5>Figures</h5>
-        <Fields fields={spec.family === "mech" ? mechFields(spec) : vehicleFields(spec)} />
+        <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : suitFields(spec)} />
         <Notes spec={spec} />
       </div>
     </details>
@@ -299,7 +344,7 @@ function TroCard({ id, title, meta, children }: { id: string; title: string; met
 export default function FanTroHomePage() {
   const mechs = PLEIADES_DESIGNS.filter((spec): spec is PleiadesMechSpec => spec.family === "mech");
   const vehicles = PLEIADES_DESIGNS.filter((spec): spec is PleiadesVehicleSpec => spec.family === "vehicle");
-  const designers = mechs.length + vehicles.length;
+  const designers = mechs.length + vehicles.length + PLEIADES_SUITS.length;
   return (
     <div className="sr-page ft-page">
       <h1>Fan TROs</h1>
@@ -310,8 +355,8 @@ export default function FanTroHomePage() {
         Archaeology-TRO every recovered site has a page of its own. The Salvage
         Rights Archive Team section describes each new unit class with its own fluff and rules, then lists the chassis
         built under them with their figures and links. Every Pleiades design and every Salvage Rights Archive Team sample
-        links to its built-out Classic unit and to its Alpha Strike card; every settled sample and the Gabion also links
-        to its record sheet. A link opens a preview: nothing is saved until you press Save.
+        links to its built-out Classic unit and to its Alpha Strike card (battle armor has none yet); every Pleiades
+        design, every settled sample and the Gabion also links to its record sheet. A link opens a preview: nothing is saved until you press Save.
       </p>
 
       <div className="ft-tros">
@@ -343,6 +388,14 @@ export default function FanTroHomePage() {
             <h4 className="ft-kind">{`Vehicles (${String(vehicles.length)})`}</h4>
             <ul className="ft-entries">
               {vehicles.map((spec) => (
+                <li key={spec.name}>
+                  <DesignEntry spec={spec} />
+                </li>
+              ))}
+            </ul>
+            <h4 className="ft-kind">{`Battle armor (${String(PLEIADES_SUITS.length)})`}</h4>
+            <ul className="ft-entries">
+              {PLEIADES_SUITS.map((spec) => (
                 <li key={spec.name}>
                   <DesignEntry spec={spec} />
                 </li>

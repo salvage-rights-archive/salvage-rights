@@ -61,7 +61,7 @@ function linesFor(record: BaRecord, mounts: BaMount[], catalog: Catalog): Lines 
     } else if (row.kind === "weapon") {
       const label = carriesShots(row) ? `${name} (${String(shotsOf(mount))} shots), ${where}` : `${name}, ${where}`;
       weapons.push({ label, damage: row.damage ?? "-", range: (row.range ?? [0, 0, 0, 0]).map(dash) });
-    } else items.push(`${name}, ${where}`);
+    } else items.push(`${name}${mount.size === undefined ? "" : ` (${String(mount.size)} kg)`}, ${where}`);
   }
   return { weapons, items };
 }

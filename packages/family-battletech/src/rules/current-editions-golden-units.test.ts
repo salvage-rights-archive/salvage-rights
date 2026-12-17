@@ -101,6 +101,7 @@ const ADDED_SINCE = new Set([
   "ammo-boosted-ac-2-is", "ammo-boosted-ac-5-is", "ammo-boosted-ac-10-is", "ammo-boosted-ac-12-is", "ammo-boosted-ac-20-is",
   "ammo-spitfire-lrm-is", "ammo-beehive-lrm-is",
   "light-ac-10-is", "light-ac-20-is", "rac-10-is", "rac-20-is", "ammo-light-ac-10-is", "ammo-light-ac-20-is", "ammo-rac-10-is", "ammo-rac-20-is",
+  "assault-smoke-launcher-is", "sr1-heat-sink-is",
   // Archaeology-TRO fan equipment from dead sites, held by rules/archaeology-tro.test.ts.
   "mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "small-emp-cannon-is", "medium-emp-cannon-is", "large-emp-cannon-is",
   "ground-effect-jump-jets-is", "ammo-screamer-narc-pods-is", "medium-flamer-is", "block-clearer-ultra-heavy-flamer-is", "ultra-ppc-is",

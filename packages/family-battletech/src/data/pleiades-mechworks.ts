@@ -23,7 +23,7 @@
 import type { EquipmentGroup } from "../rules/catalog";
 import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG,
-  PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM,
+  PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
 } from "./pleiades-books";
 export * from "./pleiades-books";
 
@@ -155,6 +155,28 @@ export const PLEIADES_EQUIPMENT: EquipmentGroup[] = [
       {
         id: "recon-drone-is", name: "Recon Drone", aliases: ["Recon Drone Launcher"], tons: 0.5, slots: 1, availability: [{ from: 3151 }],
         printedNote: "Carries two drones; more cost four to a ton. Directional mode: the drone rises 8 levels and gives line of sight like a 'Mech facing one way. Look-down mode: it shows all within 8 hexes. Each turn it drops 1 level and may turn one facing or change mode. Anyone in line of sight of it at 8 levels sees it launched. Meant for fog-of-war play. Its price is ours.",
+      },
+    ],
+  },
+  {
+    // The Assault Smoke Launcher (2026-06-21): half a ton, one slot, one shot, front- or rear-facing. Its play rules are the printed note;
+    // its price is ours (the post prints none): an SRM 2's.
+    defaults: { kind: "other", techBase: "inner-sphere", rulesLevel: "fan-made", credit: PLEIADES_CREDIT_TOGETHER, checked: "text", yearsInferred: true, units: ["mech", "industrialmech"], cite: { book: PLEIADES_SMOKE_LAUNCHER, page: 1 } },
+    items: [
+      {
+        id: "assault-smoke-launcher-is", name: "Assault Smoke Launcher", tons: 0.5, slots: 1, availability: [{ from: 3151 }],
+        printedNote: "One shot, used in the Movement Phase at any point of the 'Mech's movement; it is not fired like a weapon. It makes a 3-hex-wide area of heavy smoke centred on the hex directly in front of the 'Mech (behind, if rear-mounted). The smoke drifts with the wind as normal and is gone at the start of the next Movement Phase. It is reloaded like an ammunition bin. A critical hit on an unfired launcher is a 5-point ammunition explosion; a spent one only needs repair. Its price is ours.",
+      },
+    ],
+  },
+  {
+    // The SR-1 (2026-08-02): 1 ton, 2 slots, torso only. It is a row of its own and not one of the chassis' heat sinks, so the app does not add its
+    // point of cooling. Its price is ours (the post prints none): five standard sinks, since the post calls it dearer for its consumable materials.
+    defaults: { kind: "other", techBase: "inner-sphere", rulesLevel: "fan-made", credit: PLEIADES_CREDIT_TOGETHER, checked: "text", yearsInferred: true, units: ["mech"], cite: { book: PLEIADES_SR1, page: 1 } },
+    items: [
+      {
+        id: "sr1-heat-sink-is", name: "SR-1 Jettison-Capable Heat Sink", aliases: ["SR1 Heat Sink", "SR-1"], tons: 1, slots: 2, availability: [{ from: 3151 }], locations: ["CT", "LT", "RT"],
+        printedNote: "Works as one single heat sink, or is jettisoned at the start of the Heat Phase: the 'Mech's current heat drops by 4 at once and it cools 1 less until the sink is reloaded, as ammunition is. Any attack on the rear armor destroys one SR-1 in that location that has not been jettisoned, even if the armor holds. A critical hit disables it and does nothing more. Any of the ten sinks that come with the engine may be an SR-1 at no weight, but it then sits outside the engine: the app weighs each one at its ton and does not count its cooling, so add both by hand. Its price is ours.",
       },
     ],
   },

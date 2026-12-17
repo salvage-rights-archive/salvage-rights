@@ -304,6 +304,292 @@ export const PLEIADES_FLUFF: Readonly<Record<string, PleiadesFluff>> = {
       "The other non-combat enhancement that the Bullseye provided was removable armour panels on the rear that gave access to power converters from the fusion engine. By disabling the main weapon conduits, power could be routed into the output converters and used to power external systems in areas where fusion engines weren't commonly available. While this wasn't an easy process, it was included as a selling point to try and give another justification for the higher price tag.",
     ],
   },
+  [BOOK.PLEIADES_PIRANHA_IIC]: {
+    post: "1py696t",
+    text: [
+      "Created as a deliberate insult to the Clans, the Piranha IIC is a Solaris Custom 'mech from Pleiades Mechworks. It is designed to do what the original Piranha does, but better. It's faster, more heavily armed, and strips the lasers normally mounted on the first to fit a truly ridiculous 20 machine guns to completely outdo the original design in its ability to shred anything it gets close to. While the lack of lasers would be an issue for a design that was going to be deployed to a battlefield, it's far less of an issue in the arenas where the 'mech can close with its blinding speed and let rip with the deafening scream of 20 gatling guns at once.",
+      "As a one-off custom design it uses all manner of technology not normally available to designs made by the small Mechworks corporation, and no expense has been spared in the parts produced by Pleiades Mechworks, from an endo-steel skeleton spun in their own tiny forge to ferro-fibrous armour specifically designed to look like an uglier version of the Piranha it imitates.",
+      "Unusually for a custom design, virtually everything on the mech wasn't built for it - in fact, the skeleton was the last component to be designed as it had to be designed around the other parts to fit them in. The Piranha IIC, to add more insult to the clans, is built largely from battlefield salvage and smuggled components. The engine is a 275 Type II XL from a Septicemia, the machine guns were taken from fallen Elementals, and even the double heat sinks were pulled from clan vehicles rather than using the mechworks' own manufacturing capacity. That this cost far more than simply imitating the designs with their own homegrown technology wasn't the point - the objective was to build a frankensteins monster of the clans' own technology that would out-compete them and be seen doing so.",
+      "For this reason, the mech was designed as an omnimech also, although as a custom design it only sports the [L configuration](https://i.redd.it/4bhlfzu461ag1.jpeg) which replaces all of the machine guns with 18 elemental-sourced micro lasers linked to a (you guess it, salvaged) targeting computer for extra lethality. The L configuration is also why the base design has double heat sinks despite only mounting machine guns; the design could not support 18 lasers without them.",
+    ],
+  },
+  [BOOK.PLEIADES_HAMMERHANDS_3H]: {
+    post: "1qgjrdh",
+    text: [
+      "In the wake of the Jihad's opening salvo, Pleiades Mechworks was dealing with the damage inflicted on its plant by the Blakist attack and searching for a design to quickly bolster the flagging forces of the AFFS against the advanced Blakist 'mechs.",
+      "Due to the relative lack of damage to their Hammerhands-3P production line, the mech being considered obsolete and thus a low priority target for the Blakists, they decided to focus on that and incorporate new technologies such as the plasma weaponry invented by the Capellans to make up for the old mech's obsolescence. An alliance of desperation saw them sending over sanitised chassis' for the Capellans to finish themselves in return for finished Plasma Rifles, so that both the Capellans and AFFS would have some of the new designs to fight the Blakists. While the Mechworks would eventually reverse-engineer the technology, the main concern was simply incorporating the weapons into the old mechs and getting them to the fighting.",
+      "Designed to take advantage of an enemy that frequently ran hot, the design also saw use against the resurgent Clans in the dying days of the Jihad.",
+      "The heavy autocannon-10s were replaced by the lighter plasma rifles, which thanks to the range banding only required minimal adjustment to the targeting systems of the 'mech such as downtuning the actuators to compensate for the lower weight causing overswing when moving the arms. Along with another pair of medium lasers, all the direct fire weapons were linked to a targeting computer in order to help overcome the active camouflage frequently employed by their intended target. In addition, an extra 3 tons of armour were added to strengthen the mech against the inevitable damage that it would take facing the more dangerous enemies. To help mitigate this damage at least a little an anti-missile system and an ECM suite were also added, and the side torsos protected with CASE.",
+      "The upgrading of the design to use double heat sinks also meant that it was able to drop one of its sinks and still be heat neutral when firing its main weapons and jumping or running.",
+      "The only downside to the 'mech was that it was unable to improve upon the relatively poor speed of the original, but during desperate wars when availability matters just as much as power, they were able to perform well enough in a defensive role. Though their sale generated a minor amount of profit for the mechworks, they were mostly sold at near-cost and Pleiades Mechworks benefitted more from the goodwill this generated in the aftermath of the Jihad than in pure monetary terms.",
+    ],
+    replies: [
+      {
+        about: "To a reader who likes all of it but the plasma rifles",
+        text: [
+          "It might help if you think of them as \"better AC10s\" and not \"worse PPCs\" but even then, I don't know that the comparison is particularly apt. They have different roles.",
+          "A PPC might not be ammo dependent, but are you shooting one 10+ times a game? If not, the point is somewhat moot. For longer campaigns that might become an issue, but for the defensive war this was built to wage it wouldn't be as much of a concern.",
+          "The plasma rifle is absolutely devastating against infantry where the PPC struggles, and makes vehicles think twice since it has an average of 17 damage against them - that's better than a gauss rifle.",
+          "Against mechs, it's also very difficult to grasp how scary plasma weaponry is if you've never faced it. Heat management becomes much more difficult when you're taking anywhere from 3-10 extra heat every turn you're in a fight, and makes it far more dangerous to run hot the way clan and blakist designs tend to.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_LINNORN]: {
+    post: "1qmwl5f",
+    text: [
+      "After the bola NARC pod was discontinued by the capellan confederation, Pleiades Mechworks purchased the blueprints for a song, and upon the announcement of Devlin Stone's \"Battlemechs to Ploughshares\" initiative, they pulled the plans from storage and drew up a design intended to help capture rogue battlemechs and industrialmechs.",
+      "Developed as a peacekeeping 'mech, the LNN-2 is a technological upgrade over the LNN-1 industrialmech prototype. While it costs more, it also benefits from jump jets, an ejection seat as standard, a fusion engine to power itself, and an AES to make targeting its quarry easier. For a 30-ton chassis a final cost of 2.2 million means it's still on the low end compared to most of its contemporaries.",
+      "Designed to be faster than its prey, the Linnorn can run at up to 90kph and jump 90 metres vertically to clear most obstacles.",
+      "Its primary weapon is the NARC launcher, using an Actuator Enhancement System to help compensate for the otherwise innacurate narc bola pods. A 6-round magazine means operations far from resupply points isn't viable, but as a peacekeeper and police mech that was never a concern for its intended deployment, and 6 shots is usually enough to capture the quarry in simulations run by the Mechworks.",
+      "A pair of light machine guns in the arms give the 'mech some antipersonnel firepower and help to dissuade any would-be joyriders from making a run for it after their 'mech is brought down.",
+      "While the Linnorn isn't the most heavily armoured, it boasts respectable protection for its weight class and has the armour in an asymmetric layout in order to better protect its key equipment from a lucky shot.",
+      "The Linnorn sold moderately well to the Republic, but wasn't hugely successful beyond recouping its initial costs.",
+    ],
+  },
+  [BOOK.PLEIADES_HUNTSMAN]: {
+    post: "1qznt7i",
+    text: [
+      "One of the advantages of working for a battlemech construction company with inexplicably deep pockets is that you can appropriate some of it for your own whims, and as the leader of Fox's Flying Squad, John \"Black\" Fox wanted a mech tailored to his exact sensibilities, befitting a commander of a mercenary company whose ego demanded an equally large representative.",
+      "At 80 tons, it is not necessarily the most efficient weight for its engine size, but the pockets of the Mechworks are deep, not unlimited, and an extra 50% on the base cost was a little too much to ask of them. Since the actual gains of a heavier chassis were mostly in the much heavier armour rather than weapons payload or fighting ability so the compromise was deemed acceptable by Fox, and considering that it was a command mech as much as a fighting platform fire support was the role it was going to play most where armour is less critical.",
+      "While slow, the mech carries a decent mixture of weaponry that ensures it's rarely without options against any foe it faces, and at medium range where Fox prefers to fight it can throw significant weight of fire. It can severely overheat itself to the point of shutting down if it fires everything it's got in a single salvo, but as it's a mech that's never going to be given to an inexperienced pilot its 16 heat sinks are enough to offset most of its range brackets. Fox frequently takes to the field with a ton of antipersonnel cannister rounds for his autocannon where he expects to face combined arms, their devastating effect on infantry usually enough to convince them to give up on trying to close to within machine gun range.",
+      "After an engagement where a lucky missile strike detonated the machine gun ammunition and nearly killed Fox, he had it ripped out when the chassis was rebuilt and replaced with another ton of armour protection.",
+      "Eventually, when Fox retired and his daughter took over the company she would continue to pilot it, and the 'mech became the signature commander of the Flying Foxes through as many salvages and rebuilds as successful campaigns. Upgraded over the centuries with LosTech and eventually ClanTech, it served from the succession wars to the Jihad and continues to (slowly) truck along into the 32nd century.",
+    ],
+    designer: [
+      "As a designer's note, I can't believe there's only one other 'mech that mounts a PPC and an AC10 as primary weapons (the *Striker 2S*) or that pairs a PPC and an LRM15 for long range fire - the *BattleAxe 7NC* comes close with 4 LRM5s and 2 PPCs, I guess.",
+    ],
+  },
+  [BOOK.PLEIADES_ATLAS_KILLER_2]: {
+    post: "1rpgfqp",
+    text: [
+      "When [the initial Atlas Killer prototype](https://www.reddit.com/r/NormalBattletech/comments/1pgfczs/concept_mech_atlas_killer/) didn't attract attention, Pleiades Mechworks upped the ante with their next design. The use of double heat sinks enabled them to remove 7 from an Atlas Killer 1 in order to mount three jump jets and add CASE to the side torsos to protect against the volatile ammunition stored there.",
+      "The jump jets are the main draw for this design, giving it exceptional mobility for such a heavyweight mech, especially when brawling. Its ability to lay down 4 medium lasers, 2 small lasers, and 2 SRM 4s at short range while jumping or to run and fire all of its long range weapons and remain heat neutral in either case means that it is a considerable threat at all ranges, can quickly close the distance on any enemy, and can attack from unexpected vectors as well as being drop-capable.",
+      "While it does cost 10% more than a base Atlas AS-7, pleiades mechworks were confident they would have made sales of the unit had the succession wars not ruined their ability to produce double heat sinks and rendered them unable to produce the design. Also, due to the inherent difficulties of jumping in a 100-ton mech none of their in-house pilots were considered suitable test pilots for it and it was eventually sold off to another stable on Solaris.",
+    ],
+  },
+  [BOOK.PLEIADES_GOTTERDAMMERUNG]: {
+    post: "1swbu1g",
+    text: [
+      "Designed for the Solaris arena's infamous Grinder match, the GDM is a mech on the cutting edge. Built on a custom chassis of precious clan endosteel, and outfitted with an \"all big gun\" loadout - a terrifying *four* large pulse lasers attached to a targeting computer, capable of annihilating anything lighter than itself in a single salvo. While it lacks the ability to headshot enemies that an ERPPC would bring, the concentrated fire of four LPLs usually brings enough damage that the mechwarrior piloting it doesn't rely on lucky hits, instead grinding enemies down under a relentless bararge of fire. By cycling out a large pulse laser from every other salvo it can remain at a very low heat while jumping and shooting, and a 120 metre jump range makes for a very dangerous brawler. Backed up by a maximum armor load it can take significant punishment to deal with, and combined with its ability to constantly be on the move it presents a very difficult target to bring down in a grinder situation. The only compromise on durability was the inclusion of an XL engine, being necessary to reach the required speed at the weight limits given. A version with a standard engine was floated and at half the cost it would have been the production version had it ever been seriously considered, but the 13 tons of additional weight meant cutting out one of the lasers and reducing the heat sinks by 4, as well as switching to ferro-fibrous armour and since the side torsos were protected by a clan CASE system the reduced durability was considered an acceptable sacrifice to attain the damage output of a fourth gun.",
+      "After the grinder concluded, the design seemingly vanished. The damaged chassis was recorded as never being recovered, and communiques about it sent off-world didn't arrive in time to be actionable. Pleiades Mechworks were very tight-lipped as to why, only saying that it was an internal matter and that enforcement of copyright on the design would be handled by an outside legal company who have aggressively and determinedly stopped anyone from trying to recreate it. Attempts to contact said lawyers for any other purpose has been stonewalled and they do not appear to have any other clients, and those who enquire too closely tend to find their HPG transmissions stop going through after a while, and they sometimes receive polite visits from unremarkable looking people after which they tend to cease their investigations.",
+    ],
+    designer: [
+      "this is the \"optimal\" battlemech. 4 clan LPLs and a TC, good speed and jump, solid armour, and incredibly dangerous. It's also really boring to use, and I'd recommend getting a Warhawk of any configuration (well, not the prime since that has too many ERPPCs) instead if you want a TC-equipped laserboat. It's more of a cautionary tale of what custom mechs *can* be if we don't exercise restraint when designing them, and the only scenario I'd ever suggest using one is similar to the Gausszilla where it's a surprise enemy that everyone has to gang up on to put down, or in a grinder to see just how far it can go before it's inevitably chipped down by endless waves of enemies. Don't bring this to a normal game, it won't end well for anyone, and ComStar *will* go after you if you try to build your own.",
+    ],
+    replies: [
+      {
+        about: "On its name",
+        text: [
+          "That's a 3138 design, where this is a one-off custom, so that's not really a concern.",
+          "That said, I absolutely should've named it *Dreadnought* instead; both because it's an \"all big gun\" design and because then the model name could have been DNT. I'll update it for the TRO.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_RIFLEMAN]: {
+    post: "1t2zl6q",
+    text: [
+      "The Rifleman is a mech often derided for its (some would say crippling) weaknesses. An anti-air mech without much ammunition (and not enough to use alternative ammo types either), a powerful laser battery without the heat sinks to use it, and a dedicated support mech that cannot stand and fight because of its lack of armour. The 'mech was a series of compromises, and by most estimations it compromised too much in all areas.",
+      "Pleiades Mechworks saw this, and reckoned they could do better.",
+      "Swapping the Rifleman's traditional AC/5s with lighter Whirlwind L AC/2s from the proven Blackjack and using the weight savings to shore up some of the 'mech's crippling weaknesses - namely the lack of armour and heat sinks with half the weight going to each, they created a mech that fills the same role as the original Rifleman was intended for, but performs it better. While the AC/2s do mean the 'mech has a lower overall damage ceiling, the increased range gives it far more effectiveness as an air defence asset and allows it to engage ground targets much earlier, hopefully avoiding the need to rely on its still relatively weak but no longer abysmal armour. The over doubled ammunition capacity also enables it to take more speculative shots at range without worrying about wasting ammunition, and in situations where resupply is limited it can operate for a much longer time. Also, since anti-air artillery largely centres around simply hitting the enemy craft and causing it to lose control rather than blowing it apart (something neither an AC/5 nor AC/2 can realistically do) then the reduced initial damage is less important compared to the ability to shoot more and longer.",
+      "While a full alpha strike will still cause crippling overheating, the -3P can fire its autocannons constantly and alternate firing its lasers on and off to remain heat neutral even while moving at top speed, which the -3N cannot do.",
+      "To the delight of the Mechworks' accounting department, these refits came in at just over 100,000 C-bills cheaper than a standard -3N model; the savings reflected in to their annual bonus.",
+      "While it was never confirmed (and the Mechworks chose not to pursue it), this refit programme may have been the inspiration for Janos Marik's refit of his own Rifleman-3N, which also removed the medium lasers for even more armour.",
+    ],
+    replies: [
+      {
+        about: "On the year on its sheet",
+        text: [
+          "The sheet says 2750 but that's because I couldn't be bothered changing it in SSW. In the actual TRO it'll be fixed, I've already got it placed on the timeline.",
+        ],
+      },
+      {
+        about: "On fitting light AC/5s instead",
+        text: [
+          "Swapping to light AC/5s in the rifleman might actually be the only situation where you don't want to do that, since the range is the whole point and if you reduce that its value as an AA platform drops significantly.",
+          "Unfortunately the -3P was introduced in 2772 and the light AC5 would have to wait a short 296 years before coming onto the scene.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_BLOOD_ASP]: {
+    post: "1tmolzd",
+    text: [
+      "The Blood Asp P is a refit carried out by Pleiades Mechworks, after acquiring a few of the A chassis cheap off a Diamond Shark merchant who bore no love for the Star Adders and was looking to offload them now the wars of reaving had destroyed the Blood Spirits it was intended to insult. Purchased to give the Flying Foxes a serious firepower upgrade in advance of a big contract, they were refitted to remove the heavy lasers and replace them with ER mediums instead, as the Mechworks had no experience with the heavy ones so their repair techs would have been unable to efficiently repair them in the field.",
+      "Unfortunately, the Mechworks doesn't work with omnimech technology development, so the P \"configuration\" isn't actually an omnimech - the refit was performed as a normal refit instead, which removed the ability to change configuations although the 'mech can still carry battle armour. Further compounding the issues they had with it, the high power draw of heavy lasers meant that even ER lasers would be quickly burned out by a direct swap so they were fitted with power dissipators that cause all of the unit's arm mounted weapons to build up extra heat when firing. Despite these downsides, the P configuration still mounts a pair of fearsome gauss rifles, and the four clan-grade ER medium lasers give it an extremely respectable engagement envelope.",
+    ],
+    replies: [
+      {
+        about: "On its many heat sinks",
+        text: [
+          "While it looks oversinked, remember that each of the lasers is producing 1 extra heat. If it fires all six it generates 34 points of heat, not 28. In a brawl, this thing runs *hot*.",
+          "Also removing heat sinks and adding ammo might be do-able, but that would require more fine-tuning of the gyro than a weight-for-weight replacement of the lasers in the arms which would extend the rework process.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_MERMAN]: {
+    post: "1u5y6w8",
+    text: [
+      "An experiment by the mechworks, ultimately unsuccessful, to create an underwater-specific raider for use on oceanic worlds by the AFFS. A strike-and-fade design, it is relatively lightweight and is intended for attacks from unexpected angles against poorly protected targets. To this end, it utilises technology the mechworks doesn't normally trade in such as an XL engine, and it carries a moderate armour load. This relative vulnerability is mitigated somewhat by CASE protecting the ammunition stores, and a full-head ejection system which is mandatory for underwater ejections.",
+      "While on shore, a medium laser and SRM pack give it enough punch to see off light vehicles and mechs, though it was proposed that the hatchet would be used to do most of the damage to infrastructure itself. It's also no slouch in mobility; while the UMUs preclude the use of jump jets, it can still reach 90kph straight-line speed in the open so targets a little further inland are not necessarily safe. Further to this, the heat sinks have been optimised for underwater use which means that the unit generates more heat when operating on land - one of the other reasons the TSM was chosen for inclusion, to help mitigate the issues this causes.",
+      "Underwater, 10 torpedo tubes give it its major offensive capability as their longer range complements the unit's enhanced speed against more mundane battlemechs.",
+      "Finally, a guardian ECM suite provides protection against detection whilst underwater, as well as jamming enemy communications to prevent its targets calling for help when it rises from the waves to attack.",
+      "While ultimately the unit was not selected to fulfil the contract, a few specialist mercenary commands contacted the mechworks and had their own versions made. Some specified a light engine and XL gyro so that an ammunition explosion would not destroy the engine fully and the mech would be able to dive for safety and limp home, but this necessitated slightly reducing the armour load. Others asked for the SRMs to be replaced with SRTs, to turn it into a purely water-based fighter, so anyone encountering one can never be quite sure what to expect until it reveals its capabilities.",
+      "One factor that may not have helped its adoption is how decidedly non-standard it looks. With rear-mounted legs and front-mounted arms on a torso optimised for underwater travel with a cockpit-cum-conning-tower jutting from the top, it almost resembles a quad mech when on land and its stooping posture and odd gait require some adjustment by mechwarriors when first piloting it. However, such ungainly poise disappears entirely when underwater where the limbs tuck in close to the torso and the pump-jets slide it sleekly through the depths.",
+    ],
+  },
+  [BOOK.PLEIADES_BLACKJACK]: {
+    post: "1uhtoyp",
+    text: [
+      "After fighting a brutal brawl with a Kabuto light mech during action against the DCMS, Isao \"Sandy\" Zhang of the Flying Foxes had the Light PPCs salvaged from the wreckage mated into her heavily damaged BJ-3X to replace the burned out PPCs, with the weight savings enabling her to fit a significantly larger engine and another two jump jets into her machine.",
+      "Now outfitted as both a light scout skirmisher while retaining the close-range brawling power afforded by four medium lasers, she saw success utilising the mech much the way an original Blackjack was used, albeit with slightly lower armour protection necessitated by the massive new engine - though with the increased speed she always insisted it more than made up for it since the best defence is not getting hit in the first place. Thanks to the unit's use of prototype double heat sinks picked up on the cheap, all of the heat sinks are located outside of the engine which, while unusual, does make servicing them easier.",
+    ],
+    designer: [
+      "I don't know why there's never been an official Blackjack variant with light PPCs before, it seems a no-brainer since they're basically better AC/2s in almost every way. While you do lose a little bit of maximum range, the massive increase in damage really helps with what the Blackjack wants to do and unlike a pair of full size PPCs in the -3 it doesn't struggle with heat management.",
+      "While you can do a 5/8/5 blackjack that's arguably even better as a Blackjack since you can bring the armour back up to full and include 2.5 more tons of stuff like extra heat sinks or some electronics, I don't really like \"strictly better\" mechs so I dropped some armour to give it a bit more of a weakness. That's also why it has standard medium lasers instead of ER or small pulse (that, and as a refit the less you have to do to the 'mech, the better).",
+    ],
+  },
+  [BOOK.PLEIADES_BLACKBIRD]: {
+    post: "1unztyw",
+    text: [
+      "Seeing potential in their [Jewel Wasp](https://i.redd.it/jidy136r34wg1.jpeg) upgrade to the Bumblebee, Pleiades Mechworks sought to create a mech to fulfil a position akin to destroyer leaders during world war 2 - a low-end medium that could match the pace of its lighter counterparts but with enough extra mass to bring some other tools not able to fit on the smaller vessels. While initially it was just a variant of the Jewel Wasp, in the end the significant changes made as the concept evolved into its final form meant that the only part remaining of the Jewel Wasp design was the VOX 280 engine so the Mechworks put a new name and marketing spin on it.",
+      "Occupying a similar light leader (some would say bully) role to the Phoenix Hawk, Cicada, and Spider, it is designed to prey on lighter scout mechs and to defend its own lancemates against similar predators on the other side and in this vein the Blackbird was named for the species' habit of taking insects while on the wing.",
+      "Not equipped with the most impressive weapons loadout, it nonetheless poses a serious threat to a lot of light scouts who may not be able to escape it in time; capable of 118km/h across open ground and clearing over 200 metres in a single leap with its jump jets, it utilises its manoeuvrability to bring its lighter armament to bear against the weaker rear armour of its targets. To aid in its role as a destroyer leader, the Blackbird's one extravagance was a highly capable communications array that let it keep tabs on its pack.",
+      "Two medium lasers and two machine guns give the design all-round capability against light targets and infantry alike, while 7 tons of armour protect it capably against its preferred prey and reasonably against heavier targets while it runs away - all locations are armoured to be able to take an autocannon/10 hit from the front and a medium laser from the rear without damaging the internal structure, so that it can reasonably expect to survive first contact with almost anything in its weight class or ideally below.",
+      "In particular, the Blackbird became a favourite of the Welwyn Volunteer Corps as a flanking complement to the [Rhino](https://i.redd.it/nuolin48xn4g1.jpeg), deployed as a pair with two light mechs or vehicles to form a lance, with the Blackbird providing both coordination between the forward recon units and the anchoring Rhino as well as a quick reaction force to dart forward and protect the scouts.",
+    ],
+    designer: [
+      "there's surprisingly few 7/11/X 40-ton mechs - in 3025 it's only the Assassin and Cicada. While 7 jump drastically reduces the space available for weapons or armour (it's a choose 1 at that point) down to par with a much lighter mech, it does mean that you can have a bully mech in the vein of the Cicada but with jump capacity rather than a bit of extra sprinting speed.",
+      "The Blackbird is conceptually similar to the HER-2M Hermes II, but that lacks jump jets because it opted for heavier firepower and is almost exclusively used by the Free Worlds League's intelligence unit SAFE, so a production second line design doesn't feel like it's stepping on any toes. It's also kind of similar to the field refit ASN-22 but the Welwyn Volunteer Corps and Flying Foxes both refuse to use any Assassins on principle due to the awful cockpit conditions even if the Hat-in-the-Ring Battalion have their respect technically.",
+    ],
+    replies: [
+      {
+        about: "On why 40-ton 'Mechs with its speed are rare",
+        text: [
+          "My headcanon is that if you do a 7/11 40 tonner you don't have enough mass to include an AC5 so the OG designers refused to do it.",
+          "The real reason is probably that, like with the Jenner, you only lose half a ton of usable space when dropping down from 40 to to 35 tons, but the reduction in engine size (especially at higher MP) knocks a fair bit off the cost - a 40 ton Jenner needs a 280 engine instead of a 245 which would be ~450,000 Cbills more - is a significant amount when you're talking about light mechs.",
+          "While Pleiades Mechworks can try and sell the higher cost as being part of the destroyer leader concept I'd imagine it's a different story if you're a DCMS functionary.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_THAGOMIZER_1]: {
+    post: "1vk21rd",
+    text: [
+      "The first of Pleiades Mechworks' Solaris VII gladiator designs, which would be followed by the later [Piranha IIC](https://i.redd.it/vp46xhqz61ag1.jpeg) [Dreadnought](https://i.redd.it/twwuvddt3kxg1.jpeg), and Thagomizer 2 (while the [Sliver](https://i.redd.it/ef4n0n5oph1g1.jpeg) *did* participate in a Gridiron game, it was not under the Mechworks' brand). The Mechworks only ever maintained a very minor stable on Solaris, and took their pilots exclusively from the Flying Foxes - usually mercenaries that proved too difficult to work with on serious contracts so were shipped off somewhere their prima donna tendencies could be utilised to play to the crowd. The Thagomizer was piloted by Gayle \"Duck\" Shen (3/3, adjusted BV 2,806) until her early retirement under contentious circumstances, after which it was much less succesfully piloted by Lars \"The Machine\" Campbell (2/4, adjusted BV 2,896) until the mech's destruction.",
+      "As a one-off Solaris design focused around spectacle, the Thagomizer 1 departs significantly from the normal Mechworks design principles of simple tech and low cost. Equipped as a close fighter, the Thagomizer 1 has a heavy pulse loadout and a fearsome battle claw for close in work, and a binary laser cannon kludged together out of two large lasers to give it significant punch at medium range. A jump range of 150 metres and top speed of 80kph makes it surprisingly fast for its size, thanks to an XL engine jammed into an endo-steel frame (taken from a Guillotine to save on the costs of acquiring a custom design). Its heavy armour load is backed up by an ECM suite and a pair of anti-missile systems feeding from a single ton of ammunition; while this rapidly depletes its ammunition this is seen as an acceptable tradeoff to protect it against long range harassing fire while it closes, and short range missile swarms once it does. 11 double heat sinks enable it to jump and fire either its blazer or pulse lasers without building up any heat, though with the AMS firing as well it will slowly creep up.",
+    ],
+    designer: [
+      "the departure from normal design principles extends even further than just fluff. To represent how this is the battletech equivalent of a formula car with absolutely every bit of performance eked out, I opted to use fractional accounting to squeeze a second anti missile system into it.",
+    ],
+    replies: [
+      {
+        about: "On its name",
+        text: [
+          "It's named after Thag Simmons, the engineer in charge of the project.",
+        ],
+      },
+      {
+        about: "On the year on its sheet",
+        text: [
+          "Kind of. It's me being too lazy to alter the dates in SSW because I haven't decided where exactly on the timeline it's going.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_HOLLANDER]: {
+    post: "1vpvjv8",
+    text: [
+      "With the advent of the sniping *Hollander* design, Pleiades Mechworks produced a variant centred around their garrison-focused sales catalogue. Exchanging the long ranged gauss rifle with an artillery cannon to provide close-range defence against infantry and light fast harassers, it turned the Hollander into a backline design in the same vein as the *Rifleman* where its limited maneuverability and armour would be less of a liability.",
+      "Mainly produced as a refit kit rather than done by the mechworks themselves, it was marketed as a solution to those 'mechs whose gauss rifles had been destroyed by damage to replace the volatile capacitors with a simpler and more easily serviced chemical propellant system. 20 rounds of ammunition keeps the design fed adequately if not amazingly, though for a 'mech designed around garrison duty this was judged to be sufficient as anything that required more than 20 rounds of artillery ammunition was likely never going to be able to be dealt with by a light mech in the first place.",
+      "While the cannon builds up significantly more heat than the gauss rifle, the 10 sinks on the unit are sufficient to handle it as long as the mech isn't running and firing continuously - see the above comments about longevity.",
+      "One thing the Mechworks was careful to do was design the outer cowling of the -P3's cannon to resemble that of a gauss rifle at a distance, so that enemies might mistakenly attempt to close the distance before realising they'd walked right into its preferred killzone, and a suggestion from the manual says that one of these in a lance of -F3s would make for an effective defence within the gauss rifles' minimum range.",
+    ],
+    designer: [
+      "I love artillery cannons and the Sniper weighs the exact same as a gauss rifle so it's a no-brainer. Same with the Thumper and the AC/10, you drop a bit of damage for much better anti-infantry... but more on that later.",
+    ],
+    replies: [
+      {
+        about: "To a reader with little use for artillery cannons",
+        text: [
+          "That's how we gets 'em so cheap!",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_HUNTSMAN_3050]: {
+    post: "1w21cyz",
+    text: [
+      "The [Huntsman](https://www.reddit.com/r/NormalBattletech/comments/1qznt7i/concept_mech_huntsman/) is the personal mech of the Flying Foxes' leader, and as such it has been repaired, rebuilt, and revised multiple times.",
+      "The biggest of these revisions came with the advent of LosTech, the Flying Foxes having expended significant effort to acquire some. While the Mechworks itself was slow to adopt many of the technologies, instead contenting itself with simpler, cheaper designs and proven technologies for forces who didn't need the slightest advantage at any price, the mercenary company had different priorities and acquired some of the new tech to upgrade their leaders' ride and improve it into a more threatening presence.",
+      "The principal upgrades are to its arm weapons - the PPC gets extra range at both extended and brawling distance, while the autocannon is upgrade to an LB version to enable it to fire cluster shot, and the weight savings there used to include an additional ton of ammunition for sustainment. The machine gun that was previously removed is back in the form of a rapid-firing anti-missile system, and the previous role of the machine gun to dissuade infantry expanded with a pair of small pulse lasers. The whole mech benefits significantly from double heat sinks to cool its now much more demanding burden. The missile systems were left alone as there wasn't enough weight to upgrade to either Streak or Artemis guidance, but electronic countermeasures in the form of a Guardian ECM suite give it and its lancemates some protection against the more technological battlefield.",
+    ],
+    designer: [
+      "This was actually reverse engineered from the [first draft of the Huntsman](https://i.redd.it/e453vrwwucmh1.jpeg), before it ever had a name. This was designed with pen and paper and the 2007 TechManual, before I was even really into the wider setting of battletech and long before I came to prefer 3030 as my favoured era - I just saw the 15-damage ERPPC and went \"fuck yeah let's go\", threw in a LB-10X for some crit seeking and hole punching, added some missiles because the Warhammer was cool (in my sketches it resembles a slightly larger Warhammer), and that's basically how it came about. In fact, the original design is quite similar to a \"what if\" of the Warhammer IIC, but since it was my own from-scratch design that evolved organically, I decided to keep it as its own chassis rather than just make it a variant, especially after solidifying the Mechworks concept.",
+      "The LosTech 3050 design, like the previous design, is a retrofit that keeps the same concept but uses inner sphere technology. I'm very pleased I was able to hit on the major points of the mech (ERPPC, LB10X, LRM15, SRM6, AMS, ECM) even if other bits had to be sacrificed such as the targeting computer or endo steel chassis, along with some heat dissipation - although the reduced output thanks to the limits of IS tech also means it's nowhere near as hot most of the time. Ironically, there *is* space to fit endo steel in there, but then there's no space to include anything else with the 4 tons it would free up. I could give it max armour with ferro fibrous but the original didn't use that so I'm not using it here and accepting the reduced armour load even if it's technically suboptimal. Over time and having played with both, I think I actually do prefer the IS version, partly because it's did have to make compromises which is one of the best things about battletech designs.",
+      "Also I know the year says well before 3050, that's because since it uses LosTech you could theoretically build it way earlier.",
+    ],
+    replies: [
+      {
+        about: "On whether it has seen a table",
+        text: [
+          "Yes, I have used it on the tabletop. As mentioned in the other post, this is the hero mech for my own mercenary faction the Flying Foxes, so while it doesn't get used often (since it's an assault mech and belongs to the faction's leader it doesn't see too too many deployments) I've brought it out for special games.",
+          "While most of the things I post as concepts are just paper designs, there's a few like the Rhino, Quarterback, Rifleman 3P, Piranha IIC, and Journeyman that I've actually brought to the tabletop with my group.",
+        ],
+      },
+    ],
+  },
+  [BOOK.PLEIADES_HAMMERHANDS_4P]: {
+    post: "1wgh3xm",
+    text: [
+      "While the [Hammerhands 3P](https://i.redd.it/r7h9lmrqxjph1.jpeg) was a decent money-making refit for the mechworks by simple expedient of upgrading old tired Hammerhands chassis with better guns and more ammunition, the 4P is a more significant design change.",
+      "The advent of artillery cannons lead to the Mechworks offering a few straight-swap designs such as the [Hollander P3](https://i.redd.it/9vy0ye9a9qjh1.jpeg) that exchanged a large gun for a snub-nosed artillery piece, typically for units expected to act in bodyguard and objective holding roles. In particular for the Hammerhands, having one autocannon and one artillery cannon rather than swapping both for artillery gave it significant flexibility against all kinds of units that might try to threaten back-line assets worthy of a heavy 'mech guarding them. A rear-mounted medium laser helps to ameliorate the issues caused by the slow movement profile, and CASE ensures that even a catastrophic ammunition explosion won't destroy the mech entirely.",
+      "While the 4P refit is essentially a modified 3P rather than being based off the 4D design as it retained the SRM and lacked the PPC for ranged fire, the 4D was by this point far enough in the rear-view mirror that the Mechworks considered the 4 designation appropriate to use for a 3 upgrade. Also, P had already been used by the 3P so they had to pick something else.",
+    ],
+    designer: [
+      "missed a week due to an enforced reddit holiday so we're back on the wagon!",
+    ],
+  },
+  [BOOK.PLEIADES_QUARTERBACK]: {
+    post: "1wlsa71",
+    text: [
+      "The heaviest production design ever created by Pleiades Mechworks (heavier designs did exist, but only as one-offs, prototypes, and refits), the Quarterback was created as a \"boring but reliable\" complement to their [Journeyman](https://www.reddit.com/r/NormalBattletech/comments/1pmqf7b/concept_mech_journeyman/) medium. At first derided as the \"poor man's flashman\", it saw some success as it had significant parts commonality with the Journeyman that meant garrisons could purchase one as a lynchpin heavy and have a vastly simplified logistics chain compared to other companies' offerings, even within their own ecosystems.",
+      "The main selling point for the design for pilots was the jump jets - unusual in a garrison-focused design, but they gave it superior mobility over most of its contemporaries. Two large lasers form the primary armament, enabling the 'mech to strip a full ton of armour off an enemy with a single salvo. For knife fighting it mounts four medium lasers, and a 6-tube SRM rack to exploit breaches in the armour created by its main weapons. Another medium laser is rear-mounted to dissuade any would-be harassers from trying to exploit its weaker armour, although the jump jets mean that a more experienced pilot can perform a \"combat pirouette\" using the briefest of bursts to just barely lift the mech off the ground while pivoting it on the spot, meaning an unwary scout can find itself face to face with rather more firepower than it may have bargained for.",
+      "Thirteen and a half tons of standard armour provides excellent protection, slightly more heavily weighted in the legs to help protect against crashes as a 75 ton machine comes down significantly harder than the lighter machines that usually mount them. Its 16 heat sinks are completely inadequate for dissipating an alpha strike, and attempting to maneuver and fire continuously will also heat up the mech rapidly. While at close range the 4 medium lasers and SRM generate the same heat as the 2 main guns, the design tends to run hot so only disciplined pilots can get the most out of it.",
+      "The chassis also has 3 variants available as stock from the factory:",
+      "The [QBK-2](https://i.redd.it/sypg8v9xeqqh1.jpeg) swaps one of the large lasers and 3 heat sinks for an AC/5 and a ton of ammunition to mitigate the heat issues caused by the big guns while slightly extending the range of the design. However, to achieve this the SRM-6 has been downgraded to an SRM-4, which the mechworks pitched as increasing parts compatibility between the Quarterback and the Journeyman.",
+      "The [QBK-3](https://i.redd.it/2jwzxuq4fqqh1.jpeg) removes all of the jump jets, making it much easier to learn to pilot. Its weapons are augmented with a pair of machine guns fed by half a ton of ammunition and a small laser for infantry defense, and an extra two heat sinks to enable the 'mech to fire its lasers while moving and remain heat-neutral to further make it easier for less experienced pilots to manage. The rear-mounted medium laser is also replaced with a forward-mounted one as less experienced pilots are extremely unlikely to be able to use such a weapon even if it were available. Despite these changes, however, it saw significantly less popularity and lower rates of adoption than the other variants.",
+      "The [QBK-4](https://i.redd.it/h00anlg6fqqh1.jpeg) removes the SRM to mount 4 additional heat sinks, enabling the mech to jump and fire both of its large lasers or all 5 medium lasers continuously. While it lacks the finishing power of the -1, its immunity to ammunition explosions, lack of reliance on supply lines, and ability to fire continuously for sustained periods of time made it a sought-after variant.",
+    ],
+    designer: [
+      "there's only one 3025 75-tonner that uses jump jets, which is very unusual, and it's the Hammerhands which goes 3/5/3 and very few people use.",
+      "Also, it should have one of the heat sinks mounted in the head instead of the left arm but I can't be bothered to fix that for all 4 designs. It'll be fixed in the actual TRO though.",
+    ],
+  },
+  [BOOK.PLEIADES_BATTLELOADER]: {
+    post: "1v1wvid",
+    text: [
+      "The BattleLoader System was a misstep by Pleiades Mechworks, caused by letting their mercenaries get too involved in the design process. It ended with a vehicle-industrialmech combo designed to fill a niche that nobody else had yet produced a system for - in-field reloading and repair of mechs. While not capable of the level of rebuilding that a mobile field base would be, it also required much less setup and for the job of patching armour and sending the mech back out, it did enough. Unfortunately for the Mechworks, the reason most mechs don't rearm in the field is that a slow tractor-trailer limits operational mobility if it is expected to be nearby while the lack of defensive options makes it a sitting duck for any light harasser that slips past the front lines. Costing as much as an UrbanMech, it was commercially a failure and mostly relegated to servicing the Welwyn Volunteer Defence Corps' training missions.",
+      "The system consists of a 40-ton armoured vehicle, with a trailer to carry the 20-ton industrialmech that can fold down into a trailer to be towed by the vehicle. Both are armoured in combat-rated armour to protect them against a small amount of incidental fire that would threaten support vehicles built upon less redundant chassis. The industrialmech has a salvage arm to quickly reload ammunition and and spot welder repair armour panels with field patches, while the vehicle has a bulldozer to clear a workspace. 10 tons is allocated to ammunition and armour storage, while 2 tons for liquids is enough to replenish a 'mech's coolant and any lost fluids. Finally, a lift hoist enables the BattleLoader System to be used as an impromptu salvage unit, or to carry away its own IndustrialMech should the unit become damaged beyond functionality.",
+      "Both are powered by fuel-cell engines to cut down on the cost and increase endurance.",
+    ],
+    designer: [
+      "this is a day late because I've done something filepath related to SSW and it's absolutely chugging when I try and print anything.",
+    ],
+  },
+  [BOOK.PLEIADES_HARDSUIT]: {
+    post: "1rbyavi",
+    text: [
+      "In the late 2760s, Pleiades Mechworks announced its latest experimental venture - a new type of PA(L) suit. Unlike other models, it was marketed not towards a practical purpose, but towards the idle rich of the noble houses, offering them a way to go adventuring they hadn't had previously.",
+      "While the training requirements needed to be able to safely use the suit were sufficient to dissuade the average dilettante for whom the half-a-million-and-change cost of each unit hadn't already put off, the ability to run at 30km/h for sustained periods and jump 90 metres through the air made for an exhilarating and addictive experience for those able to master it. Two points of armour may seem unnecessary for a suit designed not to see combat, but they help keep novices alive when learning the ropes. 45kg of mission equipment stored in a modular case system on the back of the suit is configured to carry any civilian items that the wearer could wish to bring with them, from camping gear to additional power packs or even the large-caliber weaponry and its associated ammunition for taking big game that the suit's enhanced musculature made it possible to bring home.",
+      "Designed to be easy to get into and out of with minimal assistance, and with an emphasis on user comfort rather than mission effectiveness the way suits such as the Nighthawk were, they nevertheless proved to be a decent sales item that didn't bring in the profits that a successful 'mech design would have but still paid for itself.",
+      "That this venture also meant that the Mechworks' own security teams could be equipped with powered armour may provide more of a rationale for their venture than simply trying to sell NERPS to rich kids, and at least one of the Flying Foxes removed the small laser from her 'mech in order to mount a storage compartment to hold her personal suit for when they were out in the field.",
+      "In 3083, the Mechworks debuted their second-generation version of the suit, this time catered even further towards thrill seekers. By removing the fuel tanks and some of the storage space, as well as utilising clan technology, they were able to build a suit that could soar into the air at high speed at the expense of sustained operation.",
+      "The [VTOL Hardsuit](https://i.redd.it/k03wkaou54lg1.jpeg) is significantly bulkier and more cumbersome than the standard and requires even more training lest the wearer turn themselves into a permanent part of the landscape, but the noncombat application of the suit and the programme's focus on less experienced users rather than elementals bred to suit their function meant that they were easier to pilot than the Sylphs that pioneered the technology 20 years earlier.",
+    ],
+  },
   [BOOK.PLEIADES_IMPROVED]: {
     post: "1wrwc25",
     text: [
@@ -403,6 +689,29 @@ export const PLEIADES_FLUFF: Readonly<Record<string, PleiadesFluff>> = {
       "As the limitations of the rotary designs in simulation were found, focus returned to the light autocannons for the end of the project and polished them up more into blueprints that didn't look likely to shake themselves apart - something the earlier light autocannon simulations were prone to as the increased recoil of high-calibre projectiles overstressed scaled-up AC/5 frames.",
       "In light of the results that the Mechworks was able to produce, after the initial design drafts were completed the project was shelved and taken no further.",
       "Should you manage to get your hands on the plans somehow and decide to construct them anyway in defiance of the numerous warnings plastered (sometimes physically) across the documentation, the stats would be as follows assuming full access to a battlemech construction facility:",
+    ],
+  },
+  [BOOK.PLEIADES_SMOKE_LAUNCHER]: {
+    post: "1ubyc5e",
+    text: [
+      "The infamous \"mech mortar misadventure\" may have been the closest the Mechworks ever came to bankruptcy, but it wasn't entirely a waste of c-bills. Combining the utility of smoke missile rounds with the mortar launching system scaled down to minimal range the Mechworks was able to produce a lightweight concealment system. While it's only good for a single shot and lacks the range of both mortars and SRMs, as an emergency panic button it has been popular with mech pilots of all weight classes. Recognising the potential, the Mechworks designed it to be easily configurable with most of the standard power couplings used on small lasers, creating a plug-in replacement for the weapons system that would facilitate conversion work.",
+      "The system doesn't fire pure smoke, it's a mixture of phosphorus-based incendiaries and chaff particles to confuse targeting systems and make the concealment more effective than purely visual spectrum smoke.",
+      "It has found occupation on light scout units as a way to facilitate escapes, but also on heavier units who appreciate the ability to advance under concealment when attempting to close across an otherwise lethal killzone.",
+    ],
+    designer: [
+      "I keep going back and forth between producing heavy smoke, or light smoke with 2 launchers being able to combine to produce a heavy cloud. Maybe for half a ton it should be light smoke, but also have a 1-ton version that makes heavy smoke?",
+      "I deliberately made it only have a 1-hex range so that while it does replicate the effect of a one-shot SRM-6 loaded with smoke rounds for a fraction of the weight, it doesn't directly invalidate that system due to having much lower range which limits its versatility, as well as the much reduced duration which serves as a balancing factor on light mechs who can't mount enough to be essentially invulnerable while they escape.",
+    ],
+  },
+  [BOOK.PLEIADES_SR1]: {
+    post: "1vdej0q",
+    text: [
+      "With the development of the blackout system that completely eliminated any kind of emissions from the mech - including heat - a different way of managing heat buildup was necessary, and the solution the mechworks' engineers came up with was a true heat sink. While most heat sinks are advanced radiators that eject heat from the 'mech, the SR1 system instead concentrates the heat into a reservoir of insulated thermal mass that, once it has reached its thermal capacity, can be ejected from the unit to remove the heat.",
+      "It has also found employment on designs specialised for void combat, as heat sinks do not work well in vacuum. In this version, the sink is often stripped of its insulation on release to provide a massive heat signature that can confuse targeting systems. It also found limited use as an emergency cooling measure as it doesn't use the corrosive or explosive chemicals found in coolant flush pods or radical heat sinks, although the expense is greater due to the consumable materials involved so it often faced opposition not from mechwarriors but the accountants that are the true backbone of any mercenary company.",
+    ],
+    designer: [
+      "this is based on my alternative take on the Null Signature System that instead of building up additional heat (that is then dissipated by the double sinks on the unit so doesn't really matter) doesn't allow the system to vent any heat, which I prefer as it makes autocannons way more viable for stealth designs.",
+      "While the ability to vent 4 points of heat is powerful to help avoid catastrophic overheating, it only being a single sink otherwise and being a one-shot effect helps balance it against doubles in the long term. Also, I decided to just go with a straight heat reduction to simplify tracking but as originally designed it was a separate heat scale that goes up to 4 and doesn't affect the mech, allowing you to allocate heat points to the SR1's reservoir and jettison it once it reaches capacity.",
     ],
   },
 };

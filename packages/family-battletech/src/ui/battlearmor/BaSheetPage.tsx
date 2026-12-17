@@ -1,10 +1,13 @@
-// The battle armor record sheet page: one saved suit as the sheet to print at the table, with a short bar above it (not printed).
+// The battle armor record sheet page: one saved suit, or a built-in Pleiades one, as the sheet to print at the table, with a short bar above it (not printed).
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { DEFAULT_EDITION } from "../../data/editions";
+import { pleiadesSuitSpecOf } from "../../data/pleiades-suits";
+import { pleiadesSuitOf } from "../../rules/pleiades-suits";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import ListedBaSheet, { listedBaFacts } from "./ListedBaSheet";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -42,7 +45,7 @@ function SheetLoader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openBaStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
+        if (!entry) setLoaded(pleiadesSuitSpecOf(id) === undefined ? { state: "missing" } : { state: "ready", catalog, record: pleiadesSuitOf(id, DEFAULT_EDITION, catalog) });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });
       } catch {

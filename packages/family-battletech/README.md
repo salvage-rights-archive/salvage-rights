@@ -8,7 +8,7 @@ and Succession Wars. It is a family package of the app; the host in `packages/ho
 Code: Copyright © 2026 Salvage Rights Archive Team, under the GNU General Public License, version 3 or later (see
 [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)). The pictures in `src/artwork` have their own terms, in
 [`src/artwork/NOTICE.md`](src/artwork/NOTICE.md). The Pleiades Mechworks content in `src/data/pleiades-mechworks.ts`,
-`src/data/pleiades-designs.ts`, `src/data/pleiades-books.ts` and `src/data/pleiades-fluff.ts` is used under CC BY-NC 4.0; see
+`src/data/pleiades-designs.ts`, `src/data/pleiades-suits.ts`, `src/data/pleiades-books.ts` and `src/data/pleiades-fluff.ts` is used under CC BY-NC 4.0; see
 [`src/data/NOTICE.md`](src/data/NOTICE.md).
 
 ## BattleTech intellectual property

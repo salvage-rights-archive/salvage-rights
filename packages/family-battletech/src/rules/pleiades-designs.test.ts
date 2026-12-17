@@ -3,12 +3,18 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { PLEIADES_DESIGNS, offersPleiadesDesigns, pleiadesDesignId, pleiadesListFor } from "../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
+import { PLEIADES_SUITS } from "../data/pleiades-suits";
+import { battleValue as suitValue } from "./battlearmor/bv";
+import { checkBa, officialState as suitOfficialState } from "./battlearmor/checks";
+import { build } from "./battlearmor/construct";
+import { battleValue } from "./bv";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import { officialState } from "./official";
 import { totalHeatSinks } from "./mech";
 import { pleiadesDesignOf } from "./pleiades-designs";
+import { pleiadesSuitOf } from "./pleiades-suits";
 import { pleiadesBuilder, readyMadeBuilder } from "./ready-made";
 import { checkVehicle, vehicleOfficialState } from "./vehicle/checks";
 import type { MechRecord } from "./mech";
@@ -26,11 +32,12 @@ const armorSum = (spec: PleiadesMechSpec): number =>
   Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0);
 
 describe("where Pleiades Mechworks' designs are offered", () => {
-  it("offers all nineteen to the two current Classic editions and none to any other", () => {
-    expect(PLEIADES_DESIGNS).toHaveLength(19);
-    expect([MECHS.length, VEHICLES.length]).toEqual([14, 5]);
+  it("offers all forty-three to the two current Classic editions and none to any other", () => {
+    expect(PLEIADES_DESIGNS).toHaveLength(43);
+    expect([MECHS.length, VEHICLES.length]).toEqual([37, 6]);
+    expect(new Set([...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesDesignId)).size).toBe(45);
     for (const edition of EDITIONS) {
-      expect(pleiadesListFor(edition), edition).toHaveLength(19);
+      expect(pleiadesListFor(edition), edition).toHaveLength(43);
       expect(pleiadesBuilder(edition), edition).toBeDefined();
     }
     for (const edition of ["master-rules-revised", "master-rules-1998", "fourth-edition", "battledroids", "gothic"]) {
@@ -74,7 +81,7 @@ describe("the designs as units", () => {
           expect([spec.name, totalHeatSinks(mech.chassis.heatSinks)]).toEqual([spec.name, spec.heatSinks + (spec.heatSinkExtra?.count ?? 0)]);
           const points = Object.values(mech.armor).reduce((sum, plate) => sum + (plate?.front ?? 0) + (plate?.rear ?? 0), 0);
           expect([spec.name, points, spec.armorFactor]).toEqual([spec.name, armorSum(spec), spec.armorFactor]);
-          const mounts = mech.mounts.filter((mount) => mount.part === undefined && mount.equipmentId !== "heat-sink-is" && mount.equipmentId !== "jump-jet-is").map((mount) => mount.equipmentId).sort();
+          const mounts = mech.mounts.filter((mount) => mount.part === undefined && !/^(double-)?heat-sink-|^jump-jet-/.test(mount.equipmentId ?? "")).map((mount) => mount.equipmentId).sort();
           const printed = [...spec.mounts.flatMap(([id, , count = 1]) => Array.from({ length: count }, () => id)), ...(spec.heatSinkExtra === undefined ? [] : [])].sort();
           expect([spec.name, mounts]).toEqual([spec.name, printed]);
         } else {
@@ -101,8 +108,8 @@ describe("the designs as units", () => {
       }
     }
     expect([...flaggedDesigns].sort()).toEqual([
-      "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Thagomizer 2",
-      "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Thagomizer 2",
+      "bcr-tm Blackjack BJ-3XP \"Sandy\"", "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Piranha IIC Prime", "bcr-tm Thagomizer 2", "bcr-tm Thagomizer THA-G",
+      "total-warfare Blackjack BJ-3XP \"Sandy\"", "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Piranha IIC Prime", "total-warfare Thagomizer 2", "total-warfare Thagomizer THA-G",
     ]);
     // The sheet's own slot layout is kept: no mount shares a cell.
     expect(flagged.filter((line) => line.includes("slots:"))).toEqual([]);
@@ -115,7 +122,41 @@ describe("the designs as units", () => {
     ]);
     for (const line of flagged.filter((one) => one.includes("Glassfish GFH"))) expect(line).toContain("unused");
     for (const line of flagged.filter((one) => one.includes("Lugger Repair VTOL"))) expect(line).toContain("armor");
+    for (const line of flagged.filter((one) => one.includes("Piranha IIC Prime"))) expect(line).toContain("Clan CASE");
+    for (const line of flagged.filter((one) => one.includes("Blackjack"))) expect(line).toContain("10 heat sinks are placed and the engine can hold 10");
+    for (const line of flagged.filter((one) => one.includes("THA-G"))) expect(line).toContain("70.5 tons");
     expect(missing).toEqual([]);
+  });
+
+  it("works out the Battle Value the sheets print, which shows that the figures were read right", () => {
+    // The Bishop's sheet counts more armor than it prints. The book prices no torpedo (Merman) or special Narc pod (Linnorn), and the Thagomizer 2's sheet counts its own way.
+    const off = MECHS.filter((spec) => battleValue(pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as MechRecord, catalog).baseBv !== spec.bv).map((spec) => spec.name);
+    expect(off.sort()).toEqual(["Bishop BSP-1", "Linnorn LNN-2", "Merman MMN-1", "Thagomizer 2"]);
+  });
+
+  it("puts every part of a design in a slot, where its sheet prints them all", () => {
+    for (const spec of MECHS.filter((one) => one.sinksAt !== undefined)) {
+      const mech = pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as MechRecord;
+      expect([spec.name, mech.mounts.filter((mount) => mount.location === null).map((mount) => mount.equipmentId)]).toEqual([spec.name, []]);
+      const at = (part: string) => mech.mounts.filter((mount) => mount.part === part).map((mount) => String(mount.location)).sort();
+      const printed = (places: PleiadesMechSpec["sinksAt"]) => (places ?? []).flatMap(([location, count]) => Array.from({ length: count }, () => location)).sort();
+      if (spec.structureAt !== undefined) expect([spec.name, at("structure")]).toEqual([spec.name, printed(spec.structureAt)]);
+      if (spec.armorAt !== undefined) expect([spec.name, at("armor")]).toEqual([spec.name, printed(spec.armorAt)]);
+      expect([spec.name, (spec.jetsAt ?? []).reduce((sum, [, count]) => sum + count, 0)]).toEqual([spec.name, spec.jump]);
+    }
+  });
+
+  it("builds the two suits at the sheet's figures: exactly the 400 kg a PA(L) may weigh, and no finding but the first one's date", () => {
+    for (const edition of EDITIONS) {
+      for (const spec of PLEIADES_SUITS) {
+        const suit = pleiadesSuitOf(pleiadesDesignId(spec), edition, catalog);
+        expect([spec.name, suit.rulesLevel, suitOfficialState(suit).official, build(suit, catalog).totalKg]).toEqual([spec.name, "fan-made", false, 400]);
+        // The sheets print 63 and 84 for the squad, more than the TechManual formula gives; the design's note says so.
+        expect([spec.name, suitValue(suit, catalog).total, spec.bv.squad]).toEqual(spec.motive.kind === "vtol" ? ["VTOL Hardsuit", 63, 84] : ["Hardsuit", 55, 63]);
+        const findings = checkBa(suit, catalog).filter((finding) => finding.level !== "note").map((finding) => finding.message);
+        expect([spec.name, findings]).toEqual([spec.name, spec.mixed === true ? [] : ["Standard armor is not available in 2766. Prototype 3050, production 3054."]]);
+      }
+    }
   });
 
   it("adds each armor factor up as printed, except the Bishop, whose slip says the sheet's own sum is short", () => {

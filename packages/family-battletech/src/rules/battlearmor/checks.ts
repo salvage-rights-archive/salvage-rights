@@ -90,7 +90,7 @@ const motiveCheck: Check = (record, catalog) => {
     if (!system) out.push({ check: "motive", level: "error", message: `A ${cls.label} suit cannot have ${kind} movement.`, where: { field: "motive" }, cite: TM(165) });
     else if (record.motive.mp > system.maxMp) out.push({ check: "motive", level: "error", message: `${num(record.motive.mp)} ${kind} MP is more than the ${num(system.maxMp)} a ${cls.label} suit may have.`, where: { field: "motive" }, cite: TM(165) });
     if (system && record.motive.mp <= 0) out.push({ check: "motive", level: "note", message: "A movement system is chosen with no MP.", where: { field: "motive" } });
-    if ((kind === "vtol" || kind === "umu") && record.techBase !== "clan") out.push({ check: "motive", level: "error", message: `${kind.toUpperCase()} equipment is Clan technology.`, where: { field: "motive" }, cite: TM(165) });
+    if ((kind === "vtol" || kind === "umu") && record.techBase !== "clan" && record.mixed !== true) out.push({ check: "motive", level: "error", message: `${kind.toUpperCase()} equipment is Clan technology.`, where: { field: "motive" }, cite: TM(165) });
   }
   const boosters = record.mounts.filter((m) => isBooster(m.equipmentId === null ? undefined : catalog.byId(m.equipmentId)));
   if (boosters.length > 0 && kind !== "jump") out.push({ check: "motive", level: "error", message: "A jump booster needs jump jets.", where: { mountId: boosters[0]?.id }, cite: TM(165) });
@@ -285,7 +285,8 @@ const datesCheck: Check = (record, catalog) => {
   }
   if (record.body === "humanoid" && (record.manipulators.laAdaptor || record.manipulators.raAdaptor)) say(MODULAR_ADAPTOR.label, MODULAR_ADAPTOR, { field: "manipulators" });
   const kind = record.motive.kind;
-  if (isMotive(kind)) say(MOTIVE[kind].label, MOTIVE[kind], { field: "motive" });
+  // A mixed suit may carry either base's movement equipment, with that base's dates (TO:AUE p. 189).
+  if (isMotive(kind)) say(MOTIVE[kind].label, MOTIVE[kind], { field: "motive" }, record.mixed === true ? (MOTIVE[kind].techBase ?? record.techBase) : record.techBase);
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (!row) continue;

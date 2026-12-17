@@ -56,6 +56,7 @@ const ADDED_SINCE = new Set([
   "ammo-boosted-ac-2-is", "ammo-boosted-ac-5-is", "ammo-boosted-ac-10-is", "ammo-boosted-ac-12-is", "ammo-boosted-ac-20-is",
   "ammo-spitfire-lrm-is", "ammo-beehive-lrm-is",
   "light-ac-10-is", "light-ac-20-is", "rac-10-is", "rac-20-is", "ammo-light-ac-10-is", "ammo-light-ac-20-is", "ammo-rac-10-is", "ammo-rac-20-is",
+  "assault-smoke-launcher-is", "sr1-heat-sink-is",
   // Conversion gear (docs/fan-tro-transformables.md section 7), held by rules/fan-made-rows.test.ts and ui/fan-tro/FanTroBuilder.test.tsx.
   "conversion-gear-is", "vtolam-jet-booster-is", "tandem-rotor-is", "transformable-bay-infantry-foot-is", "transformable-quarters-steerage-is",
   // Archaeology-TRO fan equipment from dead sites, held by rules/archaeology-tro.test.ts.
