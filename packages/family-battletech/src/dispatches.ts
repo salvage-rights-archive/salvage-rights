@@ -113,4 +113,10 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     title: "Shared map board",
     text: "Two players can share a Classic map board online. Both accept the forces before setup, a reload finds its seat again, and the host sets how long to wait for a player.",
   },
+  {
+    date: "2026-12-12",
+    kind: "news",
+    title: "Welcome to Salvage Rights",
+    text: "Greetings, everyone, and welcome to the grand opening of Salvage Rights! All of us on the Salvage Rights Archive Team are excited to finally show you what we have been building, and we hope you enjoy using it. If you run into a problem or have an idea for making it better, please let us know. Our aim is to make this the best tool for all your mecha needs, whichever game you choose to play.",
+  },
 ];

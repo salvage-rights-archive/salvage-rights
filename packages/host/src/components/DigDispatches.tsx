@@ -1,8 +1,9 @@
+import { useState } from "react";
 import type { Dispatch, DispatchKind } from "@salvage-rights/shared";
 
-const KIND_WORDS: Record<DispatchKind, string> = { patched: "Patched", found: "Found", added: "Added" };
+const KIND_WORDS: Record<DispatchKind, string> = { patched: "Patched", found: "Found", added: "Added", news: "News" };
 
-/** How many dispatches the tile shows: the newest, so the list stays a glance and not a changelog. */
+/** How many dispatches the tile shows at first: the newest, so the list stays a glance; the rest wait behind a button. */
 export const DISPATCHES_SHOWN = 10;
 
 function dayOf(date: string): string {
@@ -21,8 +22,10 @@ function dayOf(date: string): string {
  * what was found and where, or what was added. The list is written by hand in the family's manifest, newest first.
  */
 export function DigDispatches({ familyName, dispatches }: { familyName: string; dispatches: Dispatch[] | undefined }) {
+  const [all, setAll] = useState(false);
   if (dispatches === undefined || dispatches.length === 0) return null;
-  const shown = dispatches.slice(0, DISPATCHES_SHOWN);
+  const shown = all ? dispatches : dispatches.slice(0, DISPATCHES_SHOWN);
+  const older = dispatches.length - shown.length;
   return (
     <details className="sr-dispatches" data-testid="dig-dispatches">
       <summary aria-label={`Dig Dispatches, ${familyName}`}>
@@ -40,6 +43,17 @@ export function DigDispatches({ familyName, dispatches }: { familyName: string; 
           </li>
         ))}
       </ol>
+      {older > 0 && (
+        <button
+          type="button"
+          className="sr-dispatches__more"
+          onClick={() => {
+            setAll(true);
+          }}
+        >
+          Show {older} older
+        </button>
+      )}
     </details>
   );
 }

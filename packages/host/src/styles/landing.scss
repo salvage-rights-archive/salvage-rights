@@ -487,3 +487,14 @@
   &__text {
   }
 }
+
+.sr-dispatches__more {
+  min-height: 44px;
+  margin: 0 var(--sr-space-3) var(--sr-space-3);
+  padding: var(--sr-space-2) var(--sr-space-3);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  background: transparent;
+  color: inherit;
+  font-family: var(--sr-font-tag);
+  cursor: pointer;
+}

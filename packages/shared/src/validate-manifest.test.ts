@@ -62,7 +62,7 @@ describe("validateManifest", () => {
     ).toEqual([
       "dispatches[1].date is newer than the one before it: keep newest first",
       "dispatches[2].date must be YYYY-MM-DD",
-      "dispatches[2].kind must be one of patched, found, added",
+      "dispatches[2].kind must be one of patched, found, added, news",
       "dispatches[2].title must not be empty",
     ]);
   });
