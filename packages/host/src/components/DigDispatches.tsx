@@ -1,0 +1,45 @@
+import type { Dispatch, DispatchKind } from "@salvage-rights/shared";
+
+const KIND_WORDS: Record<DispatchKind, string> = { patched: "Patched", found: "Found", added: "Added" };
+
+/** How many dispatches the tile shows: the newest, so the list stays a glance and not a changelog. */
+export const DISPATCHES_SHOWN = 10;
+
+function dayOf(date: string): string {
+  const [year, month, day] = date.split("-").map(Number);
+  if (year === undefined || month === undefined || day === undefined) return date;
+  return new Date(Date.UTC(year, month - 1, day)).toLocaleDateString(undefined, {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+/**
+ * Dig Dispatches: a family's latest news on its tile, closed until pressed. Each line says what was patched and why,
+ * what was found and where, or what was added. The list is written by hand in the family's manifest, newest first.
+ */
+export function DigDispatches({ familyName, dispatches }: { familyName: string; dispatches: Dispatch[] | undefined }) {
+  if (dispatches === undefined || dispatches.length === 0) return null;
+  const shown = dispatches.slice(0, DISPATCHES_SHOWN);
+  return (
+    <details className="sr-dispatches" data-testid="dig-dispatches">
+      <summary aria-label={`Dig Dispatches, ${familyName}`}>
+        Dig Dispatches <span className="sr-dispatches__latest">latest {dayOf(shown[0]?.date ?? "")}</span>
+      </summary>
+      <ol className="sr-dispatches__list">
+        {shown.map((dispatch) => (
+          <li key={`${dispatch.date}-${dispatch.title}`} className="sr-dispatches__item" data-kind={dispatch.kind}>
+            <p className="sr-dispatches__head">
+              <span className="sr-dispatches__kind">{KIND_WORDS[dispatch.kind]}</span>{" "}
+              <time dateTime={dispatch.date}>{dayOf(dispatch.date)}</time>
+            </p>
+            <p className="sr-dispatches__title">{dispatch.title}</p>
+            <p className="sr-dispatches__text">{dispatch.text}</p>
+          </li>
+        ))}
+      </ol>
+    </details>
+  );
+}

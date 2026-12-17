@@ -50,6 +50,19 @@ export interface UnitTypeManifest {
   ready: boolean;
 }
 
+/** What a dispatch reports: a fix and why, something recovered from an archive, or something new to use. */
+export type DispatchKind = "patched" | "found" | "added";
+
+/** One line of a family's Dig Dispatches, the news list on its tile. Written by hand, newest first. */
+export interface Dispatch {
+  /** ISO date, YYYY-MM-DD. */
+  date: string;
+  kind: DispatchKind;
+  title: string;
+  /** What changed and why, or what was found and where. One or two sentences. */
+  text: string;
+}
+
 export interface Credits {
   owner: string;
   license: string;
@@ -74,4 +87,6 @@ export interface FamilyManifest {
   images?: ImageCredit[];
   /** Keys of the family's store that never leave the device: a backup leaves them out and a restore never writes them. */
   privateKeys?: string[];
+  /** Dig Dispatches: the family's latest news, newest first. The tile shows the most recent few. */
+  dispatches?: Dispatch[];
 }

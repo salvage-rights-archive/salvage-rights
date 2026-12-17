@@ -398,3 +398,92 @@
     }
   }
 }
+
+// A one-link tile with its Dig Dispatches under it: the pair stacks in one grid cell.
+.sr-tile-cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sr-space-2);
+  min-width: 0;
+
+  > .sr-tile {
+    flex: 1;
+  }
+}
+
+// Dig Dispatches: the family news list, closed until pressed. Colours inherit, so it reads on the steel panel of a
+// single tile and on the page background alike.
+.sr-dispatches {
+  border: var(--sr-border) solid var(--sr-line-strong);
+  font-size: .92rem;
+
+  > summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--sr-space-2);
+    min-height: 44px;
+    padding: var(--sr-space-2) var(--sr-space-3);
+    cursor: pointer;
+    font-family: var(--sr-font-tag);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  &__latest {
+    font-size: .78rem;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  &__list {
+    display: grid;
+    gap: var(--sr-space-3);
+    max-height: 26rem;
+    margin: 0;
+    padding: var(--sr-space-2) var(--sr-space-3) var(--sr-space-3);
+    overflow-y: auto;
+    list-style: none;
+  }
+
+  &__item {
+    padding-left: var(--sr-space-2);
+    border-left: 3px solid var(--sr-line-strong);
+
+    &[data-kind="patched"] {
+      border-left-color: var(--sr-hazard);
+    }
+
+    &[data-kind="found"] {
+      border-left-color: var(--sr-patina);
+    }
+
+    &[data-kind="added"] {
+      border-left-color: var(--sr-info);
+    }
+  }
+
+  &__head,
+  &__title,
+  &__text {
+    margin: 0;
+  }
+
+  &__head {
+    font-family: var(--sr-font-tag);
+    font-size: .75rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  &__kind {
+    font-weight: 700;
+  }
+
+  &__title {
+    font-weight: 700;
+  }
+
+  &__text {
+  }
+}

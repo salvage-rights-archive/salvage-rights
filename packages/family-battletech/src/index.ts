@@ -1,4 +1,5 @@
 import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
+import { BATTLETECH_DISPATCHES } from "./dispatches";
 import { EDITIONS, ERAS } from "./data/editions";
 import "./ui/shared-styles";
 import { FAMILY_ART, GAME_ART } from "./artwork/games";
@@ -141,6 +142,8 @@ const manifest: FamilyManifest = {
   images: BATTLETECH_IMAGES,
   // The player's Mordel key (ui/storage.ts).
   privateKeys: ["mordel-key"],
+  // Dig Dispatches, the news list on the family tile (./dispatches.ts).
+  dispatches: BATTLETECH_DISPATCHES,
   credits: {
     owner:
       // The code's copyright, then the owners of the game's intellectual property. The trademark lines follow the notice
