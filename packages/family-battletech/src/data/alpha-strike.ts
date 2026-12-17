@@ -237,6 +237,8 @@ export const AS_ATTACK_FLAGS = {
   "sv-no-fc": { label: "Support vehicle without AFC or BFC", value: 2, cite: asceCite(44) },
   "grounded-dropship": { label: "Attacker a grounded DropShip", value: -1, cite: asceCite(44) },
   shield: { label: "Attacker has a shield", value: 1, cite: asceCite(44) },
+  // I-TSM costs fine motor control: +2 on every physical attack (p. 78); a weapon attack ignores the flag.
+  "i-tsm": { label: "Attacker has Industrial TSM (physical attacks)", value: 2, cite: asceCite(78) },
   "airborne-artillery": { label: "Artillery from an airborne unit", value: 1, cite: asceCite(44) },
   "target-aerospace": { label: "Target airborne aerospace", value: 2, cite: asceCite(44) },
   "target-dropship": { label: "Target airborne DropShip", value: -2, cite: asceCite(44) },

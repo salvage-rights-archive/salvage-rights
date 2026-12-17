@@ -28,7 +28,7 @@ import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCa
 import type { TurnRecords } from "./aces-turn";
 import { applyEndPhase, canFly, crippled, isImmobile, currentIf, currentSpecials, currentRear, escape, isAirborne, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
-import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
+import { cardAttackFlags, mimeticOf, myomerDamage, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
 import type { AsCard } from "./as-unit";
 
@@ -226,13 +226,22 @@ function rearAt(d: AsCard["damage"] | null, bracket: RangeId | null): number {
  * no HT or beyond its reach. It is staged on the target with the hit; a target without a Heat scale takes it as damage instead
  * (ASCE p. 49), which the End Phase does.
  */
-export function heatAt(u: GameUnit, distance: number): number {
-  const ht = currentSpecials(u.play, u.card).find((s) => s.code === "HT");
+export const heatAt = (u: GameUnit, distance: number): number => specialAt(u, "HT", distance);
+
+/** The FLK damage a unit deals at a distance, from its current values (ASCE p. 78); 0 with no FLK there. */
+export const flakAt = (u: GameUnit, distance: number): number => specialAt(u, "FLK", distance);
+
+function specialAt(u: GameUnit, code: string, distance: number): number {
+  const special = currentSpecials(u.play, u.card).find((s) => s.code === code);
   const bracket = rangeBracket(distance);
-  if (ht === undefined || bracket === null || bracket === "E") return 0;
-  const value = Number.parseFloat(ht.values[bracket === "S" ? 0 : bracket === "M" ? 1 : 2] ?? "0");
+  if (special === undefined || bracket === null || bracket === "E") return 0;
+  const value = Number.parseFloat(special.values[bracket === "S" ? 0 : bracket === "M" ? 1 : 2] ?? "0");
   return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
 }
+
+/** A target flak can strike: an aerospace unit, or a VTOL or WiGE in the air (ASCE p. 78). */
+export const flakTarget = (u: Pick<GameUnit, "card" | "play">): boolean =>
+  AS_UNIT_TYPES.some((t) => t.code === u.card.type && t.aerospace) || (canFly(u.card) && isAirborne(u.play, u.card));
 
 /** The damage a weapon attack deals at a distance with an Overheat, from the unit's current values; a REAR attack uses REAR figures and no OV. */
 export function weaponDamage(u: GameUnit, distance: number, ov: number, rear = false): WeaponDamage {
@@ -351,7 +360,7 @@ export function physicalHit(attacker: GameUnit, target: GameUnit, kind: AsPhysic
   // ASCE errata v7.02, p. 46: DFA damage +1 with JMPS at 2+, -1 with JMPW at 2+.
   const strong = specialValue(attacker.card, "JMPS") >= 2;
   const weak = specialValue(attacker.card, "JMPW") >= 2;
-  const p = physicalDamage({ type: kind, size: attacker.card.size, tmm: attacker.play.moved?.tmm ?? 0, targetSize: target.card.size, shortDamage: short < 1 ? 1 : short, ...(strong !== weak ? { jumpJets: strong ? ("strong" as const) : ("weak" as const) } : {}) });
+  const p = physicalDamage({ type: kind, size: attacker.card.size, tmm: attacker.play.moved?.tmm ?? 0, targetSize: target.card.size, shortDamage: short < 1 ? 1 : short, bonus: myomerDamage(attacker.card, tracksHeat(attacker.card) ? attacker.play.heat : 0, kind), ...(strong !== weak ? { jumpJets: strong ? ("strong" as const) : ("weak" as const) } : {}) });
   return { toTarget: p.toTarget, toAttackerOnHit: p.toAttackerOnHit, toAttackerOnMiss: p.toAttackerOnMiss };
 }
 
@@ -394,6 +403,8 @@ export interface AttackRecord {
   heat?: number;
   /** Damage the attacker takes (Charge, Death from Above). */
   attackerDamage?: number;
+  /** The attacker's FLK damage at this range: a single-roll weapon attack that misses by 2 or less still deals it to a flak target (ASCE p. 78). */
+  flak?: number;
   /** Why there is no attack, in our words. */
   reason?: string;
 }
@@ -415,6 +426,13 @@ export function attackLine(game: AcesGame, r: AttackRecord): string {
   return `${head}${rolled}${minimal}${rear}: ${r.hit ? ((r.damage ?? 0) > 0 ? `hit for ${String(r.damage)}, staged until the End Phase` : "hit, no damage") : "miss"}.`;
 }
 
+/** A single-roll weapon attack with FLK that missed a flak target by 2 or less (ASCE p. 78). */
+export function nearMissByFlak(r: AttackRecord, target: Pick<GameUnit, "card" | "play"> | undefined): boolean {
+  if (r.kind !== "weapon" || r.rolls !== undefined || r.hit === true || (r.flak ?? 0) <= 0 || r.tn === undefined || r.roll === undefined) return false;
+  if (target === undefined || !flakTarget(target)) return false;
+  return r.tn <= AS_HIT_LIMITS.autoMiss && r.tn - (r.roll + (r.pip === true ? 1 : 0)) <= 2;
+}
+
 /**
  * Records an attack: the damage is staged on the target (a natural 12 or an Anti-'Mech hit calls for a critical check at the End
  * Phase, ASCE p. 50), the attacker is marked done, an Edge pip is counted, and an attacker with a deck cycles its card (p. 19).
@@ -423,14 +441,17 @@ export function attackLine(game: AcesGame, r: AttackRecord): string {
 export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   // The Edge pip is spent now, with the attack, not before the roll (Aces p. 24).
   const game = r.pip === true ? addPip(start, r.attackerId) : start;
-  const rawDelivered = r.rolls !== undefined ? (r.successes ?? 0) > 0 : r.hit === true;
-  let damage = rawDelivered ? Math.max(0, r.damage ?? 0) : 0;
   const attacker = [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === r.attackerId);
   const targetUnit = [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === r.targetId);
+  const hitOnRoll = r.rolls !== undefined ? (r.successes ?? 0) > 0 : r.hit === true;
+  const flakHit = !hitOnRoll && nearMissByFlak(r, targetUnit);
+  const rawDelivered = hitOnRoll || flakHit;
+  let damage = flakHit ? (r.flak ?? 0) : rawDelivered ? Math.max(0, r.damage ?? 0) : 0;
   const combat = combatOf(game);
   let pntSpent = 0;
   let pntEliminated = false;
   const lines: GameLogLine[] = [];
+  if (flakHit && targetUnit) lines.push(logLine(game, `Flak: the miss is by 2 or less, so ${targetUnit.name} still takes ${String(damage)}.`, asceCite(78)));
   if (rawDelivered && damage > 0 && attacker && targetUnit && (r.kind === "weapon" || r.kind === "indirect") && isMissileAttacker(attacker.card) && !targetUnit.play.shutdown) {
     const rating = pointDefensePoints(targetUnit.card);
     const used = combat.pntUsed?.[targetUnit.id] ?? 0;
@@ -484,7 +505,7 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     lines.push(logLine(game, `${targetUnit.name} carries ${rider.name}: 1D6 ${String(die)}, ${die >= 5 ? `the battle armor takes ${String(riderDamage)}${damage > 0 ? `, ${String(damage)} more goes on to the carrier` : ""}` : "the carrier takes the damage"}.`, asceCite(49)));
   }
   const stageOn = (u: GameUnit): GameUnit => {
-    const heat = delivered && r.kind === "weapon" ? Math.max(0, r.heat ?? 0) : 0;
+    const heat = delivered && !flakHit && r.kind === "weapon" ? Math.max(0, r.heat ?? 0) : 0;
     if (u.id === r.targetId && delivered && (damage > 0 || heat > 0)) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck && riderDamage === 0 ? { critCheck: true } : {}), ...(heat > 0 ? { heat } : {}) }] } };
     if (rider && u.id === rider.id && riderDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: riderDamage, ...(critCheck ? { critCheck: true } : {}) }] } };
     if (u.id === r.attackerId && attackerDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: attackerDamage }] } };

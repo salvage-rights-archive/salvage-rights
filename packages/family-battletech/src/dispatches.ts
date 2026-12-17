@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "Aces: physical attacks, myomers and flak",
+    text: "The attack form now stops physical attacks the book forbids: nothing from a unit in the air, Charge and Death from Above only on a target that has moved, and no infantry swarming a VTOL in flight. TSM, Industrial TSM and prototype TSM add their punch, and Industrial TSM pays its +2 to hit. Flak units now hurt aircraft on a near miss.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
+    title: "Alpha Strike table: flight, water and aerospace damage",
+    text: "VTOLs and WiGEs can take off and land, and a forced landing on bad ground crashes them. Units can sit partly or fully under water, with hull breach checks and the risk of sinking. Fighters and DropShips now roll on their own critical hit tables from ASCE p. 187, so fuel, thrusters, crew and docking collars all count.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "Alpha Strike table: Initiative and Hull Down",
     text: "Roll or type both sides' Initiative and the table tells you who moves first and how many at a time when the numbers are uneven. Units can go hull down, and the sheet shows what they fire with while they are.",
