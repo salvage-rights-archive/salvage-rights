@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import { AS_SCAS } from "../../data/as-abilities";
+import { AS_AUGMENTATIONS, AS_COMPANION_OPTIONS, AS_QUIRKS } from "../../data/as-companion";
+import type { CompanionNote } from "../../data/as-companion";
 import { AS_SCA_INFO } from "../../data/as-sca-info";
 import { offersOptional } from "../../rules/as-aids";
 import { calculatorsFor } from "../../rules/as-battlefield";
@@ -50,6 +52,25 @@ function Field({ calc, field, value, set }: { calc: Calculator; field: CalcField
     </div>
   );
 }
+
+/** A closed list of rules that need no sum, each with its page in the Companion. */
+function Notes({ title, list, extra }: { title: string; list: readonly CompanionNote[]; extra?: (note: CompanionNote) => string }) {
+  return (
+    <details>
+      <summary>{title}</summary>
+      <ul>
+        {list.map((n) => (
+          <li key={n.id}>
+            <strong>{`${n.name}${extra ? extra(n) : ""}, p. ${String(n.page)}`}</strong>
+            {`: ${n.text}`}
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+const QUIRK_COST = new Map(AS_QUIRKS.map((q) => [q.id, typeof q.cost === "number" && q.cost > 0 ? `+${String(q.cost)}` : String(q.cost)]));
 
 /** One calculator, closed until it is wanted. */
 function CalculatorCard({ calc }: { calc: Calculator }) {
@@ -111,6 +132,16 @@ export default function AsBattlefieldPage() {
           </section>
         );
       })}
+      {optional && (
+        <section className="bt-section" aria-labelledby="as-battlefield-companion">
+          <h2 id="as-battlefield-companion">Design quirks and other options</h2>
+          <p className="bt-hint">From the Alpha Strike Companion, with its errata v1.6, in our words. Every unit of a model has the same quirks. Balance a good quirk with bad ones worth as many points or more. The quirks that change a roll are also under Attack options.</p>
+          <Notes title="Good design quirks" list={AS_QUIRKS.filter((q) => q.bad !== true)} extra={(n) => ` (${QUIRK_COST.get(n.id) ?? ""})`} />
+          <Notes title="Bad design quirks" list={AS_QUIRKS.filter((q) => q.bad === true)} extra={(n) => ` (${QUIRK_COST.get(n.id) ?? ""})`} />
+          <Notes title="Augmented warriors" list={AS_AUGMENTATIONS} />
+          <Notes title="Other options and unit types" list={AS_COMPANION_OPTIONS} />
+        </section>
+      )}
       <section className="bt-section" aria-labelledby="as-battlefield-commands">
         <h2 id="as-battlefield-commands">Special command abilities</h2>
         <p className="bt-hint">What each ability of a force does, in our words, with its page in the Commander's Edition. Choose them on the force's own page.</p>
