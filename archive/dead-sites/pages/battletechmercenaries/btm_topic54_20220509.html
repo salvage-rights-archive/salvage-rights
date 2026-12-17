@@ -1,0 +1,2451 @@
+		<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Battletech-Mercenaries -> Lc-lc-01-sd-cd Lyran Commonwealth Cadre Duty</title>
+   <style type='text/css'>
+		/*----------------------------------------------- *
+   LAND OF A BILLION LIGHTS SKIN
+  -----------------------------------------------
+   CODED BY THISBE OF THE RPG DIRECTORY
+  ----------------------------------------------- */
+
+html { overflow-x: auto; }
+form { display: inline; }
+
+/*----------------------------------------------- *
+   BODY AND TABLE STYLES
+  -----------------------------------------------*/
+
+body {
+ font: normal normal normal 12px 'Open Sans', sans-serif;
+ color: #ccc;
+ background-color: #010101;
+ background-image: url(https://cdna.artstation.com/p/assets/images/images/022/076/002/large/mujia-liao-muj-dmp-lavaplanet05.jpg);
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ background-position: center;
+ background-size: cover;
+}
+
+table, tr, td {
+ font-family: 'Open Sans', sans-serif;
+ font-size: 1em;
+ color: #ccc;
+}
+
+#wrapper {
+ text-align: left;
+ width: 930px;
+ margin: 50px auto 20px;
+ padding-bottom: 5px;
+}
+
+#innerwrapper {
+ padding: 0;
+ background: rgb(1 1 1 / 50%);
+}
+
+a:link, a:visited, a:active {
+ text-decoration: none;
+ color: #e5d57f;
+ cursor: crosshair;
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+a:hover {
+ color: #9f494d;
+ text-decoration: none;
+ cursor: crosshair;
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+  transition: 1.25s;
+}
+
+/*----------------------------------------------- *
+   BANNER
+  -----------------------------------------------*/
+
+#logostrip { display: none; }
+
+.sp-slideshow { position: relative; margin: 0px; width: 900px; height: 500px;}
+.sp-content { position: relative; width: 100%; height: 100%; overflow: hidden;}
+.sp-parallax-bg { background-size: cover; position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden;}
+.sp-slideshow input { position: absolute; bottom: 15px; left: 50%; width: 9px; height: 9px; z-index: 1001; cursor: pointer; opacity: 0;}
+.sp-slideshow input + label { position: absolute;bottom: 15px;left: 50%;width: 10px;height: 10px;display: block;z-index: 1000;border: 2px solid #fff; -webkit-border-radius: 50%;-moz-border-radius: 50%;border-radius: 50%;-webkit-transition: background-color linear 0.1s;-moz-transition: background-color linear 0.1s;-o-transition: background-color linear 0.1s;-ms-transition: background-color linear 0.1s;transition: background-color linear 0.1s;}
+.sp-slideshow input:checked + label {background-color: #fff;}
+.sp-selector-1, .button-label-1 {margin-left: -36px;}
+.sp-selector-2, .button-label-2 { margin-left: -18px;}
+.sp-selector-4, .button-label-4 {margin-left: 18px;}
+.sp-selector-5, .button-label-5 {margin-left: 36px;}
+.sp-arrow { position: absolute; top: 50%; width: 28px; height: 38px; margin-top: -19px; display: none; opacity: 0.8; cursor: pointer; z-index: 1000; background: transparent url(https://files.jcink.net/uploads/thisbeskins004/arrows.png) no-repeat; transition: opacity linear 0.3s; }
+.sp-arrow:hover{ opacity: 1;}
+.sp-arrow:active{ margin-top: -18px; }
+.sp-selector-1:checked ~ .sp-arrow.sp-a2, .sp-selector-2:checked ~ .sp-arrow.sp-a3, .sp-selector-3:checked ~ .sp-arrow.sp-a4, .sp-selector-4:checked ~ .sp-arrow.sp-a5 { right: 15px; display: block; background-position: top right; }
+.sp-selector-2:checked ~ .sp-arrow.sp-a1, .sp-selector-3:checked ~ .sp-arrow.sp-a2, .sp-selector-4:checked ~ .sp-arrow.sp-a3, .sp-selector-5:checked ~ .sp-arrow.sp-a4 { left: 15px; display: block; background-position: top left;}
+.sp-slideshow input:checked ~ .sp-content { transition: background-position linear 0.6s, background-color linear 0.8s;}
+.sp-slideshow input:checked ~ .sp-content .sp-parallax-bg { transition: background-position linear 0.7s;}
+input.sp-selector-1:checked ~ .sp-content { background-position: 0 0; }
+input.sp-selector-2:checked ~ .sp-content { background-position: -100px 0;}
+input.sp-selector-3:checked ~ .sp-content { background-position: -200px 0;}
+input.sp-selector-4:checked ~ .sp-content { background-position: -300px 0;}
+input.sp-selector-5:checked ~ .sp-content { background-position: -400px 0;}
+input.sp-selector-1:checked ~ .sp-content .sp-parallax-bg {  background-position: 0 0;}
+input.sp-selector-2:checked ~ .sp-content .sp-parallax-bg { background-position: -200px 0;}
+input.sp-selector-3:checked ~ .sp-content .sp-parallax-bg { background-position: -400px 0;}
+input.sp-selector-4:checked ~ .sp-content .sp-parallax-bg { background-position: -600px 0;}
+input.sp-selector-5:checked ~ .sp-content .sp-parallax-bg { background-position: -800px 0;}
+.sp-slider { position: relative; left: 0; width: 500%; height: 100%; list-style: none; margin: 0; padding: 0; transition: left ease-in 0.8s; }
+.sp-slider > li { color: #fff; width: 20%; box-sizing: border-box; height: 100%; padding: 0 60px; float: left; text-align: center; opacity: 0.4; transition: opacity ease-in 0.4s 0.8s; }
+.sp-slider > li img{ box-sizing: border-box; margin: 0 auto; max-height: 100%; max-width: 100%;}
+input.sp-selector-1:checked ~ .sp-content .sp-slider {left: 0;}
+input.sp-selector-2:checked ~ .sp-content .sp-slider {left: -100%;}
+input.sp-selector-3:checked ~ .sp-content .sp-slider {left: -200%;}
+input.sp-selector-4:checked ~ .sp-content .sp-slider {left: -300%;}
+input.sp-selector-5:checked ~ .sp-content .sp-slider {left: -400%;}
+input.sp-selector-1:checked ~ .sp-content .sp-slider > li:first-child, input.sp-selector-2:checked ~ .sp-content .sp-slider > li:nth-child(2), input.sp-selector-3:checked ~ .sp-content .sp-slider > li:nth-child(3), input.sp-selector-4:checked ~ .sp-content .sp-slider > li:nth-child(4), input.sp-selector-5:checked ~ .sp-content .sp-slider > li:nth-child(5){  opacity: 1;}
+
+.lbl-slide1-cont {
+ width: 900px;
+ height: 500px;
+ margin: 0;
+ position: relative;
+}
+
+.lbl-slide1-sub {
+ width: 900px;
+ height: 500px;
+ margin: 0;
+ text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+
+ opacity: 1;
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-slide1-name { 
+ font: normal normal 7em/50% 'earth_orbiterregular', sans-serif;  
+ opacity: 1; 
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-slide1-cont:hover .lbl-slide1-name {
+ opacity: 0;
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-slide1-dtls {
+ width: 900px;
+ height: 500px;
+ margin: 0;
+ opacity: 0;
+ position: absolute;
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-slide1-cont:hover .lbl-slide1-dtls {
+ opacity: 1;
+ -webkit-transition: 1.25s;
+ -mos-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-slide1-title { font: normal normal 2em/100% 'earth_orbiterregular', sans-serif; }
+
+.lbl-slide1-welcome {
+ width: 325px;
+ height: 300px;
+ padding: 10px;
+ position: absolute;
+ margin: 75px 0 0 100px;
+ background: rgba(204, 204, 204, .1);
+ overflow: auto;
+ text-shadow: 2px 1px #9f494d;
+ text-align: left;
+}
+
+.lbl-slide1-staff {
+ width: 400px;
+ height: 200px;
+ position: absolute;
+ margin: 75px 0 0 450px;
+}
+
+.lbl-slide1-staff img {
+ border: 1px solid rgba(238, 238, 238, .15);
+ padding: 5px;
+ margin: 0 7px;
+}
+
+.lbl-slide1-updates {
+ width: 375px;
+ height: 95px;
+ padding: 10px;
+ position: absolute;
+ margin: 283px 0 0 450px;
+ overflow: auto;
+ background: rgba(204, 204, 204, .1);
+ text-align: left;
+}
+
+.lbl-slide2 {
+ width: 900px;
+ height: 500px;
+ margin: 0;
+ position: relative;
+}
+
+.lbl-slide2-chars {
+ width: 360px;
+ height: 300px;
+ margin: 145px 0 200px 90px;
+ position: absolute;
+}
+
+.lbl-slide2-chars img {
+ border: 1px solid rgba(238, 238, 238, .15);
+ padding: 5px;
+ margin: 0 7px;
+}
+
+.lbl-slide2-links {
+ width: 360px;
+ height: 210px;
+ margin: 145px 0 100px 450px;
+ position: absolute;
+}
+
+.lbl-slide2-linkstbl {
+ width: 100%;
+ height: 100%;
+ margin: -3px 0 0 0;
+ text-align: center;
+}
+
+.lbl-slide2-linkstbl td {
+ border: 1px solid rgba(238, 238, 238, .15);
+ background: rgba(204, 204, 204, .1);
+}
+
+.lbl-slide2-linkstbl td a {
+ display: block;
+ padding: 20px 0;
+}
+
+.lbl-slide3 {
+ width: 900px;
+ height: 500px;
+ margin: 0;
+ position: relative;
+}
+
+.lbl-slide4-crdt {
+ width: 900px;
+ height: 500px;
+ margin: 0;
+ position: relative;
+}
+
+.lbl-slide4-crdtbx {
+ width: 480px;
+ height: 245px;
+ padding: 10px;
+ margin: 115px 200px;
+ position: absolute;
+ background: rgba(204, 204, 204, .1);
+ overflow: auto;
+}
+
+/*----------------------------------------------- *
+   SIDEBAR AND USERLINKS - BY MERC @ MERC'S COOKIES
+  -----------------------------------------------*/
+#submenu { display: none; }
+#navi br { display: none; }
+#userlinks { display: none; }
+
+#navstrip {
+ text-transform: uppercase;
+ height: 45px;
+ display: flex;
+ align-items: center;
+}
+
+.navholder {
+ width: 40%;
+ height: 100%;
+ top: 0;
+ left: 0;
+ float: left;
+}
+
+.icons {
+ width: 38px;
+ height: 38px;
+ margin: 10px 0 0 15px;
+ background: rgba(204, 204, 204, .1);
+ float: right;
+ font-size: 2em;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.mcp-0, .acp-0, .m-2 { display: none; }
+.g-2 { display: block !important; }
+
+.new-alerts {color: #9f494d}
+.new-alerts.alerts-0 {color: #e5d57f} 
+
+.new-message {color: #9f494d}
+.new-message.message-0 {color: #e5d57f} 
+
+.userlinks {
+ width: 50px;
+ top: 0;
+ right: 0;
+ padding: 0 10px 0 0;
+ float: right;
+ text-align: right;
+}
+
+.lbl-infobox {
+ width: 170px;
+ height: auto;
+ margin: 15px auto 10px;
+ background: rgba(204, 204, 204, .1);
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ padding: 5px;
+ color: #ccc;
+ text-align: justify;
+ font-size: .9em;
+ text-transform: uppercase;
+ line-height: 125%;
+}
+
+.lbl-chatbox {
+ width: 350px;
+ height: auto;
+ margin: 0 auto 10px;
+ background: rgba(204, 204, 204, .1);
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+}
+
+.lbl-memlinks {
+ width: 190px;
+ height: 100%;
+ text-align: center;
+ margin: 15px 5px 0;
+ font-size: .9em;
+ text-transform: uppercase;
+ line-height: 175%;
+}
+
+.lbl-avatar {
+ width: 50px;
+ height: 80px;
+ margin: 5px 70px 10px;
+ float: left;
+ background: rgba(204, 204, 204, .1);
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+}
+
+.lbl-avatarrsz { width: 50px; overflow: hidden; display: block; }
+.lbl-avatarrsz img { width: 50px; height: auto;}
+
+.lbl-username {
+ width: 180px;
+ height: auto;
+ font: normal normal 1.75em 'earth_orbiterregular', sans-serif;
+ display: table;
+ float: left;
+ margin: 0;
+ padding: 5px;
+}
+
+#main {
+ position: absolute;
+ top: 0;
+ left: 200px;
+ right: 0;
+ bottom: 0;
+}
+
+#content { padding: 0; }
+
+#top {
+ position: fixed;
+ width: 100%;
+ height: 45px;
+ text-transform: uppercase;
+ color: #fff;
+ left: 0px;
+ z-index: 5;
+}
+
+#top:after {
+ content: '';
+ display: table;
+ clear: both;
+}
+
+.burger {
+ float: left;
+ width: 45px;
+ height: 45px;
+ text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 2em;
+}
+
+#push-menu {
+ position: fixed;
+ top: 45px;
+ left: 0;
+ width: 200px;
+ height: 100%;
+}
+
+.pushed-cbox {
+ width: 180px;
+ margin: auto;
+ margin-top: 10px;
+}
+
+.small-menu #main { left: 0; }
+.small-menu #push-menu { left: -210px; }
+#main, #push-menu { transition: all 0.15s linear; }
+
+#main, #push-menu { 
+ -webkit-transition: all 0.15s linear;
+ -mos-transition: all 0.15s linear;
+ -o-transition: all 0.15s linear;
+ transition:all 0.15s linear;}
+
+
+/*----------------------------------------------- *
+   MY CONTROL STYLES
+  -----------------------------------------------*/
+
+#ucpmenu { line-height: 150%; width: 22%; }
+#ucpmenu p { padding: 2px 5px 6px 9px; margin: 0; }
+#ucpcontent { line-height: 150%; width: auto; }
+#ucpcontent p { padding: 10px; margin: 0; }
+
+/*----------------------------------------------- *
+   CALENDAR STYLING
+  -----------------------------------------------*/
+
+.caldate {
+ text-align: right;
+ font-size: 1em;
+ color: #ccc;
+ padding: 4px;
+ margin: 0;
+}
+
+#calendarname {
+ font-size: 2em;
+ font-weight: bold;
+ text-transform: uppercase;
+}
+
+#calendarname .button-large {
+ color: #e5d57f;
+ font-size: 1em;
+}
+
+#padandcenter {
+ margin: 0 auto;
+ text-align: center;
+ padding: 14px 0;
+}
+
+#calendar .maintitle {
+ position: relative;
+ font-size: 2em;
+ padding: 10px 0 10px 10px;
+ font-family: 'earth_orbiterregular';
+ color: #ccc;
+ letter-spacing: -2px;
+}
+
+/*----------------------------------------------- *
+   TOPIC VIEW STYLES
+  -----------------------------------------------*/
+
+.activeuserstrip {
+ padding: 6px;
+ text-transform: uppercase;
+ rgba(204, 204, 204, .25)
+}
+
+.normalname, .unreg {display: none}
+
+.post1 {
+ background: rgba(204, 204, 204, 0.75);
+ padding: 10px;
+ color: #181818;
+}
+
+.post2 {
+ background: rgba(204, 204, 204, 0.75);
+ padding: 10px;
+ color: #181818;
+}
+
+.postdetails { font-size: 1em; }
+
+.postcolor {
+ font-size: 1.1em;
+ line-height: 160%;
+ padding: 20px;
+ text-align: justify;
+}
+
+table#posting-form tr#enter-your-post td.pformright textarea.textinput {
+  background: rgba(204, 204, 204, .5);
+  color: black;
+}
+
+.signature {
+ font-size: 1em;
+ color: #181818;
+}
+
+.postlinksbar {
+ background: rgba(204, 204, 204, .1);
+ padding: 1px;
+ margin-top: 1px;
+ font-size: .9em;
+ text-transform: uppercase;
+ text-align: center;
+}
+
+.quick-edit textarea.textinput {
+ width: 99%;
+ border: 1px solid rgba(238, 238, 238, .15);
+ padding: 5px;
+ color: #181818;
+ background: rgba(238, 238, 238, .15);
+ min-height: 400px;
+ font-size: 1em;
+}
+
+.quick-edit .buttons a {
+ color: #e5d57f;
+ font-size: 1em;
+ font-weight: bold;
+ margin: 3px;
+ padding: 2px 6px;
+ text-decoration: none;
+ border: none;
+ text-transform: uppercase;
+ background: rgba(204, 204, 204, .1);
+}
+
+/*----------------------------------------------- *
+   PAGINATION
+  -----------------------------------------------*/
+
+.pagination .pagination_current,
+.pagination a { padding: 2px 5px; }
+
+.pagination a:link,
+.pagination a:visited,
+.pagination a:active {
+ padding: 1px 6px;
+ color: #9f494d;
+ text-decoration: none;
+ font-weight: bold;
+ font-size: 1.5em;
+}
+
+.pagination a:hover {
+ background: #ccc;
+ text-decoration: none;
+ color: #e5d57f;
+}
+
+.pagination .pagination_current {
+ padding: 0 6px 3px;
+ color: #e5d57f;
+ font-weight: bold;
+ font-size: 1.5em;
+}
+
+.pagination_first,
+.pagination_last,
+.pagination_page {} .pagination_pagetxt {
+ display: none;
+}
+
+/*----------------------------------------------- *
+   GLOBAL GENERAL TABLE/DIV ROW STYLES
+  -----------------------------------------------*/
+
+.row1, .row3, .row4, .row2 { padding: 5px; text-transform: uppercase; }
+#boardstats .row2 { text-align: center; }
+.darkrow1 { background: #e5d57f; color: #ccc; }
+.darkrow2 { background: #e5d57f; color: #ccc; }
+td.darkrow2 { display: none; }
+.darkrow3 { background: rgba(204, 204, 204, .15); color: #ccc; padding: 3px; }
+.hlight { background: rgba(204, 204, 204, .15); }
+.dlight { background: rgba(204, 204, 204, .15); }
+
+/*----------------------------------------------- *
+   TOP TABLE BARS AND GRADIENT HOLDERS
+  -----------------------------------------------*/
+
+.maintitle {
+ position: relative;
+ font-size: 3em;
+ padding: 10px 0 10px 10px;
+ font-family: 'earth_orbiterregular';
+ color: #ccc;
+ letter-spacing: -2px;
+}
+
+.maintitle a:link,
+.maintitle a:visited,
+.maintitle a:active {
+ color: #ccc;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.maintitle a:hover {
+ text-decoration: none;
+ color: #9f494d;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-ctgryhdr {
+ position: relative;
+ background: transparent;
+ font-size: 5em;
+ padding: 20px;
+ font-family: 'earth_orbiterregular';
+ color: #ccc;
+ text-align: center;
+ letter-spacing: 1px;
+}
+
+.lbl-ctgryhdr a:link,
+.lbl-ctgryhdr a:visited,
+.lbl-ctgryhdr a:active {
+ background: transparent;
+ padding: 0 15px;
+ position: relative;
+ z-index: 1;
+ color: #CCC;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-ctgryhdr a:hover {
+ text-decoration: none;
+ color: #e5d57f;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-ctgryhdr:before {
+ background: #ccc;
+ content: "";
+ display: block;
+ height: 1px;
+ position: absolute;
+ top: 50%;
+ width: 100%;
+ opacity: 0.15;
+}
+.lbl-ctgryhdr:before { left: 0; }
+.bstats-text { display: none; }
+
+.titlemedium {
+ color: #ccc;
+ padding: 2px 6px;
+ margin: 0px;
+ background-color: rgba(204, 204, 204, .1);
+ text-transform: uppercase;
+}
+
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { 
+ text-decoration: none; 
+ color: #ccc; 
+}
+
+/*----------------------------------------------- *
+   TABLES AND DIV BORDERS
+  -----------------------------------------------*/
+
+.tableborder { padding: 0; margin: 0; }
+.tablefill { background: rgba(204, 204, 204, .25); border: 1px solid rgba(238, 238, 238, .25); padding: 6px; }
+.tablepad { background: rgba(204, 204, 204, .15); padding: 6px; }
+.tablebasic { width: 100%; padding: 0; margin: 0; border: 0; }
+.plainborder { border: 1px solid rgba(238, 238, 238, .25); background: solid rgba(204, 204, 204, .25); }
+
+/*----------------------------------------------- *
+   FORMATTED QUOTE AND CODE BOXES - BASE BY BLACK @ CODE
+  -----------------------------------------------*/
+
+.QUOTE-WRAP b, .CODE-WRAP b {
+ font-size: 3em;
+ padding: 10px 0 10px 10px;
+ font-family: 'earth_orbiterregular';
+ letter-spacing: -2px;
+ width: 100%;
+ float: left;
+ text-align: center;
+ color: #e5d57f;
+}
+
+.QUOTE {
+ color: #181818;
+ border: 1px solid rgba(238, 238, 238, .15);
+ padding: 10px;
+ margin-top: 2px;
+ text-align: center;
+ font-style: italic;
+}
+
+.CODE {
+ font-family: Courier, Courier New, Verdana, Arial;
+ color: #181818;
+ padding: 10px;
+ border: 1px solid rgba(238, 238, 238, .15);
+ margin-top: 2px;
+}
+
+.nuq-select {
+ font-style: italic;
+ font-weight: normal;
+ cursor: pointer;
+ color: #181818;
+}
+
+.nuq-collapse {
+ float: right;
+ padding-right: 20px;
+ font-size: 30px;
+ font-weight: normal;
+ cursor: pointer;
+ color: #181818;
+}
+
+.nulapsed tr:last-of-type div { height: 0px; overflow: hidden; }
+.nuq-collapse::after { content: "-"; }
+.nulapsed .nuq-collapse::after { content: "+" !important; }
+
+/*----------------------------------------------- *
+   INPUT BUTTONS
+  -----------------------------------------------*/
+
+.button-large {
+ padding: 5px 12px;
+ text-align: center;
+ margin: 0px 5px 0px 5px;
+ color: #ccc;
+ font-family: 'earth_orbiterregular';
+ min-width: 75px;
+ font-size: 1.5em;
+ display: inline-block;
+}
+
+.button-small {
+ color: #e5d57f;
+ font-size: 1em;
+ margin: 3px;
+ padding: 4px 7px;
+ text-decoration: none;
+ min-width: 50px;
+ max-width: 80px;
+}
+
+.darkrow3.post-buttons-bottom { background: transparent; }
+.post-buttons-top { margin-top: 3px; }
+
+.button-large.closed {
+ padding: 7px 12px;
+ text-align: center;
+ margin: 0 5px;
+ color: #9f494d;
+ font-weight: bold;
+}
+
+.forminput,
+.codebuttons,
+.textinput,
+.radiobutton,
+.checkbox {
+ background: rgba(204, 204, 204, .1);
+ border: 1px solid rgba(238, 238, 238, .15);
+ color: rgb(204, 204, 204);
+ font-family: 'Open Sans', sans-serif;
+ font-size: 1em;
+ padding: 2px;
+  vertical-align: middle;
+}
+
+#code-buttons .row1 {
+  background: transparent;
+  color: #ccc;
+}
+
+input[type=submit],
+input[type=button],
+input[type=reset] {
+ color: #e5d57f;
+ font-size: 1em;
+ font-weight: bold;
+ margin: 3px;
+ padding: 2px 6px;
+ text-decoration: none;
+ border: none;
+ text-transform: uppercase;
+}
+.codebuttons { font-size: 1em; }
+
+/*----------------------------------------------- *
+   FORM TABLE CELL STYLES
+  -----------------------------------------------*/
+
+.pformstrip {
+ color: #ccc;
+ padding: 2px 5px;
+ text-transform: uppercase;
+ margin-top: 1px;
+ background: rgba(204, 204, 204, .1);
+}
+
+.pformleft {
+ background: rgba(204, 204, 204, .1);
+ padding: 6px;
+ margin-top: 1px;
+ width: 25%;
+ border-top: 1px solid rgba(238, 238, 238, .15);
+ border-right: 1px solid rgba(238, 238, 238, .15);
+}
+
+.pformleftw {
+ background: rgba(204, 204, 204, .1);
+ padding: 6px;
+ margin-top: 1px;
+ width: 40%;
+ border-top: 1px solid rgba(238, 238, 238, .15);
+ border-right: 1px solid rgba(238, 238, 238, .15);
+}
+
+.pformright {
+ background: rgba(204, 204, 204, .1);
+ padding: 6px;
+ margin-top: 1px;
+ border-top: 1px solid rgba(238, 238, 238, .15);
+}
+
+/*----------------------------------------------- *
+   MISCELLANEOUS
+  -----------------------------------------------*/
+/* image tag styles */
+img { vertical-align: middle; border: 0 }
+img.attach { border: 2px outset #e5d57f; padding: 2px }
+
+/* Forum Descriptions */
+.desc { font-size: 1em; color: #ccc; }
+
+/* Edited by text */
+.edit { font-size: .9em }
+
+/* Topic Macros */
+.wrapmini {
+ float: left;
+ text-transform: uppercase;
+ font-size: .9em;
+ letter-spacing: 0.5px;
+}
+
+/* Warning CSS */
+.warngood { color: green }
+.warnbad { color: red }
+
+/* Skin selector dropdown */
+#skin_selector {
+ margin: 10px 0;
+ text-align: center;
+}
+
+#skin_selector select.forminput {
+ background: rgba(204, 204, 204, .1);
+ border: 1px solid rgba(238, 238, 238, .15);
+ color: #f7f7f7;
+ font-family: 'Open Sans', sans-serif;
+ font-size: 1em;
+ padding: 2px;
+ vertical-align: middle;
+}
+
+#delcookiesrow,
+#mark-as-read-subto { display: none; }
+
+/* Latest news area */
+.newstext { display: none; }
+
+/* Highlighted text in search */
+.searchlite {
+ color: #e5d57f;
+ font-weight: bold;
+ background-color: #9f494d;
+}
+
+#subaccounts_menu .forminput { color: #f7f7f7 }
+
+/* Mobile-specific Styles */
+
+#mobile { background-color: #010101; }
+#mobile input[type="submit"], input[type="button"], input[type="reset"] {color: #f7f7f7 }
+#mobile .postcolor { text-transform: none }
+#mobile {background-size: cover;}
+
+/*----------------------------------------------- *
+   COPYRIGHT - DO NOT REMOVE!
+  -----------------------------------------------*/
+
+.copyright {
+ font-size: .9em;
+ line-height: 1em;
+ letter-spacing: 2px;
+}
+
+.thisbe-credit {
+ font-family: 'earth_orbiterregular';
+ text-align: center;
+ font-size: 2.5em;
+ padding: 10px 0 0 0;
+}
+
+/*----------------------------------------------- *
+   CUSTOM STATS
+  -----------------------------------------------*/
+
+.lbl-sts-con {
+ width: 900px;
+ height: 235px;
+ margin: auto;
+ position: relative;
+ color: #ccc;
+}
+
+.lbl-sts-welcome {
+ width: 390px;
+ height: 20px;
+ padding: 5px 0 0 0;
+ margin: 0;
+ position: absolute;
+ text-align: center;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+}
+
+.lbl-sts-newest {
+ position: relative;
+ background: transparent;
+ font-size: 3em;
+ padding: 15px 0;
+ font-family: 'earth_orbiterregular';
+ color: #eee;
+ text-align: center;
+ letter-spacing: 1px;
+ width: 390px;
+ height: 35px;
+ margin: 20px 0 0 0;
+ position: absolute;
+}
+
+.lbl-sts-newest a:link,
+.lbl-sts-newest a:visited,
+.lbl-sts-newest a:active {
+ background: transparent;
+ padding: 0 15px;
+ position: relative;
+ z-index: 1;
+ color: #eee;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-sts-newest a:hover {
+  text-decoration: none;
+ color: #e5d57f;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-sts-newest:before {
+ background: #eee;
+ content: "";
+ display: block;
+ height: 1px;
+ position: absolute;
+ top: 50%;
+ width: 100%;
+ opacity: 0.15;
+}
+.lbl-sts-newest:before { left: 0; }
+
+.lbl-sts-users {
+ width: 400px;
+ height: 20px;
+ margin: 85px 0 0 0;
+ padding: 5px 0 0 5px;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ box-sizing: border-box;
+}
+
+.lbl-sts-memposts {
+ width: 395px;
+ height: 20px;
+ margin: 110px 0 0 0;
+ padding: 5px 0 0 0;
+ text-align: right;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+}
+
+.lbl-sts-onlinenow {
+ width: 375px;
+ height: 78px;
+ margin: 140px 0 0 5px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ position: absolute;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+
+.lbl-sts-links {
+ width: 45px;
+ height: 235px;
+ margin: 1px 0 0 400px;
+ position: absolute;
+}
+
+.lbl-sts-icons {
+  width: 33px;
+ height: 33px;
+ margin: 6px 5px;
+ background: rgba(204, 204, 204, .1);
+ float: right;
+ font-size: 1.75em;
+ text-align: center;
+ display: table;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+}
+
+.lbl-sts-lstnlnhd {
+ width: 137px;
+ height: 34px;
+ margin: 202px 0 0 450px;
+ position: absolute;
+ font-family: 'earth_orbiterregular';
+ font-size: 1.25em;
+ text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.lbl-sts-lastonline {
+ width: 118px;
+ height: 178px;
+ margin: 7px 0 0 453px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ position: absolute;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+
+.lbl-sts-affcon {
+ width: 315px;
+ height: 235px;
+ margin: 2px 0 0 585px;
+ position: absolute;
+}
+
+.lbl-sts-affcon img {
+ border: 1px solid rgba(238, 238, 238, .15);
+ padding: 5px;
+ margin: 0 0 5px 5px;
+ float: right;
+}
+
+
+/*----------------------------------------------- *
+   CUSTOM INDEX
+  -----------------------------------------------*/
+
+.lbl-idx-con {
+ width: 900px;
+ height: 115px;
+ margin: 0 auto 5px;
+ position: relative;
+ color: #ccc;
+}
+
+.lbl-idx-desc {
+ width: 330px;
+ height: 65px;
+ margin: 5px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ position: absolute;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+
+.lbl-idx-top {
+ width: 100px;
+ height: 30px;
+ margin: 5px 0 0 360px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+.lbl-idx-rep {
+ width: 100px;
+ height: 30px;
+ margin: 50px 0 0 360px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+
+.lbl-idx-marker {
+ width: 80px;
+ height: 80px;
+ margin: 5px 0 0 469px;
+ position: absolute;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+}
+
+.lbl-idx-title {
+ width: 330px;
+ height: 20px;
+ margin: 0 0 0 550px;
+ font-size: 2em;
+ display: table;
+ padding: 10px;
+ font-family: 'earth_orbiterregular';
+ letter-spacing: 1px;
+ position: absolute;
+ _position: relative;
+}
+
+.lbl-idx-title a:link,
+.lbl-idx-title a:visited,
+.lbl-idx-title a:active {
+ background: transparent;
+ padding: 0 5px;
+ position: relative;
+ z-index: 1;
+ color: #eee;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-idx-title a:hover {
+ text-decoration: none;
+ color: #e5d57f;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-idx-title:before {
+ background: #eee;
+ content: "";
+ display: block;
+ height: 1px;
+ position: absolute;
+ top: 50%;
+ width: 100%;
+ opacity: 0.15;
+}
+
+.lbl-idx-title:before { left: 0; }
+
+.lbl-idx-act {
+ width: 350px;
+ height: 30px;
+ margin: 55px 0 0 550px;
+ text-align: right;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ position: absolute;
+}
+
+.lbl-idx-act a { color: #e5d57f; }
+.lbl-idx-act a:hover { color: #9f494d; }
+
+.lbl-idx-sub {
+ width: 900px;
+ height: 22px;
+ margin: 93px 0 0 50px;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ text-align: center;
+ position: absolute;
+}
+
+.lbl-idx-sub a { color: #e5d57f; }
+.lbl-idx-sub a:hover { color: #9f494d; }
+
+/*----------------------------------------------- *
+   CUSTOM TOPICS
+  -----------------------------------------------*/
+
+.lbl-tpchdr {
+ position: relative;
+ background: transparent;
+ font-size: 3.5em;
+ padding: 20px;
+ font-family: 'earth_orbiterregular';
+ color: #eee;
+ text-align: center;
+ letter-spacing: 1px;
+}
+
+.lbl-tpchdr a:link,
+.lbl-tpchdr a:visited,
+.lbl-tpchdr a:active {
+ background: transparent;
+ padding: 0 15px;
+ position: relative;
+ z-index: 1;
+ color: #eee;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-tpchdr a:hover {
+ text-decoration: none;
+ color: #e5d57f;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-tpchdr:before {
+ background: #eee;
+ content: "";
+ display: block;
+ height: 1px;
+ position: absolute;
+ top: 50%;
+ width: 100%;
+ opacity: 0.15;
+}
+
+.lbl-tpchdr:before { left: 0; }
+
+.lbl-tpcsrt .darkrow2 {
+ background: transparent;
+ color: #ccc;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ background: rgba(204, 204, 204, .1);
+ margin: 10px 0 0 0;
+}
+
+.lbl-tpc-con {
+ width: 900px;
+ height: 65px;
+ margin: auto;
+ position: relative;
+}
+
+.lbl-tpc-ttl {
+ width: 395px;
+ height: 16px;
+ margin: 0;
+ position: absolute;
+ _position: relative;
+ font-size: 1.5em;
+ padding: 15px 0;
+ font-family: 'earth_orbiterregular';
+ color: #eee;
+ letter-spacing: 1px;
+}
+
+.lbl-tpc-ttl a:link,
+.lbl-tpc-ttl a:visited,
+.lbl-tpc-ttl a:active {
+ background: transparent;
+ padding: 0 15px;
+ position: relative;
+ z-index: 1;
+ color: #eee;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-tpc-ttl a:hover {
+ text-decoration: none;
+ color: #e5d57f;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+
+.lbl-tpc-ttl:before {
+ background: #eee;
+ content: "";
+ display: block;
+ height: 1px;
+ position: absolute;
+ top: 50%;
+ width: 100%;
+ opacity: 0.15;
+}
+
+.lbl-tpc-ttl:before { left: 0; }
+
+.lbl-tpc-lstct {
+ width: 380px;
+ height: 20px;
+ margin: 45px 0 0 0;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+}
+
+.lbl-tpc-vwsrp {
+ width: 100px;
+ height: 54px;
+ margin: 5px 0 0 405px;
+ position: absolute;
+ text-align: center;
+ display: flex;
+ font-size: .9em;
+ line-height: 200%;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+ align-items: center;
+ justify-content: center;
+}
+
+.lbl-tpc-macro {
+ width: 50px;
+ height: 65px;
+ margin: 0 0 0 515px;
+ position: absolute;
+ text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.lbl-tpc-marker {
+ width: 50px;
+ height: 65px;
+ margin: 0 0 0 566px;
+ position: absolute;
+ text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.lbl-tpc-desc {
+ width: 263px;
+ height: 45px;
+ margin: 5px 5px 5px 620px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ position: absolute;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+
+.lbl-tpc-mod {
+ width: 20px;
+ height: 20px;
+ margin: 45px 0 0 378px;
+ position: absolute;
+}
+
+/*----------------------------------------------- *
+  MINI PROFILE
+-------------------------------------------------*/
+
+.lbl-minip {
+   width: 250px;
+   height: 475px;
+   margin: auto;
+   position: relative;
+   text-transform: uppercase;
+   overflow: hidden;
+   color: #e5d57f;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+}
+.lbl-minip-name {
+   width: 250px;
+   height: 75px;
+   margin: 0;
+   position: absolute;
+   display: table;
+   font-family: 'earth_orbiterregular';
+   font-size: 2em;
+   text-align: center;
+}
+.lbl-minip-ava {
+   width: 250px;
+   height: 400px;
+   margin: 75px 0 0 0;
+   background-image: url(http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/default_avatar.png);
+   position: absolute;
+}
+.lbl-minip-field1 {
+   width: 175px;
+   height: 30px;
+   margin: 100px 0 0 -200px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field1 {
+   margin: 100px 0 0 35px;
+   transition: 1s;
+}
+.lbl-minip-field2 {
+   width: 175px;
+   height: 30px;
+   margin: 145px 0 0 275px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field2 {
+   margin: 145px 0 0 35px;
+   transition: 1s;
+}
+.lbl-minip-field3 {
+   width: 175px;
+   height: 30px;
+   margin: 190px 0 0 -200px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field3 {
+   margin: 190px 0 0 35px;
+   transition: 1s;
+}
+.lbl-minip-field4 {
+   width: 175px;
+   height: 30px;
+   margin: 235px 0 0 275px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field4 {
+   margin: 235px 0 0 35px;
+   transition: 1s;
+}
+.lbl-minip-field5 {
+   width: 175px;
+   height: 30px;
+   margin: 280px 0 0 -200px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field5 {
+   margin: 280px 0 0 35px;
+   transition: 1s;
+}
+.lbl-minip-field6 {
+   width: 175px;
+   height: 30px;
+   margin: 325px 0 0 275px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field6 {
+   margin: 325px 0 0 35px;
+   transition: 1s;
+}
+.lbl-minip-field7 {
+   width: 175px;
+   height: 75px;
+   margin: 490px 0 0 35px;
+   position: absolute;
+   display: table;
+   text-align: center;
+   border: 1px solid rgba(238, 238, 238, .15);
+   outline: 1px solid rgba(238, 238, 238, .15);
+   outline-offset: 4px;
+   background: rgb(1 1 1 / 50%);
+   transition: 1s;
+}
+.lbl-minip:hover .lbl-minip-field7 {
+   margin: 370px 0 0 35px;
+   transition: 1s;
+}
+
+.lbl-minip-field7 .lbl-center img {
+    width: 100%;
+    height: 75px;
+    object-fit: cover;
+}
+
+/*----------------------------------------------- *
+   CUSTOM MAIN PROFILE
+  -----------------------------------------------*/
+
+.lbl-center {
+  display: table-cell;
+  vertical-align: middle;
+}
+.lbl-pro-con {
+ width: 980px;
+ height: 512px;
+ margin: 0 auto 20px;
+ position: relative;
+}
+.lbl-pro-img {
+ width: 300px;
+ height: 500px;
+ margin: 5px;
+ position: absolute;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+.lbl-pro-img img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.lbl-pro-name {
+ width: 640px;
+ height: 40px;
+ margin: 0 0 0 316px;
+ position: absolute;
+ _position: relative;
+ font-size: 3.5em;
+ padding: 10px;
+ font-family: 'earth_orbiterregular';
+ color: #eee;
+ text-align: center;
+ letter-spacing: 1px;
+}
+.lbl-pro-name a:link,
+.lbl-pro-name a:visited,
+.lbl-pro-name a:active {
+ background: transparent;
+ padding: 0 15px;
+ position: relative;
+ z-index: 1;
+ color: #eee;
+ text-decoration: none;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+.lbl-pro-name a:hover {
+ text-decoration: none;
+ color: #e5d57f;
+ -webkit-transition: 1.25s;
+ -moz-transition: 1.25s;
+ -o-transition: 1.25s;
+ transition: 1.25s;
+}
+.lbl-pro-name:before {
+ background: #eee;
+ content: "";
+ display: block;
+ height: 1px;
+ position: absolute;
+ top: 50%;
+ width: 100%;
+ opacity: 0.15;
+}
+.lbl-pro-name:before {
+ left: 0;
+}
+.lbl-pro-status {
+ width: 659px;
+ height: 20px;
+ margin: 60px 0 0 316px;
+ position: absolute;
+ text-align: center;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+}
+.lbl-pro-status a {
+ color: #e5d57f;
+}
+.lbl-pro-status a:hover {
+ color: #9f494d;
+}
+.lbl-pro-gifs {
+ width: 671px;
+ height: 87px;
+ margin: 80px 0 0 306px;
+ position: absolute;
+}
+.lbl-pro-gifs img {
+ margin: 5px 0 0 15px;
+ float: left;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+.lbl-pro-gifsrsz {
+ width: 150px;
+ overflow: hidden;
+}
+.lbl-pro-gifsrsz img {
+ width: 150px;
+ height: 75px;
+}
+.lbl-pro-bio {
+ width: 643px;
+ height: 170px;
+ margin: 175px 0 0 320px;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+.lbl-pro-rltnshps {
+ width: 309px;
+ height: 125px;
+ margin: 370px 0 0 320px;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+.lbl-pro-plthks {
+ width: 309px;
+ height: 125px;
+ margin: 370px 0 0 655px;
+ position: absolute;
+ font-size: .9em;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ padding: 5px;
+ overflow: auto;
+ text-align: justify;
+ border: 1px solid rgba(238, 238, 238, .15);
+ outline: 1px solid rgba(238, 238, 238, .15);
+ outline-offset: 4px;
+ background: rgba(204, 204, 204, .1);
+}
+@font-face {
+  font-family: 'earth_orbiterregular';
+  src: url('http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/earthorbiter_webfont.eot');
+  src: url('http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/earthorbiter_webfont.eot?#iefix') format('embedded-opentype'), url('http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/earthorbiter_webfont.woff2') format('woff2'), url('http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/earthorbiter_webfont.woff') format('woff'), url('http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/earthorbiter_webfont.ttf') format('truetype'), url('http://thisbeskins004.b1.jcink.com/uploads/thisbeskins004/earthorbiter_webfont.svg#earth_orbiterregular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/*----------------------------------------------- *
+   FONT KIT
+  -----------------------------------------------*/
+
+@font-face {
+ font-family: 'earth_orbiterregular';
+ src: url('https://files.jcink.net/uploads/thisbeskins004/earthorbiter_webfont.eot');
+ src: url('https://files.jcink.net/uploads/thisbeskins004/earthorbiter_webfont.eot?#iefix') format('embedded-opentype'), url('https://files.jcink.net/uploads/thisbeskins004/earthorbiter_webfont.woff2') format('woff2'), url('https://files.jcink.net/uploads/thisbeskins004/earthorbiter_webfont.woff') format('woff'), url('https://files.jcink.net/uploads/thisbeskins004/earthorbiter_webfont.ttf') format('truetype'), url('https://files.jcink.net/uploads/thisbeskins004/earthorbiter_webfont.svg#earth_orbiterregular') format('svg');
+ font-weight: normal;
+ font-style: normal;
+}
+
+		
+</style>
+     <script type='text/javascript' src='//files.jcink.net/html/jquery-1.7.2.min.js'></script>
+		<script type='text/javascript' src='//files.jcink.net/html/jquery.cookie-1.3.1.js'></script> 		
+		
+<script type='text/javascript' src='//files.jcink.net/html/catcollapse.js'></script>
+<!-- FONTAWESOME SCRIPT -->
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+
+<!-- FAVICON LINK HERE-->
+<link rel="shortcut icon" href="https://files.jcink.net/uploads/thisbeskins004/favicon_moon.ico">
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600" rel="stylesheet"> 
+
+<!-- QUOTE AND CODE SCRIPT -->
+<script src="https://files.jcink.net/uploads/thisbeskins004/quotecode.js"></script>
+
+</head>
+
+<div id='main'>
+  <div id='top'>
+    <div id='push-menu-toggle'>
+      <div class='burger'>
+        <i class="fa fa-bars" aria-hidden="true"></i>
+      </div>
+    </div>
+    <div class="navholder">
+      <div id="navi">
+        <div id='navstrip' align='left'>&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=idx'>Battletech-Mercenaries</a>&nbsp;⛦&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=SC&amp;c=4'>In-Character</a>&nbsp;⛦&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showforum=12'>Contracts</a></div>
+<br />
+<br />
+      </div>
+    </div>
+    <div class="userlinks">
+      <div class="m-2">
+        <div class="icons"><a href="index.php?act=Login&CODE=03&key=880ea6a14ea49e853634fbdc5015a024" title="Log Out"><i class="fa fa-power-off" aria-hidden="true"></i></a></div>
+        <div class="icons"><a href="index.php?act=Search&CODE=getnew" title="View New Posts"><i class="fa fa-eye" aria-hidden="true"></i></a></div>
+        <div class="icons"><a href="index.php?act=UserCP&CODE=alerts" title=" New Alerts"><span class="new-alerts alerts-"><i class="fa fa-exclamation" aria-hidden="true"></i></span></a></div>
+        <div class="icons"><a href="index.php?act=Msg&CODE=01" title=" New Messages"><span class="new-message message-"><i class="fa fa-envelope" aria-hidden="true"></i></span></a></div>
+        <div class="icons"><a href="index.php?act=UserCP" title="My Controls"><i class="fa fa-user" aria-hidden="true"></i></a></div>
+      </div>
+      <div class="g-2" style="display: none;">
+         <div class="icons"><a href="index.php?act=Login&CODE=00" title="Log In"><i class="fa fa-power-off" aria-hidden="true"></i></a></div>
+         <div class="icons"><a href="https://battletechmercenaries.jcink.net/index.php?act=Reg&CODE=00" title="Register"><i class="fa fa-key" aria-hidden="true"></i></a></div>
+      </div>
+    </div>
+  </div>
+  <div id='content'>
+
+<body>
+  <div id="wrapper">
+
+    <div style="width: 900px; height: 500px; background-image: url();"><!-- BANNER IMAGE HERE 900x500 -->
+      <div class="sp-slideshow">
+	<input id="button-1" type="radio" name="radio-set" class="sp-selector-1" checked="checked" />
+	<label for="button-1" class="button-label-1"></label>
+	<input id="button-2" type="radio" name="radio-set" class="sp-selector-2" />
+	<label for="button-2" class="button-label-2"></label>
+	<input id="button-3" type="radio" name="radio-set" class="sp-selector-3" />
+	<label for="button-3" class="button-label-3"></label>
+	<input id="button-4" type="radio" name="radio-set" class="sp-selector-4" />
+	<label for="button-4" class="button-label-4"></label>
+ 
+	<label for="button-1" class="sp-arrow sp-a1"></label>
+	<label for="button-2" class="sp-arrow sp-a2"></label>
+	<label for="button-3" class="sp-arrow sp-a3"></label>
+	<label for="button-4" class="sp-arrow sp-a4"></label>
+ 
+      <div class="sp-content">
+        <div class="sp-parallax-bg"></div>
+          <ul class="sp-slider clearfix">
+
+<li><div style="width: 900px; height: 465px; margin-left: -60px;">
+
+  <div class="lbl-slide1-cont">
+    <div class="lbl-slide1-sub">
+      <div class="lbl-slide1-name">Battletech-Mercenaries<!-- SITE NAME HERE -->
+        <br /><span style="font-size: 20px">Kill the Meat, Save the Metal</span><!-- SITE TAGLINE HERE -->
+      </div> 
+    <div class="lbl-slide1-dtls">
+      <div class="lbl-slide1-welcome">
+        <span class="lbl-slide1-title">Welcome</span><br /><!-- SITE WELCOME MESSAGE HERE. REMEMBER TO USE <P> TAGS. -->
+        Welcome to Battletech-Mercenaries! We are a veteran group of Battletech TTRPG and MechWarrior gaming players who participate in an alternative universe setting that our players influence and create as they roleplay and add with their imaginations.<p>
+We currently have the board set to the day after the Battle for Tukkayid, 3052. Please come and join us in the glorious carnage and strangeness.
+      </div>
+    <div class="lbl-slide1-staff">
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=5" title="Kingston"><img src="https://i.imgur.com/R7Fivjq.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=2" title="Eirfinna"><img src="https://i.imgur.com/DPdAjlD.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=9" title="Vampire"><img src="https://i.imgur.com/K8WpYsG.jpg" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=4" title="McRaven"><img src="https://i.imgur.com/eB0Su1c.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=10" title="Veretax"><img src="https://i.imgur.com/NkauSPN.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=6" title="Saori"><img src="https://i.imgur.com/IKwcbHJ.jpg" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=3" title="Kodiak"><img src="https://i.imgur.com/3s5r5m4.jpg" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showuser=1" title="Director"><img src="https://i.imgur.com/zPA9X1F.png" /></a>
+    </div>
+    <div class="lbl-slide1-updates">
+      <span class="lbl-slide1-title">Site Updates</span><br /><!-- SITE UPDATES HERE. REMEMBER TO USE <P> TAGS. -->
+      Currently, we are in build mode while we prepare for the new host and site to be updated.
+    </div>
+  </div>
+
+</div></li><li><div style="width: 900px; height: 465px; margin-left: -60px;">
+
+  <div class="lbl-slide2">
+    <div class="lbl-slide2-chars">
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=18" title="Aura Wings"><img src="https://via.placehold.com/90" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=22" title="Aurigan Irregulars"><img src="https://i.imgur.com/c6njpxL.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=17" title="Black Talon Phoenixes"><img src="https://i.imgur.com/eB0Su1c.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=19" title="Black Wolf Rangers"><img src="https://i.imgur.com/YlbMczy.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=24" title="Dirty Half Dozens"><img src="https://i.imgur.com/qKCRome.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=23" title="Draugr League"><img src="https://i.imgur.com/sXagEEq.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=26" title="Last Resort"><img src="https://i.imgur.com/5Rj26Uk.png" /></a>
+      <a href="https://battletechmercenaries.jcink.net/index.php?showforum=21" title="Winter Hunters"><img src="https://i.imgur.com/jOlejDv.jpg" /></a>
+    </div>
+  <div class="lbl-slide2-links">
+    <table class="lbl-slide2-linkstbl">
+      <tr>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=20">The Rules</a></td>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=18">How To Profiles</a></td>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=12">How To Discord</a></td>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=5">Introductions</a></td>
+      </tr>
+      <tr>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=6">Join A Unit</a></td>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=9">Make A Character</a></td>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=14">Submit a Contract Transcript</a></td>
+	<td><a href="https://battletechmercenaries.jcink.net/index.php?showtopic=7">Create a Clan or Unit</a></td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+</div></li><li><div style="width: 900px; height: 465px; margin-left: -60px;">
+
+  <div class="lbl-slide2">
+    <p style="color:#e5d57f"><font size="+2">BattleTech Mercenaries' Wall of Honor</font></p><p>
+    The fallen of our brethren who contributed all to the community.<!-- SLIDE THREE CONTENTS HERE -->
+  </div>
+
+</div></li><li><div style="width: 900px; height: 465px; margin-left: -60px;">
+
+  <div class="lbl-slide4-crdt">
+    <div class="lbl-slide4-crdtbx"><span class="lbl-slide1-title">Credits</span><br />
+      Skin by <a href="http://rpg-directory.com/user-15348.html">Thisbe</a> of the RPG Directory. Push Sidebar by <a href="http://mercdoescookies.jcink.net/index.php?showuser=1">Merc</a> @ Merc's Cookies. Carousel Header by Ring Wang of Tympanus. Formatted Quote and Code blocks by <a href="http://jcink.net/index.php?showuser=10702">Dusty</a> of JCINK. Application Template created by <a href="http://cttw.jcink.net/index.php?showuser=160">Merc</a><br /><br />All other contents © to its creator.
+    </div>
+  </div>
+
+</div></li>
+
+          </ul>
+        </div>
+     </div>
+</div>
+
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('index.php?act=buddy&s=492ca928c9708c8639164ca65f0a9de3','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index.php?s=492ca928c9708c8639164ca65f0a9de3&act=chat&pop=1','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+
+Collapse=""
+Expand=""
+
+
+
+//-->
+</script>
+
+<!--IBF.BANNER-->
+<div id='logostrip'>
+  <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;' title='Board Home'><img width='207' height='57'  width='207' height='57' src="style_images/1/spacer.gif" /><!-- You can insert a logo image here in place of the white spacer --></a>
+</div>
+<!-- IE6/Win TABLE FIX -->
+<table  width="100%" cellspacing="6" id="submenu">
+<tr>
+ <td><a href='index.php'>Home</a><!--IBF.RULES--></td>
+
+ <td align="right">
+
+ <img src="https://files.jcink.net/style_images/1/atb_help.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Help'>Help</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_search.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Search&amp;f=12'>Search</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_members.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Members'>Members</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_calendar.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=calendar'>Calendar</a>
+
+   <!--IBF.CHATLINK-->
+   <!--IBF.TSLLINK--> 
+ </td>
+
+
+</tr>
+</table>
+
+<div align='center'>
+
+<div align='center' style='margin-bottom:3px;'><table width='100%'><td class='row4' align='center'>
+		<script type="text/javascript"><!--
+		google_ad_client = "pub-6157690437594429";
+		google_ad_width = 468;
+		google_ad_height = 60;
+		google_ad_format = "468x60_as";
+		google_ad_type = "text/image";
+		google_color_border = "";
+		google_color_bg = "";
+		google_color_link = "";
+		google_color_url = "";
+		google_color_text = "";
+		google_alternate_ad_url = "https://files.jcink.net/alternate_ad.php";
+		google_ad_channel="7887076200";
+		//--></script>
+		<script type="text/javascript"
+		src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+		</script></td></table></div>
+
+</div>
+
+
+  <table width="100%" id="userlinks" cellspacing="6">
+   <tr>
+    <td>Welcome Guest ( <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Login&amp;CODE=00' id='log-in'>Log In</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Reg&amp;CODE=00' id='reg-link'>Register</a> )</td>
+    <td align='right'><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Reg&amp;CODE=reval'>Resend Validation Email</a></td>
+   </tr>
+  </table>
+<br />
+
+  <div id="innerwrapper">
+        <script language='javascript' type='text/javascript'>
+    <!--
+    
+	function select_post(post_id) {
+
+	// Get the value of the hidden ID,
+	// Split up the PIDs
+
+	var selposts_value = document.getElementById("selected_posts").value;
+	var selected_posts = selposts_value.split("|");
+
+	// Add/remove and rebuild the hidden ID
+	// holder. simple. :)
+
+	var rebuild = '';
+	var existed = '';
+
+	for(x=0;x<selected_posts.length;x++) {
+		if(selected_posts[x] != post_id && selected_posts[x] !='') {
+			rebuild += selected_posts[x]+"|";
+		}
+		if(selected_posts[x] == post_id) {
+			existed = 1;
+		}
+	}
+
+	if(existed == '') rebuild += post_id+"|";
+	
+	document.getElementById("selected_posts").value = rebuild; 
+	
+    var total = rebuild.split("|").length-1;
+
+	document.getElementById("mod_posts_submit").value='With Selected ('+total+')';
+
+
+	}
+
+    function link_to_post(pid)
+    {
+    	temp = prompt( "Manually copy the direct link to this post below to store the link in your computer's clipboard", "https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showtopic=54&view=findpost&p=" + pid );
+    	return false;
+    }
+    
+    function delete_post(theURL) {
+       if (confirm('Are you sure you want to delete this message?')) {
+          window.location.href=theURL;
+       }
+       else {
+          alert ('Ok, no action has been taken');
+       } 
+    }
+    
+    function PopUp(url, name, width,height,center,resize,scroll,posleft,postop) {
+    if (posleft != 0) { x = posleft }
+    if (postop  != 0) { y = postop  }
+
+    if (!scroll) { scroll = 1 }
+    if (!resize) { resize = 1 }
+
+    if ((parseInt (navigator.appVersion) >= 4 ) && (center)) {
+      X = (screen.width  - width ) / 2;
+      Y = (screen.height - height) / 2;
+    }
+    if (scroll != 0) { scroll = 1 }
+
+    var Win = window.open( url, name, 'width='+width+',height='+height+',top='+Y+',left='+X+',resizable='+resize+',scrollbars='+scroll+',location=no,directories=no,status=no,menubar=no,toolbar=no');
+	}
+	
+	function ShowHide(id1, id2) {
+	  if (id1 != '') expMenu(id1);
+	  if (id2 != '') expMenu(id2);
+	}
+	
+	function expMenu(id) {
+	  var itm = null;
+	  if (document.getElementById) {
+		itm = document.getElementById(id);
+	  } else if (document.all){
+		itm = document.all[id];
+	  } else if (document.layers){
+		itm = document.layers[id];
+	  }
+	
+	  if (!itm) {
+	   // do nothing
+	  }
+	  else if (itm.style) {
+		if (itm.style.display == "none") { itm.style.display = ""; }
+		else { itm.style.display = "none"; }
+	  }
+	  else { itm.visibility = "show"; }
+	}
+    //-->
+    </script>
+    
+<a name='top'></a>
+
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap">&nbsp;</td>
+ <td align='right' width="80%"><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Post&amp;CODE=02&amp;f=12&amp;t=54&amp;st='><div class='button-large'>Add Reply</div></a><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Post&amp;CODE=00&amp;f=12' title='Start a new topic'><div class='button-large'>New Topic</div></a></td>
+</tr>
+</table>
+<br />
+<div class="tableborder">
+    <div class='maintitle'><span class='topic-title-space'>&nbsp;</span><span class='topic-title'>Lc-lc-01-sd-cd Lyran Commonwealth Cadre Duty</span><span class='topic-desc'>, Barcelona</span></div>
+	<!--{IBF.POLL}-->
+	<div align='right' class='postlinksbar'>
+	  <strong><!--{IBF.START_NEW_POLL}--><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Track&amp;f=12&amp;t=54'>Track This Topic</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Forward&f=12&t=54'>Email This Topic</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Print&client=printer&f=12&t=54'>Print This Topic</a></strong>
+	</div>
+	
+	<!--Begin Msg Number 105-->
+	<span class='post-normal group4-post-normal'>
+    <table width='100%' border='0' cellspacing='1' cellpadding='3'>
+    <tr>
+      <td valign='middle' class='row4' width="1%"><a name='entry105'></a><span class='normalname'><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showuser=5'>Kingston</a></span></td>
+        <td class='row4' valign='top' width="99%">
+        
+        <!-- POSTED DATE DIV -->
+        
+        <div align='left' class='row4' style='float:left;padding-top:4px;padding-bottom:4px'>
+        &nbsp;<span class='postdetails'><b><a title="Show the link to this post" href="#" onclick="link_to_post(105); return false;" style="text-decoration:underline">Posted:</a></b> 19 minutes ago</span>
+        </div>
+        
+        <!-- REPORT / DELETE / EDIT / QUOTE DIV -->
+        
+        <div align='right' class='post-buttons-top'>
+        <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Post&amp;CODE=06&amp;f=12&amp;t=54&amp;p=105'><span class='button-small'>Quote</span></a>
+      </div>
+      
+	
+	
+      </td>
+    </tr>
+    <tr>
+      <td valign='top' class='post2 miniprofile'>
+        <span class='postdetails'>
+	<div class="lbl-minip">
+   <div class="lbl-minip-name">
+       <div class="lbl-center">
+           <a href="index.php?showuser=5">
+               Kingston
+           </a>
+       </div>
+   </div>
+   <div class="lbl-minip-ava">
+            <img src='https://files.jcink.net/uploads2/battletechmercenaries//av-5.png?1650770632' border='0' width='250' height='400' alt='' />
+   </div>
+   <div class="lbl-minip-field1">
+       <div class="lbl-center">
+           <a href="">Application</a>
+       </div>
+   </div>
+   <div class="lbl-minip-field2">
+       <div class="lbl-center">
+           Kingston
+       </div>
+   </div>
+   <div class="lbl-minip-field3">
+       <div class="lbl-center">
+           Admins
+       </div>
+   </div>
+   <div class="lbl-minip-field4">
+       <div class="lbl-center">
+           Admiral
+       </div>
+   </div>
+   <div class="lbl-minip-field5">
+       <div class="lbl-center">
+           MechCouncil
+       </div>
+   </div>
+   <div class="lbl-minip-field6">
+       <div class="lbl-center">
+           53 posts</div>
+   </div>
+   <div class="lbl-minip-field7">
+       <div class="lbl-center">
+           <img src="">
+       </div>
+   </div>
+</div>	
+	</span><br />
+        <!--$ author[field_1]-->
+        <img src='style_images/1/spacer.gif' alt='' width='160' height='1' /><br /> 
+      </td>
+      <td width='100%' valign='top' class='post2' id='pid_105' colspan='2'>
+        <!-- THE POST 105 -->
+        <div class='postcolor'> <ul><li> Planet Name<br />Barcelona I</li><li> System Name<br />Barcelona</li><li> Sarna Link<br />www.sarna.net/wiki/Barcelona</li><li> Faction<br />Lyran Commonwealth</li><li> X Coordinate<br />-204.78</li><li> Y Coordinate<br />411.468</li><li> Distance to Jump Point<br />7.47</li><li> Planetary Capital<br />Arabellea</li><li> Primary Climate<br />Temperate</li><li> Population<br />Approx. 600 million</li><li> Planet Details<br />Conquered by the Rim Worlds Republic in the mid-to-late 24th century, it was shaped into a &quot;hedgehog&quot; world, a fortress-planet meant to slow down and frustrate any attempted invasion of the Rim Worlds Republic.<br /><br />During the Age of War, the RWR fell into civil war, and the Star League launched Task Force MAILED FIST to establish the Amaris family&#39;s hold on the Republic which lasted several years. Barcelona became a hotspot when the Fifth Amaris Legionnaires revolted against the Star League peacekeepers in a months-long guerilla campaign.<br /><br />Barcelona was then host to the &quot;Day of Rage&quot; when the Archon of the Lyran Commonwealth, having been told of the kidnapping of their son, turned on allegedly rebel forces. The Lyran forces withdrew, and the Star League took over the occupation efforts.<br /><br />After the Amaris Civil War, the planet was conquered by the Lyran Commonwealth in the Republic-Commowealth War, in which the Rim Worlds Republic was conquered by House Steiner.<br /><br />During the First Succession War, Barcelona was host to a number of false-flag attacks by the Draconis Combine, who intended to test the Lyran defenders, and possibly trigger a revolt by the locals, though the revolution was not forthcoming.<br /><br />In 3050, the 17th Skye Rangers were quickly sent back by Clan Jade Falcon&#39;s 9th Talon Cluster, though the defenders were able to retaliate and force the invaders to call upon reinforcements. Before the end of the year, however, the 17th Skye Rangers and local militia forces were almost entirely destroyed.<br /><br />In April 3052, during his campaign to retake his homeworld, Kommandant Adam Steiner and the 1st Sommerset Strikers were able to retake the planet for the Lyran Commonwealth, and the 17th Skye Rangers and 24th Arcturan Guards RCT are currently defending the planet.<br /><br />It is rumored that a holovid series is being shot on-location where the actual battles took place.<br /><br />The northern continent is known as Norn.<br /></li><li> Technological Development<br />Advanced world</li><li> Industrial Level<br />Basic heavy industry</li><li> Raw Material Dependence<br />Self-sustaining</li><li> Industrial Output<br />Good output</li><li> Agricultural Development<br />Poor agriculture</li><li> Universal Socio-Industrial Level Rating<br />B-C-C-B-D</li></ul><ul><li>Contract Type: Cadre Duty</li><li>Primary Operational Terrain: Plains</li><li>Contract Duration: 6 Months (90 Days Real Time)</li><li>Contract Negotiable: Yes</li><li>Employer: Lyran Commonwealth</li><li>Employer Contact: Leftenant General Mitchell Simons</li><li>Command Rights: Integrated</li><li>Forces Recommended: Company-Strength Detachment</li><li>Likely Against: Pirates</li><li>Supporting Forces: 17th Skye Rangers</li><li>Enemy Forces: Mercenary-turned-Pirate stragglers</li><li>Supplement Contracts Offered: Minor Raid - Extraction</li><li>Bounty per Word: 600</li><li>Minimum Bounty: 18,000</li><li>Salvage Bounty Target: 144,000</li><li>Salvage Category: Pirate, IS, Lyran Commonwealth<br /></li><li>Employer Situation Report:<br />In 3050, the Jade Falcons nearly destroyed the 17th Skye Rangers. Since their loss on Barcelona, their competent pilots and officers have been transferred elsewhere, and the unit, which has quickly turned political for their pro-Skye views, has become a dumping ground for the obstinate and incompetent. Leftenant General Simmons has called upon whatever mercenaries are still intact in the area to assist him in bringing back discipline to the 17th, and hopefully rebuild the unit in case of further Jade Falcon incursion.<br /><br />In addition to the 17th Skye Rangers, the 24th Arcturan Guards RTC are also deployed on Barcelona, but are not expected to contribute to the rebuilding efforts.<br /><br />Subsidizing the efforts to retrain and rebuild the 17th Skye Rangers is the Tharkad Broadcast Company, which is on-location in the wake of the 1st Somerset Strikers&#39; victory over the Jade Falcons. They had indicated that they are looking for protection, and possibly actors, to help with their latest holovid about the invasion.<br /></li><li>Enemy Situation:<br />Barcelona is not expected to be attacked by Clan Jade Falcon, but there are a lot of broken military units and Mercenaries fleeing the Clan occupation; they might come to Barcelona and cause trouble in their desperation.<br /></li><li>Primary Objectives:<br />1) Train the 17th Skye Rangers<br />2) Protect the Tharkad Broadcast Company production<br /></li><li>Seconday Objectives:<br />1) Participate in the production of &quot;The Somerset Strikers&quot;<br /></li><li>Contract Expiration: 6 Months - November 9, 2022</li></ul>  </div>
+        <br />--------------------<br />
+<div class='signature'>Deputy Director Kingston<br />Unit Operations and Current Affairs<br /><img src='https://i.imgur.com/KRE8wgu.png' border='0' alt='user posted image' /></div>
+        <!-- THE POST -->
+      </td>
+    </tr>
+    <tr>
+      <td class='darkrow3' align='left'><span class='ip_address'><b></b></span></td>
+      <td class='darkrow3' nowrap="nowrap" align='left' colspan='2'>
+      
+        <!-- PM / EMAIL / WWW / MSGR -->
+      
+        <div align='left' class='darkrow3 post-buttons-bottom' style='float:left;width:auto'>
+        <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Msg&amp;CODE=04&amp;MID=5'><span class='button-small'>PM</span></a>
+        </div>
+        
+        <!-- REPORT / UP -->
+
+        <div align='right'>
+         <a href='javascript:scroll(0,0);'>^</a>
+        </div>
+      </td>
+    </tr>
+    </table>
+    <div class='darkrow1' style='height:5px'><!-- --></div>
+    </span>      
+      	  <div class="activeuserstrip">3 User(s) are reading this topic (1 Guests and 0 Anonymous Users)</div>
+	  <div class='row2' style='padding:6px'>2 Members: <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showuser=14'>DNA</a>, <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showuser=4'>Mcraven</a></div>
+      <div class="activeuserstrip" align="right"><!-- start social bookmarking links --><div style='float:left;'>Share this topic: <a href="http://www.facebook.com/sharer.php?u=https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showtopic=54&title=Lc-lc-01-sd-cd Lyran Commonwealth Cadre Duty" target="_blank"><img height="16" width="16" title="Add to facebook.com" src="//files.jcink.net/html/social/facebook.com.png" border="0" /></a> </div><!-- end social bookmarking links --> &laquo; <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showtopic=54&amp;view=old'>Next Oldest</a> &#0124; <strong><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showforum=12'>Contracts</a></strong> &#0124; <a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;showtopic=54&amp;view=new'>Next Newest</a> &raquo;</div>
+
+	  <div align='center' style='margin-bottom:3px;'><table width='100%'><td class='row4' align='center'>
+		<script type="text/javascript"><!--
+		google_ad_client = "pub-6157690437594429";
+		google_ad_width = 728;
+		google_ad_height = 90;
+		google_ad_format = "728x90_as";
+		google_ad_type = "text/image";
+		google_color_border = "";
+		google_color_bg = "";
+		google_color_link = "";
+		google_color_url = "";
+		google_color_text = "";
+		google_alternate_ad_url = "https://files.jcink.net/alternate_ad.php";
+		google_ad_channel="5530303035";
+		//--></script>
+		<script type="text/javascript"
+		src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+		</script></td></table></div>
+	  
+</div>
+ 
+<br />
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap"><a href="javascript:$('#topic_open').toggle();void(0);" title="Open Topic Options"><div class='button-large'>Topic Options</div></a></td>
+ <td align='right' width="80%"><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Post&amp;CODE=02&amp;f=12&amp;t=54&amp;st='><div class='button-large'>Add Reply</div></a><!--IBF.QUICK_REPLY_CLOSED--><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Post&amp;CODE=00&amp;f=12' title='Start a new topic'><div class='button-large'>New Topic</div></a></td>
+</tr>
+</table>
+<!--IBF.QUICK_REPLY_OPEN-->
+<div id='topic_open' style='display:none;z-index:2;'>
+    <div class="tableborder">
+	  <div class='maintitle'>&nbsp;<a href="javascript:$('#topic_open').toggle();void(0);">Close Topic Options</a></div>
+	  <div class='tablepad'>
+	   
+	   <b><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Track&amp;f=12&amp;t=54'>Track This Topic</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a reply has been made to this topic and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Track&amp;f=12&amp;type=forum'>Subscribe to this forum</a></b>
+	   <br />
+	   <span class='desc'>Receive email notification when a new topic is posted in this forum and you are not active on the board.</span>
+	   <br /><br />
+	   <b><a href='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=Print&amp;client=choose&amp;f=12&amp;t=54'>Download / Print this Topic</a></b>
+	   <br />
+	   <span class='desc'>Download this topic in different formats or view a printer friendly version.</span>
+	 </div>
+   </div>
+</div>
+<br />
+
+<br />
+<div align='right'><form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='492ca928c9708c8639164ca65f0a9de3' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='forminput'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value='-1'>Site &amp; Game Discussion</option>
+<option value="3">&nbsp;&nbsp;- Announcements &amp; Current Events </option><!--fx:3-->
+<option value="6">&nbsp;&nbsp;- Military Hardware Brokerage </option><!--fx:6-->
+<option value="7">  ---- Design Submissions</option>
+<option value="8">  ---- Accepted Designs</option>
+<option value="9">  ---- Unit Trades</option>
+<option value="4">&nbsp;&nbsp;- Introduction &amp; Guides </option><!--fx:4-->
+<option value="10">&nbsp;&nbsp;- Wiki </option><!--fx:10-->
+<option value="14">&nbsp;&nbsp;- Recruitment </option><!--fx:14-->
+<option value="30">  ---- Player Application Submissions</option>
+<option value="13">&nbsp;&nbsp;- Mechwarrior Lounge &amp; Bar </option><!--fx:13-->
+<option value="5">&nbsp;&nbsp;- MRBC: Game Discussion </option><!--fx:5-->
+<option value='-1'>In-Character</option>
+<option value="11">&nbsp;&nbsp;- In-Character News &amp; Fiction </option><!--fx:11-->
+<option value="12" selected="selected">&nbsp;&nbsp;- Contracts </option><!--fx:12-->
+<option value='-1'>Unit Depots</option>
+<option value="18">&nbsp;&nbsp;- Aura Wings </option><!--fx:18-->
+<option value="22">&nbsp;&nbsp;- Aurigan Irregulars </option><!--fx:22-->
+<option value="17">&nbsp;&nbsp;- Black Talon Phoenixes </option><!--fx:17-->
+<option value="19">&nbsp;&nbsp;- Black Wolf Rangers </option><!--fx:19-->
+<option value="24">&nbsp;&nbsp;- Dirty Half Dozens </option><!--fx:24-->
+<option value="23">&nbsp;&nbsp;- Draugr League </option><!--fx:23-->
+<option value="26">&nbsp;&nbsp;- Last Resort </option><!--fx:26-->
+<option value="21">&nbsp;&nbsp;- Winter Hunters </option><!--fx:21-->
+<option value='-1'>Around the Sphere</option>
+<option value="15">&nbsp;&nbsp;- Faction Discussion </option><!--fx:15-->
+<option value="16">&nbsp;&nbsp;- The War Machine </option><!--fx:16-->
+<option value='-1'>Beyond BTM</option>
+<option value="20">&nbsp;&nbsp;- Site Affiliates </option><!--fx:20-->
+<option value="25">&nbsp;&nbsp;- Link Share </option><!--fx:25-->
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='forminput' /></form><br /><br /><form action='https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;' method='post' name='SearchForm'>
+<input type='hidden' name='act' value='Search' />
+<input type='hidden' name='CODE' value='01' />
+<input type='hidden' name='t' value='54' />
+<input type='hidden' name='forums[]' value='12' />
+<input type='hidden' name='searchtopic' value='1' />
+<input type='hidden' name='result_type' value='posts' />
+<input type='hidden' name='search_in' value='posts' />
+<input type='hidden' name='sort_key' value='post_date' />
+<input type='hidden' name='sort_order' value='asc' />
+<input type='text' name='keywords' value='Search this thread' size='30' maxlength='60' class='textinput' onfocus="this.value=''" />&nbsp;<input type='submit' value='Go' class='forminput' /></form>
+</div><br />
+
+      <div id="skin_selector"><form name='skin'><select name='selector' class='forminput' onchange='window.location.href = "https://battletechmercenaries.jcink.net/index.php?s=492ca928c9708c8639164ca65f0a9de3&amp;&auth_key=880ea6a14ea49e853634fbdc5015a024&setskin="+document.skin.selector.options[document.skin.selector.selectedIndex].value'>
+<optgroup label='Skin Selector'><option value='0'>Invision Power Board Default</option>
+<option value='1'>Jcink Forum Hosting Default</option>
+<option value='3'>Land of a Billion Lights V2</option>
+</select></form><br />
+</div>
+	<div class="thisbe-credit">Skin by Thisbe of the <a href="http://rpg-directory.com/index.php?showuser=4">RPG Directory</a> and <a href="http://cttw.jcink.net/index.php?showuser=486">Caution</a></div>
+          <!-- Copyright Information -->
+
+<div align='center' class='tableborder'><div class='row4' style='font-size: 7.5pt; padding-top: 1px; padding-bottom: 1px; line-height: 8pt;'><div align='center' class='copyright'>Powered by <a href="https://www.invisionboard.com" target='_blank'>Invision Power Board</a> (<a href="http://jcink.com" target="_blank">Jcink.com </a> <a href="https://jcink.com" target="_blank">Forum Hosting</a>) &copy; 2022 &nbsp;<a href='https://www.invisionpower.com' target='_blank'>IPS, Inc.</a> <br />Page creation time: 0.0071 <!-- http://battletechmercenaries.b1.jcink.com -->  &middot; <a href='index.php?act=Mobile'>Mobile Version</a> &middot; <a href='index.php?act=privacy'>Privacy Policy</a></div></div></div>  
+		<script>
+		var maxHeight = 500;
+		var maxWidth = 500;
+		</script>
+		<script src='//files.jcink.net/html/resize.js'></script>
+		
+        </div>
+      </div>
+
+<script defer src="https://files.jcink.net/uploads/thisbeskins004/push_sidebar.js"></script>
+  </div>
+</div>
+<div id='push-menu'>
+  <div class="g-2" style="display: none;"><!-- INTRO MESSAGE HERE. REMEMBER TO FILL IN THE BLANKS -->
+    <div class="lbl-infobox">
+      Welcome to Battletech-Mercenaries. We are a alternate universe sci-fi site based on BattleTech/MechWarrior. We are a A-A-B site. For more info about the site please use the buttons beneath the header to look through all out info or ask in the Discord. We hope you like it here!
+    </div>
+  </div>
+  <div class="m-2">
+    <div class="lbl-memlinks">
+      <div class="lbl-avatar"><span class="lbl-avatarrsz"></span></div>
+      welcome back,<br /><div class="lbl-username"><a href='index.php?showuser=0'>Guest</a></div>
+      Last seen -- <br />
+      
+      <br />
+      <a href="index.php?act=modcp" class="mcp-0">Mod CP |</a> <a href="admin.php" target="_blank" class="acp-0">Admin CP</a>
+      </div>
+    </div>
+    <div class='pushed-cbox'>
+      <div class="lbl-chatbox"><iframe src="https://discord.com/widget?id=401200914544852993&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe></div>
+    </div>
+  </div>
+
+</body>
+
+</html>
+		

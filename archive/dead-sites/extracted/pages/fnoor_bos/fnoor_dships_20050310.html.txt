@@ -1,0 +1,82 @@
+SOURCE: http://members.aol.com/fnoor/dships.html
+WAYBACK CAPTURE: 20050310161717
+FILE: pages/fnoor_bos/fnoor_dships_20050310.html
+TITLE: Inner Sphere Coast Guard
+
+The Inner Sphere Coast Guard
+This page is a direct result of a discussion on Rec.Games.Mecha.
+I must thank John Hall for typing up the correct information that started with Samuel Fang 's great idea. Thanks John :)
+A coast guard performs anti-pirate, anti-illegal-immigrant, and anti-contraband work, as well as providing help to vessels. This need to provide all of this, along with the fact that it will remain underfunded because of warship spending, means that there will probably be few warships in the coast guard. A flagship might be a small corvette. Most likely, ships in the coast guard will be dropships which can provide interdiction against pirates and boarding ability on ships for customs checks.
+The Coast guard would be a 24/7 on call unit, unlike the Navy. The Coast Guard would probably be found in places with orbital platforms and large systems which need protection. The case of pirate attacks would probably be so small as to cause the deployment of a coast guard to be useless.
+Because of these needs, Samuel Fang has provided us with the Mule Q dropship. The stats follow
+The Mule Dropship is one of the most common Dropships in the Inner
+Sphere, and it's cheap. As a matter of fact, its 300 million C-bill
+cost is the lowest cost for a Dropship over 5,000 tons, and its
+position as a common place Dropship works to great advantage here.
+Mule-Q Class Dropship
+View full stats
+Type : Civilian Spheroid
+Use: Pirate Deterrent
+Tech: Standard
+Introduced: 3058
+Mass: 11,200 tons
+Dimensions:
+Length: 158 meters
+Width: 158 meters
+Height: 100.4 meters
+Fuel: 350 tons (2,100)
+Tons/Burn-day: 4.22
+Safe Thrust: 5
+Maximum Thrust: 8
+Heat Sinks: 81
+Structural Integrity: 10
+Armor:
+Fore: 21
+Sides: 18
+Aft: 15
+Weapons Range Values
+Arc | Type | Heat | S | M | L | Extreme |
+Nose | Laser | 56 | 6 | 6 | - | - |
+Nose | AC | 24 | 8 | 8 | - | - |
+FL | SRM | 4 | 1 | - | - | - |
+FL | Laser | 6 | 1 | - | - | - |
+FR | SRM | 4 | 1 | - | - | - |
+FR | Laser | 6 | 1 | - | - | - |
+AL | Laser | 11 | 1 | 1 | - | - |
+AR | Laser | 11 | 1 | 1 | - | - |
+Aft | Laser | 11 | 1 | 1 | - | - |
+Cargo: 2,500 tons
+Bay 1: Fighters (6) 3 Doors
+Bay 2: Small Craft (6) 3 Doors
+Bay 3: Infantry (3 Motorized, 72 "foot")/Cargo 2 Doors
+Escape Pods: 5
+Life Boats: 5
+Crew: 40
+Cost: Don't really know...
+Revenue/Mission: Don't really know...
+Armament:
+2 SRM-6s
+7 Medium Lasers
+10 Large Lasers
+8 AC/10s
+3 tons SRM-6 ammo
+24 tons AC/10 ammo
+Note: Has tug adapter (hidden) and the foot platoons explained below.
+Here's the reasoning:
+All external clues as to the difference between the Mule-Q and the standard Mule classes will be obscured. That's why the cargo tonnage is 2500 instead of 3972. If you feel it's necessary to take the rest of the cargo tonnage, go for it. It's really just there to hold space.
+This Dropship will be a refit of existing Mule hulls. The only real structural changes would be the addition of the fighter/small craft bays, and the new engine (3/5 up to 5/8 speed). This will lower costs considerably. Also, all the changed weapons (only the nose arc has been changed) are surplus-quality stuff, so it should be cheap. The fighter squadron/flight will be surplus fighters, left over after tech upgrades.
+The doors will be covered with plastic covers w/metal backing, so the new doors will not be seen by radar or visual. Other sensor types (like infrared and magres) will be spoofed also, with other systems.
+The small craft will be broken down as follows:
+2 K-1 DropShuttles for liason work with the planet
+1 NL-42 Battletaxi for hostile boarding actions
+3 KR-61 Long Range Shuttles for jump point customs work
+The 3 platoons of motorized infantry will be availible for planet-based assaults and will discard their motorized equipment for staandard foot infantry equipment when pursuing boarding actions on the NL-42.
+The other 72 foot infantry platoon barracks are the major sticking point. TR: 3057 says that passengers cannot be placed in military barracks. However, the "passengers" this thing is going to be carrying aren't paying customers. The 72 barracks are meant for refugee-type housing, just so the poor folks don't have to sleep in the cargo area floor. Note that 72 barracks means that 2016 people can be comfortably carried at once; this is more than enough to take care of even a Thera-class Warship's complement.
+Basically, this thing is supposed to function as a Q-ship. The KR-61s will operate independently for as long as they can, and generally ignore the Mule-Q. They will inspect incoming ships at the jump points, and will be the "visible" presence. If there is trouble, the Mule-Q will dispatch the fighters surreptitiously. The Mule-Q will remain as innocuous as possible, unless the fighters cannot handle the pirates or drug runners. In that case, the Mule will act like a "dumb merchant" and get "captured" by the criminals. The Mule will then dispatch them with the nose armament or the NL-42.
+The beauty is, there doesn't need to be more than a handful of these things on each Periphery border. Once the word gets out that there are Mule-Qs out there, pirates will have to beware of any Mule Dropship. Since Mules are so common place, the incidence of pirate activity will be forced downwards...
+Thanks for the design. If you have any more input, please Mail me with your idea.
+Back to home
+Inner Sphere Warships
+Crusader Clan Warships
+Battletech Online Sourcebook
+Last updated on 1/6/99

@@ -1,0 +1,372 @@
+SOURCE: https://kerlin.de/alt/homepage/3028ran.html
+LIVE FETCH: 20261217005130 UTC
+FILE: pages/kerlin_chapters/kerlin_3028ran_20261217.html
+TITLE: Ranking der Hamburg Husaren
+
+3031'er Bestenliste ("Hamburg Husaren")
+Beste nach Tonnage        Verlierer nach Tonnage       Beste nach Bv        Verlierer nach Bv         Besondere Ehrungen
+Beste nach Tonnage
+Pilot |
+eigener Mech (Tonnage) |
+besiegter Mech |
+Abschüsse gesamt |
+Dustin "Binford" Bracker
+|
+25 t
+|
+Firestarter FS9-H
+Husar HSR-300D
+Crusader CRD-3R
+Flea FLE-4
+Hunchback HBK-4J
+Crusader CRD-3R
+Ostroc OSR-2C |
+7 Mechs - 325 Tonnen
+|
+Markus "Coki" Kerlin
+|
+55 t
+|
+Shadow Hawk SHD-2H |
+5 Mechs - 255 Tonnen
+|
+85 t
+|
+Wasp WSP-1A
+Marodeur MAD-3R
+Centurion CN9-A
+Wolverine WVR-6R |
+Rene Thomschke
+|
+35 t
+|
+King Crab KGC-0000
+Commando COM--2D |
+3 Mechs - 160 Tonnen
+|
+65 t
+|
+Wolfhound WLF-1 |
+Torben Brzozowski
+|
+50 t
+|
+Commando COM-2D
+Rifleman RFL-3C
+Crusader CRD-3L |
+3 Mechs - 150 Tonnen
+|
+Jens Brouwer
+|
+65 t
+|
+Centurion CN9-A
+Catapult CLPT-C4 |
+2 Mechs - 115 Tonnen
+|
+Norbert "MadMan" Schmetz
+|
+65 t
+|
+Hunchback HBK-4H |
+2 Mechs - 110 Tonnen
+|
+65 t
+|
+Rifleman RFL-3N |
+Olaf Heins
+|
+65 t
+|
+Crusader CRD-3R
+|
+2 Mechs - 105 Tonnen
+|
+65 t
+|
+Withworth WTH-1 |
+Marc Tietgens
+|
+50 t
+|
+Jägermech JM6-S |
+2 Mechs - 95 Tonnen
+|
+65 t
+|
+Valkyrie VLK-QA |
+Olaf Schütte
+|
+55 t
+|
+Sentinel STN-3K
+Phönix Hawk PHX-1 |
+2 Mechs - 85 Tonnen
+|
+Pierre Ebeling
+|
+80 t
+|
+Zeus ZEU-6T |
+1 Mech - 80 Tonnen
+|
+Denis Reimer
+|
+60 t
+|
+Javelin JVN-10N |
+1 Mech - 30 Tonnen
+|
+Lars Hedke
+|
+30 t
+|
+Valkyrie VLK-QF |
+1 Mech - 30 Tonnen
+|
+zurück
+Verlierer nach Tonnage
+Name
+|
+Anzahl der verlorenen Mechs
+|
+Verlorene Tonnage
+|
+Dustin "Binford" Bracker
+|
+2 Mechs
+|
+150 Tonnen
+|
+Rene Thomschke
+|
+1 Mech
+|
+55 Tonnen
+|
+Markus "Coki" Kerlin
+|
+1 Mech
+|
+30 Tonnen
+|
+Norbert "MadMan" Schmetz
+|
+1 Mech
+|
+30 Tonnen
+|
+Marc Tietgens
+|
+1 Mech
+|
+30 Tonnen
+|
+Arne Jürgensen
+|
+1 Mech
+|
+25 Tonnen
+|
+Pierre Ebeling
+|
+1 Mech
+|
+20 Tonnen
+|
+Jens Brouwer
+|
+1 Mech
+|
+20 Tonnen
+|
+zurück
+Beste nach Battlevalue (BV)
+Pilot |
+eigener Mech (BV) |
+besiegter Mech |
+Abschüsse gesamt |
+Dustin "Binford" Bracker
+|
+612
+|
+Firestarter FS9-H
+Hussar HSR-300D
+Crusader CRD-3R
+Flea FLE-4
+Hunchback HBK-4J
+Crusader CRD-3R
+Ostroc OSR-2C |
+7 Mechs - 5007 BV
+|
+Markus "Coki" Kerlin
+|
+868
+|
+Shadow Hawk SHD-2H |
+5 Mechs - 4027 BV
+|
+1152
+|
+Wasp WSP-1A
+Marodeur MAD-3R
+Centurion CN9-A
+Wolverine WVR-6R |
+Rene Thomschke
+|
+669
+|
+King Crab KGC-0000
+Commando COM-2D |
+3 Mechs - 2569 BV
+|
+1015
+|
+Wolfhound WLF-1 |
+Torben Brzozowski
+|
+921
+|
+Commando COM-2D
+Rifleman RFL-3C
+Crusader CRD-3L |
+3 Mechs - 2324 BV
+|
+Jens Brouwer
+|
+1077
+|
+Centurion CN9-A
+Catapult CLPT-C4 |
+2 Mechs - 1937 BV
+|
+Olaf Heins
+|
+1165
+|
+Crusader CRD-3R |
+2 Mechs - 1719 BV
+|
+1077
+|
+Withworth WTH-1 |
+Norbert "MadMan" Schmetz
+|
+1077
+|
+Hunchback HBK-4H |
+2 Mechs - 1647 BV
+|
+948
+|
+Rifleman RFL-3N |
+Marc Tietgens
+|
+921
+|
+Jägermech JM6-S |
+2 Mechs - 1389 BV
+|
+948
+|
+Valkyrie VLK-QA |
+Olaf Schütte
+|
+1165
+|
+Sentinel STN-3K
+Phönix Hawk PHX-1 |
+2 Mechs - 1374 BV
+|
+Pierre Ebeling
+|
+1203
+|
+Zeus ZEU-6T |
+1 Mech - 1170 BV
+|
+Lars Hedke
+|
+487
+|
+Valkyrie VLK-QF |
+1 Mech - 563 BV
+|
+Denis Reimer
+|
+951
+|
+Javelin JVN-10N |
+1 Mech - 487 BV
+|
+zurück
+Verlierer nach Battlevalue (BV)
+Name |
+Anzahl der verlorenen Mechs |
+Zerstörtes Battlevalue (Bv) |
+Dustin Bracker
+|
+2 Mechs
+|
+1916 Bv
+|
+Rene Thomschke
+|
+1 Mech
+|
+918 Bv
+|
+Marc Tietgens
+|
+1 Mech
+|
+487 Bv
+|
+Markus "Coki" Kerlin
+|
+1 Mech
+|
+484 Bv
+|
+Pierre Ebeling
+|
+1 Mech
+|
+484 Bv
+|
+Norbert "MadMan" Schmetz
+|
+1 Mech
+|
+454 Bv
+|
+Arne Jürgensen
+|
+1 Mech
+|
+432 Bv
+|
+Jens Brouwer
+|
+1 Mech
+|
+336 Bv
+|
+zurück
+Besondere Ehrungen
+Datum |
+Name |
+03.07.1999
+|
+Torben Brzozowski
+|
+30.04.2000
+|
+Rene Thomschke
+|
+25.11.2000
+|
+Dustin Barcker
+|
+zurück
+www.kerlin.de

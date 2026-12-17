@@ -10,6 +10,7 @@ import csv
 import html
 import os
 import re
+import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -52,22 +53,22 @@ SITES = [
      'Old wargaming blog with BattleTech posts; still online but quiet since 2017.'),
     ('snordirregulars', 'Irregulares de Cranston Snord', 'http://snordirregulars.blogspot.com/',
      'live, inactive (last post 2011)', 'archived 2024-12-10',
-     'Spanish BattleTech blog with scenarios, battle reports and downloads; still online but quiet since 2011.'),
+     'Spanish BattleTech blog with fan scenarios, battle reports and the Irregulares de Cranston Snord; all 15 fan scenario/campaign posts archived; still online but quiet since 2011.'),
     ('rasalhague_libre', 'Rasalhague Libre!', 'http://meditacionesdeuncaballoloco.blogspot.com/',
      'live, inactive (last post 2010)', 'archived 2016-09-09',
-     'Spanish BattleTech campaign blog; still online but quiet since 2010.'),
+     'Spanish fan campaign blog; all 10 fan campaign fiction and character posts archived; still online but quiet since 2010.'),
     ('brickage', 'Brick Commander (LEGO BattleTech)', 'http://brickage.com/',
      'live, inactive (last updated 2011)', 'archived 2026-12-16 (live copy)',
      'Old LEGO BattleTech site; static pages copied live; Star Trek and Star Wars sections skipped.'),
     ('cbt_italia', 'CBT Italia', 'http://cbt-italia.50webs.com/',
      'live, old static site (last updated 2008)', 'archived 2026-12-16 (live copy)',
-     'Old Italian BattleTech site; static pages copied live.'),
+     'Old Italian BattleTech site; static pages copied live, plus fan scenario/story PDFs and event report.'),
     ('successorstates', 'Successor States fan club', 'http://successorstates.com/',
      'live, static (last modified 2018)', 'archived 2026-12-16 (live copy)',
      'Old fan club one-page site; copied live.'),
     ('battletechmercenaries', 'BattleTech Mercenaries archive', 'https://battletechmercenaries.jcink.net/',
      'live, read-only archive (last posts 2023)', 'archived 2023-03-14 and 2022-09-12 (Wayback copy)',
-     'Old forum archive behind a human-verification check; selected Wayback copies saved.'),
+     'Old forum archive behind a human-verification check; selected Wayback copies saved, including custom contracts, factions and NPC/character index pages.'),
     ('ajfroggie', "Froggie's BattleTech Page", 'http://www.ajfroggie.com/battletech/',
      'live, static (last updated 2007/2010)', 'archived 2026-12-16 (live copy)',
      'Old personal BattleTech and AeroTech page; static, no activity for over a year; live copies saved.'),
@@ -89,7 +90,7 @@ SITES = [
     ('tarafuse', "Tim's BattleTech Page", 'https://www.oocities.org/tarafuse/battletech.html', 'live, static OoCities copy', 'archived 2026-12-17 (live copy)', 'Old GeoCities BattleTech fan page with a short story; static; live OoCities copies saved.'),
     ('mekwars', 'MekWars', 'https://www.mekwars.org/', 'live, no longer maintained (page last modified 2021)', 'archived 2026-12-17 (live copy)', 'MegaMekNET persistent campaign site; main page last modified 2021; listed as no longer maintained on HPGnet.'),
     ('twobt', 'TWoBT: The World of BattleTech', 'http://twobt.de/', 'live, static legacy site (copyright 1998-2010)', 'archived 2026-12-17 (live copy)', 'Old German BattleTech resource site; no current news; legacy static pages copied live.'),
-    ('kerlin_chapters', 'BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers', 'https://kerlin.de/alt/homepage/', 'live, static (last modified 2012)', 'archived 2026-12-17 (live copy)', 'MechForce Germany chapter page for three chapters; static since 2012; live copies saved.'),
+    ('kerlin_chapters', 'BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers', 'https://kerlin.de/alt/homepage/', 'live, static (last modified 2012)', 'archived 2026-12-17 (live copy)',      'MechForce Germany chapter page for three chapters; static since 2012; live chapter, history, ranking and story pages saved.'),
     ('bcg3025', 'BCG3025', 'http://www.marimo.or.jp/~fgmaster/bcg/', 'live, static paused site', 'archived 2026-12-17 (live copy)', 'Japanese online BattleTech page; paused; static content; linked from Irregulars Japan link page; live copies saved.'),
     ('zabutontei', 'Zabutontei Honpo (座布団亭本舗)', 'http://www7b.biglobe.ne.jp/~zabutonteihonpo/index.html', 'live, static (last update 2012)', 'archived 2026-12-17 (live copy)', 'Japanese BattleTech short story site; quiet since 2012; live copies saved.'),
     ('oruto', 'Mubo-mono no Chosen (〜無謀者の挑戦〜)', 'http://oruto.s4.xrea.com/', 'live, static content (last content change 2014)', 'archived 2026-12-17 (live copy)', 'Japanese BattleTech fan site with Mech Weapon Factory and BT link pages; content static since 2014.'),
@@ -105,7 +106,7 @@ SITES = [
     ('sldf_mapping', 'Star League Defense Forces Mapping Agency', 'http://www.stud.ifi.uio.no/~oysteint/ISMP.html', 'dead (no response)', 'archived 2002-12-09 (Wayback copy)', 'Old Inner Sphere map page by Oystein Tronnes; dead; Wayback copy saved.'),
     ('imperialdog', 'Imperial Dog (帝国の犬)', 'http://www005.upp.so-net.ne.jp/ImperialDog/', 'dead (no response)', 'archived 2004-2007 (Wayback copy)', 'Japanese BattleTech art, rules and lore site; dead; Wayback copies saved.'),
     ('ore_mekku', 'Ore Mekku @651 (オレめっく@651)', 'http://hawkwind.mine.nu/megamek/', 'dead (no response)', 'archived 2006-08-13 (Wayback copy)', 'Japanese MegaMek localisation site; last updates 2006; dead; Wayback copy saved.'),
-    ('explorers_column', "Explorer's Column", 'http://outbound-light.seesaa.net/', 'dead (HTTP 404)', 'archived 2016-05-21 and 2016-05-24 (Wayback copy)', 'Japanese BattleTech blog; last posts 2007; dead; Wayback copies saved.'),
+    ('explorers_column', "Explorer's Column", 'http://outbound-light.seesaa.net/', 'dead (HTTP 404)', 'archived 2016-05-21 and 2016-05-24 (Wayback copy)',      'Japanese BattleTech blog; last posts 2007; dead; archived Event 02 fan scenario and two battle report posts.'),
     ('classicbattletech_fr', 'Classic BattleTech France', 'http://www.classicbattletech.fr/', 'dead (no response)', 'archived 2007-10-12 and 2007-12-12 (Wayback copy)', 'Old French Classic BattleTech site; dead; Wayback copies saved.'),
     ('borantec', 'BorAnTec Enterprises', 'http://www.borantec.ch/portal/', 'dead (no response)', 'archived 2005-07-27 (Wayback copy)', 'Old Swiss official Classic BattleTech site; dead; Wayback copy saved.'),
     ('battletech_nl', 'Nederlandse Classic Battletech website', 'http://www.battletech.nl/', 'parked domain', 'archived 2007-10-17 and 2007-12-21 (Wayback copy)', 'Old Dutch official Classic BattleTech site; domain parked; Wayback copies saved.'),
@@ -376,7 +377,326 @@ PAGES = [
     ('battletech_info', 'bt_info_downloads_20080424.html', 'http://www.battletech.info/?tpl=downloads', '20080424105119', 'BattleTech Deutschland :: Downloads zu Battletech', 'Downloads page.'),
     ('battletech_ru', 'bt_ru_main_20071223.html', 'http://www.battletech.ru/main.php', '20071223023946', 'Official Russian BattleTech Site', 'Old official Russian BattleTech site; dead now; Wayback copy.'),
     ('battletech_ru', 'bt_ru_about_20070717.html', 'http://www.battletech.ru/main.php?dir=1074219376386525963&post=no', '20070717061221', 'Official Russian BattleTech Site', 'Site authors / about page.'),
-    ('fnoor_bos', 'fnoor_bos_main_20071218.html', 'http://members.aol.com/fnoor/bos.html', '20071218080606', 'Battletech Online Sourcebook', 'Old BattleTech Online Sourcebook page; dead; Wayback copy.'),
+    ('fnoor_bos', 'fnoor_bos_main_20071218.html', 'http://members.aol.com/fnoor/bos.html', '20071218080606', 'Battletech Online Sourcebook',      'Old BattleTech Online Sourcebook; dead; archived sourcebook index pages, fan Inner Sphere Coast Guard faction and attribution notice.'),
+
+    # 2026-12-17 fan-content pass: fan scenarios, factions, NPC/character material and sourcebook pages
+    ('cbt_italia', 'cbt_italia_raid_20261217.pdf', 'http://cbt-italia.50webs.com/Raid.pdf',
+     '20261217003800', 'Raid!', 'Fan scenario PDF by Democritus e Lorenz; live copy.', 'live'),
+    ('cbt_italia', 'cbt_italia_blade_runners_1_20261217.pdf',
+     'http://cbt-italia.50webs.com/Blade%20Runners%201.pdf',
+     '20261217003800', 'Blade Runners 1 - 1. Vita da mercenari',
+     'Fan story PDF; PDF metadata author Lorenzo; hosted by Classic BattleTech Italia; live copy.', 'live'),
+
+    ('fnoor_bos', 'fnoor_bostr_20071214.html', 'http://members.aol.com/fnoor/bostr.html',
+     '20071214171521', 'Battletech Online Sourcebook - Technical Readouts', 'Fan TRO index page; links to text stat files.'),
+    ('fnoor_bos', 'fnoor_bosfm_20080302.html', 'http://members.aol.com/fnoor/bosfm.html',
+     '20080302133946', 'Battletech Online Sourcebook - Field Manuals', 'Fan field manual index page; credits JHarek.'),
+    ('fnoor_bos', 'fnoor_bossb_20071221.html', 'http://members.aol.com/fnoor/bossb.html',
+     '20071221185841', 'Battletech Online Sourcebook - Source Books', "Fan sourcebook index with Cranston Snord's Irregulars variant; credits Botwarrior and Lethe."),
+    ('fnoor_bos', 'fnoor_bosc_20050329.html', 'http://members.aol.com/fnoor/bosc.html',
+     '20050329195455', 'Battletech Online Sourcebook - Custom Mechs', 'Fan custom design index with creator credits; individual BOS/*.txt stat files not saved.'),
+    ('fnoor_bos', 'fnoor_mechhang_20060614.html', 'http://members.aol.com/fnoor/mechhang.html',
+     '20060614203833', 'Mech Hanger', 'Fan sourcebook hub page; mentions planned scenarios as soon to be up.'),
+    ('fnoor_bos', 'fnoor_clanmech_20071116.html', 'http://members.aol.com/fnoor/clanmech.html',
+     '20071116133949', 'Clan Mechs', 'Fan-compiled Clan BattleMech listing.'),
+    ('fnoor_bos', 'fnoor_ships_20060501.html', 'http://members.aol.com/fnoor/ships.html',
+     '20060501181026', 'Warships of the Inner Sphere', 'Fan-compiled Inner Sphere warship list.'),
+    ('fnoor_bos', 'fnoor_shipscc_20050508.html', 'http://members.aol.com/fnoor/shipscc.html',
+     '20050508080312', 'Warships of the Clans', 'Fan-compiled Clan warship list.'),
+    ('fnoor_bos', 'fnoor_dships_20050310.html', 'http://members.aol.com/fnoor/dships.html',
+     '20050310161717', 'Inner Sphere Coast Guard', 'Fan faction concept page; credits John Hall and Samuel Fang.'),
+    ('fnoor_bos', 'fnoor_legal_20050310.html', 'http://members.aol.com/fnoor/legal.html',
+     '20050310162611', 'Legal Stuff', 'Fan sourcebook copyright and attribution notice.'),
+
+    ('snordirregulars', 'snord_escenario_lamento_oso_20231121.html',
+     'https://snordirregulars.blogspot.com/2011/05/escenario-el-lamento-del-oso-este.html', '20231121173359',
+     'Escenario: El Lamento del Oso', 'Fan scenario by Pompeyo; Spanish.'),
+    ('snordirregulars', 'snord_operacion_merlin_iii_20231123.html',
+     'https://snordirregulars.blogspot.com/2011/04/elite-registrado-lun-ago-31-2009-244-pm.html', '20231123030545',
+     'OPERACIÓN MERLIN III', 'Fan campaign scenario and battle report by Pompeyo; Operation Merlin part III.'),
+    ('snordirregulars', 'snord_operacion_merlin_ii_20231123.html',
+     'https://snordirregulars.blogspot.com/2011/04/operacion-merlin-ii.html', '20231123043805',
+     'OPERACIÓN MERLIN II', 'Fan campaign scenario and battle report by Pompeyo; Operation Merlin part II.'),
+    ('snordirregulars', 'snord_operacion_merlin_20231123.html',
+     'https://snordirregulars.blogspot.com/2011/04/operacion-merlin.html', '20231123054454',
+     'OPERACIÓN MERLIN', 'Fan campaign scenario and battle report by Pompeyo; Operation Merlin part I.'),
+    ('snordirregulars', 'snord_a_few_crystals_more_20231123.html',
+     'https://snordirregulars.blogspot.com/2011/04/buenas-este-escenario-esta-basado-en-el.html', '20231123233303',
+     'A Few Crystals More...', 'Fan scenario by Pompeyo based on the scenario of the same name.'),
+    ('snordirregulars', 'snord_jihad_viii_stone_on_stone_20231124.html',
+     'https://snordirregulars.blogspot.com/2010/08/jihad-parte-viii-stone-on-stone.html', '20231124000554',
+     'JIHAD parte VIII: STONE ON STONE', 'Fan campaign scenario and battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_jihad_vii_truth_dark_shadows_20231124.html',
+     'https://snordirregulars.blogspot.com/2010/03/jihad-vii-truth-dark-shadows.html', '20231124005449',
+     'JIHAD VII: TRUTH & DARK SHADOWS', 'Fan campaign scenario and battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_operacion_rata_20231124.html',
+     'https://snordirregulars.blogspot.com/2010/02/operacion-rata.html', '20231124183207',
+     'OPERACIÓN: RATA', 'Fan scenario and battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_jihad_vi_first_stone_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/12/jihad-vi-first-stone-of-our-church.html', '20231123075429',
+     'JIHAD VI: THE FIRST STONE OF OUR CHURCH', 'Fan campaign scenario and battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_batalla_final_coils_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/12/batalla-final-de-coils-around-nest.html', '20231123063237',
+     'BATALLA FINAL DE COILS AROUND THE NEST', 'Fan campaign scenario and battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_coils_around_nest_1_2_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/11/coils-around-nest-1-y-2.html', '20231123045527',
+     'Coils Around the Nest 1 y 2', 'Fan campaign scenario and battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_combate_desigual_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/09/combate-desigual.html', '20231123053047',
+     'COMBATE DESIGUAL', 'Fan battle report by Pompeyo.'),
+    ('snordirregulars', 'snord_estalla_guerra_concordato_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/06/estalla-la-guerra-en-el-concordato.html', '20231123064908',
+     'ESTALLA LA GUERRA EN EL CONCORDATO', 'Fan campaign news/fiction by Pompeyo.'),
+    ('snordirregulars', 'snord_incidente_zeus_summer_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/03/incidente-zeus-en-summer.html', '20231123064911',
+     'INCIDENTE ZEUS EN SUMMER', 'Fan campaign news/fiction by Pompeyo.'),
+    ('snordirregulars', 'snord_irregulares_cranston_snord_20231123.html',
+     'https://snordirregulars.blogspot.com/2009/03/los-irregulares-de-cranston-sonrd.html', '20231123072920',
+     'LOS IRREGULARES DE CRANSTON SNORD', 'Fan faction/unit overview by Pompeyo.'),
+
+    ('rasalhague_libre', 'rasal_el_puno_de_acero_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/el-puno-de-acero.html', '20250120065543',
+     'Rasalhague Libre!: El Puño de Acero', 'Fan campaign fiction by Crazy Horse.'),
+    ('rasalhague_libre', 'rasal_un_poco_de_terapia_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/un-poco-de-terapia.html', '20250120065604',
+     'Rasalhague Libre!: Un poco de terapia', 'Fan campaign fiction by Kineas.'),
+    ('rasalhague_libre', 'rasal_el_dragon_muerde_el_polvo_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/el-dragon-muerde-el-polvo.html', '20250120065400',
+     'Rasalhague Libre!: El Dragón muerde el polvo', 'Fan campaign fiction by Crazy Horse.'),
+    ('rasalhague_libre', 'rasal_el_juego_en_las_sombras_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/el-juego-en-las-sombras.html', '20250120065401',
+     'Rasalhague Libre!: El juego en las sombras', 'Fan campaign fiction by Crazy Horse.'),
+    ('rasalhague_libre', 'rasal_practicas_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/practicas.html', '20250120065340',
+     'Rasalhague Libre!: Prácticas', 'Fan campaign fiction by InsertCoin.'),
+    ('rasalhague_libre', 'rasal_tiro_al_pato_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/tiro-al-pato.html', '20250120065425',
+     'Rasalhague Libre!: Tiro al pato', 'Fan campaign fiction by Kineas.'),
+    ('rasalhague_libre', 'rasal_el_movimiento_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/el-movimiento.html', '20250120065526',
+     'Rasalhague Libre!: El Movimiento', 'Fan campaign background/fiction by Crazy Horse.'),
+    ('rasalhague_libre', 'rasal_donde_demonios_estoy_20231122.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/donde-demonios-estoy.html', '20231122030252',
+     'Rasalhague Libre!: ¿Dónde demonios estoy?', 'Fan campaign fiction by Crazy Horse.'),
+    ('rasalhague_libre', 'rasal_la_historia_hasta_ahora_20250120.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/la-historia-hasta-ahora.html', '20250120070433',
+     'Rasalhague Libre!: La Historia hasta ahora', 'Fan campaign history/fiction by Crazy Horse.'),
+    ('rasalhague_libre', 'rasal_ecos_del_pasado_20231122.html',
+     'https://meditacionesdeuncaballoloco.blogspot.com/2010/09/ecos-del-pasado.html', '20231122025842',
+     'Rasalhague Libre!: Ecos del Pasado', 'Fan campaign fiction by Crazy Horse.'),
+
+    ('explorers_column', 'explorers_event02_scenario_20160523.html',
+     'http://outbound-light.seesaa.net/article/54493598.html', '20160523131129',
+     'オフラインイベント02のシナリオ', 'Fan event scenario post by ROM; uses FASA scenario Bear Trap with fan mercenary unit The Regal Death.'),
+    ('explorers_column', 'explorers_event02_report_a_20160523.html',
+     'http://outbound-light.seesaa.net/article/55974448.html', '20160523131132',
+     'イベント02レポートA', 'Fan event battle report by ROM with named factions and pilots.'),
+    ('explorers_column', 'explorers_event02_report_b_20160524.html',
+     'http://outbound-light.seesaa.net/article/56188188.html', '20160524060909',
+     'イベント02レポートB', 'Fan event battle report continuation by ROM.'),
+
+    ('battletechmercenaries', 'btm_forum23_20220509.html',
+     'https://battletechmercenaries.jcink.net/index.php?showforum=23', '20220509035552',
+     'Battletech-Mercenaries -> Draugr League', 'Unit depot for the fan mercenary collective Draugr League.'),
+    ('battletechmercenaries', 'btm_topic54_20220509.html',
+     'https://battletechmercenaries.jcink.net/index.php?showtopic=54', '20220509214038',
+     'Battletech-Mercenaries -> Lc-lc-01-sd-cd Lyran Commonwealth Cadre Duty', 'Fan contract/scenario with Barcelona planetary writeup; started by Kingston.'),
+    ('battletechmercenaries', 'btm_topic57_20220912.html',
+     'https://battletechmercenaries.jcink.net/index.php?showtopic=57', '20220912213040',
+     'Battletech-Mercenaries -> The Draugr League Takes All!', 'Fan faction background and recruitment post by Cinead Trumbull.'),
+
+    ('kerlin_chapters', 'kerlin_3028his_20261217.html', 'https://kerlin.de/alt/homepage/3028his.html',
+     '20261217005130', 'History der Hamburg Husaren', 'Fan-written chapter history from 1699 to 3028; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3028fig_20261217.html', 'https://kerlin.de/alt/homepage/3028fig.html',
+     '20261217005130', 'Chapterfights der Hamburg Husaren', 'Fan chapterfight records; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3028ran_20261217.html', 'https://kerlin.de/alt/homepage/3028ran.html',
+     '20261217005130', 'Ranking der Hamburg Husaren', 'Fan chapter member and pilot rankings; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3028stor_20261217.html', 'https://kerlin.de/alt/homepage/3028stor.html',
+     '20261217005130', 'Geschichten der Hamburg Husaren', 'Fan chapter story and battle report index with author credits; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3058his_20261217.html', 'https://kerlin.de/alt/homepage/3058his.html',
+     '20261217005130', 'Death Bringer - History', 'Fan-compiled Gray Death Legion and master timeline history; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3058fig_20261217.html', 'https://kerlin.de/alt/homepage/3058fig.html',
+     '20261217005130', 'Death Bringer - Chapterfights', 'Fan chapterfight records; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3058ran_20261217.html', 'https://kerlin.de/alt/homepage/3058ran.html',
+     '20261217005130', 'Death Bringer - Bestenliste 3058er', 'Fan chapter member and pilot rankings; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_3058stor_20261217.html', 'https://kerlin.de/alt/homepage/3058stor.html',
+     '20261217005130', 'Death Bringer - Death Bringer Geschichten', 'Fan chapter story and battle report index with author credits; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_clanhis_20261217.html', 'https://kerlin.de/alt/homepage/clanhis.html',
+     '20261217005130', 'The Reivers - Geschichte des Red Death', 'Fan-written 4th Striker Cluster history and Clan Wolf timeline; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_clanfig_20261217.html', 'https://kerlin.de/alt/homepage/clanfig.html',
+     '20261217005130', 'The Reivers - Chapterfights', 'Fan chapterfight records; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_clanran_20261217.html', 'https://kerlin.de/alt/homepage/clanran.html',
+     '20261217005130', 'The Reivers - Ranking', 'Fan chapter member and pilot rankings; live copy.', 'live'),
+    ('kerlin_chapters', 'kerlin_clanstor_20261217.html', 'https://kerlin.de/alt/homepage/clanstor.html',
+     '20261217005130', 'The Reivers - Stories', 'Fan chapter story and battle report index with author credits; live copy.', 'live'),
+]
+
+FAN_CONTENT = [
+    # site, content type, title, creator / attribution, page filename, notes
+    ('cbt_italia', 'Fan scenario', 'Raid!', 'Democritus e Lorenz', 'cbt_italia_raid_20261217.pdf',
+     '3-page Italian pre-built scenario; hosted by Classic BattleTech Italia; byline "by Democritus e Lorenz"; PDF metadata author Lorenzo.'),
+    ('cbt_italia', 'Fan story', 'Blade Runners 1: 1. Vita da mercenari',
+     'Lorenzo (PDF metadata); hosted by Classic BattleTech Italia (Lorenzo Nannetti)', 'cbt_italia_blade_runners_1_20261217.pdf',
+     '21-page Italian fan story about the fan mercenary unit Blade Runners and its members; PDF metadata author Lorenzo; no byline in the text.'),
+    ('cbt_italia', 'Fan convention scenario / battle report', 'Report MiniMod 22-23 April 2006',
+     'Lorenzo Nannetti (Lorenz)', 'cbt_italia_report_20261216.html',
+     'Fan-run event report of a custom 4-faction Outreach scenario with custom objectives and pilots; author meta Lorenzo Nannetti.'),
+
+    ('fnoor_bos', 'Fan sourcebook hub', 'Battletech Online Sourcebook', 'Fnoor', 'fnoor_bos_main_20071218.html',
+     'Dead fan sourcebook main page; author meta Fnoor.'),
+    ('fnoor_bos', 'Fan sourcebook index', 'Battletech Online Sourcebook - Technical Readouts', 'Fnoor',
+     'fnoor_bostr_20071214.html', 'Fan-compiled TRO index; links to individual BOS/*.txt stat files, not saved in this pass.'),
+    ('fnoor_bos', 'Fan sourcebook index', 'Battletech Online Sourcebook - Field Manuals', 'Fnoor; contributor JHarek',
+     'fnoor_bosfm_20080302.html', 'Fan field manual entries; credits JHarek for typed variant data.'),
+    ('fnoor_bos', 'Fan sourcebook index', 'Battletech Online Sourcebook - Source Books',
+     'Fnoor; contributors Botwarrior and Lethe', 'fnoor_bossb_20071221.html',
+     "Fan sourcebook entries including Cranston Snord's Irregulars hybrid Rifleman; credits Botwarrior and Lethe."),
+    ('fnoor_bos', 'Fan custom designs index', 'Battletech Online Sourcebook - Custom Mechs',
+     'Fnoor; contributors Bob Ooton, Tempest, Jason Bowen, Wariormek, Peter La Casse, JDzienisze, Jeyar123 and others',
+     'fnoor_bosc_20050329.html', 'Index of fan-created Mechs and vehicles with creator credits; individual BOS/*.txt stat files not saved in this pass.'),
+    ('fnoor_bos', 'Fan sourcebook hub', 'Mech Hanger', 'Fnoor', 'fnoor_mechhang_20060614.html',
+     'Sourcebook hub; says Scenarios (soon to be up), so no scenario pages were published.'),
+    ('fnoor_bos', 'Fan sourcebook data', 'Clan Mechs', 'Fnoor', 'fnoor_clanmech_20071116.html',
+     'Compiled Clan BattleMech listing by name, Clan and tonnage.'),
+    ('fnoor_bos', 'Fan sourcebook data', 'Warships of the Inner Sphere', 'Fnoor', 'fnoor_ships_20060501.html',
+     'Compiled Inner Sphere warship list and placements.'),
+    ('fnoor_bos', 'Fan sourcebook data', 'Warships of the Clans', 'Fnoor', 'fnoor_shipscc_20050508.html',
+     'Compiled Clan warship list and placements.'),
+    ('fnoor_bos', 'Fan faction', 'Inner Sphere Coast Guard',
+     'Fnoor; idea credited to Samuel Fang and data to John Hall', 'fnoor_dships_20050310.html',
+     'Fan-made Inner Sphere Coast Guard faction concept from a rec.games.mecha discussion; linked ship-stat file mule-q.txt not saved in this pass.'),
+    ('fnoor_bos', 'Attribution notice', 'Legal Stuff', 'Fnoor', 'fnoor_legal_20050310.html',
+     'Copyright and attribution notice: (C) 1997, 1998 by Fnoor; FASA copyright terms for BattleTech material.'),
+
+    ('snordirregulars', 'Fan scenario', 'Escenario: El Lamento del Oso', 'Pompeyo',
+     'snord_escenario_lamento_oso_20231121.html', 'Spanish fan scenario on the Irregulares de Cranston Snord blog.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'OPERACIÓN MERLIN III', 'Pompeyo',
+     'snord_operacion_merlin_iii_20231123.html', 'Operation Merlin campaign part III.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'OPERACIÓN MERLIN II', 'Pompeyo',
+     'snord_operacion_merlin_ii_20231123.html', 'Operation Merlin campaign part II.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'OPERACIÓN MERLIN', 'Pompeyo',
+     'snord_operacion_merlin_20231123.html', 'Operation Merlin campaign part I.'),
+    ('snordirregulars', 'Fan scenario', 'A Few Crystals More...', 'Pompeyo',
+     'snord_a_few_crystals_more_20231123.html', 'Fan scenario based on the scenario of the same name.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'JIHAD parte VIII: STONE ON STONE', 'Pompeyo',
+     'snord_jihad_viii_stone_on_stone_20231124.html', 'Jihad campaign part VIII.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'JIHAD VII: TRUTH & DARK SHADOWS', 'Pompeyo',
+     'snord_jihad_vii_truth_dark_shadows_20231124.html', 'Jihad campaign part VII.'),
+    ('snordirregulars', 'Fan scenario / battle report', 'OPERACIÓN: RATA', 'Pompeyo',
+     'snord_operacion_rata_20231124.html', 'Spanish fan scenario and battle report.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'JIHAD VI: THE FIRST STONE OF OUR CHURCH', 'Pompeyo',
+     'snord_jihad_vi_first_stone_20231123.html', 'Jihad campaign part VI.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'BATALLA FINAL DE COILS AROUND THE NEST', 'Pompeyo',
+     'snord_batalla_final_coils_20231123.html', 'Final battle report for the Coils Around the Nest campaign.'),
+    ('snordirregulars', 'Fan campaign scenario / battle report', 'Coils Around the Nest 1 y 2', 'Pompeyo',
+     'snord_coils_around_nest_1_2_20231123.html', 'First two parts of the Coils Around the Nest campaign.'),
+    ('snordirregulars', 'Fan battle report', 'COMBATE DESIGUAL', 'Pompeyo',
+     'snord_combate_desigual_20231123.html', 'Battle report testing capital ship rules.'),
+    ('snordirregulars', 'Fan campaign fiction / news', 'ESTALLA LA GUERRA EN EL CONCORDATO', 'Pompeyo',
+     'snord_estalla_guerra_concordato_20231123.html', 'Campaign fiction/news post.'),
+    ('snordirregulars', 'Fan campaign fiction / news', 'INCIDENTE ZEUS EN SUMMER', 'Pompeyo',
+     'snord_incidente_zeus_summer_20231123.html', 'Campaign fiction/news post.'),
+    ('snordirregulars', 'Fan faction / unit overview', 'LOS IRREGULARES DE CRANSTON SNORD', 'Pompeyo',
+     'snord_irregulares_cranston_snord_20231123.html', 'Overview of the fan unit Irregulares de Cranston Snord.'),
+
+    ('rasalhague_libre', 'Fan campaign fiction', 'El Puño de Acero', 'Crazy Horse',
+     'rasal_el_puno_de_acero_20250120.html', 'Rasalhague Libre! Spanish fan campaign post; labeled Politiqueo.'),
+    ('rasalhague_libre', 'Fan campaign fiction', 'Un poco de terapia', 'Kineas',
+     'rasal_un_poco_de_terapia_20250120.html', 'Spanish fan campaign fiction; labels Planting and Thomasson.'),
+    ('rasalhague_libre', 'Fan campaign fiction', 'El Dragón muerde el polvo', 'Crazy Horse',
+     'rasal_el_dragon_muerde_el_polvo_20250120.html', 'Spanish fan campaign fiction; labeled Planting.'),
+    ('rasalhague_libre', 'Fan campaign fiction', 'El juego en las sombras', 'Crazy Horse',
+     'rasal_el_juego_en_las_sombras_20250120.html', 'Spanish fan campaign fiction; labeled Politiqueo.'),
+    ('rasalhague_libre', 'Fan campaign fiction', 'Prácticas', 'InsertCoin',
+     'rasal_practicas_20250120.html', 'Spanish fan campaign fiction; labels October and PJs.'),
+    ('rasalhague_libre', 'Fan campaign fiction', 'Tiro al pato', 'Kineas',
+     'rasal_tiro_al_pato_20250120.html', 'Spanish fan campaign fiction; labels PJs and Thomasson.'),
+    ('rasalhague_libre', 'Fan campaign background / fiction', 'El Movimiento', 'Crazy Horse',
+     'rasal_el_movimiento_20250120.html', 'Spanish fan campaign background/fiction; labeled Recuerdo.'),
+    ('rasalhague_libre', 'Fan campaign fiction', '¿Dónde demonios estoy?', 'Crazy Horse',
+     'rasal_donde_demonios_estoy_20231122.html', 'Spanish fan campaign fiction.'),
+    ('rasalhague_libre', 'Fan campaign history / fiction', 'La Historia hasta ahora', 'Crazy Horse',
+     'rasal_la_historia_hasta_ahora_20250120.html', 'Spanish fan campaign history/fiction.'),
+    ('rasalhague_libre', 'Fan campaign fiction', 'Ecos del Pasado', 'Crazy Horse',
+     'rasal_ecos_del_pasado_20231122.html', 'Spanish fan campaign fiction; labeled Recuerdo.'),
+
+    ('explorers_column', 'Fan event scenario report', 'オフラインイベント02のシナリオ', 'ROM',
+     'explorers_event02_scenario_20160523.html', 'Japanese fan blog post by ROM; uses FASA scenario 10 Bear Trap with the fan mercenary unit The Regal Death and Clan Ghost Bear 96th Battle Trinary.'),
+    ('explorers_column', 'Fan event battle report', 'イベント02レポートA', 'ROM',
+     'explorers_event02_report_a_20160523.html', 'Japanese fan event battle report with named factions and pilots.'),
+    ('explorers_column', 'Fan event battle report', 'イベント02レポートB', 'ROM',
+     'explorers_event02_report_b_20160524.html', 'Japanese fan event battle report continuation.'),
+
+    ('battletechmercenaries', 'Fan community index (custom units, NPCs and factions)',
+     'Battletech-Mercenaries front page', 'Battletech-Mercenaries community', 'btm_main_20230314.html',
+     'Lists custom unit forums (The 521, Aura Wings, Aurigan Irregulars, Black Talon Phoenixes, Black Wolf Rangers, Dirty Half Dozens, Draugr League, Winter Hunters, Thundersnow Naval Reserve, 7th Armored Legion, Paper Tigers, Lothan Lancers, Shadow Lancers) and NPC threads: The 521 Pc/npc List (DNA), Aura Wings Npcs And Other C... (Arikas), Black Talon Phoenix Npc Lib... (Nobrimovir Spendlove), Paper Tigers N P C Library (Jack Jones), Lothan Lancers - Npcs (samthetrue), Gabriel (Anton Kabrinsky). Individual thread pages have no Wayback capture; live forum returns an empty index shell.'),
+    ('battletechmercenaries', 'Fan community index (custom units and contracts)',
+     'Battletech-Mercenaries forum index (May 2022)', 'Battletech-Mercenaries community', 'btm_index_20220509.html',
+     'Older forum index showing custom unit forums, contract boards and character creation links.'),
+    ('battletechmercenaries', 'Fan custom contract / scenario',
+     'Supplemental Contract - CS-COZ-02-EX Comstar Clan Occupied Zone Minor Raid Extraction on Lothan',
+     'Vampire (MechCouncil; forum post)', 'btm_topic251_20220912.html',
+     'Fan-written contract for Draugr League and Dirty Half Dozens; Lothan planetary writeup, objectives and forces; posted by Vampire.'),
+    ('battletechmercenaries', 'Fan custom contract / scenario',
+     'Lc-lc-01-sd-cd Lyran Commonwealth Cadre Duty (Barcelona)', 'Kingston and forum members',
+     'btm_topic54_20220509.html', 'Fan contract/scenario thread with Barcelona planetary writeup and Lyran Commonwealth cadre duty; started by Kingston.'),
+    ('battletechmercenaries', 'Fan faction background / recruitment', 'The Draugr League Takes All!',
+     'Cinead Trumbull (with replies from Solomon Finch and others)', 'btm_topic57_20220912.html',
+     'Custom mercenary collective Draugr League faction background and recruitment thread.'),
+    ('battletechmercenaries', 'Fan faction roster / unit depot', 'Draugr League unit depot',
+     'Draugr League / Battletech-Mercenaries community', 'btm_forum23_20220509.html',
+     'Unit depot page for the custom Draugr League; lists Draugr League Summary thread by Cinead Trumbull.'),
+    ('battletechmercenaries', 'Fan custom designs board', 'Design Contest: Small Craft',
+     'Battletech-Mercenaries community', 'btm_forum47_20230311.html',
+     'Fan small craft design contest board with entries including Small Craft Design Contest, Noracaff Er-sg3, Longhorn Strike Craft and Telson Strike Craft.'),
+
+    ('kerlin_chapters', 'Fan chapter / faction', 'Hamburg Husaren (MechForce Germany chapter)',
+     'Hamburg Husaren chapter (kerlin.de)', 'kerlin_3028_20261217.html',
+     'Fan-made MechForce Germany mercenary chapter on the 3031 timeline; formed 1999.'),
+    ('kerlin_chapters', 'Fan chapter history', 'Hamburg Husaren - History', 'Hamburg Husaren chapter (kerlin.de)',
+     'kerlin_3028his_20261217.html', 'Fan-written chapter history from 1699 to 3028.'),
+    ('kerlin_chapters', 'Fan battle reports', 'Hamburg Husaren - Chapterfights', 'Hamburg Husaren chapter (kerlin.de)',
+     'kerlin_3028fig_20261217.html', 'Chapterfight records with dates, opponents, kills, losses and salvage.'),
+    ('kerlin_chapters', 'Fan pilot roster / NPC names', 'Hamburg Husaren - Bestenliste (ranking)',
+     'Hamburg Husaren chapter (kerlin.de)', 'kerlin_3028ran_20261217.html',
+     'Member/pilot rankings with callsigns such as Dustin "Binford" Bracker and Markus "Coki" Kerlin.'),
+    ('kerlin_chapters', 'Fan story index', 'Hamburg Husaren - Geschichten (stories)',
+     'Hamburg Husaren chapter members (Coki, Lars Hedke, Dustin Bracker, Norbert "MadMan" Schmetz, Roger und Robert Witte, and others)',
+     'kerlin_3028stor_20261217.html', 'Index of fan stories and battle reports, with author credits.'),
+    ('kerlin_chapters', 'Fan chapter / faction', 'Death Bringer (Gray Death Legion chapter, MechForce Germany)',
+     'Death Bringer chapter (kerlin.de)', 'kerlin_3058_20261217.html',
+     'Fan-made MechForce Germany chapter on the Inner Sphere timeline.'),
+    ('kerlin_chapters', 'Fan chapter history', 'Death Bringer - History', 'Death Bringer chapter (kerlin.de)',
+     'kerlin_3058his_20261217.html', 'Fan-compiled Gray Death Legion and master timeline history from 3021 to 3058.'),
+    ('kerlin_chapters', 'Fan battle reports', 'Death Bringer - Chapterfights', 'Death Bringer chapter (kerlin.de)',
+     'kerlin_3058fig_20261217.html', 'Chapterfight records with dates, opponents and results.'),
+    ('kerlin_chapters', 'Fan pilot roster / NPC names', 'Death Bringer - Bestenliste 3058er',
+     'Death Bringer chapter (kerlin.de)', 'kerlin_3058ran_20261217.html',
+     'Member/pilot rankings with callsigns and battle results.'),
+    ('kerlin_chapters', 'Fan story index', 'Death Bringer - Geschichten (stories)',
+     'Death Bringer chapter members', 'kerlin_3058stor_20261217.html',
+     'Index of fan stories and battle reports, with author credits.'),
+    ('kerlin_chapters', 'Fan chapter / faction',
+     'The Reivers (Clan Wolf 4th Striker Cluster chapter, MechForce Germany)',
+     'The Reivers chapter (kerlin.de)', 'kerlin_clan_20261217.html',
+     'Fan-made MechForce Germany Clan chapter, formerly Red Death, on the Clan timeline.'),
+    ('kerlin_chapters', 'Fan chapter history', 'The Reivers - Geschichte des Red Death', 'The Reivers chapter (kerlin.de)',
+     'kerlin_clanhis_20261217.html', 'Fan-written history of the 4th Striker Cluster Red Death/The Reivers with Clan Wolf timeline.'),
+    ('kerlin_chapters', 'Fan battle reports', 'The Reivers - Chapterfights', 'The Reivers chapter (kerlin.de)',
+     'kerlin_clanfig_20261217.html', 'Chapterfight records with dates, opponents and results.'),
+    ('kerlin_chapters', 'Fan pilot roster / NPC names', 'The Reivers - Ranking', 'The Reivers chapter (kerlin.de)',
+     'kerlin_clanran_20261217.html', 'Member/pilot rankings with callsigns and battle results.'),
+    ('kerlin_chapters', 'Fan story index', 'The Reivers - Stories', 'The Reivers chapter members',
+     'kerlin_clanstor_20261217.html', 'Index of fan stories and battle reports, with authors including Andre Füssel, Peter Kalich and Markus Kerlin.'),
+
+    ('tarafuse', 'Fan story', 'Untitled Story #1', 'Tim Rafuse', 'tarafuse_story1_20261217.html',
+     "First-person fan story featuring Norvan's Mercenaries and its pilots; page says created and maintained by Tim Rafuse."),
+    ('zabutontei', 'Fan story', 'ネプチューン・アドベンチャー (Neptune Adventure)',
+     '座布団亭本舗 (Zabutontei Honpo)', 'zabutontei_story_ex12_20261217.html',
+     'Japanese fan short story in the Kurtz series with characters Kurtz, Rio, Dione and Hanae; site calls it secondary BattleTech fiction.'),
+    ('zabutontei', 'Fan story index', '書庫 - クルツシリーズ (Kurtz series index)',
+     '座布団亭本舗 (Zabutontei Honpo)', 'zabutontei_syoko_20261217.html',
+     'Index of the fan-fiction Kurtz series and related BattleTech short stories; lists characters and story titles.'),
 ]
 
 CHECKS = [
@@ -496,9 +816,23 @@ def html_text(s):
     return '\n'.join(lines)
 
 
+def extract_pdf_text(path):
+    try:
+        proc = subprocess.run(['pdftotext', '-layout', path, '-'], capture_output=True)
+    except FileNotFoundError:
+        raise SystemExit('pdftotext is required to extract PDF text: ' + path)
+    if proc.returncode != 0:
+        raise SystemExit('pdftotext failed for ' + path + ': ' + proc.stderr.decode('utf-8', 'replace'))
+    return proc.stdout.decode('utf-8', 'replace').replace('\f', '\n\n').strip()
+
+
 def main():
     os.makedirs(os.path.join(ROOT, 'extracted', 'pages'), exist_ok=True)
     os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
+
+    page_meta = {}
+    for entry in PAGES:
+        page_meta[(entry[0], entry[1])] = entry
 
     manifest = []
     by_site = {}
@@ -508,8 +842,13 @@ def main():
         raw_path = os.path.join(ROOT, 'pages', site, filename)
         if not os.path.exists(raw_path):
             raise SystemExit('Missing raw page: ' + raw_path)
-        raw = read_html(raw_path)
-        text = html_text(raw)
+        if filename.lower().endswith('.pdf'):
+            kind = 'pdf'
+            text = extract_pdf_text(raw_path)
+        else:
+            kind = 'html'
+            raw = read_html(raw_path)
+            text = html_text(raw)
         ext_rel = f'extracted/pages/{site}/{filename}.txt'
         ext_path = os.path.join(ROOT, ext_rel)
         os.makedirs(os.path.dirname(ext_path), exist_ok=True)
@@ -525,7 +864,7 @@ def main():
         by_site.setdefault(site, []).append((filename, title, source_url, ts, text, capture_source))
         manifest.append({
             'site': site,
-            'kind': 'html',
+            'kind': kind,
             'local_path': f'pages/{site}/{filename}',
             'source_url': source_url,
             'capture_timestamp': ts,
@@ -569,7 +908,31 @@ def main():
         for row in CHECKS:
             w.writerow(row)
 
-    print(f'Wrote {len(manifest)} pages, {len(by_site)} site extracts, {len(SITES)} site rows, {len(CHECKS)} check rows.')
+    fan_rows = []
+    for site, content_type, title, creator, filename, notes in FAN_CONTENT:
+        entry = page_meta.get((site, filename))
+        if entry is None:
+            raise SystemExit(f'FAN_CONTENT references unknown page: {site}/{filename}')
+        source_url, ts = entry[2], entry[3]
+        capture_source = entry[6] if len(entry) > 6 else 'wayback'
+        fan_rows.append({
+            'site': site,
+            'content_type': content_type,
+            'title': title,
+            'creator_or_attribution': creator,
+            'local_path': f'pages/{site}/{filename}',
+            'source_url': source_url,
+            'capture_timestamp': ts,
+            'capture_source': capture_source,
+            'notes': notes,
+        })
+    with open(os.path.join(ROOT, 'data', 'fan_content.csv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=['site', 'content_type', 'title', 'creator_or_attribution', 'local_path',
+                                          'source_url', 'capture_timestamp', 'capture_source', 'notes'])
+        w.writeheader()
+        w.writerows(fan_rows)
+
+    print(f'Wrote {len(manifest)} pages, {len(by_site)} site extracts, {len(SITES)} site rows, {len(CHECKS)} check rows, {len(fan_rows)} fan-content rows.')
 
 
 if __name__ == '__main__':

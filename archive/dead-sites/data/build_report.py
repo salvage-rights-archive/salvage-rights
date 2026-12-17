@@ -18,28 +18,43 @@ def main():
     sites = read_csv('sites.csv')
     pages = read_csv('manifest_pages.csv')
     checks = read_csv('checks.csv')
+    fan = read_csv('fan_content.csv')
     counts = {}
     for p in pages:
         counts[p['site']] = counts.get(p['site'], 0) + 1
 
     archived = [s for s in sites if counts.get(s['slug'], 0) > 0]
     not_archived = [s for s in sites if counts.get(s['slug'], 0) == 0]
-    live_count = sum(1 for p in pages if p.get('capture_source') == 'live')
-    wayback_count = sum(1 for p in pages if p.get('capture_source') != 'live')
+    html_pages = [p for p in pages if p.get('kind', 'html') == 'html']
+    pdf_pages = [p for p in pages if p.get('kind') == 'pdf']
+    live_html = sum(1 for p in html_pages if p.get('capture_source') == 'live')
+    wayback_html = len(html_pages) - live_html
+    live_pdf = sum(1 for p in pdf_pages if p.get('capture_source') == 'live')
+    wayback_pdf = len(pdf_pages) - live_pdf
 
     out = []
     out.append('# Dead, locked and inactive BattleTech sites archive\n')
     out.append('Archive of old BattleTech forums, official sites, resource sites and blogs that are dead, locked, parked or inactive. Everything new lives under `archive/dead-sites/`; no existing repo files were changed.\n')
-    out.append('**Date of work:** 2026-12-16, continued 2026-12-17. **Method:** raw HTML copies. Wayback copies were fetched as `https://web.archive.org/web/{capture}id_/{original}` for dead, locked or read-only sites. Still-online static sites with no content activity for at least one year were copied directly from the live site on 2026-12-16 and 2026-12-17. Capture timestamps and live fetch times are kept in the manifests and extracted-text headers. Live status was checked with `curl` and HTTP requests. Only BattleTech, MechWarrior, Alpha Strike and related material was kept; Star Trek, Star Wars, D&D and other unrelated pages were skipped.\n')
+    out.append('**Date of work:** 2026-12-16, continued 2026-12-17. **Method:** raw HTML copies and selected PDFs. Wayback copies were fetched as `https://web.archive.org/web/{capture}id_/{original}` for dead, locked or read-only sites. Still-online static sites with no content activity for at least one year were copied directly from the live site on 2026-12-16 and 2026-12-17. Capture timestamps and live fetch times are kept in the manifests and extracted-text headers. Live status was checked with `curl` and HTTP requests. Only BattleTech, MechWarrior, Alpha Strike and related material was kept; Star Trek, Star Wars, D&D and other unrelated pages were skipped. For the 2026-12-17 fan-content pass, two fan PDFs from CBT Italia were saved and every fan work has creator attribution in `data/fan_content.csv`.\n')
     out.append('This pass continues the dead-site search beyond Geocities and textfiles.com. The existing dig in `docs/archive-org-archaeology-dig.md` already covers Pryde Rock Industries, ci-n.com, Moerdyk, Sampson and DBX Industries; those sites were not repeated here.\n')
     out.append('## Summary\n')
-    out.append(f'- **{len(archived)} sites archived**, with **{len(pages)} saved HTML pages** and readable text extracts ({live_count} live static copies and {wayback_count} Wayback copies).')
+    out.append(f'- **{len(archived)} sites archived**, with **{len(pages)} saved items** ({len(html_pages)} HTML pages and {len(pdf_pages)} PDFs) and readable text extracts ({live_html} live HTML copies, {live_pdf} live PDFs and {wayback_html + wayback_pdf} Wayback copies).')
     out.append(f'- **{len(not_archived)} other sites checked** but not archived in this pass (active, dead with no capture, parked, repurposed, already covered, or no longer BattleTech).')
     out.append('- **Old link directory and webring pass (2026-12-17):** followed old link lists (HPGnet Retrotech, LosTech Cache HPG Uplink, Old BattleTech links, btbooks.ru links, Irregulars Japan links, chapter and site link pages) and added **30 sites and 81 pages** (50 live static copies and 31 Wayback copies): 15 live static or inactive sites and 15 dead, parked or moved sites.')
+    out.append(f'- **Fan-made scenarios, factions and NPCs pass (2026-12-17):** added **53 HTML pages and 2 PDFs** from 7 already-archived sites, and catalogued **{len(fan)}** fan works and reference pages with creator attribution in `data/fan_content.csv`. Sites: CBT Italia, Battletech Online Sourcebook, Irregulares de Cranston Snord, Rasalhague Libre, Explorer\'s Column, BattleTech-Mercenaries and the Kerlin MechForce chapters.')
     out.append('- **Live static or inactive sites added (2026-12-17):** ISCS Map Archive (last updated 2003), LosTech Cache (last modified 2011), BattleTech Japanese Version review and Tim\'s BattleTech Page on OoCities, MekWars (last modified 2021, no longer maintained), TWoBT (copyright 1998-2010), MechForce Germany chapter pages (last modified 2012), BCG3025 (paused), Zabutontei Honpo (last update 2012), Mubo-mono no Chosen (content last changed 2014), Circle moreFUN (last modified 2008), the Russian sites Simonscenturia, Ural BattleTech League and RDL_NEMO, and Gag & Strait Jacket (main page 2008, wiki 2012).')
     out.append('- **Dead, parked or moved sites added (2026-12-17):** Ron and Randy\'s LEGO MechWarrior Page, BattleTechnology Magazine, BattleMech Designer 9.7, Masterful Creations, Star League Defense Forces Mapping Agency, Imperial Dog, Ore Mekku @651, Explorer\'s Column, BattleTech Online Sourcebook, and old French, Swiss, Dutch, Spanish, German and Russian sites. Wayback copies were saved.')
     out.append('- **Earlier in this archive:** BattleTech Universe (locked), Lords of the Battlefield (expired), Classic BattleTech old site/forum, Solaris7 old resource site, BattleCorps (offline since 2017), bg.battletech.com, MechWarrior 4, Austin Newberry BattleTech article, four inactive blogs, six earlier static inactive sites and the BattleTech-Mercenaries read-only forum archive.')
-    out.append('- No images, media, forum attachments or full thread crawls were downloaded in this pass; the saved pages are selected representative pages.\n')
+    out.append('- No images, media, forum attachments or full thread crawls were downloaded; the saved pages and PDFs are selected representative items.\n')
+
+    out.append('## Fan-made scenarios, factions and NPCs\n')
+    out.append(f'{len(fan)} entries are catalogued in `data/fan_content.csv` with the creator or publisher named on the saved page, the original URL, the capture timestamp and notes on characters, factions or scenarios. Attribution names are as published on the saved pages. This archive records provenance; it does not grant reuse permission.\n')
+    out.append('| Site | Type | Title | Creator / attribution | Local path | Source | Capture | Notes |')
+    out.append('|---|---|---|---|---|---|---|---|')
+    for r in fan:
+        source = 'Live' if r.get('capture_source') == 'live' else 'Wayback'
+        out.append(f"| {md(r['site'])} | {md(r['content_type'])} | {md(r['title'])} | {md(r['creator_or_attribution'])} | `{md(r['local_path'])}` | {md(r['source_url'])} | {source} {md(r['capture_timestamp'])} | {md(r['notes'])} |")
+    out.append('')
 
     out.append('## Archived sites\n')
     out.append('| Site | URL | Live status | Archive status | Pages | Notes |')
@@ -89,26 +104,30 @@ def main():
     out.append('- **Not archived in the 2026-12-17 pass:** Mercenary\'s Star (`mercs.web.fc2.com`) updated its news on 2026-12-13, MechForce Germany (`mechforce.de`) posted news on 2026-12-16, and Solaris VII Poland (`solaris7.pl`) has 2025 posts, so they are active. Domains now repurposed or parked were not archived: `mechwarrior.org`, `dropshipcommand.com`, `mwda.de`, `virtualworld.com`, `battletech.de`, `battletech.at` and `battletech-tw.at`. Several dead sites checked (`thudgun.com`, `wolvesau.net`, `mwuniverse.de`, `mechground.com`, `mwrealms.com`, `luckshire.com` DakGallery) were not archived in this pass.')
     out.append('- **Filtered out:** Star Trek, Star Wars and D&D sections were skipped. Brick Commander\'s Star Trek and Star Wars pages and Froggie\'s Star League Wars (Star Wars satire) page were not saved. The LosTech Cache main page and its HPG Uplink link list were skipped because they mention a Star Trek wiki and FASA\'s StarDate magazine.')
     out.append('- **Wayback rate limits:** some Wayback requests returned HTTP 429 or timed out; retries succeeded for all saved Wayback pages. The new live static copies were fetched directly.')
-    out.append('- **Scope:** selected pages only; no full forum thread crawl, no images/media, no attachments.\n')
+    out.append('- **Scope:** selected pages only; no full forum thread crawl, no images/media and no attachments, except the two linked CBT Italia fan PDFs. All 15 fan scenario/campaign posts on Irregulares de Cranston Snord, all 10 campaign posts on Rasalhague Libre and all 12 Kerlin chapter subpages were saved.')
+    out.append('- **Fan-content gaps:** BattleTech-Mercenaries NPC and roster threads named on the archived front page (The 521 Pc/npc List by DNA, Aura Wings Npcs And Other C... by Arikas, Black Talon Phoenix Npc Lib... by Nobrimovir Spendlove, Paper Tigers N P C Library by Jack Jones, Lothan Lancers - Npcs by samthetrue, Gabriel by Anton Kabrinsky) have no Wayback captures; the live forum returns an empty Forum Index shell. The archived front/index pages preserve the names and links.')
+    out.append('- **Other fan-content gaps:** Fnoor\'s individual BOS/*.txt custom design stat files and Coast Guard ship stat file mule-q.txt were not saved; the index pages are saved. Explorer\'s Column chronicle posts (BT年代記 1-11) summarize canon BattleTech history rather than fan scenarios, and most have no Wayback capture; only the Event 02 scenario and report posts were saved. Zabutontei and Tarafuse keep a story index and one saved example story each, not every story.')
 
     out.append('## How this folder is organised\n')
     out.append('| Path | Contents |')
     out.append('|---|---|')
     out.append('| `README.md` | This report |')
-    out.append('| `pages/<site>/` | Raw HTML pages as fetched: live copies for still-online static sites, Wayback copies for dead, locked or read-only sites |')
-    out.append('| `extracted/pages/<site>/*.txt` | Readable text per page with SOURCE, LIVE FETCH or WAYBACK CAPTURE, FILE and TITLE headers |')
+    out.append('| `pages/<site>/` | Raw HTML pages and two CBT Italia PDFs as fetched: live copies for still-online static sites, Wayback copies for dead, locked or read-only sites |')
+    out.append('| `extracted/pages/<site>/*.txt` | Readable text per page or PDF with SOURCE, LIVE FETCH or WAYBACK CAPTURE, FILE and TITLE headers |')
     out.append('| `extracted/<site>.md` | All extracted text for a site combined into one file |')
-    out.append('| `data/manifest_pages.csv` | Every saved page with source URL, capture timestamp, capture source, bytes, extracted-text path, title and note |')
+    out.append('| `data/manifest_pages.csv` | Every saved page and PDF with source URL, capture timestamp, capture source, bytes, extracted-text path, title and note |')
+    out.append('| `data/fan_content.csv` | Fan-made scenarios, factions, chapters, NPC/character pages and stories with creator attribution, source URL, capture timestamp and notes |')
     out.append('| `data/sites.csv` | Site list with live status, archive status and notes |')
     out.append('| `data/checks.csv` | Live HTTP status checks for candidate sites and blogs |')
     out.append('| `data/build_archive.py` | Script that builds extracts and CSV manifests from the raw pages |')
     out.append('| `data/build_report.py` | Script that builds this README from the CSV manifests |\n')
 
     out.append('## Validation\n')
-    out.append(f'- All {len(pages)} raw pages exist under `pages/` and match the byte sizes in `data/manifest_pages.csv`.')
+    out.append(f'- All {len(pages)} saved items exist under `pages/` and match the byte sizes in `data/manifest_pages.csv`.')
     out.append(f'- All {len(pages)} extracted text files exist under `extracted/pages/` and match the paths in `data/manifest_pages.csv`.')
     out.append(f'- All {len(archived)} per-site combined extracts exist under `extracted/`.')
-    out.append(f'- All {len(sites)} site rows and {len(checks)} check rows are present in `data/sites.csv` and `data/checks.csv`.\n')
+    out.append(f'- All {len(sites)} site rows and {len(checks)} check rows are present in `data/sites.csv` and `data/checks.csv`.')
+    out.append(f'- All {len(fan)} fan-content rows reference saved items in `data/manifest_pages.csv` and are present in `data/fan_content.csv`.\n')
 
     with open(os.path.join(ROOT, 'README.md'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(out))
