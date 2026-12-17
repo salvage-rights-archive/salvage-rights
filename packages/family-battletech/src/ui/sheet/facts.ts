@@ -15,6 +15,7 @@ import { runChecks } from "../../rules/checks";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { alternativeRulesUsed } from "../../data/alternative-rules";
+import { POWER_PACK_BOOK, installedPack } from "../../rules/power-packs";
 import { magazineRuleBook, magazineRuleLevel, magazineRulesUsed } from "../../data/battletechnology-rules";
 import { basicStatisticsOf, tierOf } from "../../data/battledroids-tiers";
 import { jumpPackMP } from "../../rules/bv1";
@@ -254,6 +255,15 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       short: `Optional rule: ${rule.short} (${levelRow(magazineRuleLevel(rule, ruleset), ruleset).label})`,
     })),
   ];
+  // The installed power pack of a reverse OmniMech (rules/power-packs.ts), named with the other rules the design is built by.
+  const pack = installedPack(record);
+  if (pack !== undefined) {
+    const fan = levelRow("fan-made", ruleset).label;
+    alternative.push({
+      full: `Reverse OmniMech, power pack installed: ${pack.name}, one of ${String(record.powerPacks?.length ?? 1)} (${POWER_PACK_BOOK}; ${fan}). With that play option on, add 1 to its piloting skill rolls in a turn it jumps`,
+      short: `Power pack: ${pack.name} (reverse OmniMech, ${fan})`,
+    });
+  }
   const quadRules = ruleset.rules?.quad;
   const specialRules = quadRules === undefined || record.configuration !== "quad" ? undefined : {
     title: `Four-legged walkers (${quadRules.cite.book}, p. ${String(quadRules.cite.page)})`,

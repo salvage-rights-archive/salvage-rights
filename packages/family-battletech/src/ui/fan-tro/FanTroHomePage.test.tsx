@@ -164,7 +164,8 @@ describe("Fan TROs home", () => {
     // No markdown is left on the page, and a post's own links and emphasis work.
     const body = document.querySelector("#ft-tro-pleiades-body");
     expect(body?.textContent).not.toMatch(/\]\(|\*\w|&amp;/);
-    expect(screen.getByRole("link", { name: "Thagomizer 1" }).getAttribute("href")).toContain("/1vk21rd/");
+    // The Thagomizer 2 and the 2.5 share a post, so its text stands in both entries.
+    for (const link of screen.getAllByRole("link", { name: "Thagomizer 1" })) expect(link.getAttribute("href")).toContain("/1vk21rd/");
     expect(screen.getByText("Drakehammer").tagName).toBe("EM");
     expect(screen.getByRole("region", { name: "Pilot Suit and Cockpit fluff" })).toBeTruthy();
     expect(screen.getByText(/^A field refit of LRM ammunition/)).toBeTruthy();

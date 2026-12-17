@@ -69,7 +69,7 @@ test("the Pleiades Mechworks fluff reads in its entries, clean in both themes an
 test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and their editor preview", async ({ page }, info) => {
   test.setTimeout(120_000);
   // An OmniMech has one entry, named by its chassis, with the links of each configuration.
-  for (const [name, entryName = name] of [["Gotterdammerung GDM-1"], ["Piranha IIC L", "Piranha IIC"], ["BattleLoader"], ["VTOL Hardsuit"]] as [string, string?][]) {
+  for (const [name, entryName = name] of [["Gotterdammerung GDM-1"], ["Piranha IIC L", "Piranha IIC"], ["BattleLoader"], ["VTOL Hardsuit"], ["Thagomizer 2.5"], ["Dart SCT-I"]] as [string, string?][]) {
     await page.goto(`${DEV}/battletech/fan-tros/home`);
     await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
     const entry = entryOf(page, entryName);
@@ -85,4 +85,23 @@ test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and th
     await page.getByRole("link", { name: `${name}: Open in Classic` }).click();
     await expect(page.getByText(/is not saved yet/)).toBeVisible();
   }
+});
+
+// The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.
+test("the Sparrow prints with either power pack and trades them in the editor", async ({ page }, info) => {
+  await page.goto(`${DEV}/battletech/classic/sheet?id=pleiades-sparrow-spa-1g`);
+  await expect(page.getByRole("heading", { level: 1, name: "Sparrow SPA-1G record sheet" })).toBeVisible();
+  await page.getByRole("link", { name: "Jump", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Sparrow SPA-1J record sheet" })).toBeVisible();
+  await page.screenshot({ path: info.outputPath("sparrow-sheet.png"), fullPage: true });
+  await page.goto(`${DEV}/battletech/classic/editor?id=pleiades-sparrow-spa-1g`);
+  const panel = page.getByRole("region", { name: "Reverse OmniMech" });
+  await panel.getByRole("button", { name: "Install Jump" }).click();
+  await expect(panel.getByRole("button", { name: "Install Ground" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: /Sparrow SPA-1J/ })).toBeVisible();
+  await panel.screenshot({ path: info.outputPath("sparrow-panel.png") });
+  expect((await new AxeBuilder({ page }).include("main").analyze()).violations).toEqual([]);
+  await page.setViewportSize({ width: 320, height: 700 });
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
 });

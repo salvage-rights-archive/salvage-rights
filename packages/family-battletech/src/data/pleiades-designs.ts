@@ -69,6 +69,8 @@ export interface PleiadesMechSpec {
   /** Underwater MP from the UMUs in `mounts`. */
   umu?: number;
   slips?: readonly string[];
+  /** A reverse OmniMech (rules/power-packs.ts): the name of this sheet's power pack. The specs of one chassis with a pack are one 'Mech with each of them. */
+  pack?: string;
   /** Our own short line for the design's notes (shown with the design in the list). */
   overview?: string;
 }
@@ -104,7 +106,7 @@ export const CREDIT_NOTE =
 /** The sheets of these vehicles print no year: the year the record needs is our choice. */
 const YEAR_OURS = " The sheet prints no year; 3025 is our choice (the era of its technology), credited to both teams.";
 
-const SPARROW_PACKS = "Not an OmniMech: the post calls it a \u201creverse omnimech\u201d. The weapons are fixed and the engine is what swaps, a 210 for the SPA-1G and a 180 with six jump jets for the SPA-1J. The rules have no swappable engine, so each is a 'Mech of its own.";
+const SPARROW_PACKS = "Not an OmniMech: the post calls it a \u201creverse omnimech\u201d. The weapons are fixed and the engine is what swaps, a 210 for the SPA-1G and a 180 with six jump jets for the SPA-1J. It is built by our own house rule, Reverse OmniMech (Fan-made), so each carries both power packs and can trade one for the other in the editor or on its record sheet. The post gives the idea, the sheets and the prices; the rule is ours.";
 
 const PIRANHA_OMNI = "An OmniMech with two configurations, the Prime and the L, as the post says. Its sheets print each as a plain 'Mech; the base here is what the two share: frame, armor, engine and heat sinks. Every weapon and other item is a pod.";
 const NO_HANDS = { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } } as const;
@@ -127,20 +129,36 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
     jump: 6, overview: CREDIT_NOTE,
   },
   {
+    family: "mech", book: PLEIADES_BISHOP, name: "Bishop BSP-00", chassis: "Bishop", model: "BSP-00", tons: 40, year: 2750, cost: 3_542_560, bv: 912, armorFactor: 128, engine: 240,
+    heatSinks: 10, sinksAt: [["CT", 1]],
+    armor: { HD: 9, CT: { front: 18, rear: 5 }, LT: { front: 16, rear: 4 }, RT: { front: 16, rear: 4 }, LA: 12, RA: 12, LL: 16, RL: 16 },
+    mounts: [
+      ["medium-laser-is", "CT", 1, true], ["machine-gun-is", "LT"], ["ammo-srm-2-is", "LT"], ["srm-2-is", "LT"], ["ammo-machine-gun-half-is", "RT"], ["machine-gun-is", "RT"], ["srm-2-is", "RT"],
+      ["medium-laser-is", "RA"], ["medium-laser-is", "LA"],
+    ],
+    jump: 6, jetsAt: [["LT", 1], ["RT", 1], ["LL", 2], ["RL", 2]], overview: CREDIT_NOTE,
+  },
+  {
+    family: "mech", book: PLEIADES_CAVALIER, name: "Cavalier CAV-1", chassis: "Cavalier", model: "CAV-1", tons: 60, year: 3025, cost: 4_965_760, bv: 1086, armorFactor: 144, engine: 300, heatSinks: 10, sinksAt: [],
+    armor: { HD: 9, CT: { front: 20, rear: 5 }, LT: { front: 18, rear: 5 }, RT: { front: 18, rear: 5 }, LA: 14, RA: 14, LL: 18, RL: 18 },
+    mounts: [["medium-laser-is", "LA"], ["ammo-ac-5-is", "LA"], ["ac-5-is", "LA"], ["medium-laser-is", "RA"], ["ac-5-is", "RA"], ["ammo-ac-5-is", "RA"]],
+    jump: 0, jetsAt: [], overview: CREDIT_NOTE,
+  },
+  {
     family: "mech", book: PLEIADES_CAVALIER, name: "Cavalier CAV-3", chassis: "Cavalier", model: "CAV-3", tons: 60, year: 3025, cost: 4_912_960, bv: 1096, armorFactor: 168, engine: 240, heatSinks: 10,
     armor: { HD: 9, CT: { front: 23, rear: 8 }, LT: { front: 20, rear: 8 }, RT: { front: 20, rear: 8 }, LA: 16, RA: 16, LL: 20, RL: 20 },
     mounts: [["ac-5-is", "RT"], ["ac-5-is", "LT"], ["ammo-ac-5-is", "RT", 2], ["ammo-ac-5-is", "LT", 2], ["medium-laser-is", "CT", 2]],
     jump: 4, overview: CREDIT_NOTE,
   },
   {
-    family: "mech", book: PLEIADES_SPARROW, name: "Sparrow SPA-1G", chassis: "Sparrow", model: "SPA-1G", tons: 30, year: 2750, cost: 2_420_340, bv: 514, armorFactor: 80, engine: 210, heatSinks: 10,
+    family: "mech", book: PLEIADES_SPARROW, name: "Sparrow SPA-1G", chassis: "Sparrow", model: "SPA-1G", tons: 30, year: 2750, cost: 2_420_340, bv: 514, armorFactor: 80, engine: 210, heatSinks: 10, sinksAt: [["CT", 2]], pack: "Ground",
     armor: { HD: 9, CT: { front: 10, rear: 3 }, LT: { front: 10, rear: 2 }, RT: { front: 10, rear: 2 }, LA: 7, RA: 7, LL: 10, RL: 10 },
-    mounts: [["ac-2-is", "LT"], ["ammo-ac-2-is", "LT"]],
+    mounts: [["ammo-ac-2-is", "LT"], ["ac-2-is", "LT"]],
     jump: 0, overview: `${CREDIT_NOTE} ${SPARROW_PACKS}`,
   },
   {
     family: "mech", book: PLEIADES_SPARROW, name: "Sparrow SPA-1J", chassis: "Sparrow", model: "SPA-1J", tons: 30, year: 2750, cost: 2_233_140, bv: 496, armorFactor: 80, engine: 180,
-    heatSinks: 10, sinksAt: [["LT", 1], ["CT", 2]],
+    heatSinks: 10, sinksAt: [["LT", 1], ["CT", 2]], pack: "Jump",
     armor: { HD: 9, CT: { front: 10, rear: 3 }, LT: { front: 10, rear: 2 }, RT: { front: 10, rear: 2 }, LA: 7, RA: 7, LL: 10, RL: 10 },
     mounts: [["ammo-ac-2-is", "LT"], ["ac-2-is", "LT"]],
     jump: 6, jetsAt: [["LT", 3], ["RT", 3]], overview: `${CREDIT_NOTE} ${SPARROW_PACKS}`,
@@ -223,6 +241,25 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
       ["improved-jump-jet-is", "CT", 10], ["improved-jump-jet-is", "LL", 4], ["improved-jump-jet-is", "RL", 4],
     ],
     slips: ["The sheet's parts add to 58 tons against its 55-ton frame (the 13 heat sinks that give 23 points of cooling, the hardened armor and the nine improved jump jets are the heavy parts), and it prints 10 double and 3 single heat sinks but no sink criticals, so the engine holds 10 and the 3 single sinks have no slot. The print is kept and the checks report the overage and the unplaced sinks."],
+  },
+  {
+    family: "mech", book: PLEIADES_THAGOMIZER_2, name: "Thagomizer 2.5", chassis: "Thagomizer 2.5", model: "", tons: 30, year: 3132, cost: 8_708_440, bv: 832, armorFactor: 56, techBase: "mixed", engine: 270, engineType: "xl-clan",
+    structure: "endo-steel-clan", structureAt: [["LA", 6], ["HD", 1]], armorType: "hardened", myomer: "tsm", heatSinkType: "double", heatSinks: 10, sinksAt: [],
+    armor: { HD: 8, CT: { front: 8, rear: 2 }, LT: { front: 7, rear: 1 }, RT: { front: 7, rear: 1 }, LA: 5, RA: 5, LL: 6, RL: 6 },
+    mounts: [
+      ["partial-wing-clan", "LT"], ["partial-wing-clan", "RT"], ["hatchet-is", "RA"], ["tsm-is", "RA", 4], ["tsm-is", "LT"], ["tsm-is", "RT"],
+      ...(["LA", "RA", "LT", "RT", "CT", "LL", "RL"] as const).map((at) => ["null-signature-system-is", at] as const),
+      ...(["LA", "RA", "LT", "RT", "LL", "RL"] as const).map((at) => ["chameleon-lps-is", at] as const),
+    ],
+    jump: 9, jetsAt: [["CT", 1], ["LT", 4], ["RT", 4]],
+    overview: `${CREDIT_NOTE} Our Battle Value is 859 against the 832 the sheet prints: we count the hatchet at its doubled damage with Triple Strength Myomer.`,
+    printedSlots: [
+      ["hatchet-is", "RA", 4], ["tsm-is", "RA", 6], ["tsm-is", "RA", 7], ["tsm-is", "RA", 8], ["tsm-is", "RA", 9], ["tsm-is", "LT", 9], ["tsm-is", "RT", 9],
+      ["partial-wing-clan", "LT", 2], ["partial-wing-clan", "RT", 2],
+      ...(["LT", "RT"] as const).flatMap((at) => [5, 6, 7, 8].map((slot) => ["jump-jet-is", at, slot] as const)), ["jump-jet-is", "CT", 10],
+      ...(["LA", "RA", "LT", "RT"] as const).map((at) => ["null-signature-system-is", at, 10] as const), ["null-signature-system-is", "CT", 11], ["null-signature-system-is", "LL", 4], ["null-signature-system-is", "RL", 4],
+      ...(["LA", "RA", "LT", "RT"] as const).map((at) => ["chameleon-lps-is", at, 11] as const), ["chameleon-lps-is", "LL", 5], ["chameleon-lps-is", "RL", 5],
+    ],
   },
   // ---- BattleMechs of the posts read on 2026-12-17 (the jump jets, sinks and slots sit where the sheets print them) ----------
   {
@@ -442,6 +479,10 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
     armor: { f: 15, l: 14, r: 14, b: 13 }, armorTons: 3.5, heatSinks: 0, mounts: [["compartment-infantry-is", "body", 1]],
   },
   {
+    family: "vehicle", book: PLEIADES_DART, name: "Dart SCT-I", chassis: "Dart", model: "SCT-I", tons: 10, year: 3025, cost: 101_500, bv: 125, motive: "wige", cruise: 12, engine: "ice", turret: false,
+    armor: { f: 10, l: 10, r: 10, b: 10 }, armorTons: 2.5, heatSinks: 0, mounts: [["compartment-infantry-is", "body", 1]],
+  },
+  {
     family: "vehicle", book: PLEIADES_CYCLONE, name: "Cyclone", chassis: "Cyclone", model: "", tons: 35, year: 3025, note: CREDIT_NOTE + YEAR_OURS, cost: 859_917, bv: 418, motive: "hover", cruise: 7, engine: "ice", turret: false,
     armor: { f: 32, l: 30, r: 30, b: 20 }, armorTons: 7, heatSinks: 0, mounts: [["thumper-cannon-is", "f"], ["ammo-thumper-cannon-is", "body", 2]],
   },
@@ -482,6 +523,10 @@ export const pleiadesConfigurationsOf = (spec: PleiadesSpec): readonly PleiadesM
 /** The Pleiades design with this record id, when there is one: an OmniMech's chassis id gives its Primary configuration. */
 export const pleiadesSpecOf = (designId: string): PleiadesSpec | undefined =>
   PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === designId) ?? PLEIADES_DESIGNS.find((one) => isOmni(one) && pleiadesChassisId(one) === designId);
+
+/** The sheets of the reverse OmniMech this spec belongs to, one for each power pack, in their printed order; undefined for any other design. */
+export const pleiadesPacksOf = (spec: PleiadesMechSpec): readonly PleiadesMechSpec[] | undefined =>
+  spec.pack === undefined ? undefined : PLEIADES_DESIGNS.filter((one): one is PleiadesMechSpec => one.family === "mech" && one.pack !== undefined && one.chassis === spec.chassis);
 
 /** The designs as units: an OmniMech once, by its Primary configuration. */
 export const PLEIADES_UNITS: readonly PleiadesSpec[] = PLEIADES_DESIGNS.filter((spec) => (pleiadesConfigurationsOf(spec)?.[0] ?? spec) === spec);

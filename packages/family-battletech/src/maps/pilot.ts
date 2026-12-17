@@ -17,6 +17,7 @@ import { TW_FACING_AFTER_FALL } from "../data/tw-tables";
 import { gyroState, legState, legsOf } from "./critical";
 import { LOCATION_WORDS, groupings, strike } from "./damage";
 import { moveMode } from "./move";
+import { NO_RULES, pilotingParts, type Part, type PlayRules } from "./play-options";
 import { facingLabel, turn, type BoardUnit, type PendingRoll } from "./units";
 import { hurtWarrior } from "./warrior";
 
@@ -111,8 +112,8 @@ export interface PilotingRoll {
   line: string;
 }
 
-/** Rolls a piloting skill roll for one event of the table (p. 60), or for a roll the damage left waiting. */
-export function pilotingRoll(unit: Roller, seed: number, event: PilotingEvent | { label: string; modifier: number }): PilotingRoll {
+/** Rolls a piloting skill roll for one event of the table (p. 60), or for a roll the damage left waiting. `extra` is what a rule in force adds. */
+export function pilotingRoll(unit: Roller, seed: number, event: PilotingEvent | { label: string; modifier: number }, extra: readonly Part[] = []): PilotingRoll {
   const skill = pilotPiloting(unit);
   const { label, modifier } = typeof event === "string" ? PILOTING_EVENTS[event] : event;
   // A shut-down 'Mech and one whose warrior is out fail without a roll (p. 59).
@@ -120,7 +121,7 @@ export function pilotingRoll(unit: Roller, seed: number, event: PilotingEvent | 
     const why = unit.shutdown === true ? "is shut down" : "has its warrior unconscious";
     return { passed: false, seed, line: `${unit.name} needs a piloting skill roll for ${label}, but it ${why}, so the roll fails (p. 59) and it falls.` };
   }
-  const terms = [...(modifier === 0 ? [] : [{ label: "the event", value: modifier }]), ...damageTerms(unit)];
+  const terms = [...(modifier === 0 ? [] : [{ label: "the event", value: modifier }]), ...damageTerms(unit), ...extra];
   const target = skill + terms.reduce((sum, term) => sum + term.value, 0);
   const roll = rollDice(seed);
   const passed = roll.total >= target;
@@ -145,7 +146,7 @@ export interface Fall {
  * (p. 60). Our reading: a fall into Depth 1 or deeper water puts the prone 'Mech under the surface (p. 57: a prone
  * 'Mech in Depth 1 is submerged), so its damage is halved.
  */
-export function fall(unit: BoardUnit, seed: number, levels: number, underwater = false, phaseModifier = 0, pilotModifier = 0): Fall {
+export function fall(unit: BoardUnit, seed: number, levels: number, underwater = false, phaseModifier = 0, pilotModifier = 0, rulesParts: readonly Part[] = []): Fall {
   const die = rollValue(seed, 6);
   const roll = die.value + 1;
   const row = TW_FACING_AFTER_FALL.find((entry) => entry.roll === roll) ?? { roll: 1, turn: 0, column: "front" as const };
@@ -170,7 +171,7 @@ export function fall(unit: BoardUnit, seed: number, levels: number, underwater =
     if (hurt.line !== "") lines.push(hurt.line);
   } else if (!pool) {
     const extra = phaseModifier + pilotModifier + Math.max(0, levels - 1);
-    const avoid = pilotingRoll(after, next, { label: "the warrior to ride out the fall", modifier: extra });
+    const avoid = pilotingRoll(after, next, { label: "the warrior to ride out the fall", modifier: extra }, rulesParts);
     next = avoid.seed;
     lines.push(avoid.line.replace("and keeps its feet", "and the warrior is unhurt").replace("and falls", "and the warrior is hurt").replace("(p. 60)", "(p. 69)"));
     if (!avoid.passed) {
@@ -188,25 +189,26 @@ export function fall(unit: BoardUnit, seed: number, levels: number, underwater =
  * more points of damage taken in it. Each is rolled on its own; once the 'Mech falls, the rest are moot. Our reading: a
  * 'Mech already prone has no fall to avoid, so its rolls are dropped.
  */
-export function resolvePending(unit: BoardUnit, seed: number, underwater = false): Fall {
+export function resolvePending(unit: BoardUnit, seed: number, underwater = false, rules: PlayRules = NO_RULES): Fall {
   const waiting: PendingRoll[] = [...(unit.pending ?? [])];
   if ((unit.phaseDamage ?? 0) >= 20) waiting.push({ ...PILOTING_EVENTS.heavyDamage });
   const cleared: BoardUnit = { ...unit };
   delete cleared.pending;
   delete cleared.phaseDamage;
   if (waiting.length === 0 || unit.role !== "mech" || unit.prone === true) return { unit: cleared, seed, line: "" };
+  const extra = pilotingParts(cleared, rules);
   let next = seed;
   const lines: string[] = [];
   for (const one of waiting) {
     if (one.fall === true) {
-      const dropped = fall(cleared, next, 0, underwater, 0, one.pilotModifier ?? 0);
+      const dropped = fall(cleared, next, 0, underwater, 0, one.pilotModifier ?? 0, extra);
       return { unit: dropped.unit, seed: dropped.seed, line: [...lines, `${unit.name} falls automatically: ${one.label} (p. 60).`, dropped.line].join(" ") };
     }
-    const check = pilotingRoll(cleared, next, one);
+    const check = pilotingRoll(cleared, next, one, extra);
     next = check.seed;
     lines.push(check.line);
     if (!check.passed) {
-      const dropped = fall(cleared, next, 0, underwater, one.modifier);
+      const dropped = fall(cleared, next, 0, underwater, one.modifier, 0, extra);
       return { unit: dropped.unit, seed: dropped.seed, line: [...lines, dropped.line].join(" ") };
     }
   }

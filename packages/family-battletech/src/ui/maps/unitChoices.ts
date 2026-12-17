@@ -13,6 +13,7 @@ import type { Catalog } from "../../rules/catalog";
 import { platoonOf } from "../../rules/infantry/platoon";
 import { arcLocation, splitOf, structurePoints, type MechRecord } from "../../rules/mech";
 import { resolveConfiguration } from "../../rules/omni";
+import { hasPowerPacks, packRecords } from "../../rules/power-packs";
 import { armorLocations, isFusion, structurePoints as vehicleStructure, type VehicleRecord } from "../../rules/vehicle/vehicle";
 import { equipmentItems, heatSinkCapacity, jumpMP } from "../../rules/walk";
 import type { HeldUnit } from "../../scenarios/loader";
@@ -25,7 +26,7 @@ export type UnitKind = Pick<BoardUnit, "role" | "weight" | "body" | "tons">;
 
 /** A saved unit the page offers to put on the board: a unit with its library key, name and movement points. */
 export interface UnitChoice extends UnitKind {
-  /** The saved unit's key: "mech:<id>", "omni:<id>", "vehicle:<id>" or "infantry:<id>". */
+  /** The saved unit's key: "mech:<id>" ("mech:<id>@<pack>" for another power pack of it), "omni:<id>", "vehicle:<id>" or "infantry:<id>". */
   key: string;
   name: string;
   /** The movement points the unit has for a turn. */
@@ -33,7 +34,7 @@ export interface UnitChoice extends UnitKind {
   /** The weapons its record carries, with the range bands of the equipment table. */
   weapons?: BoardWeapon[];
   /** What a 'Mech's record gives the board: Jumping MP, heat sinks, whether it may flip its arms, armor and structure by location, critical slots. */
-  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots">;
+  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack">;
   /** What a vehicle's or platoon's record gives the board: armor and structure by location, motive and crew state, troopers. */
   extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
   /** A unit a scenario holds off the board: it brings its pilot, damage and side with it. */
@@ -124,6 +125,7 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
       ...(jump === undefined || jump <= 0 ? {} : { jump }),
       ...(sinks === undefined ? {} : { sinks }),
       ...(canFlip ? { canFlip } : {}),
+      ...(hasPowerPacks(record) ? { powerPack: true } : {}),
       ...(locations === undefined ? {} : { locations }),
       ...(slots === undefined ? {} : { slots }),
     },
@@ -135,13 +137,14 @@ export function mechChoices(entries: readonly SavedEntry[], catalog: Catalog | n
   const choices: UnitChoice[] = [];
   for (const entry of entries) {
     if (entry.game !== "classic") continue;
-    const record = entry.record;
-    if (record !== undefined) {
-      const name = `${record.name.chassis} ${record.name.model}`.trim();
+    // A reverse OmniMech is offered once with each of its power packs: the choice is made before the game.
+    for (const { pack, record } of entry.record === undefined ? [] : packRecords(entry.record)) {
+      const title = `${record.name.chassis} ${record.name.model}`.trim();
+      const name = pack === undefined ? title : `${title} (${pack.name})`;
       const read = tryRead(() => mechFromRecord(record, catalog));
       choices.push(
         mechChoice(
-          `mech:${entry.id}`,
+          pack?.stored === undefined ? `mech:${entry.id}` : `mech:${entry.id}@${pack.id}`,
           name,
           record.tons,
           bodyOf(record.configuration),
@@ -152,8 +155,8 @@ export function mechChoices(entries: readonly SavedEntry[], catalog: Catalog | n
       );
       const last = choices[choices.length - 1];
       if (last && hasConversionGear(record.mounts)) Object.assign(last, { conv: true as const, modeName: modeName("mech", undefined) });
-      continue;
     }
+    if (entry.record !== undefined) continue;
     const chassis = entry.chassis;
     if (chassis === undefined) continue;
     const prime = chassis.configurations.find((configuration) => configuration.id === chassis.primaryId)?.code;

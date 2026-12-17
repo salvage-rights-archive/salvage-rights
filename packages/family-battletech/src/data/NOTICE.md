@@ -30,9 +30,9 @@ Equipment:
 'Mechs:
 
 - Journeyman, 14 December 2025
-- Bishop, 26 July 2026
-- Cavalier, 16 May 2026
-- Sparrow, 25 October 2026 (the SPA-1G and the SPA-1J)
+- Bishop, 26 July 2026 (the BSP-1, and the BSP-00 sheet it links)
+- Cavalier, 16 May 2026 (the CAV-3, and the CAV-1 sheet it links)
+- Sparrow, 25 October 2026 (the SPA-1G and the SPA-1J; the rule that swaps their power packs is ours, docs/house-rule-reverse-omnimech.md)
 - Pack Huntress, 11 January 2026
 - Atlas Killer, 7 December 2025
 - Sliver, 15 November 2025
@@ -42,7 +42,7 @@ Equipment:
 - Rhino, 1 December 2025
 - Glassfish Trainer, 13 December 2026
 - Gonfalcon, 8 November 2026
-- Thagomizer 2, 11 October 2026
+- Thagomizer 2, 11 October 2026 (and the Thagomizer 2.5 sheet it links)
 - Piranha IIC, 28 December 2025 (an OmniMech: the Prime and the L)
 - Hammerhands HMH-3H, 18 January 2026
 - Linnorn, 25 January 2026
@@ -62,7 +62,7 @@ Equipment:
 
 Vehicles:
 
-- Dart, 7 June 2026
+- Dart, 7 June 2026 (the SCT, and the SCT-I sheet it links)
 - Cyclone, 29 November 2026
 - Lugger VTOL, 1 November 2026
 - Weasel Light Weapon Carrier, 18 October 2026

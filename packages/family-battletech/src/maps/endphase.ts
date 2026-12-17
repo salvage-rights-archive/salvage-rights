@@ -139,7 +139,7 @@ export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: numbe
       delete quiet.phaseDamage;
       return quiet;
     }
-    const done = resolvePending(unit, next, underwaterAt(map, unit));
+    const done = resolvePending(unit, next, underwaterAt(map, unit), rules);
     next = done.seed;
     if (done.line !== "") lines.push(done.line);
     return done.unit;

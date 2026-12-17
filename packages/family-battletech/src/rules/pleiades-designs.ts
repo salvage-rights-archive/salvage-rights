@@ -9,13 +9,25 @@ import { defaultFixedMounts, resolveConfiguration, splitRecord } from "./omni";
 import type { OmniChassis } from "./omni";
 import { setPartType } from "./part-mounts";
 import { unmarkOfficial } from "./official";
+import { withSparePack } from "./power-packs";
 import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
-import { offersPleiadesDesigns, pleiadesChassisId, pleiadesConfigurationId, pleiadesConfigurationsOf, pleiadesDesignId, pleiadesSpecOf } from "../data/pleiades-designs";
+import { offersPleiadesDesigns, pleiadesChassisId, pleiadesConfigurationId, pleiadesConfigurationsOf, pleiadesDesignId, pleiadesPacksOf, pleiadesSpecOf } from "../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
 
+/** A sheet's 'Mech. A reverse OmniMech's carries the pack of each of its other sheets on the shelf, the list in the same order whichever is installed. */
 const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
+  const own = sheetRecord(spec, editionId, catalog);
+  const sheets = pleiadesPacksOf(spec);
+  if (sheets === undefined) return own;
+  return sheets.reduce<MechRecord>(
+    (made, sheet) => (sheet === spec ? { ...made, powerPacks: [...(made.powerPacks ?? []), { id: sheet.model.toLowerCase(), name: sheet.pack ?? sheet.model }] } : withSparePack(made, sheet.pack ?? sheet.model, sheetRecord(sheet, editionId, catalog), sheet.model.toLowerCase())),
+    own,
+  );
+};
+
+const sheetRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const clan = spec.techBase === "mixed" || spec.techBase === "clan";
   const sinks = spec.heatSinkType === "double-clan" ? "double-heat-sink-clan" : spec.heatSinkType === "double" ? "double-heat-sink-is" : "heat-sink-is";
   // Where the sheet places the sinks and jets, they are items like any other and the builder has none left to place.
@@ -59,6 +71,15 @@ const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog)
       if (row?.techBase === "clan") mount.techBase = "clan";
     }
   }
+  // Slots the sheet prints where the builder's own placement would put them elsewhere (the hatchet's four cells, the improved jump jets).
+  const used = new Set<string>();
+  for (const [equipmentId, location, slot] of spec.printedSlots ?? []) {
+    const mount = record.mounts.find((one) => one.equipmentId === equipmentId && !used.has(one.id));
+    if (mount === undefined) continue;
+    used.add(mount.id);
+    mount.location = location;
+    mount.slot = slot;
+  }
   // The structure's and the armor's slots go into what the sheet's items leave free; what finds no slot stays unplaced.
   for (const [part, type, at] of [["structure", spec.structure, spec.structureAt], ["armor", spec.armorType, spec.armorAt]] as const) {
     if (type === undefined) continue;
@@ -76,15 +97,6 @@ const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog)
         break;
       }
     }
-  }
-  // Slots the sheet prints where the builder's own placement would put them elsewhere (the hatchet's four cells, the improved jump jets).
-  const used = new Set<string>();
-  for (const [equipmentId, location, slot] of spec.printedSlots ?? []) {
-    const mount = record.mounts.find((one) => one.equipmentId === equipmentId && !used.has(one.id));
-    if (mount === undefined) continue;
-    used.add(mount.id);
-    mount.location = location;
-    mount.slot = slot;
   }
   return record;
 };

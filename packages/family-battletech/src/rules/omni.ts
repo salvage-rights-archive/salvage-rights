@@ -329,7 +329,8 @@ export const brokenBy = (before: OmniChassis, after: OmniChassis, catalog: Catal
  * Whether a 'Mech may be built Omni: not an IndustrialMech (TechManual p.64), and only a body the books allow, so not a Land-Air 'Mech (IO:AE p.108); a body this
  * tool does not know is refused too. The Configuration list, Make Omni and the `omni-unit-type` check all read this. It takes the unit's rules level too, though nothing reads it yet: a custom OmniLAM (a body offered at Fan-made and up) will, so that one answer can say so.
  */
-export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration" | "rulesLevel"> & Partial<Pick<MechRecord, "techBase" | "editionId">>): Allowed {
+export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration" | "rulesLevel"> & Partial<Pick<MechRecord, "techBase" | "editionId" | "powerPacks">>): Allowed {
+  if (record.powerPacks !== undefined) return { ok: false, why: "A 'Mech with swappable power packs cannot be built as an OmniMech" };
   if (mechTypeOf(record).industrial) return { ok: false, why: "An IndustrialMech cannot be built as an OmniMech", cite: tm(64) };
   // A book that builds Omnis for one tech base only: the Rules of Warfare puts the Omni choice inside its sentence about Clan technology (p. 99).
   // A caller that names no edition or tech base (a body question alone) skips this rule.

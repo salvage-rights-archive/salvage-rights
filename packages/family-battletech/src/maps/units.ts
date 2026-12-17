@@ -91,6 +91,8 @@ export interface BoardUnit {
   jumped?: boolean;
   /** The Jumping MP the record gives (p. 53): one for each jump jet. Absent or 0: the unit cannot jump. */
   jump?: number;
+  /** True when the 'Mech is built with swappable power packs (rules/power-packs.ts): the Reverse OmniMech play option reads it. */
+  powerPack?: boolean;
   /** The hexes the unit has moved this turn, for the target movement modifier (p. 107). */
   hexes?: number;
   /** The heat built up this turn by moving and firing, added to `heat` in the End Phase (pp. 158-159). */
@@ -492,6 +494,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   const count = (one: unknown): number | undefined => (typeof one === "number" && Number.isFinite(one) && one >= 0 ? one : undefined);
   const jump = count(value.jump);
   if (jump !== undefined && jump > 0) unit.jump = jump;
+  if (value.powerPack === true && unit.role === "mech") unit.powerPack = true;
   const hexes = count(value.hexes);
   if (hexes !== undefined && hexes > 0) unit.hexes = hexes;
   const heatBuilt = count(value.heatBuilt);

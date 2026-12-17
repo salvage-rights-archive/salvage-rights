@@ -43,6 +43,7 @@ import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
+import { hasPowerPacks, installPack, powerPackFindings, withoutPowerPacks } from "./power-packs";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
 import { equipmentItems, mascOf, movementPenalty, rowOf, stemOf, TSM_ROWS, tsmOf } from "./walk";
 
@@ -1863,6 +1864,7 @@ export const CHECKS: Check[] = [
   { id: "quad-rules", editions: "all", run: quadRulesCheck },
   { id: "unsupported", editions: "all", run: unsupportedCheck },
   { id: "omni", editions: "all", run: omniCheck },
+  { id: "power-pack", editions: "all", run: ({ record }) => powerPackFindings(record) },
   { id: "frankenmech", editions: "all", run: frankenCheck },
   { id: "arms", editions: "all", run: armCheck },
   { id: "pairing", editions: "all", run: pairingCheck },
@@ -2038,6 +2040,16 @@ function checksOf(record: MechRecord, catalog: Catalog): Finding[] {
       out.push(...check.run({ record, layout, catalog }));
     } catch {
       out.push(finding(check.id, "note", `The ${check.id} check could not be completed for this record.`));
+    }
+  }
+  // A reverse OmniMech must be legal with each of its packs: what another pack breaks is reported under that pack's name, and what every pack breaks only once.
+  if (hasPowerPacks(record)) {
+    const said = new Set(out.map((f) => f.message));
+    for (const { id, name, stored } of record.powerPacks ?? []) {
+      if (stored === undefined) continue;
+      for (const f of checksOf(withoutPowerPacks(installPack(record, id)), catalog)) {
+        if (f.level !== "note" && !said.has(f.message)) out.push({ ...f, message: `With power pack "${name}": ${f.message}`, where: { field: "powerPacks" } });
+      }
     }
   }
   const cited = citeToEdition(out, record.editionId);
