@@ -26,17 +26,17 @@ export const EQUIPMENT_GROUPS: GroupRule[] = [
   { id: "large-craft", label: "Large-craft systems", match: words("dropshuttle-bay|docking-collar-post-boom|docking-collar-pre-boom|sldf-sds-jammer-system|wob-super-jump-drive|dragons-breath-launch-system|sds-drone-control-system|caspar-ii-control-system|autonomous-tactical-analysis-computer|direct-tactical-analysis-control-system|sds-self-destruct-system|improved-shielded-aerospace-srcs|mobile-hpg|ground-mobile-hpg|small-ncss|large-ncss|naval-tug-adaptor") },
   { id: "carrying", label: "Carrying and transport equipment", match: words("structural-bracing|hospital-equipment|sensor-comm-gear|drone-carrying-bay|scout-sensors|rescue-pod|foot-infantry-carrier|jump-infantry-carrier|loading-equipment|passenger-compartment|passenger-bay|medical-bay|magnetic-clamp|vdc|compartment-infantry|bay-vehicle-light|bay-vehicle-heavy|bay-vehicle-super-heavy|bay-mech|bay-fighter|bay-small-craft|bay-infantry-foot|bay-infantry-jump|bay-infantry-motorized|bay-infantry-mechanized|bay-protomech|bay-battle-armor-4|bay-battle-armor-5|bay-battle-armor-6") },
   { id: "actuators", label: "Actuator enhancement", match: words("aes-arm|aes-leg") },
-  { id: "stealth", label: "Stealth and signature systems", match: words("chameleon-lps|null-signature-system|void-signature-system") },
+  { id: "stealth", label: "Stealth and signature systems", match: words("chameleon-lps|null-signature-system|void-signature-system|stealth-cloak") },
   { id: "command", label: "Command consoles and modules", match: words("cockpit-command-console|collapsible-command-module|remote-drone-command-console") },
   { id: "defensive", label: "Defensive equipment", match: words("chain-drape|ams|case|shield|laser-anti-missile|pds|armored-component|canister-armor|modular-armor|armored-motive-system|harjel|harjel-ii|harjel-iii|full-head-ejection-system|aquatic-survival-system") },
-  { id: "heat", label: "Heat and movement equipment", match: words("icewind-cooling|heat-sink|jump-jet|jump-pack|mechanical-jump-booster|partial-wing|umu|supercharger|masc|tsm|triple-strength|super-cooled|coolant|laser-insulator|lam|conversion-gear") },
-  { id: "electronics", label: "Electronics and targeting", match: words("gunnery-targeting-equipment|c3|ecm|probe|imager|tag|cews|electronic-warfare|recon-camera|remote-sensor|remote-sensors|apollo|targeting-computer|long-range-targeting|short-range-targeting|variable-range-targeting|anti-aircraft-targeting|multi-trac|enhanced-satellite-uplink|artemis|viral-jammer|chaff|drone-operating-system|alcyone|blue-saviour|recon-drone") },
+  { id: "heat", label: "Heat and movement equipment", match: words("icewind-cooling|heat-sink|jump-jet|jump-pack|mechanical-jump-booster|partial-wing|umu|supercharger|masc|tsm|triple-strength|super-cooled|coolant|laser-insulator|lam|conversion-gear|ground-effect-jump-jets") },
+  { id: "electronics", label: "Electronics and targeting", match: words("gunnery-targeting-equipment|c3|ecm|probe|imager|tag|cews|electronic-warfare|recon-camera|remote-sensor|remote-sensors|apollo|targeting-computer|long-range-targeting|short-range-targeting|variable-range-targeting|anti-aircraft-targeting|multi-trac|enhanced-satellite-uplink|artemis|viral-jammer|chaff|drone-operating-system|alcyone|blue-saviour|recon-drone|spider-drone") },
   { id: "aerospace", label: "Bombs and aerospace equipment", match: words("bomb|bay-door|look-down-radar|flight-deck|helipad|landing-deck|service-refueling-arm") },
-  { id: "special", label: "Anti-personnel and special weapons", match: words("booby-trap|machine-gun|machine-gun-array|a-pods|b-pods|grenade|mine|mine-dispenser|taser|fluid-gun|m-pod") },
+  { id: "special", label: "Anti-personnel and special weapons", match: words("booby-trap|machine-gun|machine-gun-array|a-pods|b-pods|grenade|demolition-charge|mine|mine-dispenser|taser|fluid-gun|m-pod") },
   { id: "physical", label: "Physical weapons", match: words("melee|claws|battleclaw-mk4|mace|lance|talons|hatchet|sword|retractable-blade|chain-whip|myomer-whip|flail|spikes|ram-plate|vibroblade") },
   { id: "missile", label: "Missile weapons", match: words("fusillade|lrm|srm|srt|lrt|mrm|mml|atm|rocket-launcher|narc|thunderbolt|mortar") },
-  { id: "energy", label: "Energy weapons", match: words("laser|ppc|plasma|flamer|tsemp|binary|blazer|bombast|centurion|capacitor|chemical") },
-  { id: "ballistic", label: "Ballistic weapons", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|advanced-ammunition-feed") },
+  { id: "energy", label: "Energy weapons", match: words("laser|ppc|plasma|flamer|tsemp|emp|binary|blazer|bombast|centurion|capacitor|chemical") },
+  { id: "ballistic", label: "Ballistic weapons", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|advanced-ammunition-feed|mech-buster") },
 ];
 export const OTHER_GROUP = { id: "other", label: "Other equipment" };
 
@@ -45,7 +45,7 @@ export const AMMO_GROUPS: GroupRule[] = [
   { id: "ammo-other", label: "Ammunition: machine guns, flamers and other", match: words("plasma|chemical|flamer|machine-gun|nail-rivet|fluid-gun|taser|ams|c3-remote-sensor-launcher|pds|tear-gas|remote-sensor-dispenser") },
   { id: "ammo-artillery", label: "Ammunition: artillery", match: words("arrow-iv|thumper|sniper|long-tom|artillery|air-defense-arrow|inferno-iv|active-iv|vibrabomb-iv|cruise-missile-50|cruise-missile-70|cruise-missile-90|cruise-missile-120") },
   { id: "ammo-missile", label: "Ammunition: missile", match: words("fusillade|lrm|srm|srt|lrt|mrm|mml|atm|narc|thunder|thunderbolt|inferno|swarm|swarm-i|semi-guided|harpoon|artemis|mortar|streak|rocket|spitfire|beehive") },
-  { id: "ammo-ballistic", label: "Ammunition: ballistic", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|armor-piercing|flechette|precision|fragmentation|boosted") },
+  { id: "ammo-ballistic", label: "Ammunition: ballistic", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|armor-piercing|flechette|precision|fragmentation|boosted|mech-buster") },
 ];
 export const AMMO_OTHER_GROUP = { id: "ammo-other", label: "Ammunition: machine guns, flamers and other" };
 

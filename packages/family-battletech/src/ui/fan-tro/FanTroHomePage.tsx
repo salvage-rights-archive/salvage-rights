@@ -163,7 +163,6 @@ function ClassEntry({ type }: { type: FanTroClass }) {
     <section className="ft-class" aria-labelledby={`ft-class-${type.id}`}>
       <h3 id={`ft-class-${type.id}`}>{type.name}</h3>
       <p className="ft-class__line">{type.short}</p>
-      <p className="ft-class__status">{type.status}</p>
       <p>{type.summary}</p>
       <section className="ft-class__writeup" aria-label={`${type.name} fluff`}>
         <h4>Fluff</h4>
@@ -191,7 +190,6 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
     <article className="ft-unit" aria-labelledby={`ft-unit-${unit.id}`}>
       <h5 id={`ft-unit-${unit.id}`}>{unit.name}</h5>
       <p className="ft-unit__line">{unit.line}</p>
-      <p className="ft-unit__status">{unit.status}</p>
       <p>{unit.summary}</p>
       {variants.map((variant) => {
         const suffix = variants.length > 1 ? ` (${variant.mode})` : "";

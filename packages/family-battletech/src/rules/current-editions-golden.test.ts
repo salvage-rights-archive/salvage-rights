@@ -58,6 +58,11 @@ const ADDED_SINCE = new Set([
   "light-ac-10-is", "light-ac-20-is", "rac-10-is", "rac-20-is", "ammo-light-ac-10-is", "ammo-light-ac-20-is", "ammo-rac-10-is", "ammo-rac-20-is",
   // Conversion gear (docs/fan-tro-transformables.md section 7), held by rules/fan-made-rows.test.ts and ui/fan-tro/FanTroBuilder.test.tsx.
   "conversion-gear-is", "vtolam-jet-booster-is", "tandem-rotor-is", "transformable-bay-infantry-foot-is", "transformable-quarters-steerage-is",
+  // Archaeology-TRO fan equipment from dead sites, held by rules/archaeology-tro.test.ts.
+  "mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "small-emp-cannon-is", "medium-emp-cannon-is", "large-emp-cannon-is",
+  "ground-effect-jump-jets-is", "ammo-screamer-narc-pods-is", "medium-flamer-is", "block-clearer-ultra-heavy-flamer-is", "ultra-ppc-is",
+  "mech-buster-light-is", "mech-buster-heavy-is", "ammo-mech-buster-light-is", "ammo-mech-buster-heavy-is",
+  "basic-spider-drone-is", "advanced-spider-drone-is", "spider-drone-bomb-module-is", "spider-drone-sensor-module-is", "spider-drone-courier-module-is", "stealth-cloak-is",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
