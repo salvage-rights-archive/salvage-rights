@@ -26,7 +26,7 @@ import { attackerMoveOf, damageAt, emptySheet, specialValue, targetMoveOf } from
 import type { CombatContext, StrategyContext, StrategyDecision, TableUnit } from "./aces-resolve";
 import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCard, turnStateOf, withTurnState, currentCommand } from "./aces-turn";
 import type { TurnRecords } from "./aces-turn";
-import { applyEndPhase, crippled, currentIf, currentRear, escape, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
+import { applyEndPhase, crippled, currentIf, currentSpecials, currentRear, escape, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
 import { physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
@@ -221,6 +221,19 @@ function rearAt(d: AsCard["damage"] | null, bracket: RangeId | null): number {
   return figure(bracket === "S" ? d.s : bracket === "M" ? d.m : d.l);
 }
 
+/**
+ * The heat a successful weapon attack applies with the HT special at this distance (ASCE p. 79), Weapon Hits taken off: 0 with
+ * no HT or beyond its reach. It is staged on the target with the hit; a target without a Heat scale takes it as damage instead
+ * (ASCE p. 49), which the End Phase does.
+ */
+export function heatAt(u: GameUnit, distance: number): number {
+  const ht = currentSpecials(u.play, u.card).find((s) => s.code === "HT");
+  const bracket = rangeBracket(distance);
+  if (ht === undefined || bracket === null || bracket === "E") return 0;
+  const value = Number.parseFloat(ht.values[bracket === "S" ? 0 : bracket === "M" ? 1 : 2] ?? "0");
+  return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
+}
+
 /** The damage a weapon attack deals at a distance with an Overheat, from the unit's current values; a REAR attack uses REAR figures and no OV. */
 export function weaponDamage(u: GameUnit, distance: number, ov: number, rear = false): WeaponDamage {
   const bracket = rangeBracket(distance);
@@ -351,6 +364,8 @@ export interface AttackRecord {
   rolls?: number;
   successes?: number;
   natural12?: boolean;
+  /** Heat a hit applies with the HT special at the attack's range (ASCE p. 79); staged with the hit, or as damage on a target with no Heat scale. */
+  heat?: number;
   /** Damage the attacker takes (Charge, Death from Above). */
   attackerDamage?: number;
   /** Why there is no attack, in our words. */
@@ -406,7 +421,8 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   const critCheck = delivered && damage > 0 && (r.natural12 === true || r.physical === "anti-mech");
   const attackerDamage = r.attackerDamage ?? 0;
   const stageOn = (u: GameUnit): GameUnit => {
-    if (u.id === r.targetId && delivered && damage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck ? { critCheck: true } : {}) }] } };
+    const heat = delivered && r.kind === "weapon" ? Math.max(0, r.heat ?? 0) : 0;
+    if (u.id === r.targetId && delivered && (damage > 0 || heat > 0)) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck ? { critCheck: true } : {}), ...(heat > 0 ? { heat } : {}) }] } };
     if (u.id === r.attackerId && attackerDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: attackerDamage }] } };
     return u;
   };

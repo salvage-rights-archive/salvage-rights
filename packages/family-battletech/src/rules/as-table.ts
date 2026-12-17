@@ -18,6 +18,8 @@ export interface TableUnit {
   external: number;
   /** It chooses to spike its heat by 1 in this End Phase ('Mechs, ASCE p. 53). */
   deliberate: boolean;
+  /** It ends the turn in water 1" deep or more, which sheds 1 heat in the End Phase (ASCE p. 53, Cooling Down step 2). */
+  inWater?: boolean;
   /** A transformable unit (CONV) now in another mode: that mode's card and name, in place of the force member's own card. */
   mode?: TableMode;
   /** A mode change under way this turn: the unit stays put, makes no attack and uses its old card; the End Phase swaps the card. */
@@ -224,7 +226,7 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
       return value;
     };
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
-    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true });
+    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true, inWater: u.inWater === true });
     for (const event of [...noted, ...result.events]) last.push({ index, event });
     const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}) };
     const to = u.changing;

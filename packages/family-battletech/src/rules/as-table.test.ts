@@ -80,4 +80,11 @@ describe("the table's numbers", () => {
     expect(table.units[0]).toMatchObject({ external: 0, deliberate: false });
     expect(applyMotive(table.units[0]?.play as PlayState, "half").moveHits).toEqual(["motive-half"]);
   });
+
+  it("sheds 1 heat for a unit that ends the turn in water 1 inch deep or more (ASCE p. 53)", () => {
+    const cards = [card(2, 2), card(2, 2)];
+    let table = setUnit(setUnit(newTable("f", cards), 0, { attacked: true, inWater: true }), 1, { attacked: true });
+    table = { ...table, units: table.units.map((u) => ({ ...u, play: { ...u.play, heat: 2 } })) };
+    expect(endTurn(table, cards, dice).units.map((u) => u.play.heat)).toEqual([1, 2]);
+  });
 });

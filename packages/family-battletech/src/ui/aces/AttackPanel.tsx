@@ -8,7 +8,7 @@ import type { ForceName, GameUnit } from "../../rules/aces-game";
 import { answer, step } from "../../rules/aces-resolve";
 import type { AttackDecision, Reply } from "../../rules/aces-resolve";
 import { effectivePriority } from "../../rules/aces-deck";
-import { COMBAT_CITE, beginAttack, cannotAttack, combatActivatables, combatContext, combatForce, combatOf, combatSides, manualAttackers, physicalHit, recordAttack, setTerrain, weaponDamage, whoAttacksNext } from "../../rules/aces-combat";
+import { COMBAT_CITE, beginAttack, cannotAttack, combatActivatables, combatContext, combatForce, combatOf, combatSides, heatAt, manualAttackers, physicalHit, recordAttack, setTerrain, weaponDamage, whoAttacksNext } from "../../rules/aces-combat";
 import { forceLabel, fromResolver, unitById } from "../../rules/aces-turn";
 import type { PanelProps } from "./ActivationCard";
 import { useStepHeading } from "./ActivationCard";
@@ -114,6 +114,7 @@ function AutomatedAttack({ game, records, apply, unit, headingRef }: Pick<PanelP
             minimal={minimal}
             ov={decision.ov}
             ovAdds={kind === "weapon" ? wd.ovAdds : 0}
+            heat={kind === "weapon" ? heatAt(unit, distance) : 0}
             attackerOnHit={hit?.toAttackerOnHit ?? 0}
             attackerOnMiss={hit?.toAttackerOnMiss ?? 0}
             apply={apply}
