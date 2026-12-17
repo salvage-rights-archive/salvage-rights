@@ -4,6 +4,7 @@ import { AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULT
 import type { CritKind } from "../data/alpha-strike";
 import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
 import type { Autorotation, MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
+import { proportionalSchedule } from "./aces-deck";
 import { formatDamage } from "./as-unit";
 import type { Atmosphere } from "./atmosphere";
 import type { AsCard } from "./as-unit";
@@ -48,6 +49,8 @@ export interface TableState {
   atmosphere?: Atmosphere;
   /** The team's optional Autorotation house rule (docs/house-rule-autorotation.md). Absent: off. */
   autorotation?: Autorotation;
+  /** This turn's Initiative, once rolled; ending the turn clears it. */
+  initiative?: TableInitiative;
 }
 
 const MODE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
@@ -243,5 +246,47 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
     else next.mode = to;
     return next;
   });
-  return { ...table, turn: table.turn + 1, units, last };
+  const next: TableState = { ...table, turn: table.turn + 1, units, last };
+  delete next.initiative;
+  return next;
 }
+
+// ---- Initiative ----------------------------------------------------------------------------------------------------------------
+
+/** The turn's Initiative as typed or rolled: both sides' 2D6 and how many units the other side still has (ASCE pp. 31-32). */
+export interface TableInitiative {
+  ours: number;
+  theirs: number;
+  theirUnits: number;
+}
+
+export type TableSide = "us" | "them";
+
+export interface InitiativeOutcome {
+  /** The winner, or "tie": both sides roll again (ASCE p. 31). */
+  winner: TableSide | "tie";
+  /** The Movement Phase in order: the loser moves first, and the side with at least twice as many units moves that many at a time
+   * (Unequal Number of Units, ASCE p. 32). Empty on a tie. */
+  order: { side: TableSide; count: number }[];
+}
+
+/** Our units that still take part: not destroyed and not withdrawn. */
+export const unitsInPlay = (table: TableState): number => table.units.filter((u) => !u.play.destroyed && !u.play.escaped).length;
+
+/** Who won the Initiative and the order the units move in. */
+export function tableInitiative(table: TableState, roll: TableInitiative): InitiativeOutcome {
+  if (roll.ours === roll.theirs) return { winner: "tie", order: [] };
+  const winner: TableSide = roll.ours > roll.theirs ? "us" : "them";
+  const loser: TableSide = winner === "us" ? "them" : "us";
+  const count = (side: TableSide): number => (side === "us" ? unitsInPlay(table) : Math.max(0, Math.floor(roll.theirUnits)));
+  const order = proportionalSchedule(count(loser), count(winner)).map((s) => ({ side: s.side === "loser" ? loser : winner, count: s.count }));
+  return { winner, order };
+}
+
+/** Keeps this turn's Initiative on the table; ending the turn clears it. */
+export const withInitiative = (table: TableState, roll: TableInitiative | undefined): TableState => {
+  const next: TableState = { ...table };
+  if (roll === undefined) delete next.initiative;
+  else next.initiative = roll;
+  return next;
+};

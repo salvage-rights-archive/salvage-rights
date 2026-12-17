@@ -296,3 +296,25 @@ describe("card specials in Aces attacks (ASCE pp. 44, 76-78)", () => {
     expect(endOf(game).heatChoices).toEqual({});
   });
 });
+
+describe("mechanized battle armor riding a target (ASCE p. 49)", () => {
+  const find = (game: AcesGame, id: string) => [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === id)!;
+  const riding = (armor = 4, structure = 4): AcesGame =>
+    mapUnit(newGame(), "a2", (u) => ({ ...u, card: { ...u.card, type: "BA", specials: parseSpecials("MEC") }, play: { ...u.play, armor, structure }, flags: { ...u.flags, mountedIn: "a1" } }));
+  const shoot = (game: AcesGame, extra: Partial<Parameters<typeof recordAttack>[1]>) =>
+    recordAttack(game, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 9, hit: true, damage: 3, ...extra });
+
+  it("on 1-4 the carrier takes the hit, on 5-6 the battle armor does, and what it cannot hold goes on to the carrier", () => {
+    let game = shoot(riding(), { riderRoll: 4 });
+    expect([find(game, "a1").play.staged, find(game, "a2").play.staged]).toEqual([[{ damage: 3 }], []]);
+    game = shoot(riding(), { riderRoll: 6 });
+    expect([find(game, "a1").play.staged, find(game, "a2").play.staged]).toEqual([[], [{ damage: 3 }]]);
+    game = shoot(riding(1, 1), { riderRoll: 5 });
+    expect([find(game, "a1").play.staged, find(game, "a2").play.staged]).toEqual([[{ damage: 1 }], [{ damage: 2 }]]);
+  });
+
+  it("an area-effect hit is not split", () => {
+    const game = shoot(riding(), { riderRoll: 6, areaEffect: true });
+    expect([find(game, "a1").play.staged, find(game, "a2").play.staged]).toEqual([[{ damage: 3 }], []]);
+  });
+});

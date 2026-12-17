@@ -367,6 +367,8 @@ export interface AttackRecord {
   rear?: boolean;
   /** An area-effect attack (artillery, bombs): a shield does not dampen it (ASCE p. 77). */
   areaEffect?: boolean;
+  /** The 1D6 for mechanized battle armor riding the target (ASCE p. 49), when the players rolled it; absent, the game rolls. */
+  riderRoll?: number;
   ov?: number;
   /** Multiple attack rolls: rolls made, those that succeeded, and whether a natural 12 was among them. */
   rolls?: number;
@@ -442,9 +444,27 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   const delivered = rawDelivered && !pntEliminated;
   const critCheck = delivered && damage > 0 && (r.natural12 === true || r.physical === "anti-mech");
   const attackerDamage = r.attackerDamage ?? 0;
+  // Mechanized battle armor riding the target: 1D6, on 5-6 it takes the damage instead, any beyond what it has left going to the
+  // carrier; area-effect damage skips this (ASCE p. 49).
+  const rider = delivered && damage > 0 && targetUnit && r.areaEffect !== true
+    ? [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.flags.mountedIn === targetUnit.id && inPlay(u) && u.card.type === "BA" && u.card.specials.some((s) => s.code === "MEC" || s.code === "XMEC"))
+    : undefined;
+  let riderDamage = 0;
+  let rolledRider = false;
+  if (rider && targetUnit) {
+    const die = r.riderRoll ?? dice1d6(game, turnStateOf(game).rollCount);
+    rolledRider = r.riderRoll === undefined;
+    if (die >= 5) {
+      const left = Math.max(0, rider.play.armor + rider.play.structure - rider.play.staged.reduce((sum, h) => sum + h.damage, 0));
+      riderDamage = Math.min(damage, left);
+      damage -= riderDamage;
+    }
+    lines.push(logLine(game, `${targetUnit.name} carries ${rider.name}: 1D6 ${String(die)}, ${die >= 5 ? `the battle armor takes ${String(riderDamage)}${damage > 0 ? `, ${String(damage)} more goes on to the carrier` : ""}` : "the carrier takes the damage"}.`, asceCite(49)));
+  }
   const stageOn = (u: GameUnit): GameUnit => {
     const heat = delivered && r.kind === "weapon" ? Math.max(0, r.heat ?? 0) : 0;
-    if (u.id === r.targetId && delivered && (damage > 0 || heat > 0)) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck ? { critCheck: true } : {}), ...(heat > 0 ? { heat } : {}) }] } };
+    if (u.id === r.targetId && delivered && (damage > 0 || heat > 0)) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck && riderDamage === 0 ? { critCheck: true } : {}), ...(heat > 0 ? { heat } : {}) }] } };
+    if (rider && u.id === rider.id && riderDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: riderDamage, ...(critCheck ? { critCheck: true } : {}) }] } };
     if (u.id === r.attackerId && attackerDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: attackerDamage }] } };
     return u;
   };
@@ -457,7 +477,7 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     if (cycled.reshuffled) lines.push(logLine(game, `${attacker.name}'s deck is reshuffled: every card back to its movement side.`, COMBAT_CITE.cycle.cite));
   }
   const weapon = r.kind === "weapon" || r.kind === "indirect";
-  const next: AcesGame = { ...game, sides, decks };
+  const next: AcesGame = rolledRider ? bumpRollCount({ ...game, sides, decks }) : { ...game, sides, decks };
   return addLog(
     withCombat({ ...next, sight: emptySheet() }, (c) => {
       const rest = { ...c, done: { ...c.done, [r.attackerId]: { weapon, ov: r.ov ?? 0, ...(r.targetId && r.kind !== "none" ? { target: r.targetId } : {}) } } };
