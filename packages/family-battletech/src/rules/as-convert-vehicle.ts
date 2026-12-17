@@ -34,6 +34,8 @@ import {
   MELEE_IDS,
   MHQ_CITE,
   CARGO_TRANSPORT,
+  LIQUID_CARGO_CODE,
+  LIQUID_CARGO_TRANSPORT,
   MHQ_ITEMS,
   OMNI_CITE,
   STEALTH_IDS,
@@ -560,6 +562,8 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   // Cargo Transport (p. 122): the tons of cargo space.
   const cargo = items.reduce((sum, i) => sum + ((CARGO_TRANSPORT.byAmount as readonly string[]).includes(i.row.id) ? (i.mount.amount ?? 0) : (CARGO_TRANSPORT.containers as readonly string[]).includes(i.row.id) ? CARGO_TRANSPORT.containerTons : 0), 0);
   if (tidy(cargo) > 0) add(make("CT", [fmt(cargo)]), `${fmt(cargo)} tons of cargo space`, CARGO_TRANSPORT.cite);
+  const liquid = items.reduce((sum, i) => sum + ((LIQUID_CARGO_TRANSPORT.ids as readonly string[]).includes(i.row.id) ? (i.mount.amount ?? 0) : 0), 0);
+  if (tidy(liquid) > 0) add(make(LIQUID_CARGO_CODE, [fmt(liquid)]), `${fmt(liquid)} tons of liquid cargo space (the team's LCT)`, LIQUID_CARGO_TRANSPORT.cite);
 
   // Mobile headquarters (p. 127): the points of the listed items, rounded down.
   const mhq = MHQ_ITEMS.reduce((sum, entry) => sum + items.filter((i) => entry.ids.includes(i.row.id)).reduce((s, i) => s + entry.points * (entry.perTon ? (i.mount.amount ?? 0) : 1), 0), 0);

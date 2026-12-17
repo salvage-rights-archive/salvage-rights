@@ -48,7 +48,7 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
         yearsInferred: true,
         bvInferred: true,
         printedNote:
-          "Fan-made: a VTOLAM's VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162) as its 'Mech build carries it. A tenth of the engine's weight, rounded up to the half ton; one slot in a torso. It works only in VTOL mode, as the canon booster; in 'Mech mode it does nothing. A VTOLAM mounts no jump jets: the rotor gives its lift.",
+          "Fan-made: a VTOLAM's VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162) as its 'Mech build carries it. A tenth of the engine's weight, rounded up to the half ton; one slot in a torso. It works only in VTOL mode, as the canon booster; in 'Mech mode it does nothing. Price as the canon booster, 10,000 an engine rating point. A VTOLAM mounts no jump jets: the rotor gives its lift.",
       },
       {
         // The tandem rotor of docs/house-rule-thin-atmosphere.md: no tail rotor, so more of the engine's power lifts; a VTOL only.
@@ -62,7 +62,7 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
         yearsInferred: true,
         bvInferred: true,
         printedNote:
-          "Fan-made, VTOL only: a second rotor head and sync shaft turn the rotor into a fore-and-aft tandem pair with no tail rotor. 2.5% of the vehicle's mass, rounded up to the half ton, on top of the 10% rotor; one slot in the body. The rotor is still one location. In a thin atmosphere the VTOL loses 1 Cruising MP instead of 2 (2\" of Move instead of 4\" in Alpha Strike).",
+          "Fan-made, VTOL only: a second rotor head and sync shaft turn the rotor into a fore-and-aft tandem pair with no tail rotor. 2.5% of the vehicle's mass, rounded up to the half ton, on top of the 10% rotor; one slot in the body. The rotor is still one location. In a thin atmosphere the VTOL loses 1 Cruising MP instead of 2 (2\" of Move instead of 4\" in Alpha Strike). Price: 10,000 a ton of the item, the rate of a 'Mech turret.",
       },
       // The hold a transformable 'Mech's one build carries for its craft mode: the canon Small Craft and vehicle spaces (TechManual pp. 239-240), which a
       // BattleMech may not mount, at their canon weight and price. Cargo and fuel use the canon cargo items (fuel as liquid cargo), which a 'Mech may mount.

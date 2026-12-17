@@ -24,6 +24,7 @@ import {
   TRANSPORT_CODES,
   TRANSPORT_MIN_CARGO_TONS,
 } from "../data/as-convert-aero";
+import { LIQUID_CARGO_CODE, LIQUID_CARGO_TRANSPORT } from "../data/as-convert-specials";
 import type { AeroSizeBand, CapitalClass, CapitalWeaponRow } from "../data/as-convert-aero";
 import {
   ARTILLERY_CANNON_ROWS,
@@ -867,8 +868,15 @@ function convertAeroSpecials(record: AeroRecord, catalog: Catalog, code: AeroCod
   if (large) {
     let cargo = 0;
     let cargoDoors = 0;
+    let liquid = 0;
+    let liquidDoors = 0;
     const byCode = new Map<string, { n: number; doors: number; cite: AscCite }>();
     for (const bay of record.bays ?? []) {
+      if (bay.kind === "cargo" && bay.cargo === "liquid") {
+        liquid += bay.capacity;
+        liquidDoors += bay.doors;
+        continue;
+      }
       if (bay.kind === "cargo") {
         cargo += bay.capacity;
         cargoDoors += bay.doors;
@@ -893,6 +901,7 @@ function convertAeroSpecials(record: AeroRecord, catalog: Catalog, code: AeroCod
       const kilo = cargo >= AERO_SPECIALS.cargoKilotons.ck;
       add(make(kilo ? "CK" : "CT", [`${fmt(kilo ? cargo / 1000 : cargo)}-D${String(cargoDoors)}`]), kilo ? "1,000 tons or more of cargo, in kilotons, with its doors" : "under 1,000 tons of cargo, with its doors", AERO_SPECIALS.cargoKilotons.cite);
     }
+    if (liquid > 0) add(make(LIQUID_CARGO_CODE, [`${fmt(liquid)}-D${String(liquidDoors)}`]), "liquid cargo, in tons, with its doors (the team's LCT)", LIQUID_CARGO_TRANSPORT.cite);
   }
 
   // Weapon classes and point defense.

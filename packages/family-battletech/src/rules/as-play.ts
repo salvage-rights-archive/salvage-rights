@@ -83,6 +83,18 @@ export const isWaterOnly = (card: Pick<AsCard, "move">): boolean => {
 /** A submersible card (Move letter s) fights from under the surface: only its TUR weapons and weapons that can fire underwater are usable. */
 export const isSubmergedCard = (card: Pick<AsCard, "move">): boolean => card.move.some((m) => m.inches > 0 && m.mode === "s");
 
+/** The reminder a water-only card carries, in words built from the card itself, as play rules it: where it may be, and for a
+ * submerged unit what it fires (its turret's TUR values when it has a turret, as attackDamage takes them, and its torpedoes,
+ * TOR); never SRM, LRM or indirect fire. Null for any other card. */
+export function waterOnlyNote(card: Pick<AsCard, "move" | "specials">): string | null {
+  if (!isWaterOnly(card)) return null;
+  if (!isSubmergedCard(card)) return "Water-only: it moves only on the surface of Depth 1+ water, never on land.";
+  const tur = card.specials.find((s) => s.code === "TUR");
+  const tor = card.specials.find((s) => s.code === "TOR");
+  const fires = tur ? `it attacks with its turret's ${tur.raw} values${tor ? ` and its torpedoes, ${tor.raw}` : ""}` : tor ? `its torpedoes, ${tor.raw}, still fire` : "";
+  return `Water-only, submerged: it moves only underwater in Depth 1+ water${fires ? `; ${fires}` : ""}. SRM, LRM and indirect fire cannot fire underwater.`;
+}
+
 /** True when the unit may use its IF special: a submerged submarine cannot fire SRM, LRM or their IF attack underwater. */
 export const canUseIf = (card: Pick<AsCard, "move" | "specials">): boolean => !isSubmergedCard(card) && card.specials.some((s) => s.code === "IF");
 

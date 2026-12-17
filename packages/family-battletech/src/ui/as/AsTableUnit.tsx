@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, atmosphereProblem, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
@@ -116,6 +116,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
     ...(motiveHits.length > 0 ? [["Motive damage", motiveHits.join(", ")] as [string, string]] : []),
     ...(play.stunned ? [["Crew", "stunned until the End Phase"] as [string, string]] : []),
     ...(grounded === null ? [] : [["Atmosphere", grounded] as [string, string]]),
+    ...(waterOnlyNote(card) === null ? [] : [["Water", waterOnlyNote(card) ?? ""] as [string, string]]),
   ];
 
   return (

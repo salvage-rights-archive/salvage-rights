@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, isImmobile, isSubmergedCard, isWaterOnly, motiveResult, newPlayState, stage, withdraws } from "./as-play";
+import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, isImmobile, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 import { eachRow } from "./each-row";
 
@@ -60,6 +60,16 @@ describe("table state", () => {
     expect(attackDamage(fresh, hydrofoil)).toEqual(submarine.damage);
     // Weapon Hits lower TUR figures too: 1 becomes 0*, and 0 stays 0 (ASCE errata v7.02, p. 50).
     expect(currentTurret(applyCrit(fresh, submarine, "weapon").state, submarine)).toEqual({ s: { value: 0, minimal: true }, m: { value: 0, minimal: true }, l: { value: 0 } });
+  });
+
+  it("words a water-only card's note from the card itself, for any vessel, not one design", () => {
+    const submarine = card({ type: "CV", ov: 0, move: [{ inches: 8, mode: "s" }], specials: parseSpecials("CONV, IF0*, TUR(1/1/0)") });
+    const torpedoBoat = card({ type: "CV", ov: 0, move: [{ inches: 6, mode: "s" }], specials: parseSpecials("TOR2/2/0") });
+    expect(waterOnlyNote(card({ type: "CV", move: [{ inches: 10, mode: "n" }] }))).toBe("Water-only: it moves only on the surface of Depth 1+ water, never on land.");
+    expect(waterOnlyNote(submarine)).toContain("attacks with its turret's TUR(1/1/0) values");
+    expect(waterOnlyNote(torpedoBoat)).toContain("its torpedoes, TOR2/2/0, still fire");
+    expect(waterOnlyNote(submarine)).not.toMatch(/hydrofoil|medium laser/i);
+    expect(waterOnlyNote(tank)).toBeNull();
   });
 
   it("pilot abilities in the table: Speed Demon, Hopper and Hot Dog (ASCE pp. 97, 99)", () => {

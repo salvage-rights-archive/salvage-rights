@@ -328,9 +328,9 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         {
           "code": "CT",
           "values": [
-            "9"
+            "5"
           ],
-          "raw": "CT9"
+          "raw": "CT5"
         },
         {
           "code": "IT",
@@ -338,6 +338,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
             "5"
           ],
           "raw": "IT5"
+        },
+        {
+          "code": "LCT",
+          "values": [
+            "4"
+          ],
+          "raw": "LCT4"
         },
         {
           "code": "LG",

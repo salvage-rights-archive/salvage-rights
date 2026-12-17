@@ -26,6 +26,8 @@ import {
   MELEE_IDS,
   MHQ_CITE,
   CARGO_TRANSPORT,
+  LIQUID_CARGO_CODE,
+  LIQUID_CARGO_TRANSPORT,
   MECH_INFANTRY_TRANSPORT,
   MHQ_ITEMS,
   NOT_CONVERTED,
@@ -147,6 +149,8 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   // Cargo Transport: the tons of cargo space (p. 122).
   const cargo = items.reduce((sum, i) => sum + ((CARGO_TRANSPORT.byAmount as readonly string[]).includes(i.row.id) ? (i.tons ?? 0) : (CARGO_TRANSPORT.containers as readonly string[]).includes(i.row.id) ? CARGO_TRANSPORT.containerTons : 0), 0);
   if (tidy(cargo) > 0) add(make("CT", [fmt(cargo)]), `${fmt(cargo)} tons of cargo space`, CARGO_TRANSPORT.cite);
+  const liquid = items.reduce((sum, i) => sum + ((LIQUID_CARGO_TRANSPORT.ids as readonly string[]).includes(i.row.id) ? (i.tons ?? 0) : 0), 0);
+  if (tidy(liquid) > 0) add(make(LIQUID_CARGO_CODE, [fmt(liquid)]), `${fmt(liquid)} tons of liquid cargo space (the team's LCT)`, LIQUID_CARGO_TRANSPORT.cite);
 
   // ---- Explosive components: CASE and ENE ----
   const explosive = explosiveComponents(items);
