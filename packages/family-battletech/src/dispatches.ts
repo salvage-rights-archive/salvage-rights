@@ -6,6 +6,18 @@ import type { Dispatch } from "@salvage-rights/shared";
  */
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
+    date: "2026-12-17",
+    kind: "added",
+    title: "Alpha Strike table: Initiative and Hull Down",
+    text: "Roll or type both sides' Initiative and the table tells you who moves first and how many at a time when the numbers are uneven. Units can go hull down, and the sheet shows what they fire with while they are.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "patched",
+    title: "Card specials now work in play",
+    text: "Several specials were only reminders. ARM, ARS, TSM, FR, AMS, shields and mimetic armor now do what the book says without anyone having to remember. In Aces, battle armor riding a carrier can take the hit for it, and the End Phase asks about water and deliberate overheating.",
+  },
+  {
     date: "2026-12-16",
     kind: "added",
     title: "Alpha Strike: Sprint, water cooling and HT heat",

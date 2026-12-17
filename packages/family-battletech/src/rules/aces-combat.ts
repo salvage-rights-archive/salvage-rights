@@ -303,6 +303,7 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
     ...new Set<AsAttackFlag>([
       ...flags,
       ...cardAttackFlags(attacker.card),
+      ...(target.play.hullDown === true ? (["target-hull-down"] as const) : []),
       ...(kind === "indirect" ? (["indirect"] as const) : []),
       ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
     ]),

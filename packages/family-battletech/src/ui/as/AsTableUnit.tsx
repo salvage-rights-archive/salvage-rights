@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, sprintMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, currentTurret, escape, hullDownCost, hullDownDamage, hullDownTarget, leaveHullDown, recordMove, sprintMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
@@ -13,6 +13,9 @@ import type { AsUnit } from "../../rules/as-unit";
 import { AS_SPA_INFO } from "../../data/as-spa-info";
 import { findSpa } from "../../rules/as-force";
 import { Bubbles, Stepper } from "./AsTableParts";
+
+/** The damage a hull down unit fires with, as words for the hint. */
+const hullDownWords = (d: ReturnType<typeof hullDownDamage>): string => (d ? `damage ${formatDamage(d.s)}/${formatDamage(d.m)}/${formatDamage(d.l)}` : "nothing: a vehicle with no turret cannot attack while hull down");
 
 const MOVES: [MoveMode, string][] = [
   ["standstill", "Stood still"],
@@ -217,6 +220,18 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
               <p className="bt-hint">{`Sprint: up to ${String(sprintMove(play, card, "asce", spas) ?? 0)}" of ground Move (x1.5, rounded up), TMM unchanged; it may not attack or do anything else this turn (ASCE p. 38).`}</p>
             )}
           </div>
+          {card.tmm !== null && (
+            <div className="bt-field">
+              <label>
+                <input type="checkbox" checked={play.hullDown === true} onChange={(event) => { change(setPlay(table, index, event.target.checked ? { ...play, hullDown: true } : leaveHullDown(play))); }} /> Hull down
+              </label>
+              <p className="bt-hint">
+                {play.hullDown === true
+                  ? `Hull down: TMM +0 and +1 to hit it unless from its rear; it cannot move until it leaves (4"). It fires with ${hullDownWords(hullDownDamage(play, card))}${currentTurret(play, card) && !vehicle ? ", or its turret alone with no penalty" : ""} (ASCE p. 38).`
+                  : `To go hull down: spend ${String(hullDownCost(card))}" of ground Move${card.type === "BM" || card.type === "IM" ? " (2\" for a Quad or Tripod)" : ""} and roll 2D6 for ${String(hullDownTarget(false))}+, or ${String(hullDownTarget(true))}+ in terrain with an extra Move cost or within 2" of an elevation change (ASCE p. 38).`}
+              </p>
+            </div>
+          )}
           {heat && (
             <div className="bt-field">
               <label>
