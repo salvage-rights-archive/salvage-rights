@@ -430,6 +430,12 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     }
   }
   if (rawDelivered && !pntEliminated && damage > 0 && attacker && targetUnit) {
+    // Underwater damage against a completely submerged unit is halved, rounded down, to at least 1; energy (ENE) weapons are exempt (ASCE p. 48).
+    if (targetUnit.play.submerged === "full" && (r.kind === "weapon" || r.kind === "indirect") && !attacker.card.specials.some((s) => s.code === "ENE")) {
+      const before = damage;
+      damage = Math.max(1, Math.floor(damage / 2));
+      lines.push(logLine(game, `${targetUnit.name} is completely submerged: the underwater damage is halved (${String(before)} to ${String(damage)}).`, asceCite(48)));
+    }
     const turretAms = targetUnit.card.specials.some((s) => s.code === "TUR" && (s.inner ?? []).some((i) => i.code === "AMS"));
     const ams = turretAms || targetUnit.card.specials.some((s) => s.code === "AMS");
     // AMS: 1 point off a missile attack (IF, SRM or LRM) from the front arc, or any arc from a turret; never below 1 (ASCE p. 76).
@@ -608,6 +614,7 @@ function endOne(game: AcesGame, u: GameUnit): { state: GameUnit["play"]; events:
   const result = applyEndPhase(u.play, u.card, {
     roll,
     variant: "aces",
+    skill: u.skill,
     attacked: done?.weapon === true,
     overheat: done?.ov ?? 0,
     ...(choice.inWater === true ? { inWater: true } : {}),
@@ -670,7 +677,7 @@ export const setEndRoll = (game: AcesGame, unitId: string, slot: number, value: 
   });
 
 /** Edge reroll of a critical hit or motive check: one Edge, one reroll for each check; the new result stands (p. 24). */
-export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival"): AcesGame {
+export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival" | "hull breach"): AcesGame {
   const e = endOf(game);
   if ((e.rerolled[unitId] ?? []).includes(slot)) return game;
   const spent = spendEdge(game, unitId, 1, `reroll a ${what} roll`);

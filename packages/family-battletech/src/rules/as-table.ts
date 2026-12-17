@@ -216,7 +216,7 @@ export function crippleChecks(play: PlayState, card: AsCard): CrippleCheck[] {
 }
 
 /** The End Phase for every unit, then the next turn: staged damage lands, heat is settled, the per-turn answers are cleared. Every roll made is noted. */
-export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6, spas: readonly (readonly string[])[] = []): TableState {
+export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6, spas: readonly (readonly string[])[] = [], skills: readonly number[] = []): TableState {
   const last: TableState["last"] = [];
   const cards = cardsInPlay(table, own);
   const units = table.units.map((u, index): TableUnit => {
@@ -225,11 +225,11 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
     const noted: PlayEvent[] = [];
     const logged: Roll2d6 = (kind) => {
       const value = roll(kind);
-      noted.push({ id: `${kind ?? "roll"}-roll`, text: kind === "motive" ? motiveRow(card, value).text : kind === "crew" ? `Crew survival roll: ${String(value)}.` : critRow(card, value).text, cite: "" });
+      noted.push({ id: `${kind ?? "roll"}-roll`, text: kind === "motive" ? motiveRow(card, value).text : kind === "crew" ? `Crew survival roll: ${String(value)}.` : kind === "breach" ? `Hull breach roll: ${String(value)}.` : critRow(card, value).text, cite: "" });
       return value;
     };
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
-    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true, inWater: u.inWater === true });
+    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true, inWater: u.inWater === true, skill: skills[index] ?? 4 });
     for (const event of [...noted, ...result.events]) last.push({ index, event });
     const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}) };
     const to = u.changing;

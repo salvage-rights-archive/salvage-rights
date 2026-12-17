@@ -308,3 +308,26 @@ describe("VTOL and WiGE in the air (ASCE pp. 35-36, 51)", () => {
     expect(hit(newPlayState(wige)).events.map((e) => e.id)).not.toContain("vtol-crash");
   });
 });
+
+describe("submerged units (ASCE pp. 48-51)", () => {
+  it("every hit on a submerged unit is a hull breach check, even on armor", () => {
+    const c = card();
+    // 1 damage to armor: no critical normally; submerged, one crit roll (a 6 is a weapon hit on the 'Mech table).
+    expect(applyEndPhase(stage(newPlayState(c), { damage: 1 }), c, { roll: rolls(6) }).state.crits.weapon).toBe(0);
+    expect(applyEndPhase(stage(withState(c, { submerged: "full" }), { damage: 1 }), c, { roll: rolls(6) }).state.crits.weapon).toBe(1);
+  });
+
+  it("partly submerged, a hull breach roll at Skill +2 saves it", () => {
+    const c = card();
+    const partly = stage(withState(c, { submerged: "partial" }), { damage: 1 });
+    // Skill 4: needs 6. The first roll is the breach roll, the second the crit roll.
+    expect(applyEndPhase(partly, c, { roll: rolls(6, 6), skill: 4 }).state.crits.weapon).toBe(0);
+    expect(applyEndPhase(partly, c, { roll: rolls(5, 6), skill: 4 }).state.crits.weapon).toBe(1);
+  });
+
+  it("completely submerged, it sinks when its armor is gone", () => {
+    const c = card();
+    const end = applyEndPhase(stage(withState(c, { submerged: "full" }), { damage: 3 }), c, { roll: rolls() });
+    expect([end.state.destroyed, end.events.map((e) => e.id)]).toEqual([true, ["sunk"]]);
+  });
+});
