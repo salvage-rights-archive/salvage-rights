@@ -1,7 +1,7 @@
 # Pleiades Mechworks content
 
-The files `pleiades-mechworks.ts`, `pleiades-designs.ts` and `pleiades-books.ts` in this
-folder hold homebrew equipment and ready-made designs from the r/NormalBattletech posts by
+The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-books.ts` and
+`pleiades-fluff.ts` in this folder hold homebrew equipment, ready-made designs and their fluff from the r/NormalBattletech posts by
 **u/PleiadesMechworks** (Pleiades Mechworks). The author has authorised its use under the
 **Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
 
@@ -54,8 +54,17 @@ Vehicles:
 
 The app keeps only the game figures the posts and their record sheets print (weight,
 critical slots, heat, damage, range, shots a ton, cost, Battle Value, year, armor and
-equipment) in its own data format. No prose, artwork or record-sheet images from the posts
-are copied. Where a post prints no year, the app uses an inferred year and marks it in the
+equipment) in its own data format. No artwork or record-sheet images from the posts are
+copied.
+
+`pleiades-fluff.ts` quotes the story text of the posts and of the author's own comments under
+them, word for word, with a link to each post. Left out: the stat tables and play rules (they
+are on the rows), and what other people wrote. Added by us: a short heading over each reply,
+and a note in square brackets at the two places where a post's own sentence breaks off (the
+Bishop and the Dart). The text was captured on 17 December 2026 from a public Reddit archive,
+which may hold a post as it stood before a later edit by the author.
+
+Where a post prints no year, the app uses an inferred year and marks it in the
 row.
 
 The unit designs are offered as ready-made units by the two current Classic editions

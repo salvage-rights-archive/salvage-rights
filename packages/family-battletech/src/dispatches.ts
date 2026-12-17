@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "added",
+    title: "The stories behind the Pleiades Mechworks designs",
+    text: "Every Pleiades Mechworks design and equipment post on the Fan TROs page now carries its fluff in the author's own words, from the comments under the original r/NormalBattletech posts, with designer's notes, a few of the author's replies and a link to each post.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "The Archaeology-TRO opens site by site",
     text: "On the Fan TROs page the Archaeology-TRO is now a card of its own with a tile for each recovered site, and every site has its own page. Solaris7 goes one step further: each of its 29 authors has a bay, and each bay opens to that author's works alone.",

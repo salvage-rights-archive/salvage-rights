@@ -5,7 +5,8 @@ import { afterEach, describe, expect, it } from "vitest";
 import { GAME_ART } from "../../artwork/games";
 import { battletechImage } from "../../artwork/images";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
-import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
+import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
+import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
@@ -129,6 +130,33 @@ describe("Fan TROs home", () => {
       const card = screen.getByRole("link", { name: `${spec.name}: Alpha Strike card` });
       expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
     }
+  });
+
+  it("tells the fluff of every Pleiades post, with a link to the post", async () => {
+    expect(Object.keys(PLEIADES_FLUFF).sort()).toEqual(Object.keys(PLEIADES_BOOKS).sort());
+    const ids = PLEIADES_EQUIPMENT.flatMap((group) => group.items).map((item) => item.id);
+    for (const id of Object.keys(PLEIADES_ITEM_FLUFF)) expect(ids).toContain(id);
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <FanTroHomePage />
+      </MemoryRouter>,
+    );
+    await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
+    for (const spec of PLEIADES_DESIGNS) {
+      const fluff = PLEIADES_FLUFF[spec.book];
+      if (fluff === undefined) throw new Error(`${spec.name} has no fluff`);
+      const block = screen.getByRole("region", { name: `${spec.name} fluff` });
+      expect(block.querySelectorAll("p").length, spec.name).toBeGreaterThanOrEqual(fluff.text.length);
+      expect(screen.getByRole("link", { name: `${spec.name}: Original post` }).getAttribute("href")).toBe(pleiadesPostUrl(fluff.post));
+    }
+    // No markdown is left on the page, and a post's own links and emphasis work.
+    const body = document.querySelector("#ft-tro-pleiades-body");
+    expect(body?.textContent).not.toMatch(/\]\(|\*\w|&amp;/);
+    expect(screen.getByRole("link", { name: "Thagomizer 1" }).getAttribute("href")).toContain("/1vk21rd/");
+    expect(screen.getByText("Drakehammer").tagName).toBe("EM");
+    expect(screen.getByRole("region", { name: "Pilot Suit and Cockpit fluff" })).toBeTruthy();
+    expect(screen.getByText(/^A field refit of LRM ammunition/)).toBeTruthy();
   });
 
   it("links every team sample mode to its Classic record and its Alpha Strike card", async () => {
