@@ -25,6 +25,8 @@ export interface StagedHit {
   jams?: "attack" | "move";
   /** A Taser or TSEMP hit that shuts the target down for the next turn (ASCE p. 90). */
   stops?: boolean;
+  /** A physical attack: only Cooling System Flaws ask (Alpha Strike Companion p. 64). */
+  physical?: boolean;
 }
 
 export interface PlayState {
@@ -73,7 +75,35 @@ export interface PlayState {
   flushSpent?: boolean;
   /** A self-destruct that failed after the crew got out: shut down for the rest of the game (ASCE p. 162). */
   dead?: boolean;
+  /** The unit's design quirks, by id in `AS_QUIRKS`, while the game plays with them (Alpha Strike Companion pp. 59-67). Absent: they do not count. */
+  quirks?: readonly string[];
+  /** A Cowl has had its one critical hit of 12 rolled again. */
+  cowlSpent?: boolean;
+  /** Cooling System Flaws have opened: 1 more heat in each turn it moves and makes a weapon attack. */
+  coolantLeak?: boolean;
+  /** The special an Ammunition Feed Problem has jammed, for the rest of the game. */
+  feedJam?: string;
+  /** An enemy's Demoralizer, Animal Mimicry or Antagonizer worked on it this turn; it counts from this End Phase through the next (ASCE pp. 92-94, errata v7.02). */
+  cowing?: "intimidated" | "enraged";
+  cowed?: "intimidated" | "enraged";
+  /** The enemy unit that did it, where the game knows its units (Aces). */
+  cowingBy?: string;
+  cowedBy?: string;
+  /** The pilot's abilities (`spaIds`), where the game keeps them on the unit (Aces). The table passes them in instead. */
+  spas?: readonly string[];
+  /** Abilities with a limit: how often each has been used, or the turn it was last used (rules/as-spa-table.ts). */
+  uses?: Readonly<Record<string, number>>;
+  /** The enemy a Blood Stalker has chosen, by unit id (ASCE p. 93). */
+  chosenEnemy?: string;
+  /** Terrain it stands in that its pilot's abilities ask about: the Terrain Masters and Urban Guerrilla (ASCE pp. 100-101). */
+  stands?: "woods" | "water" | "swamp" | "urban";
+  /** Optional Extreme ("E") or Extreme and Horizon range ("H") count in this Aces game (ASCE p. 163). */
+  reach?: "E" | "H";
+  /** It spends this whole turn's movement on pavement or ice (Sure-Footed, Drag Racer; ASCE p. 100). */
+  paved?: boolean;
 }
+
+const quirky = (state: Pick<PlayState, "quirks">, id: string): boolean => state.quirks?.includes(id) === true;
 
 /** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
 export type Autorotation = "on" | "dunker";
@@ -194,7 +224,7 @@ const manyArcs = (card: AsCard): boolean => card.type === "DS" || card.type === 
 
 /** The damage values now: the Weapon Hits and a vehicle's engine hit (which halves them), in the order they were received (ASCE p. 50; errata v7.02, p. 51). */
 export function currentDamage(state: PlayState, card: AsCard): AsCard["damage"] {
-  let d = { ...card.damage };
+  let d = unjammed(state, card);
   const oneHit = manyArcs(card) ? quarterLess : oneLess;
   const engineAt = isVehicle(card) && state.crits.engine >= 1 ? Math.min(state.engineAfter?.weapon ?? state.crits.weapon, state.crits.weapon) : -1;
   for (let i = 0; i <= state.crits.weapon; i += 1) {
@@ -202,6 +232,25 @@ export function currentDamage(state: PlayState, card: AsCard): AsCard["damage"] 
     if (i < state.crits.weapon) d = { s: oneHit(d.s), m: oneHit(d.m), l: oneHit(d.l), ...(d.e !== undefined ? { e: oneHit(d.e) } : {}) };
   }
   return d;
+}
+
+/** The specials an Ammunition Feed Problem can jam (Companion p. 64): ballistic and missile weapons with a damage value of their own. */
+const FEED_SPECIALS = ["AC", "FLK", "IATM", "LRM", "SRM", "TOR"];
+
+const numberOf = (v: string | undefined): number => Number.parseInt(v ?? "0", 10) || 0;
+
+/** The best ammunition special a feed problem jams, or null when the card has none. */
+export function feedSpecial(card: AsCard): string | null {
+  const best = card.specials.filter((x) => FEED_SPECIALS.includes(x.code)).sort((a, b) => Math.max(0, ...b.values.map(numberOf)) - Math.max(0, ...a.values.map(numberOf)))[0];
+  return best?.code ?? null;
+}
+
+/** The card's damage with half of a jammed special (rounded up) taken off at each range (Companion p. 64). */
+function unjammed(state: PlayState, card: AsCard): AsCard["damage"] {
+  const jammed = state.feedJam === undefined ? undefined : card.specials.find((x) => x.code === state.feedJam);
+  if (!jammed) return { ...card.damage };
+  const less = (d: AsDamage, v: string | undefined): AsDamage => (d === null ? null : d.minimal === true ? d : { value: Math.max(0, d.value - Math.ceil(numberOf(v) / 2)) });
+  return { ...card.damage, s: less(card.damage.s, jammed.values[0]), m: less(card.damage.m, jammed.values[1]), l: less(card.damage.l, jammed.values[2]) };
 }
 
 /** The Indirect Fire value now: the card's IF number with Weapon Hits taken off it (Aces p. 3); `IF0*` is minimal damage. Null with no IF. */
@@ -353,33 +402,47 @@ function withSpaHits(state: PlayState, spas: readonly string[]): PlayState {
 }
 
 /** The heat level that counts for Move, TMM and attacks: a Hot Dog counts as one level lower (ASCE p. 97). */
-export const effectiveHeat = (state: PlayState, spas: readonly string[] = []): number => (spas.includes("hot-dog") ? Math.max(0, state.heat - 1) : state.heat);
+export const effectiveHeat = (state: PlayState, spas: readonly string[] = state.spas ?? []): number => (spas.includes("hot-dog") ? Math.max(0, state.heat - 1) : state.heat);
 
 /**
  * Each movement mode of the card as it is now. Heat is temporary, so it is taken off last, and not from a jump (ASCE pp. 51-52). `spas`
- * are the pilot's abilities (ASCE pp. 97-99): Speed Demon adds 2 inches to a ground unit's Move, Hopper ignores the first MP hit, and
- * Hot Dog counts heat one level lower.
+ * are the pilot's abilities (ASCE pp. 97-101): Speed Demon, Foot Cavalry, Light Horseman and, on pavement or ice, Sure-Footed and the Drag
+ * Racer add 2 inches to a ground unit's Move, Hopper ignores the first MP hit, and Hot Dog counts heat one level lower. An intimidated unit
+ * loses 2 inches, down to 2 (errata v7.02, pp. 92-93).
  */
-export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = []): AsMove[] {
+export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = state.spas ?? []): AsMove[] {
   const used = withSpaHits(state, spas);
-  const demon = spas.includes("speed-demon") && !AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace);
   const tandem = hasTandemRotor(card);
+  const cow = (inches: number): number => (state.cowed === "intimidated" && inches > 2 ? Math.max(2, inches - 2) : inches);
   return card.move.map((m) => {
-    // Thrust: the aerospace critical hits act on it, not the ground rules (ASCE p. 187).
-    if (isAero(card) && m.mode === "a") return { ...m, inches: state.shutdown ? 0 : aeroThrust(state, card) + (spas.includes("speed-demon") && aeroThrust(state, card) > 0 ? 1 : 0) };
-    const damaged = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
+    // Thrust: the aerospace critical hits act on it, not the ground rules (ASCE p. 187). Poor Performance costs 1 of it (Companion p. 66).
+    if (isAero(card) && m.mode === "a") {
+      const thrust = aeroThrust(state, card);
+      return { ...m, inches: state.shutdown || thrust <= 0 ? 0 : Math.max(0, thrust + (spas.includes("speed-demon") ? 1 : 0) - (quirky(state, "poor-performance") ? 1 : 0)) };
+    }
+    const damaged = afterCrits(m.inches + (m.inches > 0 ? spaInches(state, card, m.mode, spas) : 0), used, card, variant, "move");
     // The air acts on what the damage leaves (rules/atmosphere.ts): thin air slows a VTOL, WiGE or hover and may ground a VTOL.
     const aired = damaged > 0 ? asAtmosphereInches(m.mode, damaged, tandem, state.atmosphere).inches : damaged;
     if (state.shutdown || state.abandoned === true) return { ...m, inches: 0 };
     // Then the conditions (gravity, heat, wind), and 2" less under magnetic pulse interference (ASCE pp. 62-64, 86).
-    const hit = Math.max(0, environmentInches(state.environment, card, m.mode, aired).inches - (state.jammed === "move" ? 2 : 0));
+    const hit = Math.max(0, environmentInches(state.environment, card, m.mode, aired, spas).inches - (state.jammed === "move" ? 2 : 0));
     const level = effectiveHeat(state, spas);
     const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * level : 0;
     // TSM wakes at heat 1+: 2 more inches of ground Move, and at heat 1 the heat costs no Move (ASCE p. 79).
-    if (has(card, "TSM") && m.mode !== "j" && level >= 1 && hit > 0) return { ...m, inches: Math.max(0, hit + 2 - (level === 1 ? 0 : heat)) };
-    return { ...m, inches: Math.max(0, hit - heat) };
+    if (has(card, "TSM") && m.mode !== "j" && level >= 1 && hit > 0) return { ...m, inches: cow(Math.max(0, hit + 2 - (level === 1 ? 0 : heat))) };
+    return { ...m, inches: cow(Math.max(0, hit - heat)) };
   });
 }
+
+/** Inches the pilot's abilities add to one Move entry of a ground unit (ASCE pp. 99-101): 2 for each ability that applies. */
+function spaInches(state: PlayState, card: AsCard, mode: string, spas: readonly string[]): number {
+  if (AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace)) return 0;
+  const infantry = card.type === "CI" && mode !== "j";
+  return (spas.includes("speed-demon") ? 2 : 0) + (infantry && spas.includes("light-horseman") ? 2 : 0) + (infantry && mode === "f" && spas.includes("foot-cavalry") ? 2 : 0) + (mode !== "j" && onPavement(state, spas) ? 2 : 0);
+}
+
+/** A Sure-Footed pilot or a Drag Racer spending the whole turn on pavement or ice (ASCE p. 100). */
+const onPavement = (state: PlayState, spas: readonly string[]): boolean => state.paved === true && (spas.includes("sure-footed") || spas.includes("terrain-master-drag-racer"));
 
 /** Why the game's air keeps this unit from moving, or null (rules/atmosphere.ts). */
 export const atmosphereProblem = (state: PlayState, card: AsCard): string | null => asAtmosphereProblem(card, state.atmosphere);
@@ -395,29 +458,33 @@ export function isImmobile(state: PlayState, card: AsCard, variant: PlayVariant 
  * The TMM a shooter uses against this unit (ASCE p. 42): -4 when immobile, otherwise the card's number after critical hits and
  * then heat (1 off from heat 2, not for a jump). Null for a card with no TMM, such as an aerospace unit.
  */
-export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false, spas: readonly string[] = []): number | null {
+export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false, spas: readonly string[] = state.spas ?? []): number | null {
   if (isImmobile(state, card, variant)) return -4;
   if (card.tmm === null) return null;
   // A hull down unit has a TMM of +0; the +1 for attacks not from its rear is the attack piece's (ASCE p. 38).
   if (state.hullDown === true) return 0;
   const hit = afterCrits(card.tmm, withSpaHits(state, spas), card, variant, "tmm");
   const heat = tracksHeat(card) && !jumping && effectiveHeat(state, spas) >= AS_HEAT.tmmFromLevel ? 1 : 0;
-  return Math.max(0, hit - heat);
+  // Poor Performance costs 1 (Companion p. 66), and so does being intimidated (ASCE pp. 92-93, errata v7.02); never below 0.
+  return Math.max(0, hit - heat - (quirky(state, "poor-performance") ? 1 : 0) - (state.cowed === "intimidated" ? 1 : 0));
 }
 
 /**
  * Sprint Move: the current ground Move times 1.5, rounded up; never jumping Move, and only for a ground unit (ASCE p. 38). Null where
- * the unit cannot sprint: an aerospace unit, or one with no ground Move left. Its TMM does not change, and it may not attack.
+ * the unit cannot sprint: an aerospace unit, or one with no ground Move left. Its TMM does not change, and it may not attack. A Speed Demon,
+ * and a Sure-Footed pilot or Drag Racer on pavement or ice, adds 4 inches to the sprint in place of the 2 to the Move (pp. 99-100).
  */
-export function sprintMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = []): number | null {
+export function sprintMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = state.spas ?? []): number | null {
   if (AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace)) return null;
-  const ground = currentMove(state, card, variant, spas).find((m) => m.mode !== "j" && m.mode !== "a");
+  const plain = { ...state };
+  delete plain.paved;
+  const ground = currentMove(plain, card, variant, spas.filter((id) => id !== "speed-demon")).find((m) => m.mode !== "j" && m.mode !== "a");
   if (ground === undefined || ground.inches <= 0) return null;
-  return Math.ceil(ground.inches * 1.5);
+  return Math.ceil(ground.inches * 1.5) + (spas.includes("speed-demon") ? 4 : 0) + (onPavement(state, spas) ? 4 : 0);
 }
 
 /** Records how the unit moved: standing still is TMM 0 and a jump adds 1 (ASCE p. 42); the strong and weak jump jets are for the attack piece. */
-export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce", spas: readonly string[] = []): PlayState {
+export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce", spas: readonly string[] = state.spas ?? []): PlayState {
   const base = currentTmm(state, card, variant, mode === "jump", spas);
   const tmm = base !== null && base < 0 ? base : base === null || mode === "standstill" ? 0 : mode === "jump" ? base + 1 : base;
   return { ...state, moved: { mode, tmm } };
@@ -451,8 +518,13 @@ export const damageThreshold = (card: AsCard): number => card.threshold ?? Math.
 
 /** The Control Roll a damaged aerospace unit makes in the End Phase (ASCE pp. 180-188): Skill +2 (+1 for a Maneuvering Ace, 0 for a Wind
  * Walker or with Ride the Wash), +4 with a Thruster Hit, +2 with a Crew Hit. */
-export const controlTarget = (state: PlayState, skill: number, spas: readonly string[] = []): number =>
-  skill + (spas.includes("wind-walker") || spas.includes("ride-the-wash") ? 0 : spas.includes("maneuvering-ace") ? 1 : 2) + ((state.crits.thruster ?? 0) > 0 ? 4 : 0) + ((state.crits.crew ?? 0) > 0 ? 2 : 0);
+export function controlTarget(state: PlayState, skill: number, spas: readonly string[] = state.spas ?? []): number {
+  // Design quirks move the +2 for the atmosphere (Companion pp. 62-65): +1 for an Atmospheric Flyer, +3 with Flight Instability.
+  const air = quirky(state, "atmospheric-flyer") ? 1 : quirky(state, "flight-instability") ? 3 : 2;
+  const felt = spas.includes("wind-walker") || spas.includes("ride-the-wash") ? Math.max(0, air - 2) : spas.includes("maneuvering-ace") ? Math.max(1, air - 1) : air;
+  const handling = (quirky(state, "easy-to-pilot") ? -1 : 0) + (quirky(state, "hard-to-pilot") ? 1 : 0) + (quirky(state, "cramped-cockpit") ? 1 : 0);
+  return skill + felt + handling + ((state.crits.thruster ?? 0) > 0 ? 4 : 0) + ((state.crits.crew ?? 0) > 0 ? 2 : 0);
+}
 
 export const ALTITUDES = ["On the ground", "Low", "Middle", "High", "Extreme"] as const;
 
@@ -469,7 +541,7 @@ export function motiveResult(mode: string, roll: number): MotiveResult {
 // ---- Applying damage and critical hits -----------------------------------------------------------------------------------
 
 /** What a roll is for. Every kind is 2D6 but "d6", one die: prototype CASE and the coolant flushes. */
-export type RollKind = "crit" | "motive" | "crew" | "breach" | "control" | "d6";
+export type RollKind = "crit" | "motive" | "crew" | "breach" | "control" | "quirk" | "d6";
 
 /** A source of 2D6 results (1D6 for the kind "d6"): the app's dice, or what the player rolled and typed. It is told what each roll is for, in the order they are asked. */
 export type Roll2d6 = (kind?: RollKind) => number;
@@ -572,6 +644,48 @@ function critEffect(w: Work, kind: CritKind): void {
   }
 }
 
+const QUIRK_PAGES: Readonly<Record<string, number>> = { "cowl": 62, "poor-workmanship": 67, "prototype": 67, "fragile-fuel-tank": 65, "exposed-linkage": 65, "illegal-design": 65, "cooling-flaws": 64, "poor-life-support": 66, "poor-sealing": 67, "combat-computer": 62 };
+const quirkNote = (w: Work, id: string, text: string): void => {
+  w.events.push({ id: `quirk-${id}`, text, cite: `Alpha Strike Companion, p. ${String(QUIRK_PAGES[id] ?? "59-67")}` });
+};
+
+/**
+ * One critical hit roll with the unit's design quirks (Companion pp. 62-67): a Cowl rolls its first 12 again, Poor Workmanship rolls again
+ * when the result does nothing, a Prototype takes one more roll for a hit that counts, Poor Sealing adds 2 under water (12 or more destroys
+ * it), and a Fragile Fuel Tank may blow up with every roll.
+ */
+function rollCrit(w: Work, modifier = 0, more = false): void {
+  const { s, card } = w;
+  const underwater = s.submerged !== undefined && quirky(s, "poor-sealing") ? 2 : 0;
+  let value = w.roll("crit");
+  if (value === 12 && quirky(s, "cowl") && s.cowlSpent !== true) {
+    s.cowlSpent = true;
+    value = w.roll("crit");
+    quirkNote(w, "cowl", "Cowl: its first critical hit of 12 is rolled again.");
+  }
+  let total = value + modifier + underwater;
+  let kind = critOfRoll(card, w.variant, total, w.armored);
+  if (kind === "none" && quirky(s, "poor-workmanship")) {
+    total = w.roll("crit") + modifier + underwater;
+    kind = critOfRoll(card, w.variant, total, w.armored);
+    quirkNote(w, "poor-workmanship", "Poor Workmanship: the critical hit roll did nothing, so it is rolled again.");
+  }
+  if (modifier + underwater > 0 && total >= 12) {
+    s.destroyed = true;
+    quirkNote(w, underwater > 0 ? "poor-sealing" : "illegal-design", `${underwater > 0 ? "Poor Sealing" : "Illegal Design"}: ${String(total)} on the critical hit roll destroys it.`);
+    return;
+  }
+  critEffect(w, kind);
+  if (!s.destroyed && quirky(s, "fragile-fuel-tank") && w.roll("quirk") >= 10) {
+    s.destroyed = true;
+    quirkNote(w, "fragile-fuel-tank", "Fragile Fuel Tank: the tank blows up and the unit is destroyed.");
+  }
+  if (!s.destroyed && kind !== "none" && !more && quirky(s, "prototype")) {
+    quirkNote(w, "prototype", "Prototype: the critical hit brings one more critical hit roll.");
+    rollCrit(w, modifier, true);
+  }
+}
+
 /** Damage that does not roll further critical hits (the extra point from an inapplicable effect). */
 function soak(w: Work, points: number): void {
   const { s } = w;
@@ -626,7 +740,7 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
   // Vacuum and trace air: a damaged ground unit rolls 2D6 for a breach, 8+ or 10+, and then a critical hit (ASCE p. 61).
   if ((s.atmosphere === "vacuum" || s.atmosphere === "trace") && !isAero(card) && card.type !== "CI" && card.type !== "BA" && !isBuilding(card) && !sealed) {
     const need = s.atmosphere === "vacuum" ? 8 : 10;
-    const value = w.roll("breach") + (has(card, "IRA") && w.armored ? 1 : 0);
+    const value = w.roll("breach") + (has(card, "IRA") && w.armored ? 1 : 0) + (quirky(s, "poor-sealing") ? 2 : 0);
     if (value >= need) {
       rolls += 1;
       note(w, "vacuum-breach", `Hull breach: ${String(value)} makes ${String(need)}, a critical hit roll. An Ammo Hit from it may be rolled again.`, "p. 61");
@@ -652,7 +766,12 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
     rolls -= 1;
     note(w, "arm-spent", "Armored components: this critical hit chance is ignored, and the ability is spent.", "p. 76");
   }
-  for (let i = 0; i < rolls && !s.destroyed; i += 1) critEffect(w, critOfRoll(card, w.variant, w.roll("crit"), w.armored));
+  for (let i = 0; i < rolls && !s.destroyed; i += 1) rollCrit(w);
+  // Exposed Weapon Linkage: any damage may knock out a weapon (Companion p. 65).
+  if (follow && !s.destroyed && quirky(s, "exposed-linkage") && w.roll("quirk") >= 10) {
+    quirkNote(w, "exposed-linkage", "Exposed Weapon Linkage: the damage also brings a Weapon Hit.");
+    critEffect(w, "weapon");
+  }
   if (follow && isVehicle(card) && points > 0 && !s.destroyed) {
     const flying = flies(s, card, w.variant);
     const diving = s.submerged === "full" && moving(s, card, w.variant);
@@ -859,6 +978,18 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
 
   s.stunned = false;
   delete s.jammed;
+  delete s.paved;
+  // Intimidated or enraged: it begins in this End Phase and ends with the next one (ASCE pp. 92-93, errata v7.02).
+  delete s.cowed;
+  delete s.cowedBy;
+  delete s.cowing;
+  delete s.cowingBy;
+  const spas = input.spas ?? state.spas ?? [];
+  if (state.cowing !== undefined) {
+    s.cowed = state.cowing;
+    if (state.cowingBy !== undefined) s.cowedBy = state.cowingBy;
+    note(w, "cowed", state.cowing === "intimidated" ? "Intimidated until the next End Phase: 2\" less Move, 1 less TMM and +1 to attack the unit that did it." : "Enraged until the next End Phase: it must close on the Antagonizer and attack only it.", "pp. 92-93");
+  }
   const jams = state.staged.some((h) => h.jams === "move") ? "move" : state.staged.some((h) => h.jams !== undefined) ? "attack" : undefined;
   if (jams) {
     s.jammed = jams;
@@ -866,10 +997,17 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   }
   const damaged = state.staged.some((h) => h.damage > 0);
   let external = 0;
+  let flaw = 0;
   const flying = flies(state, card, w.variant);
   for (const hit of state.staged) {
     applyDamage(w, hit.damage, true, hit.critCheck === true);
     external += hit.heat ?? 0;
+    // Cooling System Flaws: a physical hit, or more than 2 damage from one attack, may open a leak (Companion p. 64).
+    if (tracksHeat(card) && !s.destroyed && quirky(s, "cooling-flaws") && s.coolantLeak !== true && hit.damage > 0 && (hit.physical === true || hit.damage > 2) && w.roll("quirk") >= 10) {
+      s.coolantLeak = true;
+      flaw = 1;
+      quirkNote(w, "cooling-flaws", "Cooling System Flaws: 1 heat now, and 1 more in every turn it moves and makes a weapon attack.");
+    }
   }
   // Fire Resistant: heat-causing weapons do nothing to it; their damage, already applied above, still counts (ASCE p. 78).
   if (external > 0 && has(card, "FR")) {
@@ -881,9 +1019,10 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   if (!tracksHeat(card)) {
     const began = s.shutdown && s.dead !== true;
     if (external > 0 && !s.destroyed) applyDamage(w, external, true);
-    aeroEnd(w, damaged, input.spas ?? []);
+    aeroEnd(w, damaged, spas);
     if (began) s.shutdown = false;
     stopIfHit(w, state.staged);
+    illegalDesign(w, input.turn);
     // A VTOL shot down out of the air: with the Autorotation house rule its crew rolls to walk away.
     if (flying && s.destroyed) crewRoll(w);
     return { state: s, events };
@@ -894,8 +1033,12 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   const began = s.shutdown;
   let h = s.heat;
   const attacked = input.attacked === true;
-  h += input.overheat ?? 0;
+  const over = input.overheat ?? 0;
+  // A Combat Computer takes 1 off the heat of an Overheat, down to 1 (Companion p. 62).
+  h += quirky(s, "combat-computer") && over > 1 ? over - 1 : over;
   if (s.crits.engine >= 1 && attacked) h += 1;
+  const moved = state.moved !== null && state.moved.mode !== "standstill";
+  if (attacked && moved && s.coolantLeak === true && flaw === 0) h += 1;
   const temperature = s.environment?.temperature;
   // Extreme heat adds 1 whenever Overheat is used (ASCE p. 63).
   if (temperature === "hot" && (input.overheat ?? 0) > 0) h += 1;
@@ -907,21 +1050,40 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
     s.shutdown = false;
     note(w, "restart", "The unit starts up again with no heat.", "p. 53");
   }
-  h += external;
+  h += external + flaw;
   if (input.deliberate) h += 1;
   if (input.ground === "crust" || input.ground === "magma") h += 1;
   // Extreme cold takes 1 off an overheated unit (ASCE pp. 62-63).
   if (temperature === "cold" && h > 0) h -= 1;
-  const top = AS_HEAT.max + (input.hotDog === true ? 1 : 0);
+  const top = AS_HEAT.max + (input.hotDog === true || spas.includes("hot-dog") ? 1 : 0);
   s.heat = Math.min(top, Math.max(0, h));
   if (input.flush === true) flushCoolant(w);
   if (s.heat >= top && !s.destroyed) {
     s.shutdown = true;
     note(w, "shutdown", "The unit shuts down.", "p. 53");
   }
-  aeroEnd(w, damaged, input.spas ?? []);
+  // Poor Life Support: a hot cockpit may stun the crew (Companion p. 66).
+  if (!s.destroyed && s.heat > 0 && quirky(s, "poor-life-support")) {
+    const level = s.shutdown ? 4 : Math.min(4, s.heat);
+    const value = w.roll("quirk") + level;
+    if (value >= 11) {
+      s.stunned = true;
+      quirkNote(w, "poor-life-support", `Poor Life Support: ${String(value)}, the crew is stunned until the next End Phase.`);
+    }
+  }
+  illegalDesign(w, input.turn);
+  aeroEnd(w, damaged, spas);
   stopIfHit(w, state.staged);
   return { state: s, events };
+}
+
+/** An Illegal Design risks a critical hit at +2 as every sixth turn begins; this End Phase is the last moment before it (Companion p. 65). */
+function illegalDesign(w: Work, turn: number | undefined): void {
+  if (turn === undefined || (turn + 1) % 6 !== 0 || w.s.destroyed || w.s.escaped || !quirky(w.s, "illegal-design")) return;
+  const value = w.roll("quirk");
+  if (value > 8) return;
+  quirkNote(w, "illegal-design", `Illegal Design: ${String(value)} as turn ${String(turn + 1)} begins, a critical hit roll at +2.`);
+  rollCrit(w, 2);
 }
 
 /** The unit leaves the table by its home edge (Forced Withdrawal, ASCE p. 126). */

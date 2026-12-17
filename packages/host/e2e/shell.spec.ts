@@ -32,7 +32,8 @@ test.describe("dev edition", () => {
     await expect(tile.getByText("Nova Combat (coming soon)")).toBeVisible();
     await expect(tile.getByText("MechWarrior RPG (coming soon)")).toHaveCount(0);
     await expect(tile.getByRole("link", { name: /MechWarrior RPG/ })).toHaveAttribute("href", /\/battletech\/mechwarrior-rpg\/home$/);
-    await expect(tile.getByText("Campaign play (coming soon)")).toBeVisible();
+    await expect(tile.getByText("Campaign play (coming soon)")).toHaveCount(0);
+    await expect(tile.getByRole("link", { name: /Campaign play/ })).toHaveAttribute("href", /\/battletech\/campaign-play\/home$/);
     await expect(tile.getByText("Succession Wars (coming soon)")).toHaveCount(0);
     await expect(tile.getByRole("link", { name: /Succession Wars/ })).toBeVisible();
     await expect(tile.getByRole("link", { name: /Nova Combat/ })).toHaveCount(0);

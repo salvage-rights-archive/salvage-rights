@@ -90,7 +90,7 @@ picture and shares its prompt.
 
 ## campaign-play-salvage-crew.jpg and campaign-play-icon.jpg
 
-- The Campaign play tile entry (coming soon) and its icon. Made by the Salvage Rights team with an AI image tool
+- The picture at the top of the Campaign play page and its tile icon. Made by the Salvage Rights team with an AI image tool
   (creen.ai) on 2026-11-26, cropped and resized. creen.ai's terms of service (effective 2025-10-11) say the user keeps
   ownership of what they generate, and ask for no attribution.
 - Prompt: "Classic 1980s sci-fi painted book cover art, retro-futuristic military logistics and battlefield salvage scene..."

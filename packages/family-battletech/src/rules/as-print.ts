@@ -3,6 +3,7 @@
 // Pure; nothing here throws on a unit it does not understand (an unknown type is drawn with no critical boxes).
 import { AS_CARD_AIR, AS_CARD_CRITS, AS_CARD_LAYOUT_OF, AS_UNIT_TYPES } from "../data/alpha-strike";
 import type { CardCritRow, CardLayout } from "../data/alpha-strike";
+import { quirkName } from "./as-quirks";
 import { findFormation, findOverlay, findSpa, forceTotals, groupsOf, memberSpas, skillAdjustedPv, spaCost } from "./as-force";
 import type { AsForce, AsMember } from "./as-force";
 import { isConversionCard } from "../data/as-conversion";
@@ -253,7 +254,7 @@ export function printRoster(force: AsForce, roster: ReadonlyMap<string, AsUnit>)
             skill: line.member.skill,
             pilot: line.member.pilot?.trim() ?? "",
             formation: groupLabel(force, line.member),
-            abilities: memberSpas(line.member, line.unit).picks.flatMap((p) => { const spa = findSpa(p.id); return spa ? [`${spa.name} ${String(spaCost(spa, p))}`] : []; }).join(", "),
+            abilities: memberSpas(line.member, line.unit).picks.flatMap((p) => { const spa = findSpa(p.id); return spa ? [`${spa.name} ${String(spaCost(spa, p))}`] : []; }).concat((line.unit?.quirks ?? []).map(quirkName)).join(", "),
             basePv: line.base,
             pv: line.adjusted,
             specials: formatSpecials(line.unit.card.specials),

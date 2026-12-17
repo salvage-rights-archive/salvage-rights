@@ -4,7 +4,10 @@ import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { AS_PLAY_CITES } from "../../data/alpha-strike";
 import type { AsForce } from "../../rules/as-force";
-import { earthquake, endTurn, fitTable, isTable, newTable, resetTable, withAtmosphere, withAutorotation, withEjection, withEngineExplosions, withEnvironment, withMorale } from "../../rules/as-table";
+import { earthquake, endTurn, fitTable, isTable, newTable, resetTable, withAtmosphere, withAutorotation, withEjection, withEngineExplosions, withEnvironment, withMorale, withQuirks } from "../../rules/as-table";
+import { quirkIds } from "../../rules/as-quirks";
+import { spaIds } from "../../rules/as-spa";
+import { initiativeBonuses, spaActions, spendSpa } from "../../rules/as-spa-table";
 import { AUTOROTATION_CHOICES } from "../../rules/as-play";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { TableState } from "../../rules/as-table";
@@ -51,7 +54,9 @@ export default function AsTablePage() {
         const units = entry.force.members.map((m) => roster.get(m.unitId));
         const cards = units.map((u) => u?.card ?? newAsUnit("x").card);
         const saved = await store.get<unknown>(KEY(id));
-        const table = isTable(saved) ? fitTable(saved, cards) : newTable(id, cards);
+        const fitted = isTable(saved) ? fitTable(saved, cards) : newTable(id, cards);
+        // A unit's quirks may have been edited since the last turn was played.
+        const table = fitted.quirks === true ? withQuirks(fitted, units.map(quirkIds), true) : fitted;
         if (live) setLoaded({ state: "ready", store, force: entry.force, units, roster: [...roster.values()], table });
       } catch {
         if (live) setLoaded({ state: "failed" });
@@ -88,6 +93,11 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
 
   const cards: AsCard[] = units.map((u) => u?.card ?? newAsUnit("x").card);
   const skills = force.members.map((m) => m.skill);
+  const leader = force.members.findIndex((m) => m.officer === "commander");
+  const bonuses = initiativeBonuses(table.units.map((u, i) => ({ name: "", play: u.play, commander: i === leader })));
+  const leaderSpas = spaIds(force.members[leader]?.spas);
+  const leaderPlay = table.units[leader]?.play;
+  const genius = leaderPlay && !leaderPlay.destroyed && !leaderPlay.escaped && spaActions(leaderPlay, leaderSpas, table.turn).some((a) => a.id === "tactical-genius" && a.ready);
   const change = (next: TableState, remember = true) => {
     if (remember) setUndo((past) => [...past.slice(-(MAX_UNDO - 1)), table]);
     setTable(next);
@@ -162,6 +172,12 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
         <span className="bt-hint">{" A unit that takes damage while crippled (infantry: at half strength or less), or is hit by Inferno ordnance or a cruise missile, makes a 2D6 morale check against its Skill in the End Phase. A routed unit withdraws and rolls each End Phase to recover its nerve."}</span>
       </p>
       <p>
+        <label className="bt-check" htmlFor="as-table-quirks">
+          <input id="as-table-quirks" type="checkbox" checked={table.quirks === true} onChange={(event) => { change(withQuirks(table, units.map(quirkIds), event.target.checked)); }} /> Design quirks count in play (optional, Alpha Strike Companion pp. 59-67)
+        </label>
+        <span className="bt-hint">{" Each unit keeps the quirks saved on its own page. Ticked, they change its numbers here and their rolls are made in the End Phase; unticked, they are only listed."}</span>
+      </p>
+      <p>
         <label className="bt-check" htmlFor="as-table-ejection">
           <input id="as-table-ejection" type="checkbox" checked={table.ejection === true} onChange={(event) => { change(withEjection(table, event.target.checked)); }} /> Ejection and self-destruct (optional, ASCE pp. 161-162)
         </label>
@@ -180,9 +196,16 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
       <p>
         <Link to="/battletech/alpha-strike/battlefield">Terrain, buildings, artillery, aircraft and other battlefield rules</Link>
       </p>
-      <AsInitiative key={table.turn} table={table} change={change} roll2d6={roll2d6} />
+      <AsInitiative
+        key={table.turn}
+        table={table}
+        change={change}
+        roll2d6={roll2d6}
+        suggested={bonuses}
+        {...(genius ? { genius: (t: TableState): TableState => ({ ...t, units: t.units.map((u, i) => (i === leader ? { ...u, play: spendSpa(u.play, leaderSpas, "tactical-genius", t.turn) } : u)) }) } : {})}
+      />
       <p className="bt-row__actions">
-        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, rollFor, force.members.map((m) => (m.spas ?? []).map((p) => p.id)), skills)); }}>
+        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, rollFor, force.members.map((m) => spaIds(m.spas)), skills)); }}>
           End the turn
         </button>
         <button type="button" className="bt-button bt-button--secondary" disabled={undo.length === 0} onClick={undoLast}>

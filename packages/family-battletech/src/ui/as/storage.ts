@@ -134,6 +134,7 @@ export function isAsUnit(value: unknown): value is AsUnit {
     optional(value.era, isString) &&
     optional(value.notes, isString) &&
     optional(value.mode, isString) &&
+    optional(value.quirks, (q) => Array.isArray(q) && q.every((x) => isObject(x) && isString(x.id) && optional(x.value, isNumber))) &&
     optional(value.sample, (x) => x === true) &&
     isPicture(value.picture) &&
     optional(value.source, isSource)

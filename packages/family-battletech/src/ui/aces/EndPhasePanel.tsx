@@ -41,8 +41,8 @@ import QuestionView from "./QuestionView";
 import { afterHref, ACES_HOME } from "./routes";
 import { chipOf } from "./UnitsDrawer";
 
-const ROLL_WORDS = { crit: "critical hit roll", motive: "motive systems damage roll", crew: "crew survival roll", breach: "hull breach roll", control: "Control Roll", d6: "1D6 roll" } as const;
-const REROLL_WORDS = { crit: "critical hit", motive: "motive systems damage", crew: "crew survival", breach: "hull breach", control: "Control", d6: "1D6" } as const;
+const ROLL_WORDS = { crit: "critical hit roll", motive: "motive systems damage roll", crew: "crew survival roll", breach: "hull breach roll", control: "Control Roll", quirk: "design quirk roll", d6: "1D6 roll" } as const;
+const REROLL_WORDS = { crit: "critical hit", motive: "motive systems damage", crew: "crew survival", breach: "hull breach", control: "Control", quirk: "design quirk", d6: "1D6" } as const;
 
 function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | "apply"> & { report: EndUnitReport; roll: EndRoll; slot: number }) {
   const what = roll.kind ? ROLL_WORDS[roll.kind] : "roll";

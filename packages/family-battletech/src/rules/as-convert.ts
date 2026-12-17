@@ -41,6 +41,7 @@ import {
 } from "../data/as-convert";
 import { TARGETING_COMPUTER_IDS } from "../data/bv";
 import type { AsWeaponRow, AscCite, ConversionCite, DamageValue } from "../data/as-convert";
+import { quirksFromClassic } from "./as-quirks";
 import { newAsUnit } from "./as-unit";
 import type { AsCard, AsDamage, AsMove, AsUnit } from "./as-unit";
 import type { Catalog } from "./catalog";
@@ -1017,11 +1018,14 @@ export function conversionDraft(record: MechRecord | VehicleRecord, conversion: 
   const blank = newAsUnit(id);
   const { card, source, ...rest } = conversion.unit;
   const whole: AsCard = { ...blank.card, ...card };
+  // The design quirks with a counterpart in Alpha Strike come along, those of its weapons too.
+  const quirks = quirksFromClassic([...(record.quirks ?? []).map((q) => q.id), ...record.mounts.flatMap((m) => m.quirks ?? [])]);
   return {
     ...blank,
     ...rest,
     id,
     card: whole,
+    ...(quirks.length > 0 ? { quirks } : {}),
     rulesLevel: record.rulesLevel,
     era: record.era,
     source: { ...blank.source, ...source, kind: "converted", ref: record.id, at: now, values: structuredClone(whole) },

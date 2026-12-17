@@ -92,6 +92,9 @@ export const AS_SPAS: AsSpa[] = [
   spa("urban-guerrilla", "Urban Guerrilla", 1, 101, { kinds: ["CI", "BA"] }),
 ];
 
+/** An ability's name in the book. */
+export const findSpaName = (id: string): string => AS_SPAS.find((x) => x.id === id)?.name ?? id;
+
 /** SPAs a unit may have, by Skill (Special Pilot Abilities by Skill Level, p. 92): how many, and their total cost. Green (5) and lower have none. */
 export const AS_SPA_BY_SKILL: { count: number; points: number }[] = [
   { count: 3, points: 6 }, // 0 Legendary

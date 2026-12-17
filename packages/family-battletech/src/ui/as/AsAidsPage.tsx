@@ -10,6 +10,8 @@ import type { Environment } from "../../rules/as-environment";
 import { odds2d6, targetNumber } from "../../rules/as-attack";
 import type { AttackerMove, AttackSpas, TargetMove } from "../../rules/as-attack";
 import { SPA_ATTACK_IDS, spaDamage } from "../../rules/as-spa";
+import { AS_QUIRKS } from "../../data/as-companion";
+import { ATTACKER_QUIRKS, TARGET_QUIRKS } from "../../rules/as-quirks";
 import { inPlay, playLevel } from "../../rules/as-force";
 import { formatDamage, parseDamage, unitTitle } from "../../rules/as-unit";
 import type { AsDamage, AsUnit } from "../../rules/as-unit";
@@ -38,7 +40,8 @@ const FLAGS = Object.keys(AS_ATTACK_FLAGS) as AsAttackFlag[];
 /** Terms that belong to optional rules (Multiple Attack Rolls, ASCE p. 174): left out below the level that offers them. */
 const OPTIONAL_FLAGS: readonly AsAttackFlag[] = ["secondary"];
 const ATTACK_SPAS = AS_SPAS.filter((spa) => SPA_ATTACK_IDS.includes(spa.id));
-const TARGET_ONLY = ["dodge", "urban-guerrilla", "terrain-master-forest-ranger", "terrain-master-sea-monster", "terrain-master-swamp-beast"];
+const TARGET_ONLY = ["dodge", "urban-guerrilla", "terrain-master-forest-ranger", "terrain-master-sea-monster", "terrain-master-swamp-beast", "shaky-stick"];
+const quirkLabel = (id: string): string => AS_QUIRKS.find((q) => q.id === id)?.name ?? id;
 const toggled = (list: string[], id: string, on: boolean): string[] => (on ? [...list, id] : list.filter((x) => x !== id));
 const whole = (text: string, min: number, max: number): number => Math.min(max, Math.max(min, Number.parseInt(text, 10) || 0));
 const percent = (chance: number) => `${String(Math.round(chance * 100))}% (${String(Math.round(chance * 36))} in 36)`;
@@ -72,6 +75,8 @@ export default function AsAidsPage() {
   const [damage, setDamage] = useState({ S: "", M: "", L: "" });
   const [attackerSpas, setAttackerSpas] = useState<string[]>([]);
   const [targetSpas, setTargetSpas] = useState<string[]>([]);
+  const [attackerQuirks, setAttackerQuirks] = useState<string[]>([]);
+  const [targetQuirks, setTargetQuirks] = useState<string[]>([]);
   const [rangeMaster, setRangeMaster] = useState<"M" | "L" | "E">("M");
   const [chosenEnemy, setChosenEnemy] = useState(false);
   const [noSpotter, setNoSpotter] = useState(false);
@@ -116,6 +121,7 @@ export default function AsAidsPage() {
   const spaSpecials = clusterAttack ? ["LRM"] : ammoAttack ? ["AC"] : [];
   const base = {
     spas,
+    quirks: { attacker: attackerQuirks, target: targetQuirks },
     skill: whole(skill, 0, 7),
     attackerType,
     attackerMove,
@@ -273,6 +279,29 @@ export default function AsAidsPage() {
             </ul>
           )}
         </fieldset>
+        <details>
+          <summary>Design quirks (Alpha Strike Companion pp. 59-67)</summary>
+          <div className="as-aids__spa-columns">
+            <div role="group" aria-label="Attacker quirks">
+              <strong>Attacker</strong>
+              {ATTACKER_QUIRKS.map((q) => (
+                <label key={q} className="as-aids__flag">
+                  <input type="checkbox" checked={attackerQuirks.includes(q)} onChange={(event) => { setAttackerQuirks(toggled(attackerQuirks, q, event.target.checked)); }} />
+                  {`Attacker: ${quirkLabel(q)}`}
+                </label>
+              ))}
+            </div>
+            <div role="group" aria-label="Target quirks">
+              <strong>Target</strong>
+              {TARGET_QUIRKS.map((q) => (
+                <label key={q} className="as-aids__flag">
+                  <input type="checkbox" checked={targetQuirks.includes(q)} onChange={(event) => { setTargetQuirks(toggled(targetQuirks, q, event.target.checked)); }} />
+                  {`Target: ${quirkLabel(q)}`}
+                </label>
+              ))}
+            </div>
+          </div>
+        </details>
         <fieldset className="as-aids__flags">
           <legend>Terrain and situation</legend>
           {shown.map((flag) => (

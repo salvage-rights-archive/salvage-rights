@@ -7,7 +7,7 @@ import { ACES_LETTERS } from "../../data/aces-vocab";
 import type { CommandLetter } from "../../data/aces-vocab";
 import type { AcesCard, CommandCard, SupportCard } from "../../rules/aces-card";
 import { withoutShadowedSampleUnits, withoutShadowedSamples } from "../../rules/aces-samples";
-import { DEFAULT_RULES, difficultyAids, newAcesGame, recordedDecks, shiftSkill } from "../../rules/aces-game";
+import { ACES_OPTIONS, DEFAULT_RULES, withOption, difficultyAids, newAcesGame, recordedDecks, shiftSkill } from "../../rules/aces-game";
 import type { AcesRules } from "../../rules/aces-game";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import { AUTOROTATION_CHOICES, type Autorotation } from "../../rules/as-play";
@@ -262,6 +262,12 @@ export default function NewGamePage() {
           <input id="ng-rear-trade" type="checkbox" checked={rules.rearTrade === true} onChange={(e) => { setRule("rearTrade", e.target.checked); }} />
           REAR and forward in one turn: the forward attack loses the REAR damage (optional, Alpha Strike Companion p. 19; off is the Aces way, no forward attack after REAR)
         </label>
+        {ACES_OPTIONS.map((o) => (
+          <label key={o.id} className="bt-check" htmlFor={`ng-opt-${o.id}`}>
+            <input id={`ng-opt-${o.id}`} type="checkbox" checked={rules[o.id] === true} onChange={(e) => { setRules(withOption(rules, o.id, e.target.checked)); }} />
+            {o.label}
+          </label>
+        ))}
         <label className="bt-check" htmlFor="ng-48">
           <input id="ng-48" type="checkbox" checked={rules.bigTable48} onChange={(e) => { setRule("bigTable48", e.target.checked); }} />
           A 48" table for the ideal colours

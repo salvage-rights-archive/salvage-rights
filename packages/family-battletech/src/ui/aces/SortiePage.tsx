@@ -24,7 +24,7 @@ import {
   startSortie,
 } from "../../rules/aces-campaign";
 import type { AcesCampaign, FieldedUnit, OpposingRow } from "../../rules/aces-campaign";
-import { recordedDecks } from "../../rules/aces-game";
+import { ACES_OPTIONS, recordedDecks, withOption } from "../../rules/aces-game";
 import type { AcesRules } from "../../rules/aces-game";
 import type { AsUnit } from "../../rules/as-unit";
 import { unitTitle } from "../../rules/as-unit";
@@ -63,6 +63,7 @@ export default function SortiePage() {
   const [params] = useSearchParams();
   const campaignId = params.get("campaign") ?? "";
   const [loaded, setLoaded] = useState<Loaded>();
+
   const [problem, setProblem] = useState("");
   const [missing, setMissing] = useState(false);
 
@@ -134,6 +135,7 @@ function Sortie({ loaded, firstNumber }: { loaded: Loaded; firstNumber?: number 
   const [commander, setCommander] = useState<string | undefined>(undefined);
   const [letter, setLetter] = useState<CommandLetter | undefined>(undefined);
   const [withdrawal, setWithdrawal] = useState<AcesRules["forcedWithdrawal"]>("none");
+  const [extras, setExtras] = useState<Partial<AcesRules>>({});
   const [problem, setProblem] = useState("");
 
   const asById = useMemo(() => new Map(roster.map((u) => [u.id, u])), [roster]);
@@ -185,7 +187,7 @@ function Sortie({ loaded, firstNumber }: { loaded: Loaded; firstNumber?: number 
   const create = async () => {
     const id = crypto.randomUUID();
     // Multiple Attack Rolls and the Front-Loaded way of moving are required in every campaign (Aces p. 24).
-    const rules: Partial<AcesRules> = { multipleAttackRolls: true, frontLoaded: true, forcedWithdrawal: sortie ? sortie.withdrawal : withdrawal };
+    const rules: Partial<AcesRules> = { ...extras, multipleAttackRolls: true, frontLoaded: true, forcedWithdrawal: sortie ? sortie.withdrawal : withdrawal };
     const game = buildSortieGame({
       id,
       seed: crypto.getRandomValues(new Uint32Array(1))[0] ?? 1,
@@ -504,6 +506,17 @@ function Sortie({ loaded, firstNumber }: { loaded: Loaded; firstNumber?: number 
             )}
           </>
         )}
+      </section>
+
+      <section className="bt-section" aria-labelledby="so-opt">
+        <h2 id="so-opt">Optional rules</h2>
+        <p className="bt-hint">None of these belong to the campaign as the book gives it; tick the ones your table plays with.</p>
+        {ACES_OPTIONS.filter((o) => o.id !== "pilotAbilities").map((o) => (
+          <label key={o.id} className="bt-check" htmlFor={`so-opt-${o.id}`}>
+            <input id={`so-opt-${o.id}`} type="checkbox" checked={extras[o.id] === true} onChange={(e) => { setExtras(withOption(extras, o.id, e.target.checked)); }} />
+            {o.label}
+          </label>
+        ))}
       </section>
 
       <p>

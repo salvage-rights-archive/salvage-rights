@@ -14,7 +14,7 @@
 //   is still settled by its card, which says why it does not fire, and its card is cycled (p. 19).
 // - Emplacements, artillery and Battlefield Support cards attack after the units (pp. 20-21); they are not run here.
 // - Heat is worked out with the damage: crippled never depends on heat, so the order of steps 2 and 3 changes nothing.
-import { carryDamage } from "./as-table";
+import { blastText, carryDamage, CREW_TEXT, crewLeaves, crewStays, earthquakeText, EJECTION_CITE, ejects, ENGINE_EXPLOSION_CITE, quirkRollOn } from "./as-table";
 import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT, AS_UNIT_TYPES, asceCite } from "../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { cycle, mulberry32, nextCombat, reveal } from "./aces-deck";
@@ -22,15 +22,18 @@ import type { Activatable, Pick as NextUnit } from "./aces-deck";
 import type { AcesGame, CombatState, EndState, ForceName, GameLogLine, GameUnit, HeatChoice } from "./aces-game";
 import { isEmplacement } from "./aces-game";
 import { releaseFromDestroyed } from "./aces-special";
-import { attackerMoveOf, damageAt, emptySheet, specialValue, targetMoveOf } from "./aces-resolve";
+import { attackerMoveOf, damageAt, emptySheet, optionalAttack, specialValue, targetMoveOf, weaponBracket } from "./aces-resolve";
 import type { CombatContext, StrategyContext, StrategyDecision, TableUnit } from "./aces-resolve";
 import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCard, turnStateOf, withTurnState, currentCommand } from "./aces-turn";
 import type { TurnRecords } from "./aces-turn";
-import { applyEndPhase, canFly, crippled, isImmobile, currentIf, currentSpecials, currentRear, escape, isAirborne, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
+import { applyEndPhase, applyHitNow, canFly, crippled, feedSpecial, isAero, isImmobile, currentIf, currentSpecials, currentRear, escape, isAirborne, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
 import { cardAttackFlags, mimeticOf, myomerDamage, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
 import { conditionParts } from "./aces-resolve";
+import { spaDamage } from "./as-spa";
+import { spaActions, spendSpa } from "./as-spa-table";
+import type { SpaDamage } from "./as-spa";
 import type { AsCard } from "./as-unit";
 
 export const COMBAT_CITE = {
@@ -95,6 +98,7 @@ export function scanWaypoint(game: AcesGame, unitId: string, letter: string, dis
 /** Why a unit cannot attack this turn, in our words; null when it can. */
 export function attackBlock(u: GameUnit): string | null {
   if (u.flags.mountedIn) return "it is mounted in a transport";
+  if (u.play.abandoned === true) return "its crew has left it";
   if (u.play.shutdown) return "shut down";
   if (u.play.stunned) return "its crew is stunned";
   if (u.play.moved?.mode === "sprint") return "it sprinted";
@@ -110,7 +114,7 @@ export const manualAttackers = (game: AcesGame, force: ForceName): GameUnit[] =>
   game.sides[force].units.filter((u) => inPlay(u) && !hasDeck(game, u) && notDone(game, u) && attackBlock(u) === null && !(force === "automated" && isEmplacement(u.card)));
 
 /** Units of a force an Aces card resolves, not yet done: the automated force's, and the players' automated allies (p. 38). */
-export const cardAttackers = (game: AcesGame, force: ForceName): GameUnit[] => game.sides[force].units.filter((u) => inPlay(u) && !u.flags.mountedIn && hasDeck(game, u) && notDone(game, u) && (force === "automated" || isAlly(u)));
+export const cardAttackers = (game: AcesGame, force: ForceName): GameUnit[] => game.sides[force].units.filter((u) => inPlay(u) && !u.flags.mountedIn && u.play.abandoned !== true && hasDeck(game, u) && notDone(game, u) && (force === "automated" || isAlly(u)));
 
 /** The players' units that cannot attack this turn and why, for a line of explanation. */
 export const cannotAttack = (game: AcesGame, force: ForceName): { unit: GameUnit; why: string }[] =>
@@ -246,13 +250,13 @@ export const flakTarget = (u: Pick<GameUnit, "card" | "play">): boolean =>
 
 /** The damage a weapon attack deals at a distance with an Overheat, from the unit's current values; a REAR attack uses REAR figures and no OV. */
 export function weaponDamage(u: GameUnit, distance: number, ov: number, rear = false, cut = 0): WeaponDamage {
-  const bracket = rangeBracket(distance);
+  const bracket = rear ? rangeBracket(distance) : weaponBracket(u, distance);
   const card = rear ? rearAt(currentRear(u.play, u.card), bracket) : damageAt(toTable(u), distance);
   // The REAR trade takes its points off the forward value before any Overheat is added (Alpha Strike Companion p. 19).
   const raw = !rear && cut > 0 ? Math.max(0, card - cut) : card;
   const minimal = raw > 0 && raw < 1;
   const base = minimal ? 0 : raw;
-  const ovAdds = !rear && (bracket === "S" || bracket === "M" || (bracket === "L" && u.card.specials.some((s) => s.code === "OVL"))) ? Math.max(0, ov) : 0;
+  const ovAdds = !rear && (bracket === "S" || bracket === "M" || (bracket !== null && u.card.specials.some((s) => s.code === "OVL"))) ? Math.max(0, ov) : 0;
   // ASCE p. 48 has the 0* 1D6 rolled every time a successful attack is made at a 0* bracket, and p. 53 has OV add its points on top of the
   // printed value, so a 0* bracket with OV still rolls. Where the books leave it open (p. 174 only names the roll), we do not let a failed
   // 0* roll wipe out the OV: the OV points are delivered either way and the roll decides only the one point of the 0*.
@@ -322,8 +326,12 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
     ]),
   ];
   const mimetic = mimeticOf(target.card);
+  const { cowed, ...optional } = optionalAttack(attacker, target, kind, spotter);
   return targetNumber({
     ...(mimetic > 0 ? { mimetic } : {}),
+    ...optional,
+    // A REAR attack keeps to the three ranges its figures give.
+    ...(flags.includes("rear") ? { extreme: false, horizon: false } : {}),
     skill: attacker.skill,
     attackerType: attacker.card.type,
     attackerMove: attackerMoveOf(toTable(attacker)),
@@ -338,10 +346,36 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
     flags: allFlags,
     ...(kind === "indirect" && spotter ? { spotterMove: attackerMoveOf(toTable(spotter)), spotterType: spotter.card.type } : {}),
     ...(kind === "physical" ? { physical: physical ?? "standard" } : {}),
-    extra: conditionParts(attacker, kind === "physical"),
+    extra: [...conditionParts(attacker, kind === "physical"), ...cowed],
     targetLarge: isLarge(target.card),
     attackerLarge: isLarge(attacker.card),
   });
+}
+
+/**
+ * What the pilots' abilities make of an attack's damage (ASCE pp. 92-101), in a game that counts them; null when none bears on it. A minimal
+ * (0*) hit is left as it is. Indirect fire is no standard attack, so the abilities of missile and cannon fire do not count for it.
+ */
+export function abilityDamage(attacker: GameUnit, target: GameUnit, attack: { kind: "weapon" | "physical" | "indirect"; physical?: AsPhysicalType; distance: number; damage: number; minimal?: boolean }): SpaDamage | null {
+  if (attacker.play.spas === undefined && target.play.spas === undefined) return null;
+  if (attack.minimal === true || attack.damage <= 0) return null;
+  const physical = attack.kind === "physical";
+  const range = physical || attack.kind === "indirect" ? null : weaponBracket(attacker, attack.distance);
+  const out = spaDamage({
+    attacker: attacker.play.spas ?? [],
+    target: target.play.spas ?? [],
+    attack: physical ? (attack.physical ?? "standard") : "weapon",
+    ...(range === null ? {} : { range }),
+    base: attack.damage,
+    stoodStill: attacker.play.moved === null || attacker.play.moved.mode === "standstill",
+    specials: attack.kind === "weapon" && !isAero(attacker.card) ? attacker.card.specials.map((s) => s.code) : [],
+    size: attacker.card.size,
+    shortDamage: Math.floor(damageAt(attacker, 0)),
+    hasMel: attacker.card.specials.some((s) => s.code === "MEL") || (attacker.play.uses?.slugger ?? 0) > 0,
+    inBaseContact: physical || attack.distance === 0,
+    targetInCover: target.play.stands === "urban",
+  });
+  return out.notes.length > 0 ? out : null;
 }
 
 /**
@@ -408,6 +442,8 @@ export interface AttackRecord {
   rolls?: number;
   successes?: number;
   natural12?: boolean;
+  /** A pilot ability makes the hit a critical check too (Marksman, Sharpshooter, Swordsman, the Human TRO's weak spot). */
+  critCheck?: boolean;
   /** Heat a hit applies with the HT special at the attack's range (ASCE p. 79); staged with the hit, or as damage on a target with no Heat scale. */
   heat?: number;
   /** Damage the attacker takes (Charge, Death from Above). */
@@ -416,6 +452,8 @@ export interface AttackRecord {
   rearTrade?: number;
   /** The attacker's FLK damage at this range: a single-roll weapon attack that misses by 2 or less still deals it to a flak target (ASCE p. 78). */
   flak?: number;
+  /** A miss by exactly 1 that still does damage, and the ability or quirk behind it (Weapon Specialist, ASCE p. 101; Accurate Weapon, Companion p. 59). */
+  nearMiss?: { damage: number; name: string; cite: string };
   /** Why there is no attack, in our words. */
   reason?: string;
 }
@@ -456,13 +494,15 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   const targetUnit = [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === r.targetId);
   const hitOnRoll = r.rolls !== undefined ? (r.successes ?? 0) > 0 : r.hit === true;
   const flakHit = !hitOnRoll && nearMissByFlak(r, targetUnit);
-  const rawDelivered = hitOnRoll || flakHit;
-  let damage = flakHit ? (r.flak ?? 0) : rawDelivered ? Math.max(0, r.damage ?? 0) : 0;
+  const near = !hitOnRoll && r.nearMiss !== undefined && r.nearMiss.damage > (flakHit ? (r.flak ?? 0) : 0) ? r.nearMiss : undefined;
+  const rawDelivered = hitOnRoll || flakHit || near !== undefined;
+  let damage = near ? near.damage : flakHit ? (r.flak ?? 0) : rawDelivered ? Math.max(0, r.damage ?? 0) : 0;
   const combat = combatOf(game);
   let pntSpent = 0;
   let pntEliminated = false;
   const lines: GameLogLine[] = [];
-  if (flakHit && targetUnit) lines.push(logLine(game, `Flak: the miss is by 2 or less, so ${targetUnit.name} still takes ${String(damage)}.`, asceCite(78)));
+  if (near && targetUnit) lines.push(logLine(game, `${near.name}: the miss is by 1, so ${targetUnit.name} still takes ${String(near.damage)}.`, near.cite));
+  else if (flakHit && targetUnit) lines.push(logLine(game, `Flak: the miss is by 2 or less, so ${targetUnit.name} still takes ${String(damage)}.`, asceCite(78)));
   if (rawDelivered && damage > 0 && attacker && targetUnit && (r.kind === "weapon" || r.kind === "indirect") && isMissileAttacker(attacker.card) && !targetUnit.play.shutdown) {
     const rating = pointDefensePoints(targetUnit.card);
     const used = combat.pntUsed?.[targetUnit.id] ?? 0;
@@ -496,7 +536,7 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     }
   }
   const delivered = rawDelivered && !pntEliminated;
-  const critCheck = delivered && damage > 0 && (r.natural12 === true || r.physical === "anti-mech");
+  const critCheck = delivered && damage > 0 && (r.natural12 === true || r.critCheck === true || r.physical === "anti-mech");
   const attackerDamage = r.attackerDamage ?? 0;
   // Mechanized battle armor riding the target: 1D6, on 5-6 it takes the damage instead, any beyond what it has left going to the
   // carrier; area-effect damage skips this (ASCE p. 49).
@@ -515,13 +555,22 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     }
     lines.push(logLine(game, `${targetUnit.name} carries ${rider.name}: 1D6 ${String(die)}, ${die >= 5 ? `the battle armor takes ${String(riderDamage)}${damage > 0 ? `, ${String(damage)} more goes on to the carrier` : ""}` : "the carrier takes the damage"}.`, asceCite(49)));
   }
+  // Weak Legs: 2D6 after each Death from Above, hit or miss (Companion p. 67).
+  const legs = attacker?.play.quirks?.includes("weak-legs") && r.kind === "physical" && r.physical === "dfa" ? dice2d6(game, turnStateOf(game).rollCount + 1) : undefined;
   const stageOn = (u: GameUnit): GameUnit => {
-    const heat = delivered && !flakHit && r.kind === "weapon" ? Math.max(0, r.heat ?? 0) : 0;
-    if (u.id === r.targetId && delivered && (damage > 0 || heat > 0)) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck && riderDamage === 0 ? { critCheck: true } : {}), ...(heat > 0 ? { heat } : {}) }] } };
+    const heat = delivered && hitOnRoll && r.kind === "weapon" ? Math.max(0, r.heat ?? 0) : 0;
+    if (u.id === r.targetId && delivered && (damage > 0 || heat > 0)) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck && riderDamage === 0 ? { critCheck: true } : {}), ...(heat > 0 ? { heat } : {}), ...(r.kind === "physical" && u.play.quirks?.includes("cooling-flaws") ? { physical: true } : {}) }] } };
     if (rider && u.id === rider.id && riderDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: riderDamage, ...(critCheck ? { critCheck: true } : {}) }] } };
-    if (u.id === r.attackerId && attackerDamage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage: attackerDamage }] } };
+    if (u.id === r.attackerId) {
+      const play = attackerDamage > 0 ? { ...u.play, staged: [...u.play.staged, { damage: attackerDamage }] } : u.play;
+      return legs ? { ...u, play: quirkRollOn(play, u.card, "weak-legs", legs).play } : { ...u, play };
+    }
     return u;
   };
+  if (legs !== undefined && attacker) {
+    const { event } = quirkRollOn(attacker.play, attacker.card, "weak-legs", legs);
+    lines.push(logLine(game, `${attacker.name}: ${event.text}`, event.cite));
+  }
   const sides = { player: { ...game.sides.player, units: game.sides.player.units.map(stageOn) }, automated: { ...game.sides.automated, units: game.sides.automated.units.map(stageOn) } };
   lines.unshift(logLine(game, attackLine(game, { ...r, damage }), COMBAT_CITE.steps.cite));
   if (game.rules.rearTrade === true && r.rearTrade !== undefined && r.kind === "weapon" && attacker) {
@@ -534,7 +583,8 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     if (cycled.reshuffled) lines.push(logLine(game, `${attacker.name}'s deck is reshuffled: every card back to its movement side.`, COMBAT_CITE.cycle.cite));
   }
   const weapon = r.kind === "weapon" || r.kind === "indirect";
-  const next: AcesGame = rolledRider ? bumpRollCount({ ...game, sides, decks }) : { ...game, sides, decks };
+  const rollsMade = legs !== undefined ? 2 : rolledRider ? 1 : 0;
+  const next: AcesGame = rollsMade > 0 ? bumpRollCount({ ...game, sides, decks }, rollsMade) : { ...game, sides, decks };
   return addLog(
     withCombat({ ...next, sight: emptySheet() }, (c) => {
       const keepsForward = game.rules.rearTrade === true && r.rearTrade !== undefined && r.kind === "weapon";
@@ -572,6 +622,98 @@ export function leaveTable(game: AcesGame, unitId: string): AcesGame {
   const withMoved = withTurnState(next, (t) => (t.moved[force].includes(unitId) ? t : { ...t, moved: { ...t.moved, [force]: [...t.moved[force], unitId] } }));
   const cleared = combatOf(withMoved).active?.unitId === unitId ? withCombat(withMoved, (c) => { const rest = { ...c }; delete rest.active; return rest; }) : withMoved;
   return addLog(cleared, logLine(game, `${u.name} leaves the table.`, "Aces pp. 16, 32"));
+}
+
+// ---- Optional rules of Alpha Strike in an Aces game ----------------------------------------------------------------------------
+
+const unitOf = (game: AcesGame, id: string): GameUnit | undefined => [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === id);
+
+/** A weapon attack with an Ammunition Feed Problem that has not jammed yet: it rolls 2D6 first (Companion p. 64). */
+export const feedRisk = (u: GameUnit): boolean => u.play.quirks?.includes("ammo-feed") === true && u.play.feedJam === undefined && feedSpecial(u.card) !== null;
+
+/** Rolls the ammunition feed of a unit about to fire; a jam counts for this attack already. */
+export function rollFeed(game: AcesGame, unitId: string): AcesGame {
+  const u = unitOf(game, unitId);
+  if (!u || !feedRisk(u)) return game;
+  const { play, event } = quirkRollOn(u.play, u.card, "ammo-feed", dice2d6(game, turnStateOf(game).rollCount));
+  return addLog(bumpRollCount(mapUnit(game, unitId, (x) => ({ ...x, play }))), logLine(game, `${u.name}: ${event.text}`, event.cite));
+}
+
+/** Sets a unit's play state from a rule the page ran (a pilot ability used), with its line in the log. */
+export const setUnitPlay = (game: AcesGame, unitId: string, play: GameUnit["play"], text: string, cite: string): AcesGame => {
+  const u = unitOf(game, unitId);
+  return u ? addLog(mapUnit(game, unitId, (x) => ({ ...x, play })), logLine(game, `${u.name}: ${text}`, cite)) : game;
+};
+
+/** Spends one use of a pilot's limited ability and says so in the log; unchanged when it is not ready. */
+export function spendAbility(game: AcesGame, unitId: string, abilityId: string): AcesGame {
+  const u = unitOf(game, unitId);
+  const spas = u?.play.spas ?? [];
+  const action = u ? spaActions(u.play, spas, game.turn).find((a) => a.id === abilityId) : undefined;
+  return u && action?.ready ? setUnitPlay(game, unitId, spendSpa(u.play, spas, abilityId, game.turn), `${action.name} used.`, action.cite) : game;
+}
+
+/** The crew leaves its unit (optional, ASCE p. 161): it stands immobile, makes no attack, and counts as done if it was still to attack. */
+export function abandonUnit(game: AcesGame, unitId: string): AcesGame {
+  const u = unitOf(game, unitId);
+  if (game.rules.ejection !== true || !u || !inPlay(u) || u.play.abandoned === true || u.flags.mountedIn || crewStays(u.play, u.card) !== null) return game;
+  let count = turnStateOf(game).rollCount;
+  const roll = (): number => dice2d6(game, count++);
+  const { play, notes, left, stopped } = crewLeaves(u.play, u.card, u.skill, roll, u.selfDestruct !== undefined);
+  const change = (x: GameUnit): GameUnit => {
+    const next: GameUnit = { ...x, play };
+    if (stopped) delete next.selfDestruct;
+    return next;
+  };
+  let next = bumpRollCount(mapUnit(game, unitId, change), count - turnStateOf(game).rollCount);
+  if (left && combatOf(next).active?.unitId === unitId) next = withCombat(next, (c) => { const rest = { ...c }; delete rest.active; return rest; });
+  return addLog(next, ...notes.map((e) => logLine(game, `${u.name}: ${e.text}`, e.cite)));
+}
+
+/** Announces a self-destruct for this End Phase, or calls it off; it goes off in the End Phase after (optional, ASCE p. 162). */
+export function toggleSelfDestruct(game: AcesGame, unitId: string): AcesGame {
+  const u = unitOf(game, unitId);
+  if (game.rules.ejection !== true || !u || !canSelfDestruct(u)) return game;
+  const on = u.selfDestruct === undefined;
+  return addLog(
+    mapUnit(game, unitId, (x) => {
+      const next = { ...x };
+      if (on) next.selfDestruct = "announced";
+      else delete next.selfDestruct;
+      return next;
+    }),
+    logLine(game, `${u.name}: ${on ? "a self-destruct is announced; it goes off in the End Phase of next turn" : "the self-destruct is called off"}.`, ENGINE_EXPLOSION_CITE),
+  );
+}
+
+/** A unit whose crew may set its engine to blow: on the ground, with a crew aboard, and not already armed (ASCE p. 162). */
+export const canSelfDestruct = (u: GameUnit): boolean =>
+  inPlay(u) && !["CI", "BA", "BD"].includes(u.card.type) && !isAero(u.card) && u.play.abandoned !== true && u.selfDestruct !== "armed" && !(canFly(u.card) && isAirborne(u.play, u.card));
+
+/** An earthquake may still be rolled: the rule is on, nobody has moved this turn and none has struck it (ASCE p. 62). */
+export function canQuake(game: AcesGame): boolean {
+  const moved = turnStateOf(game).moved;
+  const struck = [...game.sides.player.units, ...game.sides.automated.units].some((u) => u.play.environment?.quake !== undefined);
+  return game.rules.earthquakes === true && (game.phase === "initiative" || game.phase === "movement") && moved.player.length + moved.automated.length === 0 && !struck;
+}
+
+/** Rolls an earthquake (optional, ASCE p. 62): its strength is kept on every unit for the turn, and at 8 or more each ground unit takes 1 damage now. */
+export function earthquakeNow(game: AcesGame): AcesGame {
+  if (!canQuake(game)) return game;
+  let count = turnStateOf(game).rollCount;
+  const from = count;
+  const strength = dice2d6(game, count++);
+  const roll = (kind?: RollKind): number => (kind === "d6" ? dice1d6(game, count++) : dice2d6(game, count++));
+  const lines: GameLogLine[] = [logLine(game, earthquakeText(strength), asceCite(62))];
+  const shake = (u: GameUnit): GameUnit => {
+    const play = { ...u.play, environment: { ...(u.play.environment ?? {}), quake: strength } };
+    if (strength < 8 || !inPlay(u) || u.flags.mountedIn || isAero(u.card) || (canFly(u.card) && isAirborne(u.play, u.card))) return { ...u, play };
+    const hit = applyHitNow(play, u.card, 1, roll, u.skill, "aces");
+    lines.push(logLine(game, `${u.name}: the quake does 1 damage.`, asceCite(62)), ...hit.events.map((e) => logLine(game, `${u.name}: ${e.text}`, e.cite)));
+    return { ...u, play: hit.state };
+  };
+  const sides = { player: { ...game.sides.player, units: game.sides.player.units.map(shake) }, automated: { ...game.sides.automated, units: game.sides.automated.units.map(shake) } };
+  return addLog(bumpRollCount(releaseFromDestroyed({ ...game, sides }), count - from), ...lines);
 }
 
 // ---- Edge (p. 24) --------------------------------------------------------------------------------------------------------------
@@ -675,7 +817,13 @@ function endOne(game: AcesGame, u: GameUnit): { state: GameUnit["play"]; events:
     ...(choice.flush === true ? { flush: true } : {}),
     turn: game.turn,
   });
-  return { state: result.state, events: result.events, rolls };
+  if (game.rules.ejection !== true) return { state: result.state, events: result.events, rolls };
+  const events = [...result.events];
+  // The crew of a 'Mech or fighter lost to an Ammo Hit gets out on its own (ASCE p. 161).
+  if (result.state.destroyed && events.some((e) => e.id === "ammo") && ejects(u.card) && u.play.abandoned !== true && u.play.quirks?.includes("no-ejection") !== true) events.push({ id: "auto-eject", text: CREW_TEXT, cite: EJECTION_CITE });
+  if (u.selfDestruct !== "armed" || result.state.destroyed || result.state.escaped || result.state.dead === true) return { state: result.state, events, rolls };
+  events.push({ id: "self-destruct", text: `Self-destruct. ${blastText(u.card)} Enter it by hand on the units it reaches.`, cite: ENGINE_EXPLOSION_CITE });
+  return { state: { ...result.state, destroyed: true }, events, rolls };
 }
 
 /** A 'Mech that tracks heat may overheat on purpose by 1 in the End Phase, to wake its TSM for one (ASCE p. 53). */
@@ -735,7 +883,7 @@ export const setEndRoll = (game: AcesGame, unitId: string, slot: number, value: 
   });
 
 /** Edge reroll of a critical hit or motive check: one Edge, one reroll for each check; the new result stands (p. 24). */
-export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival" | "hull breach" | "Control" | "1D6"): AcesGame {
+export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival" | "hull breach" | "Control" | "design quirk" | "1D6"): AcesGame {
   const e = endOf(game);
   if ((e.rerolled[unitId] ?? []).includes(slot)) return game;
   const spent = spendEdge(game, unitId, 1, `reroll a ${what} roll`);
@@ -783,6 +931,10 @@ export function applyEnd(game: AcesGame): AcesGame {
     const { state } = endOne(game, u);
     const flags = r.withdraws ? { ...u.flags, withdrawing: true as const } : u.flags;
     const ended: GameUnit = { ...u, play: state, flags };
+    if (u.selfDestruct !== undefined) {
+      if (state.destroyed || state.escaped || state.dead === true) delete ended.selfDestruct;
+      else ended.selfDestruct = "armed";
+    }
     return u.changing ? finishModeChange(game, ended, u, lines) : ended;
   };
   const sides = { player: { ...game.sides.player, units: game.sides.player.units.map(apply) }, automated: { ...game.sides.automated, units: game.sides.automated.units.map(apply) } };
@@ -862,7 +1014,17 @@ export const markWaypoint = (game: AcesGame, letter: string, done: boolean): Ace
 /** Moves the Initiative token on: the next turn's Initiative Phase, nobody has moved, the tokens are discarded, last turn's winner kept for its -2. */
 export function nextTurn(game: AcesGame): AcesGame {
   const turn = game.turn + 1;
-  const fresh = (u: GameUnit): GameUnit => ({ ...u, play: { ...u.play, moved: null } });
+  // An earthquake lasts one turn (ASCE p. 62).
+  const fresh = (u: GameUnit): GameUnit => {
+    const play = { ...u.play, moved: null };
+    if (play.environment?.quake !== undefined) {
+      const { quake: _quake, ...calm } = play.environment;
+      void _quake;
+      if (Object.keys(calm).length > 0) play.environment = calm;
+      else delete play.environment;
+    }
+    return { ...u, play };
+  };
   return addLog(
     {
       ...game,

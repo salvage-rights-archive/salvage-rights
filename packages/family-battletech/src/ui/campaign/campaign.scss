@@ -1,0 +1,91 @@
+// Styles for the campaign pages. Theme tokens only; every class starts with camp-. Buttons, fields and rows are the Classic pages' (classic.scss).
+
+.camp-cards,
+.camp-units {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sr-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    min-width: 0;
+    margin: 0;
+    padding: var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+    overflow-wrap: anywhere;
+  }
+
+  h3 {
+    margin-top: 0;
+  }
+}
+
+.camp-cards {
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 14rem;
+    object-fit: cover;
+    margin-bottom: var(--sr-space-2);
+    border-radius: var(--sr-radius);
+  }
+}
+
+.camp-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sr-space-2) var(--sr-space-4);
+  margin: 0 0 var(--sr-space-3);
+
+  div {
+    min-width: 0;
+  }
+
+  dt {
+    color: var(--sr-ink-muted);
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 600;
+  }
+}
+
+.camp-jobs {
+  display: grid;
+  gap: var(--sr-space-2);
+  margin: var(--sr-space-2) 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sr-space-2);
+  }
+
+  span {
+    min-width: 0;
+  }
+}
+
+.camp-numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: var(--sr-space-2);
+}
+
+.camp-log {
+  overflow-wrap: anywhere;
+}

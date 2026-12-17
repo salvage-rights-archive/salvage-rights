@@ -115,6 +115,14 @@ const successionRoutes: FamilyRoute[] = [
   { path: "war-pack-counters", label: "War pack counters and tokens", section: "play", load: () => import("./ui/succession/WarPackCountersPage") },
 ];
 
+// Campaign play: a home with a card for each game that has a campaign. The Alpha Strike campaign's pages are here; the Aces card opens the Aces
+// game's own campaigns (ui/aces/routes.ts). Every link to these pages is built in ui/campaign/routes.ts.
+const campaignRoutes: FamilyRoute[] = [
+  { path: "home", label: "BattleTech: Campaign Play", section: "workshop", load: () => import("./ui/campaign/CampaignHomePage") },
+  { path: "alpha-strike", label: "Alpha Strike campaigns", section: "workshop", load: () => import("./ui/campaign/AsCampaignsPage") },
+  { path: "alpha-strike/campaign", label: "Alpha Strike campaign", section: "workshop", load: () => import("./ui/campaign/AsCampaignPage") },
+];
+
 const manifest: FamilyManifest = {
   id: "battletech",
   name: "BattleTech",
@@ -132,7 +140,7 @@ const manifest: FamilyManifest = {
     { id: "fan-tros", shortName: "Fan TROs", fullName: "BattleTech: Fan TROs", ready: true, routes: fanTroRoutes, ...GAME_ART["fan-tros"] },
     { id: "nova-combat", shortName: "Nova Combat", fullName: "BattleTech: Nova Combat", ready: false, routes: [], ...GAME_ART["nova-combat"] },
     { id: "mechwarrior-rpg", shortName: "MechWarrior RPG", fullName: "BattleTech: MechWarrior Role-Playing", ready: true, routes: mechwarriorRoutes, ...GAME_ART["mechwarrior-rpg"] },
-    { id: "campaign-play", shortName: "Campaign play", fullName: "BattleTech: Campaign Play", ready: false, routes: [], ...GAME_ART["campaign-play"] },
+    { id: "campaign-play", shortName: "Campaign play", fullName: "BattleTech: Campaign Play", ready: true, routes: campaignRoutes, ...GAME_ART["campaign-play"] },
     { id: "succession-wars", shortName: "Succession Wars", fullName: "BattleTech: Succession Wars", ready: true, routes: successionRoutes, ...GAME_ART["succession-wars"] },
   ],
   unitTypes: (EDITIONS[0]?.unitTypes ?? []).filter((unit) => unit.ready), // the types the edition can build (data/editions.ts)
@@ -169,6 +177,7 @@ const manifest: FamilyManifest = {
       "The Alpha Strike roster (unit entry, saving and unit files) was made by the Salvage Rights team.",
       "The AeroTech section (the editor, the rules check and the fighter record sheets) was made by the Salvage Rights team. Its record sheets are drawn by us, with no logos or art, following the blank sheets the publishers mark for personal reproduction: AeroTech 2, AeroTech 2: Revised Edition and the Catalyst blank record sheets. The AeroTech (1986) sheet is our own layout. \"OFFICIAL\" on an AeroTech unit is what the player states, and it turns off when the design is changed.",
       "The MechWarrior RPG section (the character to pilot converter and the character builder, with the page of each rule they follow) was made by the Salvage Rights team. Its character sheets are drawn by us, with no logos or art, following the blank sheet the book allows to be photocopied for personal use.",
+      "The Campaign play section (the Alpha Strike campaign: support points, crews, repairs, salvage and replacements) was made by the Salvage Rights team.",
       "The Aces section (unit cards, command cards, automated units, games and campaigns) was made by the Salvage Rights team.",
       "The shared tables (Classic BattleTech, Alpha Strike, the MechWarrior RPG and Succession Wars) were made by the Salvage Rights team. A table's state is kept on the server so both players see the same one; the dice and the rules are the same module on both devices.",
       "The Succession Wars war-room game (its worlds, its resource points, its attacks and its win condition) is our own small game and our own expression, built for this family. It is not the published board game by that name, and its numbers are not taken from it.",

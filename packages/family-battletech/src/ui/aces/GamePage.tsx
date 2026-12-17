@@ -213,7 +213,7 @@ export default function GamePage() {
           {view === "now" ? <Phase game={game} records={records} apply={apply} touched={touched} /> : <Log game={game} headingRef={logHeading} />}
           {view === "now" && game.phase !== "over" && <ObjectivesPanel game={game} apply={apply} />}
         </div>
-        <UnitsDrawer units={units} phase={game.phase} apply={apply} />
+        <UnitsDrawer units={units} phase={game.phase} apply={apply} game={game} />
       </div>
 
       <div className="aces-bar" role="region" aria-label="Turn bar">

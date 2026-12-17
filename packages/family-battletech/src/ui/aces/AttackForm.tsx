@@ -6,7 +6,11 @@ import { AS_PHYSICAL_TYPES } from "../../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../../data/alpha-strike";
 import type { AcesGame, GameUnit } from "../../rules/aces-game";
 import {
+  abilityDamage,
   attackTn,
+  feedRisk,
+  rollFeed,
+  spendAbility,
   bumpRollCount,
   canAddPip,
   dice1d6,
@@ -32,7 +36,11 @@ import {
   weaponDamage,
 } from "../../rules/aces-combat";
 import type { AttackRecord } from "../../rules/aces-combat";
-import { physicalOptions } from "../../rules/aces-resolve";
+import { damageAt, physicalOptions } from "../../rules/aces-resolve";
+import { quirkPoints } from "../../rules/as-quirks";
+import { spaHas } from "../../rules/as-spa";
+import type { SpaDamage } from "../../rules/as-spa";
+import { usesLeft } from "../../rules/as-spa-table";
 import { canUseIf, currentOv, currentRear, isWaterOnly, tagRange, tracksHeat, waterOnlyNote } from "../../rules/as-play";
 import { resolveMultipleRolls } from "../../rules/as-attack";
 import { forceOf, turnStateOf, unitById } from "../../rules/aces-turn";
@@ -90,11 +98,13 @@ interface RollBlockProps {
   flak?: number;
   /** With the REAR trade: this REAR attack's damage value, which the forward attack will lose (Companion p. 19). */
   rearTrade?: number;
+  /** What the pilots' abilities made of the damage, which already counts them. */
+  ability?: SpaDamage | null;
   apply: Apply;
 }
 
 /** The roll and its result, then Record: the damage is staged on the target and the attacker is done. */
-export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, flak = 0, rearTrade, apply }: RollBlockProps) {
+export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, flak = 0, rearTrade, ability = null, apply }: RollBlockProps) {
   const multi = game.rules.multipleAttackRolls && kind !== "physical";
   const critical = game.rules.criticalRolls === true;
   const rolls = Math.max(1, Math.ceil(damage));
@@ -109,6 +119,14 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
   const [twelve, setTwelve] = useState(false);
   const [dieText, setDieText] = useState("");
   const [rear, setRear] = useState(false);
+  const [fed, setFed] = useState(false);
+  const [weakSpot, setWeakSpot] = useState(false);
+  const [byThree, setByThree] = useState(false);
+  const [sword, setSword] = useState<"damage" | "critical">("damage");
+  const mustFeed = kind === "weapon" && !fed && feedRisk(attacker);
+  const mine = attacker.play.spas ?? [];
+  const lucky = usesLeft(attacker.play, mine, "lucky");
+  const butterfly = target ? usesLeft(target.play, target.play.spas ?? [], "float-like-a-butterfly") : 0;
 
   const roll = Number.parseInt(rollText, 10);
   // A 0* hit with OV under Multiple Attack Rolls: the 0* point and each OV point have their own attack roll (ASCE p. 175), so we ask for them apart.
@@ -120,15 +138,26 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
   const successOk = Number.isInteger(typedHits) && typedHits >= 0 && typedHits <= (split ? ovAdds : rolls);
   const hit = multi ? successOk && successes > 0 : rollOk && rollHits(tn, roll, pipped, critical);
   const natural12 = multi ? twelve : roll === 12;
+  const margin = multi || !rollOk ? null : roll + (pipped ? 1 : 0) - tn;
   const needsDie = minimal && hit && (!split || zeroHit);
   const dieOk = validDie(die);
   // A 0* hit that rolls under 4 loses its own point but keeps any OV (ASCE pp. 48, 53, 174). In Multiple Attack Rolls each point, OV included,
   // gets its own attack roll (p. 175): the 0* point and each OV point are rolled apart, and only the OV hits and a 0* hit with a die of 4 or more land. A rear hit adds 1 even when the 0* roll fails (ASCE p. 48, 7th printing).
-  const cardDamage = minimal ? (dieOk && !minimalDelivers(die) ? ovAdds : damage) : damage;
+  // An Inaccurate Weapon's hit by 1 or less does its points less (Companion p. 65).
+  const inaccurate = kind === "weapon" && hit && margin !== null && margin <= 1 ? quirkPoints(attacker.play.quirks, "inaccurate-weapon") : 0;
+  const cardDamage = Math.max(0, (minimal ? (dieOk && !minimalDelivers(die) ? ovAdds : damage) : damage) - inaccurate);
   const typed = Number.parseInt(damageText, 10);
   const baseDamage = multi ? (minimal ? (split ? typedHits : 0) + (dieOk && minimalDelivers(die) && needsDie ? 1 : 0) : successes) : damageText === "" ? cardDamage : Number.isFinite(typed) ? typed : cardDamage;
-  const dealt = hit ? Math.max(0, baseDamage) + (rear && rearPossible ? 1 : 0) : 0;
-  const ready = (multi ? successOk : rollOk) && (!needsDie || dieOk);
+  const swordsman = ability?.swordsmanCriticalOption === true && hit;
+  const dealt = hit ? Math.max(0, baseDamage) + (rear && rearPossible ? 1 : 0) + (swordsman && sword === "damage" ? 1 : 0) : 0;
+  const bigMargin = ability?.criticalAtMargin3 === true && hit && (multi ? byThree : margin !== null && margin >= 3);
+  const critCheck = hit && (bigMargin || weakSpot || (swordsman && sword === "critical"));
+  // A weapon attack that misses by exactly 1: Weapon Specialist does half its damage, an Accurate Weapon its points (ASCE p. 101; Companion p. 59).
+  const closeMiss = kind === "weapon" && !multi && !hit && margin === -1;
+  const specialist = closeMiss && !minimal && damage > 0 && spaHas(mine, "weapon-specialist") ? Math.max(1, Math.floor(damage / 2)) : 0;
+  const accurate = closeMiss ? quirkPoints(attacker.play.quirks, "accurate-weapon") : 0;
+  const nearMiss = specialist > 0 && specialist >= accurate ? { damage: specialist, name: "Weapon Specialist", cite: "ASCE p. 101" } : accurate > 0 ? { damage: accurate, name: "Accurate Weapon", cite: "Alpha Strike Companion p. 59" } : undefined;
+  const ready = !mustFeed && (multi ? successOk : rollOk) && (!needsDie || dieOk);
   const damageEnded = hit && dealt === 0;
 
   const rollForMe = (): void => {
@@ -149,6 +178,19 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
     }
   };
 
+  /** Lucky rolls one miss again; Float Like a Butterfly makes the attacker roll one hit again. The second roll stands. */
+  const again = (who: string, id: string, isHit: boolean): void => {
+    const value = dice2d6(game, turnStateOf(game).rollCount);
+    if (multi) {
+      const lands = resolveMultipleRolls(1, tn, [value], 0, critical).successes > 0;
+      if (lands !== isHit) setSuccessText(String(typedHits + (lands ? 1 : -1)));
+    } else {
+      setRollText(String(value));
+      setPipped(false);
+    }
+    apply((g) => bumpRollCount(spendAbility(g, who, id)), { undo: false });
+  };
+
   const rollDie = (): void => {
     setDieText(String(dice1d6(game, turnStateOf(game).rollCount)));
     apply((g) => bumpRollCount(g), { undo: false });
@@ -164,6 +206,8 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
       ov,
       hit,
       damage: dealt,
+      ...(critCheck ? { critCheck: true } : {}),
+      ...(nearMiss ? { nearMiss } : {}),
       ...(pipped ? { pip: true } : {}),
       ...(needsDie ? { minimalRoll: die } : {}),
       ...(hit && rear && rearPossible ? { rear: true } : {}),
@@ -173,11 +217,26 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
       ...(rearTrade !== undefined && kind === "weapon" ? { rearTrade } : {}),
     };
     const rec: AttackRecord = multi ? { ...base, rolls, successes, natural12 } : { ...base, roll, natural12: natural12 && hit, ...(kind === "physical" ? { attackerDamage: hit ? attackerOnHit : attackerOnMiss } : {}) };
-    apply((g) => recordAttack(g, rec));
+    apply((g) => recordAttack(weakSpot ? spendAbility(g, attacker.id, "human-tro") : g, rec));
   };
 
   return (
     <section className="bt-section" aria-label={`Roll for ${attacker.name}`}>
+      {ability && <p className="bt-hint">{`Pilot abilities: ${ability.notes.join("; ")}.`}</p>}
+      {mustFeed && (
+        <p>
+          <button type="button" className="bt-button" onClick={() => { setFed(true); apply((g) => rollFeed(g, attacker.id), { undo: false }); }}>
+            Roll 2D6 for its ammunition feed first
+          </button>
+          <span className="bt-hint">{" On 4 or less it jams, and this attack already does less (Alpha Strike Companion p. 64)."}</span>
+        </p>
+      )}
+      {usesLeft(attacker.play, mine, "human-tro") > 0 && (
+        <label className="bt-check" htmlFor="atk-weak-spot">
+          <input id="atk-weak-spot" type="checkbox" checked={weakSpot} onChange={(e) => { setWeakSpot(e.target.checked); }} />
+          Human TRO: goes for a weak spot, once a game. Say so before the roll; a hit also calls for a critical hit roll (ASCE p. 97)
+        </label>
+      )}
       {multi ? (
         <>
           <p className="bt-hint">{`Multiple attack rolls: roll 2D6 ${String(rolls)} ${rolls === 1 ? "time" : "times"}; each roll of ${String(tn)} or more succeeds.`}</p>
@@ -221,11 +280,43 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
         {!multi && rollOk && !hit && flak > 0 && kind === "weapon" && tn <= 12 && tn - (roll + (pipped ? 1 : 0)) <= 2 && (
           <p className="bt-hint">{`Flak: a miss by 2 or less still deals ${String(flak)} (ASCE p. 78).`}</p>
         )}
+        {nearMiss && rollOk && <p>{`${nearMiss.name}: a miss by 1 still deals ${String(nearMiss.damage)} (${nearMiss.cite}).`}</p>}
+        {inaccurate > 0 && <p>{`Inaccurate Weapon: a hit by 1 or less does ${String(inaccurate)} less (Alpha Strike Companion p. 65).`}</p>}
+        {bigMargin && !multi && <p>It succeeds by 3 or more: a critical hit roll in the End Phase, even through armor.</p>}
         {multi && successOk && <p>{`${String(successes)} of ${String(rolls)} succeeded.`}</p>}
         {hit && natural12 && !damageEnded && <p>A natural 12 calls for a critical hit roll in the End Phase.</p>}
         {kind === "physical" && physical === "anti-mech" && hit && <p>An Anti-&apos;Mech hit calls for a critical hit roll in the End Phase.</p>}
         {damageEnded && <p>The hit delivers no damage, so there is no critical hit check.</p>}
       </div>
+      {!split && lucky > 0 && ready && (multi ? successes < rolls : !hit) && (
+        <p>
+          <button type="button" className="bt-button bt-button--secondary" onClick={() => { again(attacker.id, "lucky", false); }}>
+            {`Roll a miss again with Lucky (${String(lucky)} left)`}
+          </button>
+        </p>
+      )}
+      {!split && butterfly > 0 && ready && hit && (
+        <p>
+          <button type="button" className="bt-button bt-button--secondary" onClick={() => { again(targetId, "float-like-a-butterfly", true); }}>
+            {`${target?.name ?? "The target"} makes it roll a hit again: Float Like a Butterfly (${String(butterfly)} left)`}
+          </button>
+        </p>
+      )}
+      {multi && hit && ability?.criticalAtMargin3 === true && (
+        <label className="bt-check" htmlFor="atk-by-three">
+          <input id="atk-by-three" type="checkbox" checked={byThree} onChange={(e) => { setByThree(e.target.checked); }} />
+          A roll succeeded by 3 or more: a critical hit roll in the End Phase, even through armor
+        </label>
+      )}
+      {swordsman && (
+        <div className="bt-field">
+          <label htmlFor="atk-sword">Swordsman</label>
+          <select id="atk-sword" value={sword} onChange={(e) => { setSword(e.target.value === "critical" ? "critical" : "damage"); }}>
+            <option value="damage">1 more damage</option>
+            <option value="critical">A critical hit roll, even through armor</option>
+          </select>
+        </div>
+      )}
       {needsDie && (
         <div className="bt-field">
           <label htmlFor="atk-minimal">Minimal damage (0*): 1D6 roll, 1 to 6 (4 or more deals 1)</label>
@@ -271,6 +362,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
   const [spotterId, setSpotterId] = useState("");
   const [alsoSpotting, setAlsoSpotting] = useState(false);
   const [rearAttack, setRearAttack] = useState(false);
+  const [strikeFirst, setStrikeFirst] = useState(false);
   const target = enemies.find((e) => e.id === targetId);
   const distance = Number.parseFloat(distanceText);
   const indirect = kind === "indirect";
@@ -290,10 +382,19 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
     ...(indirect && alsoSpotting ? (["also-spotting"] as const) : []),
   ];
   const spotter = spotters.find((u) => u.id === spotterId);
-  const tn = usable ? attackTn(attacker, target, indirect ? "indirect" : physical ? "physical" : "weapon", physical ? 0 : distance, flags, physical ? kind : undefined, spotter) : undefined;
+  const plainTn = usable ? attackTn(attacker, target, indirect ? "indirect" : physical ? "physical" : "weapon", physical ? 0 : distance, flags, physical ? kind : undefined, spotter) : undefined;
+  // A Street Fighter may strike before an enemy in base contact, at +1, with its Short damage added; not against another, and not with Fist Fire (ASCE p. 99).
+  const mayStrike = (kind === "standard" || kind === "melee") && spaHas(attacker.play.spas, "street-fighter") && !spaHas(target?.play.spas, "street-fighter");
+  const striking = mayStrike && strikeFirst;
+  const tn = plainTn && striking ? { ...plainTn, total: plainTn.total + 1, parts: [...plainTn.parts, { id: "street-fighter", label: "Street Fighter strikes first", value: 1, cite: "ASCE p. 99" }] } : plainTn;
   const wd = usable && !physical && !indirect ? weaponDamage(attacker, distance, usingRear ? 0 : ov, usingRear, usingRear ? 0 : cut) : undefined;
   const ind = indirect ? indirectDamage(attacker) : undefined;
-  const damage = !usable ? 0 : physical ? physicalHit(attacker, target, kind).toTarget : indirect ? (ind?.total ?? 0) : (wd?.total ?? 0);
+  const plain = !usable ? 0 : physical ? physicalHit(attacker, target, kind).toTarget : indirect ? (ind?.total ?? 0) : (wd?.total ?? 0);
+  const fighter = striking ? { ...attacker, play: { ...attacker.play, spas: (attacker.play.spas ?? []).filter((id) => id !== "fist-fire") } } : attacker;
+  const ability = usable
+    ? abilityDamage(fighter, target, { kind: physical ? "physical" : indirect ? "indirect" : "weapon", ...(physical ? { physical: kind } : {}), distance: physical ? 0 : distance, damage: plain, minimal: wd?.rollsMinimal === true || ind?.rollsMinimal === true })
+    : null;
+  const damage = (ability?.damage ?? plain) + (striking ? Math.floor(damageAt(attacker, 0)) : 0);
   const costs = usable && physical ? physicalHit(attacker, target, kind) : undefined;
   const used = indirect || physical || usingRear ? 0 : ov;
   const pnt = target ? pointDefensePoints(target.card) : 0;
@@ -330,6 +431,12 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
               ))}
             </select>
           </div>
+          {mayStrike && (
+            <label className="bt-check" htmlFor="atk-strike-first">
+              <input id="atk-strike-first" type="checkbox" checked={strikeFirst} onChange={(e) => { setStrikeFirst(e.target.checked); }} />
+              Street Fighter: strikes before an enemy in base contact, at +1, with its Short damage added (ASCE p. 99)
+            </label>
+          )}
           {blockedWhy !== null && <p className="bt-problem" role="alert">{blockedWhy}</p>}
           {!physical && (
             <div className="bt-field">
@@ -387,13 +494,14 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
               </label>
             ))}
           </fieldset>
-          {tn && tn.blocked && <p role="alert">{tn.blocked.id === "out-of-range" ? "That is beyond Long range, so this unit cannot attack it with weapons." : "A unit that sprinted cannot attack."}</p>}
+          {tn && tn.blocked && <p role="alert">{tn.blocked.id === "out-of-range" ? attacker.play.reach === undefined ? "That is beyond Long range, so this unit cannot attack it with weapons." : "That is beyond the ranges of this game, so this unit cannot attack it with weapons." : "A unit that sprinted cannot attack."}</p>}
           {tn && !tn.blocked && (
             <>
               <TargetNumber tn={tn.total} parts={tn.parts} />
               {tn.total >= 13 && <p className="bt-hint">{game.rules.criticalRolls === true ? "A Target Number of 13 or more hits only on a natural 12 (Critical Success, Alpha Strike Companion p. 18)." : "A Target Number of 13 or more cannot hit."}</p>}
               <RollBlock
-                key={`${targetId}:${kind}:${String(distance)}:${flags.join(",")}:${String(ov)}:${spotterId}`}
+                key={`${targetId}:${kind}:${String(distance)}:${flags.join(",")}:${String(ov)}:${spotterId}:${String(striking)}`}
+                ability={ability}
                 game={game}
                 attacker={attacker}
                 targetId={targetId}

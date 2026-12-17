@@ -143,6 +143,7 @@ const groundCalc: Calculator = {
     choice("bomb", "Bomb", AS_BOMBS.filter((b) => ["he", "cluster", "inferno", "laser-guided", "thunder", "torpedo"].includes(b.id)).map((b) => [b.id, b.name] as const), bombs),
     check("painted", "The target is painted by a friendly TAG", (v) => bombs(v) && v.bomb === "laser-guided"),
     check("golden", "The pilot has Golden Goose"),
+    check("hugger", "The pilot is a Ground-Hugger", (v) => !bombs(v)),
     check("extreme", "Extreme range is in play (optional)"),
     roll2("roll", "2D6"),
     roll1("direction", "Scatter die", bombs),
@@ -166,6 +167,7 @@ const groundCalc: Calculator = {
     const damage = run === "strafing" ? strafeDamage(num(v, "damage"), on(v, "ene"), num(v, "ov")) : num(v, "damage") + num(v, "ov");
     lines.push(roll === undefined ? `A hit does ${s(damage)} damage, on the target's front.` : roll >= tn ? `${s(roll)}: ${s(damage)} damage, on the target's front.` : `${s(roll)}: it misses.`);
     if (run === "strafing") lines.push("Use the Short damage of the front arc. No special ability adds damage; HT counts for half.");
+    if (on(v, "hugger")) lines.push(run === "strafing" ? "Ground-Hugger: it may split the run into two strips along its flight path, each at least 2\" long and 10\" together (ASCE p. 96)." : "Ground-Hugger: it may strike a second target along its flight path in the same pass (ASCE p. 96).");
     return lines;
   },
 };
@@ -247,13 +249,13 @@ const antiAir: Calculator = {
   group: "air",
   cite: asceCite("42-44, 183, 186"),
   hint: "Measure to the nearest point of the flight path and add the altitude. A unit in the air has no movement modifier.",
-  fields: [number("skill", "Skill", 4, 0, 8), number("distance", "Distance to the flight path in inches", 6, 0, 99), choice("altitude", "Altitude", ALTITUDE_CHOICES), choice("target", "Target", [["fighter", "A fighter or fixed-wing vehicle"], ["small-craft", "A small craft"], ["dropship", "A DropShip"], ["vtol", "A VTOL or WiGE"]]), check("hover", "A spheroid DropShip hovering in place", (v) => v.target === "dropship"), check("extreme", "Extreme range is in play (optional)"), check("specialist", "The force has Anti-Aircraft Specialists"), number("other", "Attacker movement, heat and other modifiers", 0, -9, 20)],
+  fields: [number("skill", "Skill", 4, 0, 8), number("distance", "Distance to the flight path in inches", 6, 0, 99), choice("altitude", "Altitude", ALTITUDE_CHOICES), choice("target", "Target", [["fighter", "A fighter or fixed-wing vehicle"], ["small-craft", "A small craft"], ["dropship", "A DropShip"], ["vtol", "A VTOL or WiGE"]]), check("hover", "A spheroid DropShip hovering in place", (v) => v.target === "dropship"), check("extreme", "Extreme range is in play (optional)"), check("specialist", "The force has Anti-Aircraft Specialists"), check("shaky", "The target's pilot has Shaky Stick"), number("other", "Attacker movement, heat and other modifiers", 0, -9, 20)],
   run: (v) => {
-    if (v.target === "vtol") return [targetLine([["Skill", num(v, "skill")], ["airborne VTOL or WiGE", 1], ["other", num(v, "other")]], "Without range and its TMM, Target Number"), "A VTOL or WiGE is measured and attacked as any other unit, with its own TMM."];
+    if (v.target === "vtol") return [targetLine([["Skill", num(v, "skill")], ["airborne VTOL or WiGE", 1], ["Shaky Stick", on(v, "shaky") ? 1 : 0], ["other", num(v, "other")]], "Without range and its TMM, Target Number"), "A VTOL or WiGE is measured and attacked as any other unit, with its own TMM."];
     const distance = num(v, "distance") + altitudeOf(v.altitude).inches;
     const band = bandOf(distance);
     if (band === null || (band === "E" && !on(v, "extreme"))) return [`Out of range: ${s(distance)}" with the altitude.`];
-    return [`${s(distance)}" with the altitude: ${BAND_NAME[band]} range.`, targetLine([["Skill", num(v, "skill")], [`${BAND_NAME[band]} range`, BAND_MODIFIER[band]], ["target type", airTarget((v.target ?? "fighter") as "fighter")], ["hovering in place", v.target === "dropship" && on(v, "hover") ? -4 : 0], ["Anti-Aircraft Specialists", on(v, "specialist") ? -2 : 0], ["other", num(v, "other")]])];
+    return [`${s(distance)}" with the altitude: ${BAND_NAME[band]} range.`, targetLine([["Skill", num(v, "skill")], [`${BAND_NAME[band]} range`, BAND_MODIFIER[band]], ["target type", airTarget((v.target ?? "fighter") as "fighter")], ["hovering in place", v.target === "dropship" && on(v, "hover") ? -4 : 0], ["Anti-Aircraft Specialists", on(v, "specialist") ? -2 : 0], ["Shaky Stick", on(v, "shaky") ? 1 : 0], ["other", num(v, "other")]])];
   },
 };
 

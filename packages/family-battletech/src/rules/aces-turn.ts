@@ -15,6 +15,7 @@ import type { Activatable, DeckCard, Pick as NextUnit } from "./aces-deck";
 import { isEmplacement } from "./aces-game";
 import type { AcesGame, ForceName, GameLogLine, GameUnit, TurnState } from "./aces-game";
 import { objectiveStats } from "./aces-special";
+import { initiativeBonuses } from "./as-spa-table";
 import { logText, step } from "./aces-resolve";
 import type { InitiativeContext, InitiativeDecision, LogLine, MoveContext, MoveDecision, Question, TableUnit } from "./aces-resolve";
 import { isImmobile, isSubmergedCard, isWaterOnly, recordMove } from "./as-play";
@@ -165,6 +166,8 @@ export function initiativeSummary(game: AcesGame): InitiativeSummary {
     const parts: InitiativePart[] = [];
     if (last === f) parts.push({ label: "Won the last turn", value: -2, cite: TURN_CITE.lastWinner.cite });
     if (commanderLost(game, f)) parts.push({ label: "Force Commander destroyed", value: -2, cite: TURN_CITE.commander.cite });
+    const side = game.sides[f];
+    parts.push(...initiativeBonuses(side.units.map((u) => ({ name: u.name, play: u.play, commander: u.id === side.commanderUnitId }))));
     if (f === "automated" && ts.modifier !== 0) parts.push({ label: "Command card orders", value: ts.modifier, cite: ACES_LOG["initiative-modifier"].cite });
     const roll = ts.rolls[f];
     return { ...(roll === undefined ? {} : { roll }), parts, ...(roll === undefined ? {} : { total: roll + parts.reduce((s, p) => s + p.value, 0) }) };

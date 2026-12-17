@@ -9,6 +9,8 @@ import type { CommandLetter } from "../data/aces-vocab";
 import { clampSkill, skillAdjustedPv } from "./as-force";
 import type { AsForce } from "./as-force";
 import { newPlayState } from "./as-play";
+import { quirkIds } from "./as-quirks";
+import { spaIds } from "./as-spa";
 import type { Atmosphere } from "./atmosphere";
 import type { Autorotation } from "./as-play";
 import type { PlayState } from "./as-play";
@@ -64,6 +66,38 @@ export interface AcesRules {
    * cut by what the REAR weapons would deal, before Overheat. Absent or off: the Aces way, no forward attack after a REAR attack.
    */
   rearTrade?: boolean;
+  /** Optional Extreme range, 42" to 60", and with it Horizon range, beyond 60" for ground units (ASCE p. 163). Absent is off. */
+  extremeRange?: boolean;
+  horizonRange?: boolean;
+  /** Optional Ejection and Abandoning Units, and Intentional Engine Explosions (ASCE pp. 161-162). Absent is off. */
+  ejection?: boolean;
+  /** Optional earthquakes (ASCE p. 62): the players may roll one before anyone moves. Absent is off. */
+  earthquakes?: boolean;
+  /** The units' design quirks count (Alpha Strike Companion pp. 59-67). Absent: they are shown but change nothing. */
+  quirks?: boolean;
+  /** The pilot abilities given in force building count, for both sides (ASCE pp. 92-101). Absent: they do not. */
+  pilotAbilities?: boolean;
+}
+
+/** The optional rules above, in the order a set-up page lists them. */
+export const ACES_OPTIONS = [
+  { id: "extremeRange", label: "Extreme range: 42\" to 60\", +6 to hit, 1 less damage than Long (optional, ASCE p. 163)" },
+  { id: "horizonRange", label: "Horizon range as well: beyond 60\", +8 to hit, half the Long damage, ground units only (optional, ASCE p. 163)" },
+  { id: "ejection", label: "Ejection and self-destruct: a crew may leave its unit or blow it up (optional, ASCE pp. 161-162)" },
+  { id: "earthquakes", label: "Earthquakes: you may roll one before anyone moves (optional, ASCE p. 62)" },
+  { id: "quirks", label: "Design quirks of the units count (optional, Alpha Strike Companion pp. 59-67)" },
+  { id: "pilotAbilities", label: "Pilot abilities given in force building count, for both sides (ASCE pp. 92-101)" },
+] as const satisfies readonly { id: keyof AcesRules; label: string }[];
+export type AcesOption = (typeof ACES_OPTIONS)[number]["id"];
+
+/** The rules with one of those options on or off. Horizon range needs Extreme range, so they come and go together. */
+export function withOption<T extends Partial<AcesRules>>(rules: T, id: AcesOption, on: boolean): T {
+  const next = { ...rules };
+  if (on) next[id] = true;
+  else delete next[id];
+  if (id === "horizonRange" && on) next.extremeRange = true;
+  if (id === "extremeRange" && !on) delete next.horizonRange;
+  return next;
 }
 
 export const DEFAULT_RULES: AcesRules = { frontLoaded: true, multipleAttackRolls: false, forcedWithdrawal: "none", lastWinnerPenalty: true, bigTable48: false, acesVehicleTables: true };
@@ -91,6 +125,8 @@ export interface GameUnit {
   mode?: string;
   /** A mode change under way this turn (docs/fan-tro-transformables.md section 10.1); the End Phase swaps the card. */
   changing?: TableMode;
+  /** A self-destruct: announced for this End Phase, or armed at the last one and due at this one (ASCE p. 162). */
+  selfDestruct?: "announced" | "armed";
   flags: {
     withdrawing?: true;
     fleeing?: true;
@@ -298,6 +334,9 @@ export interface SetupUnit {
   deck?: string | null;
   /** A transformable unit's modes (rules/as-modes.ts), its own card first. */
   modes?: TableMode[];
+  /** Its design quirks and its pilot's abilities, by id; they reach play only in a game that counts them. */
+  quirks?: string[];
+  spas?: string[];
 }
 
 export interface SetupSide {
@@ -334,14 +373,14 @@ export function unitsFromForce(force: AsForce, roster: ReadonlyMap<string, AsUni
   return force.members.flatMap((m) => {
     const unit = roster.get(m.unitId);
     const modes = unit ? modeChoices(unit, [...roster.values()]) : [];
-    return unit ? [{ unitId: unit.id, name: unitTitle(unit), card: unit.card, skill: m.skill, ...(m.pilot ? { pilot: m.pilot } : {}), ...(modes.length > 0 ? { modes } : {}) }] : [];
+    return unit ? [{ unitId: unit.id, name: unitTitle(unit), card: unit.card, skill: m.skill, ...(m.pilot ? { pilot: m.pilot } : {}), ...(modes.length > 0 ? { modes } : {}), ...(unit.quirks?.length ? { quirks: quirkIds(unit) } : {}), ...(m.spas?.length ? { spas: spaIds(m.spas) } : {}) }] : [];
   });
 }
 
 /** A roster unit picked on the spot. */
 export const unitFromRoster = (unit: AsUnit, skill: number = unit.skill, roster: readonly AsUnit[] = []): SetupUnit => {
   const modes = modeChoices(unit, roster);
-  return { unitId: unit.id, name: unitTitle(unit), card: unit.card, skill, ...(modes.length > 0 ? { modes } : {}) };
+  return { unitId: unit.id, name: unitTitle(unit), card: unit.card, skill, ...(modes.length > 0 ? { modes } : {}), ...(unit.quirks?.length ? { quirks: quirkIds(unit) } : {}) };
 };
 
 /** The card values as a plain copy. The Alpha Strike card holds only the printed figures, so no source mark (such as OFFICIAL) comes with it. */
@@ -381,6 +420,15 @@ export function newAcesGame(setup: GameSetup): AcesGame {
   if (conditions !== undefined) for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.environment = conditions;
   const rotor = setup.rules?.autorotation;
   if (rotor !== undefined) for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.autorotation = rotor;
+  const reach = setup.rules?.horizonRange ? "H" : setup.rules?.extremeRange ? "E" : undefined;
+  if (reach !== undefined) for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.reach = reach;
+  for (const which of ["player", "automated"] as const) {
+    setup[which].units.forEach((s, i) => {
+      const play = sides[which].units[i]!.play;
+      if (setup.rules?.quirks && s.quirks?.length) play.quirks = [...s.quirks];
+      if (setup.rules?.pilotAbilities && s.spas?.length) play.spas = [...s.spas];
+    });
+  }
   const decked: GameUnit[] = [];
   for (const [which, side] of [["player", setup.player], ["automated", setup.automated]] as const) {
     side.units.forEach((s, i) => {

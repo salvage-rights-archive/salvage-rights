@@ -43,6 +43,8 @@ import {
 import type { TurnRecords } from "../../rules/aces-turn";
 import { effectivePriority } from "../../rules/aces-deck";
 import QuestionView from "./QuestionView";
+import { canQuake, earthquakeNow, spendAbility } from "../../rules/aces-combat";
+import { spaActions } from "../../rules/as-spa-table";
 import { chipOf, unitFacts } from "./UnitsDrawer";
 
 export type Apply = (change: (game: AcesGame) => AcesGame, options?: { undo?: boolean }) => void;
@@ -217,6 +219,25 @@ function InitiativePanel({ game, records, apply, touched }: PanelProps) {
                 </p>
               )}
             </div>
+            {(["player", "automated"] as const).map((f) => {
+              // The loser's command unit may be a Tactical Genius: its side rolls again, once every 2 turns (ASCE p. 100).
+              const leader = game.sides[f].units.find((u) => u.id === game.sides[f].commanderUnitId);
+              if (summary.outcome !== "decided" || summary.winner === f || !leader || leader.play.destroyed || leader.play.escaped) return null;
+              if (!spaActions(leader.play, leader.play.spas ?? [], game.turn).some((a) => a.id === "tactical-genius" && a.ready)) return null;
+              return (
+                <button key={f} type="button" className="bt-button bt-button--secondary" onClick={() => { apply((g) => rollFor(spendAbility(g, leader.id, "tactical-genius"), f)); }}>
+                  {`${leader.name}, Tactical Genius: roll again for ${forceLabel(f).toLowerCase()}`}
+                </button>
+              );
+            })}
+            {canQuake(game) && (
+              <p>
+                <button type="button" className="bt-button bt-button--secondary" onClick={() => { apply((g) => earthquakeNow(g)); }}>
+                  Roll an earthquake
+                </button>
+                <span className="bt-hint">{" Before anyone moves: 2D6 is its strength. Half of it is added to every attack this turn, and at 8 or more each ground unit takes 1 damage (ASCE p. 62)."}</span>
+              </p>
+            )}
             {summary.outcome === "tied" && (
               <button type="button" className="bt-button" onClick={() => { apply((g) => rerollTie(g)); }}>
                 Roll again

@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
     kind: "added",
+    title: "Campaign play is open",
+    text: "The Campaign play tile now opens, with a card for Alpha Strike and a card for Aces. The Alpha Strike campaign follows the Companion's expanded repair and salvage rules: start from a saved force, play each scenario on the table with the damage your units still carry, then roll for the crews and the wrecks and spend support points and man-hours on repairs, healing, rearming, salvage, replacements and training. You can also put in the result of a game you played without the app.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
+    title: "Design quirks and pilot abilities now count in play",
+    text: "A design quirk is now saved on its Alpha Strike unit and always shows on it; a switch on the table and in a new Aces game decides whether quirks count. Pilot abilities now do their work: the table offers the ones you spend, and to-hit numbers, Move, damage, heat, terrain and initiative read the rest. Aces games can also turn on Extreme and Horizon range, ejection and earthquakes when you start one.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
     title: "Alpha Strike: design quirks and space combat",
     text: "The Battlefield rules page now covers what only the Alpha Strike Companion prints. Design quirks have their costs, their effects and the rolls they ask for; augmented warriors and lance movement are there too. A new Space combat group handles the Capital Radar Map: sector movement and fuel, who controls an engagement, capital attacks, long-range missiles, orbital fire, docking and hyperspace jumps. They are optional rules, so they show from Advanced up.",
   },
