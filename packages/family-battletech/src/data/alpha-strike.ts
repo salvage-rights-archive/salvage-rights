@@ -174,6 +174,15 @@ const ASCE_NAME = "Alpha Strike: Commander's Edition";
 const ACES_NAME = "BattleTech: Aces rulebook";
 const QS_NAME = "Alpha Strike Quick-Start Rules";
 export const asceCite = (page: number | string): string => `${ASCE_NAME} (Catalyst Game Labs), p. ${String(page)}`;
+
+/**
+ * Basic Kill Scoring Table (ASCE p. 127): the Victory Points a destroyed unit gives the side that destroyed it, by type. The book
+ * lists no mobile structure or building; those give none here.
+ */
+export const AS_BASIC_KILL_VP: Readonly<Record<string, number>> = {
+  BM: 5, IM: 3, PM: 3, CV: 3, SV: 2, BA: 2, CI: 1, AF: 5, SC: 5, CF: 3, DS: 10, DA: 10, JS: 25, SS: 25, WS: 500,
+};
+export const AS_KILL_SCORING_CITE = asceCite(127);
 export const acesCite = (page: number | string): string => `${ACES_NAME} (Catalyst Game Labs), p. ${String(page)}`;
 export const qsCite = (page: number | string): string => `${QS_NAME} (Catalyst Game Labs), p. ${String(page)}`;
 

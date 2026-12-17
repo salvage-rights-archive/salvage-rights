@@ -14,6 +14,7 @@ import type { AsCard, AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { useWakeLock } from "../useWakeLock";
 import AsInitiative from "./AsInitiative";
+import AsScore from "./AsScore";
 import AsTableUnit from "./AsTableUnit";
 import { openAsStorage } from "./storage";
 
@@ -192,6 +193,7 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
           );
         })}
       </ul>
+      <AsScore table={table} cards={cards} names={units.map((u) => (u ? unitTitle(u) : "A unit"))} change={change} />
     </div>
   );
 }
