@@ -34,7 +34,7 @@ import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
 import VehicleDiagram from "./VehicleDiagram";
 import BookVehicleSvg, { weaponLines } from "./BookVehicleSheet";
-import { dollCodes } from "./edit";
+import { dollCodes, dollMotive } from "./edit";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
@@ -46,6 +46,38 @@ const RECTS = {
   inventory: { x: 30, y: 1060, w: 1640, h: 760 },
   notes: { x: 30, y: 1865, w: 1640, h: 230 },
 } satisfies Record<string, Rect>;
+
+/** The inventory frame holds this many lines, each this far under the last. */
+const INVENTORY_ROWS = 14;
+const INVENTORY_ROW = 38;
+/** The notes' type: the sheet's usual size, and the smallest the sheet prints for notes that the usual size has no room for. `first` is the first
+ * baseline under the frame's top, `foot` the room kept under the last one. */
+const NOTES_TYPE = { usual: { size: 24, pitch: 28, first: 62 }, small: { size: 20, pitch: 24, first: 58 }, width: 1560, foot: 12 } as const;
+
+export interface NotesSetting {
+  lines: string[];
+  size: number;
+  pitch: number;
+  first: number;
+  /** How far the notes frame's top rises into the inventory frame's unused lines, which closes up by as much. */
+  lift: number;
+}
+
+/** How the notes are set in their frame. Six lines of the usual type fit it. Longer notes make the frame taller, upward, into the lines the inventory does
+ * not use; an inventory with too few lines to spare has its notes set in the small type as well. A line is left out only when both run out of room. */
+export function notesSetting(noteText: string[], inventoryLines: number): NotesSetting {
+  const spare = Math.max(0, INVENTORY_ROWS - inventoryLines) * INVENTORY_ROW;
+  // A setting in one type, and whether it holds every line.
+  const set = (type: { size: number; pitch: number; first: number }): [NotesSetting, boolean] => {
+    const lines = noteText.flatMap((t) => wrap(t, type.size, NOTES_TYPE.width));
+    const holds = (lift: number): number => Math.floor((RECTS.notes.h + lift - type.first - NOTES_TYPE.foot) / type.pitch) + 1;
+    const need = Math.max(0, lines.length - holds(0)) * type.pitch;
+    const lift = Math.min(need, spare);
+    return [{ lines: lines.slice(0, holds(lift)), size: type.size, pitch: type.pitch, first: type.first, lift }, need <= spare];
+  };
+  const [usual, whole] = set(NOTES_TYPE.usual);
+  return whole ? usual : set(NOTES_TYPE.small)[0];
+}
 
 export interface InventoryRow {
   qty: string;
@@ -209,6 +241,9 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
   const usesThree = three !== undefined && (atLevelThree(ruleset, record.rulesLevel) || record.mounts.some((m) => m.equipmentId !== null && listedLevel("equipment", m.equipmentId, ruleset)?.book === three.book));
   const builtFrom = book === undefined ? bookName("TechManual") : usesThree && three !== undefined ? `${book.name} and ${three.book}` : book.name;
   const noteText = [record.notes["notes"], ...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote]), `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${builtFrom}: combat vehicle construction.`].filter((t): t is string => t !== undefined && t !== "");
+  const notes = notesSetting(noteText, rows.length);
+  const inventoryRect: Rect = { ...RECTS.inventory, h: RECTS.inventory.h - notes.lift };
+  const notesRect: Rect = { ...RECTS.notes, y: RECTS.notes.y - notes.lift, h: RECTS.notes.h + notes.lift };
   // The Manual and the Compendium print vehicle sheets of their own: their editions draw those, with the same text copy below.
   const bookForm = bookFormsOf(record.editionId)?.vehicle;
   const bookKind: VehicleSheetKind = motive?.sheet ?? "ground";
@@ -248,18 +283,18 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
         </Frame>
 
         <Frame rect={RECTS.armor} title="ARMOR AND STRUCTURE">
-          <VehicleDiagram locations={locations} use="armor" motive={record.motive} codes={dollCodes(record)} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
+          <VehicleDiagram locations={locations} use="armor" motive={dollMotive(record)} codes={dollCodes(record)} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
         </Frame>
 
-        <Frame rect={RECTS.inventory} title="WEAPONS AND EQUIPMENT INVENTORY">
+        <Frame rect={inventoryRect} title="WEAPONS AND EQUIPMENT INVENTORY">
           {columns.map((c) => (
             <text key={c.label} x={c.x} y={RECTS.inventory.y + 80} fontSize={24} fontWeight={700} fill={INK}>
               {c.label}
             </text>
           ))}
           <line x1={50} x2={1650} y1={RECTS.inventory.y + 92} y2={RECTS.inventory.y + 92} stroke={INK} strokeWidth={2} />
-          {rows.slice(0, 14).map((row, i) => {
-            const y = RECTS.inventory.y + 130 + i * 38;
+          {rows.slice(0, INVENTORY_ROWS).map((row, i) => {
+            const y = RECTS.inventory.y + 130 + i * INVENTORY_ROW;
             // Artillery with a range in mapsheets prints it once, centred across the four range columns (as the 'Mech sheet does).
             const cells = row.mapsheets === undefined ? [row.qty, row.name, row.location, row.heat, row.damage, ...row.range] : [row.qty, row.name, row.location, row.heat, row.damage];
             const shade = row.fixed ? <rect key={`shade-${String(i)}`} data-fixed="" x={40} y={y - 28} width={1620} height={36} fill={FIXED_SHADE} /> : null;
@@ -275,31 +310,31 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
             )];
           })}
           {link !== undefined && (
-            <text x={50} y={RECTS.inventory.y + 745} fontSize={22} fill={INK}>
+            <text x={50} y={RECTS.inventory.y + 745 - notes.lift} fontSize={22} fill={INK}>
               Shaded lines are fixed in the base (our own aid, not on the published sheet).
             </text>
           )}
           {adjusted && (
-            <text x={1650} y={RECTS.inventory.y + 745} fontSize={22} textAnchor="end" fill={INK}>
+            <text x={1650} y={RECTS.inventory.y + 745 - notes.lift} fontSize={22} textAnchor="end" fill={INK}>
               {HEAT_KEY}
             </text>
           )}
-          {rows.length > 14 && (
-            <text x={50} y={RECTS.inventory.y + 130 + 14 * 38} fontSize={22} fill={INK}>{`and ${String(rows.length - 14)} more lines, listed in the text copy`}</text>
+          {rows.length > INVENTORY_ROWS && (
+            <text x={50} y={RECTS.inventory.y + 130 + INVENTORY_ROWS * INVENTORY_ROW} fontSize={22} fill={INK}>{`and ${String(rows.length - INVENTORY_ROWS)} more lines, listed in the text copy`}</text>
           )}
-          <text x={50} y={RECTS.inventory.y + 700} fontSize={24} fontWeight={700} fill={INK}>
+          <text x={50} y={RECTS.inventory.y + 700 - notes.lift} fontSize={24} fontWeight={700} fill={INK}>
             Ammo:
           </text>
           {wrap(ammo.length === 0 ? "none" : ammo.join("; "), 24, 1480).slice(0, 2).map((line, i) => (
-            <text key={line} x={150} y={RECTS.inventory.y + 700 + i * 30} fontSize={24} fill={INK}>
+            <text key={line} x={150} y={RECTS.inventory.y + 700 - notes.lift + i * 30} fontSize={24} fill={INK}>
               {line}
             </text>
           ))}
         </Frame>
 
-        <Frame rect={RECTS.notes} title="NOTES">
-          {noteText.flatMap((t) => wrap(t, 24, 1560)).slice(0, 7).map((line, i) => (
-            <text key={`${String(i)}-${line}`} x={50} y={RECTS.notes.y + 62 + i * 28} fontSize={24} fill={INK}>
+        <Frame rect={notesRect} title="NOTES">
+          {notes.lines.map((line, i) => (
+            <text key={`${String(i)}-${line}`} data-note-line="" x={50} y={notesRect.y + notes.first + i * notes.pitch} fontSize={notes.size} fill={INK}>
               {line}
             </text>
           ))}

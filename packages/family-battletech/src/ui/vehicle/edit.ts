@@ -12,6 +12,7 @@ import { equipmentOffered } from "../../rules/vehicle/availability";
 import { asEquipment, defaultMunitionId, offeredChoices } from "../../rules/munitions";
 import { motiveOf } from "../../data/vehicle";
 import { stemOf, tidy } from "../../rules/walk";
+import { TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
 
 /** An edit to a record, and the callback the page hands each panel: edits with the same `field` in a row (one visit to a field) are one Undo step. */
 export type VehicleChange = (draft: VehicleRecord) => void;
@@ -86,6 +87,14 @@ export function dollCodes(record: Pick<VehicleRecord, "motive" | "turret" | "edi
   const here = armorLocations(record);
   if (here.includes("t2")) return { t: "bt", t2: "ft" };
   return here.includes("ch") ? { ch: "t" } : {};
+}
+
+/** The fan-made tandem rotor (data/transformable-gear.ts): a VTOL that mounts it has a rotor fore and aft and no tail rotor. */
+const TANDEM_ROTOR_IDS = new Set(["tandem-rotor-is"]);
+
+/** The hull the paper doll draws the record with (doll/vehicle-doll.tsx): its motive type's, or for a VTOL with a tandem rotor the hull with two rotor heads. */
+export function dollMotive(record: Pick<VehicleRecord, "motive" | "mounts">): string {
+  return record.motive === "vtol" && record.mounts.some((m) => m.equipmentId !== null && TANDEM_ROTOR_IDS.has(m.equipmentId)) ? TANDEM_VTOL_LAYOUT : record.motive;
 }
 
 /** A mount id no mount of the record has. */

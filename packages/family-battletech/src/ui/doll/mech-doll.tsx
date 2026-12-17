@@ -2,7 +2,7 @@
 import React, { type JSX } from "react";
 import Bubble, { DAMAGE } from "./bubble";
 import { frameTransform, placePoint, placeShape, svgTransform, toSheet, type IDollFrame } from "./geometry";
-import { ARMOR_PITCH, dollLocationName, FRONT_GUIDE, labelLines, labelPoint, layoutOf, locationsOf, STRUCTURE_PITCH, type DollUse, type IDollExtra, type IDollLocation, type IDollUnit } from "./layouts";
+import { ARMOR_PITCH, dollLocationName, FRONT_GUIDE, labelBaseline, labelLines, labelPoint, layoutOf, locationsOf, STRUCTURE_PITCH, type DollUse, type IDollExtra, type IDollLocation, type IDollUnit } from "./layouts";
 import { PARTS } from "./parts";
 import { DEFAULT_PEN, DEFAULT_TRANSFER_PEN, DollDefs, INK, PAPER, PEN_PRESETS, penIds, type IPenStyle, type PenPreset } from "./pen";
 import { cornerAt, drawnBubble, edgeDistance, gridIn, insideShape, packBubbles, shapePoints, type BubblePoint, type Shape } from "./shape-bubbles";
@@ -219,9 +219,10 @@ export default function MechDoll(props: IMechDollProps): JSX.Element {
     const fontSize = (props.labelSize ?? (use === "structure" ? LABEL_FONT.structure : LABEL_FONT.armor)) * (layout.labelScale ?? 1);
     const labels = counted.flatMap(({ location, count }) => {
         const [x, top] = toSheet(labelPoint(location, props.shortLabels), frame);
-        // A short label that hangs from a point has its first line's top there, so its baseline is a cap height lower.
-        const y = props.shortLabels && location.shortHangsFrom ? top + fontSize * 0.85 : top;
         const lines = labelLines(location, props.shortLabels);
+        // A short label that hangs from a point has its first line's top there, so its baseline is a cap height lower; one that stands on a point
+        // has its last line's foot there.
+        const y = labelBaseline(location, props.shortLabels ?? false, top, fontSize, lines.length);
         return lines.map((line, i) => (
             <text
                 key={`${location.loc}-label-${i}`}

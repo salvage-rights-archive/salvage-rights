@@ -31,6 +31,9 @@ export interface IDollLocation {
     labelAnchor: "start" | "middle" | "end";
     /** Where a short label (the code, on a figure drawn small) hangs from: its top edge, so it clears the part above. */
     shortHangsFrom?: BubblePoint;
+    /** Where a short label stands: the foot of its last line, so it clears what is drawn under it (a rotor across the shoulders) however small
+     * the figure is drawn. It wins over `shortHangsFrom`. */
+    shortStandsOn?: BubblePoint;
     /** A short line from the label to the location it names, where the label stands clear of it (armor and structure). */
     leader?: [BubblePoint, BubblePoint];
     /** Where damage goes once this location is destroyed (the damage transfer diagram's arrow). */
@@ -137,8 +140,19 @@ export const labelLines = (location: IDollLocation, short = false): string[] =>
 
 /** Where a location label starts: the head's short label rises clear of the head, which a small figure would cover. */
 export const labelPoint = (location: IDollLocation, short = false): BubblePoint =>
-    short && location.shortHangsFrom ? location.shortHangsFrom
+    short && location.shortStandsOn ? location.shortStandsOn
+        : short && location.shortHangsFrom ? location.shortHangsFrom
         : short && location.loc === "hd" ? [location.labelAt[0], location.labelAt[1] - 55] : location.labelAt;
+
+/** How far under its top edge a label's first baseline is, and how far over its foot its last one, as shares of the type size. */
+export const LABEL_RISE = 0.85;
+export const LABEL_DROP = 0.25;
+
+/** The first baseline of a location's label on the sheet, given where its label point lands there: the point itself; under it for a short label
+ * that hangs from it; over it for one that stands on it, with `lines` lines of type `size` (a line is 2 further apart than its size). */
+export const labelBaseline = (location: IDollLocation, short: boolean, at: number, size: number, lines: number): number =>
+    short && location.shortStandsOn ? at - size * LABEL_DROP - (lines - 1) * (size + 2)
+        : short && location.shortHangsFrom ? at + size * LABEL_RISE : at;
 
 export const STRUCTURE_SCALE = 0.6;
 export const TRANSFER_SCALE = 0.2;
@@ -154,9 +168,11 @@ const LEFT_TORSO: IDollLocation = { loc: "lt", part: "torso-side", at: home("tor
 const LEFT_ARM: IDollLocation = { loc: "la", part: "arm", at: home("arm"), label: ["LEFT", "ARM"], labelAt: [-368, 104], labelAnchor: "start", transfersTo: "lt" };
 const LEFT_TORSO_REAR: IDollLocation = { loc: "ltr", part: "torso-side-rear", at: home("torso-side-rear"), label: ["LEFT TORSO", "(REAR)"], labelAt: [-226, 1054], labelAnchor: "end" };
 
-const CENTER_TORSO: IDollLocation = { loc: "ct", part: "torso-center", at: home("torso-center"), label: ["CENTER", "TORSO", ""], labelAt: [0, 646], labelAnchor: "middle" };
+// The center torso's code hangs under the pelvis and the rear center torso's under its vent, so a figure drawn small (the internal structure box,
+// a 'Mech with two shields) keeps them clear of the shell; at the armor diagram's usual size both stand where they always did.
+const CENTER_TORSO: IDollLocation = { loc: "ct", part: "torso-center", at: home("torso-center"), label: ["CENTER", "TORSO", ""], labelAt: [0, 646], labelAnchor: "middle", shortHangsFrom: [0, 620] };
 const HEAD: IDollLocation = { loc: "hd", part: "head", at: home("head"), label: ["HEAD"], labelAt: [0, 74], labelAnchor: "middle" };
-const CENTER_TORSO_REAR: IDollLocation = { loc: "ctr", part: "torso-center-rear", at: home("torso-center-rear"), label: ["CENTER TORSO (REAR)"], labelAt: [0, 1190], labelAnchor: "middle" };
+const CENTER_TORSO_REAR: IDollLocation = { loc: "ctr", part: "torso-center-rear", at: home("torso-center-rear"), label: ["CENTER TORSO (REAR)"], labelAt: [0, 1190], labelAnchor: "middle", shortHangsFrom: [0, 1166] };
 
 /** The rear torsos below the front view, the same on every layout that has them. */
 const REAR_TORSOS: IDollLocation[] = [
@@ -189,7 +205,9 @@ const BIPED: IDollLayout = {
 // front leg on its side, Torso Destruction, p.121).
 /** The center torso of the bodies with no pelvis: its label is printed on the bare lower shell, between the chest plate and
  * the waist ring (the short label hangs from the top of that shell). */
-const TRUNK: IDollLocation = { ...CENTER_TORSO, part: "torso-center-trunk", at: home("torso-center-trunk"), labelAt: [0, 390], shortHangsFrom: [0, 368] };
+// A trunk has its name inside it, between its plate and its waist: a short one stands on the waist and grows up toward the plate, since a figure
+// drawn small (the internal structure diagram) leaves it no room to hang down from the plate.
+const TRUNK: IDollLocation = { ...CENTER_TORSO, part: "torso-center-trunk", at: home("torso-center-trunk"), labelAt: [0, 390], shortHangsFrom: [0, 368], shortStandsOn: [0, 453] };
 
 const FRONT_LEFT_LEG: IDollLocation = { loc: "fll", part: "quad-leg-front", at: home("quad-leg-front"), label: ["FRONT", "LEFT", "LEG"], labelAt: [-236, 912], labelAnchor: "middle", shortHangsFrom: [-236, 892], transfersTo: "lt" };
 const REAR_LEFT_LEG: IDollLocation = { loc: "rll", part: "quad-leg-rear", at: home("quad-leg-rear"), label: ["REAR", "LEFT", "LEG"], labelAt: [-76, 898], labelAnchor: "middle", shortHangsFrom: [-76, 872], transfersTo: "lt" };
@@ -216,6 +234,7 @@ const moved = (location: IDollLocation, dy: number): IDollLocation => ({
     at: { ...location.at, y: location.at.y + dy },
     labelAt: [location.labelAt[0], location.labelAt[1] + dy],
     shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0], location.shortHangsFrom[1] + dy],
+    shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0], location.shortStandsOn[1] + dy],
 });
 
 /** The rear torsos moved to clear what hangs below or above the front view. */
@@ -484,6 +503,15 @@ const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-
 
 const recordLocation = (loc: string) => (Object.hasOwn(RECORD_OF, loc) ? RECORD_OF[loc] : undefined);
 
+/** The 'Mech tracks of Tactical Operations, which any 'Mech may mount in its legs (and the team's tripod vehicle does). */
+const TRACK_IDS = new Set(["tracks-is", "tracks-clan"]);
+
+/** The pods drawn under the feet: a QuadVee's tracks or wheels, and the tracks of any other 'Mech that has them placed in its legs. */
+const podsOf = (record: MechRecord): Pick<IDollVariant, "pods"> => {
+    if (record.configuration === "quadvee") return { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? "wheels" : "tracks" };
+    return record.mounts.some((m) => m.equipmentId !== null && TRACK_IDS.has(m.equipmentId) && m.location !== null) ? { pods: "tracks" } : {};
+};
+
 /** The record location (HD, LT, FLL) a doll location (lower case; the rear torsos end in "r") stands for. */
 export const recordCodeOf = (loc: string): LocationCode | undefined => recordLocation(loc)?.code;
 
@@ -493,7 +521,7 @@ export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {
     const max = maxArmor(record), structure = structurePoints(record), ownRear = rearArmorOwnMaximum(record);
     return {
         layoutId,
-        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}), ...(record.paperDoll === "vtolam" ? { vtolam: true } : {}),
+        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...podsOf(record), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}), ...(record.paperDoll === "vtolam" ? { vtolam: true } : {}),
             ...(shields.left || shields.right ? { shields: { left: Boolean(shields.left), right: Boolean(shields.right) } } : {}),
             // A rear that may be as full as the front is drawn as large as the front; every other design keeps the small rear torsos.
             ...(ownRear ? { fullRear: true } : {}),
