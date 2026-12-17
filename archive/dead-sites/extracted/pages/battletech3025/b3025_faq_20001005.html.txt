@@ -1,0 +1,105 @@
+SOURCE: http://www.battletech3025.com/content/faq.html
+WAYBACK CAPTURE: 20001005230031
+FILE: pages/battletech3025/b3025_faq_20001005.html
+TITLE: MultiPlayer BattleTech 3025 - FAQ
+
+Q. What are the minimum system requirements
+for 3025?
+A. You will need Windows 95® or Windows 98® with a minimum 233 MHZ Pentium II®
+or compatible processor along with 32 MB of RAM. A VooDoo II ® or fully compatible
+video card. A SoundBlaster® 16 or fully compatible sound card. A modem and internet
+connection of 14,400 baud or better.
+Q. When will MultiPlayer BattleTech:
+3025 be released?
+A. MultiPlayer BattleTech: 3025 is targeted for release in Spring of 2000.
+Q. Will I have to join a house to
+play 3025?
+A. Only members of a House military will be able to run missions to gain territory.
+Q. Will combat be against droids
+or live players?
+A. In all possible situations, players will run combat missions against live
+players.
+Q. How are House Leaders selected?
+A. The initial House Leaders will be selected by Kesmai during the Closed Beta.
+After that, House Leaders will earn their position by being promoted through
+the ranks.
+Q. Can I become a House Leader?
+A. Any player can earn enough rank to become a House Leader.
+Q. Will we be able to customize 'mechs?
+A. Each mech will be personalized to the person who is piloting it.
+Q. How many 'mechs will be available?
+A. There are more than 160 'mechs to choose from.
+Q. Will combat have 3D graphics?
+A. Combat will be Direct 3D compatible.
+Q. Will I have to have a 3D video
+card to play?
+A. No. The game will run without a 3D video card although we do recommend using
+one.
+Q. Why aren't there any clans or
+clan mechs?
+A. MultiPlayer BattleTech: 3025 is set in FASA's Inner Sphere in the year 3025.
+The clans were not a part of that universe.
+Q. How many planets are there?
+A. There are over 1900 worlds in the Inner Sphere.
+Q. How is a House military organized?
+A. A House is governed by the House Leader and his Executive Officer (XO). Each
+House is divided into five major commands, or divisions. Each division is divided
+into five minor commands, or Brigades. Each Brigade is divided into four regiments
+for a total of one hundred regiments per house.
+Q. How many players can be in a house?
+A. Each house is dynamically scaled to hold as many players as is needed. Ultimately,
+there are more than 11,500 "slots" in a house.
+Q. How do we capture territory?
+A. A planet is based on a hex system. Controlling hexes gives a unit supply
+into the next hex. The planet is owned by the force that controls the center
+hex.
+Q. How do troops move?
+A. A Regimental CO (Commanding Officer) will set the objectives of their regiment.
+The Battalion Commander will then identify a targeted area of operations. A
+Company Commander will assault an individual planet and will lead his company
+into battle.
+Q. Where can I attack?
+A. An assault may be made on any planet of an identified enemy as long as you
+have supply to that planet.
+Q. What is supply?
+A. Supply is the method by which a unit has 'Mechs available for combat. Supply
+is derived from an unbroken path of owned planets that reaches from a House's
+capital to the location of the unit.
+Q. Can Supply be lost?
+A. Yes. If any link in the route back to your capital is broken, supply is lost.
+Q. What is a High Command" and what
+do they do?
+A. A House's High Command makes decisions on what houses you are at war with,
+and what houses you are allied with. They also make arrangements for joint ventures
+with other houses and allied supply.
+Q. Who can make alliances or declare
+war?
+A. Only the House Leaders or their Executive Officers can make political decisions.
+Q. What is the main objective to
+MultiPlayer BattleTech: 3025?
+A. The ultimate goal in MultiPlayer BattleTech: 3025 is to render the other
+houses incapable of waging war.
+Q. How do I know which planets belong
+to my house?
+A. The Inner Sphere map is color coded by houses. Any planet that is displayed
+in your House's color is controlled by your house. The House colors are:
+Yellow: Davion
+Blue: Steiner
+Green: Liao
+Purple: Marik
+Red: Kurita
+Q. How do I join a unit?
+A. After your initial House training is complete, your unit icon will become
+active and will show "Join Now." You will also be given a list of which units
+you qualify for and which units have open positions. You may immediately join
+a unit at that time if you wish. You may also choose to operate with many different
+units without joining them in order to pick the best unit that fits your own
+goals.
+Q. Will Solaris exist in MultiPlayer
+BattleTech: 3025?
+A. The Gaming World will be available to all players inside MultiPlayer BattleTech:
+3025. It is a neutral planet that can never be assaulted or owned by a House.
+Q. Is there a box version that I
+can play alone?
+A. MultiPlayer BattleTech: 3025 is available for download only and cannot be
+played alone.

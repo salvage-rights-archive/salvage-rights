@@ -1,0 +1,200 @@
+<html>
+<head>
+<style>
+<!--
+.sb{
+position:absolute;
+left:0;
+top:0;
+layer-background-color:black;
+background-color:blue;
+border:0.1px solid blue
+}
+-->
+</style>
+<title>Библиотека Battletech - вход в хранилище</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<script type="text/javascript" language="JavaScript1.2" src="stm31.js"></script>
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+  var i,img,nbArr,args=MM_nbGroup.arguments;
+  if (event == "init" && args.length > 2) {
+    if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+      img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+      if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+      nbArr[nbArr.length] = img;
+      for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+        if (!img.MM_up) img.MM_up = img.src;
+        img.src = img.MM_dn = args[i+1];
+        nbArr[nbArr.length] = img;
+    } }
+  } else if (event == "over") {
+    document.MM_nbOver = nbArr = new Array();
+    for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+      nbArr[nbArr.length] = img;
+    }
+  } else if (event == "out" ) {
+    for (i=0; i < document.MM_nbOver.length; i++) {
+      img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+  } else if (event == "down") {
+    nbArr = document[grpName];
+    if (nbArr)
+      for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+    document[grpName] = nbArr = new Array();
+    for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+      nbArr[nbArr.length] = img;
+  } }
+}
+//-->
+</script>
+</head>
+<style>
+a:hover { text-decoration: none; color: red; }
+.style6 {	color: #000000;
+	font-weight: bold;
+}
+body,td,th {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #000066;
+}
+.style13 {font-size: 15px}
+.style15 {font-weight: bold}
+.style16 {font-family: Arial, Helvetica, sans-serif}
+.style17 {color: #000066}
+.style22 {font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: small; }
+.style23 {color: #000000}
+.style24 {font-weight: bold; font-family: Arial, Helvetica, sans-serif;}
+.style25 {font-size: small; font-family: Arial, Helvetica, sans-serif;}
+.стиль2 {
+	font-size: smaller;
+	color: #336699;
+}
+.стиль3 {font-size: smaller; color: #000000; }
+.стиль4 {color: #000066; font-size: smaller; }
+.стиль7 {	font-size: 10px;
+	font-weight: bold;
+}
+.стиль5 {font-size: 10px}
+.стиль6 {font-size: 10px; font-weight: bold; color: #000066; }
+.стиль7 {font-size: 10px; color: #000066; }
+</style>
+<body bgcolor=#FFFFFF background="fon_new.jpg" link=#0066FF vlink=#0066FF alink=#0066FF leftmargin=0 topmargin=0 marginwidth=0 marginheight=0 onLoad="MM_preloadImages('jpg/home1.jpg')">
+<div align="center"></div>
+<table width=99% height="130%" align="center">
+  <tr>
+    <td height="623" valign="top"><div align="center">
+      <table width="98%" border="1">
+        <tr align="center">
+          <th scope="col"><p align="center" class="стиль6"><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><font face="Verdana, Arial, Helvetica, sans-serif"><span class="стиль5"><b><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><font face="Verdana, Arial, Helvetica, sans-serif"><font face="Verdana, Arial, Helvetica, sans-serif"><a href="http://www.btbooks.nm.ru/news.htm" target="_self">Новости сайта</a></font></font></font></b></font></b></span></font></span></font></p></th>
+          <th scope="col"><div align="center" class="style17"><span class="стиль7"><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><font face="Verdana, Arial, Helvetica, sans-serif"><a href="http://www.btbooks.nm.ru/reworked.htm" target="_self">Это должно выглядеть так!</a></font></span></font></span></div></th>
+          <th scope="col"><p align="center" class="стиль6"><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><a href="http://www.btbooks.nm.ru/prikol.htm" target="_self">Веселые картинки</a></span></font></b></font></p></th>
+          <th scope="col"><p align="center" class="style17"><span class="стиль5"><b><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><a href="http://www.btbooks.nm.ru/maps.htm" target="_self">Уголок картографа</a></span></font></b></font></b></span></p></th>
+          <th scope="col"><p align="center" class="стиль6"><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><a href="http://mod-site.net/gb/u/btbooks-1.html" target="_blank">Гостевая</a></span></font></b></font></p></th>
+          <th scope="col"><p align="center" class="стиль6"><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><a href="http://www.btbooks.nm.ru/links.htm" target="_self">Ссылки</a></span></font></b> </font></p></th>
+          <th scope="col"><p align="center" class="стиль6"><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><a href="http://www.btbooks.nm.ru/about.htm" target="_self">Коллектив библиотеки</a></font></b></font></p></th>
+          <th scope="col"><p align="center" class="стиль7"><span class="style15"><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><a href="http://www.btbooks.nm.ru/raznoe.htm" target="_self">Разное</a></font></b></font></b></font></span></p></th>
+          <th scope="col"><p align="center" class="стиль7"><b><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><span class="style15"><b><font face="Verdana, Arial, Helvetica, sans-serif"><b><font face="Verdana, Arial, Helvetica, sans-serif"><a href="http://www.battletech.ru/phpBB2/viewforum.php?f=28" target="_blank">Форум</a></font></b> </font></b></span></font></b></font></b></p></th>
+        </tr>
+      </table>
+      <a href="http://www.btbooks.nm.ru/index.htm" target="_self" onClick="MM_nbGroup('down','group1','home','',1)" onMouseOver="MM_nbGroup('over','home','jpg/home1.jpg','',1)" onMouseOut="MM_nbGroup('out')"><img src="jpg/home.jpg" alt="на главную" name="home" width="108" height="36" border="0" onload=""></a><br>
+      <table width="95%" height="550" border="0">
+        <tr>
+          <th width="540" height="381" valign="top" scope="col"><div align="left">
+<p align="center"><span class="стиль3">Дата последнего изменения в на сайте 18 мая 2006</span></p>
+              <ul>
+                <li>
+                  <div align="left"><span class="style6" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><a href="http://www.btbooks.nm.ru/gotovo.htm" target="_self">Обработанные книги</a></font></font></font></font></span></div>
+                </li>
+                <li>
+                  <div align="left" class="style17"><a href="http://www.btbooks.nm.ru/fansper.htm" target="_self">Книги, переведенные фанами</a></div>
+                </li>
+              </ul>
+              <div align="left">
+                <ul>
+                  <li>
+                    <div align="left"><a href="http://www.btbooks.nm.ru/JadeFalcon1.htm" target="_self">Серия о Нефритовом Фениксе</a></div>
+                  </li>
+                  <li>
+                    <div align="left"><span class="style17"><a href="http://www.btbooks.nm.ru/bloodker.htm">Трилогия &quot;Кровь Керенского&quot;</a></span></div>
+                  </li>
+                  <li>
+                    <div align="left"><span class="style17"><a href="http://www.btbooks.nm.ru/trilposl.htm" target="_self">Трилогия послевоенного времени</a></span></div>
+                  </li>
+                  <li>
+                    <div align="left"><span class="style17"><a href="http://www.btbooks.nm.ru/gdl1.htm" target="_self">1-я трилогия о Сером Легионе Смерти</a></span></div>
+                  </li>
+                  <li>
+                    <div align="left"><span class="style17"><a href="http://www.btbooks.nm.ru/gdl2.htm" target="_self">2-я трилогия о Сером Легионе Смерти</a></span></div>
+                  </li>
+                  <li><a href="http://www.btbooks.nm.ru/twilight.htm" target="_self">Серия &quot;Сумерки Кланов&quot;</a></li>
+                  <li>
+                    <div align="left"><span class="style17"><a href="http://www.btbooks.nm.ru/btdil.htm" target="_self">Дилогия о Черных Шипах</a></span></div>
+                  </li>
+                  <li><span class="style17"><a href="http://www.btbooks.nm.ru/other.htm" target="_self">Отдельные романы</a></span></li>
+                  <li><a href="http://www.btbooks.nm.ru/fanfiction.htm" target="_self">ФанФикшн</a></li>
+                </ul>
+              </div>
+              <div align="left">
+                <ul>
+                  <li><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style22"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/eng.htm" target="_self">Книги на английском языке</a></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span><span class="style24"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span><span align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style24"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/eng.htm" target="_self"></a></font></i></font></font></i></font></i></font></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span></li>
+                  <li><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style24"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#003300><font color=#FFFF66><font color=#003300><font color="#000066"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/de.htm" target="_self">Книги на немецком языке</a></font></i></font></font></i></font></i></font></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></li>
+                </ul>
+                <p><em><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style25"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066">Руководства, правила, справочники:</font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></em></p>
+                <ul>
+                  <li><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style22"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style22"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/sourcebooks.htm" target="_self">на русском языке</a></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span> </font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span></li>
+                  <li><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style22"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/engsourcebooks.htm" target="_self">на английском языке</a></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span></li>
+                  <li><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style24"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/maps.htm" target="_self">уголок картографа</a></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span></li>
+                  <li><span class="style23" align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style24"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><span class="style17"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2></font></i></font></font></i></font></i></font></span></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span><span align="left"><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style24"><font color=#FFFFFF><font color=#FFFF66><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><span class="style16"><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><font size=2><i><font size=2><i><font size=2><font size=2><i><font size=2><a href="http://www.btbooks.nm.ru/raznoe/Battletech_Bibliographie.rar" target="_self">Библиография художественной литературы по Battletech</a></font></i></font></font></i></font></i></font></font></i></font></font></i></font></i></font></i></font></font></i></font></font></i></font></i></font></span></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></span></font></font></font></font></span></li>
+                  <li><em><font color="#000066" size="2"><a href="http://www.btbooks.nm.ru/19973062.htm" target="_self">Хронология 1997-3062</a></font></em></li>
+                  <li><em><font color="#000066" size="2"><a href="http://www.btbooks.nm.ru/30703131.htm" target="_self">Хронология 3070-3131</a> </font></em></li>
+                </ul>
+              </div>
+              <p>&nbsp;</p>
+            </div>            </th>
+          <th width="614" scope="col"><p><a href="http://subscribe.ru/catalog/comp.games.battletech"><img src="jpg/plakat.jpg" alt="" width="343" height="515" border="0"></a></p>
+            </th>
+        </tr>
+      </table>
+      <div align="center"><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><font face="Arial, Helvetica, sans-serif" size=2><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><font color=#003300><i><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font face="Arial, Helvetica, sans-serif" size=2><font face="Arial, Helvetica, sans-serif" size=2><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><font color=#003300><i><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><a href="http://mod-site.net/gb/u/btbooks-1.html" target="_blank"><img src="gbook10.gif" alt="Нажми кнопку" name="Гостевуха" width="148" height="62" border="0" id="Гостевуха"></a></font></font></font></font></font></font></font></i></font></font></font></font></font></font></font></font></font></font><font color="#000066"> <br>
+          </font></font></font></font></font></font></font></i><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><font color=#FFFFFF><font color=#FFFF66><font color=#003300><font color="#000066"><a href="http://mod-site.net/gb/u/btbooks-1.html" target="_blank">ГОСТЕВАЯ КНИГА</a></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></font></div>
+      <p align="center"><font color=#FFFFFF><font color=#FFFF66><font face="Arial, Helvetica, sans-serif" size=2><i><font color=#003300>Для распаковки книг может понадобиться архиватор <a href="http://www.rarlab.com/download.htm" target="_blank">WinRar</a><br>
+        <a href="mailto:&#98;&#116;&#98;&#111;&#111;&#107;&#115;&#64;&#110;&#109;&#46;&#114;&#117;"" target="_self" class="style17 стиль2"><br>
+        </a></font></i></font></font></font><font face="Arial, Helvetica, sans-serif" size=2><a href="mailto:&#98;&#116;&#98;&#111;&#111;&#107;&#115;&#64;&#110;&#109;&#46;&#114;&#117;"" target="_self" class="стиль4"><span class="style17">О битых ссылках в библиотеке просьба сообщать сюда</span></a></font></p>
+         <p align="center"><span class="style17">Сайт является некоммерческим проектом. <br>
+При копировании любых материалов с сайта ссылка на первоначальный ресурс обязательна.</span></p>
+         <p align="center"><span class="style6 style12"><font color=#FFFF00><font color="#003333" face="Arial, Helvetica, sans-serif">Библиотека Battlete</font></font></span><span class="style12"><strong><font color=#FFFF00><font color="#003333" face="Arial, Helvetica, sans-serif">ch </font><font face="Courier New, Courier, mono" size=4 color=#CC9933><font size=3><font size=3><font color=#33CC00><font color=#000066>© <span class="style6 style12"><font color=#FFFF00><font color="#003333" face="Arial, Helvetica, sans-serif">2006</font></font></span><span class="style12 style15"><font color=#FFFF00><font color="#003333" face="Arial, Helvetica, sans-serif"> </font></font></span><strong><font color=#003333 face="Arial, Helvetica, sans-serif">г.</font></strong></font></font></font></font></font></font></strong></span></p>
+    </div>    </tr>
+</table>
+<div align="left">
+<div align="left"></div>
+</div>
+</html><script language="javascript" src="http://www.newmail.ru/forms/newmail1.js"></script>
+<script language="javascript" src="http://www.newmail.ru/forms/newmail2.js"></script>
+<script language="javascript"><!--skip ();
+u="count.rbc.ru/p429.gif";d=document;nv=navigator;na=nv.appName;p=0;j="N";
+n=(na.substring(0,2)=="Mi")?0:1;y="";
+y+="<img src='http://"+u+"?r="+d.referrer+"&width="+screen.width+"&height="+screen.height+"&hash="+d.location.hash.substr(1)+"&rf="+parent.document.referrer+"&rn="+Math.random();
+y+="' border=0 width=1 height=1 alt='count'>";
+d.write(y);if(!n) { d.write("<"+"!--"); }//--></script><noscript>
+<img src="http://count.rbc.ru/p429.gif" alt='count' border=0 width=1 height=1 >
+</noscript><script language="javascript1.2"><!--skip ();
+if(!n) { d.write("--"+">"); }//--></script>

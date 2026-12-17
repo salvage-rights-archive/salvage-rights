@@ -1,0 +1,106 @@
+SOURCE: http://www.klargia.com/~pds/games/btech/characters/yorinaga.html
+WAYBACK CAPTURE: 20050425044658
+FILE: pages/klargia_battletech/klargia_char_yorinaga_20050425.html
+TITLE: The Battletech Memorial - Yorinaga
+
+Yorinaga Kurita
+History
+Campaign Date: 3028
+Character Back Story:
+A relative of Coordinator Takashi Kurita, Yorinaga is near the end of a long and extremely distinguished career in the DCMS. Yorinaga Kurita
+was the commanding officer of the second Sword of Light regiment during the latter years of the third succession war. That chapter of his
+career ended when he was defeated by Morgan Kell in a personal duel. Yorinaga has spent most of the time since then in quiet contemplation.
+Just prior to the fourth succession war, Yorinaga Kurita left his retirement at the behest of the coordinator to build and lead the
+elite Genyosha regiment. Once the unit is trained to his satisfaction, he expects to finally receive a samurai's death and erase
+the stain of his duel with Kell from his honor.
+Game Information
+Net Character Cost: 699 points
+Battletech Pilot Information
+Gunnery: 0 Piloting: 0
+Abilities:
+Str | 10 |
+Dex | 12 |
+IQ | 13 |
+Ht | 10 |
+Advantages:
+Status II (10)
+Patron (Takashi Kurita) (20)
+Heavy 'Mech (5)
+Extra Hero Point x2 (20)
+'Mech Schticks (193):
+Override!
+Redirecting the Coolant Flow
+Maximum Cool
+Drastic Measures
+Firestorm of Fury
+Nimble Movement
+Evasive Maneuvers
+Eyes in the Back of your Head
+Resilient Maneuvering
+Fluid Steel
+Nowhere to Run
+Patient Aim
+Precision Targeting
+Mastery of Arms
+Mastery of Movement
+Mastery of Self
+Superior Mastery
+Disadvantages:
+Samurai's code of bushido (-15)
+Duty to the coordinator (-10)
+Fanaticism (Combine) (-15)
+Age (2 levels) (-6)
+Obsession with Kell Hounds (-5)
+Rivalry with Morgan Kell (-10)
+Skills:
+Skill Name | Base | Level | Cost |
+Piloting/Battlemech | 12 | 30+1 | 144 |
+Gunnery/Battlemech | 12 | 30+1 | 144 |
+Pistols (Slug Thrower) | 12 | 14+2 | 4 |
+Sword (Katana) | 12 | 15 | 16 |
+Caligraphy | 13 | 15 | 16 |
+Combine History | 13 | 13 | 4 |
+Knowledge: Shintoism | 13 | 14 | 6 |
+Heraldry | 13 | 13 | 2 |
+Diplomacy | 13 | 13 | 4 |
+Politics | 13 | 12 | 1 |
+Gardening | 13 | 15 | 6 |
+Driving | 12 | 13 | 4 |
+Martial Arts(Karate) | 12 | 15 | 20 |
+Strategy | 13 | 16 | 10 |
+Tactics | 13 | 18 | 14 |
+Leadership | 13 | 18 | 12 |
+Battlemech Repair | 13 | 11 | 1 |
+Language (English) | 13 | 12 | 1 |
+Battlemech
+Class: WHM-6R Warhammer
+Mass: 70 Tons
+Chassis: 7
+Engine: VOX 280 16
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Total Heat Sinks: 18 8
+Cockpit: 3
+Gyro: 3
+Armor Factor: 160 10
+Structure Armor
+Head 3 9
+Center Torso 22 22/9
+Rt/Lt Torso 15 17/8
+Rt/Lt Arm 11 20
+Rt/Lt Leg 15 15
+Weapons and Equipment
+Type Loc Crit
+PPC RA 3 7
+PPC LA 3 7
+SRM6 RT 2 3
+Ammo(SRM) 15 RT 1 1
+Medium Laser RT 1 1
+Medium Laser LT 1 1
+Small Laser RT 1 0.5
+Small Laser LT 1 0.5
+Machine Gun RT 1 0.5
+Machine Gun LT 1 0.5
+Ammo(MG) 200 CT 1 1
+Return to the Battletech Memorial GURPS™ character creation page

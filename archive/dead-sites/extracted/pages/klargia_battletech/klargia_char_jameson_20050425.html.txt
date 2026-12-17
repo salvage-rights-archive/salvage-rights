@@ -1,0 +1,83 @@
+SOURCE: http://www.klargia.com/~pds/games/btech/characters/jameson.html
+WAYBACK CAPTURE: 20050425045332
+FILE: pages/klargia_battletech/klargia_char_jameson_20050425.html
+TITLE: The Battletech Memorial - J. Elliot Jameson
+
+J. Elliot Jameson
+History
+Campaign Date: 3035
+Character Back Story:
+Colonel J. Elliot Jameson is the commanding officer of the elite Zeta Batallion of Wolf's Dragoons. Jameson is the fourth officer to command the Zetas
+and has held the position longer than any of his predecessors, all of whom were
+killed in action. Jameson is an imposing figure as befits the commander of a batallion that is composed
+almost entirely of assault battlemechs.
+Game Information
+Net Character Cost: 265 points
+Battletech Pilot Information
+Gunnery: 2 Piloting: 2
+Abilities:
+Str | 12 |
+Dex | 13 |
+IQ | 13 |
+Ht | 11 |
+Advantages:
+Military Rank 5 (25)
+Assault 'Mech (10)
+Extra Hero Point (10)
+'Mech Schticks (24):
+Inexorable Advance
+Advancing Thunder
+Intimidating Charge
+Nimble Movement
+Disadvantages:
+Code of Honor: Tradditionalist Dragoon (-5)
+Duty to Wolf's Dragoons (-10)
+Enemy: Takashi Kurita (-20)
+Enemy: Col. Wayne Waco (-10)
+Enemy: Waco Rangers (-10)
+Skills:
+Skill | Base | Level | Cost |
+Piloting/Battlemech | 13 | 21+1 | 64 |
+Gunnery/Battlemech | 13 | 21+1 | 64 |
+Heraldry | 13 | 12 | 1 |
+Diplomacy | 13 | 12 | 2 |
+Strategy | 13 | 15 | 8 |
+Tactics | 13 | 16 | 10 |
+Leadership | 13 | 16 | 8 |
+Guns (Pistols) | 13 | 13+2 | 1 |
+History (SLDF) | 13 | 12 | 2 |
+Battlemech
+Class: STK-3F Stalker
+Mass: 85.0 Tons
+Chassis: 8.5
+Engine: 255 Strand 13
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Total Heat Sinks: 20 10
+Cockpit: 3
+Gyro: 3
+Armor Factor: 216 13.5
+Structure Armor
+Head 3 9
+Center Torso 27 36/11
+Rt/Lt Torso 18 25/7
+Rt/Lt Arm 14 23
+Rt/Lt Leg 18 25
+Weapons and Equipment
+Type Loc Crit
+Large Laser RT 2 5
+Large Laser LT 2 5
+LRM 10 RA 2 5
+Ammo (LRM) 12 RA 1 1
+LRM 10 LA 2 5
+Ammo (LRM) 12 LA 1 1
+Medium Laser RA 1 1
+Medium Laser RA 1 1
+Medium Laser LA 1 1
+Medium Laser LA 1 1
+SRM 6 RT 2 3
+Ammo (SRM) 15 RT 1 1
+SRM 6 LT 2 3
+Ammo (SRM) 15 LT 1 1
+Return to the Battletech Memorial

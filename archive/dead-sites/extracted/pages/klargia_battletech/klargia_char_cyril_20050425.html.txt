@@ -1,0 +1,77 @@
+SOURCE: http://www.klargia.com/~pds/games/btech/characters/cyril.html
+WAYBACK CAPTURE: 20050425045304
+FILE: pages/klargia_battletech/klargia_char_cyril_20050425.html
+TITLE: The Battletech Memorial - Cyril
+
+Lt. Cyril Sombelbime
+History
+Campaign Date: 2800
+Character Back Story:
+Lieutenant Sombelbime commanded an Enforcer lance in the AFFS during the
+first succession war. He is most famous for his role in the assault on
+Capra when he is said to have exhorted his troops to "Fire 'til you
+Autocannon glows, or if necessary, until it explodes!".
+Game Information
+Net Character Cost: 160 points
+Battletech Pilot Information
+Gunnery: 3 Piloting: 4
+Abilities:
+Str | 11 |
+Dex | 14 |
+IQ | 12 |
+Ht | 11 |
+Advantages:
+Military Rank 3 (15)
+Extra Hero Point (10)
+'Mech Schticks (18):
+Scissors Cut Paper
+Clearing the Jam
+Rain of Brass
+Disadvantages:
+Fanatic Loyalty to the Federated Suns (-15)
+Duty to the AFFS (-10)
+Older 'Mech (-10)
+Code of Honour: Lead from the Front (-5)
+Skills:
+Skill | Base | Level | Cost |
+Piloting/Battlemech | 14 | 16+1 | 16 |
+Gunnery/Battlemech | 14 | 18+1 | 32 |
+Heraldry | 12 | 12 | 2 |
+Tactics | 12 | 14 | 8 |
+Strategy | 12 | 10 | 1 |
+Leadership | 12 | 14 | 6 |
+Guns (Pistols) | 14 | 13+2 | 0.5 |
+Survival (Woodland) | 12 | 12 | 2 |
+Survival (Jungle) | 12 | 12 | 2 |
+Sports (Soccer) | 14 | 14 | 2 |
+Carousing | 14 | 12 | 0.5 |
+Driving (Car) | 14 | 14 | 2 |
+Free Fall | 13 | 13 | 1 |
+AK (Capellan March) | 13 | 14 | 2 |
+Battlemech
+Class: ENF-3F Enforcer
+Mass: 50.0 Tons
+Chassis: 5
+Engine: Nissan 200 8.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Total Heat Sinks: 14 4
+Cockpit: 3
+Gyro: 2
+Armor Factor: 144 9
+Structure Armor
+Head 3 9
+Center Torso 16 23/4
+Rt/Lt Torso 12 17/3
+Rt/Lt Arm 10 14
+Rt/Lt Leg 12 20
+Weapons and Equipment
+Type Loc Crit
+Large Laser LA 2 5
+Autocannon 10 RA 5 12
+Ammo (AC) 10 RT 1 1
+Small Laser CT 1 0.5
+Jump Jets RT 2 1
+Jump Jets LT 2 1
+Return to the Battletech Memorial

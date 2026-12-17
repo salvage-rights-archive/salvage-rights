@@ -1,0 +1,104 @@
+SOURCE: http://www.klargia.com/~pds/games/btech/characters/kelswa.html
+WAYBACK CAPTURE: 20031110105039
+FILE: pages/klargia_battletech/klargia_char_kelswa_20031110.html
+TITLE: The Battletech Memorial - Kelswa
+
+Tomme Kelswa
+History
+Campaign Date: 3053
+Character History
+Game Information
+Battletech™ Pilot Information:
+Gunnery: 3 Piloting: 3
+Abilities:
+Str | 10 |
+Dex | 14 |
+IQ | 12 |
+Ht | 10 |
+Advantages:
+Assault Battlemech (10)
+Custom Battlemech (15)
+Comfortable Wealth (x2) (10)
+Status I (5)
+Patron (6-) (5)
+Mech Schticks (5):
+Dextrous Kick
+Disadvantages:
+Gentleman's Code of Honor (-5)
+Mechwarrior's Code of Honor (-5)
+Overconfident (-10)
+Reputation (-2): Lyran Patronage Officer (-5)
+Extravigant (-10)
+Skills:
+Skill | Base | Level | Cost |
+Piloting/Battlemech | 14 | 18+1 | 32 |
+Gunnery/Battlemech | 14 | 18+1 | 32 |
+Guns (slug thrower) | 14 | 16+2 | 1 |
+Heraldry | 12 | 12 | 2 |
+AK (Isle of Skye) | 12 | 12 | 1 |
+Politics | 12 | 11 | 1 |
+Strategy | 12 | 11 | 2 |
+Tactics | 12 | 12 | 4 |
+Diplomacy | 12 | 10 | 1 |
+Battlemech
+Class: BNC-5X-3 Banshee
+Mass: 95 Tons
+Chassis: Defiance Endo Steel 4.75
+Engine: 380XL 20.5
+Walking MP: 4
+Running MP: 6 [8]
+Jumping MP: 0
+Total Heat Sinks: 17[34] 7
+Cockpit: 3
+Gyro: 4
+Armor Factor: 272 17
+Structure Armor
+Head 3 9
+Center Torso 30 40/17
+Rt/Lt Torso 20 30/10
+Rt/Lt Arm 16 30
+Rt/Lt Leg 20 33
+Weapons and Equipment
+Type Loc Crit
+ER PPC RT 3 7
+ER PPC RT 3 7
+Large Pulse Laser LA 2 7
+Large Pulse Laser LA 2 7
+Small Laser H 1 0.5
+Medium Laser RA 1 1
+Medium Laser RA 1 1
+Medium Laser CT 1 1
+Medium Laser CT 1 1
+Medium Laser LT(r) 1 1
+MASC RA 5 5
+Critical Hit Table
+Head
+1.Life Support
+2.Sensors
+3.Cockpit
+4.Small Laser
+Lt Arm 5.Sensors Rt Arm
+1.Shoulder 6.Cockpit 1.Shoulder
+2.Upper Arm 2.Upper Arm
+3.Lower Arm Lt Torso Ct Torso Rt Torso 3.Lower Arm
+4.Hand 1.XL Engine 1.XL Engine 1.XL Engine 4.Hand
+5.LP Laser 2.XL Engine 2.XL Engine 2.XL Engine 5.Med Laser
+6.LP Laser 3.XL Engine 3.XL Engine 3.XL Engine 6.Med Laser
+4.Double HS 4.XL Engine 4.ER PPC
+1.LP Laser 5.Double HS 5.Gyro 5.ER PPC 1.MASC
+2.LP Laser 6.Double HS 6.Gyro 6.ER PPC 2.MASC
+3.Endo Steel 3.MASC
+4.Endo Steel 1.M Laser(r) 1.Gyro 1.ER PPC 4.MASC
+5.Endo Steel 2.Endo Steel 2.Gyro 2.ER PPC 5.MASC
+6.Endo Steel 3.Endo Steel 3.XL Engine 3.ER PPC 6.Endo Steel
+4.Endo Steel 4.XL Engine 4.Double HS
+5.Endo Steel 5.Med. Laser 5.Double HS
+6.Endo Steel 6.Med. Laser 6.Double HS
+Lt Leg Rt Leg
+1.Hip 1.Hip
+2.Upper Leg 2.Upper Leg
+3.Lower Leg 3.Lower Leg
+4.Foot 4.Foot
+5.Endo Steel 5.Endo Steel
+6.Endo Steel 6.Endo Steel
+Return to the Battletech Memorial
