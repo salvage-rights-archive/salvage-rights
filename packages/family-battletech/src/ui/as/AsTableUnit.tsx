@@ -12,6 +12,16 @@ import { formatDamage, formatMove, formatSpecials, unitTitle } from "../../rules
 import type { AsUnit } from "../../rules/as-unit";
 import { AS_SPA_INFO } from "../../data/as-spa-info";
 import { findSpa } from "../../rules/as-force";
+import type { AsSpaPick } from "../../rules/as-force";
+import { SPECIALIST_CONDITIONS } from "../../rules/as-environment";
+import { feedSpecial } from "../../rules/as-play";
+import { quirkToHitWords } from "../../rules/as-quirks";
+import { quirkRoll } from "../../rules/as-table";
+import { spaIds } from "../../rules/as-spa";
+import { physicalNow, weaponNow } from "../../rules/as-spa-table";
+import { AS_PHYSICAL_TYPES } from "../../data/alpha-strike";
+import { QuirkList } from "./AsQuirks";
+import AsSpaActions from "./AsSpaActions";
 import { extraRows, rollFor, TableExtras } from "./AsTableExtras";
 import { Bubbles, Stepper } from "./AsTableParts";
 
@@ -50,6 +60,13 @@ interface Props {
   modes?: TableMode[];
 }
 
+/** The choice or the points an ability was taken with, in words. */
+function choiceWords(pick: AsSpaPick): string {
+  if (pick.id === "range-master") return ` (${pick.choice === "L" ? "Long" : pick.choice === "E" ? "Extreme" : "Medium"})`;
+  if (pick.id === "environmental-specialist") return ` (${SPECIALIST_CONDITIONS.find((c) => c.id === (pick.choice ?? "light"))?.label ?? ""})`;
+  return "";
+}
+
 /** The unit's pilot abilities with what each does in our own words; the numbers the table applies are listed first (ASCE pp. 92-101). */
 function PilotAbilityNotes({ member }: { member: AsMember }) {
   const picks = member.spas ?? [];
@@ -62,7 +79,7 @@ function PilotAbilityNotes({ member }: { member: AsMember }) {
           const spa = findSpa(pick.id);
           const info = AS_SPA_INFO[pick.id];
           if (!spa || !info) return <li key={pick.id}>{pick.id}</li>;
-          const choice = pick.choice ? ` (${pick.choice === "M" ? "Medium" : pick.choice === "L" ? "Long" : "Extreme"})` : "";
+          const choice = choiceWords(pick);
           return (
             <li key={pick.id}>
               <strong>{`${spa.name}${choice}, p. ${String(spa.page)}`}</strong>
@@ -85,6 +102,7 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
   const [critCheck, setCritCheck] = useState(false);
   const [jams, setJams] = useState<"" | "attack" | "move">("");
   const [stops, setStops] = useState(false);
+  const [byHand, setByHand] = useState(false);
   const [rolled, setRolled] = useState("");
   const [motive, setMotive] = useState<MotiveResult>("minus");
   const [pick, setPick] = useState("");
@@ -95,7 +113,12 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
   const others = modes.filter((m) => m.name !== modeNow);
   const chosen = others.find((m) => m.name === pick) ?? others[0];
   const name = (entry.mode ? `${`${unit.name.chassis} ${unit.name.model}`.trim()} (${entry.mode.name})` : unitTitle(unit)) || "Unnamed unit";
-  const spas = (member.spas ?? []).map((p) => p.id);
+  const spas = spaIds(member.spas);
+  const quirks = play.quirks ?? [];
+  const quirkWords = quirkToHitWords(quirks);
+  const fires = weaponNow(play, card, spas);
+  const physical = member.spas?.length || quirks.length > 0 ? physicalNow(play, card, spas) : [];
+  const feeds = quirks.includes("ammo-feed") && play.feedJam === undefined && feedSpecial(card) !== null;
   const dmg = currentDamage(play, card);
   const tmm = currentTmm(play, card, "asce", false, spas);
   const checks = crippleChecks(play, card);
@@ -113,11 +136,12 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
     kind === "weapon" ? play.crits.weapon : kind === "fire-control" ? play.crits.fireControl : kind === "crew-hit" ? (play.crits.crew ?? 0) : kind === "thruster" ? (play.crits.thruster ?? 0) : kind === "engine" ? play.crits.engine : kind === "mp" ? play.moveHits.filter((h) => h === "mp").length : null;
   const motiveHits = play.moveHits.filter((h) => h !== "mp").map((h) => (h === "motive-2" ? "-2" : h === "motive-half" ? "half" : "immobile"));
   const stageDraft = () => {
-    change(stageHit(table, index, { damage: draft, ...(critCheck ? { critCheck: true } : {}), ...(jams === "" ? {} : { jams }), ...(stops ? { stops: true } : {}) }));
+    change(stageHit(table, index, { damage: draft, ...(critCheck ? { critCheck: true } : {}), ...(jams === "" ? {} : { jams }), ...(stops ? { stops: true } : {}), ...(byHand ? { physical: true } : {}) }));
     setDraft(0);
     setCritCheck(false);
     setJams("");
     setStops(false);
+    setByHand(false);
   };
 
   const rows: [string, string][] = [
@@ -127,6 +151,13 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
     ["Damage S/M/L", `${formatDamage(dmg.s)}/${formatDamage(dmg.m)}/${formatDamage(dmg.l)}`],
     ...(play.crits.weapon > 0 && card.specials.length > 0 ? [["Abilities after Weapon Hits (p. 50)", formatSpecials(currentSpecials(play, card))] as [string, string]] : []),
     ...(play.shutdown || out ? [] : [["To-hit added, weapon attacks (pp. 50, 52)", `+${String(attackModifier(play, card, spas))}`] as [string, string]]),
+    ...(fires === null ? [] : [[`Damage S/M/L with ${fires.notes.join(", ")}`, fires.damage] as [string, string]]),
+    ...(physical.length === 0 || out ? [] : [["Physical damage now (p. 46)", physical.map((p) => `${AS_PHYSICAL_TYPES[p.type].label} ${String(p.damage)}`).join(", ")] as [string, string]]),
+    ...(quirkWords.attacks === "" ? [] : [["Quirks on its rolls", quirkWords.attacks] as [string, string]]),
+    ...(quirkWords.target === "" ? [] : [["Quirks on attacks against it", quirkWords.target] as [string, string]]),
+    ...(play.feedJam === undefined ? [] : [["Ammunition feed", `jammed: half of its ${play.feedJam} is off its damage`] as [string, string]]),
+    ...(play.coolantLeak !== true ? [] : [["Cooling", "leaks: 1 more heat in each turn it moves and fires"] as [string, string]]),
+    ...(play.cowed === undefined ? [] : [["Nerve", play.cowed === "intimidated" ? "intimidated: +1 to attack the unit that did it, until the End Phase" : "enraged: it must close on the Antagonizer and attack only it, until the End Phase"] as [string, string]]),
     ...(play.moved ? [["Target TMM this turn", String(play.moved.tmm)] as [string, string]] : []),
     ...(motiveHits.length > 0 ? [["Motive damage", motiveHits.join(", ")] as [string, string]] : []),
     ...(play.stunned ? [["Crew", "stunned until the End Phase"] as [string, string]] : []),
@@ -156,6 +187,22 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
         ))}
       </dl>
       <PilotAbilityNotes member={member} />
+      {!out && <AsSpaActions id={id("as-spa")} name={name} play={play} card={card} skill={member.skill} spas={spas} turn={table.turn} roll2d6={roll2d6} change={(next, text, cite) => { change({ ...setPlay(table, index, next), last: [{ index, event: { id: "spa", text, cite } }] }); }} />}
+      <QuirkList quirks={unit.quirks ?? []} counting={table.quirks === true} />
+      {!out && (feeds || quirks.includes("weak-legs")) && (
+        <p className="bt-row__actions">
+          {feeds && (
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(quirkRoll(table, index, card, "ammo-feed", roll2d6())); }}>
+              Weapon attack: roll the ammunition feed
+            </button>
+          )}
+          {quirks.includes("weak-legs") && (
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(quirkRoll(table, index, card, "weak-legs", roll2d6())); }}>
+              Death from Above made: roll for its weak legs
+            </button>
+          )}
+        </p>
+      )}
       {!play.destroyed && (
         <details className="as-table__cripple" open={isCrippled}>
           <summary>{isCrippled ? "Crippled: yes" : "Crippled: not yet"}</summary>
@@ -187,6 +234,13 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
               <input type="checkbox" checked={critCheck} onChange={(event) => { setCritCheck(event.target.checked); }} /> Natural 12, Death from Above or Anti-&apos;Mech hit
             </label>
           </div>
+          {quirks.includes("cooling-flaws") && (
+            <div className="bt-field">
+              <label>
+                <input type="checkbox" checked={byHand} onChange={(event) => { setByHand(event.target.checked); }} /> Physical attack (its cooling may open up)
+              </label>
+            </div>
+          )}
           <details>
             <summary>The hit also jams it or shuts it down</summary>
             <div className="bt-field">

@@ -35,9 +35,10 @@ import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
 import { cardAttackFlags, mimeticOf, myomerDamage, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
-import type { AttackerMove, AttackPart, AttackResult, TargetMove } from "./as-attack";
+import type { AttackerMove, AttackInput, AttackPart, AttackResult, RangeId, TargetMove } from "./as-attack";
 import { environmentParts } from "./as-environment";
-import { attackDamage, canFly, canUseIf, crippled, currentIf, currentMove, currentOv, isAirborne, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
+import { longRangeDamage } from "./as-munitions";
+import { attackDamage, isAero, canFly, canUseIf, crippled, currentIf, currentMove, currentOv, isAirborne, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsDamage } from "./as-unit";
 
@@ -379,11 +380,16 @@ function choose(run: Run, units: TableUnit[], text: string): TableUnit {
 /** Minimal damage (0*) ranks between 0 and 1. */
 const damageValue = (d: AsDamage): number => (d === null ? 0 : d.minimal ? 0.5 : d.value);
 
-/** A unit's damage at the range bracket of a distance; 0 beyond Long. A submerged submarine fires only its turret values. */
-export function damageAt(u: TableUnit, distance: number): number {
-  const bracket = rangeBracket(distance);
-  if (bracket === null || bracket === "E") return 0;
+/** The range bracket of a weapon attack by this unit: beyond Long only in a game with the optional ranges, Horizon for ground units (ASCE p. 163). */
+export const weaponBracket = (u: Pick<TableUnit, "card" | "play">, distance: number): RangeId | null => rangeBracket(distance, u.play.reach !== undefined, u.play.reach === "H" && !isAero(u.card));
+
+/** A unit's damage at the range bracket of a distance; 0 out of range. Extreme is 1 less than Long and Horizon half of it, where the game plays
+ * with them (ASCE p. 163). A submerged submarine fires only its turret values. */
+export function damageAt(u: Pick<TableUnit, "card" | "play">, distance: number): number {
+  const bracket = weaponBracket(u, distance);
+  if (bracket === null) return 0;
   const d = attackDamage(u.play, u.card);
+  if (bracket === "E" || bracket === "H") return longRangeDamage(Math.floor(damageValue(d.l)), bracket);
   return damageValue(bracket === "S" ? d.s : bracket === "M" ? d.m : d.l);
 }
 
@@ -887,8 +893,38 @@ export function physicalOptions(c: AsCard): AsPhysicalType[] {
 
 /** The Target Number terms the attacker's surroundings give it: the game's conditions (ASCE pp. 58-64), and interference from last turn's hits. */
 export function conditionParts(attacker: Pick<TableUnit, "card" | "play">, physical: boolean): AttackPart[] {
-  const parts: AttackPart[] = environmentParts(attacker.play.environment, attacker.card, { physical });
+  const parts: AttackPart[] = environmentParts(attacker.play.environment, attacker.card, { physical, spas: attacker.play.spas ?? [] });
   return attacker.play.jammed === undefined ? parts : [...parts, { id: "jammed", label: "Interference from last turn", value: 1, cite: "ASCE pp. 90, 148-149" }];
+}
+
+/**
+ * What the optional rules on both units' play states add to an attack: pilot abilities, design quirks, the long ranges, and an intimidated
+ * attacker's +1 against the unit that cowed it (ASCE pp. 92-101, 163; Companion pp. 59-67). Nothing at all in a game without them.
+ */
+export function optionalAttack(attacker: Pick<TableUnit, "card" | "play">, target: Pick<TableUnit, "id" | "play">, kind: "weapon" | "physical" | "indirect", spotter?: Pick<TableUnit, "play">): Pick<AttackInput, "spas" | "quirks" | "extreme" | "horizon"> & { cowed: AttackPart[] } {
+  const a = attacker.play;
+  const t = target.play;
+  // A Blood Stalker with no enemy chosen yet has neither term, and an Urban Guerrilla's counts only in its terrain.
+  const mine = (a.spas ?? []).filter((id) => id !== "blood-stalker" || a.chosenEnemy !== undefined);
+  const theirs = (t.spas ?? []).filter((id) => id !== "urban-guerrilla" || t.stands === "urban");
+  const able = mine.length > 0 || theirs.length > 0 || spotter?.play.spas !== undefined;
+  return {
+    ...(able
+      ? {
+          spas: {
+            attacker: mine,
+            target: theirs,
+            ...(spotter?.play.spas ? { spotter: spotter.play.spas } : {}),
+            chosenEnemy: a.chosenEnemy === target.id,
+            ...(kind === "indirect" ? { usingIf: true, noSpotter: spotter === undefined } : {}),
+            ...(t.stands !== undefined && t.stands !== "urban" ? { targetTerrain: t.stands } : {}),
+          },
+        }
+      : {}),
+    ...(a.quirks !== undefined || t.quirks !== undefined ? { quirks: { attacker: a.quirks ?? [], target: t.quirks ?? [] } } : {}),
+    ...(kind === "weapon" && a.reach !== undefined ? { extreme: true, horizon: a.reach === "H" && !isAero(attacker.card) } : {}),
+    cowed: a.cowed === "intimidated" && a.cowedBy === target.id ? [{ id: "intimidated", label: "Intimidated by this target", value: 1, cite: "ASCE pp. 92-94" }] : [],
+  };
 }
 
 /** The Target Number for this unit attacking `target`; `spotter` is the unit that spots an indirect attack (p. 3). */
@@ -909,8 +945,10 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
   ];
   const jets = specialValue(target.card, "JMPS") - specialValue(target.card, "JMPW");
   const mimetic = mimeticOf(target.card);
+  const { cowed, ...optional } = optionalAttack(u, target, kind, spotter);
   return targetNumber({
     ...(mimetic > 0 ? { mimetic } : {}),
+    ...optional,
     skill: u.skill ?? DEFAULT_SKILL,
     attackerType: u.card.type,
     attackerMove: attackerMoveOf(u),
@@ -925,7 +963,7 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
     flags,
     ...(kind === "indirect" && spotter ? { spotterMove: attackerMoveOf(spotter), spotterType: spotter.card.type } : {}),
     ...(kind === "physical" ? { physical: physicalKind(u.card) } : {}),
-    extra: conditionParts(u, kind === "physical"),
+    extra: [...conditionParts(u, kind === "physical"), ...cowed],
     targetLarge: isLarge(target.card),
     attackerLarge: isLarge(u.card),
   });
@@ -1030,11 +1068,14 @@ function chooseOv(run: Run, rows: readonly OvRow[], tn: number, target: TableUni
   const external = Math.min(AS_HEAT.externalCap, u.play.staged.reduce((sum, h) => sum + (h.heat ?? 0), 0));
   // An engine hit adds 1 heat to a unit that attacks (ASCE pp. 50, 53; Aces p. 19), so that point comes off the room too.
   const engine = u.play.crits.engine >= 1 ? 1 : 0;
-  const room = Math.max(0, AS_HEAT.max - 1 - u.play.heat - external - engine);
-  const available = Math.min(currentOv(u.play, u.card), room);
-  const bracket = rangeBracket(distance);
-  // OV adds at Short and Medium, and at Long too with OVL (ASCE p. 53, Overheat Long).
-  const reach = damageAt(u, distance) + (bracket === "S" || bracket === "M" || (bracket === "L" && has(u.card, "OVL")) ? available : 0);
+  // A Hot Dog shuts down one level later (ASCE p. 97).
+  const room = Math.max(0, AS_HEAT.max - 1 + (u.play.spas?.includes("hot-dog") === true ? 1 : 0) - u.play.heat - external - engine);
+  const bracket = weaponBracket(u, distance);
+  // OV adds at Short and Medium, and from Long out with OVL (ASCE pp. 53, 163, Overheat Long).
+  const ovCounts = bracket === "S" || bracket === "M" || (bracket !== null && has(u.card, "OVL"));
+  // Beyond Long without OVL there is no Overheat at all, so none is spent on heat alone.
+  const available = (bracket === "E" || bracket === "H") && !ovCounts ? 0 : Math.min(currentOv(u.play, u.card), room);
+  const reach = damageAt(u, distance) + (ovCounts ? available : 0);
   const index = rows.findIndex((row) => ovRowApplies(run, row, tn, target, reach));
   const row = rows[index];
   if (!row) {

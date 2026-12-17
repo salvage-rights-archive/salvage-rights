@@ -94,14 +94,19 @@ const spotting: Calculator = {
     choice("by", "Looking", [["unit", "A unit"], ["infantry", "Infantry"], ["sensor", "A remote sensor"]]),
     choice("probe", "Its probe", [["", "None"], ["LPRB", "Light (LPRB)"], ["PRB", "Active (PRB)"], ["BH", "Bloodhound (BH)"]], (v) => v.by === "unit"),
     choice("cover", "The counter is", [["", "An ordinary unit"], ["ECM", "Covered by ECM"], ["AECM", "Covered by Angel ECM"], ["stealth", "Stealthy (STL, MAS)"]]),
+    check("tro", "The pilot has Human TRO", (v) => v.by !== "sensor"),
+    check("eagle", "The pilot has Eagle's Eyes", (v) => v.by === "unit" && v.probe !== ""),
   ],
   run: (v) => {
     const distance = num(v, "distance");
+    if (v.by !== "sensor" && on(v, "tro") && distance <= 12) return ["Identified: a pilot with Human TRO knows any unit within 12\" that is not hidden (ASCE p. 97)."];
     const los = on(v, "los");
     const cover = (v.cover ?? "") as "" | "ECM";
     if (v.by === "sensor") return [distance <= 10 && cover === "" ? "Identified by the remote sensor: within 10\"." : distance <= 20 && los ? "Identified by the remote sensor: within 20\" and in its line of sight." : "Not identified: a remote sensor reaches 20\" with line of sight and 10\" without."];
     const sight = VISUAL_RANGES.find((r) => r.id === v.sight)?.inches ?? 120;
-    const sensors = v.by === "infantry" ? 0 : sensorRange((v.probe ?? "") as Probe, cover);
+    const plain = v.by === "infantry" ? 0 : sensorRange((v.probe ?? "") as Probe, cover);
+    // Eagle's Eyes lengthen a probe that works (ASCE p. 95).
+    const sensors = plain > 10 && on(v, "eagle") ? plain + 2 : plain;
     if (los && distance <= sight) return [`Seen and identified: visual range is ${s(sight)}".`];
     if (distance <= sensors) return [`Identified by sensors, which reach ${s(sensors)}" and need no line of sight.`];
     return [`Still a counter. Visual range is ${s(sight)}" with line of sight; sensors reach ${s(sensors)}".`, "It may attack, but it cannot be chosen as a target until it is identified."];
@@ -191,6 +196,7 @@ const cargo: Calculator = {
     number("size", "Size of the carrier", 3, 1, 5),
     number("move", "Its Move in inches", 10, 0, 60),
     check("tsm", "It has triple-strength myomer of any kind"),
+    check("lifter", "The pilot is a Heavy Lifter", (v) => v.carrier === "unit"),
     number("tons", "Weight of the load in tons", 20, 0, 999),
     choice("carrier", "The carrier is", [["unit", "A 'Mech, ProtoMech or combat vehicle"], ["sv", "A support vehicle"], ["hover", "A hover support vehicle"], ["vtol", "A VTOL support vehicle"]]),
     check("bigVehicle", "The load is a support vehicle of Size 3 or more"),
@@ -204,10 +210,14 @@ const cargo: Calculator = {
     if (on(v, "bigVehicle")) return ["A support vehicle of Size 3 or more cannot be carried outside another unit."];
     if (load === null) return ["No unit can carry that much."];
     const large = support ? tons >= 400 : tons > 100;
-    const most = liftCapacity(num(v, "size", 1), on(v, "tsm"));
-    const lines = [`The load counts as Size ${s(load)}${large ? " and Large" : ""}; the carrier lifts up to Size ${s(most)}.`];
+    // A Heavy Lifter lifts one Size more, and a load more than 3 Sizes smaller than its 'Mech costs 2" of Move (ASCE p. 97).
+    const lifter = !support && on(v, "lifter");
+    const size = num(v, "size", 1);
+    const usual = liftCapacity(size, on(v, "tsm"));
+    const most = Math.min(5, usual + (lifter ? 1 : 0));
+    const lines = [`The load counts as Size ${s(load)}${large ? " and Large" : ""}; the carrier lifts up to Size ${s(most)}${lifter && usual === 5 ? ", Large ones included" : ""}.`];
     if (load > most) return [...lines, "It cannot lift it."];
-    lines.push(`Move ${s(cargoMove(num(v, "move"), num(v, "size", 1), load, large))}" with no jumping and no attacks.`);
+    lines.push(`Move ${s(lifter && size - load > 3 ? Math.max(0, num(v, "move") - 2) : cargoMove(num(v, "move"), size, load, large))}" with no jumping and no attacks.`);
     lines.push("Letting go at once does 1D6 damage to the load; setting it down with care costs 4\" of Move.");
     const damage = num(v, "damage");
     const die = rolled(v, "die", 1);
@@ -360,6 +370,8 @@ const initiative: Calculator = {
     check("tcp", "The commander has a triple-core processor"),
     check("commander", "The commander is lost"),
     number("intelligence", "Headquarters and recon bonus", 0, 0, 3),
+    number("headhunter", "Headhunter: enemy command units killed or disabled", 0, 0, 3),
+    choice("quirk", "The commander's unit leads four or more and has", [["0", "Neither quirk"], ["2", "Battle Computer (quirk)"], ["1", "Command BattleMech (quirk)"]]),
   ],
   run: (v) => [
     targetLine([
@@ -374,6 +386,8 @@ const initiative: Calculator = {
       ["triple-core processor", on(v, "tcp") ? 2 : 0],
       ["commander lost", on(v, "commander") ? -2 : 0],
       ["intelligence", num(v, "intelligence")],
+      ["Headhunter", num(v, "headhunter")],
+      [v.quirk === "2" ? "Battle Computer" : "Command BattleMech", num(v, "quirk")],
     ], "Initiative modifier").replace(" ().", "."),
   ],
 };

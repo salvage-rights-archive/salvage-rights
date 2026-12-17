@@ -13,6 +13,24 @@ export interface SpaSet {
 
 export const spaHas = (ids: readonly string[] | undefined, id: string): boolean => ids?.includes(id) === true;
 
+/** What an ability is taken with: the Range Master's band, the Environmental Specialist's condition, or the points behind a counted ability. */
+function spaSetting(pick: { id: string; points?: number; choice?: string }): string | undefined {
+  if (pick.id === "range-master") return pick.choice ?? "M";
+  if (pick.id === "environmental-specialist") return pick.choice ?? "light";
+  if (pick.id === "lucky" || pick.id === "float-like-a-butterfly") return String(Math.min(4, Math.max(1, Math.round(pick.points ?? 1))));
+  return undefined;
+}
+
+/** A pilot's abilities as play reads them: each id, and `id:setting` beside it for an ability taken with a choice or with points. */
+export const spaIds = (picks: readonly { id: string; points?: number; choice?: string }[] | undefined): string[] =>
+  (picks ?? []).flatMap((p) => {
+    const setting = spaSetting(p);
+    return setting === undefined ? [p.id] : [p.id, `${p.id}:${setting}`];
+  });
+
+/** The setting an ability was taken with, from a list made by `spaIds`. */
+export const spaValue = (ids: readonly string[] | undefined, id: string): string | undefined => ids?.find((x) => x.startsWith(`${id}:`))?.slice(id.length + 1);
+
 /** Range modifiers with no ability: Short, Medium, Long, Extreme (p. 44). */
 const BASE_RANGE: Record<RangeId, number> = { S: 0, M: 2, L: 4, E: 6, H: 8 };
 /** Sniper's replacement for Medium, Long and Extreme (p. 99); Short and Horizon are unchanged. */
@@ -109,7 +127,7 @@ export function spaDamage(input: SpaDamageInput): SpaDamage {
   if (stdOrMelee && spaHas(a, "fist-fire")) add("Fist Fire", Math.ceil((input.shortDamage ?? 0) / 2));
   const swordsman = stdOrMelee && input.hasMel === true && spaHas(a, "swordsman");
   if (swordsman) notes.push("Swordsman: choose 1 extra damage or one extra critical check");
-  if (physical && input.inBaseContact === true && spaHas(a, "heavy-horse")) add("Heavy Horse", 1);
+  if (input.inBaseContact === true && spaHas(a, "heavy-horse")) add("Heavy Horse", 1);
   if (input.targetInCover === true && spaHas(input.target, "urban-guerrilla")) add("Urban Guerrilla (target)", -1);
   const stood = input.stoodStill === true;
   const critical = weapon && stood && (spaHas(a, "marksman") || spaHas(a, "sharpshooter"));
@@ -120,6 +138,6 @@ export function spaDamage(input: SpaDamageInput): SpaDamage {
 /** Whether an ability changes a number in the attack calculator (a to-hit term, or damage): the others show their summary only. */
 export const SPA_ATTACK_IDS: readonly string[] = [
   "blood-stalker", "cluster-hitter", "dodge", "fist-fire", "forward-observer", "heavy-horse", "hot-dog", "jumping-jack", "marksman", "melee-master",
-  "melee-specialist", "multi-tasker", "oblique-artilleryman", "oblique-attacker", "range-master", "sandblaster", "sharpshooter", "sniper", "swordsman",
+  "melee-specialist", "multi-tasker", "oblique-artilleryman", "oblique-attacker", "range-master", "sandblaster", "shaky-stick", "sharpshooter", "sniper", "swordsman",
   "terrain-master-forest-ranger", "terrain-master-sea-monster", "terrain-master-swamp-beast", "urban-guerrilla", "weapon-specialist", "zweihander",
 ];

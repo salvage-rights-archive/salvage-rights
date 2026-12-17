@@ -2,7 +2,7 @@
 // (pp. 59-67), the augmented warriors (pp. 26-28) and the odds and ends of the Tactical Annex and the unit types. Where the Commander's
 // Edition prints the same rule, that book wins and the rule is not repeated here. The sums are in rules/as-quirks.ts and rules/as-space.ts.
 
-export const companionCite = (page: number | string): string => `Alpha Strike Companion (Catalyst Game Labs), p. ${String(page)}`;
+export const companionCite = (page: number | string): string => `Alpha Strike Companion (Catalyst Game Labs), ${/[-,]/.test(String(page)) ? "pp." : "p."} ${String(page)}`;
 
 export interface CompanionNote {
   id: string;

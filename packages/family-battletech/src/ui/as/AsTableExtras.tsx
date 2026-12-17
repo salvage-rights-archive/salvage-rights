@@ -84,6 +84,25 @@ export function TableExtras({ index, name, card, entry, table, skill, spas, chan
           </select>
         </div>
       )}
+      {!aero && (
+        <div className="bt-field">
+          <label htmlFor={id("cowing")}>An enemy pilot worked on its nerve this turn</label>{" "}
+          <select
+            id={id("cowing")}
+            value={play.cowing ?? ""}
+            onChange={(event) => {
+              const next: PlayState = { ...play };
+              if (event.target.value === "intimidated" || event.target.value === "enraged") next.cowing = event.target.value;
+              else delete next.cowing;
+              change(setPlay(table, index, next));
+            }}
+          >
+            <option value="">No</option>
+            <option value="intimidated">Intimidated (Demoralizer, Animal Mimicry)</option>
+            <option value="enraged">Enraged (Antagonizer)</option>
+          </select>
+        </div>
+      )}
       {has("RHS", "ECS") && play.flushSpent !== true && (
         <div className="bt-field">
           <label>

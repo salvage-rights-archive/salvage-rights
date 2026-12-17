@@ -17,6 +17,7 @@ import AsConvertAero from "./AsConvertAero";
 import AsPlayFilter from "./AsPlayFilter";
 import GamePicture from "../GamePicture";
 import { ACES_HEADING, ACES_HOME } from "../aces/routes";
+import { AS_CAMPAIGNS } from "../campaign/routes";
 
 const MAX_IMPORT_BYTES = 1024 * 1024 * 4;
 const unitHref = (id: string) => `/battletech/alpha-strike/unit?id=${encodeURIComponent(id)}`;
@@ -274,6 +275,15 @@ export default function AsHomePage() {
         <p>
           <Link className="bt-button bt-button--secondary" to="/battletech/alpha-strike/battlefield">
             Battlefield rules: munitions, terrain, buildings, artillery, aircraft, operations
+          </Link>
+        </p>
+      </section>
+
+      <section className="bt-section" aria-labelledby="as-campaigns">
+        <h2 id="as-campaigns">Campaigns</h2>
+        <p>
+          <Link className="bt-button bt-button--secondary" to={AS_CAMPAIGNS}>
+            Campaigns: take a force from scenario to scenario
           </Link>
         </p>
       </section>

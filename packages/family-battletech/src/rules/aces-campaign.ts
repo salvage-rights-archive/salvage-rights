@@ -27,6 +27,7 @@ import type { AsCard, AsUnit } from "./as-unit";
 import { unitTitle } from "./as-unit";
 import type { AcesCard, CommandCard } from "./aces-card";
 import { isEmplacement, newAcesGame, recordedDecks } from "./aces-game";
+import { quirkIds } from "./as-quirks";
 import type { AcesGame, AcesRules, GameUnit, SetupUnit } from "./aces-game";
 
 export interface Finding {
@@ -871,13 +872,14 @@ export function buildSortieGame(input: SortieGameInput): AcesGame {
       card: f.unit.card,
       skill: stats?.skill ?? UNNAMED_SKILL,
       pv: f.omniPv ?? roster?.pv ?? f.unit.card.pv,
+      ...(f.unit.quirks?.length ? { quirks: quirkIds(f.unit) } : {}),
       ...(pilot ? { pilot: pilot.callsign, pilotId: pilot.id, edge: stats?.edge ?? 0 } : {}),
     };
   });
   const playerCommander = input.fielded.findIndex((f) => f.commander);
   const automated: SetupUnit[] = input.opposing.map(({ row, unit }) => {
     const deck = row.deck ? bookDeck(row.deck, recorded) : isEmplacement(unit.card) ? null : undefined;
-    return { unitId: unit.id, name: row.name, card: unit.card, skill: row.skill, ...(deck === undefined ? {} : { deck }) };
+    return { unitId: unit.id, name: row.name, card: unit.card, skill: row.skill, ...(unit.quirks?.length ? { quirks: quirkIds(unit) } : {}), ...(deck === undefined ? {} : { deck }) };
   });
   // Where the book makes a later unit the commander, it takes over.
   const autoCommander = input.opposing.reduce((at, o, i) => (o.row.commander ? i : at), -1);

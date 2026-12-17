@@ -8,7 +8,7 @@ import type { ForceName, GameUnit } from "../../rules/aces-game";
 import { answer, step } from "../../rules/aces-resolve";
 import type { AttackDecision, Reply } from "../../rules/aces-resolve";
 import { effectivePriority } from "../../rules/aces-deck";
-import { COMBAT_CITE, beginAttack, cannotAttack, combatActivatables, combatContext, combatForce, combatOf, combatSides, flakAt, flakTarget, heatAt, manualAttackers, physicalHit, recordAttack, setTerrain, weaponDamage, whoAttacksNext } from "../../rules/aces-combat";
+import { COMBAT_CITE, abilityDamage, beginAttack, cannotAttack, combatActivatables, combatContext, combatForce, combatOf, combatSides, flakAt, flakTarget, heatAt, manualAttackers, physicalHit, recordAttack, setTerrain, weaponDamage, whoAttacksNext } from "../../rules/aces-combat";
 import { forceLabel, fromResolver, unitById } from "../../rules/aces-turn";
 import type { PanelProps } from "./ActivationCard";
 import { useStepHeading } from "./ActivationCard";
@@ -77,7 +77,9 @@ function AutomatedAttack({ game, records, apply, unit, headingRef }: Pick<PanelP
       const hit = kind === "physical" && decision.physical ? physicalHit(unit, target, decision.physical) : undefined;
       const wd = weaponDamage(unit, distance, decision.ov);
       const minimal = kind === "weapon" ? wd.rollsMinimal : kind === "indirect" && decision.damage === 0.5;
-      const damage = kind === "physical" ? (hit?.toTarget ?? 0) : kind === "indirect" ? (decision.damage === 0.5 ? 1 : decision.damage) : wd.total;
+      const plain = kind === "physical" ? (hit?.toTarget ?? 0) : kind === "indirect" ? (decision.damage === 0.5 ? 1 : decision.damage) : wd.total;
+      const ability = abilityDamage(unit, target, { kind, ...(kind === "physical" && decision.physical ? { physical: decision.physical } : {}), distance, damage: plain, minimal });
+      const damage = ability?.damage ?? plain;
       const flags = (terrain[target.id] ?? []) as AsAttackFlag[];
       body = (
         <>
@@ -111,6 +113,7 @@ function AutomatedAttack({ game, records, apply, unit, headingRef }: Pick<PanelP
             {...(kind === "physical" && decision.physical ? { physical: decision.physical } : {})}
             tn={decision.tn.total}
             damage={damage}
+            ability={ability}
             minimal={minimal}
             ov={decision.ov}
             ovAdds={kind === "weapon" ? wd.ovAdds : 0}

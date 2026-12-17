@@ -19,7 +19,7 @@ export const GAME_ART: Record<string, { artwork: Artwork; icon: string }> = {
   aerotech: game("aerotech"),
   gothic: game("gothic"),
   "fan-tros": game("fan-tros"),
-  // Coming soon: these tiles have no pages yet (the MechWarrior RPG tile has its first page now; it is listed here with its picture).
+  // Nova Combat is coming soon: it has no pages yet.
   "nova-combat": game("nova-combat"),
   "mechwarrior-rpg": game("mechwarrior-rpg"),
   "campaign-play": game("campaign-play"),

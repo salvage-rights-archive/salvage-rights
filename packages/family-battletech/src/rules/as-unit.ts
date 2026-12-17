@@ -72,6 +72,13 @@ export interface AsSource {
   official?: { book: string };
 }
 
+/** A design quirk of the unit (Alpha Strike Companion pp. 59-67): its id in `AS_QUIRKS`, and its points where the quirk is bought by the point
+ * (Accurate and Inaccurate Weapon). */
+export interface AsUnitQuirk {
+  id: string;
+  value?: number;
+}
+
 export interface AsUnit {
   schema: 1;
   kind: "as-unit";
@@ -86,6 +93,8 @@ export interface AsUnit {
   year?: number | null;
   era?: string;
   notes?: string;
+  /** Its design quirks. They always belong to the unit; each game decides whether they count in play. */
+  quirks?: AsUnitQuirk[];
   /** The mode of a transformable unit (for example "VTOL mode"); shown in the title so its two cards read apart. */
   mode?: string;
   picture?: { dataUrl: string };

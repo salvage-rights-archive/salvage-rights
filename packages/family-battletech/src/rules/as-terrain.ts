@@ -1,6 +1,7 @@
 // Terrain, buildings, skidding, fire, smoke and minefields for Alpha Strike play (ASCE pp. 34, 56-60, 72-74, 136-139, 166-168, 173, errata
 // v7.02). The table has no map, so these are calculators: the players say what the ground is, the rules say what it costs. Pure.
 import { asceCite } from "../data/alpha-strike";
+import { findSpaName } from "../data/as-abilities";
 import { check, choice, num, number, on, roll1, roll2, rolled, targetLine, type Calculator } from "./as-calc";
 
 // ---- Terrain -------------------------------------------------------------------------------------------------------------------
@@ -57,7 +58,44 @@ export const AS_TERRAIN: readonly TerrainRow[] = [
   { id: "sand", name: "Sand", cost: { others: 0, infantry: 1, wheeled: 1, ...NO_SHIPS_OR_TRAINS }, attack: 0, page: "57, 60", note: "A wheeled unit with DUN pays nothing extra; one without it may bog down." },
   { id: "swamp", name: "Swamp", cost: { others: 2, mech: 1, proto: 1, ...NO_SHIPS_OR_TRAINS }, attack: 0, page: "57, 60", note: "May bog down; a stuck unit that then rolls 12 is in quicksand." },
   { id: "tundra", name: "Tundra", cost: { others: 0, ...NO_SHIPS_OR_TRAINS }, attack: 0, page: "57, 60", note: "May bog down." },
+  { id: "water-1", name: "Water, 1\" deep", cost: { others: null, mech: 1, proto: 1, ...FLOATS, naval: 0 }, attack: 0, page: "34", note: "Hovercraft, WiGEs and ships stay on the surface. Infantry need UMU; a vehicle with AMP pays 1\" more an inch on the surface." },
+  { id: "water-2", name: "Water, 2\" deep or more", cost: { others: null, mech: 3, proto: 3, ...FLOATS, naval: 0 }, attack: 0, page: "34", note: "Along the bottom; with submarine movement there is no extra cost. An IndustrialMech needs SEAL, infantry UMU." },
 ];
+
+// ---- Pilot abilities that make ground cheaper (pp. 92-101) ------------------------------------------------------------------------------
+
+const ALL_WOODS = ["light-woods", "heavy-woods", "ultra-woods"];
+const ALL_JUNGLE = ["light-jungle", "heavy-jungle", "ultra-jungle"];
+const ULTRA_GROWTH = ["ultra-woods", "ultra-jungle"];
+const ALL_ROCKS = ["rough", "rubble", "ultra-rough", "ultra-rubble"];
+const BUILDINGS_TOO = "It counts in buildings as well.";
+
+/** What each ability takes off the extra cost of an inch (never below 0), where, and what else it does for movement. */
+const TERRAIN_SPAS: readonly { id: string; less: number; on: readonly string[]; also?: string }[] = [
+  { id: "animal-mimicry", less: 2, on: ULTRA_GROWTH, also: BUILDINGS_TOO },
+  { id: "natural-grace", less: 1, on: ULTRA_GROWTH, also: BUILDINGS_TOO },
+  { id: "maneuvering-ace", less: 1, on: [...ALL_WOODS, ...ALL_JUNGLE] },
+  { id: "terrain-master-forest-ranger", less: 1, on: [...ALL_WOODS, ...ALL_JUNGLE] },
+  { id: "terrain-master-frogman", less: 1, on: ["water-1", "water-2"], also: "Only while it is fully submerged." },
+  { id: "terrain-master-mountaineer", less: 1, on: ALL_ROCKS, also: "Level changes and climbing cost 1\" less for each inch too." },
+  { id: "terrain-master-sea-monster", less: 1, on: ["water-1", "water-2"] },
+  { id: "terrain-master-swamp-beast", less: 1, on: ["swamp", "mud"], also: "It never bogs down in mud or swamp." },
+  { id: "light-horseman", less: 1, on: [...ALL_WOODS, "rough", "ultra-rough"] },
+  { id: "foot-cavalry", less: 1, on: [...ALL_WOODS, ...ALL_JUNGLE, ...ALL_ROCKS], also: `${BUILDINGS_TOO} Level changes cost half.` },
+];
+/** Where a Cross-Country driver may go although the vehicle may not (p. 93). */
+const CROSS_COUNTRY = ["light-woods", "heavy-woods", "rough", "rubble", "water-1"];
+
+/** Extra Move an inch costs with a pilot ability: less in the ability's terrain, or a Cross-Country driver let in at double what a 'Mech pays. */
+export function terrainCostWith(id: string, mover: MoverKind, spa: string): number | null {
+  const plain = terrainCost(id, mover);
+  if (spa === "cross-country") {
+    const mech = terrainCost(id, "mech");
+    return plain === null && CROSS_COUNTRY.includes(id) && mech !== null && ["tracked", "wheeled", "hover", "wige"].includes(mover) ? 2 * (1 + mech) - 1 : plain;
+  }
+  const row = TERRAIN_SPAS.find((t) => t.id === spa);
+  return plain === null || !row?.on.includes(id) ? plain : Math.max(0, plain - row.less);
+}
 
 /** Extra Move an inch of this terrain costs, or null where this unit may not enter. */
 export function terrainCost(id: string, mover: MoverKind): number | null {
@@ -217,18 +255,25 @@ const costCalc: Calculator = {
     choice("mover", "Moving unit", MOVERS),
     number("inches", "Inches of it crossed", 4, 0, 60),
     number("move", "Move left", 10, 0, 60),
+    choice("spa", "Pilot ability", [["", "None that helps"], ["cross-country", findSpaName("cross-country")], ...TERRAIN_SPAS.map((t) => [t.id, findSpaName(t.id)] as const)]),
+    check("stand", "It crosses an enemy unit with Stand-Aside"),
   ],
   run: (v) => {
     const row = AS_TERRAIN.find((t) => t.id === v.terrain);
     if (!row) return ["Choose the terrain."];
-    const extra = terrainCost(row.id, (v.mover ?? "mech") as MoverKind);
+    const mover = (v.mover ?? "mech") as MoverKind;
+    const spa = v.spa ?? "";
+    const extra = terrainCostWith(row.id, mover, spa);
     const lines: string[] = [];
     if (extra === null) lines.push(`${row.name}: this unit may not enter it on the ground.`);
     else {
-      const total = num(v, "inches") * (1 + extra);
-      lines.push(`${row.name}: ${s(1 + extra)}" of Move an inch, so ${s(num(v, "inches"))}" costs ${s(total)}".`);
-      lines.push(total <= num(v, "move") ? `${s(num(v, "move") - total)}" of Move left.` : `Too far: with ${s(num(v, "move"))}" of Move it gets ${s(Math.floor(num(v, "move") / (1 + extra)))}" in.`);
+      const aside = on(v, "stand") ? 1 : 0;
+      const total = num(v, "inches") * (1 + extra) + aside;
+      lines.push(`${row.name}: ${s(1 + extra)}" of Move an inch${extra === terrainCost(row.id, mover) ? "" : ` with ${findSpaName(spa)}`}, so ${s(num(v, "inches"))}" costs ${s(total)}"${aside > 0 ? ", 1\" of it for the enemy it passes through" : ""}.`);
+      lines.push(total <= num(v, "move") ? `${s(num(v, "move") - total)}" of Move left.` : `Too far: with ${s(num(v, "move"))}" of Move it gets ${s(Math.max(0, Math.floor((num(v, "move") - aside) / (1 + extra))))}" in.`);
     }
+    const also = TERRAIN_SPAS.find((t) => t.id === spa)?.also;
+    if (also) lines.push(`${findSpaName(spa)}: ${also}`);
     if (row.attack > 0) lines.push(`Attacks into or through it: +${s(row.attack)}.`);
     if (row.note) lines.push(row.note);
     return [...lines, `ASCE p. ${row.page}.`];
@@ -246,9 +291,11 @@ const bogCalc: Calculator = {
     choice("terrain", "Terrain", [["swamp", "Swamp"], ["mud", "Mud"], ["deep-snow", "Deep snow"], ["tundra", "Tundra"], ["crust", "Magma crust"], ["gravel", "Gravel piles"], ["sand", "Sand (wheeled, no DUN)"], ["magma", "Liquid magma"]]),
     choice("legs", "Unit", [...LEGS, ["none", "A vehicle or infantry"]]),
     check("floats", "A hovercraft or WiGE"),
+    check("beast", "Terrain Master (Swamp Beast)"),
     roll2("roll", "2D6"),
   ],
   run: (v) => {
+    if (on(v, "beast") && (v.terrain === "swamp" || v.terrain === "mud")) return ["A Swamp Beast does not bog down in mud or swamp (ASCE p. 101)."];
     const tn = bogTarget(num(v, "skill"), (v.terrain ?? "swamp") as BogTerrain, (v.legs ?? "two") as "two", on(v, "floats"));
     if (tn === null) return ["Hovercraft and WiGEs do not bog down."];
     const roll = rolled(v, "roll");
@@ -309,7 +356,7 @@ const skidCalc: Calculator = {
     number("move", "Move in inches", 12, 0, 60),
     number("size", "Size", 3, 1, 5),
     choice("legs", "Unit", LEGS),
-    check("sure", "The pilot is Sure-Footed"),
+    check("sure", "The pilot is Sure-Footed or a Drag Racer"),
     roll2("roll", "2D6"),
     check("hit", "It runs into a building, terrain or another unit"),
     check("infantry", "What it runs into is infantry", (v) => on(v, "hit")),
@@ -480,12 +527,14 @@ const hiddenCalc: Calculator = {
   group: "terrain",
   cite: asceCite(168),
   hint: "A unit with Trenchworks (TRN) or Engineering (ENG) makes a 2\" fortified position in one full turn of doing nothing else. Units may not hide on clear ground, pavement or the surface of water.",
-  fields: [choice("probe", "The searching unit has", [["", "No probe"], ["LPRB", "Light probe (LPRB)"], ["PRB", "Active probe (PRB)"], ["BH", "Bloodhound (BH)"]]), number("distance", "Distance in inches", 8, 0, 99), number("skill", "Skill of the hidden unit", 4, 0, 8), number("crits", "Its fire control hits", 0, 0, 4)],
+  fields: [choice("probe", "The searching unit has", [["", "No probe"], ["LPRB", "Light probe (LPRB)"], ["PRB", "Active probe (PRB)"], ["BH", "Bloodhound (BH)"]]), number("distance", "Distance in inches", 8, 0, 99), number("skill", "Skill of the hidden unit", 4, 0, 8), number("crits", "Its fire control hits", 0, 0, 4), check("eagle", "The searcher's pilot has Eagle's Eyes")],
   run: (v) => {
-    const reach = { LPRB: 6, PRB: 10, BH: 16 }[v.probe ?? ""] ?? 0;
+    const probe = { LPRB: 6, PRB: 10, BH: 16 }[v.probe ?? ""] ?? 0;
+    const eagle = on(v, "eagle");
+    const reach = probe + (eagle && probe > 0 ? 2 : 0);
     const distance = num(v, "distance");
     return [
-      reach === 0 ? "Without a probe a unit finds a hidden unit only by coming into contact with it." : distance <= reach ? `Found: the probe reaches ${s(reach)}".` : `Not found: the probe reaches only ${s(reach)}".`,
+      eagle && distance <= 2 ? "Found: Eagle's Eyes see hidden units within 2\", even through ECM." : reach === 0 ? "Without a probe a unit finds a hidden unit only by coming into contact with it." : distance <= reach ? `Found: the probe reaches ${s(reach)}".` : `Not found: the probe reaches only ${s(reach)}".`,
       distance <= 2 ? targetLine([["Skill", num(v, "skill")], ["fire control hits", 2 * num(v, "crits")]], "Surprise attack at once, Target Number") : "It may spring a surprise attack when an enemy comes within 2\".",
       "A unit that springs a surprise attack does nothing else that turn.",
     ];

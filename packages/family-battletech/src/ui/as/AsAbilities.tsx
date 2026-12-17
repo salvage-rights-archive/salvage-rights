@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { AS_SCAS, AS_SPAS } from "../../data/as-abilities";
 import { AS_EDITION } from "../../data/alpha-strike";
+import { SPECIALIST_CONDITIONS } from "../../rules/as-environment";
 import { findSpa, forceScas, forceSpas, memberSpas, spaCost, unitAllowsSpa } from "../../rules/as-force";
 import type { AsForce, AsMember, ForceTotals } from "../../rules/as-force";
 import { unitTitle } from "../../rules/as-unit";
@@ -48,6 +49,18 @@ export function MemberAbilities({ member, unit, index, setMember }: { member: As
                       <option value="M">Medium</option>
                       <option value="L">Long</option>
                       <option value="E">Extreme</option>
+                    </select>
+                  </span>
+                )}
+                {spa.id === "environmental-specialist" && (
+                  <span className="bt-field">
+                    <label htmlFor={`as-spa-env-${id}`}>{`Environmental Specialist condition for ${unitTitle(unit) || "this unit"}`}</label>
+                    <select id={`as-spa-env-${id}`} value={pick.choice ?? "light"} onChange={(e) => { write(check.picks.map((p) => (p.id === pick.id ? { ...p, choice: e.target.value } : p))); }}>
+                      {SPECIALIST_CONDITIONS.map((c) => (
+                        <option key={c.id} value={c.id}>
+                          {c.label}
+                        </option>
+                      ))}
                     </select>
                   </span>
                 )}

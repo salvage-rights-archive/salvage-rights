@@ -9,6 +9,7 @@ import { atmosphereProblem, crippled, currentTmm, isSubmergedCard, isWaterOnly }
 import { modeLabel } from "../../rules/aces-turn";
 import type { Apply } from "./ActivationCard";
 import type { UnitChip } from "./QuestionView";
+import UnitOptions from "./UnitOptions";
 
 /** How a unit stands: gone, or Armor and Structure left, then how it moved this turn (a target reads TMM from it). */
 export function unitFacts(u: GameUnit): string {
@@ -70,7 +71,7 @@ function HandActions({ u, apply }: { u: GameUnit; apply: Apply }) {
   );
 }
 
-function Row({ u, force, apply }: { u: GameUnit; force: ForceName; apply: Apply | undefined }) {
+function Row({ u, force, apply, game, act }: { u: GameUnit; force: ForceName; apply: Apply | undefined; game: AcesGame | undefined; act: Apply | undefined }) {
   const gone = u.play.destroyed || u.play.escaped;
   const crits = critWords(u);
   const tmm = currentTmm(u.play, u.card, "aces");
@@ -99,11 +100,12 @@ function Row({ u, force, apply }: { u: GameUnit; force: ForceName; apply: Apply 
         </span>
       )}
       {!gone && apply && <HandActions u={u} apply={apply} />}
+      {!gone && game && act && <UnitOptions game={game} u={u} apply={act} />}
     </li>
   );
 }
 
-export default function UnitsDrawer({ units, phase, apply }: { units: { force: ForceName; unit: GameUnit }[]; phase?: AcesGame["phase"]; apply?: Apply }) {
+export default function UnitsDrawer({ units, phase, apply, game }: { units: { force: ForceName; unit: GameUnit }[]; phase?: AcesGame["phase"]; apply?: Apply; game?: AcesGame }) {
   // Damage and leaving the table are for the turn's play: not before the Movement Phase and not once the game is over.
   const hands = phase === "movement" || phase === "combat" || phase === "end" ? apply : undefined;
   const [open, setOpen] = useState(false);
@@ -118,7 +120,7 @@ export default function UnitsDrawer({ units, phase, apply }: { units: { force: F
       <div id="aces-drawer-body" className={`aces-drawer__body${open ? " aces-drawer__body--open" : ""}`}>
         <ul className="bt-list">
           {units.map(({ force, unit }) => (
-            <Row key={unit.id} u={unit} force={force} apply={hands} />
+            <Row key={unit.id} u={unit} force={force} apply={hands} game={game} act={phase === "over" ? undefined : apply} />
           ))}
         </ul>
       </div>

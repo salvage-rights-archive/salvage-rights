@@ -15,7 +15,9 @@ import { pleiadesDesignOf } from "../../rules/pleiades-designs";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
-import type { AsDamage, AsUnit } from "../../rules/as-unit";
+import type { AsDamage, AsUnit, AsUnitQuirk } from "../../rules/as-unit";
+import { quirkFindings, quirkName } from "../../rules/as-quirks";
+import { QuirkEditor } from "./AsQuirks";
 import { asOfficialMark } from "../../rules/as-mul";
 import { RULES_LEVELS } from "../../data/chassis";
 import { playFindings } from "../../rules/as-force";
@@ -57,7 +59,11 @@ interface Fields {
   year: string;
   notes: string;
   picture: string;
+  /** The design quirks, as JSON text like every other field. */
+  quirks: string;
 }
+
+const quirksOf = (fields: Fields): AsUnitQuirk[] => JSON.parse(fields.quirks) as AsUnitQuirk[];
 
 const dmg = (d: AsDamage) => formatDamage(d);
 
@@ -84,6 +90,7 @@ export function fieldsOf(unit: AsUnit): Fields {
     year: typeof unit.year === "number" ? String(unit.year) : "",
     notes: unit.notes ?? "",
     picture: unit.picture?.dataUrl ?? "",
+    quirks: JSON.stringify(unit.quirks ?? []),
   };
 }
 
@@ -119,6 +126,7 @@ export function buildUnit(fields: Fields, base: AsUnit): { unit: AsUnit; errors:
   const yearText = fields.year.trim();
   if (yearText !== "" && !/^\d{4}$/.test(yearText)) errors.year = "Write the year as four digits, such as 3052.";
   const level = LEVEL_ORDER.find((l) => l === fields.rulesLevel);
+  const quirks = quirksOf(fields);
   const unit: AsUnit = {
     ...base,
     rulesLevel: level,
@@ -127,6 +135,7 @@ export function buildUnit(fields: Fields, base: AsUnit): { unit: AsUnit; errors:
     skill: Number(fields.skill),
     notes: fields.notes === "" ? undefined : fields.notes,
     picture: fields.picture === "" ? undefined : { dataUrl: fields.picture },
+    quirks: quirks.length === 0 ? undefined : quirks,
     card: {
       ...base.card,
       type: fields.type,
@@ -226,6 +235,11 @@ function Preview({ unit }: { unit: AsUnit }) {
         <SpecialLinks specials={card.specials} />
         {card.specials.length > 0 && <GlossSwitch id="as-card-gloss" />}
       </div>
+      {unit.quirks !== undefined && unit.quirks.length > 0 && (
+        <p>
+          <strong>QUIRKS:</strong> {unit.quirks.map(quirkName).join(", ")}
+        </p>
+      )}
       {conversion && (
         <p className="as-card__conversion">
           <strong>UNOFFICIAL conversion rules.</strong> {AS_CONVERSION_GENERAL}
@@ -328,7 +342,7 @@ function UnitForm({ initial, isNew, review, storage }: { initial: AsUnit; isNew:
   const dirty = JSON.stringify(fields) !== JSON.stringify(saved);
   const invalid = Object.keys(errors).length > 0;
   const { filter } = usePlaySettings();
-  const findings = [...unitFindings(unit), ...playFindings(unit, filter)];
+  const findings = [...unitFindings(unit), ...playFindings(unit, filter), ...quirkFindings(unit)];
   const blocker = useBlocker(() => dirty && !skipGuard.current);
 
   useEffect(() => {
@@ -546,6 +560,7 @@ function UnitForm({ initial, isNew, review, storage }: { initial: AsUnit; isNew:
             </SelectField>
             <TextField id="as-year" label="Year" value={fields.year} error={errors.year} onChange={set("year")} hint="Leave blank if the card gives none." />
             <TextField id="as-specials" label="Special abilities" value={fields.specials} onChange={set("specials")} hint="Separate with commas, for example IF1, CASE, LRM1/1/0." wide />
+            <QuirkEditor quirks={quirksOf(fields)} change={(next) => { set("quirks")(JSON.stringify(next)); }} />
             <div className="bt-field as-wide">
               <label htmlFor="as-notes">Notes</label>
               <textarea id="as-notes" rows={3} value={fields.notes} onChange={(e) => { set("notes")(e.target.value); }} />

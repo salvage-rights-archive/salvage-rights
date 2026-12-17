@@ -51,6 +51,19 @@ export const WIND_ROWS: readonly Row<WindForce>[] = [
 ];
 export const ENVIRONMENT_CITE = asceCite("58, 61-64");
 
+/** The conditions an Environmental Specialist may pick one of (ASCE p. 95). */
+export const SPECIALIST_CONDITIONS = [
+  { id: "light", label: "Darkness" },
+  { id: "weather", label: "Rain, snow, fog or sand" },
+  { id: "wind", label: "Wind" },
+  { id: "gravity", label: "High or low gravity" },
+  { id: "temperature", label: "Extreme temperature" },
+  { id: "emi", label: "Electromagnetic interference" },
+  { id: "quake", label: "Earthquakes" },
+] as const;
+type SpecialistCondition = (typeof SPECIALIST_CONDITIONS)[number]["id"];
+const specialist = (spas: readonly string[] | undefined, condition: SpecialistCondition): boolean => spas?.includes(`environmental-specialist:${condition}`) === true;
+
 /** One term of a Target Number, as the attack rules list it. */
 export interface TermPart {
   id: string;
@@ -69,16 +82,18 @@ const isAerospace = (type: string): boolean => AS_UNIT_TYPES.some((t) => t.code 
  */
 export function environmentParts(env: Environment | undefined, attacker: Facts, opts: { targetLit?: boolean; physical?: boolean; spas?: readonly string[] } = {}): TermPart[] {
   if (env === undefined) return [];
-  const parts: TermPart[] = [];
+  const terms: (TermPart & { of: SpecialistCondition })[] = [];
+  const parts = { push: (of: SpecialistCondition, part: TermPart) => { terms.push({ ...part, of }); } };
   const dark = DARKNESS_ROWS.find((r) => r.id === env.light);
-  if (dark && opts.targetLit !== true && opts.spas?.includes("terrain-master-nightwalker") !== true && attacker.type !== "BM" && !has(attacker, "SRCH") && !isAerospace(attacker.type)) parts.push({ id: "darkness", label: dark.label, value: dark.value, cite: asceCite("58, 62") });
+  if (dark && opts.targetLit !== true && opts.spas?.includes("terrain-master-nightwalker") !== true && attacker.type !== "BM" && !has(attacker, "SRCH") && !isAerospace(attacker.type)) parts.push("light", { id: "darkness", label: dark.label, value: dark.value, cite: asceCite("58, 62") });
   const weather = WEATHER_ROWS.find((r) => r.id === env.weather);
-  if (weather) parts.push({ id: "weather", label: weather.label, value: weather.value, cite: asceCite(58) });
+  if (weather) parts.push("weather", { id: "weather", label: weather.label, value: weather.value, cite: asceCite(58) });
   const wind = WIND_ROWS.find((r) => r.id === env.wind);
-  if (wind && wind.value > 0) parts.push({ id: "wind", label: `Wind force ${String(wind.id)}`, value: wind.value, cite: asceCite(64) });
-  if (env.emi === true && opts.physical !== true && attacker.type !== "CI") parts.push({ id: "emi", label: "Electromagnetic interference", value: 2, cite: asceCite(62) });
-  if (env.quake !== undefined && env.quake >= 2) parts.push({ id: "quake", label: `Earthquake, strength ${String(env.quake)}`, value: Math.floor(env.quake / 2), cite: asceCite(62) });
-  return parts;
+  if (wind && wind.value > 0) parts.push("wind", { id: "wind", label: `Wind force ${String(wind.id)}`, value: wind.value, cite: asceCite(64) });
+  if (env.emi === true && opts.physical !== true && attacker.type !== "CI") parts.push("emi", { id: "emi", label: "Electromagnetic interference", value: 2, cite: asceCite(62) });
+  if (env.quake !== undefined && env.quake >= 2) parts.push("quake", { id: "quake", label: `Earthquake, strength ${String(env.quake)}`, value: Math.floor(env.quake / 2), cite: asceCite(62) });
+  // An Environmental Specialist takes 1 off every term of the chosen condition, to 0 (p. 95).
+  return terms.flatMap(({ of, ...part }) => (!specialist(opts.spas, of) ? [part] : part.value <= 1 ? [] : [{ ...part, label: `${part.label} (Environmental Specialist)`, value: part.value - 1 }]));
 }
 
 /** Inches left in this gravity: the Move divided by the G rating, rounded normally, at least 1 (p. 62). */
@@ -99,14 +114,17 @@ function windLoss(env: Environment, card: AsCard, mode: string): { loss: number;
 
 /**
  * One Move entry in these conditions. Infantry the wind would stop may still move 2", or attack, but not both: `either` says so (pp. 63-64).
- * Aerospace units use Thrust and are left alone.
+ * Aerospace units use Thrust and are left alone. An Environmental Specialist gets 2" of what the chosen condition takes back (p. 95).
  */
-export function environmentInches(env: Environment | undefined, card: AsCard, mode: string, inches: number): { inches: number; either: boolean } {
+export function environmentInches(env: Environment | undefined, card: AsCard, mode: string, inches: number, spas: readonly string[] = []): { inches: number; either: boolean } {
   if (env === undefined || inches <= 0 || isAerospace(card.type)) return { inches, either: false };
-  let v = gravityInches(inches, env.gravity);
+  const pulled = gravityInches(inches, env.gravity);
+  let v = specialist(spas, "gravity") && pulled < inches ? Math.min(inches, pulled + 2) : pulled;
   const heatless = AS_UNIT_TYPES.find((t) => t.code === card.type)?.heat !== true;
-  if (env.temperature === "hot" && heatless && card.type !== "CI" && card.type !== "BA") v = Math.max(0, v - 2);
-  const { loss, most } = windLoss(env, card, mode);
+  if (env.temperature === "hot" && heatless && card.type !== "CI" && card.type !== "BA" && !specialist(spas, "temperature")) v = Math.max(0, v - 2);
+  const gusts = windLoss(env, card, mode);
+  const most = gusts.most;
+  const loss = specialist(spas, "wind") ? Math.max(0, gusts.loss - 2) : gusts.loss;
   if (loss > 0 && v - loss <= 0) return { inches: 2, either: true };
   return { inches: Math.min(v - loss, most ?? Number.POSITIVE_INFINITY), either: false };
 }

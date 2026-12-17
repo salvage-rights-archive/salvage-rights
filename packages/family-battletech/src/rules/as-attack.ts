@@ -21,7 +21,9 @@ import {
   type AsAttackFlag,
   type AsPhysicalType,
 } from "../data/alpha-strike";
-import { spaHas, spaRangeModifier, SPA_RANGE_CITE } from "./as-spa";
+import { quirkParts } from "./as-quirks";
+import type { QuirkAttack } from "./as-quirks";
+import { spaHas, spaRangeModifier, spaValue, SPA_RANGE_CITE } from "./as-spa";
 
 export type AttackerMove = "standstill" | "immobile" | "ground" | "jump" | "sprint";
 export type TargetMove = "standstill" | "ground" | "jump" | "immobile" | "dropped";
@@ -99,7 +101,13 @@ export interface AttackInput {
   extra?: readonly AttackPart[];
   /** Special pilot abilities (ASCE pp. 92-101, errata v7.02) that change the Target Number. */
   spas?: AttackSpas;
+  /** Design quirks of both units, by id in `AS_QUIRKS`, when the game plays with them (Alpha Strike Companion pp. 59-67). */
+  quirks?: { attacker?: readonly string[]; target?: readonly string[] };
 }
+
+/** The kind of attack a quirk sees: the range of a weapon attack (none at Horizon), or the sort of physical attack. */
+const quirkKind = (physical: AsPhysicalType | undefined, range: RangeId | null): QuirkAttack | undefined =>
+  physical === undefined ? (range === null || range === "H" ? undefined : range) : physical === "standard" ? "physical" : physical === "anti-mech" ? "anti-mech" : "other-physical";
 
 /** The pilot abilities and choices that bear on one attack's Target Number. */
 export interface AttackSpas {
@@ -191,7 +199,8 @@ export function targetNumber(input: AttackInput): AttackResult {
     if (range === null) return { total: 0, parts: [], range: null, blocked: { id: "out-of-range", cite: AS_RANGE_CITE } };
     const bracket = range === "H" ? { label: "Horizon", value: 8 } : AS_RANGE_BRACKETS.find((b) => b.id === range);
     const sniper = spaHas(mine, "sniper") && !flags.has("indirect") && !flags.has("artillery-attack") && spa?.usingIf !== true;
-    const master = spaHas(mine, "range-master") ? spa?.rangeMaster : undefined;
+    const band = spa?.rangeMaster ?? spaValue(mine, "range-master");
+    const master = spaHas(mine, "range-master") && (band === "M" || band === "L" || band === "E") ? band : undefined;
     parts.push(sniper || master !== undefined
       ? { id: "range", label: `${bracket?.label ?? "Range"} (Sniper or Range Master)`, value: spaRangeModifier(range, { sniper, rangeMaster: master }), cite: SPA_RANGE_CITE }
       : { id: "range", label: bracket?.label ?? "Range", value: bracket?.value ?? 0, cite: AS_RANGE_CITE });
@@ -238,14 +247,15 @@ export function targetNumber(input: AttackInput): AttackResult {
     parts.push(part(flag, AS_ATTACK_FLAGS[flag], AS_ATTACK_FLAGS[flag].value));
   }
 
-  if (spa) addSpaParts(parts, spa, flags, physical, input.targetType);
+  if (spa) addSpaParts(parts, spa, flags, physical, input.targetType, input.attackerType);
+  if (input.quirks) parts.push(...quirkParts(quirkKind(physical, range), input.quirks.attacker, input.quirks.target));
   for (const p of input.extra ?? []) if (p.value !== 0) parts.push({ ...p });
 
   return { total: parts.reduce((sum, p) => sum + p.value, 0), parts, range };
 }
 
 /** The Target Number terms the pilot abilities add (ASCE pp. 92-101, errata v7.02). */
-function addSpaParts(parts: AttackPart[], spa: AttackSpas, flags: ReadonlySet<AsAttackFlag>, physical: AsPhysicalType | undefined, targetType: string): void {
+function addSpaParts(parts: AttackPart[], spa: AttackSpas, flags: ReadonlySet<AsAttackFlag>, physical: AsPhysicalType | undefined, targetType: string, attackerType: string): void {
   const mine = spa.attacker;
   const theirs = spa.target;
   const add = (id: string, label: string, value: number, page: number) => { parts.push({ id, label, value, cite: asceCite(page) }); };
@@ -265,6 +275,9 @@ function addSpaParts(parts: AttackPart[], spa: AttackSpas, flags: ReadonlySet<As
     }
     if (spaHas(mine, "oblique-artilleryman") && flags.has("artillery-attack")) add("oblique-artilleryman", "Oblique Artilleryman", -1, 98);
   }
+  // Shaky Stick: an airborne unit is harder to hit from the ground (p. 99).
+  const aerospace = (type: string): boolean => ["AF", "CF", "SC", "DS", "DA"].includes(type);
+  if (spaHas(theirs, "shaky-stick") && !aerospace(attackerType) && (aerospace(targetType) || flags.has("target-vtol"))) add("shaky-stick", "Target has Shaky Stick", 1, 99);
   // The Terrain Masters: attacks on them take +1 while they stand in their terrain (pp. 100-101).
   const terrainMaster: Record<string, { id: string; label: string; page: number }> = {
     woods: { id: "terrain-master-forest-ranger", label: "Target is a Forest Ranger in woods or jungle", page: 100 },
