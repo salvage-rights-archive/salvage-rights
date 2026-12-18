@@ -1,0 +1,1647 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-gb" xml:lang="en-gb">
+<head>
+
+
+
+
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-language" content="en-gb" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="copyright" content="2000, 2002, 2005, 2007 phpBB Group" />
+<meta name="keywords" content="hola, todos, por, aclamaci, universal, bueno, sido, tyler, voy, explicar, segundo, spanish, dirty, trick, tabla, Battletech Mechwarrior Battlemech" />
+<meta name="description" content="hola a todos por aclamaci n universal bueno ha sido s lo tyler voy a explicar el segundo spanish dirty trick la tabla de impactos laterales para los que no me hayan le do con anterioridad ya est is tardando estos spanish dirty tricks son trucos b sicos en algunas " />
+<meta name="author" content="Darkawa" />
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" /><script type="text/javascript">window.NREUM||(NREUM={}),__nr_require=function(t,e,n){function r(n){if(!e[n]){var o=e[n]={exports:{}};t[n][0].call(o.exports,function(e){var o=t[n][1][e];return r(o||e)},o,o.exports)}return e[n].exports}if("function"==typeof __nr_require)return __nr_require;for(var o=0;o<n.length;o++)r(n[o]);return r}({1:[function(t,e,n){function r(){}function o(t,e,n){return function(){return i(t,[(new Date).getTime()].concat(u(arguments)),e?null:this,n),e?void 0:this}}var i=t("handle"),a=t(2),u=t(3),c=t("ee").get("tracer"),f=NREUM;"undefined"==typeof window.newrelic&&(newrelic=f);var s=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit"],p="api-",l=p+"ixn-";a(s,function(t,e){f[e]=o(p+e,!0,"api")}),f.addPageAction=o(p+"addPageAction",!0),e.exports=newrelic,f.interaction=function(){return(new r).get()};var d=r.prototype={createTracer:function(t,e){var n={},r=this,o="function"==typeof e;return i(l+"tracer",[Date.now(),t,n],r),function(){if(c.emit((o?"":"no-")+"fn-start",[Date.now(),r,o],n),o)try{return e.apply(this,arguments)}finally{c.emit("fn-end",[Date.now()],n)}}}};a("setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(t,e){d[e]=o(l+e)}),newrelic.noticeError=function(t){"string"==typeof t&&(t=new Error(t)),i("err",[t,(new Date).getTime()])}},{}],2:[function(t,e,n){function r(t,e){var n=[],r="",i=0;for(r in t)o.call(t,r)&&(n[i]=e(r,t[r]),i+=1);return n}var o=Object.prototype.hasOwnProperty;e.exports=r},{}],3:[function(t,e,n){function r(t,e,n){e||(e=0),"undefined"==typeof n&&(n=t?t.length:0);for(var r=-1,o=n-e||0,i=Array(o<0?0:o);++r<o;)i[r]=t[e+r];return i}e.exports=r},{}],ee:[function(t,e,n){function r(){}function o(t){function e(t){return t&&t instanceof r?t:t?u(t,a,i):i()}function n(n,r,o){t&&t(n,r,o);for(var i=e(o),a=l(n),u=a.length,c=0;c<u;c++)a[c].apply(i,r);var s=f[m[n]];return s&&s.push([w,n,r,i]),i}function p(t,e){g[t]=l(t).concat(e)}function l(t){return g[t]||[]}function d(t){return s[t]=s[t]||o(n)}function v(t,e){c(t,function(t,n){e=e||"feature",m[n]=e,e in f||(f[e]=[])})}var g={},m={},w={on:p,emit:n,get:d,listeners:l,context:e,buffer:v};return w}function i(){return new r}var a="nr@context",u=t("gos"),c=t(2),f={},s={},p=e.exports=o();p.backlog=f},{}],gos:[function(t,e,n){function r(t,e,n){if(o.call(t,e))return t[e];var r=n();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(t,e,{value:r,writable:!0,enumerable:!1}),r}catch(i){}return t[e]=r,r}var o=Object.prototype.hasOwnProperty;e.exports=r},{}],handle:[function(t,e,n){function r(t,e,n,r){o.buffer([t],r),o.emit(t,e,n)}var o=t("ee").get("handle");e.exports=r,r.ee=o},{}],id:[function(t,e,n){function r(t){var e=typeof t;return!t||"object"!==e&&"function"!==e?-1:t===window?0:a(t,i,function(){return o++})}var o=1,i="nr@id",a=t("gos");e.exports=r},{}],loader:[function(t,e,n){function r(){if(!h++){var t=y.info=NREUM.info,e=s.getElementsByTagName("script")[0];if(t&&t.licenseKey&&t.applicationID&&e){c(m,function(e,n){t[e]||(t[e]=n)});var n="https"===g.split(":")[0]||t.sslForHttp;y.proto=n?"https://":"http://",u("mark",["onload",a()],null,"api");var r=s.createElement("script");r.src=y.proto+t.agent,e.parentNode.insertBefore(r,e)}}}function o(){"complete"===s.readyState&&i()}function i(){u("mark",["domContent",a()],null,"api")}function a(){return(new Date).getTime()}var u=t("handle"),c=t(2),f=window,s=f.document,p="addEventListener",l="attachEvent",d=f.XMLHttpRequest,v=d&&d.prototype;NREUM.o={ST:setTimeout,CT:clearTimeout,XHR:d,REQ:f.Request,EV:f.Event,PR:f.Promise,MO:f.MutationObserver},t(1);var g=""+location,m={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-974.min.js"},w=d&&v&&v[p]&&!/CriOS/.test(navigator.userAgent),y=e.exports={offset:a(),origin:g,features:{},xhrWrappable:w};s[p]?(s[p]("DOMContentLoaded",i,!1),f[p]("load",r,!1)):(s[l]("onreadystatechange",o),f[l]("onload",r)),u("mark",["firstbyte",a()],null,"api");var h=0},{}]},{},["loader"]);</script>
+
+
+
+
+<link rel="stylesheet" href="/styles/prosilver/theme/thanks.css" type="text/css" />
+
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+
+<script type='text/javascript'> var googletag = googletag || {}; googletag.cmd = googletag.cmd || []; (function() { var gads = document.createElement('script'); gads.async = true; gads.type = 'text/javascript'; var useSSL = 'https:' == document.location.protocol; gads.src = (useSSL ? 'https:' : 'http:') +  '//www.googletagservices.com/tag/js/gpt.js'; var node = document.getElementsByTagName('script')[0]; node.parentNode.insertBefore(gads, node); })(); </script>  <script type='text/javascript'> googletag.cmd.push(function() { googletag.defineSlot('/1040985/2013-Freeforums-Afterpost-300x250', [300, 250], 'div-gpt-ad-1366217741896-0').addService(googletag.pubads()); googletag.defineSlot('/1040985/2013-Freeforums-Footer-728x90', [728, 90], 'div-gpt-ad-1366217741896-1').addService(googletag.pubads()); googletag.defineSlot('/1040985/2013-Freeforums-Header-728x90', [728, 90], 'div-gpt-ad-1366217741896-2').addService(googletag.pubads()); googletag.defineSlot('/1040985/2013-Freeforums-Header-Block1-300x250', [300, 250], 'div-gpt-ad-1366217741896-3').addService(googletag.pubads()); googletag.defineSlot('/1040985/2013-Freeforums-Header-Block2-300x250', [300, 250], 'div-gpt-ad-1366217741896-4').addService(googletag.pubads()); googletag.defineSlot('/1040985/2013-Freeforumsr-Pixel-1x1', [1, 1], 'div-gpt-ad-1366217741896-5').addService(googletag.pubads()); googletag.pubads().setTargeting('cid','17');
+googletag.pubads().setTargeting('ff_topsite','500');
+googletag.pubads().setTargeting('hostname','classicbattletech.freeforums.org');
+ googletag.pubads().enableAsyncRendering(); googletag.enableServices(); setInterval(function(){googletag.pubads().refresh();}, 65000); }); </script>
+
+
+		<style type="text/css">
+		<!--
+		.foot_link a {
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 10px;
+			color: #999;
+			text-decoration: underline;
+			font-weight: bold;
+			padding: 10px 10px 10px 10px;
+		}
+		
+		.foot_link a:hover {
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 10px;
+			color: #069;
+			text-decoration: underline;
+			font-weight: bold;
+			padding: 10px 10px 10px 10px;
+		}
+		
+		.foot_line {
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 10px;
+			color: #999;
+			font-weight: bold;
+			
+		}
+		
+		
+		.foot_text a {
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 10px;
+			color: #777;
+			margin-bottom: 15px;
+			text-decoration: none;
+			
+		}
+		
+		.foot_text a:hover {
+			text-decoration: underline;
+			
+			
+		}
+		
+		.foot_box {
+			margin: 0 auto; 
+			width: 700px; 
+			padding: 20px 40px;
+			
+		}
+		
+		.foot_logo {
+			margin: 0px 5px -7px 0px;
+		}
+		
+		.foot_cg {
+			margin: 0 auto; 
+			width: 275px;
+			margin-bottom: 10px;
+		}
+		
+		.foot_ff {
+			margin: 0 auto; 
+			width: 330px;
+			margin-bottom: 10px;
+			font-size:10px;
+			color: #666;
+			font-family:Arial, Helvetica, sans-serif
+		}
+		-->
+		</style>
+	
+
+<script type="text/javascript">
+
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-5870070-33']);
+  _gaq.push(['_setDomainName', '.freeforums.org']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+
+</script>
+
+<!-- cluster: m105 -->
+
+<title>ClassicBattletech.es &bull; Ver Tema - The Spanish Dirty Tricks 2: La tabla lateral y tú</title>
+<!-- // MOD : MSSTI RSS Feeds (V1.0.4) - Start--><!-- // MOD : MSSTI RSS Feeds (V1.0.4) - End --><link rel="alternate" type="application/atom+xml" title="Feed - ClassicBattletech.es" href="http://classicbattletech.freeforums.org/feed.php" /><link rel="alternate" type="application/atom+xml" title="Feed - All forums" href="http://classicbattletech.freeforums.org/feed.php?mode=forums" /><link rel="alternate" type="application/atom+xml" title="Feed - New Topics" href="http://classicbattletech.freeforums.org/feed.php?mode=topics" /><link rel="alternate" type="application/atom+xml" title="Feed - Active Topics" href="http://classicbattletech.freeforums.org/feed.php?mode=topics_active" /><link rel="alternate" type="application/atom+xml" title="Feed - Forum - Salón de oficiales" href="http://classicbattletech.freeforums.org/feed.php?f=22" /><link rel="alternate" type="application/atom+xml" title="Feed - Topic - The Spanish Dirty Tricks 2: La tabla lateral y tú" href="http://classicbattletech.freeforums.org/feed.php?f=22&amp;t=1058" />
+
+<link rel="stylesheet" href="http://www.cgstatic.com/freeforums.org//styles/skymiles_red/theme/stylesheet.css" type="text/css" />
+
+<script type="text/javascript">
+// <![CDATA[
+
+
+function popup(url, width, height, name)
+{
+	if (!name)
+	{
+		name = '_popup';
+	}
+
+	window.open(url.replace(/&amp;/g, '&'), name, 'height=' + height + ',resizable=yes,scrollbars=yes,width=' + width);
+	return false;
+}
+
+// www.phpBB-SEO.com SEO TOOLKIT BEGIN
+function jumpto() {
+
+                var page = prompt('Enter the page number you wish to go to:', '1');
+                var perpage = '';
+                var base_url = '';
+                var seo_delim_start = '-';
+                var seo_static_pagination = 'page';
+                var seo_ext_pagination = '.html';
+                if (page !== null && !isNaN(page) && page > 0) {
+                                var seo_page = (page - 1) * perpage;
+                                if ( base_url.indexOf('?') >= 0 ) {
+                                                document.location.href = base_url.replace(/&amp;/g, '&') + '&start=' + seo_page;
+                                } else if ( seo_page > 0 ) {
+                                                var seo_type1 = base_url.match(/\.[a-z0-9]+$/i);
+                                                if (seo_type1 !== null) {
+                                                                document.location.href = base_url.replace(/\.[a-z0-9]+$/i, '') + seo_delim_start + seo_page + seo_type1;
+                                                }
+                                                var seo_type2 = base_url.match(/\/$/);
+                                                if (seo_type2 !== null) {
+                                                                document.location.href = base_url + seo_static_pagination + seo_page + seo_ext_pagination;
+                                                }
+                                } else {
+                                                document.location.href = base_url;
+                                }
+                }
+
+}
+// www.phpBB-SEO.com SEO TOOLKIT END
+
+/**
+* Find a member
+*/
+function find_username(url)
+{
+	popup(url, 760, 570, '_usersearch');
+	return false;
+}
+
+/**
+* Mark/unmark checklist
+* id = ID of parent container, name = name prefix, state = state [true/false]
+*/
+function marklist(id, name, state)
+{
+	var parent = document.getElementById(id);
+	if (!parent)
+	{
+		eval('parent = document.' + id);
+	}
+
+	if (!parent)
+	{
+		return;
+	}
+
+	var rb = parent.getElementsByTagName('input');
+	
+	for (var r = 0; r < rb.length; r++)
+	{
+		if (rb[r].name.substr(0, name.length) == name)
+		{
+			rb[r].checked = state;
+		}
+	}
+}
+
+
+
+// ]]>
+</script>
+
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+
+	var reimg_maxWidth = 400, reimg_maxHeight = 400, reimg_relWidth = 0;
+	
+		var reimg_swapPortrait = true;
+	
+	var reimg_loadingImg = "/images/icon_reimg_loading.gif";
+	var reimg_loadingStyle = "width: 16px;height: 16px; background: url(/images/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+			var reimg_autoLink = true;
+		
+			var reimg_zoomImg = reimg_loadingImg;
+			var reimg_zoomStyle = "width: 20px; height: 20px; background: url(/images/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+			var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+		
+		var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+		var reimg_zoomTarget = "_litebox";
+	
+		
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+
+	<script type="text/javascript" src="/reimg/reimg.js"></script>
+
+	
+		<style type="text/css" media="screen, projection">
+		<!--
+			.tablebg .tablebg .postbody .reimg-zoom { display: none; }
+		-->
+		</style>
+	
+
+	<script type="text/javascript">
+	// <![CDATA[
+		/**
+		* Light box for resized images
+		*/
+	
+		var litebox_alt = "Zoom out";
+		
+			var reimg_zoomLevel = 100;
+		
+			var litebox_style = "cursor: pointer;"
+		
+			var litebox_closeImg = reimg_loadingImg;
+			var litebox_closeStyle = "width: 20px; height: 20px; background: url(/images/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+			var litebox_closeHover = reimg_zoomHover;
+			var litebox_closeAlt = litebox_alt;
+		
+		var litebox_rtl = false;
+	
+	// ]]>
+	</script>
+
+	
+		<script type="text/javascript" src="/reimg/litebox.js"></script>
+	
+</head>
+<body class="ltr">
+
+<a name="top"></a>
+
+ 
+	<div id="logodesc">
+		<table width="100%" cellspacing="0">
+		<tr>
+			 <td><a href="/index.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2"><img src="/download/file.php?logo=_site_logo_2011.gif" alt="" /></a></td> </tr>
+		<tr><td><br /><div id="menubar" >
+	 
+	 
+			<div id="menumade" align="left">
+			<ul>
+<li><a href="/portal.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2"><span>Portal</span></a></li><li><a  href="/ucp.php?mode=login&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"><span>Identificarse</span></a></li><li><a  href="/ucp.php?mode=register&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"> <span>Register</span></a></li>
+					
+			
+	           </ul></div>
+  
+   
+		
+ 
+ <div id="menumade" align="right">
+			<ul >
+<li><a href="/arcade.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2"><span>Arcade</span></a></li>
+<li><a href="/calendar.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2" title="Calendar"><span>Calendar</span></a></li>
+
+<li><a href="/new_chat.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2" title="Chat"><span>Chat</span></a></li>
+
+
+			<li><a href="/faq.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2"><span>FAQ</span></a></li>	
+			<li><a href="/search.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2"><span>Search</span></a></li>
+					
+			
+			</ul>		
+		</div>	
+		 
+		
+	 
+	 
+	</div>
+</td>	 
+		</tr>
+		
+		</table>
+	</div>
+ 
+	
+	<div id="wrap">
+
+ 	
+	<div id="main">
+	
+
+
+	<div id="datebar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="gensmall"></td>
+			<td class="gensmall" align="right">It is currently Mié Nov 30, 2016 1:56 am<br /></td>
+		</tr>
+		</table>
+	</div>
+	
+	<p class="searchbar" style="color:#CCCCCC;">
+		<span style="float: left;color:#FFFFFF;"><a style="color:#FFFFFF;" href="/search.php?search_id=unanswered&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">View unanswered posts</a> | <a style="color:#FFFFFF;" href="/search.php?search_id=active_topics&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">View active topics</a></span>
+		
+		 
+	</p>
+	
+ 
+<div id="wrapcentre">
+
+
+
+ <br clear="right" />
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="/index.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2">Board index</a> &#187; <a href="http://classicbattletech.freeforums.org/classicbattletech-f5.html">ClassicBattletech</a> &#187; <a href="http://classicbattletech.freeforums.org/salon-de-oficiales-f22.html">Salón de oficiales</a></p>
+			<p class="datetime"><a style="font-weight:bold;" href="/contact.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2">Contact Us</a> | All times are UTC + 1 hour [ <abbr title="Daylight Saving Time">DST</abbr> ]</p>
+		</td>
+	</tr>
+	</table>
+<br /><br />
+ 
+
+
+        
+            <center><!-- 2013-Freeforums-Header-728x90 --> <div id='div-gpt-ad-1366217741896-2' style='width:728px; height:90px;'> <script type='text/javascript'> googletag.cmd.push(function() { googletag.display('div-gpt-ad-1366217741896-2'); }); </script> </div></center>
+
+    
+      <br />
+        <div class="forumbg">
+            <div class="inner"><span class="corners-top"><span></span></span>
+            <table class="table1" cellspacing="1" style="width: 100%">
+                <thead>
+                    <tr>
+                    <th style="text-align:left;" colspan="2">Welcome</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="bg3">
+                        
+                            <td class="row1" width="304"><!-- 2013-Freeforums-Header-Block1-300x250 --> <div id='div-gpt-ad-1366217741896-3' style='width:300px; height:250px;'> <script type='text/javascript'> googletag.cmd.push(function() { googletag.display('div-gpt-ad-1366217741896-3'); }); </script> </div></td>
+                        
+                        <td style="text-align:left;vertical-align:top;">                        
+                        Bienvenido a <span style="font-weight: bold">ClassicBattletech.es</span><br />Estás accediendo como invitado con un acceso limitado a muchas funciones del foro. Registrandote en nuestra comunidad, podrás escribir en el foro y enviar mensajes privados con otros miembros, responder encuestas, subir contenidos y otras características especiales.
+                        
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+		<span class="corners-bottom"><span></span></span></div>
+        </div>
+      
+
+<div id="pageheader">
+	<h2><a class="titles" href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html">The Spanish Dirty Tricks 2: La tabla lateral y tú</a></h2>
+
+
+</div>
+
+<br clear="all" /><br />
+
+<div id="pagecontent">
+
+	<table width="100%" cellspacing="1">
+	<tr>
+		<td align="left" valign="middle" nowrap="nowrap">
+		<a href="/posting.php?mode=post&amp;f=22&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"><img src="./styles/skymiles_red/imageset/es/button_topic_new.gif" alt="Nuevo tema" title="Nuevo tema" /></a>&nbsp;<a href="/posting.php?mode=reply&amp;f=22&amp;t=1035&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"><img src="./styles/skymiles_red/imageset/es/button_topic_reply.gif" alt="Responder al tema" title="Responder al tema" /></a>
+		</td>
+		
+			<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Página <strong>1</strong> de <strong>1</strong><br /></td>
+			<td class="gensmall" nowrap="nowrap">&nbsp;[ 11 mensajes ]&nbsp;</td>
+			<td class="gensmall" width="100%" align="right" nowrap="nowrap"></td>
+		
+	</tr>
+	</table>
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat">
+			<table width="100%" cellspacing="0">
+			<tr>
+				<td class="nav" nowrap="nowrap">&nbsp;
+				<a href="http://classicbattletech.freeforums.org/viewtopic.php?f=22&amp;t=1035&amp;start=0&amp;&amp;view=print&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2" title="Imprimir vista">Imprimir vista</a>
+				</td>
+				<td class="nav" align="right" nowrap="nowrap"><a href="http://classicbattletech.freeforums.org/viewtopic.php?f=22&amp;t=1035&amp;view=previous&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">Tema previo</a> | <a href="http://classicbattletech.freeforums.org/viewtopic.php?f=22&amp;t=1035&amp;view=next&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">Siguiente tema</a>&nbsp;</td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+
+	</table>
+
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	
+		<tr>
+			<th>Author</th>
+			<th>Message</th>
+		</tr>
+	<tr class="row1">
+
+			<td align="center" valign="middle">
+				<a name="p8504"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8504.html#p8504"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Mié Ago 24, 2011 6:31 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_6.gif" width="93" height="99" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Jue Nov 15, 2007 10:19 pm<br /><b>Posts:</b> 2481<!-- [+] Karma MOD --><!-- [-] Karma MOD -->
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 17 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Hola a todos! Por aclamación universal (bueno, ha sido sólo Tyler <img src="./images/smilies/icon_lol.gif" alt=":lol:" title="Laughing" /> ) voy a explicar el segundo Spanish Dirty Trick, la tabla de impactos laterales. Para los que no me hayan leído con anterioridad (ya estáis tardando <img src="./images/smilies/icon_lol.gif" alt=":lol:" title="Laughing" /> ) estos Spanish Dirty Tricks son trucos básicos (en algunas ocasiones de perogrullo) pero que muchos jugadores no conocen... desde novatos a veteranos que no se lo habían planteado así, estos artículos muestran trucos sucios para vencer utilizando la inteligencia.<br /><br /> La tabla de impactos laterales es una desconocida amiga que nos está esperando para ayudarnos a ganar las batallas. Mucha gente se sorprende de eso, pero esconde una lógica aplastante. Pero necesita un poco de matemáticas para explicarlo. OJO ROLLO MATEMÁTICO. ALERTA. <img src="./images/smilies/SDicons_wheeliemaul.gif" alt=":WL:" title="Weelee" /> <br /><br />  La idea de las tablas laterales es que hacen mucho más probable el impacto en un lado que en otro (vaya, no os lo esperábais <img src="./images/smilies/icon_lol.gif" alt=":lol:" title="Laughing" /> ) y una de las formas en que eso se manifiesta es que hay un mayor porcentaje de impacto en brazos y piernas. En la tabla frontal la pierna derecha es impactada con un 5. Eso son 4 casos favorables (que el dado saque un 2 y un 3, que saque un 3 y un 2, que el dado saque un 1 y un 4 y que el dado saque un 4 y un 1). Y hay 36 casos posibles... lo que hace que 1 de cada 9 impactos vayan a la pierna derecha. <br /><br />   En cambio, en la tabla de impactos de la derecha la pierna es impactada con un 3 y con un 6. Eso son 9 casos favorables (que un dado saque un 1 y el otro un 2, que un dado saque un 2 y el otro un 1, que un dado saque un 1 y otro un 5, que un dado saque un 5 y otro un 1, que un dado saque un 2 y otro un 4, que un dado saque un 4 y otro un 2 y que los dos dados saquen un 3). Si habéis sobrevivido a este rollo de probabilidad de ESO pues veréis que son 9 casos favorables de 36 posibles. Anda, 1 de cada 4 impactos <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" />  <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" /> . <br /><br />  Algo parecido pasa con los brazos, que impactan con un 4 y con un 5 en la tabla lateral. Son 7 casos favorables de 36 posibles (casi un 20%). Algo más que en la tabla frontal, en la que impactan con un 3 y un 4, 5 casos favorables de 36 posibles (algo menos de un 15%). Se nota menos en los brazos, pero aún es una ganancia. <br /><br />  ¿Y este rollo a qué viene? Bueno... si es más fácil impactar en la pierna o en un brazo poniéndote en un lado eso tiene enormes aplicaciones destructivas. El Warhammer 6R, con 15 puntos de blindaje en las piernas, ha perdido piernas en incontables ocasiones gracias a este truquillo. Otro mech muy poderoso en teoría, el Cerberus... se termina convirtiendo en un mech con sólo 19 puntos de blindaje cubriendo el gauss que tiene en cada brazo. Algo parecido pasa con el Falconer en el brazo derecho....<br /><br />  Y eso sólo es el principio. Habéis notado que la tabla de impactos laterales aumenta notablemente el número probable de impactos en la pierna de ese lado. Pero hay un añadido que lo hace brutal.  <img src="./images/smilies/icon_exclaim.gif" alt=":!:" title="Exclamation" /> Los jugadores se quejan siempre de que la localización de los disparos es aleatoria y que hay mechs o jugadores que tienen suerte y terminan con el daño más concentrado y ganan el combate gracias a eso. <br /><br />  Bueno... hay un caso en el que los impactos siempre van a ir a una localización sin tener que tirar. Cuando das una patada por el flanco la patada siempre va a esa pierna (bueno, salvo que estés en desnivel, lo que puede ser peor para el objetivo). Los jugadores más avispados, los más veteranos o, simplemente, los que me han sufrido  <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" />  <img src="./images/smilies/icon_rolleyes.gif" alt=":roll:" title="Rolling Eyes" />  se darán cuenta que combinando la tabla de impactos laterales con el impacto seguro (si da la patada, claro) es relativamente fácil arrancar una pierna si te pones en el hexágono lateral, disparas y pateas. Hay una ventaja adicional, que el mech atacado no podrá patearte y tú sí. <br /><br />  La moraleja es muy clara... buscad los impactos laterales y el flanqueo. Vale, ya sé que no es tan fácil, pero si queréis concentrar el fuego de forma eficaz no hay nada mejor que disparar a distancia y luego ir a por el lado de la pierna o brazo más dañado desde el flanco. <br /><br />  Esa es una táctica que no siempre es sencilla de llevar a cabo. Un jugador veterano o uno que ya ha salido escaldado (he llegado a llevarme por delante una pierna de tres mechs en una única partida) se lo montará para poner difícil ese flanqueo. Pero bueno, eso ya coarta sus movimientos y, si tu ejército tiene ventaja de velocidad pues bueno, es la hora de repartir patadas <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" /> .<br /><br />  Existen dos cosas especiales adicionales que debería comentar... la primera es algo obvia. Los mechs con TSM tienen un incentivo especial para usar esta táctica... la posibilidad de concentrar el daño en una única localización, una pierna, hace que pocas veces yo use las hachas o espadas. Una patada en la pierna más dañada suele ser definitiva. El No Dachi, el Ti T'S'Ang y el Seraph Dominus deben tener esto siempre presente.<br /><br />  El punto interesante es algo más desconocido por una buena razón, los quads. Vamos a ver, los quads tienen piernas. Muchas piernas. Y gran parte de los impactos que sufren los quads los reciben en las piernas. En la tabla frontal reciben impactos con un 3, un 4, un 5 un 9, un 10 y un 11. Son 18 de 36 impactos. Hm... eso hace interesante y recomendable ponerse en cobertura parcial. <br /><br />  Vaya tongo no? Bueno... es algo obvio, pero se puede mejorar. Si a un quad es impactado en la tabla de impactos laterales las piernas (digoo.... la cobertura parcial) recibe daños con un 3, un 4, un 5, un 6, un 10 y un 11. 25 de 36 impactos van a las piernas.  Los quads rápidos (o los que se han puesto bien y pueden disparar a su objetivo cambiando de encaramiento para que los otros mechs le disparen en una tabla lateral) pueden forrarse con esta táctica defensiva. Repito. Forrarse <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" /> .<br /><br />  No me quiero ni imaginar en lo que puede hacer falta para derrotar un Xanthos (el que salta 5 y tiene todo el blindaje) que ha saltado en una cobertura parcial y está de lado. Y luego dicen que los quads no molan <img src="./images/smilies/icon_lol.gif" alt=":lol:" title="Laughing" />  <img src="./images/smilies/icon_lol.gif" alt=":lol:" title="Laughing" /> .<br /><br />  Pues eso, espero que este truco sucio os sirva de ayuda. Próximamente el tercer truco sucio, “the Chiki Chiki Dance” o como hacer que tu mech ligero sea todavía más odioso   <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" />  <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" /> .</div>
+
+					
+						<span class="postbody"><br />_________________<br /><img src="http://i1184.photobucket.com/albums/z335/HikageMaru/Battletech/GoliathScorpion-Imperial.png" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="http://i250.photobucket.com/albums/gg271/pompeyowolf/banner346.jpg" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Imperialista Davion sin complejos.</span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=6"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   <table class="tablebg" width="100%" cellspacing="1">
+		<tr class="row2">
+
+			<td align="center" valign="middle">
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+					<td class="gensmall" width="100%">&nbsp;</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+				<tr>
+					<td align="center"></td>
+				</tr>
+				</table>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+                    
+						<div class="postbody"><!-- 2013-Freeforums-Afterpost-300x250 --> <div id='div-gpt-ad-1366217741896-0' style='width:300px; height:250px;'> <script type='text/javascript'> googletag.cmd.push(function() { googletag.display('div-gpt-ad-1366217741896-0'); }); </script> </div></div>
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+	
+	<tr>
+		<td class="blue" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+
+			<td align="center" valign="middle">
+				<a name="p8505"></a>
+				<b class="postauthor" style="color: #AA0000">Darkawa</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8505.html#p8505"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Mié Ago 24, 2011 8:54 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">Site Admin</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_2.png" width="100" height="134" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Vie Ago 31, 2007 11:37 pm<br /><b>Posts:</b> 2273<!-- [+] Karma MOD --><!-- [-] Karma MOD --><br /><b>Location:</b> Sant Boi de Llobregat
+						<br /><b>Has&nbsp;thanked:</b> 13 time
+						<br /><b>Have&nbsp;thanks:</b> 9 time
+					<br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=2&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">1</a>
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Lo de los Quads en cobertura parcial no lo acabo de tener claro. Si los mechs de cutro piernas no pueden girar torso (pág. 98 del Total Warfare, último párrafo) ¿para qué le sirve dar el lateral a las unidades enemigas? para poder impactar a alguien debe de tenerlo en el arco frontal, a no ser que se centre en una sola unidad y dé los laterales al resto de unidades (algo harto improbable). De todas formas, un mech cuadrupedo en cobertura parcial sigue siendo una bastardez.<br />Otro punto a tener en cuenta a la hora de tener en cuenta la orientación de las miniaturas es fijarse en los arcos de tiro, aunque ese punto creo que puede que tenga su própio capítulo en esta colección de fascículos, solo comentar que, en distancias cortas, un mech de cuatro piernas puede ser prácitcamente inofensivo en el caso de que pierda la iniciativa.</div>
+
+					
+						<span class="postbody"><br />_________________<br /><table width="100%"><tr><td style="vertical-align: top; width:50%; padding-right:10px;"><div align="center">
+<table width="160" height="132" border="0" cellpadding="0" cellspacing="0" style="text-align: center;">
+<tr>
+<td background="./images/playerbbcodes.png" width="160" height="132"><object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/0zmwUEpIcbs&amp;list=UUObPe4mltN-Aoe9m5nCrVLA&amp;index=1&rel=en&fs=1&color1=0x234900&color2=0xd4d4d4"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/0zmwUEpIcbs&amp;list=UUObPe4mltN-Aoe9m5nCrVLA&amp;index=1&rel=en&fs=1&color1=0x234900&color2=0xd4d4d4" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="160" height="132"></embed></object></td>
+</tr>
+</table>
+</div></td><td style="vertical-align: top; width:50%; padding-left:10px;">No se vive celebrando victorias, sino superando derrotas.<br /><span style="font-style: italic">Ernesto &quot;Che&quot; Guevara</span><br /><span style="font-size: 80%; line-height: normal">Hoy me he levantado revolucionario</span></td></tr></table></span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=2"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+
+			<td align="center" valign="middle">
+				<a name="p8506"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8506.html#p8506"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Jue Ago 25, 2011 12:27 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_6.gif" width="93" height="99" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Jue Nov 15, 2007 10:19 pm<br /><b>Posts:</b> 2481<!-- [+] Karma MOD --><!-- [-] Karma MOD -->
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 17 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Buen análisis, Darkawa. El tongo de los quads es más algo defensivo, especialmente para quads que saltan, que algo ofensivo. El truco es usar un quad de apoyo. Tienes el mech girado de manera que le puedes disparar a una mitad del campo de batalla. La otra mitad del campo de batalla, preferiblemente donde están los que le pueden hacer más daño, queda en cobertura parcial y tienes el tongo. Es un poco complejo y necesita de la &quot;colaboración&quot; del enemigo.</div>
+
+					
+						<span class="postbody"><br />_________________<br /><img src="http://i1184.photobucket.com/albums/z335/HikageMaru/Battletech/GoliathScorpion-Imperial.png" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="http://i250.photobucket.com/albums/gg271/pompeyowolf/banner346.jpg" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Imperialista Davion sin complejos.</span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=6"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+
+			<td align="center" valign="middle">
+				<a name="p8507"></a>
+				<b class="postauthor" style="color: #AA0000">Darkawa</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8507.html#p8507"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Jue Ago 25, 2011 12:57 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">Site Admin</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_2.png" width="100" height="134" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Vie Ago 31, 2007 11:37 pm<br /><b>Posts:</b> 2273<!-- [+] Karma MOD --><!-- [-] Karma MOD --><br /><b>Location:</b> Sant Boi de Llobregat
+						<br /><b>Has&nbsp;thanked:</b> 13 time
+						<br /><b>Have&nbsp;thanks:</b> 9 time
+					<br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=2&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">1</a>
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Hombre... no veo una decisión muy sabia rodearse de enemigos a los que no puedes responder, más que nada porque al siguiente turno lo tienes crudo como pierdas la iniciativa, como medida aislada para un solo turno puede estar bien pero no es una medida que se pueda repetir dos turnos seguidos.</div>
+
+					
+						<span class="postbody"><br />_________________<br /><table width="100%"><tr><td style="vertical-align: top; width:50%; padding-right:10px;"><div align="center">
+<table width="160" height="132" border="0" cellpadding="0" cellspacing="0" style="text-align: center;">
+<tr>
+<td background="./images/playerbbcodes.png" width="160" height="132"><object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/0zmwUEpIcbs&amp;list=UUObPe4mltN-Aoe9m5nCrVLA&amp;index=1&rel=en&fs=1&color1=0x234900&color2=0xd4d4d4"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/0zmwUEpIcbs&amp;list=UUObPe4mltN-Aoe9m5nCrVLA&amp;index=1&rel=en&fs=1&color1=0x234900&color2=0xd4d4d4" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="160" height="132"></embed></object></td>
+</tr>
+</table>
+</div></td><td style="vertical-align: top; width:50%; padding-left:10px;">No se vive celebrando victorias, sino superando derrotas.<br /><span style="font-style: italic">Ernesto &quot;Che&quot; Guevara</span><br /><span style="font-size: 80%; line-height: normal">Hoy me he levantado revolucionario</span></td></tr></table></span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=2"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+
+			<td align="center" valign="middle">
+				<a name="p8508"></a>
+				<b class="postauthor">xanton</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8508.html#p8508"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Jue Ago 25, 2011 9:45 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">Loki</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_5.jpg" width="174" height="177" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Mié Oct 24, 2007 9:45 am<br /><b>Posts:</b> 598<!-- [+] Karma MOD --><!-- [-] Karma MOD --><br /><b>Location:</b> Tharkard
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 1 time
+					<br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=5&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">1</a>
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Meterte en un combate a cara de perro con un quad suele ser una mala idea, pero lo que comenta G&amp;D sólo es para poder maximizar la covertura parcial, cuando tenemos un quad dando soporte de fuego.<br /><br />Gran aporte, tengo que reconocer que parte de lo que comentas no no conocía.<br /><br /> <img src="./images/smilies/shin_mazinguer.gif" alt=":SMZ:" title="Shin Mazinger" /></div>
+
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=5"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+
+			<td align="center" valign="middle">
+				<a name="p8509"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8509.html#p8509"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Jue Ago 25, 2011 11:13 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_6.gif" width="93" height="99" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Jue Nov 15, 2007 10:19 pm<br /><b>Posts:</b> 2481<!-- [+] Karma MOD --><!-- [-] Karma MOD -->
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 17 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody"><div class="quotetitle">Darkawa escribió:</div><div class="quotecontent">Hombre... no veo una decisión muy sabia rodearse de enemigos a los que no puedes responder, más que nada porque al siguiente turno lo tienes crudo como pierdas la iniciativa, como medida aislada para un solo turno puede estar bien pero no es una medida que se pueda repetir dos turnos seguidos.</div><br /><br />No es una decisión demasiado sabia, pero si estás lo suficientemente lejos y tu quad de soporte (como el Thunder Stallion) puede acertar a uno que está en un flanco y dar el flanco él mismo a sus compañeros que vengan por otro flanco. <br /><br />El otro caso en el que eso pasa es cuando tienes que estar cerca y tus armas no son lo importante. El White Flame y el Blue Flame de WOB son un caso muy interesante. Antes de que lo erratearan el C3i necesitaba línea de visión y exponerse a mucho tiro... ahora ya no es necesaria la línea de visión... pero a veces no hay más remedio que encomendarse a Blake, saltar en cobertura y poner el flanco para que no te dejen como un colador.</div>
+
+					
+						<span class="postbody"><br />_________________<br /><img src="http://i1184.photobucket.com/albums/z335/HikageMaru/Battletech/GoliathScorpion-Imperial.png" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="http://i250.photobucket.com/albums/gg271/pompeyowolf/banner346.jpg" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Imperialista Davion sin complejos.</span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=6"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+
+			<td align="center" valign="middle">
+				<a name="p8510"></a>
+				<b class="postauthor">Tyler</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8510.html#p8510"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Vie Ago 26, 2011 2:55 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">Elite</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_128.png" width="209" height="300" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Vie Nov 20, 2009 2:53 pm<br /><b>Posts:</b> 242<!-- [+] Karma MOD --><!-- [-] Karma MOD --><br /><b>Location:</b> La isla del infierno
+						<br /><b>Has&nbsp;thanked:</b> 0 time
+						<br /><b>Have&nbsp;thanks:</b> 3 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody"><div class="quotetitle">God and Davion escribió:</div><div class="quotecontent">Antes de que lo erratearan el C3i necesitaba línea de visión y exponerse a mucho tiro... ahora ya no es necesaria la línea de visión...</div><br /><br />Explíque bien eso que me acaba de dar hasta un escalofrío...</div>
+
+					
+						<span class="postbody"><br />_________________<br /><img src="http://i37.photobucket.com/albums/e62/GrungeVibe/dracbar.gif" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><img src="http://i37.photobucket.com/albums/e62/GrungeVibe/novacatbar.gif" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=128"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+
+			<td align="center" valign="middle">
+				<a name="p8511"></a>
+				<b class="postauthor">xanton</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8511.html#p8511"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Vie Ago 26, 2011 8:53 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">Loki</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_5.jpg" width="174" height="177" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Mié Oct 24, 2007 9:45 am<br /><b>Posts:</b> 598<!-- [+] Karma MOD --><!-- [-] Karma MOD --><br /><b>Location:</b> Tharkard
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 1 time
+					<br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=5&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2">1</a>
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Esta bien claro, ahora para usar la red c3 la unidad marcadora de las distáncia NO necesita tener linea de visión con la unidad enemiga para que el resto de unidades puedan disparar a placer contra el enemigo.<br />Te puede gustar o no pero otro motivo más para decir ... &quot;No sin mi guardian&quot;</div>
+
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=5"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+
+			<td align="center" valign="middle">
+				<a name="p8512"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8512.html#p8512"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Vie Ago 26, 2011 11:48 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_6.gif" width="93" height="99" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Jue Nov 15, 2007 10:19 pm<br /><b>Posts:</b> 2481<!-- [+] Karma MOD --><!-- [-] Karma MOD -->
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 17 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Pues sí, Tyler, lo erratearon.... ahora la red C3 (ninguna de las 3) no necesita línea de visión para operar. El trabajo de los marcadores de red C3 se ha vuelto algo menos peligroso. Sí, es una pasada y puede llevar a tongos... eso sí, hacer una red C3 efectiva es MUY caro y casi nunca vale la pena. Por eso lo han inflado.</div>
+
+					
+						<span class="postbody"><br />_________________<br /><img src="http://i1184.photobucket.com/albums/z335/HikageMaru/Battletech/GoliathScorpion-Imperial.png" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="http://i250.photobucket.com/albums/gg271/pompeyowolf/banner346.jpg" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Imperialista Davion sin complejos.</span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=6"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+
+			<td align="center" valign="middle">
+				<a name="p8513"></a>
+				<b class="postauthor">SAO</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8513.html#p8513"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Vie Ago 26, 2011 2:57 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">Elite</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_139.jpg" width="221" height="273" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Lun Mar 29, 2010 2:16 pm<br /><b>Posts:</b> 710<!-- [+] Karma MOD --><!-- [-] Karma MOD --><br /><b>Location:</b> EspacioPuerto de La Cruz
+						<br /><b>Has&nbsp;thanked:</b> 0 time
+						<br /><b>Have&nbsp;thanks:</b> 1 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Jojojo las matematicas dan dolor de juanetes,  <img src="./images/smilies/icon_wink.gif" alt=":wink:" title="Wink" /> <br /><br />Buff me veo a los kuritanos y palabristas con otros ojos con el c3  <img src="./images/smilies/icon_confused.gif" alt=":?" title="Confused" /></div>
+
+					
+						<span class="postbody"><br />_________________<br />Desconecto la eyeccion automatica.<br /><a href="http://img163.imageshack.us/i/firmawk.png/" class="postlink" rel="nofollow" onclick="this.target='_blank';"><img src="http://img163.imageshack.us/img163/5419/firmawk.png" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></a></span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=139"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+
+			<td align="center" valign="middle">
+				<a name="p8590"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+				
+					<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: The Spanish Dirty Tricks 2: La tabla lateral y tú</div><div style="float: right;"><a href="http://classicbattletech.freeforums.org/post8590.html#p8590"><img src="./styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Nota" title="Nota" /></a><b>Posted:</b> Vie Sep 02, 2011 9:30 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+			
+				<tr>
+					<td><img src="./styles/skymiles_red/imageset/es/icon_user_offline.gif" alt="Desconectado" title="Desconectado" /></td>
+				</tr>
+			
+				<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+			
+				<tr>
+					<td><img src="http://www.cgstatic.com/freeforums.org/v3-readwrite/111000/classicbattletech/avatars/E2tYLqDKMk2vQfMngeVcjNggzGHkREhC_6.gif" width="93" height="99" alt="Avatar de Usuario" /></td>
+				</tr>
+			
+				</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Jue Nov 15, 2007 10:19 pm<br /><b>Posts:</b> 2481<!-- [+] Karma MOD --><!-- [-] Karma MOD -->
+						<br /><b>Has&nbsp;thanked:</b> 1 time
+						<br /><b>Have&nbsp;thanks:</b> 17 time
+					
+				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+
+						<div class="postbody">Bueenoo... pues hoy he podido vencer una partida gracias a este truco sucio... es que es sencillo... das un par de toques en una pierna y te pones a buscar el flanco.. un par de iniciativas ganadas y  <img src="./images/smilies/SDicons_wheeliemaul.gif" alt=":WL:" title="Weelee" />  hala... una pierna menos <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" />  <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" />  <img src="./images/smilies/icon_twisted.gif" alt=":twisted:" title="Twisted Evil" /></div>
+
+					
+						<span class="postbody"><br />_________________<br /><img src="http://i1184.photobucket.com/albums/z335/HikageMaru/Battletech/GoliathScorpion-Imperial.png" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="http://i250.photobucket.com/albums/gg271/pompeyowolf/banner346.jpg" alt="Imagen" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Imperialista Davion sin complejos.</span>
+					<br clear="all" /><br />
+
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+							
+							</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/memberlist.php?mode=viewprofile&u=6"><img src="./styles/skymiles_red/imageset/es/icon_user_profile.gif" alt="Perfil" title="Perfil" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+	
+		</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+
+   
+	<table width="100%" cellspacing="1" class="tablebg">
+	<tr align="center">
+		<td class="cat"><form name="viewtopic" method="post" action="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html"><span class="gensmall">Display posts from previous:</span> <select name="st" id="st"><option value="0" selected="selected">Todos los mensajes</option><option value="1">1 día</option><option value="7">7 días</option><option value="14">2 semanas</option><option value="30">1 mes</option><option value="90">3 meses</option><option value="180">6 meses</option><option value="365">1 año</option></select>&nbsp;<span class="gensmall">Sort by</span> <select name="sk" id="sk"><option value="a">Autor</option><option value="t" selected="selected">Fecha publicación</option><option value="s">Asunto</option></select> <select name="sd" id="sd"><option value="a" selected="selected">Ascendente</option><option value="d">Descendente</option></select>&nbsp;<input class="btnlite" type="submit" value="Go" name="sort" /></form></td>
+	</tr>
+	</table>
+<div style="margin: 12px;"><script type="text/javascript" src="http://w.sharethis.com/widget/?tabs=web%2Cpost%2Cemail&amp;charset=utf-8&amp;style=rotate&amp;publisher=a8e92e69-614d-45dc-b340-f037d1ba58a4"></script></div>
+	
+
+	<table width="100%" cellspacing="1">
+	<tr>
+		<td align="left" valign="middle" nowrap="nowrap">
+		<a href="/posting.php?mode=post&amp;f=22&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"><img src="./styles/skymiles_red/imageset/es/button_topic_new.gif" alt="Nuevo tema" title="Nuevo tema" /></a>&nbsp;<a href="/posting.php?mode=reply&amp;f=22&amp;t=1035&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"><img src="./styles/skymiles_red/imageset/es/button_topic_reply.gif" alt="Responder al tema" title="Responder al tema" /></a>
+		</td>
+		
+			<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Página <strong>1</strong> de <strong>1</strong><br /></td>
+			<td class="gensmall" nowrap="nowrap">&nbsp;[ 11 mensajes ]&nbsp;</td>
+			<td class="gensmall" width="100%" align="right" nowrap="nowrap"></td>
+		
+	</tr>
+	</table>
+
+</div>
+
+<div id="pagefooter"></div>
+
+<br clear="all" />
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="/index.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2">Board index</a> &#187; <a href="http://classicbattletech.freeforums.org/classicbattletech-f5.html">ClassicBattletech</a> &#187; <a href="http://classicbattletech.freeforums.org/salon-de-oficiales-f22.html">Salón de oficiales</a></p>
+			<p class="datetime"><a style="font-weight:bold;" href="/contact.php?sid=b525219c7ff0a7f7a05c6fb19330d6b2">Contact Us</a> | All times are UTC + 1 hour [ <abbr title="Daylight Saving Time">DST</abbr> ]</p>
+		</td>
+	</tr>
+	</table>
+	<br clear="all" />
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat"><h4>Who is online</h4></td>
+	</tr>
+	<tr>
+		<td class="row1"><p class="gensmall">Usuarios navegando por este Foro: No hay usuarios registrados visitando el Foro y 1 invitado</p></td>
+	</tr>
+	</table>
+
+
+<br clear="all" />
+
+<table width="100%" cellspacing="1">
+<tr>
+	<td width="40%" valign="top" nowrap="nowrap" align="left"></td>
+	<td align="right" valign="top" nowrap="nowrap"><span class="gensmall"><strong>No puede</strong> abrir nuevos temas en este Foro<br /><strong>No puede</strong> responder a temas en este Foro<br /><strong>No puede</strong> editar sus mensajes en este Foro<br /><strong>No puede</strong> borrar sus mensajes en este Foro<br /><strong>No puede</strong> enviar adjuntos en este Foro<br /></span></td>
+</tr>
+</table>
+
+<br clear="all" />
+
+<table width="100%" cellspacing="0">
+<tr>
+	<td><form method="post" name="search" action="/search.php?t=1035&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2"><span class="gensmall">Search for:</span> <input class="post" type="text" name="keywords" size="20" /> <input class="btnlite" type="submit" value="Go" /></form></td>
+	<td align="right">
+	<form method="post" name="jumpbox" action="http://classicbattletech.freeforums.org/viewforum.php" onsubmit="if(document.jumpbox.f.value == -1){return false;}">
+
+	<table cellspacing="0" cellpadding="0" border="0">
+	<tr>
+		<td nowrap="nowrap"><span class="gensmall">Jump to:</span>&nbsp;<select name="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+
+		
+			<option value="-1">Select a forum</option>
+		<option value="-1">------------------</option>
+			<option value="5">ClassicBattletech</option>
+		
+			<option value="24">&nbsp; &nbsp;Noticias</option>
+		
+			<option value="1">&nbsp; &nbsp;Discusión general</option>
+		
+			<option value="2">&nbsp; &nbsp;Presentaciones</option>
+		
+			<option value="50">&nbsp; &nbsp;Partidas Quedadas y Torneos</option>
+		
+			<option value="3">&nbsp; &nbsp;Mundo Battletech</option>
+		
+			<option value="15">&nbsp; &nbsp;Reglamento</option>
+		
+			<option value="22" selected="selected">&nbsp; &nbsp;Salón de oficiales</option>
+		
+			<option value="23">&nbsp; &nbsp;Consultorio</option>
+		
+			<option value="25">Workshop</option>
+		
+			<option value="16">&nbsp; &nbsp;Taller de pintura</option>
+		
+			<option value="26">&nbsp; &nbsp;Arsenal</option>
+		
+			<option value="27">&nbsp; &nbsp;Programas</option>
+		
+			<option value="42">&nbsp; &nbsp;TRO 2011</option>
+		
+			<option value="44">&nbsp; &nbsp;&nbsp; &nbsp;Vehiculos Esfera Interior</option>
+		
+			<option value="43">&nbsp; &nbsp;&nbsp; &nbsp;Mechs Esfera Interior</option>
+		
+			<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;Vehículos de los clanes</option>
+		
+			<option value="46">&nbsp; &nbsp;&nbsp; &nbsp;Mechs de los clanes</option>
+		
+			<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Otras unidades</option>
+		
+			<option value="49">&nbsp; &nbsp;TRO 2012</option>
+		
+			<option value="37">Roleos y partidas</option>
+		
+			<option value="48">&nbsp; &nbsp;Donde jugar</option>
+		
+			<option value="38">&nbsp; &nbsp;Propuestas</option>
+		
+			<option value="39">&nbsp; &nbsp;Tambores de Guerra</option>
+		
+			<option value="40">&nbsp; &nbsp;Liga NBT</option>
+		
+			<option value="6">Off Topics</option>
+		
+			<option value="4">&nbsp; &nbsp;Juegos</option>
+		
+			<option value="18">&nbsp; &nbsp;Moe's bar</option>
+		
+			<option value="8">&nbsp; &nbsp;Videos</option>
+		
+			<option value="19">&nbsp; &nbsp;El zoco persa</option>
+		
+
+		</select>&nbsp;<input class="btnlite" type="submit" value="Go" /></td>
+	</tr>
+	</table>
+
+	</form>
+</td>
+</tr>
+</table>
+
+<div class="mobile-style-switch mobile-style-switch-footer" style="padding: 5px; text-align: center;"><a href="http://classicbattletech.freeforums.org/the-spanish-dirty-tricks-2-la-tabla-lateral-y-tu-t1035.html?mobile=mobile">Switch to mobile style</a></div><img src="/cron.php?cron_type=tidy_warnings&amp;sid=b525219c7ff0a7f7a05c6fb19330d6b2" width="1" height="1" alt="cron" />
+</div>
+<center><!-- 2013-Freeforums-Footer-728x90 --> <div id='div-gpt-ad-1366217741896-1' style='width:728px; height:90px;'> <script type='text/javascript'> googletag.cmd.push(function() { googletag.display('div-gpt-ad-1366217741896-1'); }); </script> </div></center>
+<!--
+	We request you retain the full copyright notice below including the link to www.phpbb.com.
+	This not only gives respect to the large amount of time given freely by the developers
+	but also helps build interest, traffic and use of phpBB3. If you (honestly) cannot retain
+	the full copyright we ask you at least leave in place the "Powered by phpBB" line, with
+	"phpBB" linked to www.phpbb.com. If you refuse to include even this then support on our
+	forums may be affected.
+
+	The phpBB Group : 2006
+//-->
+
+      <center><div class="copyright"><!-- Powered by <a href="http://www.phpbb.com/">phpBB</a> &copy; 2000, 2002, 2005, 2007 phpBB Group --><br />
+	<div class="foot_box">
+	<!-- Exelate -->
+	<script type="text/javascript">
+	    var xl8_script = document.createElement("script");
+	    xl8_script.src = "http://loadus.exelator.com/load/?p=292&j=d&g=004&c=&ctg=&subctg=&kw=&gd=&ag=";
+	    xl8_script.type = "text/javascript";
+	    xl8_script.async = true;
+	    document.body.appendChild(xl8_script);
+	</script>
+
+	    <script type="text/javascript">
+    var infolinks_pid = 226231;
+    var infolinks_wsid = 0;
+    </script>
+    <script type="text/javascript" src="http://resources.infolinks.com/js/infolinks_main.js"></script>
+        
+	<div class="foot_ff">
+	Hosted by &copy; 2016 FreeForums.org <span class="foot_line">|</span> <a style="color:#069" href="http://www.freeforums.org"><strong>Create a free forum</strong></a> <span class="foot_line">|</span> Powered by <a style="color: #666;" href="http://phpbb.com">phpBB</a></div>
+	
+	<div class="foot_cg">
+	<a href="http://www.crowdgather.com"><img src="/images/logo_icon.jpg" alt="CrowdGather" width="23" height="23" border="0" class="foot_logo" /></a>
+	
+	<span class="foot_text"> <a href="http://www.crowdgather.com">A Member of the Crowdgather Forum Community</a></span></div>
+	
+	<span class="foot_link"><a href="http://www.freeforums.org/about.php">About FreeForums</a></span> 
+	
+	<span class="foot_line">|</span>
+	
+	<span class="foot_link"><a href="http://www.crowdgather.com/legal">Legal</a></span> 
+	
+	<span class="foot_line">|</span> 
+	
+	<span class="foot_link"><a href="http://www.crowdgather.com/advertisers">Advertise Here</a></span> 
+	
+	<span class="foot_line">|</span> 
+	
+	<span class="foot_link"><a href="http://www.crowdgather.com/investors">Investors</a></span> 
+	
+	<span class="foot_line">|</span> <span class="foot_link"><a href="http://www.freeforums.org/contact.php">Contact&nbsp;FreeForums.org</a></span>
+	
+	</div><div align="center"><a href="http://www.freeforums.org/support.php">Report Violation</a></div></span>
+            
+      </div></center>
+</div>
+</div>
+<!-- INFOLINKS OFF -->
+<!-- Start of StatCounter Code -->
+<script type="text/javascript" language="javascript"> var sc_project=2226909; var sc_invisible=1; var sc_partition=20; var sc_security="ca7992a9"; var sc_remove_link=1; </script>
+
+<script type="text/javascript" language="javascript" src="http://www.statcounter.com/counter/counter.js"></script><noscript><img [^] src="http://c21.statcounter.com/counter.php?sc_project=2226909&java=0&security=ca7992a9&invisible=1" [^] alt="web stats" border="0"> </noscript>
+<!-- End of StatCounter Code -->
+
+<!-- Start of Forum StatCounter Code -->
+<script type="text/javascript">
+var sc_project=5000638;
+var sc_invisible=0;
+var sc_partition=49;
+var sc_security="8f3b1cb6";
+</script>
+<script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+<noscript><div class="statcounter">
+<a class="statcounter" href="http://www.statcounter.com/"><img class="statcounter" src="http://c.statcounter.com/5000638/0/8f3b1cb6/0/" alt="web analytics" /></a>
+</div></noscript>
+<!-- End of Forum StatCounter Code -->
+
+<script type="text/javascript">
+var vglnk = { api_url: '//api.viglink.com/api', key: '354d60520f2c76c930c5c04f9ab39ae3' }; 
+(function(d, t) { var s = d.createElement(t); s.type = 'text/javascript'; s.async = true; s.src = ('https:' == document.location.protocol ? vglnk.api_url : '//cdn.viglink.com/api') + '/vglnk.js'; var r = d.getElementsByTagName(t)[0]; r.parentNode.insertBefore(s, r); }(document, 'script'));
+ </script>
+<!-- Start Quantcast tag -->
+<script type="text/javascript">
+_qoptions={
+qacct:"p-daqS9FCDnq2O2"
+};
+</script>
+<script type="text/javascript" src="http://edge.quantserve.com/quant.js"></script>
+<noscript>
+</noscript>
+<!-- End Quantcast tag -->
+<a href="http://www.freeforums.org/scabrouswispy.php"><span style="display: none;">suspicion-preferred</span></a>
+<img src="http://cms-pixel.crowdreport.com/urlqueue/?pubID=1006&URL=http://classicbattletech.freeforums.org%2Fviewtopic.php%3Ff%3D22%26t%3D1058%26view%3Dprevious&divID=wrap" alt="" width="0" height="0" border="0" />
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"882e95477d","applicationID":"5696595","transactionName":"bwdSN0oHVkFTBUxcXlZNZRFRSU5bVxFMWkFRAR4TUBY=","queueTime":0,"applicationTime":365,"atts":"Q0BRQQIdRU8=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+ 
+</html>

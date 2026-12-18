@@ -1,0 +1,404 @@
+SOURCE: http://classicbattletech.freeforums.org/viewtopic.php?f=22&t=1058&view=previous
+WAYBACK CAPTURE: 20161129235647
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_the_spanish_dirty_tricks_2_la_tabla_lateral_y_tu_20261218.html
+TITLE: ClassicBattletech.es » Ver Tema - The Spanish Dirty Tricks 2: La tabla lateral y tú
+
+|
+Portal
+Identificarse
+Register
+Arcade
+Calendar
+Chat
+FAQ
+Search
+|
+|
+It is currently Mié Nov 30, 2016 1:56 am
+|
+View unanswered posts | View active topics
+Board index » ClassicBattletech » Salón de oficiales
+Contact Us | All times are UTC + 1 hour [ DST ]
+|
+Welcome |
+|
+Bienvenido a ClassicBattletech.es
+Estás accediendo como invitado con un acceso limitado a muchas funciones del foro. Registrandote en nuestra comunidad, podrás escribir en el foro y enviar mensajes privados con otros miembros, responder encuestas, subir contenidos y otras características especiales.
+|
+The Spanish Dirty Tricks 2: La tabla lateral y tú
+|
+Página 1 de 1
+|
+[ 11 mensajes ]  |
+|
+Imprimir vista
+|
+Tema previo | Siguiente tema   |
+|
+Author |
+Message |
+God and Davion
+|
+Post subject: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Mié Ago 24, 2011 6:31 pm
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 10:19 pm
+Posts: 2481
+Has thanked: 1 time
+Have thanks: 17 time
+|
+Hola a todos! Por aclamación universal (bueno, ha sido sólo Tyler ) voy a explicar el segundo Spanish Dirty Trick, la tabla de impactos laterales. Para los que no me hayan leído con anterioridad (ya estáis tardando ) estos Spanish Dirty Tricks son trucos básicos (en algunas ocasiones de perogrullo) pero que muchos jugadores no conocen... desde novatos a veteranos que no se lo habían planteado así, estos artículos muestran trucos sucios para vencer utilizando la inteligencia.
+La tabla de impactos laterales es una desconocida amiga que nos está esperando para ayudarnos a ganar las batallas. Mucha gente se sorprende de eso, pero esconde una lógica aplastante. Pero necesita un poco de matemáticas para explicarlo. OJO ROLLO MATEMÁTICO. ALERTA.
+La idea de las tablas laterales es que hacen mucho más probable el impacto en un lado que en otro (vaya, no os lo esperábais ) y una de las formas en que eso se manifiesta es que hay un mayor porcentaje de impacto en brazos y piernas. En la tabla frontal la pierna derecha es impactada con un 5. Eso son 4 casos favorables (que el dado saque un 2 y un 3, que saque un 3 y un 2, que el dado saque un 1 y un 4 y que el dado saque un 4 y un 1). Y hay 36 casos posibles... lo que hace que 1 de cada 9 impactos vayan a la pierna derecha.
+En cambio, en la tabla de impactos de la derecha la pierna es impactada con un 3 y con un 6. Eso son 9 casos favorables (que un dado saque un 1 y el otro un 2, que un dado saque un 2 y el otro un 1, que un dado saque un 1 y otro un 5, que un dado saque un 5 y otro un 1, que un dado saque un 2 y otro un 4, que un dado saque un 4 y otro un 2 y que los dos dados saquen un 3). Si habéis sobrevivido a este rollo de probabilidad de ESO pues veréis que son 9 casos favorables de 36 posibles. Anda, 1 de cada 4 impactos .
+Algo parecido pasa con los brazos, que impactan con un 4 y con un 5 en la tabla lateral. Son 7 casos favorables de 36 posibles (casi un 20%). Algo más que en la tabla frontal, en la que impactan con un 3 y un 4, 5 casos favorables de 36 posibles (algo menos de un 15%). Se nota menos en los brazos, pero aún es una ganancia.
+¿Y este rollo a qué viene? Bueno... si es más fácil impactar en la pierna o en un brazo poniéndote en un lado eso tiene enormes aplicaciones destructivas. El Warhammer 6R, con 15 puntos de blindaje en las piernas, ha perdido piernas en incontables ocasiones gracias a este truquillo. Otro mech muy poderoso en teoría, el Cerberus... se termina convirtiendo en un mech con sólo 19 puntos de blindaje cubriendo el gauss que tiene en cada brazo. Algo parecido pasa con el Falconer en el brazo derecho....
+Y eso sólo es el principio. Habéis notado que la tabla de impactos laterales aumenta notablemente el número probable de impactos en la pierna de ese lado. Pero hay un añadido que lo hace brutal. Los jugadores se quejan siempre de que la localización de los disparos es aleatoria y que hay mechs o jugadores que tienen suerte y terminan con el daño más concentrado y ganan el combate gracias a eso.
+Bueno... hay un caso en el que los impactos siempre van a ir a una localización sin tener que tirar. Cuando das una patada por el flanco la patada siempre va a esa pierna (bueno, salvo que estés en desnivel, lo que puede ser peor para el objetivo). Los jugadores más avispados, los más veteranos o, simplemente, los que me han sufrido se darán cuenta que combinando la tabla de impactos laterales con el impacto seguro (si da la patada, claro) es relativamente fácil arrancar una pierna si te pones en el hexágono lateral, disparas y pateas. Hay una ventaja adicional, que el mech atacado no podrá patearte y tú sí.
+La moraleja es muy clara... buscad los impactos laterales y el flanqueo. Vale, ya sé que no es tan fácil, pero si queréis concentrar el fuego de forma eficaz no hay nada mejor que disparar a distancia y luego ir a por el lado de la pierna o brazo más dañado desde el flanco.
+Esa es una táctica que no siempre es sencilla de llevar a cabo. Un jugador veterano o uno que ya ha salido escaldado (he llegado a llevarme por delante una pierna de tres mechs en una única partida) se lo montará para poner difícil ese flanqueo. Pero bueno, eso ya coarta sus movimientos y, si tu ejército tiene ventaja de velocidad pues bueno, es la hora de repartir patadas .
+Existen dos cosas especiales adicionales que debería comentar... la primera es algo obvia. Los mechs con TSM tienen un incentivo especial para usar esta táctica... la posibilidad de concentrar el daño en una única localización, una pierna, hace que pocas veces yo use las hachas o espadas. Una patada en la pierna más dañada suele ser definitiva. El No Dachi, el Ti T'S'Ang y el Seraph Dominus deben tener esto siempre presente.
+El punto interesante es algo más desconocido por una buena razón, los quads. Vamos a ver, los quads tienen piernas. Muchas piernas. Y gran parte de los impactos que sufren los quads los reciben en las piernas. En la tabla frontal reciben impactos con un 3, un 4, un 5 un 9, un 10 y un 11. Son 18 de 36 impactos. Hm... eso hace interesante y recomendable ponerse en cobertura parcial.
+Vaya tongo no? Bueno... es algo obvio, pero se puede mejorar. Si a un quad es impactado en la tabla de impactos laterales las piernas (digoo.... la cobertura parcial) recibe daños con un 3, un 4, un 5, un 6, un 10 y un 11. 25 de 36 impactos van a las piernas. Los quads rápidos (o los que se han puesto bien y pueden disparar a su objetivo cambiando de encaramiento para que los otros mechs le disparen en una tabla lateral) pueden forrarse con esta táctica defensiva. Repito. Forrarse .
+No me quiero ni imaginar en lo que puede hacer falta para derrotar un Xanthos (el que salta 5 y tiene todo el blindaje) que ha saltado en una cobertura parcial y está de lado. Y luego dicen que los quads no molan .
+Pues eso, espero que este truco sucio os sirva de ayuda. Próximamente el tercer truco sucio, “the Chiki Chiki Dance” o como hacer que tu mech ligero sea todavía más odioso .
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Darkawa
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Mié Ago 24, 2011 8:54 pm
+|
+|
+|
+Site Admin |
+|
+Joined: Vie Ago 31, 2007 11:37 pm
+Posts: 2273
+Location: Sant Boi de Llobregat
+Has thanked: 13 time
+Have thanks: 9 time
+Highscores: 1
+|
+Lo de los Quads en cobertura parcial no lo acabo de tener claro. Si los mechs de cutro piernas no pueden girar torso (pág. 98 del Total Warfare, último párrafo) ¿para qué le sirve dar el lateral a las unidades enemigas? para poder impactar a alguien debe de tenerlo en el arco frontal, a no ser que se centre en una sola unidad y dé los laterales al resto de unidades (algo harto improbable). De todas formas, un mech cuadrupedo en cobertura parcial sigue siendo una bastardez.
+Otro punto a tener en cuenta a la hora de tener en cuenta la orientación de las miniaturas es fijarse en los arcos de tiro, aunque ese punto creo que puede que tenga su própio capítulo en esta colección de fascículos, solo comentar que, en distancias cortas, un mech de cuatro piernas puede ser prácitcamente inofensivo en el caso de que pierda la iniciativa.
+_________________
+|
+| No se vive celebrando victorias, sino superando derrotas.
+Ernesto "Che" Guevara
+Hoy me he levantado revolucionario |
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Jue Ago 25, 2011 12:27 am
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 10:19 pm
+Posts: 2481
+Has thanked: 1 time
+Have thanks: 17 time
+|
+Buen análisis, Darkawa. El tongo de los quads es más algo defensivo, especialmente para quads que saltan, que algo ofensivo. El truco es usar un quad de apoyo. Tienes el mech girado de manera que le puedes disparar a una mitad del campo de batalla. La otra mitad del campo de batalla, preferiblemente donde están los que le pueden hacer más daño, queda en cobertura parcial y tienes el tongo. Es un poco complejo y necesita de la "colaboración" del enemigo.
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+Darkawa
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Jue Ago 25, 2011 12:57 am
+|
+|
+|
+Site Admin |
+|
+Joined: Vie Ago 31, 2007 11:37 pm
+Posts: 2273
+Location: Sant Boi de Llobregat
+Has thanked: 13 time
+Have thanks: 9 time
+Highscores: 1
+|
+Hombre... no veo una decisión muy sabia rodearse de enemigos a los que no puedes responder, más que nada porque al siguiente turno lo tienes crudo como pierdas la iniciativa, como medida aislada para un solo turno puede estar bien pero no es una medida que se pueda repetir dos turnos seguidos.
+_________________
+|
+| No se vive celebrando victorias, sino superando derrotas.
+Ernesto "Che" Guevara
+Hoy me he levantado revolucionario |
+|
+|
+|
+Top |
+|
+|
+xanton
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Jue Ago 25, 2011 9:45 am
+|
+|
+|
+Loki |
+|
+Joined: Mié Oct 24, 2007 9:45 am
+Posts: 598
+Location: Tharkard
+Has thanked: 1 time
+Have thanks: 1 time
+Highscores: 1
+|
+Meterte en un combate a cara de perro con un quad suele ser una mala idea, pero lo que comenta G&D sólo es para poder maximizar la covertura parcial, cuando tenemos un quad dando soporte de fuego.
+Gran aporte, tengo que reconocer que parte de lo que comentas no no conocía.
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Jue Ago 25, 2011 11:13 pm
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 10:19 pm
+Posts: 2481
+Has thanked: 1 time
+Have thanks: 17 time
+|
+Darkawa escribió:
+Hombre... no veo una decisión muy sabia rodearse de enemigos a los que no puedes responder, más que nada porque al siguiente turno lo tienes crudo como pierdas la iniciativa, como medida aislada para un solo turno puede estar bien pero no es una medida que se pueda repetir dos turnos seguidos.
+No es una decisión demasiado sabia, pero si estás lo suficientemente lejos y tu quad de soporte (como el Thunder Stallion) puede acertar a uno que está en un flanco y dar el flanco él mismo a sus compañeros que vengan por otro flanco.
+El otro caso en el que eso pasa es cuando tienes que estar cerca y tus armas no son lo importante. El White Flame y el Blue Flame de WOB son un caso muy interesante. Antes de que lo erratearan el C3i necesitaba línea de visión y exponerse a mucho tiro... ahora ya no es necesaria la línea de visión... pero a veces no hay más remedio que encomendarse a Blake, saltar en cobertura y poner el flanco para que no te dejen como un colador.
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+Tyler
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Vie Ago 26, 2011 2:55 am
+|
+|
+|
+Elite |
+|
+Joined: Vie Nov 20, 2009 2:53 pm
+Posts: 242
+Location: La isla del infierno
+Has thanked: 0 time
+Have thanks: 3 time
+|
+God and Davion escribió:
+Antes de que lo erratearan el C3i necesitaba línea de visión y exponerse a mucho tiro... ahora ya no es necesaria la línea de visión...
+Explíque bien eso que me acaba de dar hasta un escalofrío...
+_________________
+|
+|
+|
+Top |
+|
+|
+xanton
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Vie Ago 26, 2011 8:53 am
+|
+|
+|
+Loki |
+|
+Joined: Mié Oct 24, 2007 9:45 am
+Posts: 598
+Location: Tharkard
+Has thanked: 1 time
+Have thanks: 1 time
+Highscores: 1
+|
+Esta bien claro, ahora para usar la red c3 la unidad marcadora de las distáncia NO necesita tener linea de visión con la unidad enemiga para que el resto de unidades puedan disparar a placer contra el enemigo.
+Te puede gustar o no pero otro motivo más para decir ... "No sin mi guardian"
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Vie Ago 26, 2011 11:48 am
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 10:19 pm
+Posts: 2481
+Has thanked: 1 time
+Have thanks: 17 time
+|
+Pues sí, Tyler, lo erratearon.... ahora la red C3 (ninguna de las 3) no necesita línea de visión para operar. El trabajo de los marcadores de red C3 se ha vuelto algo menos peligroso. Sí, es una pasada y puede llevar a tongos... eso sí, hacer una red C3 efectiva es MUY caro y casi nunca vale la pena. Por eso lo han inflado.
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+SAO
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Vie Ago 26, 2011 2:57 pm
+|
+|
+|
+Elite |
+|
+Joined: Lun Mar 29, 2010 2:16 pm
+Posts: 710
+Location: EspacioPuerto de La Cruz
+Has thanked: 0 time
+Have thanks: 1 time
+|
+Jojojo las matematicas dan dolor de juanetes,
+Buff me veo a los kuritanos y palabristas con otros ojos con el c3
+_________________
+Desconecto la eyeccion automatica.
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: The Spanish Dirty Tricks 2: La tabla lateral y tú
+Posted: Vie Sep 02, 2011 9:30 pm
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 10:19 pm
+Posts: 2481
+Has thanked: 1 time
+Have thanks: 17 time
+|
+Bueenoo... pues hoy he podido vencer una partida gracias a este truco sucio... es que es sencillo... das un par de toques en una pierna y te pones a buscar el flanco.. un par de iniciativas ganadas y hala... una pierna menos
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+Display posts from previous: Todos los mensajes 1 día 7 días 2 semanas 1 mes 3 meses 6 meses 1 año   Sort by Autor Fecha publicación Asunto Ascendente Descendente   |
+|
+Página 1 de 1
+|
+[ 11 mensajes ]  |
+|
+Board index » ClassicBattletech » Salón de oficiales
+Contact Us | All times are UTC + 1 hour [ DST ]
+|
+Who is online
+|
+Usuarios navegando por este Foro: No hay usuarios registrados visitando el Foro y 1 invitado
+|
+|
+No puede abrir nuevos temas en este Foro
+No puede responder a temas en este Foro
+No puede editar sus mensajes en este Foro
+No puede borrar sus mensajes en este Foro
+No puede enviar adjuntos en este Foro
+|
+Search for: |
+Jump to:
+Select a forum
+------------------
+ClassicBattletech
+Noticias
+Discusión general
+Presentaciones
+Partidas Quedadas y Torneos
+Mundo Battletech
+Reglamento
+Salón de oficiales
+Consultorio
+Workshop
+Taller de pintura
+Arsenal
+Programas
+TRO 2011
+Vehiculos Esfera Interior
+Mechs Esfera Interior
+Vehículos de los clanes
+Mechs de los clanes
+Otras unidades
+TRO 2012
+Roleos y partidas
+Donde jugar
+Propuestas
+Tambores de Guerra
+Liga NBT
+Off Topics
+Juegos
+Moe's bar
+Videos
+El zoco persa
+|
+|
+Switch to mobile style
+Hosted by © 2016 FreeForums.org | Create a free forum | Powered by phpBB
+A Member of the Crowdgather Forum Community
+About FreeForums
+|
+Legal
+|
+Advertise Here
+|
+Investors
+| Contact FreeForums.org
+Report Violation
+suspicion-preferred

@@ -1,0 +1,533 @@
+SOURCE: http://classicbattletech.freeforums.org:80/viewtopic.php?f=21&t=328
+WAYBACK CAPTURE: 20091220204156
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_glosario_armas_ver_0_20261218.html
+TITLE: ClassicBattletech.es » View topic - Glosario Armas ver.0
+
+|
+Portal
+Arcade
+Calendar
+Chat
+FAQ
+|
+Last visit was: Sun Dec 20, 2009 8:41 pm |
+It is currently Sun Dec 20, 2009 8:41 pm
+|
+Blog de mechispania   ‹   classicbattletech.es
+|
+Board index » ClassicBattletech » Reglamento » Traducciones
+Contact Us | All times are UTC
+|
+Glosario Armas ver.0
+|
+Page 1 of 4
+|
+[ 48 posts ]  |
+Go to page 1 , 2 , 3 , 4   Next |
+|
+Previous topic | Next topic   |
+|
+Author |
+Message |
+xanton
+|
+Post subject: Glosario Armas ver.0
+Posted: Mon Nov 23, 2009 1:57 pm
+|
+|
+|
+Loki |
+|
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+|
+Empezamos con las armas. A medida que tengamos las cosas más claras voy actualizando este post.
+Balísticas
+Code:
+Autocannon/2                     Cañon Automático/2
+LB 2-X AC                        CA/2 LBX
+Light AC/2                       CA/2 Ligero
+Protomech AC/2                   CA/2 Protomech
+Rotary AC/2                      CA/2 Rotatorio                Giratorio
+Ultra AC/2                       CA/2 Ultra
+Hyper-Velocity Autocannon/2      CA/2 Alta Velocidad
+AP Gauss Rifle                   Rifle Gauss AP
+Light Rifle Gauss                Rifle Gauss Ligero
+Heavy Rifle Gaus                 Rifle Gauss Pesado
+Magshot Rifle Gaus               Rifle Gauss Magshot
+Light Rifle                      Rifle Ligero
+Medium Rifle                     Rifle Medio
+Heavy Rifle                      Rifle Pesado
+Hyper Assault Gauss 20           Gauss Hiper Asalto 20
+Light Machine Gun                Ametralladora Ligera
+Machine Gun                      Ametralladora
+Silver Bullet Gauss              Gauss Bala Plateada
+Long Tom Artillery Cannon        Cañón de artilleria Long Tom
+Sniper Artillery Cannon          Cañón de artilleria Sniper
+Thumper Artillery Cannon         Cañón de artilleria Thumper
+Energía
+Code:
+Micro Laser                      Láser Micro
+Small Laser                      Láser Ligero
+Medium Laser                     Láser Medio
+Large Laser                      Láser Pesado
+Light PPC                        CPP Ligero
+Snub-Nose PPC                    CPP Cañón Corto                Recortado
+PPC                              CPP
+Heavy PPC                        CPP Pesado
+Plasma Rifle                     Rifle Plasma
+Plasma Cannon                    Cañón Plasma
+Flamer                           Lanzallamas
+Vehicle Flamer                   Lanzallamas Vehiculo
+Heavy Flamer                     Lanzallamas Pesado
+TAG                              EAB               Equipo de Adquisición de Blancos
+BattleMech Taser                 Taser BattleMech
+Binary Laser Cannon              Cañon Láser Binario
+Bombast Laser                    Bombast Láser
+Fluid Gun                        Pistola de Fluido
+Misiles
+Code:
+LRM                              AMLA
+SRM                              AMCA
+Narc Missile Beacon              Afuste Narc
+iNarc Launcher                   Afuste iNarc
+ATM-3                            AMTA-3                    Afuste Mísiles Tácticos Avanzados
+MML-3                            AMM-3                    Afuste Múltiple de Misiles
+MRM-10                           AMMA-10                   Afuste Misiles de Medio Alcance
+Rocket Launcher 10               Lanzacohetes ¿?
+Mech Mortar 1                    Mortero Mech 1
+Thunderbolt-5                    Thunderbolt-5
+LRT-5                            ATLA-5                  Afuste Torpedos Largo Alcance
+SRT-2                            ATCA-2                 Afuste Torpedos Corto Alcance
+Arrow IV Missile                 Misil Arrow IV
+Sufijos
+Code:
+Streak                           Focal
+Enhanced                         Mejorado
+Extended                         Ampliado
+One-Shot (OS)                    Monodisparo
+ER                               AE
+Variable Speed                   Velocidad Variable
+Chemical                         Químico
+Pulse                            Impulsos
+Espero que ahora sea menos lioso.
+Last edited by xanton on Sun Dec 06, 2009 12:40 pm, edited 10 times in total.
+|
+|
+|
+Top |
+|
+|
+Leonard Longshoot
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 4:22 pm
+|
+|
+|
+Veterano |
+|
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+|
+¿Como proponemos las traducciones? ¿Vamos por arma o hacemos una lista completa?
+_________________
+|
+|
+|
+Top |
+|
+|
+khan sevi
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 5:28 pm
+|
+|
+|
+Regular |
+|
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+|
+Creo que lo más acertado sería ir subrallando las que ya damos por buenas, y pasar o proponer las más conflictivas.
+|
+|
+|
+Top |
+|
+|
+xanton
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 6:35 pm
+|
+|
+|
+Loki |
+|
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+|
+A mí se me había ocurrido que cuando tengas una corrección se pusisiese de esta forma
+Code:
+Long Tom Artillery Cannon        Cañón Atillería Long Tom
+Me voy pasándo y actualizo el post inicial, así tenemos siempre accesible la última versión del glosario.
+Si esto fuese una wiki se podría editar por todos. De esta forma podemos empezar.
+|
+|
+|
+Top |
+|
+|
+Leonard Longshoot
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 6:39 pm
+|
+|
+|
+Veterano |
+|
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+|
+Atención novato en pruebas.
+Code:
+AP Gauss Rifle                   Rifle Gauss AP
+Pues funciona
+_________________
+|
+|
+|
+Top |
+|
+|
+Darkawa
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 10:02 pm
+|
+|
+|
+Site Admin |
+|
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+|
+Rocket Launcher 10 Rocket Launcher 10 Lanzacohetes
+_________________
+Por, ella, origen y solución de todos los problemas del hombre. ¿Quien no ha querido tomarse una Duff en el bar de Moe?
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 10:53 pm
+|
+|
+|
+MIIO |
+|
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+|
+A ver, los misiles tienen su cosa. En el Compendium aparecen los AMLA, los AMCA, los AMCA Focales y los AMCA inferno. Eso es lo que aparece en las fichas.
+LRM=Afuste de Misiles de Largo Alcance.AMLA
+SRM=Afuste de Misiles de Corto Alcance. AMCA
+Streak SRM= Afuste de Misiles de Corto Alcance Focales.
+Ya sé que la traducción de focales no es la mejor, pero lleva casi quince años entre nosotros, por lo que no se puede tocar.
+Equipos nuevos. Lo que yo propongo.
+ATM= Advanced Tactical Missile= Mísiles Tácticos Avanzados=MTA.
+MRM= Misiles de Alcance Medio. Afuste de Misiles de Medio Alcance= AMMA
+MML=Multiple Missile Launcher= Afuste Múltiple de Misiles=AMM
+Los MRM y los MML se parecen pero es lo que hay.
+RL. Rocket Launcher. Lanzador de Cohetes= LC.
+_________________
+Agente de Battletech 346.
+|
+|
+|
+Top |
+|
+|
+Leonard Longshoot
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 11:05 pm
+|
+|
+|
+Veterano |
+|
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+|
+Estoy con God and Davion, menos en el Rocket Launcher, en eso estoy con Darkawa, Lanzacohetes. Pero abreviatura LC me vale igual. Y ya que estoy, pero parecer evidente pero lo dire.....todos los afustes de misiles con la extensión (OS) One-Shot se podria cambiar por Disparo Unico (DU)
+_________________
+Last edited by Leonard Longshoot on Mon Nov 23, 2009 11:08 pm, edited 1 time in total.
+|
+|
+|
+Top |
+|
+|
+Darkawa
+|
+Post subject: Re: Glosario ver.0
+Posted: Mon Nov 23, 2009 11:07 pm
+|
+|
+|
+Site Admin |
+|
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+|
+God and Davion wrote:
+RL. Rocket Launcher. Lanzador de Cohetes= LC.
+Lanzacohetes tambien es valido y es más corto. http://es.wikipedia.org/wiki/Lanzacohetes_m%C3%BAltiple
+_________________
+Por, ella, origen y solución de todos los problemas del hombre. ¿Quien no ha querido tomarse una Duff en el bar de Moe?
+|
+|
+|
+Top |
+|
+|
+khan sevi
+|
+Post subject: Re: Glosario ver.0
+Posted: Tue Nov 24, 2009 7:19 am
+|
+|
+|
+Regular |
+|
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+|
+Estoy con Agustín, creo que afuste no debe de desaparecer, aunque quince años entre nosotros.....eso tu novato, conmigo lleva ya lo menos 25 jajajajaja.
+Yo creo que las que propone agustín ya deberíamos darlas por buenas, puesto que a todos nos resultan y suenan bien.......
+|
+|
+|
+Top |
+|
+|
+Leonard Longshoot
+|
+Post subject: Re: Glosario ver.0
+Posted: Tue Nov 24, 2009 8:40 am
+|
+|
+|
+Veterano |
+|
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+|
+Otra propuesta
+Code:
+Magshot Rifle Gaus               Rifle Gauss Magshot
+Me supongo que es un modelo de Rifle Gauss, por lo que Magshot deberia estar al final de la frase.....
+_________________
+|
+|
+|
+Top |
+|
+|
+Darkawa
+|
+Post subject: Re: Glosario ver.0
+Posted: Tue Nov 24, 2009 8:43 am
+|
+|
+|
+Site Admin |
+|
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+|
+khan sevi wrote:
+Estoy con Agustín, creo que afuste no debe de desaparecer, aunque quince años entre nosotros.....eso tu novato, conmigo lleva ya lo menos 25
+Bueno, pero tú no llevabas 30 años jugando a esto?
+_________________
+Por, ella, origen y solución de todos los problemas del hombre. ¿Quien no ha querido tomarse una Duff en el bar de Moe?
+|
+|
+|
+Top |
+|
+|
+xanton
+|
+Post subject: Re: Glosario ver.0
+Posted: Tue Nov 24, 2009 11:09 am
+|
+|
+|
+Loki |
+|
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+|
+God and Davion wrote:
+A ver, los misiles tienen su cosa. En el Compendium aparecen los AMLA, los AMCA, los AMCA Focales y los AMCA inferno. Eso es lo que aparece en las fichas.
+ATM= Advanced Tactical Missile= Mísiles Tácticos Avanzados=MTA.
+MRM= Misiles de Alcance Medio. Afuste de Misiles de Medio Alcance= AMMA
+MML=Multiple Missile Launcher= Afuste Múltiple de Misiles=AMM
+Los MRM y los MML se parecen pero es lo que hay.
+RL. Rocket Launcher. Lanzador de Cohetes= LC.
+A que os parece, propongo para los nuevos equipos, si aceptamos la traducion existente con el prefijo Afuste aunque en el nombre ingles no apareciera, entiendo que debemos mantener ese criterio de traducción
+LRM= Long Range Missile >> Afuste Misiles Largo alcance = AMLA
+ATM= Advanced Tactical Missile >> Afuste Mísiles Tácticos Avanzados= A MTA.
+MRM=Medium Range Missile >> Afuste Misiles de Medio Alcance = AMMA
+MML=Multiple Missile Launcher >> Afuste Múltiple de Misiles = AMM
+RL. Rocket Launcher >> Afuste Lanzador de Cohetes = ALC
+El MML es raro, ya en ingles habla de Launcher y no de Missile
+pd. estoy separando las armas que tenemos más claras de la que no.
+|
+|
+|
+Top |
+|
+|
+khan sevi
+|
+Post subject: Re: Glosario ver.0
+Posted: Tue Nov 24, 2009 11:57 am
+|
+|
+|
+Regular |
+|
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+|
+Darkawa wrote:
+khan sevi wrote:
+Estoy con Agustín, creo que afuste no debe de desaparecer, aunque quince años entre nosotros.....eso tu novato, conmigo lleva ya lo menos 25
+Bueno, pero tú no llevabas 30 años jugando a esto?
+Eso tu viejuno.............yo soy antiguo pero no tanto, jajajajajaja.
+|
+|
+|
+Top |
+|
+|
+khan sevi
+|
+Post subject: Re: Glosario Armas ver.0
+Posted: Tue Nov 24, 2009 12:05 pm
+|
+|
+|
+Regular |
+|
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+|
+Quote:
+LRM= Long Range Missile >> Afuste Misiles Largo alcance = AMLA
+ATM= Advanced Tactical Missile >> Afuste Mísiles Tácticos Avanzados=AMTA.
+MRM=Medium Range Missile >> Afuste Misiles de Medio Alcance = AMMA
+MML=Multiple Missile Launcher >> Afuste Múltiple de Misiles = AMM
+RL. Rocket Launcher >> Afuste Lanzador de Cohetes = ALC
+Yo menos el Rocket, que la verdad no me gusta como suena, los demás me parecen perfecto.
+|
+|
+|
+Top |
+|
+|
+|
+Page 1 of 4
+|
+[ 48 posts ]  |
+Go to page 1 , 2 , 3 , 4   Next |
+Board index » ClassicBattletech » Reglamento » Traducciones
+Contact Us | All times are UTC
+|
+Who is online
+|
+Users browsing this forum: Alexa [Bot] and 0 guests
+|
+|
+You cannot post new topics in this forum
+You cannot reply to topics in this forum
+You cannot edit your posts in this forum
+You cannot delete your posts in this forum
+You cannot post attachments in this forum
+|
+|
+Jump to:
+Select a forum
+------------------ ClassicBattletech
+Discusión general
+Noticias
+Presentaciones
+Mundo Battletech
+Reglamento
+Traducciones
+Salón de oficiales
+Consultorio
+Workshop
+Miniaturas
+Arsenal
+Programas
+Off Topics
+Juegos
+Moe's bar
+Videos
+El zoco persa
+|
+|
+Blog de mechispania   ‹   classicbattletech.es
+|
+Powered by phpBB © 2000, 2002, 2005, 2007 phpBB Group
+Hosted by FreeForums.org | Create a free forum
