@@ -30,11 +30,9 @@ describe("The Archaeology-TRO", () => {
   it("opens each site on its own page with only that site's provenance and rows", () => {
     show(ArchaeologySitePage, "/?id=sampson");
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Sampson Mechanized Industries (Nic's BattleTech Page)");
-    expect(screen.getByText("Ultra PPC")).toBeTruthy();
+    expect(screen.getAllByText("Ultra PPC").length).toBeGreaterThan(0);
     expect(screen.getByText("Posted by")).toBeTruthy();
     expect(screen.getByRole("heading", { name: "Catalog rows (22)" })).toBeTruthy();
-    expect(screen.getByRole("heading", { name: "Designs (31)" })).toBeTruthy();
-    expect(screen.getByRole("heading", { name: "Pages of the site (36)" })).toBeTruthy();
     expect(screen.getByRole("region", { name: "The History of Sampson" }).textContent).toContain("3rd Panzer Brigade");
     expect(screen.getByRole("region", { name: "Sampson Design Philosophies" }).textContent).toContain("By Nic and Chris");
     expect(screen.queryByText("Blazer Armor")).toBeNull();
@@ -43,6 +41,45 @@ describe("The Archaeology-TRO", () => {
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Pryde Rock Industries / The Human Sphere");
     expect(screen.getAllByText("Blazer Armor").length).toBeGreaterThan(0);
     expect(screen.queryByText("Ultra PPC")).toBeNull();
+  });
+
+  it("lays a site out under six headers, each design under its own, with the R+D page and rows under Equipment and the rest under Other", () => {
+    show(ArchaeologySitePage, "/?id=sampson");
+    const headers = screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent);
+    // 24 'Mechs (16 of Sampson's and 8 from readers), 5 aerospace designs (3 fighters, the DropShip and the WarShip), 2 vehicles, no naval craft;
+    // 22 rows and the R+D page; the main page, history and catalogue pages and the jukebox (36 pages less the 28 the designs came from, less the R+D page).
+    expect(headers.slice(-6)).toEqual(["'Mechs (24)", "Aerospace (5)", "Vehicles (2)", "Naval (0)", "Equipment (23)", "Other (7)"]);
+    const section = (name: string) => screen.getByRole("region", { name });
+    expect(within(section("Naval (0)")).getByText("None on this site.")).toBeTruthy();
+    expect(within(section("'Mechs (24)")).getByRole("heading", { level: 3, name: "Mech from the Internet" })).toBeTruthy();
+    expect(within(section("Aerospace (5)")).getByText("Halifax Exploratory Cruiser")).toBeTruthy();
+    expect(within(section("Vehicles (2)")).getByText("Paranoia Hovertank")).toBeTruthy();
+    expect(within(section("Equipment (23)")).getByText("New Equipment Page (R+D Special Equipment)")).toBeTruthy();
+    expect(within(section("Other (7)")).getByText("Sampson Mechanized Industries: main page")).toBeTruthy();
+    expect(within(section("Other (7)")).queryByText("GUN-3R Gunslinger")).toBeNull();
+    expect(screen.getAllByRole("link", { name: /^(?:'Mechs|Aerospace|Vehicles|Naval|Equipment|Other) \(\d+\)$/ }).map((a) => a.getAttribute("href"))).toEqual(
+      ["mechs", "aero", "vehicles", "naval", "equipment", "other"].map((id) => `#ft-site-${id}`),
+    );
+    cleanup();
+    show(ArchaeologySitePage, "/?id=pryderock");
+    expect(within(screen.getByRole("region", { name: "Equipment (2)" })).getAllByText("Blazer Armor").length).toBeGreaterThan(0);
+    expect(within(screen.getByRole("region", { name: "'Mechs (0)" })).getByText("None on this site.")).toBeTruthy();
+  });
+
+  it("keeps everything of a design in its one entry: readout, units with their sheets and card, its page, and the special equipment it carries", () => {
+    show(ArchaeologySitePage, "/?id=sampson");
+    const gunslinger = document.getElementById("ft-design-gun-3r");
+    expect(gunslinger).not.toBeNull();
+    const entry = within(gunslinger!);
+    expect(entry.getByRole("link", { name: "Gunslinger GUN-3R: Record sheet" })).toBeTruthy();
+    expect(entry.getByRole("link", { name: "Gunslinger GUN-3R: Alpha Strike card" })).toBeTruthy();
+    expect(entry.getByRole("link", { name: "Original page" }).getAttribute("href")).toBe("http://infoweb.magi.com/~chopla/nicholas/gun-3r.html");
+    const items = entry.getByRole("region", { name: "Gunslinger GUN-3R: special equipment" });
+    expect(within(items).getByText("Ultra PPC")).toBeTruthy();
+    // Both Arrow IIs carry the cloak, the Heavy Assault the Ultra PPC as well; a design with none of the site's gear lists none.
+    const arrow = within(document.getElementById("ft-design-av-ro3")!).getByRole("region", { name: "Arrow II AV-RO3: special equipment" });
+    expect([...arrow.querySelectorAll(".ft-entry__name")].map((e) => e.textContent)).toEqual(["Ultra PPC", "Stealth Cloak"]);
+    expect(within(document.getElementById("ft-design-hud-5q")!).queryByRole("region", { name: /special equipment/ })).toBeNull();
   });
 
   it("prints each Sampson stat page's TRO header above its notes, as the page prints it, and none for the Net Mechs pages", () => {
@@ -120,7 +157,7 @@ describe("The Archaeology-TRO", () => {
     expect(screen.getByRole("link", { name: "Avenger AVG-5: Record sheet" }).getAttribute("href")).toBe("/battletech/classic/vehicle-sheet?id=sampson-avenger-avg-5");
     expect(screen.getAllByRole("link", { name: /^Avenger AVG-\d: Open$/ })).toHaveLength(5);
     expect(screen.getByRole("link", { name: "Halifax Exploratory Cruiser: Open" }).getAttribute("href")).toBe("/battletech/aerotech/editor?id=sampson-halifax-exploratory-cruiser");
-    expect(screen.queryByRole("link", { name: "Halifax Exploratory Cruiser: Alpha Strike card" })).toBeNull();
+    expect(screen.getByRole("link", { name: "Halifax Exploratory Cruiser: Alpha Strike card" }).getAttribute("href")).toBe("/battletech/alpha-strike/unit?id=sampson-halifax-exploratory-cruiser");
   });
 
   it("says so when an address names no site or no bay", () => {

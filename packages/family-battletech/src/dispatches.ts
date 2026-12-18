@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-18",
     kind: "added",
+    title: "Sampson in Alpha Strike, and a Sampson page laid out like a TRO",
+    text: "The Alpha Strike Companion has no rows for Sampson's weapons and ignores what it does not list, so we wrote each one a row the way the book's own are built: a tenth of the damage in each range its reach covers. The EMP cannons and flamers put heat on their target, the Ultra PPC counts a quarter because it fires once in four turns, and the Stealth Cloak gives Angel ECM and Stealth. Every Sampson 'Mech, tank and fighter now has an Alpha Strike card, the fighters and large craft included. The Ultra PPC can now go on fighters (the Arrow II carries two), the older AeroTech books offer both it and the cloak, and the Master Rules price Sampson gear at our figures. The site's page now has six headers: 'Mechs, Aerospace, Vehicles, Naval, Equipment and Other. Each design's entry holds everything about it: its readout, its story, its units, its sheet and card, its page, and the special gear it carries.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "added",
     title: "Sampson's gear gets prices and Battle Values",
     text: "The Sampson site printed no C-bill price or Battle Value for its equipment. It gave only Combat Values, from the old Tactical Handbook system, for its drones and Stealth Cloak. Every one of its 22 catalog rows now has a price, a BV1 and a BV2, and each card says how we worked them out. We converted the printed Combat Values by setting the Tactical Handbook's figures for canon items beside the Battle Value tables. We worked the rest from canon weapons of the same kind. So the Gunslinger and both Arrow IIs now have a full cost and Battle Value, and a cloaked Arrow II costs twice as much, as the page says. The figures are ours, not Sampson's.",
   },

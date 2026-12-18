@@ -38,7 +38,7 @@ export function aeroLacks(record: AeroRecord, target: string, catalog: Catalog):
     const names = new Set<string>();
     for (const mount of record.mounts) {
       const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
-      if (row?.kind === "weapon" && !aeroWeaponOffered(target, row.id)) names.add(row.name);
+      if (row?.kind === "weapon" && !aeroWeaponOffered(target, row.id, row)) names.add(row.name);
     }
     for (const weapon of names) lacks.push({ what: weapon, why: `${name} does not list it; the copy keeps it, and the rules check names it.` });
   }

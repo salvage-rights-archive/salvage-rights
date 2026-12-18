@@ -276,9 +276,11 @@ export interface AsWeaponRow {
   tc: boolean;
   /** The Notes column. */
   notes: string[];
-  /** The table's printed page, with `errata` where the errata v1.6 changed or added the row. */
-  cite: AscCite;
-  checked: "page";
+  /** The table's printed page, with `errata` where the errata v1.6 changed or added the row; our own rows (data/as-convert-fan.ts) cite the work. */
+  cite: ConversionCite;
+  checked: "page" | "text";
+  /** Our rows only: the weapon is its own round (a thrown grenade), so the ammunition factor is already in its figures. */
+  builtInRounds?: true;
 }
 
 const row = (

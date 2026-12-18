@@ -4,6 +4,7 @@
 // nothing throws on a record it does not understand. The figures and their pages are in data/as-convert-aero.ts; the ground conversion this
 // follows (and borrows its heat functions and tables from) is rules/as-convert.ts. Only a record of the current edition is converted: the Companion
 // converts from the current construction figures, so an older edition's record is first copied to the current edition (a finding says so).
+import { FAN_AS_WEAPON_TABLE, FAN_EQUIPMENT_SPECIALS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
 import {
   AERO_ARMOR,
   AERO_ARMOR_RULES,
@@ -92,8 +93,9 @@ function cell(value: DamageValue, level: number): number | null {
   return value[level] ?? null;
 }
 
-const TABLE = new Map<string, AsWeaponRow>(AS_WEAPON_TABLE.map((r) => [`${r.tech}/${r.name}`, r]));
-const ROW_OF = new Map(WEAPON_ROW_OF.map((r) => [r.id, r]));
+// The book's rows, then our rows for fan-made weapons (data/as-convert-fan.ts), which it does not list.
+const TABLE = new Map<string, AsWeaponRow>([...AS_WEAPON_TABLE, ...FAN_AS_WEAPON_TABLE].map((r) => [`${r.tech}/${r.name}`, r]));
+const ROW_OF = new Map([...WEAPON_ROW_OF, ...FAN_WEAPON_ROW_OF].map((r) => [r.id, r]));
 const NOT_ADDED = new Map(WEAPONS_NOT_ADDED.flatMap((g) => g.ids.map((id) => [id, g] as const)));
 const CAPITAL_OF = new Map<string, CapitalWeaponRow>(CAPITAL_WEAPON_TABLE.flatMap((r) => r.ids.map((id) => [id, r] as const)));
 const MML_ID = /^mml-(\d+)-(is|clan)$/;
@@ -143,7 +145,7 @@ export interface AeroWeaponLine {
   plain: RangeSet;
   heat: number;
   notes: string[];
-  cite: AscCite;
+  cite: ConversionCite;
 }
 
 export interface AeroHeat {
@@ -352,7 +354,7 @@ function collectWeapons(record: AeroRecord, catalog: Catalog): Collected {
     let heat: number;
     let notes: string[];
     let tableRow: string;
-    let cite: AscCite;
+    let cite: ConversionCite;
     const factors: { label: string; factor: number }[] = [];
     let plain = zero();
     let ammoDetail = "";
@@ -400,7 +402,7 @@ function collectWeapons(record: AeroRecord, catalog: Catalog): Collected {
     const parts = [rangesText(base)];
     for (const f of factors) parts.push(`x ${String(f.factor)} ${f.label}`);
     if (ammoDetail) parts.push(`(${ammoDetail})`);
-    out.working.push({ step: "weapons", rule: `${c.mount.name} (${c.mount.arc}${c.mount.aft === true ? ", aft" : ""}): ${tableRow}${cite.errata ? " (errata v1.6)" : ""}`, detail: factors.length > 0 ? `${parts.join(" ")} = ${rangesText(damage)}` : `${parts[0]!} (short/medium/long/extreme)`, cite });
+    out.working.push({ step: "weapons", rule: `${c.mount.name} (${c.mount.arc}${c.mount.aft === true ? ", aft" : ""}): ${tableRow}${"errata" in cite && cite.errata ? " (errata v1.6)" : ""}`, detail: factors.length > 0 ? `${parts.join(" ")} = ${rangesText(damage)}` : `${parts[0]!} (short/medium/long/extreme)`, cite });
   }
   return out;
 }
@@ -930,6 +932,8 @@ function convertAeroSpecials(record: AeroRecord, catalog: Catalog, code: AeroCod
     else add(make(e.code), e.because, e.cite);
     for (const also of ALSO_EARNS) if (also.from.some((id) => ids.includes(id))) for (const code2 of also.adds) add(make(code2), `${e.because} also earns it`, also.cite);
   }
+  // Our fan-made equipment's abilities (data/as-convert-fan.ts).
+  for (const e of FAN_EQUIPMENT_SPECIALS) if (countOf(e.ids) > 0) for (const code of e.codes) add(make(code), e.because, e.cite);
   // Armor and engine abilities. A patchwork unit gets none of its types' abilities (p. 97, errata v1.6).
   const types = new Set([record.armor.type, ...Object.values(record.armor.patchwork ?? {})]);
   if (types.size === 1) {

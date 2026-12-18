@@ -206,7 +206,7 @@ function lacksOf(record: AeroRecord, target: string, catalog: Catalog): string[]
   const names: string[] = [];
   for (const m of record.mounts) {
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
-    if (listed && row?.kind === "weapon" && !aeroWeaponOffered(target, row.id)) names.push(row.name);
+    if (listed && row?.kind === "weapon" && !aeroWeaponOffered(target, row.id, row)) names.push(row.name);
   }
   return [...new Set(names)];
 }

@@ -37,7 +37,7 @@ import {
 } from "../data/cost";
 import type { Price } from "../data/cost";
 import { editionAmmoPrice } from "../data/cost-master-rules";
-import { GROUND_EFFECT_JETS_ID, SAMPSON_FIGURES_BOOK } from "../data/archaeology-sampson-figures";
+import { GROUND_EFFECT_JETS_ID, SAMPSON_AMMO_PRICES, SAMPSON_FIGURES_BOOK } from "../data/archaeology-sampson-figures";
 import type { AmmoPrice, EditionCost } from "../data/cost-master-rules";
 import type { EditionRules } from "../data/master-rules";
 import { apocryphalIn, listedLevel, partListed, rowOffered, rulesetOf } from "../data/rulesets";
@@ -143,6 +143,17 @@ function editionLookup(editionId: string | undefined): { cost: EditionCost; cite
   if (!rules) return undefined;
   return { cost: rules.cost, cite: { book: rules.book, page: rules.cost.pricePage } };
 }
+/** A fan work's row (only fan works carry a credit). Owner ruling 13 (2026-12-03): Fan-made work goes to every edition at its own figures, so an edition with its own
+ * price list that does not list the row prices it at our figure, cited to the work, never at a canon current price. */
+const fanRow = (row: Pick<EquipmentRow, "credit">): boolean => row.credit !== undefined;
+
+/** Our price a ton for a fan work's round, by id or stem: the Sampson rounds (data/archaeology-sampson-figures.ts). */
+function fanAmmoPrice(row: EquipmentRow): { price: AmmoPrice; cite: BookPage; checked: Checked } | undefined {
+  const stem = stemOf(row.id).replace(/-half$/, "");
+  const price = SAMPSON_AMMO_PRICES[row.id] ?? SAMPSON_AMMO_PRICES[stem];
+  return price === undefined ? undefined : { price, cite: { book: SAMPSON_FIGURES_BOOK, page: 1 }, checked: "text" };
+}
+
 const editionListed = (row: EquipmentRow, editionId: string | undefined, unpriced: readonly string[]) => rowOffered(row, editionId) && !unpriced.includes(row.id) && !(costRulesOf(editionId)?.cost.levelThree?.unpriced.includes(row.id) ?? false);
 
 /** The page that prices a row the edition lists from its second book (Maximum Tech's Weapon and Equipment Prices, p. 87), or nothing for a row of the edition's own book. */
@@ -161,6 +172,7 @@ export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; 
   if (apo !== undefined) return priceOf(row, apo.from);
   const edition = editionLookup(editionId);
   if (!edition) return currentPriceOf(row, editionId);
+  if (row.kind !== "ammunition" && fanRow(row) && !editionListed(row, editionId, edition.cost.unpriced)) return currentPriceOf(row, editionId);
   if (row.kind === "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
   // An improved single-shot launcher costs what its launcher does: Maximum Tech's is half a ton lighter "at no additional cost in weight, space or C-bills" (p. 81).
   if (row.oneShot?.improved === true && levelThreeCite(row, editionId) !== undefined) {
@@ -186,6 +198,7 @@ export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): {
   const apo = editionId === undefined ? undefined : apocryphalIn(editionId).get(row.id);
   if (apo !== undefined) return ammoPriceOf(row, apo.from);
   const edition = editionLookup(editionId);
+  if (edition && row.kind === "ammunition" && fanRow(row) && !editionListed(row, editionId, edition.cost.unpriced)) return fanAmmoPrice(row);
   if (!edition || row.kind !== "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
   // A half-ton bin has the price of its ton.
   const stem = stemOf(row.id).replace(/-half$/, "");
@@ -290,12 +303,13 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     const by = listedLevel("part", `${kind}:${key}`, ruleset);
     return l3 !== undefined && by !== undefined && by.book === l3.book ? { book: l3.book, page: l3.pages[kind] ?? l3.pricePage } : undefined;
   };
-  const add = (into: CostLine[], label: string, cost: number, how: string, source: { cite: BookPage; checked: Checked }, at?: BookPage) =>
+  // `own`: a fan work's price keeps its own cite under an edition with its own tables, which do not print it (ruling 13).
+  const add = (into: CostLine[], label: string, cost: number, how: string, source: { cite: BookPage; checked: Checked; own?: boolean }, at?: BookPage) =>
     into.push({
       label,
       cost,
       how,
-      cite: at ?? (pricing ? { book: pricing.book, page: into === structural ? pricing.cost.tables.mech : pricing.cost.pricePage } : source.cite),
+      cite: at ?? (pricing && source.own !== true ? { book: pricing.book, page: into === structural ? pricing.cost.tables.mech : pricing.cost.pricePage } : source.cite),
       checked: source.checked,
     });
   const skip = (name: string, why: string, id: string | null = null) => unpriced.push({ id, name, why });
@@ -460,7 +474,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     // Fan-made conversion gear is priced below, as a share of the base cost, in every edition with cost tables.
     if (isConversionGear(row)) continue;
     // Under an edition with its own list a row the book does not offer is priced by no rule below, special-cased or not (its ammunition is never bought for the cost).
-    if (edition && row.kind !== "ammunition" && !rowOffered(row, record.editionId)) {
+    if (edition && row.kind !== "ammunition" && !rowOffered(row, record.editionId) && !fanRow(row)) {
       skip(mount.name, `${edition.name} does not list it`, row.id);
       continue;
     }
@@ -494,7 +508,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       if (edition) {
         const bin = ammoBinPrice(row, mountTons, record.editionId, items, catalog);
         if (typeof bin === "string") skip(mount.name, bin, row.id);
-        else add(equipment, row.name, bin.cost, bin.how, bin);
+        else add(equipment, row.name, bin.cost, bin.how, { ...bin, own: fanRow(row) });
       }
       continue;
     }
@@ -554,7 +568,8 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       add(equipment, row.name, 2 * inside, `2 x (${parts.join(" + ") || "nothing held"})`, { cite: at, checked: "page" }, at);
       continue;
     }
-    const found = priceOf(row, record.editionId);
+    const priced = priceOf(row, record.editionId);
+    const found = priced && { ...priced, own: fanRow(row) };
     if (!found) {
       // An item of an older edition the current book dropped names the older book, which is where its price would be (plan 1998, task 5).
       const apo = apocryphalIn(record.editionId).get(row.id);

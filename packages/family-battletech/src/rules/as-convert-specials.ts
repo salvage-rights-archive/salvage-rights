@@ -3,6 +3,7 @@
 // working that earned it (our own short wording and the page); an item the record holds that earns an ability the book gives no figure
 // for here is a finding, never a guess. Abilities that need the weapon damage (AC, LRM, SRM, IF and the rest) are worked out from the
 // damage lines of part two with the heat of part three.
+import { FAN_HEAT_WEAPONS } from "../data/as-convert-fan";
 import {
   ALSO_EARNS,
   ARMOR_SPECIALS,
@@ -170,7 +171,8 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   const lines = conversion.weapons?.all ?? [];
   const heatTotals: [number, number, number] = [0, 0, 0];
   for (const line of lines) {
-    const row = HEAT_WEAPONS[line.tableRow.slice(line.tableRow.indexOf(": ") + 2)];
+    const name = line.tableRow.slice(line.tableRow.indexOf(": ") + 2);
+    const row = HEAT_WEAPONS[name] ?? FAN_HEAT_WEAPONS[name];
     if (row) for (let i = 0; i < 3; i += 1) heatTotals[i] = (heatTotals[i] ?? 0) + (row[i] ?? 0);
   }
   if (heatTotals.some((t) => t >= HEAT_RULE.oneAt)) {

@@ -69,4 +69,48 @@ For every canon item in the groups used above, TechManual (p. 317) prints the sa
 
 ## Where the figures apply
 
-Current rules (Total Warfare, BattleMech Manual/TechManual): cost and BV2. AeroTech 2 and its Revised edition: the aerospace cost and BV1-based aerospace BV. The two Master Rules editions build the Sampson 'Mechs and vehicles but do not offer the site's catalog rows. The one unit that mounts one there, the Gunslinger with its two Ultra PPCs, keeps them as built (a slip says the edition lacks them): the cost leaves them out and names them, as it does for any item the book does not list, and BV1 counts our figure for them. BattleSpace prints neither cost nor BV.
+Current rules (Total Warfare, BattleMech Manual/TechManual): cost and BV2. AeroTech 2 and its Revised edition: the aerospace cost and BV1-based aerospace BV. The two Master Rules editions: cost and BV1. Their lists do not print the site's rows, but owner ruling 13 sends Fan-made work to every edition at its own figures, so a Sampson row a unit mounts there is priced at our figure and cited to the site's card, rounds included (those books buy ammunition). A canon row the Master Rules do not list still has no price there: only a fan work's row (one that carries a credit) takes its own figure. BattleSpace prints neither cost nor BV.
+
+## 5. Where each item is offered
+
+Every Sampson row is Fan-made, except the Ultra PPC, which is Unlimited. In every Classic edition the units are built in (Total Warfare, BCR/TechManual, both Master Rules editions) a 'Mech or vehicle is offered the rows from Fan-made up, and the Ultra PPC from Unlimited; nothing below that. Each row goes to the units its page names:
+
+| Row | Units |
+| --- | --- |
+| Grenades, Ground-Effect Jump Jets | 'Mechs (BattleMechs and IndustrialMechs) |
+| EMP Cannons, flamers, drones and modules, Screamer pods | 'Mechs and vehicles |
+| Mech Busters and their rounds | vehicles only (the page bars 'Mechs) |
+| Ultra PPC | 'Mechs, vehicles and aerospace fighters (the Arrow II Heavy Assault carries two) |
+| Stealth Cloak | aerospace fighters only |
+
+Aerospace: the current rules offer the cloak from Fan-made and the Ultra PPC from Unlimited. The older AeroTech books keep no rules levels, so every one of them with a weapon list (AeroTech, the 1987 Manual, the Compendium, AeroTech 2 and its Revised edition) offers both, marked Fan-made in the picker. BattleSpace lists no weapons yet and offers neither.
+
+## 6. Alpha Strike
+
+The Alpha Strike Companion lists only canon weapons, and says an item its tables do not list is ignored (p. 101): read strictly, every Sampson weapon would do nothing. So each has a row of ours (data/as-convert-fan.ts), built the way the book's rows are. The pattern, read off the canon rows:
+
+- Damage is the weapon's damage / 10 at Short, and at each further bracket its long range reaches: Medium at 4 hexes or more, Long at 16 or more, Extreme at 24 or more. (Medium Laser 3/6/9 has S and M; PPC 6/12/18 has L; ER PPC 7/14/23 has no E; AC/2 8/16/24 has E.)
+- A minimum range cuts Short by (1 - minimum / 12): AC/5 (minimum 3) x 0.75, Gauss (2) x 0.83, AC/2 (4) x 0.66.
+- Ammunition: the book's rule (fewer than 10 shots, x 0.75) runs from the ammunition rows, as for a canon weapon. A grenade is its own round, so the factor is in its figures: x 0.75 for 5 or 3 throws a ton, and the one-throw Demolition Charge as a one-shot (x 0.1, p. 103).
+- Heat: the firing heat, as the canon rows print it. Heat put on the target goes on the Heat-Generating Weaponry Table (p. 124), as for canon flamers, and earns the Heat (HT) ability at 5 and 11.
+- The Ultra PPC fires once in four turns, so its damage and heat are a quarter, as its Battle Value is.
+- Left out, as Alpha Strike has no rule for them: splash around the target (Block Clearer, Ultra PPC), the EMP cannon's +3 to-hit, the Mech Buster's struts.
+
+| Row | Heat | S / M / L / E | Heat on target (S / M / L) |
+| --- | --- | --- | --- |
+| Mini-Grenade (10, 0/2/4/6, 5 a ton) | 0 | 0.75 / 0.75 / - / - | |
+| Mech Grenade (20, 3 a ton) | 0 | 1.5 / 1.5 / - / - | |
+| Demolition Charge (40, 0/1/2/3, 1 a ton) | 0 | 0.4 / - / - / - | |
+| Small EMP Cannon (3/6/9) | 4 | 0 / 0 / - / - | 5 / 5 / 0 |
+| Medium EMP Cannon (5/10/15) | 6 | 0 / 0 / - / - | 8 / 8 / 0 |
+| Large EMP Cannon (7/14/21) | 8 | 0 / 0 / 0 / - | 12 / 12 / 12 |
+| Medium Flamer (6, 2/4/6) | 7 | 0.6 / 0.6 / - / - | 4 / 4 / 0 |
+| Sampson Heavy Flamer (10, 4/8/12) | 16 | 1 / 1 / - / - | 7 / 7 / 0 |
+| Block Clearer (20, 3/6/9) | 24 | 2 / 2 / - / - | 13 / 13 / 0 |
+| Ultra PPC (50, 10/30/75), a quarter | 6.25 | 1.25 / 1.25 / 1.25 / 1.25 | |
+| Light Mech Buster (15, minimum 1, 2/6/18) | 8 | 1.375 / 1.5 / 1.5 / - | |
+| Heavy Mech Buster (30, minimum 2, 3/8/22) | 15 | 2.49 / 3 / 3 / - | |
+
+Abilities: the Stealth Cloak earns AECM (it acts as an Angel ECM suite even when off) and STL (while on, no weapon may fire at the craft in space, and fire at it in the atmosphere is at +4). The drones and Screamer pods earn nothing: the Companion has no ability for them, and the ground-effect jets change only how the jets move.
+
+With these rows every Sampson 'Mech, vehicle and fighter converts with nothing left unplaced, and each design's entry links its Alpha Strike card (the fighters and large craft too, under the current aerospace rules).

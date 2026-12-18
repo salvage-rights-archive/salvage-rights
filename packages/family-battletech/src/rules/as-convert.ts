@@ -6,6 +6,7 @@
 // sums. Part three (the end of this file) adds the heat steps: heat output, dissipation, heat-modified damage, the final whole-number
 // damage values, the Overheat Value and the Long-range check for the OVL ability, and `convertMech`, which runs all three parts.
 // Specials, role and Point Value are later pieces.
+import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
 import { lamModes } from "./lam-modes";
 import { ARMOR, ENGINE_TYPES, HEAT_SINKS, STRUCTURE_TYPES } from "../data/chassis";
 import {
@@ -40,7 +41,7 @@ import {
   WEAPON_RULES,
 } from "../data/as-convert";
 import { TARGETING_COMPUTER_IDS } from "../data/bv";
-import type { AsWeaponRow, AscCite, ConversionCite, DamageValue } from "../data/as-convert";
+import type { AsWeaponRow, ConversionCite, DamageValue } from "../data/as-convert";
 import { quirksFromClassic } from "./as-quirks";
 import { newAsUnit } from "./as-unit";
 import type { AsCard, AsDamage, AsMove, AsUnit } from "./as-unit";
@@ -377,7 +378,7 @@ export interface WeaponLine {
   notes: string[];
   /** The damage with no Artemis or Apollo (the left-most value of a missile row), for the abilities that use it (pp. 125-126, 131). */
   plain: RangeSet;
-  cite: AscCite;
+  cite: ConversionCite;
 }
 
 export interface WeaponDamage {
@@ -402,8 +403,9 @@ function cell(value: DamageValue, level: number): number | null {
 
 const upToTenth = (x: number) => tidy(Math.ceil(tidy(x * 10)) / 10);
 
-const TABLE = new Map<string, AsWeaponRow>(AS_WEAPON_TABLE.map((r) => [`${r.tech}/${r.name}`, r]));
-const ROW_OF = new Map(WEAPON_ROW_OF.map((r) => [r.id, r]));
+// The book's rows, then our rows for fan-made weapons (data/as-convert-fan.ts), which it does not list.
+const TABLE = new Map<string, AsWeaponRow>([...AS_WEAPON_TABLE, ...FAN_AS_WEAPON_TABLE].map((r) => [`${r.tech}/${r.name}`, r]));
+const ROW_OF = new Map([...WEAPON_ROW_OF, ...FAN_WEAPON_ROW_OF].map((r) => [r.id, r]));
 const NOT_ADDED = new Map(WEAPONS_NOT_ADDED.flatMap((g) => g.ids.map((id) => [id, g] as const)));
 const MML_ID = /^mml-(\d+)-(is|clan)$/;
 
@@ -524,7 +526,7 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
   const ammoFactor = (c: Candidate): { factor: number; detail: string } | null => {
     const { row, item } = c;
     const needsAmmo = (row.section === "ballistic" || row.section === "missile") && !row.name.includes("Rocket Launcher");
-    if (!needsAmmo) return { factor: 1, detail: "" };
+    if (!needsAmmo || row.builtInRounds === true) return { factor: 1, detail: "" };
     const id = item.row.id;
     const count = counted.get(id) ?? 1;
     const mml = MML_ID.exec(id);
@@ -604,7 +606,7 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
     if (item.row.techBase !== record.techBase && record.techBase !== "mixed") parts.push("(a weapon of the other technology base: its own table)");
     working.push({
       step: "weapons",
-      rule: `${item.mount.name}${rear ? " (rear)" : ""}: ${tableRow}${row.cite.errata ? " (errata v1.6)" : ""}`,
+      rule: `${item.mount.name}${rear ? " (rear)" : ""}: ${tableRow}${"errata" in row.cite && row.cite.errata ? " (errata v1.6)" : ""}`,
       detail: factors.length > 0 || ammo.detail ? `${parts.join(" ")} = ${rangesText(damage)}` : `${parts[0]!} (short/medium/long/extreme)`,
       cite: row.cite,
     });

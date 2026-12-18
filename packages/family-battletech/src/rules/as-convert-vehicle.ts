@@ -3,6 +3,7 @@
 // the special abilities, a suggested role and the Point Value. Combat Vehicles do not track heat, so they have no heat step, no heat
 // modification and no Overheat Value; their damage rounds up to whole numbers (0* under 0.5). Pure functions over the record and the
 // catalog; nothing throws on a record it does not understand. The tables are in data/as-convert-vehicle.ts and data/as-convert.ts.
+import { FAN_AS_WEAPON_TABLE, FAN_HEAT_WEAPONS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
 import {
   AS_WEAPON_TABLE,
   ASC_PAGES,
@@ -181,8 +182,9 @@ export interface VehicleWeaponDamage extends Omit<WeaponDamage, "lines" | "all">
   forward: VehicleLine[];
 }
 
-const TABLE = new Map<string, AsWeaponRow>(AS_WEAPON_TABLE.map((r) => [`${r.tech}/${r.name}`, r]));
-const ROW_OF = new Map(WEAPON_ROW_OF.map((r) => [r.id, r]));
+// The book's rows, then our rows for fan-made weapons (data/as-convert-fan.ts), which it does not list.
+const TABLE = new Map<string, AsWeaponRow>([...AS_WEAPON_TABLE, ...FAN_AS_WEAPON_TABLE].map((r) => [`${r.tech}/${r.name}`, r]));
+const ROW_OF = new Map([...WEAPON_ROW_OF, ...FAN_WEAPON_ROW_OF].map((r) => [r.id, r]));
 const NOT_ADDED = new Map(WEAPONS_NOT_ADDED.flatMap((g) => g.ids.map((id) => [id, g] as const)));
 const MML_ID = /^mml-(\d+)-(is|clan)$/;
 const TURRET_LOCATIONS = new Set(["t", "t2", "ch"]);
@@ -373,7 +375,7 @@ export function convertVehicleWeapons(record: VehicleRecord, catalog: Catalog): 
     if (item.row.techBase !== record.techBase && record.techBase !== "mixed") parts.push("(a weapon of the other technology base: its own table)");
     working.push({
       step: "weapons",
-      rule: `${item.mount.name}${rear ? " (rear)" : turret ? " (turret)" : ""}: ${tableRow}${row.cite.errata ? " (errata v1.6)" : ""}`,
+      rule: `${item.mount.name}${rear ? " (rear)" : turret ? " (turret)" : ""}: ${tableRow}${"errata" in row.cite && row.cite.errata ? " (errata v1.6)" : ""}`,
       detail: factors.length > 0 || ammo.detail ? `${parts.join(" ")} = ${fmt(damage.short)}/${fmt(damage.medium)}/${fmt(damage.long)}/${fmt(damage.extreme)}` : `${parts[0]!} (short/medium/long/extreme)`,
       cite: row.cite,
     });
@@ -584,7 +586,8 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   const allLines = (conversion.weapons as VehicleWeaponDamage | null)?.all ?? [];
   const heatTotals: [number, number, number] = [0, 0, 0];
   for (const line of allLines) {
-    const row = HEAT_WEAPONS[line.tableRow.slice(line.tableRow.indexOf(": ") + 2)];
+    const name = line.tableRow.slice(line.tableRow.indexOf(": ") + 2);
+    const row = HEAT_WEAPONS[name] ?? FAN_HEAT_WEAPONS[name];
     if (row) for (let i = 0; i < 3; i += 1) heatTotals[i] = (heatTotals[i] ?? 0) + (row[i] ?? 0);
   }
   if (heatTotals.some((t) => t >= HEAT_RULE.oneAt)) {

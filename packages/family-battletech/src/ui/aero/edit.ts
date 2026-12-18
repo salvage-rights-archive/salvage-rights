@@ -198,13 +198,13 @@ export function offeredEquipment(record: AeroRecord, catalog: Catalog, everythin
     return fit.base && !fit.capped && fit.phase !== null;
   };
   for (const base of catalog.all()) {
-    if (base.kind === "weapon" && mountableOn(base, unit) && aeroWeaponOffered(edition, base.id)) {
+    if (base.kind === "weapon" && mountableOn(base, unit) && aeroWeaponOffered(edition, base.id, base)) {
       const ammo = ammoRowOf(catalog, base.id);
       if (ammo && narrow(base)) ammoOf.add(ammo.id);
       // The AR10 fires the three standard capital missiles, each with a round of its own name.
       if (/^ar-10-launcher-/.test(base.id) && narrow(base)) for (const missile of ["killer-whale", "white-shark", "barracuda"]) ammoOf.add(`ammo-ar-10-${missile}-${base.techBase === "clan" ? "clan" : "is"}`);
       if (narrow(base)) out.push(seen(base));
-    } else if (base.kind === "other" && (current || aeroOtherOffered(edition, base.id)) && mountableOn(base, unit) && narrow(base)) out.push(seen(base));
+    } else if (base.kind === "other" && (current || aeroOtherOffered(edition, base.id, base)) && mountableOn(base, unit) && narrow(base)) out.push(seen(base));
   }
   for (const base of catalog.all()) if (base.kind === "ammunition" && (ammoOf.has(base.id) || base.id === keep)) out.push(seen(base));
   return out;

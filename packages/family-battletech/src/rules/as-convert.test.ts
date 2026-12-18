@@ -307,7 +307,7 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     expect(find("is", "Large Re-Engineered Laser")).toMatchObject({ heat: 9, short: 0.945, medium: 0.945, long: null });
     expect(find("clan", "SRM 4")).toMatchObject({ short: [0.6, 0.6, 0.63] });
     expect(find("clan", "Improved ATM 6")?.long).toBe(0.6);
-    expect(find("clan", "Heavy Flamer")?.cite.errata).toBe("v1.6");
+    expect(find("clan", "Heavy Flamer")?.cite).toMatchObject({ errata: "v1.6" });
     for (const entry of WEAPON_ROW_OF) {
       expect(find(entry.tech, entry.name), entry.id).toBeDefined();
       expect(catalog.byId(entry.id), entry.id).toBeDefined();

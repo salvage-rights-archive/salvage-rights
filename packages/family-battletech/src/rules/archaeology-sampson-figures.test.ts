@@ -86,11 +86,26 @@ describe("the Sampson figures", () => {
     expect(battleValue1(unit, catalog).complete).toBe(true);
   });
 
-  it("leave the rounds unpriced in a unit's cost: a current book buys no ammunition (TechManual p. 282), and the Master Rules editions do not offer the rows", () => {
+  it("price the rounds only where the edition buys ammunition: not a current book (TechManual p. 282), the Master Rules at our figure (ruling 13)", () => {
     const light = catalog.byId("ammo-mech-buster-light-is");
     if (light === undefined) throw new Error("no Mech Buster round");
-    for (const edition of ["total-warfare", "master-rules-revised"]) expect([edition, ammoPriceOf(light, edition)]).toEqual([edition, undefined]);
+    expect(ammoPriceOf(light, "total-warfare")).toBeUndefined();
+    for (const edition of ["master-rules-1998", "master-rules-revised"]) {
+      expect([edition, ammoPriceOf(light, edition)]).toEqual([edition, { price: { perTon: 7_500 }, cite: { book: SAMPSON_FIGURES_BOOK, page: 1 }, checked: "text" }]);
+    }
     expect(sampsonFigureFields("ammo-mech-buster-light-is")[0]?.value).toBe("7,500 a ton, where the edition prices ammunition");
+  });
+
+  it("price the Gunslinger's Ultra PPCs under the Master Rules too: a Fan-made work goes to every edition at its own figures, which the book's list never borrows for canon rows", () => {
+    for (const edition of ["master-rules-1998", "master-rules-revised"]) {
+      const cost = unitCost(mechOf("Gunslinger GUN-3R", edition), catalog);
+      expect([edition, cost.unpriced.map((u) => u.name)]).toEqual([edition, []]);
+      expect([edition, cost.lines.filter((line) => line.label === "Ultra PPC").map((line) => [line.cost, line.cite.book])]).toEqual([edition, [[1_000_000, SAMPSON_FIGURES_BOOK], [1_000_000, SAMPSON_FIGURES_BOOK]]]);
+    }
+    // A canon row the Master Rules do not list still has no price there.
+    const canon = catalog.byId("improved-heavy-gauss-is");
+    expect(canon).toBeDefined();
+    expect(priceOf(canon!, "master-rules-revised")).toBeUndefined();
   });
 
   it("add the jump jets' cost once more for ground-effect jets", () => {
