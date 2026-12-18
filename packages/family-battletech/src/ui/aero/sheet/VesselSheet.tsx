@@ -100,11 +100,15 @@ function Diagram({ rect, facts, profile }: { rect: Rect; facts: VesselFacts; pro
 /** Structural Integrity (and, for a capital ship, the drive's and sail's integrity) in the middle of the diagram. */
 function SiBox({ rect, facts }: { rect: Rect; facts: VesselFacts }) {
   const w = 230;
-  const h = 200;
-  const x = rect.x + rect.w / 2 - w / 2;
-  const y = rect.y + 40 + 0.5 * (rect.h - 80) - h / 2 - (facts.capital ? 0 : 0);
   const circles = Math.min(Number(facts.si) || 0, MAX_SI_DRAWN);
   const extra = facts.data.filter(([label]) => /Integrity$/.test(label) && label !== "Structural Integrity");
+  // The drive's and sail's lines go under the last row of circles, and the box grows to hold them, so neither crosses the circles.
+  const rows = Math.ceil(circles / 10);
+  const below = 80 + Math.max(rows - 1, 0) * 20 + 7;
+  const lineY = (i: number) => below + 26 + i * 24;
+  const h = Math.max(200, extra.length === 0 ? 0 : lineY(extra.length - 1) + 14);
+  const x = rect.x + rect.w / 2 - w / 2;
+  const y = rect.y + 40 + 0.5 * (rect.h - 80) - h / 2;
   return (
     <g data-si="">
       <rect x={x} y={y} width={w} height={h} rx={14} fill="#fff" stroke={INK} strokeWidth={3} />
@@ -118,7 +122,7 @@ function SiBox({ rect, facts }: { rect: Rect; facts: VesselFacts }) {
         <circle key={i} cx={x + 22 + (i % 10) * 20.5} cy={y + 80 + Math.floor(i / 10) * 20} r={7} fill="#fff" stroke={INK} strokeWidth={2} />
       ))}
       {extra.map(([label, value], i) => (
-        <text key={label} x={x + w / 2} y={y + 168 + i * 24 - (extra.length - 1) * 24} fontSize={20} textAnchor="middle" fill={INK} {...squeeze(`${label}: ${value}`, 20, w - 12)}>
+        <text key={label} x={x + w / 2} y={y + lineY(i)} fontSize={20} textAnchor="middle" fill={INK} {...squeeze(`${label}: ${value}`, 20, w - 12)}>
           {`${label}: ${value}`}
         </text>
       ))}
