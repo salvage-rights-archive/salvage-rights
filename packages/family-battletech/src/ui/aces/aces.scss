@@ -414,6 +414,14 @@
   margin-left: var(--sr-space-2);
 }
 
+// A unit's hand entry and options take the row's whole width and may shrink to it: a long choice in a select stays inside the
+// screen rather than widening the page (a flex item is otherwise never narrower than its widest content).
+.aces-drawer__row .aces-hand {
+  flex: 1 1 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
 // The figures of a campaign: a label above its value, so nothing is wider than the screen.
 .aces-facts {
   margin: 0 0 var(--sr-space-3);
