@@ -60,6 +60,7 @@ const SAMPSON_ITEMS = [
   "ground-effect-jump-jets-is",
   "ammo-screamer-narc-pods-is",
   "medium-flamer-is",
+  "sampson-heavy-flamer-is",
   "block-clearer-ultra-heavy-flamer-is",
   "ultra-ppc-is",
   "mech-buster-light-is",
@@ -78,7 +79,7 @@ export const ARCHAEOLOGY_SITES: readonly ArchaeologySite[] = [
   {
     id: "sampson",
     title: "Sampson Mechanized Industries (Nic's BattleTech Page)",
-    meta: "36 pages · 31 designs built as 38 units, in every edition from 1998 on · 21 catalog rows · archived from Dec 1998",
+    meta: "36 pages · 31 designs built as 38 units, in every edition from 1998 on · 22 catalog rows · archived from Dec 1998",
     postedBy:
       "Nic and Chris, Nic's BattleTech Page (Sampson Mechanized Industries); the Ultra PPC is credited to Greg Loken, the Gunslinger to its designer David Matthew Gottlieb, and the Net Mechs designs to Nathan Galeotti, John Almond and an unnamed reader.",
     postedWhen:
@@ -88,9 +89,9 @@ export const ARCHAEOLOGY_SITES: readonly ArchaeologySite[] = [
     originalUrl: "http://infoweb.magi.com/~chopla/nicholas/NIC2.html",
     archiveUrl: "https://web.archive.org/web/19981203043232/http://infoweb.magi.com/~chopla/nicholas/NIC2.html",
     gathered:
-      "The whole site as the Wayback Machine kept it: 36 pages (main page, history and design philosophies, both catalogues, the R+D equipment page, 23 design pages and 4 Net Mechs pages), listed below with their original and archive links. All 28 catalogue links are recovered, the Black Widow BLWD-03 and the Conqueror DropShip included (the catalogue links conquer.htm; the page is at conquer.html). 31 designs: 16 'Mechs, 2 vehicles, 1 DropShip, 1 WarShip, 3 aerospace fighters, the Gunslinger and 7 reader designs; their own text is on this page. New Equipment page: 9 sections / 19 named terms. 18 retained terms are cataloged here: 'Mech Grenades (Mini-Grenade, Grenade, Demolition Charge), EMP Cannons (Small, Medium, Large), Ground-Effect Jump Jets, Screamer NARC Pods, Heavy Flamers (Medium Flamer and \"Block Clearer\" Ultra-Heavy Flamer), Ultra PPC, Mech Buster Assault Cannon (Light and Heavy models), Spider Drones (Basic and Advanced drones, Bomb/Sensor/Courier modules) and Stealth Cloak. The two Mech Buster models are separate rows; their two ammunition bins and the Screamer pod bin are catalog rows too.",
+      "The whole site as the Wayback Machine kept it: 36 pages (main page, history and design philosophies, both catalogues, the R+D equipment page, 23 design pages and 4 Net Mechs pages), listed below with their original and archive links. All 28 catalogue links are recovered, the Black Widow BLWD-03 and the Conqueror DropShip included (the catalogue links conquer.htm; the page is at conquer.html). 31 designs: 16 'Mechs, 2 vehicles, 1 DropShip, 1 WarShip, 3 aerospace fighters, the Gunslinger and 7 reader designs; their own text is on this page. New Equipment page: 9 sections / 19 named terms, all 19 cataloged here: 'Mech Grenades (Mini-Grenade, Grenade, Demolition Charge), EMP Cannons (Small, Medium, Large), Ground-Effect Jump Jets, Screamer NARC Pods, Heavy Flamers (Medium Flamer, Sampson's Heavy Flamer and \"Block Clearer\" Ultra-Heavy Flamer), Ultra PPC, Mech Buster Assault Cannon (Light and Heavy models), Spider Drones (Basic and Advanced drones, Bomb/Sensor/Courier modules) and Stealth Cloak. The two Mech Buster models are separate rows; their two ammunition bins and the Screamer pod bin are catalog rows too.",
     excluded:
-      "Heavy Flamer is left out: it is an exact existing Mordel match (Equipment id 156 \"Heavy Flamer\"). Only the retained terms are cataloged here. Left out of the site: the MIDI jukebox (film and TV tunes that are not Sampson's), the authors' e-mail addresses, and the personal pages on the same host (a home page, an HTML tutorial, family photos), none of which carry BattleTech material.",
+      "Left out of the site: the MIDI jukebox (film and TV tunes that are not Sampson's), the authors' e-mail addresses, and the personal pages on the same host (a home page, an HTML tutorial, family photos), none of which carry BattleTech material.",
     rights: `${ARCHAEOLOGY_SAMPSON_SHARING} The original site is dead (DNS fails).`,
     itemIds: SAMPSON_ITEMS,
     pages: SAMPSON_PAGES,
@@ -146,11 +147,23 @@ const SAMPSON_DEFAULTS = {
   cite: ARCHAEOLOGY_SAMPSON_BOOK,
 };
 
-const GRENADE_NOTE =
-  "Thrown 'Mech grenade. One ton carries 5 Mini-Grenades (10/5 damage at 0/1/2 hexes), 3 Grenades (20/10) or 1 Demolition Charge (40/20/10); each throw uses one. Needs one arm with a working hand actuator; the throwing arm may not fire other weapons or make a physical attack that turn. On a miss the grenade scatters 1 hex on 1-4 or 2 hexes on 5-6; a to-hit roll of 2 drops it at the throwing 'Mech's feet. It targets a hex but gets no -4 bonus for a stationary target. Impact fuse is a standard attack; timer and proximity fuses are options. A critical hit sets the grenades off as an ammunition explosion, and CASE does not protect against the overflow. The source prints no critical slots for grenades; one slot is assumed.";
+const GRENADE_RULES =
+  "One ton holds 5 Mini-Grenades, 3 Grenades or 1 Demolition Charge, and each throw uses one. Damage is by distance from the hex where it lands (that hex, one hex away, two hexes away). " +
+  "Thrown as a normal weapon attack, always at a hex, but without the -4 to-hit for an immobile target. It needs one fully working arm with its hand actuator, and cannot be thrown once both arms have actuator damage; " +
+  "the weapons in the throwing arm cannot fire that turn, and that arm cannot make a physical attack. A miss scatters 1 hex on 1-4 or 2 hexes on 5-6 (1D6); a to-hit roll of 2 drops it in the thrower's own hex. " +
+  "Fuses: impact, a standard attack; timer, the thrower secretly records the landing hex and it goes off just after the Movement Phase of the chosen turn, and a unit in the hex then may neither fire nor make a physical attack that turn; " +
+  "proximity, set for a tonnage when thrown, like a vibrabomb: each hex a 'Mech of that tonnage or more moves close to it, its owner rolls 1D6 and it goes off on 4-6 (\"close\" is not defined; the page's example rolls from three hexes away). " +
+  "Carried inside the 'Mech: a critical hit on the grenades sets them off as if they had landed in the 'Mech's own hex. " +
+  "Carried outside, on a front torso or leg location (record which): the first ton is free, more counts as cargo for encumbrance; every hit on that location, armor breached or not, rolls for a critical hit, a critical sets them off as an ammunition explosion, and CASE does not protect against it. " +
+  "The page prints no critical slots: one slot a ton is ours.";
+const GRENADE_NOTE = (damage: string): string => `Thrown 'Mech grenade: ${damage}. ${GRENADE_RULES}`;
 
 const EMP_NOTE = (targetHeat: number, turns: number, firingHeat: number, tons: number, slots: number) =>
-  `Direct-fire energy weapon. On a hit the target immediately gains ${String(targetHeat)} heat and takes +3 to all to-hit rolls for ${String(turns)} ${turns === 1 ? "turn" : "turns"} (neither the penalty nor the time is cumulative); the firing unit takes ${String(firingHeat)} heat. On a natural 2 to-hit roll the firing 'Mech takes the heat and firing penalty as if hit by its own weapon. The archived table prints ${String(tons)} t and ${String(slots)} critical ${slots === 1 ? "slot" : "slots"}.`;
+  `Direct-fire energy weapon; it does no damage. On a hit the target at once gains ${String(targetHeat)} heat, and its targeting is scrambled: +3 to all its to-hit rolls for the ${turns === 1 ? "next turn" : `next ${String(turns)} turns`}. ` +
+  "Hits add their heat, but the +3 never adds up and does not lengthen: a unit hit by several EMP cannons takes all their heat and a single +3 for the longest of their times. " +
+  `The firing unit takes ${String(firingHeat)} heat a shot. On a to-hit roll of 2 the shielding fails and the beam discharges into the firer: it takes the heat and the +3 as if hit by its own weapon, on top of its firing heat. ` +
+  `The archived table prints ${String(tons)} t and ${String(slots)} critical ${slots === 1 ? "slot" : "slots"}. ` +
+  "The page writes its rules for 'Mechs. Against a unit that keeps no heat scale (a vehicle, infantry) the heat does nothing and only the +3 applies, and a vehicle that fires it handles the firing heat as it does for its other energy weapons (our reading).";
 
 const MECH_BUSTER_NOTE = (minimum: number, shots: number) =>
   `Vehicle only: wheeled or tracked vehicles over 40 t; may not be mounted on 'Mechs. The source omits critical slots because of that restriction; one vehicle slot is assumed here. The gun's firing struts cost 1 MP to deploy or retract; when deployed the gun fires normally and the vehicle may not move; without deployed struts the gun is +3 to fire and the vehicle takes +3 on its Piloting check. Minimum range ${String(minimum)}; ${String(shots)} shots per ton.`;
@@ -162,7 +175,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       kind: "weapon",
       rulesLevel: "fan-made",
       units: ["mech", "industrialmech"],
-      type: "DB",
+      type: "DB, AE",
       heat: 0,
     },
     items: [
@@ -174,7 +187,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         slots: 1,
         damage: "10/5",
         range: [0, 2, 4, 6],
-        printedNote: GRENADE_NOTE,
+        printedNote: GRENADE_NOTE("10 damage in the hex where it lands, 5 one hex away"),
       },
       {
         id: "mech-grenade-is",
@@ -184,7 +197,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         slots: 1,
         damage: "20/10",
         range: [0, 2, 4, 6],
-        printedNote: `Source name: Grenade (in the 'Mech Grenades section). ${GRENADE_NOTE}`,
+        printedNote: `Source name: Grenade (in the 'Mech Grenades section). ${GRENADE_NOTE("20 damage in the hex where it lands, 10 one hex away")}`,
       },
       {
         id: "demolition-charge-is",
@@ -194,7 +207,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         slots: 1,
         damage: "40/20/10",
         range: [0, 1, 2, 3],
-        printedNote: GRENADE_NOTE,
+        printedNote: GRENADE_NOTE("40 damage in the hex where it lands, 20 one hex away, 10 two hexes away"),
       },
     ],
   },
@@ -258,7 +271,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         aliases: ["GEJJ", "Ground Effect Jump Jets"],
         tons: 0,
         printedNote:
-          "Fan-made modification of standard jump jets, not a separate mount: the 'Mech needs at least one jump jet in each leg and at least one in a torso, and may weigh no more than 75 t. It slides on the ground effect at triple its normal jump MP, is treated as a hovercraft for terrain restrictions and MP costs, pays for turns and elevation changes as usual, and may climb only one elevation level at a time. It gains 1 heat per MP used and is treated as having jumped the number of hexes moved for targeting. Modified jump jets cost double in C-bills and CV.",
+          "A way of fitting standard jump jets, not a mount of its own: the 'Mech needs at least one jump jet in each leg and at least one in a torso, and may weigh no more than 75 tons. Jets so modified cost double in C-bills and in CV. Sliding on the ground effect, the 'Mech moves up to triple its normal Jumping MP. It is treated as a hovercraft for terrain restrictions and MP costs (it cannot enter terrain a hovercraft cannot), still pays for every facing change and change of elevation, and may climb only one level at a time. It gains 1 heat for each MP used, as for a jump. For to-hit it counts as having jumped the hexes it moved: +3 to its own fire, and the attacker's modifier for those hexes plus 1 for jumping. It may cross water as a hovercraft does, but a 'Mech that ends its move over water of depth 1 or more sinks to the bottom (the page's example).",
       },
     ],
   },
@@ -278,7 +291,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         aliases: ["Screamer NARC Pod", "Screamer Pods"],
         shotsPerTon: 6,
         printedNote:
-          "Alternative NARC pod, used in place of standard NARC ammunition (6 pods per ton). Acts as a normal NARC pod for NARC-sensitive missiles. The beacon answers only a coded pulse from a friendly unit, lasts up to two months, transmits precise GPS location and always counts as a TAG lock for Arrow IV homing missiles. It costs triple the standard NARC pod price in CV and C-bills. Fragile: when the hit location is hit again, roll 2d6 secretly; the beacon is destroyed on 11+. Casual inspection notices it only after 3d6 days of active use; repair or maintenance finds it automatically.",
+          "Ammunition for a NARC Missile Beacon launcher, fired in place of standard NARC pods (6 pods a ton). It acts as a normal NARC pod for NARC-sensitive missiles. The pod transmits only when a friendly unit pulses it with its code: in a double-blind game the side that owns the beacon always knows where the beaconed unit is, and the beaconed unit always counts as having a TAG lock on it, so Arrow IV homing missiles can always home on it. It is fragile: note the location the pod hits; each later hit on that location destroys it on 11+ on 2D6, rolled in secret. Its battery lasts up to two months, depending on how often it is pulsed. Casual inspection notices it only after 3D6 days, and only while the unit is in active use (a unit not in fairly constant use is unlikely to find it before the battery dies); repair or maintenance finds it at once. It costs three times a standard NARC pod, in C-bills and in CV.",
       },
     ],
   },
@@ -302,7 +315,21 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         damage: "6",
         range: [0, 2, 4, 6],
         printedNote:
-          "Used as a standard flamer. The target takes 6 damage and 4 heat; the flamer may set a flammable target hex on fire (test as a standard small flamer). Does 1.5 times damage to unarmored infantry.",
+          "Fired as a standard weapon, 7 heat to the firer. The target takes 6 damage and gains 4 heat (the table prints a damage and a heat-to-target column; both apply on a hit: our reading). It may set a flammable target hex on fire: test as for a standard (small) flamer. Does 1.5 times damage to unarmored infantry.",
+      },
+      {
+        // The site's Heavy Flamer shares only its name with the canon one (1.5 t, 1 slot, 4 damage): it is the middle of Sampson's
+        // three flamers, so it is its own row, named for its maker to keep the two apart in the picker.
+        id: "sampson-heavy-flamer-is",
+        name: "Sampson Heavy Flamer",
+        aliases: ["Heavy Flamer (Sampson)"],
+        tons: 9,
+        slots: 4,
+        heat: 16,
+        damage: "10",
+        range: [0, 4, 8, 12],
+        printedNote:
+          "Sampson's own Heavy Flamer, not the canon Heavy Flamer (the page prints it as \"Heavy Flamer\"; the name here keeps the two apart). Fired as a standard weapon, 16 heat to the firer. The target takes 10 damage and gains 7 heat (both columns apply on a hit: our reading). It may set a flammable target hex on fire: test as for a standard (small) flamer. Does 1.5 times damage to unarmored infantry.",
       },
       {
         id: "block-clearer-ultra-heavy-flamer-is",
@@ -315,7 +342,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         range: [0, 3, 6, 9],
         type: "AI, DE, H, AE",
         printedNote:
-          "Used as a standard flamer. The target takes 20 damage and 13 heat; all other units in the 1-hex area take 5 points of artillery damage and 6 heat. The target and the area-effect hexes may be set on fire (test as a standard small flamer). Does 1.5 times damage to unarmored infantry.",
+          "Fired as a standard weapon, 24 heat to the firer, with a one-hex area effect. The target takes 20 damage and gains 13 heat; every other unit in the area (the hexes around the target) takes 5 points of artillery damage and gains 6 heat (both columns apply on a hit: our reading). The target hex and the area hexes may be set on fire: test each as for a standard (small) flamer. Does 1.5 times damage to unarmored infantry.",
       },
     ],
   },
@@ -340,7 +367,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         damage: "50/20",
         range: [0, 10, 30, 75],
         printedNote:
-          "Built by Sampson engineers as a practical joke on a commander who complained about Sampson PPC damage; credited to Nic's friend Greg Loken. It does 50 damage to the target and 20 damage in a 1-hex radius about it, with 25 heat, ranges 10/30/75 and a 3-turn recharge between shots. Only The Wildcards Assault Unit uses it. Rated Unlimited: a 50-damage, range-75 area weapon built as a joke, far beyond fan-made order of battle gear.",
+          "Direct-fire energy weapon: 50 damage to the target and 20 to everything within one hex of it, 25 heat, range 10/30/75 with no minimum. After a shot it must recharge for three turns (our reading of \"recharge time is three turns\": it fires again no sooner than the fourth turn after the shot). The page sets no limit on whom the 20 points strike: friend and foe alike, the firer too if it stands within the radius (our reading). The page's story: built by Sampson engineers as a practical joke on a commander who complained of the feeble damage of Sampson PPCs (a PPC with two complete particle accelerators, on a modified Hetzer chassis); credited to Nic's friend Greg Loken; only The Wildcards Assault Unit uses it. Rated Unlimited: a 50-damage, range-75 area weapon built as a joke, far beyond Fan-made order-of-battle gear.",
       },
     ],
   },
@@ -417,9 +444,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         aliases: ["Basic Drone", "Spider Drone (Basic)"],
         tons: 2,
         slots: 1,
-        damage: "8",
         printedNote:
-          "2 t, 1 slot; MP 2, 8 damage; cost 50 CV. Small, camouflaged and stealthed: may hide like unarmored infantry and use the optional move-while-hidden rule; spotted at half infantry range in double-blind games; always +3 to be hit. May carry a Bomb, Sensor or Courier module. Cannot enter water, heavy woods, rough, rubble or building hexes. Must be programmed: any friendly unit with line of sight to it may send a new order (go to hex X, follow a unit, wait, or explode after X turns for a bomb) in place of firing; orders are written down and it stays put when done.",
+          "A small four-legged robot drone, carried as equipment: 2 t, 1 slot; MP 2; Damage 8; 50 CV. Always +3 to be hit. It may hide like unarmored infantry and use the optional move-while-hidden rule; in a double-blind game it is spotted at half the range of infantry. It pays MP as infantry does and may climb only one level at a time (the page says this of the bomb drone; our reading is that it holds for every drone). It cannot enter water. The basic drone cannot enter heavy woods, rough, rubble or building hexes either. It moves only by orders: in place of firing, any friendly unit with line of sight to it may give it a new order, written down: go to a hex, follow a unit, wait, or (with a bomb module) explode after a number of turns. When it has done its order it stays in its hex until ordered again. It may carry one module: bomb, sensor or courier. The page does not say how a unit puts a drone out or takes it back: our reading is that the carrier sets it down in its own hex, or picks it up from there, in the End Phase of a turn in which the carrier did not move. The page's \"Damage\" column (8 for the basic drone, 16 for the advanced) is not explained: our reading is the damage that destroys the drone, not damage it deals; it makes no attack of its own except with a bomb module. ",
       },
       {
         id: "advanced-spider-drone-is",
@@ -427,9 +453,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         aliases: ["Advanced Drone", "Spider Drone (Advanced)"],
         tons: 2,
         slots: 1,
-        damage: "16",
         printedNote:
-          "2 t, 1 slot; MP 5, 16 damage; cost 400 CV. Uses the same stealth and basing rules as the Basic Spider Drone (+3 to be hit, may hide like unarmored infantry, spotted at half infantry range, cannot enter water) but may pass through any other terrain and is moved as a regular unit. With a sensor package it may act as a C3 slave or TAG spotter.",
+          "A small four-legged robot drone with a much better computer brain, carried as equipment: 2 t, 1 slot; MP 5; Damage 16; 400 CV. Always +3 to be hit. It may hide like unarmored infantry and use the optional move-while-hidden rule; in a double-blind game it is spotted at half the range of infantry. It pays MP as infantry does and may climb only one level at a time (the page says this of the bomb drone; our reading is that it holds for every drone). It cannot enter water. Unlike the basic drone it may enter any other terrain, and it needs no orders: it is moved as a regular unit. With a sensor module it may also act as a C3 slave or a TAG spotter. It may carry one module: bomb, sensor or courier. The page does not say how a unit puts a drone out or takes it back: our reading is that the carrier sets it down in its own hex, or picks it up from there, in the End Phase of a turn in which the carrier did not move. The page's \"Damage\" column (8 for the basic drone, 16 for the advanced) is not explained: our reading is the damage that destroys the drone, not damage it deals; it makes no attack of its own except with a bomb module. ",
       },
       {
         id: "spider-drone-bomb-module-is",
@@ -439,7 +464,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         slots: 0,
         damage: "60/40/20",
         printedNote:
-          "Drone module; cost 50 CV; adds no mass or slots. The bomb drone moves as infantry and may climb one elevation level at a time. On entering a unit's hex it detonates: 60 artillery damage to that unit, 40 artillery damage to any other units in the hex, and 20 artillery damage to units in surrounding hexes. If destroyed by weapons fire it detonates on a roll of 6+.",
+          "Drone module: 50 CV; adds no mass or slots. A bomb drone ordered to follow a unit tries to blow itself up on it: when it enters that unit's hex it explodes, doing 60 points of artillery damage to that unit, 40 to every other unit in the hex and 20 to every unit in the surrounding hexes. It may also be ordered to explode after a number of turns. Destroyed by weapons fire, it explodes on 6+ (2D6: our reading; the page names no dice).",
       },
       {
         id: "spider-drone-sensor-module-is",
@@ -448,7 +473,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         tons: 0,
         slots: 0,
         printedNote:
-          "Drone module; cost 70 CV; adds no mass or slots. Roving sensor and camera: the drone acts as a spotter in double-blind games, treated as having vehicle sensors. An Advanced Spider Drone with a sensor package may also act as a C3 slave or TAG spotter.",
+          "Drone module: 70 CV; adds no mass or slots. A compact sensor array and a communications computer: in a double-blind game the drone acts as a spotter, with a vehicle's sensors. An advanced drone with it may also act as a C3 slave or a TAG spotter.",
       },
       {
         id: "spider-drone-courier-module-is",
@@ -456,7 +481,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         aliases: ["Spider Drone Courier"],
         tons: 0,
         slots: 0,
-        printedNote: "Drone module; cost 20 CV; adds no mass or slots. Carries about one cubic metre of cargo, messages or small supplies.",
+        printedNote: "Drone module: 20 CV; adds no mass or slots. Carries about a cubic metre of cargo: of little use in battle, but such a drone can carry messages or small supplies a long way with little chance of being intercepted.",
       },
     ],
   },
@@ -475,7 +500,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         name: "Stealth Cloak",
         aliases: ["Stealth Cloaking System"],
         printedNote:
-          "Aerospace fighter only; 1.5 t, 2 critical slots, CV 320; installing it doubles the fighter's cost. While cloaked, no weapons fire may be directed at the craft on the space map and fire at the craft on the low-altitude map is at +4. The cloaked craft cannot fire and may use at most 2 thrust points per turn; the cloak does not work if the fighter's heat is over 10. Engaging the cloak takes a full turn, during which the craft obeys the movement limits and gets no benefit but may fire; decloaking is instantaneous. Even while uncloaked it acts as an Angel ECM suite. It includes a heat-expansion fuel system: the fighter may make insystem transit at up to 1 g and burns 1 ton of fuel per burn-day; above 1 g it must switch to the raw fusion drive. Not useful on ground units.",
+          "Aerospace fighter only: 1.5 t, 2 critical slots, 320 CV; installing it doubles the fighter's cost. While the cloak is on, no weapon may fire at the craft on the space map, and fire at it on the low-altitude map is at +4. In a refereed game a cloaked craft may be hidden: its position, heading and speed go to the referee in secret at the end of each turn. A cloaked craft cannot fire and may use at most 2 thrust points a turn, and the cloak does not work while the fighter's heat is over 10. Engaging it takes a full turn, in which the craft keeps the cloak's movement limit and gets none of its benefit but may fire; dropping it is instant. The craft is not invisible to the eye: the cloak baffles radar and other long-range detection. Even with the cloak off it acts as an Angel ECM suite. It includes a heat-expansion fuel system: the fighter may make in-system transits like a DropShip at up to 1 G, burning 1 ton of fuel a burn-day; above 1 G it must switch to its raw fusion drive. It is of little use on ground units.",
       },
     ],
   },

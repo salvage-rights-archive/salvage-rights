@@ -373,6 +373,16 @@
   }
 }
 
+/* A Sampson design's TRO header, as its page prints it, above the page's notes. */
+.ft-tro {
+  margin-bottom: var(--sr-space-3);
+}
+
+.ft-tro__items {
+  margin: 0;
+  padding-left: var(--sr-space-4, 1.25rem);
+}
+
 @media (max-width: 34rem) {
   .ft-fields {
     grid-template-columns: minmax(0, 1fr);

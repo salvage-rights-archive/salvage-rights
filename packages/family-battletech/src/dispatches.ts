@@ -6,6 +6,18 @@ import type { Dispatch } from "@salvage-rights/shared";
  */
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
+    date: "2026-12-18",
+    kind: "patched",
+    title: "Sampson's readouts, Heavy Flamer and grenades, set right",
+    text: "Each Sampson design on the Archaeology-TRO now shows the readout its page prints above its notes: chassis, power plant, armor, the named guns, the maker, and the communications and targeting gear. Sampson's own Heavy Flamer is in the catalog at last. We had left it out as a copy of the canon weapon, but only the name is the same: Sampson's weighs 9 tons and does 10 damage. The 'Mech grenades now carry the page's full rules: damage by distance, timer and proximity fuses, and carrying grenades outside the 'Mech, the only case where CASE does not help.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "patched",
+    title: "WarShip sheets: drive and sail integrity",
+    text: "On a JumpShip or WarShip record sheet, the K-F drive and sail integrity lines no longer run across the Structural Integrity circles. Under AeroTech 2 both figures are now whole numbers, rounded to the nearest, as that book's own record sheets print them.",
+  },
+  {
     date: "2026-12-17",
     kind: "found",
     title: "All of Sampson Mechanized Industries, back from 1998",

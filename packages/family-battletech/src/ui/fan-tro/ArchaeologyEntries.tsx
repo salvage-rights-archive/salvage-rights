@@ -1,7 +1,7 @@
 // The entries on the Archaeology-TRO pages: a fact list, a catalog row, an armor mapping and a saved Solaris7 work.
 import { Fragment, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
-import type { SampsonDesign, SampsonPage } from "../../data/archaeology-sampson";
+import type { SampsonDesign, SampsonPage, SampsonTroLine } from "../../data/archaeology-sampson";
 import type { Solaris7Work } from "../../data/solaris7-bays";
 import HexapodRules from "./HexapodRules";
 import { BuiltMark } from "./ArchaeologyTiles";
@@ -177,6 +177,29 @@ export function PageEntry({ page }: { page: SampsonPage }) {
   );
 }
 
+/** A design page's TRO header as the page prints it: each label and value, with the armament listed under its label. */
+function TroHeader({ name, lines }: { name: string; lines: readonly SampsonTroLine[] }) {
+  return (
+    <dl className="ft-fields ft-tro" aria-label={`${name}: technical readout`}>
+      {lines.map((line, i) => (
+        <Fragment key={i}>
+          <dt>{line.label}</dt>
+          <dd>
+            {line.value}
+            {line.items !== undefined && (
+              <ul className="ft-tro__items">
+                {line.items.map((item, j) => (
+                  <li key={j}>{item}</li>
+                ))}
+              </ul>
+            )}
+          </dd>
+        </Fragment>
+      ))}
+    </dl>
+  );
+}
+
 const MARKS = { "*": "uses Tactical Handbook equipment", "#": "uses special equipment from the R+D page or another site" } as const;
 
 export function DesignEntry({ design, page }: { design: SampsonDesign; page?: SampsonPage }) {
@@ -201,6 +224,7 @@ export function DesignEntry({ design, page }: { design: SampsonDesign; page?: Sa
         <span className="ft-entry__meta">{`${design.kind}, ${mass}`}</span>
       </summary>
       <div className="ft-entry__body">
+        {design.tro !== undefined && <TroHeader name={design.name} lines={design.tro} />}
         {design.fluff.length === 0 ? <p>The page prints the design without a description.</p> : design.fluff.map((text, i) => <p key={i}>{text}</p>)}
         <Fields fields={fields} />
         {units.length > 0 && (
