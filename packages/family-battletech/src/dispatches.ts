@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "added",
+    title: "Hills and line of sight for Alpha Strike and Aces",
+    text: "The same level rules now help at the Alpha Strike and Aces tables. Alpha Strike's battlefield page has a new calculator, Line of sight and partial cover by levels, from the Commander's Edition rules for hex maps: give each unit's ground and the hills, buildings, woods or water on the line, and it says whether the shot is blocked, whether woods intervene, and whether the target 'Mech has partial cover. It works in hexes or in inches on a table, where 1 inch of height is a level, so the cardboard hills and buildings of the Aces and Scouring Sands sortie maps read straight off their marked heights. On an Aces attack, open it under Terrain and press Tick the terrain boxes from this: it sets woods and partial cover for you, for your own attacks and for an automated unit's.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "Hills, canyons and true line of sight on the map board",
     text: "The Classic map board now reads the levels of the ground the way Total Warfare does. A standing 'Mech's eyes are two levels above its hex, a vehicle's one; a hill, building, woods or water in the way blocks only when it is as high as both units, or stands next to one and is as high as that one. So a 'Mech on a hill sees over the woods below, a Level 1 building no longer hides a 'Mech behind it, and a 'Mech in Depth 2 water is hidden from everything above the surface. A hex one level above a standing 'Mech's ground, next to it on the line, gives it partial cover, unless the shot comes from higher up. When the line runs exactly between two hexes, the board picks the side that shelters the target. Hills are shaded and outlined by their contours. Redstone Canyon is now cut three levels into a plateau with a ramp down each wall, Tycho Scarp's plateau climbs in steps at its break, Halden's hill and the Ridge Line have real slopes, and a new map, Broken Hills, has two summits either side of a creek. The extendable turret now simply adds a level to whichever end raises it.",

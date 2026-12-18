@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Link } from "react-router";
 import { AS_SCAS } from "../../data/as-abilities";
 import { AS_AUGMENTATIONS, AS_COMPANION_OPTIONS, AS_QUIRKS } from "../../data/as-companion";
@@ -6,52 +5,11 @@ import type { CompanionNote } from "../../data/as-companion";
 import { AS_SCA_INFO } from "../../data/as-sca-info";
 import { offersOptional } from "../../rules/as-aids";
 import { calculatorsFor } from "../../rules/as-battlefield";
-import { CALC_GROUPS, defaults } from "../../rules/as-calc";
-import type { CalcField, Calculator } from "../../rules/as-calc";
+import { CALC_GROUPS } from "../../rules/as-calc";
 import { playLevel } from "../../rules/as-force";
 import AsPlayFilter from "./AsPlayFilter";
+import CalculatorCard from "./CalculatorCard";
 import { usePlaySettings } from "./playSettings";
-
-const rollDie = () => 1 + Math.floor(Math.random() * 6);
-
-/** One answer of a calculator. A dice answer has a button that rolls it. */
-function Field({ calc, field, value, set }: { calc: Calculator; field: CalcField; value: string; set: (value: string) => void }) {
-  const id = `bf-${calc.id}-${field.id}`;
-  if (field.kind === "check") {
-    return (
-      <label className="as-aids__flag" htmlFor={id}>
-        <input id={id} type="checkbox" checked={value === "1"} onChange={(event) => { set(event.target.checked ? "1" : ""); }} />
-        {field.label}
-      </label>
-    );
-  }
-  if (field.kind === "select") {
-    return (
-      <div className="bt-field">
-        <label htmlFor={id}>{field.label}</label>
-        <select id={id} value={value} onChange={(event) => { set(event.target.value); }}>
-          {(field.options ?? []).map(([option, text]) => (
-            <option key={option} value={option}>
-              {text}
-            </option>
-          ))}
-        </select>
-      </div>
-    );
-  }
-  const dice = field.kind === "roll" ? 2 : field.kind === "die" ? 1 : 0;
-  return (
-    <div className="bt-field">
-      <label htmlFor={id}>{field.label}</label>
-      <input id={id} type="number" inputMode="numeric" min={dice || field.min} max={dice ? dice * 6 : field.max} step={field.step} value={value} onChange={(event) => { set(event.target.value); }} />
-      {dice > 0 && (
-        <button type="button" className="bt-button bt-button--secondary" aria-label={`Roll: ${field.label}`} onClick={() => { set(String(dice === 2 ? rollDie() + rollDie() : rollDie())); }}>
-          Roll
-        </button>
-      )}
-    </div>
-  );
-}
 
 /** A closed list of rules that need no sum, each with its page in the Companion. */
 function Notes({ title, list, extra }: { title: string; list: readonly CompanionNote[]; extra?: (note: CompanionNote) => string }) {
@@ -71,34 +29,6 @@ function Notes({ title, list, extra }: { title: string; list: readonly Companion
 }
 
 const QUIRK_COST = new Map(AS_QUIRKS.map((q) => [q.id, typeof q.cost === "number" && q.cost > 0 ? `+${String(q.cost)}` : String(q.cost)]));
-
-/** One calculator, closed until it is wanted. */
-function CalculatorCard({ calc }: { calc: Calculator }) {
-  const [open, setOpen] = useState(false);
-  const [values, setValues] = useState<Record<string, string>>(() => defaults(calc));
-  const fields = calc.fields.filter((f) => f.when === undefined || f.when(values));
-  const set = (field: CalcField) => (value: string) => { setValues((was) => ({ ...was, [field.id]: value })); };
-  return (
-    <details className="as-battlefield__calc" onToggle={(event) => { setOpen(event.currentTarget.open); }}>
-      <summary>{calc.title}</summary>
-      {open && (
-        <div role="group" aria-label={calc.title}>
-          {calc.hint !== undefined && <p className="bt-hint">{calc.hint}</p>}
-          <div className="as-aids__grid">
-            {fields.filter((f) => f.kind !== "check").map((f) => <Field key={f.id} calc={calc} field={f} value={values[f.id] ?? ""} set={set(f)} />)}
-          </div>
-          {fields.filter((f) => f.kind === "check").map((f) => <Field key={f.id} calc={calc} field={f} value={values[f.id] ?? ""} set={set(f)} />)}
-          <div role="status" aria-live="polite" className="as-aids__result">
-            {calc.run(values).map((line, i) => (
-              <p key={i}>{line}</p>
-            ))}
-          </div>
-          <p className="bt-hint">{calc.cite}</p>
-        </div>
-      )}
-    </details>
-  );
-}
 
 /**
  * The Alpha Strike rules that need the table itself: terrain, buildings, artillery, aircraft and the operations around a battle. Each is a

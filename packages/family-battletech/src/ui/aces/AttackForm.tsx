@@ -44,6 +44,9 @@ import { usesLeft } from "../../rules/as-spa-table";
 import { canUseIf, currentOv, currentRear, isWaterOnly, tagRange, tracksHeat, waterOnlyNote } from "../../rules/as-play";
 import { resolveMultipleRolls } from "../../rules/as-attack";
 import { forceOf, turnStateOf, unitById } from "../../rules/aces-turn";
+import { asSight, sightAskOf, sightCalc, sightFlags } from "../../rules/as-sight";
+import type { CalcValues } from "../../rules/as-calc";
+import CalculatorCard from "../as/CalculatorCard";
 import type { Apply } from "./ActivationCard";
 import { chipOf } from "./UnitsDrawer";
 
@@ -54,6 +57,16 @@ export const TERRAIN: { id: AsAttackFlag; label: string }[] = [
   { id: "partial-cover", label: "The target has partial cover" },
   { id: "target-hull-down", label: "The target is hull-down" },
 ];
+
+/** The terrain boxes after the sight calculator's answer: its woods and partial cover replace the old ones; hull-down stays as it was. */
+export function terrainFromSight(was: readonly AsAttackFlag[], values: CalcValues): AsAttackFlag[] {
+  return [...was.filter((flag) => flag !== "woods" && flag !== "partial-cover"), ...sightFlags(asSight(sightAskOf(values)))];
+}
+
+/** Works out woods and partial cover from the heights on the table (Commander's Edition pp. 68-70), and ticks the boxes. */
+export function SightHelper({ onUse }: { onUse: (values: CalcValues) => void }) {
+  return <CalculatorCard calc={sightCalc} action={{ label: "Tick the terrain boxes from this", run: onUse }} />;
+}
 
 const validRoll = (n: number): boolean => Number.isInteger(n) && n >= 2 && n <= 12;
 const validDie = (n: number): boolean => Number.isInteger(n) && n >= 1 && n <= 6;
@@ -493,6 +506,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
                 {t.label}
               </label>
             ))}
+            <SightHelper onUse={(values) => { setTerrain(terrainFromSight(terrain, values)); }} />
           </fieldset>
           {tn && tn.blocked && <p role="alert">{tn.blocked.id === "out-of-range" ? attacker.play.reach === undefined ? "That is beyond Long range, so this unit cannot attack it with weapons." : "That is beyond the ranges of this game, so this unit cannot attack it with weapons." : "A unit that sprinted cannot attack."}</p>}
           {tn && !tn.blocked && (
