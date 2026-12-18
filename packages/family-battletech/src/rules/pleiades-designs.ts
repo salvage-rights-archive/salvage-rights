@@ -27,6 +27,13 @@ const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog)
   );
 };
 
+/** The cells a sheet's split items fill, both parts of each, so the builder places nothing there. */
+const reservedBySplits = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog) =>
+  (spec.splits ?? []).flatMap(([equipmentId, location, slot, second, secondSlot, slots]) => {
+    const total = Number((catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId))?.slots ?? slots);
+    return [[location, slot, total - slots] as const, [second, secondSlot, slots] as const];
+  });
+
 const sheetRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const clan = spec.techBase === "mixed" || spec.techBase === "clan";
   const sinks = spec.heatSinkType === "double-clan" ? "double-heat-sink-clan" : spec.heatSinkType === "double" ? "double-heat-sink-is" : "heat-sink-is";
@@ -47,10 +54,15 @@ const sheetRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog
     ...(spec.armorType === undefined ? {} : { armorType: spec.armorType }),
     ...arms,
     armor: spec.armor,
+    ...(spec.configuration === undefined ? {} : { configuration: spec.configuration }),
     mounts: placedMounts({
-      model: spec.model === "" ? spec.chassis : spec.model, editionId, catalog, items, jump: spec.jetsAt === undefined ? spec.jump : 0, heatSinks: spec.sinksAt === undefined ? spec.heatSinks : 0, engine: spec.engine, sinkId: sinks,
+      model: spec.model === "" ? spec.chassis : spec.model, editionId, catalog, items, jump: spec.jetsAt === undefined ? spec.jump : 0,
+      ...(spec.techBase === "clan" ? { jetId: "jump-jet-clan" } : {}), heatSinks: spec.sinksAt === undefined ? spec.heatSinks : 0, engine: spec.engine, sinkId: sinks,
       sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms,
       ...(spec.cells === undefined ? {} : { cells: spec.cells }),
+      ...(spec.overflow === undefined ? {} : { overflow: spec.overflow }),
+      ...(spec.configuration === "quad" ? { quad: true as const } : {}),
+      ...(spec.splits === undefined ? {} : { reserve: reservedBySplits(spec, editionId, catalog) }),
     }),
     cite: { book: spec.book, page: 1 },
     official: { book: spec.book, page: 1 },
@@ -58,7 +70,7 @@ const sheetRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog
   });
   // A homebrew design is never OFFICIAL: take off the mark the shared builder puts on, keep its source line and price.
   unmarkOfficial(record);
-  record.rulesLevel = "fan-made";
+  record.rulesLevel = spec.rulesLevel ?? "fan-made";
   record.year = spec.year;
   if (spec.myomer !== undefined) record.chassis.myomer = spec.myomer;
   if (spec.cockpit !== undefined) record.chassis.cockpit = spec.cockpit;
@@ -79,6 +91,15 @@ const sheetRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog
     used.add(mount.id);
     mount.location = location;
     mount.slot = slot;
+  }
+  // An item laid over two locations: its first part where the sheet starts it, the rest in the next location.
+  for (const [equipmentId, location, slot, second, secondSlot, slots] of spec.splits ?? []) {
+    const mount = record.mounts.find((one) => one.equipmentId === equipmentId && !used.has(one.id));
+    if (mount === undefined) continue;
+    used.add(mount.id);
+    mount.location = location;
+    mount.slot = slot;
+    mount.split = { location: second, slot: secondSlot, slots };
   }
   // The structure's and the armor's slots go into what the sheet's items leave free; what finds no slot stays unplaced.
   for (const [part, type, at] of [["structure", spec.structure, spec.structureAt], ["armor", spec.armorType, spec.armorAt]] as const) {
@@ -128,6 +149,10 @@ const vehicleRecord = (spec: PleiadesVehicleSpec, editionId: string, catalog: Ca
   }));
   return record;
 };
+
+/** Any homebrew design kept in a Pleiades-style spec (Pleiades Mechworks' own, Sampson Mechanized Industries') as a unit of `editionId`. */
+export const homebrewRecordOf = (spec: PleiadesMechSpec | PleiadesVehicleSpec, editionId: string, catalog: Catalog): MechRecord | VehicleRecord =>
+  spec.family === "vehicle" ? vehicleRecord(spec, editionId, catalog) : mechRecord(spec, editionId, catalog);
 
 /** An OmniMech's chassis: the base is what its first sheet fixes, and each sheet's other items are the pods of one configuration. */
 const omniChassis = (specs: readonly PleiadesMechSpec[], editionId: string, catalog: Catalog): OmniChassis => {

@@ -41,9 +41,10 @@ describe("the AeroTech printed designs, as the list shows them", () => {
 
   it("offers each edition its own designs and the editions with none no list", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
-    // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from.
+    // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from, then Sampson Mechanized Industries' eight (Fan-made).
     const rows = within(at2.container).getAllByRole("listitem").map((row) => row.textContent);
-    expect(rows).toHaveLength(64);
+    expect(rows).toHaveLength(72);
+    expect(rows.filter((row) => row?.includes("Fan-made, not OFFICIAL"))).toHaveLength(8);
     expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
     expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
     expect(within(at2.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "Record Sheets, from TRO 3025: Conventional fighters", "Record Sheets, from TRO 3025: Fighters", "Record Sheets, from TRO 3025: DropShips", "Record Sheets, from AeroTech 2: Conventional fighters", "Record Sheets, from TRO 3026: Conventional fighters", "Record Sheets, from AeroTech (1986): Fighters", "Record Sheets, from AeroTech 2: Fighters", "More designs for this edition"]);
@@ -67,8 +68,10 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     for (const row of compendium) expect(row).toContain("OFFICIAL");
     expect(compendium.find((row) => row.includes("Wildcat"))).toMatch(/Corrected from the original print/);
     expect(compendium.find((row) => row.includes("Cerberus"))).toMatch(/Kept as printed: .*undetermined/);
-    const current = rowsOf("tw-tm-so");
+    // The current rules also list Sampson Mechanized Industries' four fighters and four large craft (the Archaeology-TRO), Fan-made.
+    const current = rowsOf("tw-tm-so").filter((row) => !row.includes("Fan-made"));
     expect(current).toHaveLength(6);
+    expect(rowsOf("tw-tm-so").filter((row) => row.includes("Fan-made, not OFFICIAL"))).toHaveLength(8);
     for (const row of current) expect(row).toContain("Licensed non-canon here, not OFFICIAL");
     expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(6);
   });
@@ -118,6 +121,7 @@ describe("the AeroTech home", () => {
     expect(screen.queryByRole("button", { name: "Add Eagle" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
-    expect(screen.getAllByRole("button", { name: /^Add / })).toHaveLength(6);
+    // The magazine's six and Sampson Mechanized Industries' eight (four fighters and four large craft), Fan-made.
+    expect(screen.getAllByRole("button", { name: /^Add / })).toHaveLength(14);
   });
 });

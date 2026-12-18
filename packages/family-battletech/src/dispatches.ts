@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "found",
+    title: "All of Sampson Mechanized Industries, back from 1998",
+    text: "We went back through the Internet Archive for every page of Nic and Chris's Sampson Mechanized Industries, a BattleTech fan site gone since the early 2000s. All 36 pages are recovered, the two designs we had missed included: the four-legged Black Widow BLWD-03 and the 35,000-ton Conqueror DropShip. The site offered its designs to readers and asked only to be told of problems, so we take that as sharing. Its page in the Archaeology-TRO now carries the history of the Warhammer system and Sampson's design philosophy, each of the 31 designs in the authors' own words, and a link to the original and the archived copy of every page. All 31 designs are now built too, as 38 units, and each is offered by every edition from the rules in force when its page went up. The 24 'Mechs, the Paranoia hovertank and the five Avenger tanks are in the BattleTech Master Rules (1998 and Revised), Total Warfare and the Core Rulebook. The three fighters, the Arrow II's heavy assault version, the Conqueror DropShip with its two variants and the Halifax WarShip are in BattleSpace, AeroTech 2 (and Revised) and the current AeroTech rules. The large craft are held as printed in BattleSpace terms, the way their pages give them, and copied into the later books with their armor, bays and ammunition. The Arrow II carries the site's own Stealth Cloak, and the heavy assault version its Ultra PPC. Each is Fan-made, opens from its entry on the site page, and says in its notes wherever the page's figures do not add up under the rules. The six Net Mechs designs that share a name with a design on Mordel are built as well, credited to the readers who sent them in. The site has its green check.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "The Aces units list fits a phone again",
     text: "On a phone, opening Damage by hand or left the table in the Aces units list pushed the page sideways: its list of extra effects was wider than the screen. The entry now keeps to the screen's width.",

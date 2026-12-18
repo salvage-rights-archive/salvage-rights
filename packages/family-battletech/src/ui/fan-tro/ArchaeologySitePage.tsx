@@ -4,7 +4,7 @@ import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import type { ArchaeologySite } from "../../data/archaeology-tro";
 import { expand } from "../../rules/catalog";
 import { FAN_TRO_HOME, siteBuilt, siteById } from "./archaeology";
-import { ArmorEntry, EquipmentEntry, Fields } from "./ArchaeologyEntries";
+import { ArmorEntry, DesignEntry, EquipmentEntry, Fields, PageEntry } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { SiteEmblem } from "./ArchaeologyTiles";
 import "../classic.scss";
@@ -46,6 +46,8 @@ export default function ArchaeologySitePage() {
   }
   const rows = site.itemIds.flatMap((id) => ROW_BY_ID.get(id) ?? []);
   const armor = site.armor ?? [];
+  const pages = site.pages ?? [];
+  const designs = site.designs ?? [];
   return (
     <div className="sr-page ft-page">
       {back}
@@ -68,6 +70,39 @@ export default function ArchaeologySitePage() {
         </p>
         <Fields fields={siteFields(site)} />
       </section>
+      {(site.story ?? []).map((part, i) => (
+        <section key={part.heading} className="ft-panel" aria-labelledby={`ft-site-story-${String(i)}`}>
+          <h2 id={`ft-site-story-${String(i)}`}>{part.heading}</h2>
+          {part.paragraphs.map((text, j) => (
+            <p key={j}>{text}</p>
+          ))}
+          <p className="ft-entry__meta">{part.credit}</p>
+        </section>
+      ))}
+      {designs.length > 0 && (
+        <section aria-labelledby="ft-site-designs">
+          <h2 id="ft-site-designs">{`Designs (${String(designs.length)})`}</h2>
+          <ul className="ft-entries">
+            {designs.map((design) => (
+              <li key={design.id}>
+                <DesignEntry design={design} page={pages.find((page) => page.file === design.page)} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {pages.length > 0 && (
+        <section aria-labelledby="ft-site-pages">
+          <h2 id="ft-site-pages">{`Pages of the site (${String(pages.length)})`}</h2>
+          <ul className="ft-entries">
+            {pages.map((page) => (
+              <li key={page.file}>
+                <PageEntry page={page} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {armor.length > 0 && (
         <section aria-labelledby="ft-site-armor">
           <h2 id="ft-site-armor">{`Catalog armor mappings (${String(armor.length)})`}</h2>

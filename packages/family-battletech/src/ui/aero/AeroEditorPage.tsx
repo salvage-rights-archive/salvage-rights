@@ -7,6 +7,7 @@ import { Link, useSearchParams } from "react-router";
 import { aeroEditionName } from "../../data/aero";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { teamSampleRecordOf } from "../../rules/team-samples";
+import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
@@ -79,7 +80,11 @@ function Loader({ id }: { id: string }) {
           if (team?.family === "aero") {
             const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as AeroRecord;
             setLoaded({ state: "ready", storage, catalog, doc: record, unsaved: true });
-          } else setLoaded({ state: "missing" });
+          } else {
+            // A Sampson Mechanized Industries design opens as an unsaved preview of its spec.
+            const sampson = sampsonAeroOf(id, catalog);
+            setLoaded(sampson === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: sampson, unsaved: true });
+          }
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: entry.record });

@@ -19,13 +19,18 @@ import {
 } from "./pleiades-books";
 
 type Torso = "HD" | "CT" | "LT" | "RT";
-type Place = Torso | "LA" | "RA" | "LL" | "RL";
+type Place = Torso | "LA" | "RA" | "LL" | "RL" | "FLL" | "FRL" | "RLL" | "RRL";
 /** How many of an item the sheet prints in each location. */
 type Places = readonly (readonly [Place, number])[];
-type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>>;
+/** A biped's eight locations, or a four-legged 'Mech's (front and rear legs in place of arms and legs). */
+type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>> | Readonly<Record<Torso | "FLL" | "FRL" | "RLL" | "RRL", PrintedPlate>>;
 
 export interface PleiadesMechSpec {
   family: "mech";
+  /** Whose design it is, where it is not Pleiades Mechworks': the first word of its record id ("sampson"). */
+  house?: string;
+  /** A four-legged 'Mech; absent, a biped. */
+  configuration?: "quad";
   /** The post's book name (pleiades-books.ts). */
   book: string;
   name: string;
@@ -35,9 +40,10 @@ export interface PleiadesMechSpec {
   omni?: true;
   tons: number;
   year: number;
-  cost: number;
-  /** The Battle Value the sheet prints: its "Base" figure where it prints one for a better pilot beside it. */
-  bv: number;
+  /** The price the sheet prints; absent where it prints none (Sampson's pages). */
+  cost?: number;
+  /** The Battle Value the sheet prints: its "Base" figure where it prints one for a better pilot beside it. Absent where it prints none. */
+  bv?: number;
   /** The armor factor the sheet prints (the eight locations' points). */
   armorFactor: number;
   techBase?: "inner-sphere" | "mixed" | "clan";
@@ -59,6 +65,12 @@ export interface PleiadesMechSpec {
   unitType?: "industrialmech";
   /** Slots the sheet prints where the builder's own placement would put them elsewhere: [catalog id, location, slot index]. */
   printedSlots?: readonly (readonly [string, "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL", number])[];
+  /** The sheet's layout does not fit: what finds no room stays unplaced, and a slip says so. */
+  overflow?: true;
+  /** The rules level the design needs, where it is above Fan-made (an Unlimited weapon). */
+  rulesLevel?: "unlimited";
+  /** An item the sheet lays over two adjacent locations (TechManual p. 57): [catalog id, first location, its first slot, second location, its first slot, slots there]. */
+  splits?: readonly (readonly [string, Place, number, Place, number, number])[];
   arms?: Readonly<Partial<Record<"LA" | "RA", { lowerArm: boolean; hand: boolean }>>>;
   armor: Armor;
   mounts: readonly PlacedItem[];
@@ -75,6 +87,8 @@ export interface PleiadesMechSpec {
 
 export interface PleiadesVehicleSpec {
   family: "vehicle";
+  /** Whose design it is, where it is not Pleiades Mechworks': the first word of its record id ("sampson"). */
+  house?: string;
   book: string;
   /** Our own short line for the design (shown with it in the list). */
   note?: string;
@@ -84,7 +98,8 @@ export interface PleiadesVehicleSpec {
   tons: number;
   year?: number;
   cost?: number;
-  bv: number;
+  /** The Battle Value the sheet prints; absent where it prints none (Sampson's pages). */
+  bv?: number;
   motive: "tracked" | "wheeled" | "hover" | "vtol" | "wige";
   cruise: number;
   engine: "standard" | "ice" | "fuel-cell";
@@ -511,8 +526,9 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
   },
 ];
 
-/** A design's record id: "pleiades-" and the name in lower-case words. */
-export const pleiadesDesignId = (spec: Pick<PleiadesSpec, "name">): string => `pleiades-${spec.name.toLowerCase().replaceAll(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+/** A design's record id: "pleiades-" (or its own house) and the name in lower-case words. */
+export const pleiadesDesignId = (spec: Pick<PleiadesSpec, "name"> & { house?: string }): string =>
+  `${spec.house ?? "pleiades"}-${spec.name.toLowerCase().replaceAll(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 
 /** The record id of an OmniMech's chassis, and the id of one of its configurations on it. */
 export const pleiadesChassisId = (spec: Pick<PleiadesMechSpec, "chassis">): string => pleiadesDesignId({ name: spec.chassis });

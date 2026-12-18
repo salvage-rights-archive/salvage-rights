@@ -17,6 +17,7 @@ import { bsFromAero, bsLacksIn } from "./battlespace-copy";
 import { bsReadyMadeList, bsReadyMadeOf } from "./battlespace-ready-made";
 import { magazineLargeListFor, magazineLargeOf } from "./battletechnology-large";
 import { BATTLESPACE } from "./battlespace-section";
+import { sampsonAeroListFor, sampsonAeroOf } from "./sampson-aero";
 import type { Catalog } from "./catalog";
 
 /** The editions that print designs, in the order the books came. */
@@ -25,7 +26,8 @@ export const AERO_READY_MADE_EDITIONS: readonly string[] = [...new Set(AERO_READ
 /** The rows of an edition's list: empty where the edition's own books print no design the app holds. */
 export const aeroReadyMadeList = (editionId: string): readonly ReadyMadeDesign[] => (editionId === BATTLESPACE ? bsReadyMadeList : aeroReadyMadeDesigns(editionId));
 
-function recordOf(spec: AeroReadyMadeSpec, catalog: Catalog): AeroRecord {
+/** A spec of data/aero-ready-made.ts as a record of its edition, marked OFFICIAL with its book and page (a caller that builds a fan-made design removes the mark). */
+export function aeroSpecRecord(spec: AeroReadyMadeSpec, catalog: Catalog): AeroRecord {
   const record = newAeroRecord(
     {
       id: aeroReadyMadeId(spec),
@@ -64,7 +66,7 @@ function recordOf(spec: AeroReadyMadeSpec, catalog: Catalog): AeroRecord {
 export function aeroReadyMadeOf(designId: string, catalog: Catalog): AeroRecord {
   const spec = AERO_READY_MADE.find((one) => aeroReadyMadeId(one) === designId);
   if (spec === undefined) throw new Error(`${designId}: not one of the AeroTech editions' printed designs`);
-  return recordOf(spec, catalog);
+  return aeroSpecRecord(spec, catalog);
 }
 
 /** Whether BattleSpace builds the design's unit type at its weight (a fighter of 20 to 100 tons, a DropShip), by the Rulebook's conversion of AeroTech craft (pp. 78-79). It holds no conventional fighter. */
@@ -99,7 +101,7 @@ export const aeroMagazineList = (editionId: string): readonly ReadyMadeDesign[] 
  * DropShip's three armor values are its nose, wing and engine armor with a quarter of its structure, over ten. Canon there, OFFICIAL as printed. */
 export function magazineBsConvertedRecord(spec: MagazineAeroSpec, catalog: Catalog): AeroRecord {
   const book = battletechnologyBook(spec.issue);
-  const base = recordOf({ ...spec, edition: spec.unitType === "dropship" ? "aerotech-1986" : "compendium-1990", book }, catalog);
+  const base = aeroSpecRecord({ ...spec, edition: spec.unitType === "dropship" ? "aerotech-1986" : "compendium-1990", book }, catalog);
   const record: AeroRecord = { ...structuredClone(base), id: magazineDesignId(spec), editionId: BATTLESPACE };
   // The DropShip's armor is converted here (the general copy leaves a large craft's armor to the player), so its "no value is converted" line does not apply.
   const lacks = bsLacksIn(base, catalog).filter((lack) => !(spec.unitType === "dropship" && lack.what.startsWith("The armor points")));
@@ -133,7 +135,7 @@ export function fourFacings(six: Readonly<Record<string, number>>): Record<strin
 /** One of the magazine's designs as a unit of `editionId`: OFFICIAL as printed, naming the issue and its page, where the edition's book is FASA-era; at Licensed non-canon with no mark where it
  * is not; the current edition, which has levels and asks a year of such a unit, gets the level and the masthead's in-universe year, the date its stats are given as of. */
 export function magazineAeroRecord(spec: MagazineAeroSpec, editionId: string, catalog: Catalog): AeroRecord {
-  const record = recordOf({ ...spec, year: issueInUniverseYear(spec.issue), edition: editionId, book: battletechnologyBook(spec.issue) }, catalog);
+  const record = aeroSpecRecord({ ...spec, year: issueInUniverseYear(spec.issue), edition: editionId, book: battletechnologyBook(spec.issue) }, catalog);
   record.id = magazineDesignId(spec);
   // The sheets print AeroTech's six armor areas; an edition with four facings takes them by AeroTech 2's own conversion.
   if ("FU" in record.armor.points && !locationsOf(record).armor.includes("FU")) {
@@ -150,14 +152,20 @@ export function magazineAeroRecord(spec: MagazineAeroSpec, editionId: string, ca
   return record;
 }
 
-/** The builder of an AeroTech edition's list (its own books' designs and the magazine's), or undefined for an edition whose books print none the app holds. */
+/** The builder of an AeroTech edition's list (its own books' designs, the magazine's and Sampson Mechanized Industries' from the Archaeology-TRO), or undefined for an edition whose books print none the app holds. */
 export function aeroReadyMadeBuilder(editionId: string | undefined): ((designId: string, catalog: Catalog) => AeroRecord) | undefined {
   if (editionId === undefined) return undefined;
   const own = editionId === BATTLESPACE ? (designId: string) => bsReadyMadeOf(designId) : AERO_READY_MADE_EDITIONS.includes(editionId) ? aeroReadyMadeOf : undefined;
   const magazine = aeroMagazineList(editionId);
-  if (own === undefined && magazine.length === 0) return undefined;
+  const sampson = sampsonAeroListFor(editionId);
+  if (own === undefined && magazine.length === 0 && sampson.length === 0) return undefined;
   const magazineIds = new Set(magazine.map((design) => design.id));
+  const sampsonIds = new Set(sampson.map((design) => design.id));
   return (designId, catalog) => {
+    if (sampsonIds.has(designId)) {
+      const made = sampsonAeroOf(designId, catalog, editionId);
+      if (made !== undefined) return made;
+    }
     if (magazineIds.has(designId)) {
       const large = magazineLargeOf(designId, editionId, catalog);
       if (large !== undefined) return large;

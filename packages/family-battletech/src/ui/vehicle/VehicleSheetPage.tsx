@@ -5,8 +5,8 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import { DEFAULT_EDITION } from "../../data/editions";
-import { pleiadesSpecOf } from "../../data/pleiades-designs";
-import { pleiadesDesignOf } from "../../rules/pleiades-designs";
+import { homebrewSpecOf } from "../../data/homebrew-designs";
+import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { vehicleOmni } from "../../rules/vehicle/omni";
@@ -51,8 +51,8 @@ function SheetLoader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) {
-          const spec = pleiadesSpecOf(id);
-          if (spec?.family === "vehicle") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
+          const spec = homebrewSpecOf(id);
+          if (spec?.family === "vehicle") setLoaded({ state: "ready", catalog, record: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
           else {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });

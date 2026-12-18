@@ -7,6 +7,7 @@ import { DEFAULT_EDITION } from "../../data/editions";
 import { sheetProfileFor } from "../../data/aero-sheet";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
+import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { AeroRecord } from "../../rules/aero";
@@ -53,7 +54,10 @@ function SheetLoader({ id }: { id: string }) {
         if (!live) return;
         if (!entry) {
           const team = teamSampleSpecOf(id);
+          // A Sampson Mechanized Industries design (the Archaeology-TRO) prints straight from its spec, as a team sample does.
+          const sampson = sampsonAeroOf(id, catalog);
           if (team?.family === "aero" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as AeroRecord, savedId: id, chassis: false });
+          else if (sampson !== undefined) setLoaded({ state: "ready", catalog, record: sampson, savedId: id, chassis: false });
           else setLoaded({ state: "missing" });
         } else if (entry.chassis) {
           // An OmniFighter chassis prints one configuration, or the base (c=base); the Primary where the address names none.

@@ -33,6 +33,10 @@ describe("The Archaeology-TRO", () => {
     expect(screen.getByText("Ultra PPC")).toBeTruthy();
     expect(screen.getByText("Posted by")).toBeTruthy();
     expect(screen.getByRole("heading", { name: "Catalog rows (21)" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Designs (31)" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Pages of the site (36)" })).toBeTruthy();
+    expect(screen.getByRole("region", { name: "The History of Sampson" }).textContent).toContain("3rd Panzer Brigade");
+    expect(screen.getByRole("region", { name: "Sampson Design Philosophies" }).textContent).toContain("By Nic and Chris");
     expect(screen.queryByText("Blazer Armor")).toBeNull();
     cleanup();
     show(ArchaeologySitePage, "/?id=pryderock");
@@ -86,14 +90,22 @@ describe("The Archaeology-TRO", () => {
     cleanup();
     show(FanTroHomePage);
     const card = screen.getByRole("region", { name: "Archaeology-TRO" });
+    // Sampson's equipment rows and all thirty-one of its designs are built, so the site is.
     const sampson = within(card).getByRole("link", { name: /Sampson/ });
     expect(within(sampson).getByRole("img", { name: "Built and in the game" })).toBeTruthy();
-    expect(sampson.querySelector(".ft-emblem--built")).not.toBeNull();
+    const pryde = within(card).getByRole("link", { name: /Pryde Rock/ });
+    expect(within(pryde).getByRole("img", { name: "Built and in the game" })).toBeTruthy();
+    expect(pryde.querySelector(".ft-emblem--built")).not.toBeNull();
     const solaris7 = within(card).getByRole("link", { name: /Solaris7/ });
     expect(within(solaris7).queryByRole("img", { name: "Built and in the game" })).toBeNull();
     cleanup();
     show(ArchaeologySitePage, "/?id=sampson");
     expect(screen.getAllByRole("img", { name: "Built and in the game" }).length).toBeGreaterThan(0);
+    // Each design entry links the units built from it: the Avenger series' five tanks, the Halifax on the BattleSpace section.
+    expect(screen.getByRole("link", { name: "Avenger AVG-5: Record sheet" }).getAttribute("href")).toBe("/battletech/classic/vehicle-sheet?id=sampson-avenger-avg-5");
+    expect(screen.getAllByRole("link", { name: /^Avenger AVG-\d: Open$/ })).toHaveLength(5);
+    expect(screen.getByRole("link", { name: "Halifax Exploratory Cruiser: Open" }).getAttribute("href")).toBe("/battletech/aerotech/editor?id=sampson-halifax-exploratory-cruiser");
+    expect(screen.queryByRole("link", { name: "Halifax Exploratory Cruiser: Alpha Strike card" })).toBeNull();
   });
 
   it("says so when an address names no site or no bay", () => {

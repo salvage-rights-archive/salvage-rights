@@ -73,8 +73,8 @@ function mechFields(spec: PleiadesMechSpec): FanTroField[] {
   const fields: FanTroField[] = [
     { label: "Type", value: `${mechKind(spec)}, ${String(spec.tons)} tons` },
     { label: "Year", value: String(spec.year) },
-    { label: "Battle Value", value: spec.bv.toLocaleString("en-US") },
   ];
+  if (spec.bv !== undefined) fields.push({ label: "Battle Value", value: spec.bv.toLocaleString("en-US") });
   if (spec.cost !== undefined) fields.push({ label: "Cost", value: `${spec.cost.toLocaleString("en-US")} C-bills` });
   fields.push(
     { label: "Engine", value: `${String(spec.engine)}${spec.engineType === undefined ? "" : ` ${partName(spec.engineType)}`}` },
@@ -90,8 +90,8 @@ function mechFields(spec: PleiadesMechSpec): FanTroField[] {
 function vehicleFields(spec: PleiadesVehicleSpec): FanTroField[] {
   const fields: FanTroField[] = [
     { label: "Type", value: `Combat vehicle, ${motiveLabel(spec.motive).toLowerCase()}, ${String(spec.tons)} tons` },
-    { label: "Battle Value", value: spec.bv.toLocaleString("en-US") },
   ];
+  if (spec.bv !== undefined) fields.push({ label: "Battle Value", value: spec.bv.toLocaleString("en-US") });
   if (spec.year !== undefined) fields.push({ label: "Year", value: String(spec.year) });
   if (spec.cost !== undefined) fields.push({ label: "Cost", value: `${spec.cost.toLocaleString("en-US")} C-bills` });
   fields.push(
@@ -156,7 +156,7 @@ function metaOf(spec: AnySpec): string {
   if (spec.family === "battlearmor") return `Battle armor, PA(L), ${String(spec.year)}, BV ${String(spec.bv.squad)}`;
   const kind = spec.family === "mech" ? mechKind(spec) : `Vehicle, ${motiveLabel(spec.motive)}`;
   const year = spec.year === undefined ? "" : `, ${String(spec.year)}`;
-  return `${kind}, ${String(spec.tons)} t${year}, BV ${spec.bv.toLocaleString("en-US")}`;
+  return `${kind}, ${String(spec.tons)} t${year}${spec.bv === undefined ? "" : `, BV ${spec.bv.toLocaleString("en-US")}`}`;
 }
 
 /** The links of one design, or of one configuration of an OmniMech (on its chassis, which has its other configurations and its base). */

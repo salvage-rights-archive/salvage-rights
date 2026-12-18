@@ -7,9 +7,10 @@
 import type { ReadyMadeDesign } from "../../data/master-rules";
 import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
-import { magazineBuilder, pleiadesBuilder, readyMadeBuilder, teamSamplesBuilder } from "../../rules/ready-made";
+import { magazineBuilder, pleiadesBuilder, readyMadeBuilder, sampsonBuilder, teamSamplesBuilder } from "../../rules/ready-made";
 import { magazineListFor } from "../../data/battletechnology-designs";
 import { pleiadesListFor } from "../../data/pleiades-designs";
+import { sampsonListFor } from "../../data/sampson-designs";
 import { teamSampleListFor } from "../../data/team-samples";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
 import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
@@ -55,15 +56,19 @@ const sourceOf = (ruleset: Ruleset, editionId: string | undefined, families?: re
   // Pleiades Mechworks' r/NormalBattletech designs: offered by the two current Classic editions, never OFFICIAL.
   const pleiades = pleiadesListFor(id);
   const fromPleiades = pleiadesBuilder(id);
+  // Sampson Mechanized Industries' designs, rebuilt from the 1998 site (the Archaeology-TRO): the Master Rules books and the two current editions, never OFFICIAL.
+  const sampson = sampsonListFor(id);
+  const fromSampson = sampsonBuilder(id);
   // The Salvage Rights Archive Team's transformable samples: offered by each edition that supports them (data/team-samples.ts), never OFFICIAL.
   const teamSamples = teamSampleListFor(id);
   const fromTeamSamples = teamSamplesBuilder(id);
-  if (own === undefined && fromMagazine === undefined && fromPleiades === undefined && fromTeamSamples === undefined) return undefined;
+  if (own === undefined && fromMagazine === undefined && fromPleiades === undefined && fromSampson === undefined && fromTeamSamples === undefined) return undefined;
   const magazineIds = new Set(magazine.map((design) => design.id));
   const pleiadesIds = new Set(pleiades.map((design) => design.id));
+  const sampsonIds = new Set(sampson.map((design) => design.id));
   const teamSampleIds = new Set(teamSamples.map((design) => design.id));
   const build = (designId: string, catalog: Catalog): ReadyMadeUnit => {
-    const made = teamSampleIds.has(designId) ? fromTeamSamples : pleiadesIds.has(designId) ? fromPleiades : magazineIds.has(designId) ? fromMagazine : own;
+    const made = teamSampleIds.has(designId) ? fromTeamSamples : pleiadesIds.has(designId) ? fromPleiades : sampsonIds.has(designId) ? fromSampson : magazineIds.has(designId) ? fromMagazine : own;
     if (made === undefined) throw new Error(`${designId}: no builder in ${id}`);
     return made(designId, catalog);
   };
@@ -72,7 +77,7 @@ const sourceOf = (ruleset: Ruleset, editionId: string | undefined, families?: re
   return {
     edition: id,
     designs: (own === undefined ? [] : (ruleset.rules?.readyMade ?? [])).filter(shown),
-    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine, ...pleiades, ...teamSamples].filter(shown),
+    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine, ...pleiades, ...sampson, ...teamSamples].filter(shown),
     build,
   };
 };

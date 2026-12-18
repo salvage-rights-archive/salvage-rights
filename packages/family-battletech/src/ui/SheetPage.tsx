@@ -10,8 +10,9 @@ import type { OmniChassis } from "../rules/omni";
 import { hasPowerPacks, installPack } from "../rules/power-packs";
 import { baseOf, gameBase, gameOfPath, RULESETS, rulesetOf } from "../data/rulesets";
 import { DEFAULT_EDITION } from "../data/editions";
-import { pleiadesSpecOf } from "../data/pleiades-designs";
-import { pleiadesDesignOf, pleiadesOmniOf } from "../rules/pleiades-designs";
+import { homebrewSpecOf } from "../data/homebrew-designs";
+import { pleiadesOmniOf } from "../rules/pleiades-designs";
+import { homebrewDesignOf } from "../rules/homebrew-designs";
 import { teamSampleSpecOf } from "../data/team-samples";
 import { teamSampleRecordOf } from "../rules/team-samples";
 import RecordBoundary from "./RecordBoundary";
@@ -67,10 +68,10 @@ function SheetLoader() {
         };
         if (!entry) {
           const omni = pleiadesOmniOf(id, DEFAULT_EDITION, catalog);
-          const spec = pleiadesSpecOf(id);
+          const spec = homebrewSpecOf(id);
           const team = teamSampleSpecOf(id);
           if (omni !== undefined) showOmni(omni.chassis, omni.configurationId);
-          else if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
+          else if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else if (team?.family === "mech" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else setLoaded({ state: "missing" });
         } else if (entry.chassis) showOmni(entry.chassis);

@@ -5,8 +5,9 @@ import { mechQuirkSubject, quirkTotals, quirkWeapons } from "../rules/quirk-chec
 import { defineQuirk } from "../rules/quirks";
 import QuirksPanel from "./editor/QuirksPanel";
 import { DEFAULT_EDITION, editionName } from "../data/editions";
-import { pleiadesSpecOf } from "../data/pleiades-designs";
-import { pleiadesDesignOf, pleiadesOmniOf } from "../rules/pleiades-designs";
+import { homebrewSpecOf } from "../data/homebrew-designs";
+import { pleiadesOmniOf } from "../rules/pleiades-designs";
+import { homebrewDesignOf } from "../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../rules/team-samples";
 import { teamSampleSpecOf } from "../data/team-samples";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
@@ -463,11 +464,11 @@ function EditorLoader() {
         if (!live) return;
         if (!entry) {
           // A Pleiades design opens as a preview in Classic when it is not saved on this device yet.
-          const spec = pleiadesSpecOf(id);
+          const spec = homebrewSpecOf(id);
           const omni = pleiadesOmniOf(id, DEFAULT_EDITION, catalog);
           if (omni !== undefined) setLoaded({ state: "ready", storage, catalog, doc: omni.chassis, unsaved: true, startAt: omni.configurationId });
           else if (spec?.family === "mech") {
-            const record = pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord;
+            const record = homebrewDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord;
             setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
           } else {
             const team = teamSampleSpecOf(id);

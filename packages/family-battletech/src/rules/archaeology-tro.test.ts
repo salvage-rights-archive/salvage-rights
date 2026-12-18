@@ -2,7 +2,8 @@
 // with the site provenance kept for the Fan TRO page.
 import { beforeAll, describe, expect, it } from "vitest";
 import { ARMOR } from "../data/chassis";
-import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../data/archaeology-tro";
+import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SAMPSON_CREDIT, ARCHAEOLOGY_SITES } from "../data/archaeology-tro";
+import { SAMPSON_DESIGNS, SAMPSON_HISTORY, SAMPSON_PAGES, SAMPSON_PHILOSOPHY } from "../data/archaeology-sampson";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 
@@ -39,10 +40,41 @@ describe("Archaeology-TRO equipment", () => {
     const sampson = ARCHAEOLOGY_SITES.find((site) => site.id === "sampson");
     expect(sampson?.itemIds).toHaveLength(21);
     for (const id of sampson?.itemIds ?? []) expect(catalog.byId(id), id).toBeDefined();
+    expect(sampson?.rights).toContain("The owner rules that sharing is clearly intended");
+    expect(sampson?.rights).not.toContain("not granted");
     const pryde = ARCHAEOLOGY_SITES.find((site) => site.id === "pryderock");
     expect(pryde?.armor?.map((armor) => [armor.sourceName, armor.catalogId, ARMOR.types[armor.catalogId]?.name])).toEqual([
       ["Blazer Armor", "reactive", "Reactive"],
       ["Glazed Armor", "laser-reflective", "Laser-Reflective"],
     ]);
+  });
+});
+
+describe("Sampson Mechanized Industries, the whole site", () => {
+  it("links the original and an archive capture of every page", () => {
+    expect(SAMPSON_PAGES).toHaveLength(36);
+    for (const page of SAMPSON_PAGES) {
+      expect(page.originalUrl, page.file).toBe(`http://infoweb.magi.com/~chopla/nicholas/${page.file}`);
+      expect(page.archiveUrl, page.file).toMatch(/^https:\/\/web\.archive\.org\/web\/(19|20)\d{12}\/http:\/\/infoweb\.magi\.com\/~chopla\/nicholas\//);
+      expect(page.archiveUrl.endsWith(page.file), page.file).toBe(true);
+    }
+    expect(new Set(SAMPSON_PAGES.map((page) => page.file)).size).toBe(36);
+  });
+
+  it("holds all 28 catalogue links, the Black Widow and the Conqueror included, each design on a recovered page", () => {
+    const files = new Set(SAMPSON_PAGES.map((page) => page.file));
+    for (const design of SAMPSON_DESIGNS) expect(files.has(design.page), design.id).toBe(true);
+    expect(new Set(SAMPSON_DESIGNS.map((design) => design.page)).size).toBe(28);
+    expect(SAMPSON_DESIGNS).toHaveLength(31);
+    expect(SAMPSON_DESIGNS.find((design) => design.id === "blwd-03")?.fluff[0]).toContain("quadruped mech concept");
+    expect(SAMPSON_DESIGNS.find((design) => design.id === "conqueror")?.fluff[0]).toContain("one-dropship answer");
+  });
+
+  it("brings in the history and design philosophies, credits the authors and prints no e-mail address", () => {
+    expect(SAMPSON_HISTORY).toHaveLength(5);
+    expect(SAMPSON_PHILOSOPHY).toHaveLength(4);
+    expect(ARCHAEOLOGY_SAMPSON_CREDIT).not.toContain("no reuse permission");
+    const all = JSON.stringify([SAMPSON_PAGES, SAMPSON_DESIGNS, SAMPSON_HISTORY, SAMPSON_PHILOSOPHY, ARCHAEOLOGY_SITES]);
+    expect(all).not.toMatch(/[\w.-]+@[\w-]+\.[\w.]+/);
   });
 });
