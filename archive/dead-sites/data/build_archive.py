@@ -190,7 +190,7 @@ SITES = [
     ('operation_lancaster', 'BattleTech: Operation Lancaster', 'https://battletechfanon.fandom.com/wiki/Operation_Lancaster', 'live, 514-page fan sourcebook (Dropbox)', 'archived 2026-12-18 (live copies)', 'Fan-made 514-page sourcebook and Technical Readout led by Devin Ramsey, with Donald Butler, Zach Schaffer and others; sourcebook V106 and Record Sheets PDFs downloaded from the author Dropbox links listed on the BattleTech Fanon Wiki.'),
     ('battletechfanon', 'BattleTech Fanon Wiki (direct fan files)', 'https://battletechfanon.fandom.com/', 'live, fan wiki', 'selected fan PDFs and wiki articles archived 2026-12-18 (live copies)', 'Independent BattleTech fanon wiki; seven linked fan PDFs (TRO Fan Council 3048, TRO 3062 Orion Aerospace Book 1 and Addendum, Army Report AFFS 3025, Field Manual: The Society, MechWarrior Second Edition Optional Rules and The Hexening Sector Atlas) and seven wiki articles saved.'),
     ('outworlds_wastes', 'BattleTech: Outworlds Wastes', 'https://outworlds-wastes.jeremylt.org/', 'live, fan campaign project', 'archived 2026-12-18 (live copies)', 'Fan narrative league and campaign framework by Jeremy L Thompson; rules PDF, Antallos scenario pack and introduction page saved from the project site and GitHub repository.'),
-         ('spawningpool', 'Spawningpool archive - BattleTech magazines', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/', 'live, file archive', 'selected BattleTech magazines archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech magazines; all eight issues of Fanzine Battletech (ed. Jeff) and five issues of Argent Fire saved with both directory listings. 2026-12-18 skipped-item additions: BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts; Commando Quarterly issues 1, 3-7, Issue 3067 and Summer 3067; Future Wars issues 27, 28, 34 and Best of Volume 1; The Mech Factory issue 1 and The Tech Factory issues 4-6, 8-11 and 13; MechForce Quarterly V2 #2-4, V3 #1, V4 #1, V4 #4 and V5 #1; Shrapnel issues 01-06 and 08; plus 12 directory index pages and the BattleTechnology description text. Raw PDFs and RAR files are kept in ignored folders for now.'),
+         ('spawningpool', 'Spawningpool archive - BattleTech and mecha files', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', 'live, file archive', 'BattleTech and mecha magazines, RPG books and collections archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech and mecha tabletop material. BattleTech magazines: all eight issues of Fanzine Battletech (ed. Jeff), five issues of Argent Fire, BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts, Commando Quarterly, Future Wars, The Mech Factory / The Tech Factory, MechForce Quarterly and Shrapnel, with directory index pages. 2026-12-18 mecha pass: Mecha Press issue 11 (Ianus Publications) and mecha-based content from Vault 2.0 TTRPG-Gamebooks and Collections: the Anime & Cartoon RPG Mecha & Kaiju collection (50 files), Mekton, Robotech and Robotech (Palladium), Gundam, Evangelion, DragonMech, Armored Trooper Votoms, Mecha Hack, Mecha Crusade, Mecha vs Kaiju (True20 and FUDGE/FATE), Mechanical Dreams, The Mechanoids, Mechasys, Technoir/Mechnoir, Heavy Gear, Gear Krieg, Jovian Chronicles, Silhouette core rules, GURPS Mecha, BESM d20 Mecha and several mecha supplements, with 25 directory index pages. Raw PDFs, archives, images and RTF files are kept in ignored folders for now.'),
     ('jaredblando', 'Jared Blando - BattleTech', 'https://jaredblando.com/battletech', 'live, artist page', 'archived 2026-12-18 (live copies)', 'Artist page with free fan BattleTech Alpha Strike downloads; Narrative Campaign v1.4, fillable Infantry Detachment unit card and page saved.'),
     ('comstar_home_blog', 'ComStar blog - Betrayal of Ideas', 'https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas', 'live, fan blog', 'archived 2026-12-18 (live copies)', 'ComStar fan blog; article and A Chaos Campaign Guide to Betrayal of Ideas PDF by Stuart Marsh saved.'),
          ('lostastronaut', 'Lost Astronaut Studios - BattleTech maps', 'https://lostastronaut.com/bt/', 'live, page updated; old maps folder 404', 'all linked Creative Commons fan map PDFs and PNG images archived 2026-12-18 (live copies)', 'Lost Astronaut Studios BattleTech page saved with all three linked Creative Commons map PDFs (Deep Space Battle Platform, Mars: Proctor Crater Dunes and Mars: Danielson Crater) and all three PNG map images. The old maps folder returns 404 and no other old maps were found in Wayback. Raw PDFs and PNG images are kept in ignored folders for now.'),
@@ -1429,7 +1429,7 @@ CHECKS = [
     ('battletechfanon.fandom.com', 'https://battletechfanon.fandom.com/', '200', 'live, fan wiki', 'Seven fan PDFs and seven wiki articles archived 2026-12-18.'),
     ('operation_lancaster Dropbox files', 'https://battletechfanon.fandom.com/wiki/Operation_Lancaster', '200', 'live, fan sourcebook', 'Sourcebook V106 (121 MB) and Record Sheets (59 MB) archived 2026-12-18.'),
     ('outworlds-wastes.jeremylt.org', 'https://outworlds-wastes.jeremylt.org/', '200', 'live, fan campaign site', 'Rules PDF, Antallos scenario pack and introduction page archived 2026-12-18.'),
-         ('files.spawningpool.net', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/', '200', 'live, file archive', 'Fanzine Battletech issues 01-08, Argent Fire issues, BattleTechnology issues and specials, Commando Quarterly, Future Wars, Mech-Tech Factory, MechForce Quarterly and Shrapnel issues with directory pages archived 2026-12-18.'),
+         ('files.spawningpool.net', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', '200', 'live, file archive', 'BattleTech magazines (Fanzine Battletech, Argent Fire, BattleTechnology, Commando Quarterly, Future Wars, Mech-Tech Factory, MechForce Quarterly, Shrapnel) and mecha content (Mecha Press issue 11, Mecha & Kaiju collection, Mekton, Robotech, Gundam, Evangelion, DragonMech, Heavy Gear, Gear Krieg, Jovian Chronicles and more) with directory pages archived 2026-12-18.'),
     ('jaredblando.com', 'https://jaredblando.com/battletech', '200', 'live, fan downloads', 'Alpha Strike Narrative Campaign v1.4, infantry unit card and page archived 2026-12-18.'),
     ('comstar.home.blog', 'https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas', '200', 'live, fan blog', 'Betrayal of Ideas campaign guide PDF and article archived 2026-12-18.'),
          ('lostastronaut.com', 'https://lostastronaut.com/bt/', '200', 'live, page updated; maps folder 404', 'Three map PDFs (Deep Space Battle Platform, Proctor Crater Dunes, Danielson Crater), three PNG map images and the /bt/ page archived 2026-12-18.'),
@@ -1881,6 +1881,26 @@ def main():
         elif low_name.endswith('.rar'):
             kind = 'rar'
             text = f'RAR archive part ({os.path.getsize(raw_path)} bytes).'
+        elif low_name.endswith('.7z'):
+            kind = '7z'
+            text = f'7Z archive ({os.path.getsize(raw_path)} bytes).'
+        elif low_name.endswith('.rtf'):
+            kind = 'rtf'
+            data = open(raw_path, 'rb').read()
+            m = re.search(rb'\\ansicpg(\d+)', data[:3000])
+            cp = 'cp' + m.group(1).decode('ascii') if m else 'cp1252'
+            if cp not in ('cp1251', 'cp1252'):
+                cp = 'cp1252'
+            text = rtf_to_text(data.decode(cp, 'replace'))
+        elif low_name.endswith('.cbr'):
+            kind = 'cbr'
+            text = f'Comic book RAR archive ({os.path.getsize(raw_path)} bytes).'
+        elif low_name.endswith('.epub'):
+            kind = 'epub'
+            text = f'EPUB e-book ({os.path.getsize(raw_path)} bytes).'
+        elif low_name.endswith(('.jpg', '.jpeg')):
+            kind = 'jpg'
+            text = f'JPEG image ({os.path.getsize(raw_path)} bytes).'
         else:
             kind = 'other'
             text = ''
@@ -1920,17 +1940,26 @@ def main():
         md_path = os.path.join(ROOT, 'extracted', site + '.md')
         with open(md_path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(f'# {site_title} ({site})\n\n')
+            budget = 20 * 1024 * 1024
+            truncated = False
             for filename, title, source_url, ts, text, capture_source in pages:
-                f.write(f'## {title}\n\n')
-                f.write(f'- Local file: `pages/{site}/{filename}`\n')
-                f.write(f'- Source: {source_url}\n')
+                parts = [f'## {title}\n\n', f'- Local file: `pages/{site}/{filename}`\n', f'- Source: {source_url}\n']
                 if capture_source == 'live':
-                    f.write(f'- Live fetch: {ts} UTC\n\n')
+                    parts.append(f'- Live fetch: {ts} UTC\n\n')
                 elif capture_source == 'commoncrawl':
-                    f.write(f'- Common Crawl capture: {ts}\n\n')
+                    parts.append(f'- Common Crawl capture: {ts}\n\n')
                 else:
-                    f.write(f'- Wayback capture: {ts}\n\n')
-                f.write(text + '\n\n')
+                    parts.append(f'- Wayback capture: {ts}\n\n')
+                parts.append(text + '\n\n')
+                chunk = ''.join(parts)
+                chunk_bytes = len(chunk.encode('utf-8'))
+                if chunk_bytes > budget:
+                    truncated = True
+                    break
+                f.write(chunk)
+                budget -= chunk_bytes
+            if truncated:
+                f.write('... combined extract truncated at 20 MB; see the per-page extracts under extracted/pages/ for the full text.\n')
 
     with open(os.path.join(ROOT, 'data', 'manifest_pages.csv'), 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=['site', 'kind', 'local_path', 'source_url', 'capture_timestamp',
