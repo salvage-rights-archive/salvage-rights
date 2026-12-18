@@ -1,0 +1,195 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/contests/garrison_gn_1.html
+WAYBACK CAPTURE: 20040913220707
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_contest_09d8a9_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/contests/garrison_gn_1.html
+
+BattleMech Technical Readout
+Type/Model: |
+Garrison GN-1 |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+175 Omni Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+4 Medium Lasers
+3 LRM 5s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Garrison GN-1 |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 5 LA, 5 RA, 1 LT, 3 RT)
+Engine: |
+175 |
+6 |
+7.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+9 |
+.00 |
+(Heat Sink Loc: 1 LT, 2 RT)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+119 pts Ferro-Fibrous |
+14 |
+7.00 |
+(Armor Crit Loc: 1 HD, 3 LA, 3 RA, 3 LT, 3 RT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+16 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+8 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+8 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Lasers |
+RA |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+LA |
+6 |
+|
+2 |
+2.00 |
+3 LRM 5s |
+LT |
+6 |
+24 |
+4 |
+7.00 |
+(Ammo Loc: 1 LT)
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+18 |
+|
+78 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,957,625 C-Bills |
+Battle Value: |
+1,062 |
+Cost per BV: |
+2,784.96 |
+Weapon Value: |
+793 / 793 (Ratio = .75 / .75) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 9; LRDmg = 4 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 11 |
+|
+Specials: if |
+Created with HeavyMetal Pro

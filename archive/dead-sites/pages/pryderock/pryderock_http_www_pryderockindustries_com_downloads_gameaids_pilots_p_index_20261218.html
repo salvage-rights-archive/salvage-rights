@@ -1,0 +1,56 @@
+<html>
+	<body style="background: #efefef;text-align:center;color:blue">
+		<div style="width:80%;background: #ffffff;border: 1px solid #e4e4e4;margin:auto auto;padding: 20px;text-align: center;">
+		<div>
+			Dylan's BattleTech Pilot Generator<br />
+			Version: 1.1<br />
+			<a href="mailto:e-mail-removed">Contact Me</a> - <a href="pilots.php?download=true" target="_blank">Download</a><br />
+			<div style="text-align:left">Usage:<br />
+			I would hope most everything is self explanatory, but I'll explain a few quirks.<br />
+			The text box for "Number of Warriors" can be filled with either a single number (ie: 155) or, with
+			comma separated subdivided units (ie: 15,15,10,12 would get me two trinaries, a binary, and a company).
+			The program further subdivides based on unit type as well. Into stars, lances, or level Is as the program
+			deems appropriate. Which leads to the next quirk, for battle armor you do not put in your warriors by
+			numbers of points/squads in a star/lance, you put in the total number for the whole star/lance. Which means
+			for two binaries of clan elementals you would put 50,50 in the warriors box in order to get two stars of
+			warriors in each binary. Make sure you put in the proper number of warriors for the unit type & divisions
+			you're using or you'll just confuse yourself. I haven't implemented tank crews this way, or added
+			"infantry" at all, because there are variable numbers of soldiers in each of those. Enjoy!<br /><br />
+			</div>
+		</div>
+		<form name="input" action="pilots.php" method="post">
+			<table border="1" style="background: #81A2C4;width:75%;margin: auto auto;border: 1px solid #0F5C8E;">
+				<tr>
+					<td width="75%">Number of Warriors:</td>
+					<td width="25%"><input type="text" name="count" /></td>
+				<tr>
+				<tr>
+					<td>Faction:</td>
+					<td>
+						<input type="radio" name="faction" value="0" /> Inner Sphere<br />
+						<input type="radio" name="faction" value="1" /> Clan<br />
+						<input type="radio" name="faction" value="2" /> Periphery<br />
+						<input type="radio" name="faction" value="2" /> Mercenary<br />
+						<input type="radio" name="faction" value="2" /> Comstar<br />
+						<input type="radio" name="faction" value="2" /> Word of Blake<br />
+					</td>
+				</tr>
+				<tr>
+					<td>Type:</td>
+					<td>
+						<input type="radio" name="type" value="mech" /> Mech<br />
+						<input type="radio" name="type" value="tank" /> Tank<br />
+						<input type="radio" name="type" value="aero" /> Aerospace<br />
+						<input type="radio" name="type" value="dropship" /> Dropship<br />
+						<input type="radio" name="type" value="naval" /> Naval<br />
+						<input type="radio" name="type" value="wet" /> Wet Naval<br />
+						<input type="radio" name="type" value="ba" /> Battle Armor<br />
+					</td>
+				</tr>
+			</table>
+			<input type="hidden" name="action" value="do" />
+			<div style="text-align:center"><input type="submit" value="Submit" /></div>
+		</form>
+		</div>
+	</body>
+</html>

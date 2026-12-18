@@ -1,0 +1,220 @@
+SOURCE: http://www.pryderockindustries.com/downloads/creative/greys_shadow/grinders_switch/greys_shadow_grinders_switch_what_in_tarnation.html
+WAYBACK CAPTURE: 20040823195307
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_creative_greys_sh_24d30e_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/creative/greys_shadow/grinders_switch/greys_shadow_grinders_switch_what_in_tarnation.html
+
+Grinder’s Switch
+– “What in tarnation…
+"...is
+THAT?"
+Luke squinted his eyes
+at the display in his Wolverine's cockpit. The Beagle had keyed on
+something in the jungle undergrowth, something metal. He swung his PPC to bear
+as a precaution, and keyed his radio back to the drop zone.
+"Hey Hiram! This
+here's Luke. Y'all might wanna tell them Explorer boys ta come have a look out
+here."
+Back at the drop zone,
+Hiram swiveled his own Wolverine from where he was standing guard duty.
+The dropship crew continued filling their Mule's tanks with water from
+the nearby lake, as Hiram keyed his response.
+"Why, what is it?
+We done stopped here plenty of times before, ain't never found nothin' here.
+Not even the Star League made it out this far."
+"Uh, Hiram,"
+Luke replied as he pushed aside the undergrowth to reveal an armored bunker
+door, rusted with age, "I ain't so sure about that."
+-----
+Adept Marshall looked dubiously at the ancient door,
+the two Switcher scouts standing next to him. "You say you found this
+during a routine water stop a few months ago?"
+Luke's old-fashioned CMF
+uniform and long mustache contrasted oddly with the modern uniform and clean
+cut of the ComStar Adept. "Yep, was just doing a perimeter walk, went out
+a little farther'n usual'n my Beagle sniffed it out."
+Marshall looked at Luke,
+"Farther than usual? You've been here before?"
+Hiram chimed in.
+"Yep. This world's a routine stop fer us on the Far Rim trade circuit.
+Just ta get water, ain't no people here. We ain't never explored the place
+much; lotsa unnamed dirtballs out here like this. People ain't seriously set
+foot here in a prophet's age...if'n they ever did in the first place."
+"Well," the
+Adept said with a determined look, "someone obviously was serious enough
+here to build a bunker." He looked around at the rest of the Explorer
+Corps team, who were bustling about with portable sensors and preparing access
+equipment. "Status?"
+The nearest soldier gave
+a quick reply as he read his scanner. "Based on the magnetics and a little
+digging, it looks like there used to be a base of some sort here. There's metal
+and concrete under the dirt over a pretty wide area. Judging by the soil
+thickness and overgrowth, this place has been abandoned for at least two
+centuries, maybe longer." He looked up at a soldier in an armored exoskeleton,
+who snapped a mechanical salute.
+"Looks like we're
+ready, sir."
+"If'n y'all don't
+mind," Hiram said, "I'll wait out here in my Mech."
+Luke shrugged as his superstitous
+friend climbed back into his Wolverine's cockpit. "I'll go in with
+y'all. Someone's gotta represent the Switchers here, ya know."
+Adept Marshall nodded,
+and gave a signal. The exoskeleton trooper stepped forward, bringing powered
+claws and cutting torches to bear. There was a strange sense of time burning
+away, even as the rusted metal sparked and melted under the modern assault.
+Finally, the door gave, and was lifted aside by mechanical arms, revealing centuried
+darkness within.
+-----
+Adept Marshall stopped to check the atmosphere as
+they advanced into the next room. He gave an all clear, and the Explorer squad
+moved in. The Switcher with them was looking around wide eyed, one hand resting
+nervously on his pistol. "What IS this place?"
+"Your guess is as
+good as mine." The Adept replied as they fanned out to examine the space.
+"Nothing we've seen so far matches with anything I know about Star League
+history. Then again, as far out as we are, that isn't surprising. This was a
+long reach even for the Rim Worlds Republic . Or maybe not...we've never really determined just how big the Republic
+used to be."
+"Well, one thing's fer
+sure," Luke said cheerfully; his mood had lightened, and the Adept turned
+to see why. The Switcher held up an ancient bottle, with a label printed in
+English: BEER, it said. "They was human."
+The Adept nodded, and
+the group started to move on, not catching what Luke muttered under his breath.
+"More certain than some of the things I've seen out here."
+-----
+The next door rolled up
+with a groan of rusted old mechanisms, with the assistance of the exoskeleton's
+powered arms. Its searchlights lit up the space past the door...and the pilot
+yelled a warning. "LOOK OUT!"
+The response was
+instant, as the ComStar soldiers dove for the corners. Luke drew his pistol,
+and crouched behind an ancient crate. Dead silence reigned for several seconds,
+before the exoskeleton pilot gave an all clear. "Sorry," he said
+sheepishly. "I just wasn't expecting to be looking right down a gunbarrel."
+And so he was. Right at
+head height hung the muzzle of a small caliber autocannon. The lights followed
+it back to its flexible mounting beneath a cockpit flanked by lasers, on the
+front of a bulbous four-legged body that stood maybe three to four meters tall.
+In the darkness behind the odd little Mech sat several similar shapes, perhaps
+a dozen. They looked like long-beaked insects, squatting in the dark.
+Luke and the Adept
+looked at each other. Neither had ever seen anything like the odd design.
+Finally, they just shrugged, and Luke stepped forward like a man about to test drive
+a used car. "Well," he said simply, "let's see if they
+run."
+Code:
+|
+BattleMech Technical Readout
+Type/Model:    Weevil WVL-2E
+Tech:          Inner Sphere / 2750
+Config:        Quad BattleMech
+Rules:         Level 1, Custom design
+Mass:          35 tons
+Chassis:       Standard
+Power Plant:   210 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 Medium Lasers
+1 Autocannon/2
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+The Weevil is an odd little Mech that was found in a Lostech cache, by an
+Explorer Corps team in the Far Rim. No historical record exists of any Mech
+even remotely like it, and the Mech itself reveals few details, besides its
+designation and some mostly useless serial numbers. Who built this Mech, and
+when, only the Far Rim's ghosts now know.
+==Capabilities:==
+The Weevil is a light quad Mech with a low, bulbous body that is heavily
+armored for its size. It has a top speed close to 100 KPH, making it
+reasonably mobile as well. An AC/2 "nose" and medium laser
+"antennae" complete the Weevil's visual resemblance to its
+namesake.
+Analysis of the Weevil's probable mission can be based on its design
+characteristics. It has decent mobility for its age, a very long reach, and
+its thick armor helps it withstand return fire. The Weevil's low-built quad
+chassis provides a stable platform for long-range fire, and can hide behind
+cover more easily than biped designs. These attributes are similar to modern
+"plinker" and long-range sniper designs; the Weevil is most likely
+an early example of such a Mech.
+==Deployment==
+Only a dozen Weevils, all found in a forgotten supply base in the Far Rim,
+are known to exist. These have since been brought to the ComStar base on
+Grinder's Switch for analysis.
+--------------------------------------------------------
+Type/Model:    Weevil WVL-2E
+Mass:          35 tons
+Equipment:
+Crits
+Mass
+Int. Struct.:  62 pts Standard
+0      3.50
+Engine:        210 Fusion
+6      9.00
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Single
+2       .00
+(Heat Sink Loc: 1 HD, 1 CT)
+Gyro:
+4
+3.00
+Cockpit, Life Supt., Sensors:
+5      3.00
+Leg Act: Hip + UpLeg + LowLeg + Foot        16
+.00
+Armor Factor:  120 pts Standard
+0      7.50
+Internal    Armor
+Structure   Value
+Head:
+3          9
+Center Torso:
+11         16
+Center Torso (Rear):
+5
+L/R Side Torso:            8
+11/11
+L/R Side Torso (Rear):
+4/4
+L/R Front Leg:
+8      15/15
+L/R Rear Leg:
+8      15/15
+Weapons and Equipment    Loc  Heat  Ammo   Crits
+Mass
+--------------------------------------------------------
+1 Medium Laser           RT
+3           1      1.00
+1 Medium Laser           LT
+3           1      1.00
+1 Autocannon/2           CT
+1   45      2      7.00
+(Ammo Locations: 1 RT)
+--------------------------------------------------------
+TOTALS:
+7          37
+35.00
+Crits & Tons Left:
+29       .00
+Calculated Factors:
+Total Cost:        2,788,560 C-Bills
+Battle Value:      653
+Cost per BV:       4,270.38
+Weapon Value:      384 / 384 (Ratio = .59 / .59)
+Damage Factors:    SRDmg = 9;  MRDmg = 3;  LRDmg = 1
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage
+PB/M/L: 2/1/-,  Overheat: 0
+Class:
+ML;  Point Value: 7
+|

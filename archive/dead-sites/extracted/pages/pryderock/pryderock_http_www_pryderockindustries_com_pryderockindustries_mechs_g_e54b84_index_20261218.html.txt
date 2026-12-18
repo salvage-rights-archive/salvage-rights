@@ -1,0 +1,210 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/mechs/guillotine_glt_pr1.html
+WAYBACK CAPTURE: 20040920164250
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_mechs_g_e54b84_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/mechs/guillotine_glt_pr1.html
+
+BattleMech Technical Readout
+Type/Model: |
+Guillotine GLT PR1 |
+Tech: |
+Mixed Tech / 3061 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Crucis PR1 Endo Steel (IS) |
+Power Plant: |
+280 VOX Fusion (IS) |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Anderson 398 Standard Jump Jets |
+Jump Capacity:    |
+120 meters |
+Armor Type: |
+Rock Hard Mark 1 Standard |
+Armament:
+4 Farstar-C ER Medium Lasers (C)
+1 Sunglow Large Laser (IS)
+1 Cruncher-C Streak SRM 6 (C)
+Manufacturer:    Pryde Rock Industries
+Communications System:    Rock Talk 10
+Targeting & Tracking System: Rock Trac 10
+Overview:
+Commissioned in 2499, the Guillotine saw action in every major Star League conflict. Therefore, when Pryde Rock chose their eighth 'Mech to produce, they chose to use this base design as it was so well known to be a good 'Mech in nearly all situations. The upgraded Guillotine met Comstar observers for the first time in January of 3061, only a few days after the prototype Beowulf. It actually started production in February however after receiving rave reviews from the observers.
+Capabilites:
+The gift of her new laser emitters, replacing the old Exostar II lasers, gives this venerable but very nimble design a much needed increase in firepower at the cost of extra heat. The new missile system reinforces the Farstar-Cs with extra closer-range punch as well, but the old Sunglow Large Laser is relegated to a secondary role as the Farstar-Cs match her range and nearly match her firepower for far less heat.
+As with most of the PRI upgrades the increased firepower results in increased heat not offset by heat dissipation, forcing the pilot to exercise caution before firing all weapons. Like other Pryde Rock production, it mounts the Talk & Trac 10, giving it superior communications and targeting ability.
+Deployment
+As with most Comstar production, all Guillotines are sent to the Republic or to the ComGuard. As with the other PRI refits, most observers believe that Terra's Pryde controls the prototype and perhaps some others. This can not be confirmed though as Terra's Pryde is very cagey about what it has used to rebuild after the heavy casualties inflicted in St. Ives and the Second Battle of Pryde Rock.
+Type/Model: |
+Guillotine GLT PR1 |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel (IS) |
+14 |
+3.50 |
+(Endo Steel Loc: 7 LA, 7 RA)
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+25 Single (IS) |
+14 |
+15.00 |
+(Heat Sink Loc: 7 LT, 5 RT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA+LA |
+13 |
+.00 |
+Armor Factor: |
+(IS) |
+0 |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+27 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+11 |
+20/20 |
+|
+L/R Leg: |
+15 |
+22/22 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers (C) |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 Large Laser (IS) |
+LA |
+8 |
+|
+2 |
+5.00 |
+1 ER Medium Laser (C) |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser (C) |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Streak SRM 6 (C) |
+CT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 RT)
+CASE Equipment (IS): |
+RT |
+|
+|
+1 |
+.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 LL, 1 RL)
+TOTALS: |
+|
+32 |
+|
+70 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,711,884 C-Bills |
+Battle Value: |
+1,659 |
+Cost per BV: |
+4,045.74 |
+Weapon Value: |
+2,207 / 2,066 (Ratio = 1.33 / 1.25) |
+Damage Factors:    |
+SRDmg = 33; MRDmg = 19; LRDmg = 2 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 1 |
+|
+Class: MH,    Point Value: 17 |

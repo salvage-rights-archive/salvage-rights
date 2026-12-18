@@ -1,0 +1,191 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/mechs/lancelot_lnc_pr1.html
+WAYBACK CAPTURE: 20040920164246
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_mechs_l_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/mechs/lancelot_lnc_pr1.html
+
+BattleMech Technical Readout
+Type/Model: |
+Lancelot LNC PR1 |
+Tech: |
+Mixed Tech / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+MangoTech PR1 Standard (IS) |
+Power Plant: |
+360 Hermes XL Fusion (IS) |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity:    |
+0 meters |
+Armor Type: |
+Rock Hard Mark 1 Standard |
+Armament:
+2 Krupp Model 32 Large Lasers (IS)
+1 Starslayer-C ER PPC (C)
+1 Farstar-C ER Medium Laser (C)
+Manufacturer:    Pryde Rock Industries
+Communications System:    Rock Talk 10
+Targeting & Tracking System: Rock Trac 10
+Overview:
+Originally seen in 2581, the Star League was highly impressed with this 'Mech, and it made Krupp Stellar Technologies Inc. into a reputable BattleMech designer. Mounting a rare XL engine, it was fast, and its energy armament kept it free of ammunition worries while also giving it good firepower. Placed in the midway point of the Dirty Dozen, it was the sixth 'Mech and rounded out Pryde Rock Industries' first year of prototype production on December 23rd, 3060. Her designers earned a well-deserved vacation through the end of the year for their efforts.
+Capabilites:
+The Starslayer-C Particle Cannon is the center of the new Lancelot's weapons systems, backed up by the single Farstar-C extended range laser system replacing the old Krupp Model 2 laser. The two Krupp Model 32 Large Lasers were kept in the 'Mech for ease of re-design and to backup the two primary weapons.
+Despite the addition of an extra heatsink a weakness of most of the Pryde Rock designs is seen. The added heat generation of the Particle Cannon and newer laser system sends heat through the roof when firing all weapons, requiring that a pilot watch his indicators at all times. However, like all Pryde Rock 'Mechs, they do mount the Talk & Trac 10 which gives them superior ability to mix command and targeting.
+Deployment
+As with most present Comstar construction, half of the Lancelots
+produced go to the Com Guards, with the other half going to the
+Rasalhague Kungsarme, and have yet to be seen in
+Terra's Pryde's hands.
+Type/Model: |
+Lancelot LNC PR1 |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard (IS) |
+0 |
+6.00 |
+Engine: |
+360 XL |
+12 |
+16.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double (IS) [28] |
+0 |
+4.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+(IS) |
+0 |
+9.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+7 |
+|
+Center Torso: |
+20 |
+21 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+14 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+10 |
+14/14 |
+|
+L/R Leg: |
+14 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Laser (IS) |
+RA |
+8 |
+|
+2 |
+5.00 |
+1 Large Laser (IS) |
+LA |
+8 |
+|
+2 |
+5.00 |
+1 ER PPC (C) |
+RT |
+15 |
+|
+2 |
+6.00 |
+1 ER Medium Laser (C) |
+CT |
+5 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+36 |
+|
+40 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+38 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,259,200 C-Bills |
+Battle Value: |
+1,500 |
+Cost per BV: |
+8,839.47 |
+Weapon Value: |
+1,914 / 1,914 (Ratio = 1.28 / 1.28) |
+Damage Factors:    |
+SRDmg = 27; MRDmg = 18; LRDmg = 7 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MH,    Point Value: 15 |

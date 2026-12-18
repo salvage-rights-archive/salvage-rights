@@ -1,0 +1,197 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/mechs/champion_chp_pr1.html
+WAYBACK CAPTURE: 20040919123625
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_mechs_c_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/mechs/champion_chp_pr1.html
+
+BattleMech Technical Readout
+Type/Model: |
+Champion CHP PR1 |
+Tech: |
+Mixed Tech / 3061 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+Bergan PR2 Standard (IS) |
+Power Plant: |
+300 Vlar Fusion (IS) |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity:    |
+0 meters |
+Armor Type: |
+Rock Hard 2 Ferro-Fibrous |
+Armament:
+1 Lubalin LB 10-X AC (IS)
+1 Cruncher-C Streak SRM 6 (C)
+2 Farstar-C ER Medium Lasers (C)
+2 Martell Small Lasers (IS)
+Manufacturer:    Pryde Rock Industries
+Communications System:    Rock Talk 10
+Targeting & Tracking System: Rock Trac 10
+Overview:
+Introduced in 2602, the old Champions were much faster then the Guillotine, but lacked her nimble-quick manuevers made possible partly because of her jump jets. Despite being called over-engined, oversized, under-gunned and too costly, it quickly became a favorite of pilots and MechWarriors who fought beside it. Therefore, it was no surprise to see a quickly refitted Champion shown in late January of 3061 to Comstar observers. The upgraded Champion has seen only minimal upgrades compared to some of the other PRI upgrades.
+Capabilites:
+The Harpoon-6 missile system was replaced with the Cruncher-C Streak system and the old Magna MKII lasers bit the dust in favor of the newer Farstar-C laser arrays, giving the new Champion extra firepower in the medium combat ranges along with shoring up damage profiles at the short and point blank ranges. Despite some disagreements within the design team, the Lubalin LBX cannon was not replaced by the Nutcruncher-C heavy Ultra cannon though as designers did not want to lose the range of the cluster firing cannon, and the Martell Small Lasers were left alone as well to minimize design differences for previous Champion pilots.
+A single heat sink was added to help make up the increased heat of the medium laser arrays and to replace the no longer needed Artemis fire controls. Unfortunately this extra dissipation only partially offsets the new heat rate, so pilots accustomed to the old Champion's heat curve should excercise caution when piloting this 'Mech in battle. The Talk & Trac 10 is used as well, leaving this Champion a superior command 'Mech.
+Variants:
+The CHP PR1-W replaces the extra heatsink and the Lubalin LBX with the Nutcruncher-C ultra heavy autocannon. Designed to look exactly like the Lubalin, this version of the Nutcruncher is harder to make then that found on the King Crab and so this variant is rare.
+When encountered though, it can be a very rough surprise for its foes.
+Deployment
+As with most present Comstar construction, half of the Champions
+produced go to the Com Guards, with the other half going to the
+Rasalhague Kungsarme, but some are rumured to be with Terra's Pryde as well.
+Type/Model: |
+Champion CHP PR1 |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard (IS) |
+0 |
+6.00 |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Single (IS) |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+(IS) |
+14 |
+8.00 |
+(Armor Crit Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+24 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+14 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+10 |
+12/12 |
+|
+L/R Leg: |
+14 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 10-X AC (IS) |
+RT |
+2 |
+20 |
+8 |
+13.00 |
+(Ammo Loc: 2 RT)
+1 Streak SRM 6 (C) |
+LT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 LT)
+2 ER Medium Lasers (C) |
+LT |
+10 |
+|
+2 |
+2.00 |
+2 Small Lasers (IS) |
+CT |
+2 |
+|
+2 |
+1.00 |
+TOTALS: |
+|
+18 |
+|
+56 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+22 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,778,400 C-Bills |
+Battle Value: |
+1,131 |
+Cost per BV: |
+5,109.11 |
+Weapon Value: |
+1,143 / 1,043 (Ratio = 1.01 / .92) |
+Damage Factors:    |
+SRDmg = 22; MRDmg = 13; LRDmg = 3 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 1 |
+|
+Class: MH,    Point Value: 11 |

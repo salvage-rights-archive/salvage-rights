@@ -1,0 +1,94 @@
+SOURCE: http://www.pryderockindustries.com/dl_misc.php
+WAYBACK CAPTURE: 20031012145352
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_dl_misc_php_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/dl_misc.php
+
+|
+|
+"The Best in BattleTech Programs" |
+PRI Pages
+|
+|
+Misc. Designers
+BattleArmor Design Rules
+BattleArmor Forge
+BattleArmor WorkSheet
+BattleSpace Designer
+BattleSpace Design Spreadsheets
+BattleTech Utilities
+Lance Generator
+Mechforce
+MechWarrior 3rd Sheets
+MechWarrior Character Generator
+MechWarrior Sheet Maker Webpage
+The Munchomatic Protomech Designer Webpage
+ProtoMech Construction Utility
+WarriorMaker
+BattleArmor Design Rules - Final Released Version - Reuploaded 08-25-2003
+More advanced then BattleArmor Forge which has not been updated in some time, this is the last version of BADR released before it was taken off the web. I have it right here.
+BattleArmor Forge: Beta Version 0.1
+VB files - required to run.
+A new program built around the BattleArmor Design Rules (BADR) designed
+by our good friend MacAttack, this program is easy to use and well designed
+as far as I can tell in my quick little check. It's nice to have a BattleArmor
+Designer...now I just hope that Wizkids decides to go with this idea...I mean
+the rules seem to be catching on throughout the BTech community already, and
+having a program that uses them will only help that. It seems to me that any
+designer that comes out in the future will be, unfavorably, compared to this one.
+So who knows....;-)
+Camp Superfun , the builders of the program.
+The Technical Readout , home of the BattleArmor
+Design Rules (BADR).
+BattleArmor WorkSheet - Capt. Kampson - Uploaded 05-19-2003
+A simple worksheet that you can print out and write up your BattleArmor designs on. It doesn't design them for you, but it gives you a template similar to the worksheet in the book that you can write them out on.
+BattleSpace Designer: DOS
+This is a well designed DOS program that uses a mouse and seems to work perfectly on my Windows Millenium powered PC. Not bad. Not bad at all. Unfortunately, while it seems to correctly design ships, there are many limitations. But if you want to design anything heavier then a fighter and don't have access to Excel, I'd say this would be your best bet. Like the Excel spreadsheets, it has not been updated to the new (and buggy) AT2 construction rules.
+BattleSpace Design Spreadsheet version 2.11: Microsoft Excel
+Requiring Microsoft Excel, this is simply a spreadsheet. It is however
+the only design aid I have yet to see for Warships, Jumpships, Space Stations,
+and Dropships. I use it myself and really like it. Just remember that this
+is not up to date with the new (and buggy) AT2 rules for warship construction.
+BattleTech Utilities: DOS
+An older DOS program that allows you to design vehicles, 'Mechs, and aerospace
+fighters. Like the program above, I can not run it. Comments are welcome.
+Lance Generator - Uploaded 10-08-2003
+A program designed to randomly generate a lance. It takes data from a single file that looks like it can be easly modified to include whatever data you wish, but is less the fully featured.
+Mechforce: Excel Spreadsheet - Uploaded 10-08-2003
+This is a spreadsheet that uses the old Mercenary Handbook rules of upkeep to allow you to design an entire unit from infantry to aerospace. Haven't more then looked at it but it looks nice. Written by Paul J Holleworth.
+MechWarrior 3rd Sheets
+MechWarrior 3rd PDF
+Very sweet Character playing and creation sheets taken from the MW3rd book that
+you can open in any PDF reader and print out for when you want to make a
+character. Note that the nice MechWarrior logo on top of each sheet has been
+colorized nicely.
+MechWarrior 3rd Word Document
+- Jim Lytle
+Another sweet Character playing and creation sheet taken from the MW3rd book, this one can be opened and edited in Word so you can actually save your charcters on your hard drive and then print them out in all their neatly typed glory. Note that the MechWarrior logo on top of the sheet is not colorized, but that is a small price to pay for the ease of use. Thank you Jim Lytle for giving it to me.
+BattleTech Companion Word Document - Jason Stadnyk - Uploaded 05-19-2003
+Jim Lytle's Mechwarrior 3rd document modified to match the new BattleTech Companion format by Jason Stadnyk. Thank you very much for the file dude.
+Mechwarrior Character Generator 1.3 - Uploaded 08-21-2003
+It works on Windows XP and should work on the older programs. Given to me by Grey's Shadow, it is designed to created MechWarrior 2nd characters and has information from the MechWarrior Companion in it. Grey's Shadow likes it better then the MechWarrior Sheet Maker, also found on this page, but I have yet to try it out.
+MechWarrior Sheet Maker - Webpage - currently down
+MechWarrior Sheet Maker - file
+Designed to allow you to create a character easily and quickly for MechWarrior
+2nd Edition, I do not believe it has been updated to 3rd edition as yet. I have used it and it is a very nice program.
+NEW - With the website down, I've found the proggy and uploaded it to PRI.
+The Munchomatic Protomech Designer - Webpage
+Designed for DOS and Linux, this is a graphically substandard program.
+This is offset of course by the fact that people with older systems or
+people who can't stand windows can use it.
+Protomech Construction Utility 1.2: Min OS Unknown
+This is a utility designed to allow you to make ProtoMechs. If you use it,
+make sure to click the box that enables the main gun or you will never be able
+to use it or see all of the weapons included. I never did find that
+until the program's author told me about it.
+WarriorMaker Min OS Unknown
+From what I can tell, the program is designed to make MechWarrior stuff but I don't know which version of the rules it is for. Also, I've been incapable of finding the program anywhere, even on Sarna.net. If anyone has this program, please send it to me.
+WarriorMaker Skill Editor - Uploaded 10-08-2003
+WarriorMaker Weapon Editor - Uploaded 10-08-2003
+WarriorMaker Gear Editor - Uploaded 10-08-2003
+|
+Counter Disabled
+Since Sunday August 10, 2003
+Battletech, MechWarrior, BattleMech and 'Mech are registered trademarks and MechCommander is a Trademark of Wizkids Corporation. Any use of Wizkids' copyrighted material or trademarks in this file should not be viewed as a challenge to those copyrights or trademarks.
+Copyright (c) 2003 P.R.I.. All rights reserved. Reproduction in whole or in part in any form or in any medium without express written permission from PRI is prohibited. The P.R.I. name and P.R.I. logo are trademarks of P.R.I.. All other trademarks and trade names are the properties of their respective owners.

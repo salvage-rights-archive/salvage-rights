@@ -1,0 +1,574 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/FSOR.html
+WAYBACK CAPTURE: 20050323215201
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_9b50a1_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/FSOR.html
+
+The Federated Suns
+ADDICKS - Days to Jump Point: ?
+Johnston Industries
+Goblin (Tracked Vehicle)
+* According to the House Davion sourcebook, the Goblin tank is originally produced at
+Johnston Industries' Addicks plant.
+AXTON - Days to Jump Point: 5
+Wangker Aerospace
+CSR-V14 Corsair (Aerospace Fighter)
+EGL-R6 Eagle (Aerospace Fighter)
+TRB-D36 Thunderbird (Aerospace Fighter)
+Name | Component | Typical Use |
+Wangker II | Frame | Corsair |
+? (Eagle Frame) | Frame | Eagle |
+? (Thunderbird Frame) | Frame | Thunderbird |
+Vlar 300 | Fusion Engine | Eagle; Thunderbird |
+* While Objective Raids describes a technology upgrade to the Corsair, no such modification
+can be found in the Aerotech 2 sourcebook. Objective Raids describes the upgrade to
+include extended range large lasers and double strength heat sinks.
+BELLADONNA - Days to Jump Point: 6
+Cal-Boeing of Dorwinion
+Ferret (VTOL)
+Marten (VTOL)
+Wild Weasel (VTOL)
+Boomerang (Conventional Aircraft)
+Name | Component | Typical Use |
+Tyron 25 | I.C.E. | Ferret; Marten; Wild Weasel |
+Tyron 45 Prop-Jet | I.C.E. | Boomerang |
+ProtecTech Light | Armor | Ferret; Marten; Wild Weasel |
+IsBM Lantirn | Targeting/Tracking System | Ferret; Marten; Wild Weasel |
+MainFire MiniGun | Machine Gun | To New Avalon (ABM) for Osiris; Ferret; Marten; Wild Weasel |
+CROFTON - Days to Jump Point: ?
+StarCorp Industries
+LGB-7Q Longbow (BattleMech)
+Name | Component | Typical Use |
+StarCorp 100 | Chassis | Longbow |
+Strand 255 | Fusion Engine | To Northwind / NH (CW) for Black Watch; Longbow |
+DELAVAN - Days to Jump Point: 5
+Dynamico Limited
+Avenger (Dropship)
+Buccaneer (Dropship)
+Name | Component | Typical Use |
+GM 9800i | Interplanetary Drive | Avenger |
+Magna Corp. VX250B | Interplanetary Drive | Buccaneer |
+Exostar | Small Laser | To Northwind / NH (CW) for Crab; To Kathil (GM) for Nightstar; To Axton (WA) for Corsair |
+Martell | Medium Laser | To Talon (KI) for Hornet; To Talon (KI) for Rifleman; To Kathil (GM) for Rakshasa; To Panpour (JA) for Manticore; To Nanking (KI) for Ontos; To Panpour (JA) for Sabre; To Axton (WA) for Corsair; To New Avalon (LDIT) for Lightning; To New Avalon (LDIT) for Hellcat; To Axton (WA) for Eagle; To New Avalon (LDIT) for Stuka; To Axton (WA) for Thunderbird |
+Exostar | Large Laser | To Storfors / LA (JBBMI) for Dragon Fire; To New Avalon (LDIT) for Hellcat; To Axton (WA) for Eagle; To New Avalon (LDIT) for Stuka; To Axton (WA) for Thunderbird |
+Exostar | ER Large Laser | To Kathil (GM) for Rakshasa; To Axton (WA) for Corsair |
+Exostar | Small Pulse Laser | To Kirklin (KI) for Challenger X; To Panpour (JA) for Sparrowhawk |
+Martell | Medium Pulse Laser | To New Avalon (ABM) for Phoenix Hawk; To Kathil (GM) for Rakshasa; To Kirklin (KI) for Challenger X; To Panpour (JA) for Sparrowhawk |
+Universal Air
+Invader (Jumpship)
+Star Lord (Jumpship)
+Name | Component | Typical Use |
+K-F Mark VIIa | Kearny-Fuchida Drive | Invader |
+K-F Mark VIII a-1 | Kearny-Fuchida Drive | Star Lord |
+GALAX - Days to Jump Point: 11
+Federated-Boeing Interstellar
+Leopard (Dropship)
+Leopard CV (Dropship)
+Union (Dropship)
+Overlord (Dropship)
+Fox (Combat Jumpship)
+Avalon (Combat Jumpship)
+Capitol (Space Station)
+Name | Component | Typical Use |
+Star League V84 | Interplanetary Drive | Leopard; Leopard CV |
+Star League V250 | Interplanetary Drive | Union |
+Star League V450 | Interplanetary Drive | Overlord |
+? | Interplanetary Drive | Fox |
+? | Interplanetary Drive | Avalon |
+? | Compact K-F Drive | Fox |
+? | Compact K-F Drive | Avalon |
+? | Lithium-Fusion Battery | Fox |
+? | Lithium-Fusion Battery | Avalon |
+GULKANA - Days to Jump Point: 23
+Yeffters Weapons Factory
+Name | Component | Typical Use |
+Mydron Model D | AC/2 | To Kirklin (KI) & Nanking (KI) for Partisan; To Nanking (KI) for
+Partisan-LC |
+Mydron Model B | AC/10 | To Tharkad / LA (THI) for Bushwacker |
+Mydron Model A | AC/20 | To New Avalon (LDIT) for Lightning; To Tikonov (EI) for Transit |
+Mydron Excel 5SG | LB 5-X AC | To New Syrtis (JI) for Garm |
+Mydron Excel | LB 10-X AC | To New Avalon (CE) & Panpour (JA) for Centurion; To Tikonov (EI) for Cataphract; To Storfors / LA (JBBMI) for Dragon Fire; To New Valencia (GM/BI) for Marauder II |
+? (Rotary AC/2) | Rotary AC/2 | Retrofits |
+? (Rotary AC/2) | Rotary AC/5 | Retrofits |
+Mydron Model D-rf | Ultra AC/2 | To Quentin / DC (IW) & Talon (KI) for JagerMech III |
+Mydron Excel | Ultra AC/10 | To New Avalon (ABM) & Talon (KI) for Enforcer III |
+JOHNSONDALE - Days to Jump Point: 7
+Valiant Vehicles
+Striker (Wheeled Vehicle)
+Pilum (Wheeled Vehicle)
+Pilum-A4 (Wheeled Vehicle)
+Name | Component | Typical Use |
+InterFus 155 | Fusion Engine | Striker |
+InterFus 260 | Fusion Engine | Pilum; Pilum-A4 |
+KATHIL - Days to Jump Point: 10
+General Motors
+STH-1D Stealth (BattleMech)
+CTS-6Y Cestus (BattleMech)
+MTR-5K Maelstrom (BattleMech)
+MAD-5D Marauder (BattleMech)
+MDG-1A Rakshasa (BattleMech)
+NSR-9J Nightstar (BattleMech)
+Name | Component | Typical Use |
+GM Stealth Endo Steel | Chassis / ES | Stealth |
+GM Heavy CVA | Chassis | Cestus |
+Norse TRA34 Heavy | Chassis | Maelstrom |
+GM Marauder | Chassis | Marauder |
+GM Marauder Special MD ES | Chassis / ES | Rakshasa |
+Norse-GM HeavyTRQ | Chassis | Nightstar |
+GM 285 XL | Fusion Engine / XL | Nightstar |
+GM 300 XL | Fusion Engine / XL | Marauder |
+GM 315 XL | Fusion Engine / XL | Stealth |
+GM 375 XL | Fusion Engine / XL | Maelstrom; Rakshasa |
+? (2 ton MASC) | MASC System | Stealth |
+100AFVTA | Jump Jets | Stealth |
+Swingline X-1000 | Jump Jets | Marauder |
+Dalban Micronics | Communications System | Stealth; To Outreach / WD (BHI) for Gallowglas; Marauder; To Talon (KI) for Penetrator; Rakshasa; To New Valencia (GM/BI) for Marauder II |
+GM Whirlwind | AC/5 | To Layover (QC) for Scorpion; To Layover (QC) for Vedette |
+General Motors Nova-5 | Ultra AC/5 | To Coventry / LA (CMW) for Vulcan; To Nanking (KI) for Wolverine; To Tikonov (EI) for Cataphract; To New Earth / LA (NETC) for Vedette; To Nanking (KI) for Partisan-LC |
+General Motors of Kathil
+Jeep (Wheeled Vehicle)
+Darter (Wheeled Vehicle)
+Name | Component | Typical Use |
+GM 15 | I.C.E. | Jeep |
+GM 55 | Fusion Engine | Darter |
+KIRKLIN - Days to Jump Point: 4
+Kallon Industries
+Partisan (Tracked Vehicle) - "Nanking" variant
+Challenger X (Tracked Vehicle)
+Name | Component | Typical Use |
+Kallon Unity Weave FF | Armor / FF | Partisan & to Nanking (KI) for Partisan; To Nanking (KI) for Partisan-CC; To Nanking (KI) for Partisan-LC; Challenger X |
+Kallon Secure Net | Communications System | Partisan |
+AntiAir Flak Systems-1 | Targeting/Tracking System | Partisan |
+Kallon Lock-On | Targeting/Tracking System | Challenger X |
+Spar 3C MagaTrak | Targeting/Tracking System | To Talon (KI) for Templar |
+LAYOVER - Days to Jump Point: 12
+Salvatore Incorporated
+Seeker (Dropship)
+Name | Component | Typical Use |
+Quad RanTech 720 | Interplanetary Drive | Seeker |
+Quikscell Company
+Heavy Tracked APC (Tracked Vehicle)
+Scorpion (Tracked Vehicle)
+Vedette (Tracked Vehicle)
+LRM Carrier (Tracked Vehicle)
+SRM Carrier (Tracked Vehicle)
+Name | Component | Typical Use |
+InterComBust 100 | I.C.E. | Heavy Tracked APC; Scorpion |
+InterComBust 180 | I.C.E. | LRM Carrier; SRM Carrier |
+Locom-Pack 250 | I.C.E. | Vedette |
+ProtecTech 6 | Armor | Vedette |
+ProtecTech Light | Armor | Heavy Tracked APC; Scorpion; LRM Carrier; SRM Carrier |
+Basix 200 | Communications System | Scorpion; Vedette |
+Communicator | Communications System | LRM Carrier; SRM Carrier |
+LongCom | Communications System | To Salem (GM) for Wheeled APC; Heavy Tracked APC; To Salem (GM) for Heavy Wheeled APC |
+FireScan with IndirecTrack | Targeting/Tracking System | LRM Carrier; SRM Carrier |
+OptiSight-12 | Targeting/Tracking System | To Ruchbah (MHI) for Sprint; Scorpion; Vedette |
+OptiTrack Techniques | Targeting/Tracking System | To Salem (GM) for Wheeled APC; Heavy Tracked APC; To Salem (GM) for Heavy Wheeled APC |
+20 mm Gatling Gun | Machine Gun | Heavy Tracked APC; Scorpion; Vedette |
+MACINTOSH - Days to Jump Point: 2
+Apple Computers Interstellar
+Name | Component | Typical Use |
+Dalban StarLink Classic | Communications System | To Outreach / WD (BHI) for Kestrel |
+Dalban StarLink II | Communications System | To Outreach / WD (BHI) for Badger; To Outreach / WD (BHI) for Bandit |
+Dalban HiRez | Targeting/Tracking System | To Kathil (GM) for Stealth; To Kathil (GM) for Marauder; To New Valencia (GM/BI) for Marauder II |
+Dalban HiRez II | Targeting/Tracking System | To Asuncion / FWL (EI) & Bernardo / FWL (EI) for Flea; To Talon (KI) for Hornet; To New Avalon (ABM) for Locust; To Outreach / WD (BHI) for Gallowglas |
+Dalban HiRez II-a | Targeting/Tracking System | To New Avalon (ABM) for Wasp |
+DLK Type Phased Array
+Sensor System | Targeting/Tracking System | To Northwind / NH (CW) for Black Watch; To Kathil (GM) for Nightstar |
+Octagon Tartrac, System C | Targeting/Tracking System | To Talon (KI) for Griffin |
+MENDHAM - Days to Jump Point: 13
+Mendham Electronics
+Name | Component | Typical Use |
+Garret Supremesound | Communications System | To Ruchbah (MHI) for Mantis; To Ruchbah (MHI) for Cavalry; To Ruchbah (MHI) for Hawk Moth; To Ruchbah (MHI) for Yellow Jacket; To Axton (WA) for Thunderbird |
+Garret T10B | Communications System | To New Avalon (ABM) for Locust; To New Avalon (ABM) for Wasp |
+Garret T11-A | Communications System | To Talon (KI) for Rifleman |
+Garret T11b | Communications System | To Nanking (KI) for Wolverine |
+Garret T12-A | Communications System | To Outreach / WD (BHI) for War Dog |
+Garret T12-S | Communications System | To Talon (KI) for JagerMech III |
+Garret D2j | Targeting/Tracking System | To Talon (KI) for Rifleman; To Ruchbah (MHI) for Mantis; To Ruchbah (MHI) for Cavalry; To Ruchbah (MHI) for Hawk Moth; To Ruchbah (MHI) for Yellow Jacket |
+Garret E2b | Targeting/Tracking System | To Outreach / WD (BHI) for Kestrel |
+Garret E5a | Targeting/Tracking System | To Outreach / WD (BHI) for Bandit |
+Garret Fib | Targeting/Tracking System | To Outreach / WD (BHI) for Badger |
+Garret O2j | Targeting/Tracking System | To Outreach / WD (BHI) for War Dog |
+Garret T11fc | Targeting/Tracking System | To Talon (KI) for JagerMech III |
+Garret Mole | Target Acquisition Gear | To Kathil (GM) for Maelstrom; To Ruchbah (MHI) for Sprint; To Perdition / TC (PPL) for Fulcrum |
+Garret/Guardian Interface
+Model 2B | Guardian ECM Suite | To Outreach / WD (BHI) for War Dog; To Perdition / TC (PPL) for Fulcrum |
+NANKING - Days to Jump Point: 8
+Kallon Industries
+WVR-7D Wolverine (BattleMech)
+Partisan (Tracked Vehicle) - "Nanking" variant
+Partisan-CC - "Company Command" (Tracked Vehicle)
+Partisan-LC - "Lance Command" (Tracked Vehicle)
+Ontos (Tracked Vehicle)
+Name | Component | Typical Use |
+Crucis-A | Chassis | Wolverine |
+GM 285 HeavyLoad | I.C.E. | Ontos |
+GM 240 | Fusion Engine | Partisan; Partisan-CC; Partisan-LC |
+Nissan 275 XL | Fusion Engine / XL | To Solaris VII / LA (BSW) for Lynx; Wolverine |
+? (3 ton MASC) | MASC System | Wolverine |
+Northrup 12000 | Jump Jets | Wolverine |
+SimplePlate Manufacturers
+Type M | Armor | To Storfors / LA (JBBMI) for Chameleon; Ontos |
+EasyTalk-4 | Communications System | Ontos |
+JoLex Systems | Communications System | To Storfors / LA (JBBMI) for Chameleon |
+Kallon Secure Net | Communications System | Partisan; Partisan-CC; Partisan-LC |
+AntiAir Flak Systems-1 | Targeting/Tracking System | To Crofton (SCI) & Loburg / LA (SCI) for Longbow; Partisan; Partisan-CC; Partisan-LC |
+GuideRite with Laser
+Coordination Link | Targeting/Tracking System | Ontos |
+Kallon Sure-Shot C3-MU | C3 Command Unit | Partisan-CC; Partisan-LC |
+Kallon Sure-Shot C3-SU | C3 Slave Unit | Partisan & to Kirklin (KI) for Partisan |
+Imperator Code Red | LB 10-X AC | To Son Hoa / LA (SCI) for Emperor; Partisan & to Kirklin (KI) for Partisan; Partisan-CC; To Kirklin (KI) for Challenger X |
+NEW AVALON - Days to Jump Point: 7
+Achernar BattleMechs
+LCT-3D Locust (BattleMech)
+WSP-3W Wasp (BattleMech)
+Osiris (BattleMech)
+PXH-3D Phoenix Hawk (BattleMech)
+ENF-6M Enforcer III (BattleMech)
+DV-7D Dervish (BattleMech)
+Name | Component | Typical Use |
+Bergan VII Endo Steel | Chassis / ES | Locust |
+1A Type 3 | Chassis | Wasp |
+? (Osiris Chassis) | Chassis / ES | Osiris |
+1A Type 7 Endo Steel | Chassis / ES | Phoenix Hawk |
+Dorwinion Standard-Alpha ES | Chassis / ES | Enforcer III |
+Dorwinion Standard 55T ES | Chassis / ES | Dervish |
+LTV 160 | Fusion Engine | Locust |
+Magna 250 XL | Fusion Engine / XL | Enforcer III |
+Core Tek 275 | Fusion Engine | Dervish |
+McCloud Specials | Jump Jets | Enforcer III |
+Rawlings 52 | Jump Jets | Wasp |
+Rawlings 80 | Jump Jets | Phoenix Hawk |
+Rawlings 80-Beta | Jump Jets | To New Syrtis (JI) for Garm |
+Swingline X-1000 | Jump Jets | Dervish |
+StarGuard CIV Ferro-Fibrous | Armor / FF | Locust & to Furillo / LA (DI) for Locust; Wasp; Osiris; Dervish |
+StarGuard CIV Standard | Armor | Enforcer III & to Talon (KI) for Enforcer III |
+StarGuard CASE | CASE | To Furillo / LA (DI) for Locust; Osiris; Dervish |
+Achernar Air Whistler | Communications System | To Belladonna (CBD) for Boomerang |
+Achernar Electronics HICK-4 | Communications System | To Talon (MIT) for M.A.S.H. Truck |
+Achernar Electronics HICS-11 | Communications System | To Robinson (RSBW) for Watchman |
+Achernar Electronics HICS-12 | Communications System | Osiris; Enforcer III & to Talon (KI) for Enforcer III |
+Achernar Electronics HICS-15 | Communications System | To Robinson (RSBW) for Sentry |
+Achernar Electronics HID-8 | Communications System | Phoenix Hawk |
+Achernar Electronics HID-21 | Communications System | Dervish |
+Achernar Standard | Communications System | To Belladonna (CBD) for Ferret; To Kathil (GMK) for Jeep; To Belladonna (CBD) for Marten; To Belladonna (CBD) for Wild Weasel; To Kathil (GMK) for Darter |
+Federated Hunter | Targeting/Tracking System | To Robinson (RSBW) for Watchman; Phoenix Hawk; Enforcer III & to Talon (KI) for Enforcer III |
+Federated Hunter Mark II | Targeting/Tracking System | Osiris; Dervish |
+Federated Hunter Type 3 | Targeting/Tracking System | To Robinson (RSBW) for Sentry |
+ChisComp 32 | Small Laser | Wasp; To Inarcs / LA (BBML) for Enfield; To Kathil (GM) & Midway / DC (TBM) for Maelstrom; To Luthien / DC (LAW) for O-Bakemono; To Grumium / FRR (GC) for Viking; To Talon (MIT) for M.A.S.H. Truck |
+ChisComp 39 | Medium Laser | Osiris; To Robinson (RSBW) for Watchman; Dervish; To Inarcs / LA (BBML) for Talon; To Kathil (GM) & Solaris VII / LA (BSW) for Cestus |
+ChisComp 43 Special | Large Laser | To Robinson (RSBW) for Watchman |
+ChisComp 2000 | ER Small Laser | Enforcer III & to Talon (KI) for Enforcer III |
+MainFire Point Defense | Anti-Missile System | To Talon (KI) for Hornet; Phoenix Hawk; To Hesperus II / LA (DI) for Berserker; To Addicks (JI) & New Syrtis (JI) for Goblin; To Kirklin (KI) for Challenger X |
+Federated 5-Shot | LRM-5 | To Tharkad / LA (THI) for Bushwacker |
+Magna Longbow-5 | LRM-5 | Locust; To Terra / WB (KAW) for Pinto |
+Federated 10-Shot | LRM-10 | To New Syrtis (JI) for Garm; Dervish; To Kathil (GM) for Rakshasa; To Kirklin (KI) for Challenger X |
+Federated SuperStreak | Streak SRM-2 | To Kathil (GM) for Stealth; Dervish; To Kathil (GM) for Marauder; To Kirklin (KI) for Challenger X |
+* Technical Readout 3060 states that the Enforcer III is a replacement for the old
+Enforcer. Of the new BattleMech designs featured in the MechWarrior 4 PC game, only
+the manufacturing site of the Osiris is known, thanks to its being mentioned in the overview
+data of the Anubis from the Periphery Field Manual . The exact make of components
+used by this 'Mech can be chalked up to pure speculation, but are reasonable guesses
+nevertheless. If one were to take the Osiris' stats directly from the game, the result would
+be a 30 ton 'Mech capable of 8/12 movement, protected by as nearly as much ferro-fibrous armor
+as the chassis can support, and armed with 5 medium lasers, a pair of machine guns, an SRM-6.
+In order for this design to be "legal", both tonnage wise and crit-wise, the 'Mech's jump jets
+had to be scrapped. You can see this "close" approximation by clicking here .
+Corean Enterprises
+ALM-7D Fireball (BattleMech)
+VLK-QD Valkyrie (BattleMech)
+CN9-D Centurion (BattleMech)
+Name | Component | Typical Use |
+Corean Model 334AA ES | Chassis / ES | Fireball |
+Corean Model 101AA ES | Chassis / ES | Valkyrie |
+Corean Model KL77 ES | Chassis / ES | Centurion |
+Omni 150 | Fusion Engine | Valkyrie |
+DAV 220 XL | Fusion Engine / XL | Fireball |
+Vlar 300 XL | Fusion Engine / XL | Centurion |
+StarGuard III | Armor | Centurion; To Inarcs / LA (BBML) for Enfield |
+StarGuard CIV Ferro-Fibrous | Armor / FF | Valkyrie; To Kathil (GM) for Rakshasa |
+StarGuard CASE | CASE | Valkyrie; Centurion; To Inarcs / LA (BBML) for Enfield |
+Corean TransBand-J9 | Communications System | Centurion & to Panpour (JA) for Centurion |
+Lynx-shur | Communications System | Fireball; Valkyrie; To Midway / DC (TBM) & Solaris VII / LA (BSW) for Lynx |
+Lynx-shur 4.5 | Communications System | To New Syrtis (JI) for Garm |
+Corean B-Tech | Targeting/Tracking System | Fireball; Centurion & to Panpour (JA) for Centurion |
+Sync Tracker (39-42071) | Targeting/Tracking System | Valkyrie; To Nanking (KI) for Wolverine; To Kathil (GM) for Rakshasa |
+Sync Tracker (55-42071) | Targeting/Tracking System | To New Syrtis (JI) for Garm |
+Corean Artemis IV | Artemis IV FCS | Valkyrie; Centurion & to Panpour (JA) for Centurion; To Kathil (GM) for Rakshasa |
+Photech 806c | Medium Laser | Centurion & to Panpour (JA) for Centurion; To Son Hoa / LA (SCI) for Emperor |
+Devastator Series-07 | LRM-10 | Valkyrie |
+Luxor 3R | LRM-10 | Centurion & to Panpour (JA) for Centurion |
+Lycomb-Davion IntroTech
+LTN-G15 Lightning (Aerospace Fighter)
+HCT-213 Hellcat (Aerospace Fighter)
+STU-D6 Stuka (Aerospace Fighter)
+Name | Component | Typical Use |
+? (Lightning Frame) | Frame | Lightning |
+? (Hellcat Frame) | Frame | Hellcat |
+Lycomb 11 | Frame | Stuka |
+O/P 9000AT | Communications System | Stuka |
+O/P 2500TGFD | Targeting/Tracking System | Stuka |
+Holly | LRM-5 | To Talon (KI) for Hornet; To Nanking (KI) for Ontos |
+Holly | LRM-20 | To Talon (KI) for Griffin; To Crofton (SCI) for Longbow; Stuka |
+Holly Derringer | SRM-2 | To Ruchbah (MHI) for Cavalry |
+Holly | SRM-4 | Retrofits |
+Harpoon-6 | SRM-6 | To New Avalon (ABM) for Osiris; To Nanking (KI) for Wolverine; To Ruchbah (MHI) for Cavalry; To Addicks (JI) & New Syrtis (JI) for Goblin; To Panpour (JA) for Typhoon; Stuka |
+Holly | Streak SRM-2 | To Panpour (JA) for Typhoon |
+NEW SYRTIS - Days to Jump Point: 4
+Johnston Industries
+GRM-01A Garm (BattleMech)
+AXM-1N Axman (BattleMech)
+CES-3R Caesar (BattleMech)
+Goblin (Tracked Vehicle)
+Name | Component | Typical Use |
+Johnston Biped L-25-a2 ES | Chassis / ES | Garm |
+Dorwinion Standard | Chassis | Axman |
+Dorwinion Standard | Chassis | Caesar |
+Omni 175 | Fusion Engine | Garm |
+Fireheart 180 | Fusion Engine | Goblin & to Addicks (JI) for Goblin |
+Durallex Light Ferro-Fibrous | Armor / FF | Goblin & to Addicks (JI) for Goblin |
+Johnston Duraweave 6000 FF | Armor / FF | Garm |
+CommuTech XL | Communications System | Goblin & to Addicks (JI) for Goblin |
+Johnston Q-Rotor 2 | Communications System | To New Earth / LA (NETC) & Terra / WB (CF) for Karnov UR |
+Johnston Wide Band | Communications System | Axman; Caesar; To Loxley / LA (NSTI) for Devastator; To Ruchbah (MHI) for Sprint |
+Intek | Medium Laser | To Storfors / LA (JBBMI) for Chameleon; To Epsilon Eridani / CM (KW) for Lineholder; Axman; To Quentin / DC (IW) & Talon (KI) for JagerMech III; To Tikonov (EI) for Cataphract; To Crofton (SCI) for Longbow; To Loxley / LA (NSTI) for Devastator; To Tikonov (EI) for Thrush; To Tikonov (EI) for Transit |
+BlazeFire Systems | Large Laser | To Loxley / LA (BSW) for Starslayer; To Epsilon Eridani / CM (KW) for Lineholder; To Talon (KI) for Rifleman |
+BlazeFire Sweetshot | ER Large Laser | To New Avalon (ABM) & Talon (KI) for Enforcer III; To Tharkad / LA (THI) for Bushwacker; To Tharkad / LA (THI) for Barghest; To Kathil (GM) for Maelstrom |
+Johnston Parti-Cannon | PPC | To Quentin / DC (IW) & Talon (KI) for JagerMech III; To Panpour (JA) for Manticore |
+Johnston High Speed | ER PPC | To Talon (KI) for Rifleman; Caesar; To Kathil (GM) for Maelstrom; To Kathil (GM) for Marauder; To Kathil (GM) for Nightstar |
+Luxor Devastator-20 | AC/20 | Axman; To Panpour (JA) for Typhoon |
+Poland Main Model A | Gauss Rifle | To Coventry / LA (CMW) for Hollander; To Kathil (GM) & Solaris VII / LA (BSW) for Cestus; Caesar; To Tharkad / LA (THI) for Falconer; To Carlisle / LA (BI) for Marauder; To Hesperus II / LA (DI) for Gunslinger; To Hesperus II / LA (DI) for Banshee; To Kathil (GM) for Nightstar; To Loxley / LA (NSTI) for Devastator; To Kirklin (KI) for Challenger X |
+Poland Main Model C | Gauss Rifle | To Ruchbah (MHI) for Yellow Jacket |
+Johnston MiniGun | Machine Gun | To Tharkad / LA (THI) for Bushwacker; Goblin & to Addicks (JI) for Goblin |
+? (5 ton Hatchet) | Hatchet | Axman |
+New Syrtis Shipyards
+Gazelle (Dropship)
+Monarch (Dropship)
+Mammoth (Dropship)
+Name | Component | Typical Use |
+Bally Tech Super X40 | Interplanetary Drive | Mammoth |
+Marly 750 | Interplanetary Drive | Monarch |
+Star League V95 | Interplanetary Drive | Gazelle |
+* According to Jumpships and Dropships , the Gazelle class dropship is produced at New
+Syrtis by New Syrtis Shipyards, rather than at Galax, as is indicated in Objective Raids.
+NEW VALENCIA - Days to Jump Point: 8
+General Motors / Blackwell Industries
+MAD-5A Marauder II (BattleMech)
+Name | Component | Typical Use |
+GM Marauder II | Chassis | Marauder II |
+Chilton 600 | Jump Jets | Marauder II |
+OZAWA - Days to Jump Point: 3
+Wunderland Enterprises
+Name | Component | Typical Use |
+Wunderland Fighter Series 60 | Communications System | To New Avalon (LDIT) for Hellcat |
+Wunderland Fighter Series 75 | Communications System | To Axton (WA) for Eagle |
+Wunderland XXV-2 Series | Communications System | To Johnsondale (VV) for Pilum; To Johnsondale (VV) for Pilum-A4; To Kirklin (KI) for Challenger X |
+Wunderland XXXV-1 Series | Communications System | To Johnsondale (VV) for Striker |
+Wunderland Raptores | Targeting/Tracking System | To Axton (WA) for Thunderbird |
+Wunderland Raptores 2 | Targeting/Tracking System | To New Avalon (LDIT) for Hellcat |
+Wunderland Raptores 3 | Targeting/Tracking System | To Axton (WA) for Eagle |
+Wunderland XXV-2 Series | Targeting/Tracking System | To Johnsondale (VV) for Pilum; To Johnsondale (VV) for Pilum-A4 |
+Wunderland XXXV-1 Series | Targeting/Tracking System | To Johnsondale (VV) for Striker |
+Wunderland Artemis IV | Artemis IV FCS | To Johnsondale (VV) for Striker; To Johnsondale (VV) for Pilum; To Kirklin (KI) for Challenger X |
+Wunderland Beagle | Beagle Active Probe | To Kathil (GM) for Stealth; To Ruchbah (MHI) for Sprint; To Al Na'ir (SM) for Pegasus; To Panpour (JA) for Typhoon |
+PANPOUR - Days to Jump Point: 4
+Challenge Systems
+Monolith (Jumpship)
+Name | Component | Typical Use |
+K-F Mark X | Kearny-Fuchida Drive | Monolith |
+Jalastar Aerospace
+CN9-D Centurion (BattleMech)
+Manticore (Tracked Vehicle)
+Typhoon (Wheeled Vehicle)
+SB-27 Sabre (Aerospace Fighter)
+SPR-6D Sparrowhawk (Aerospace Fighter)
+Name | Component | Typical Use |
+Corean Model KL77 ES | Chassis / ES | Centurion |
+? (Sabre Frame) | Frame | Sabre |
+Star Tech Mod II | Frame | Sparrowhawk |
+Breen 190 | Fusion Engine | Typhoon |
+ArcShield Maxi II | Armor | Manticore |
+ArcShield Maxi IV FF | Armor / FF | Typhoon |
+StarGuard III | Armor | Centurion |
+StarGuard CASE | CASE | Centurion |
+OP/R Janxiir | Communications System | Manticore |
+TargiTrack 717 | Targeting/Tracking System | Manticore; Typhoon |
+ROBINSON - Days to Jump Point: 7
+Robinson Standard BattleWorks
+SNT-04 Sentry (BattleMech)
+WTC-4M Watchman (BattleMech)
+Name | Component | Typical Use |
+Dorwinion Hyperactive 3 ES | Chassis / ES | Sentry |
+Dorwinion Standard | Chassis | Watchman |
+Robinson 160 Fuse-Pak | Fusion Engine | To Terra / WB (KAW) for Pinto |
+Nissan 200 | Fusion Engine | Sentry; Watchman |
+Valiant Systems
+Name | Component | Typical Use |
+Valiant Chainmail | Armor | To Tharkad / LA (THI) for Falconer |
+Valiant Gauntlet Ferro-Fibrous | Armor / FF | To Coventry / LA (CMW) for Scarabus |
+Valiant Lamellor | Armor | To Luthien / DC (LAW) for Komodo; To Outreach / WD (BHI) for Gallowglas; To Kathil (GM) for Marauder; To Northwind / NH (CW) for Black Watch; To New Valencia (GM/BI) for Marauder II |
+Valiant Scutum Ferro-Fibrous | Armor / FF | To Johnsondale (VV) for Striker; To Johnsondale (VV) for Pilum; To Johnsondale (VV) for Pilum-A4 |
+Valiant CASE | CASE | To Kathil (GM) for Marauder; To Northwind / NH (CW) for Black Watch; To New Valencia (GM/BI) for Marauder II |
+Valiant Ruby Dart | Medium Pulse Laser | To Johnsondale (VV) for Pilum; To Johnsondale (VV) for Pilum-A4 |
+Valiant Catapult | Arrow IV Artillery | To Johnsondale (VV) for Pilum-A4 |
+Valiant Heavy CrossBow | LRM-10 | To Panpour (JA) for Manticore |
+Valiant Arbalest | LRM-15 | To Johnsondale (VV) for Striker; To Johnsondale (VV) for Pilum |
+Valiant Ballista | LRM-20 | To Layover (QC) for LRM Carrier; To New Avalon (LDIT) for Thunderbird |
+Valiant Pilum | SRM-6 | To Al Na'ir / DC (SM) for Pegasus; To Panpour (JA) for Manticore; To Layover (QC) for SRM Carrier |
+Valiant Javelin | Streak SRM-2 | To Johnsondale (VV) for Striker; To Johnsondale (VV) for Pilum; To Johnsondale (VV) for Pilum-A4 |
+RUCHBAH - Days to Jump Point: ?
+Michaelson Heavy Industries
+Sprint (VTOL)
+Mantis (VTOL)
+Cavalry (VTOL)
+Hawk Moth (VTOL)
+Yellow Jacket (VTOL)
+Name | Component | Typical Use |
+Michaelson-Omni 40 | I.C.E. | Yellow Jacket |
+Michaelson 60 | I.C.E. | Hawk Moth |
+Michaelson 110 | I.C.E. | Cavalry |
+Galas Lightpower 80 | Fusion Engine | Sprint; To Talon (MIT) for M.A.S.H. Truck |
+Galas 115 Micro-Fusion | Fusion Engine | Mantis |
+StarSlab/1 Ferro-Fibrous | Armor / FF | Sprint |
+StarSlab/3 | Armor | Mantis; To Talon (MIT) for M.A.S.H. Truck; Cavalry; Yellow Jacket |
+StarSlab/5 Ferro-Fibrous | Armor / FF | Hawk Moth |
+SALEM - Days to Jump Point: 12
+General Motors
+Darter (Wheeled Vehicle)
+Wheeled APC (Wheeled Vehicle)
+Heavy Wheeled APC (Wheeled Vehicle)
+Name | Component | Typical Use |
+GM 40 | I.C.E. | Wheeled APC |
+GM 100 | I.C.E. | Heavy Wheeled APC |
+GM SuperLoad 240 | I.C.E. | Retrofits |
+StarSlab/1 | Armor | To Kathil (GMK) for Jeep; To Kathil (GMK) for Darter; Wheeled APC; Heavy Wheeled APC; To Terra / WB (CF) for Karnov UR |
+GM MiniGun | Machine Gun | Wheeled APC; Heavy Wheeled APC |
+SCHEDAR - Days to Jump Point: 9
+Rander Communications Equipment Incorporated
+Name | Component | Typical Use |
+Rander 100 | Communications System | To Panpour (JA) for Sabre; To Tikonov (EI) for Thrush; To Panpour (JA) for Sparrowhawk |
+Rander 100B | Communications System | To Axton (WA) for Corsair; To New Avalon (LDIT) for Lightning; To Tikonov (EI) for Transit |
+BlazeFire Tracker with
+RangeCheck | Targeting/Tracking System | To Addicks (JI) & to New Syrtis (JI) for Goblin |
+Rander Pinpoint-HY | Targeting/Tracking System | To New Syrtis (JI) for Axman; To New Syrtis (JI) for Caesar; To Loxley / LA (NSTI) for Devastator |
+Rander TA2 | Targeting/Tracking System | To Panpour (JA) for Sabre |
+Rander TA4 | Targeting/Tracking System | To Tikonov (EI) for Thrush; To Panpour (JA) for Sparrowhawk; To New Avalon (LDIT) for Lightning |
+Rander TA800 | Targeting/Tracking System | To Axton (WA) for Corsair; To Tikonov (EI) for Transit |
+TALCOTT - Days to Jump Point: 6
+General Motors
+Name | Component | Typical Use |
+GM 120 | Fusion Engine | To New Avalon (ABM) for Wasp |
+GM 200 | Fusion Engine | To Axton (WA) for Corsair; To New Avalon (LDIT) for Lightning |
+GM 225 | Fusion Engine | To Panpour (JA) for Sabre |
+GM 240 | Fusion Engine | To Panpour (JA) for Manticore; To Kirklin (KI) for Partisan; To New Avalon (LDIT) for Hellcat |
+GM 240 XL | Fusion Engine / XL | To Panpour (JA) for Sparrowhawk |
+GM 260 XL | Fusion Engine / XL | To New Syrtis (JI) for Axman; To Kathil (GM) for Cestus |
+GM 270 XL | Fusion Engine / XL | To New Avalon (ABM) for Phoenix Hawk; To Kirklin (KI) for Challenger X |
+GM 300 XL | Fusion Engine / XL | To New Valencia (GM/BI) for Marauder II; To New Avalon (LDIT) for Stuka |
+TALON - Days to Jump Point: 10
+Kallon Industries
+HNT-171 Hornet (BattleMech)
+ENF-6M Enforcer III (BattleMech)
+GRF-1DS Griffin (BattleMech)
+RFL-5D Rifleman (BattleMech)
+JM6-D3 JagerMech III (BattleMech)
+PTR-4D Penetrator (BattleMech)
+TLR1-O Templar (OmniMech)
+Name | Component | Typical Use |
+Corean Model KL77 ES | Chassis / ES | Hornet |
+Dorwinion Standard-Alpha ES | Chassis / ES | Enforcer III |
+Earthwerks GRF | Chassis | Griffin |
+Kallon Type IV | Chassis | Rifleman |
+Kallon Type XIV Endo Steel | Chassis / ES | JagerMech III |
+Crucis G | Chassis | Penetrator |
+Kallon Type XIX Endo Steel | Chassis / ES | Templar |
+Hermes 100 | Fusion Engine | Hornet |
+Hermes 240 XL | Fusion Engine / XL | To New Avalon (ABM) for Osiris; Rifleman |
+Magna 250 XL | Fusion Engine / XL | Enforcer III |
+Core Tek 275 XL | Fusion Engine / XL | Griffin |
+Vlar 300 | Fusion Engine | Penetrator |
+VOX 325 XL | Fusion Engine / XL | JagerMech III |
+KalTek 340 XL | Fusion Engine / XL | Templar |
+McCloud Specials | Jump Jets | To Storfors / LA (JBBMI) for Chameleon; Enforcer III |
+Pitban LFT-50 | Jump Jets | Hornet |
+Rawlings 55 | Jump Jets | Griffin |
+Kallon Light Shield A | Armor | To Inarcs / LA (BBML) for Talon |
+Kallon Royalstar | Armor | Rifleman; To Midway / DC (TBM) for Lynx; To New Syrtis (JI) for Axman; To New Syrtis (JI) for Caesar; To Tikonov (EI) for Cataphract |
+Kallon Royalstar Heavy | Armor | To Kathil (GM), Midway / DC (TBM), & Solaris VII / LA (NSTI) for Maelstrom |
+Kallon Royalstar Heavy Type K | Armor | To Kathil (GM) & Solaris VII / LA (NSTI) for Nightstar |
+Kallon Unity Weave FF | Armor / FF | To Tharkad / LA (THI) for Bushwacker; To Nanking (KI) for Wolverine; JagerMech III & to Quentin / DC (IW) for JagerMech III; To Furillo / LA (L/CBM) for Warrior |
+Kallon CASE | CASE | To Tharkad / LA (THI) for Bushwacker; To Nanking (KI) for Wolverine; To New Syrtis (JI) for Axman; To New Syrtis (JI) for Caesar; To Tikonov (EI) for Cataphract |
+StarGuard CIV Ferro-Fibrous | Armor / FF | Hornet |
+StarGuard CASE | CASE | Hornet |
+Starshield A | Armor | To Robinson (RSBW) for Sentry; To Robinson (RSBW) for Watchman; Griffin; Templar |
+Starshield CASE | CASE | To Robinson (RSBW) for Sentry; To Robinson (RSBW) for Watchman; Griffin; Templar |
+Neil 6000 | Communications System | Griffin |
+Newberg Telescan 17 | Communications System | Templar |
+Tri-Word Duplex 4880 | Communications System | Hornet |
+* Technical Readout 3060 states that the Enforcer III is a replacement for the old
+Enforcer, and that the JagerMech III is a replacement for the old JagerMech.
+Mercy Industries of Talon
+M.A.S.H. Truck (Wheeled Vehicle)
+Name | Component | Typical Use |
+? | Hospital Equipment | M.A.S.H. Truck |
+* In TR 3025, the M.A.S.H. truck is described as being manufactured by Mercy Industries of Talon.
+TANCREDI IV - Days to Jump Point: 7
+Precision Weaponry
+Name | Component | Typical Use |
+Sutel Precision Line | Small Pulse Laser | To New Avalon (ABM) for Wasp; To Hesperus II / LA (DI) for Nightsky; To Panpour (JA) for Typhoon |
+Sutel Precision Line | Medium Pulse Laser | To New Avalon (CE) for Valkyrie; To Hesperus II / LA (DI) for Nightsky; To Nanking (KI) for Wolverine; To New Syrtis (JI) for Caesar; To Kathil (GM) for Maelstrom; To Kathil (GM) for Marauder; To Talon (KI) for Penetrator; To Kathil (GM) for Nightstar; To Panpour (JA) for Typhoon |
+Sutel Precision Line | Large Pulse Laser | To Hesperus II / LA (DI) for Nightsky; To Talon (KI) for Griffin; To Gibson / FWL (GFBM) for Anvil; To New Syrtis (JI) for Axman; To Irian / FWL (IBMU) for Tempest; To Kathil (GM) for Marauder; To Hesperus II / LA (DI) for Berserker; To Addicks (JI) & New Syrtis (JI) for Goblin |
+TIKONOV - Days to Jump Point: ?
+Earthwerks, Incorporated
+CTF-3D Cataphract (BattleMech)
+TR-7 Thrush (Aerospace Fighter)
+TR-10 Transit (Aerospace Fighter)
+Name | Component | Typical Use |
+Earthwerks CTF | Chassis | Cataphract |
+Mujika Aerospace Type 12 | Frame | Thrush |
+Mujika Aerospace Type 18 | Frame | Transit |
+Rawlings 200 | Fusion Engine / XL | Transit |
+Rawlings 250 | Fusion Engine / XL | Thrush |
+VOX 280 XL | Fusion Engine / XL | To New Syrtis (JI) for Caesar; Cataphract |
+CommuTech Multi-Channel 10 | Communications System | To Inarcs / LA (BBML) for Enfield; Cataphract |
+BlazeFire Sightlock | Targeting/Tracking System | Cataphract; To Epsilon Eridani / CM (KW) for Blizzard |
+* The planet Tikonov seems to have been left out of the "Industries" portion of Objective
+Raids . However, the Cataphract, Thrush, and Transit, the 200, 250, and 280 XL fusion
+engines, the CommuTech communications system, and the BlazeFire targeting system, are all listed
+in the OR index as being produced here.
+IMPORTS
+Name | Component | Typical Use |
+Anderson 398 | Jump Jets | From Irian / FWL (IBMU) to Talon (KI) for Penetrator |
+HildCo Model 12 | Jump Jets | From St. Ives / CC (TM) to New Avalon (CE) for Valkyrie; From St. Ives / CC (TM) to Robinson (RSBW) for Sentry; From St. Ives / CC (TM) to Robinson (RSBW) for Watchman; From St. Ives / CC (TM) to New Syrtis (JI) for Axman; From St. Ives / CC (TM) to Tikonov (EI) for Cataphract |
+Durallex Heavy | Armor | From Hesperus II / LA (DI) to Talon (KI) for Penetrator |
+Durallex Light | Armor | From Carlisle / LA (SLLI) to New Avalon (ABM) for Phoenix Hawk |
+Durallex Medium | Armor | From Tharkad / LA (THI) to Kathil (GM) for Stealth |
+Durallex Nova | Armor | From Coventry / LA (CMW) to New Avalon (CE) for Fireball |
+Durallex Special Heavy | Armor | From Hesperus II / LA (DI) to Kathil (GM) for Cestus |
+StarSlab/9.5 Mk II | Armor | From Pandora / LA (RDI) to Crofton (SCI) for Longbow |
+Omicron 1500 | Communications System | From Terra / WB (AI) to Panpour (JA) for Typhoon |
+O/P 3000 COMSET | Communications System | From New Kyoto / LA (DE) to Crofton (SCI) for Longbow |
+Sony MSF-21 | Communications System | From New Samarkand / DC (NSM) to Kathil (GM) for Maelstrom |
+Tek BattleCom | Communications System | From Arc-Royal / LA (WCC) to Kathil (GM) for Nightstar |
+TharHes Thalia HM-22 | Communications System | From Tharkad / LA (THI) to Kathil (GM) for Cestus |
+Cirxese BallistaCheck with
+Cirxese RockeCheck | Targeting/Tracking System | From Terra / WB (AI) to Kathil (GM) for Maelstrom |
+Matabushi Sentinel | Targeting/Tracking System | From Luthien / DC (MCE) to Talon (KI) for Penetrator |
+Salamander Systems
+CommPhase Unit | Targeting/Tracking System | From Pandora / LA (RDI) to Kathil (GM) for Cestus |
+Diplan M3 | Medium Laser | From Luthien / DC (DM) to Kathil (GM) for Stealth |
+Magna Mk II | Medium Laser | From Lopez / FWL (Mag) to New Valencia (GM/BI) for Marauder II |
+Defiance B3L | Large Laser | From Hesperus II / LA (DI) to Kathil (GM) for Cestus |
+Diverse Optics Sunbeam | ER Small Laser | From Irian / FWL (DOI) to Ruchbah (MHI) for Mantis |
+Diverse Optics Sunbeam | ER Large Laser | From Irian / FWL (DOI) to New Avalon (ABM) for Phoenix Hawk; From Irian / FWL (DOI) to Talon (KI) for Penetrator |
+Magna 200P | Small Pulse Laser | From Lopez / FWL (Mag) to Robinson (RSBW) for Sentry |
+Parti-Kill Heavy Cannon | PPC | From New Earth / LA (NETC) to Robinson (RSBW) for Sentry |
+Magna Firestar | ER PPC | From Lopez / FWL (Mag) to New Valencia (GM/BI) for Marauder II |
+Zippo | Flamer | From Furillo / LA (DI) to Robinson (RSBW) for Sentry |
+Imperator | Light Gauss Rifle | From Atreus / FWL (IAW) to Ruchbah (MHI) for Hawk Moth |
+LFN Linblad | Machine Gun | From Wallis / FWL (RI) to New Avalon (CE) for Fireball |
+SperryBrowning | Machine Gun | From Hun Ho / DC (LTI) to Robinson (RSBW) for Sentry; From Hun Ho / DC (LTI) to Robinson (RSBW) for Watchman |
+Yori Flyswatter | Anti-Missile System | From Al Na'ir / DC (YMW) to Talon (KI) for Penetrator |
+Delta Dart | LRM-5 | From Sterope / TC (SDI) to Crofton (SCI) for Longbow |
+Shannon SH-60 | SRM-6 | From Wallis / FWL (RI) to Kathil (GM) for Stealth |
+Hovertec | Streak SRM-2 | From Skye / LA (CI) to New Avalon (CE) for Fireball |

@@ -1,0 +1,254 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/3067/TCOR.html
+WAYBACK CAPTURE: 20071125162707
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_a3ca58_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/3067/TCOR.html
+
+The Taurian Concordat
+BRISBANE - Days to Jump Point: 19
+O/P Computer Electronics
+Name | Component | Typical Use |
+O/P 3000 COMSET | Communications System | To Pinard (VMI) & Taurus (TTI) for Warhammer; To New Vandenberg (VMI), Pinard (PPL) & Taurus (TTI) for Marauder |
+O/P AIR500 | Communications System | To Sterope (TTI) for Seydlitz; To Organo (PPL) for Sabre |
+O/P AIR900 | Communications System | To Perdition (PPL) for Fulcrum; To Taurus (TTI) for Lightning |
+O/P COMSET | Communications System | To New Vandenberg (VMI) & Sterope (TTI) for Hunter; To Perdition (PPL) & Pinard (VMI) for Vedette |
+O/P 911 | Targeting/Tracking System | To MacLeod's Land (PPL) & Taurus (TTI) for Locust; To Illiushin (VMI), MacLeod's Land (PPL) & New Vandenberg (VMI) for Stinger; To Perdition (PPL) & Taurus (TTI) for Wasp; To Illiushin (VMI) for Commando |
+O/P 1500 ARB | Targeting/Tracking System | To Pinard (VMI) & Taurus (TTI) for Warhammer; To New Vandenberg (VMI), Pinard (PPL) & Taurus (TTI) for Marauder |
+O/P 2000JSA | Targeting/Tracking System | To New Vandenberg (VMI) & Sterope (TTI) for Hunter; To Perdition (PPL) & Pinard (VMI) for Vedette |
+O/P 2500TGFD | Targeting/Tracking System | To New Vandenberg (VMI) for Chippewa; To Perdition (PPL) & Taurus (TTI) for Thunderbird |
+O/P 3000 | Targeting/Tracking System | To Sterope (TTI) for Seydlitz; To Organo (PPL) for Sabre; To Taurus (TTI) for Lightning |
+* The OR index states that the O/P 2000JSA T&T system (originally found
+on the Pack Rat) is produced here. Since the Hunter and Vedette already
+use the same communications system as the Pack Rat, they might as well
+use its targeting and tracking system as well.
+ILLIUSHIN - Days to Jump Point: 2
+Vandenberg Mechanized Industries
+STG-3R Stinger (BattleMech)
+COM-2D Commando (BattleMech)
+GRF-1N Griffin (BattleMech)
+Union (Dropship)
+Name | Component | Typical Use |
+Earthwerks STG | Chassis | Stinger |
+Coventry Metal Works | Chassis | Commando |
+Earthwerks GRF | Chassis | Griffin |
+Rawlings 55 | Jump Jets | Griffin; To Detroit / NCR (DCM) & Taurus (TTI) for Marshal |
+Death Blossom 10 Pack | Rocket Launcher 10 | To MacLeod's Land (PPL) & Taurus (TTI) & Detroit (DCM) for Locust; to Taurus (TTI) & Detroit (DCM) Wasp |
+Death Blossom 15 Pack | Rocket Launcher 15 | Stinger & to MacLeod's Land (PPL) & New Vandenberg (VMI) & Detroit (DCM) for Stinger |
+Shannon Fore | SRM-4 | Commando |
+Shannon Six-Shooter | SRM-6 | Commando; To Pinard (VMI) & Taurus (TTI) for Warhammer; To Perdition (PPL) for Light SRM Carrier; To New Vandenberg (VMI) for Chippewa |
+* According to the original Periphery Sourcebook, the STG-3R Stinger is
+produced here as well, providing the Concordat with a third Stinger
+factory. I added the armor and machine gun production lines for this
+'Mech.
+* Both of the other Stinger factories have been upgraded to build the 5R Stinger and most Taurian Stingers have been upgraded as well. Therefore, it makes sense that the Illiushin factory would be upgraded to build them as well. MP
+* Since the armor and machine guns for the new Stinger are no longer needed for the new Stingers, VMI would be a bit put off. However, the new Stinger, Locust, and Wasp being produced in the Taurian Concordat all use Rocket Launchers, and VMI has built missile racks for a long time. It makes sense that they would begin building Rocket Launchers to replace the business lost for the armor and machine guns, so I swapped them.
+LACONIS - Days to Jump Point: 16
+Taurus Majoris Mining
+Name | Component | Typical Use |
+StarSlab/1 | Armor | To Sterope (TTI) for Tracked APC; To Sterope (TTI) for Heavy Tracked APC |
+StarSlab/3 | Armor | To Pinard (PPL) for Plainsman |
+StarSlab/5.5 | Armor | To New Vandenberg (VMI) & Sterope (TTI) for Hunter; To Perdition (PPL) for Light SRM Carrier |
+StarSlab/6 | Armor | To Perdition (PPL) & Sterope (TTI) for Vedette |
+StarSlab/7 | Armor | To Perdition (PPL) for J. Edgar |
+StarSlab/11.5 Type HVA | Armor | To Perdition (PPL) for Fulcrum; To Perdition (PPL) for Rommel |
+MACLEOD'S LAND - Days to Jump Point: 10
+Pinard Protectorates Limited
+LCT-5V Locust (BattleMech)
+STG-5R Stinger (BattleMech)
+Name | Component | Typical Use |
+Bergan VII | Chassis | Locust |
+Earthwerks STG | Chassis | Stinger |
+Rawlings 52 | Jump Jets | Stinger |
+SperryBrowning | Machine Gun | To Detroit / NCR (DCM) & Taurus (TTI) for Marshal; To Pinard (VMI) & Taurus (TTI) for Warhammer; To Sterope (TTI) for Tracked APC; To Sterope (TTI) for Heavy Tracked APC |
+* According to the Technical Readout Phoenix the LCT-5V and the STG-5R are built in the TC, with the Stinger noted as being here. I'm assuming that the factory was upgraded for the new Locust as well, and that in both cases they replaced the old construction. Also, the new Stinger uses Rawlings 52 Jump Jets instead of the old Chilton 360 Jump Jets, so I replaced the Chilton with the Rawlings here since PPL has been building them on Perdition for its Wasps for centuries. MP
+NEW VANDENBERG - Days to Jump Point: 15
+Vandenberg Mechanized Industries
+STG-5R Stinger (BattleMech)
+ARC-2R Archer (BattleMech)
+MAD-3R Marauder (BattleMech)
+Hunter (Tracked Vehicle)
+CHP-W5 Chippewa (Aerospace Figher)
+Name | Component | Typical Use |
+Earthwerks STG | Chassis | Stinger |
+Earthwerks Archer | Chassis | Archer |
+GM Marauder | Chassis | Marauder |
+Bowie 50 | Frame | Chippewa |
+VOX 120 | Fusion Engine | Stinger & to Illiushin (VMI) & Detroit (DCM) for Stinger |
+VOX 150 | Fusion Engine | To Illiushin (VMI) for Commando |
+VOX 275 | Fusion Engine | To Illiushin (VMI) for Griffin |
+VOX 280 | Fusion Engine | Archer; To Pinard (VMI) for Warhammer |
+VOX 300 | Fusion Engine | Marauder |
+Rawlings 52 | Jump Jets | Stinger & to Illiushin (VMI) for Stinger |
+Taurus Territorial Industries
+Name | Component | Typical Use |
+Durallex Light Ferro-Fibrous | Armor / FF | Locust & to MacLeod's Land (PPL) for Locust; to MacLeod's Land (PPL) & New Vandenburg (VMI) & Illiushin (VMI) for Stinger |
+* According to the original Periphery Sourcebook, the TRB-D36
+Thunderbird is produced here as well, providing the Concordat with a
+second Thunderbird factory.
+* According to the Technical Readout Phoenix the LCT-5V is built in the TC and the WSP-3L is built on Taurus. I'm assuming that in each case the factory line was upgraded and a new line was not added. MP
+* A new factory for FF armor was built on New Vandenburg. Since Taurus Territorial Industries has been building that armor since the 3040s on Taurus, I made them the company building it here as well.
+ORGANO - Days to Jump Point: 5
+Pinard Protectorates Limited
+SB-27 Sabre (Aerospace Fighter)
+Name | Component | Typical Use |
+? (Sabre Frame) | Frame | Sabre |
+PERDITION - Days to Jump Point: 7
+Pinard Protectorates Limited
+WSP-1A Wasp (BattleMech)
+J. Edgar (Hovercraft)
+Light SRM Carrier (Wheeled Vehicle)
+Fulcrum (Hovercraft)
+Vedette (Tracked Vehicle)
+Rommel (Tracked Vehicle)
+TRB-D36 Thunderbird (Aerospace Fighter)
+Name | Component | Typical Use |
+1A Type 3 | Chassis | Wasp |
+? (Thunderbird Frame) | Frame | Thunderbird |
+InterComBust 140 | I.C.E. | To Pinard (PPL) for Plainsman; Light SRM Carrier |
+Leenex 120 | Fusion Engine | To MacLeod's Land (PPL) for Stinger; Wasp |
+Leenex 145 | Fusion Engine | J. Edgar |
+Leenex 160 | Fusion Engine | To MacLeod's Land (PPL) for Locust |
+Strand 265 XL | Fusion Engine / XL | Fulcrum |
+Rawlings 52 | Jump Jets | Wasp |
+Harvester 2K | SRM-2 | Wasp & to Taurus (TTI) for Wasp; To Pinard (VMI) & Taurus (TTI) for Thunderbolt; J. Edgar; To Pinard (PPL) for Plainsman |
+Pinard Reaper | Streak SRM-2 | To Sterope (TTI) for Maultier |
+* The Fulcrum, according to TR 3058, is produced by the "Alpha Trading
+Corporation." The "Alphard" trading corporation is a long-defunct
+company, and its other product, the J. Edgar, is produced by Pinard
+Protectorates Limited. Since this is the planet on which the Fulcrum
+is produced, I decided that PPL is the actual manufacturer of this
+expensive vehicle.
+PINARD - Days to Jump Point: 6
+Pinard-Dicolais Electronics
+Name | Component | Typical Use |
+Garret Supremesound | Communications System | To New Vandenberg (VMI) for Chippewa; To Perdition (PPL) & Taurus (TTI) for Thunderbird |
+Garret T10B | Communications System | To MacLeod's Land (PPL) & Taurus (TTI) for Locust; To Illiushin (VMI), MacLeod's Land (PPL) & New Vandenberg (VMI) for Stinger; To Perdition (PPL) & Taurus (TTI) for Wasp; To Illiushin (VMI) for Commando |
+Neil 6000 | Communications System | To Illiushin (VMI) for Griffin |
+Neil 6000-x | Communications System | To Sterope (TTI) for Tracked APC; To Sterope (TTI) for Maultier; To Sterope (TTI) for Heavy Tracked APC; To Perdition (PPL) for J. Edgar; To Perdition (PPL) for Rommel |
+Neil 8000 | Communications System | To Pinard (VMI) & Taurus (TTI) for Thunderbolt |
+Neil 9000 | Communications System | To Taurus (TTI) for Hatchetman; To New Vandenberg (VMI) for Archer |
+Neil 9000-A | Communications System | To Detroit / NCR (DCM) & Taurus (TTI) for Marshal |
+Octagon Tartrac, System C | Targeting/Tracking System | To Illiushin (VMI) for Griffin; To Detroit / NCR (DCM) & Taurus (TTI) for Marshal |
+RCA Instatrac Mark X | Targeting/Tracking System | To Pinard (VMI) & Taurus (TTI) for Thunderbolt; To Perdition (PPL) for Rommel |
+RCA Instatrac Mark XII | Targeting/Tracking System | To Taurus (TTI) for Hatchetman; To New Vandenberg (VMI) for Archer; To Perdition (PPL) for Fulcrum |
+TracTex Alpha-1 | Targeting/Tracking System | To Sterope (TTI) for Tracked APC; To Sterope (TTI) for Maultier; To Sterope (TTI) for Heavy Tracked APC; To Perdition (PPL) for J. Edgar |
+* The OR index states that the Neil 6000 Com system (originally found
+on the Griffin) is produced here, and not the Neil 5000. The Hunter
+and Vedette have been reassigned with the O/P COMSET produced on
+Brisbane, while the Tracked APC, Heavy Tracked APC, J. Edgar, and
+Rommel have been assigned the Neil 6000-x system used by the Maultier.
+Pinard Protectorates Limited
+MAD-3R Marauder (BattleMech)
+Plainsman (Hovercraft)
+Name | Component | Typical Use |
+GM Marauder | Chassis | Marauder |
+Martell | Medium Laser | To Pinard (VMI) & Taurus (TTI) for Warhammer; Marauder & to New Vandenberg (VMI) & Taurus (TTI) for Marauder; To Organo (TTI) for Sabre; To Taurus (TTI) for Lightning; To New Vandenberg (VMI) for Chippewa; To Perdition (PPL) & Taurus (TTI) for Thunderbird |
+Vandenberg Mechanized Industries
+TDR-5S Thunderbolt (BattleMech)
+WHM-6R Warhammer (BattleMech)
+Vedette (Tracked Vehicle)
+Name | Component | Typical Use |
+Earthwerks TDR | Chassis | Thunderbolt |
+StarCorp 100 | Chassis | Warhammer |
+Leviathon Plus | Armor | Warhammer & to Taurus (TTI) for Warhammer; To New Vandenberg (VMI), Pinard (PPL) & Taurus (TTI) for Marauder |
+Ryerson 150 | Armor | Thunderbolt & to Taurus (TTI) for Thunderbolt; To New Vandenberg (VMI) for Archer |
+Voelkers 200 | Machine Gun | Thunderbolt & to Taurus (TTI) for Thunderbolt; Vedette & to Perdition (PPL) for Vedette |
+* I added the Voelkers 200 machine gun (originally used on the
+Thunderbolt,) as Taurian units require a large number of these weapons
+while the original OR provides only one source for them (the
+SperryBrowning made by PPL on MacLeod's Land.)
+STEROPE - Days to Jump Point: 5
+Sterope Defense Industries
+Name | Component | Typical Use |
+Diverse Optics Type 2 | Medium Laser | To Illiushin (VMI), MacLeod's Land (PPL) & New Vandenberg (VMI) for Stinger; To Perdition (PPL) & Taurus (TTI) for Wasp; To Illiushin (VMI) for Commando; To Perdition (PPL) for J. Edgar |
+Diverse Optics Type 18 | Medium Laser | To Taurus (TTI) for Hatchetman; To Detroit / NCR (DCM) & Taurus (TTI) for Marshal; To Pinard (VMI) & Taurus (TTI) for Thunderbolt; To New Vandenberg (VMI) for Archer; To Perdition (PPL) for Fulcrum |
+Sunglow Type 2 | Large Laser | To Detroit / NCR (DCM) & Taurus (TTI) for Marshal; To Pinard (VMI) & Taurus (TTI) for Thunderbolt; To Outreach / WD (BHI) for Gallowglas; To Perdition (PPL) for Fulcrum; To Sterope (TTI) for Seydlitz; To New Vandenberg (VMI) for Chippewa; To Perdition (PPL) & Taurus (TTI) for Thunderbird |
+Diverse Optics | ER Medium Laser | To Taurus (TTI) for Wasp; to MacLeod's Land (PPL) & Taurus (TTI) for Locust; to MacLeod's Land (PPL) & Taurus (TTI) & Illiushin (VMI) for Stinger |
+Diverse Optics Type 27P | Medium Pulse Laser | To Detroit / NCR (DCM) & Taurus (TTI) for Marshal |
+Donal | PPC | To Illiushin (VMI) for Griffin; To Pinard (VMI) & Taurus (TTI) for Warhammer; To Loxley / LA (NSTI) for Devastator |
+Hotshot | Flamer | To Detroit / NCR (DCM) & Taurus (TTI) for Marshal; To New Vandenberg (VMI) & Sterope (TTI) for Hunter |
+Pontiac Light | AC/5 | To New Vandenberg (VMI), Pinard (PPL) & Taurus (TTI) for Marauder; To Perdition (PPL) & Pinard (VMI) for Vedette |
+Pontiac 50 | AC/10 | To Taurus (TTI) for Hatchetman |
+Pontiac 100 | AC/20 | To Perdition (PPL) for Rommel; To Taurus (TTI) for Lightning |
+Delta Dart | LRM-5 | To Taurus (TTI) for Marshal; To Crofton (SCI) for Longbow; To Perdition (PPL) for Rommel |
+Delta Dart | LRM-10 | To Illiushin (VMI) for Griffin; To Perdition (PPL) for Fulcrum |
+Delta Dart | LRM-15 | To Detroit / NCR (DCM) for Marshal; To Pinard (VMI) & Taurus (TTI) for Thunderbolt; To New Vandenberg (VMI) for Chippewa |
+Delta Dart | LRM-20 | To New Vandenberg (VMI) for Archer; To New Vandenberg (VMI) & Sterope (TTI) for Hunter; To Epsilon Eridani / CM (KW) for Brutus; To Canopus IV / MC (MMM) & Dunianshire / MC (MMM) for Heavy LRM Carrier; To Perdition (PPL) & Taurus (TTI) for Thunderbird |
+Taurus Territorial Industries
+Tracked APC (Tracked Vehicle)
+Maultier (Hovercraft)
+Heavy Tracked APC (Tracked Vehicle)
+Hunter (Tracked Vehicle)
+SYD-21 Seydlitz (Aerospace Fighter)
+Union (Dropship)
+Name | Component | Typical Use |
+Shipil 15 | Frame | Seydlitz |
+TAURUS - Days to Jump Point: 9
+Magna
+Name | Component | Typical Use |
+Magna 50 | I.C.E. | To Sterope (TTI) for Maultier |
+Magna 60 | I.C.E. | To Sterope (TTI) for Tracked APC |
+Magna 100 | I.C.E. | To Sterope (TTI) for Heavy Tracked APC |
+Magna 250 | I.C.E. | To Perdition (PPL) & Pinard (VMI) for Vedette |
+Magna 175 | Fusion Engine | To New Vandenberg (VMI) & Sterope (TTI) for Hunter |
+Warner 180 | Fusion Engine | To Sterope (TTI) for Seydlitz |
+Warner 200 | Fusion Engine | To Taurus (TTI) for Lightning |
+Magna 220 | Fusion Engine | To Detroit / NCR (DCM) & Taurus (TTI) for Marshal |
+Warner 225 | Fusion Engine | To Organo (PPL) for Sabre |
+Magna 260 | Fusion Engine | To Pinard (VMI) for Thunderbolt; To Perdition (PPL) for Rommel |
+Warner 270 | Fusion Engine | To New Vandenberg (VMI) for Chippewa |
+Warner 300 | Fusion Engine | To Perdition (PPL) & Taurus (TTI) for Thunderbird |
+Star League V84 | Interplanetary Drive | To Taurus (TTI) for Leopard |
+Star League V250 | Interplanetary Drive | To Illiushin (VMI) & Sterope (TTI) for Union |
+Magna Mk I | Small Laser | To Outreach / WD (BHI) for Gallowglas; To Pinard (VMI) & Taurus (TTI) for Warhammer; To Perdition (PPL) for Rommel; To New Vandenberg (VMI) for Chippewa |
+Magna Hellstar | PPC | To Alpheratz / OA (ADL) for Merlin; To New Vandenberg (VMI), Pinard (PPL) & Taurus (TTI) for Marauder |
+* The correct engine rating for the Hunter is 175, and the correct
+engine rating for the Seydlitz is 180.
+Taurus Territorial Industries
+LCT-5V Locust (BattleMech)
+WSP-3L Wasp (BattleMech)
+HCT-2F Hatchetman (BattleMech)
+MHL-X1 Marshal (BattleMech)
+TDR-5S Thunderbolt (BattleMech)
+WHM-6R Warhammer (BattleMech)
+MAD-3R Marauder (BattleMech)
+LTN-G15 Lightning (Aerospace Fighter)
+TRB-D36 Thunderbird (Aerospace Fighter)
+Leopard (Dropship)
+Name | Component | Typical Use |
+Bergan VII | Chassis | Locust |
+Hellespont Type W | Chassis / ES | Wasp |
+Chariot Type II | Chassis | Hatchetman |
+Earthwerks GRF | Chassis | Marshal |
+Earthwerks TDR | Chassis | Thunderbolt |
+StarCorp 100 | Chassis | Warhammer |
+GM Marauder | Chassis | Marauder |
+? (Lightning Frame) | Frame | Lightning |
+? (Thunderbird Frame) | Frame | Thunderbird |
+GM 120 | Fusion Engine | Wasp |
+GM 160 | Fusion Engine | Locust |
+GM 180 | Fusion Engine | Hatchetman |
+Vlar 260 | Fusion Engine | Thunderbolt |
+Vlar 280 | Fusion Engine | Warhammer |
+Vlar 300 | Fusion Engine | Marauder & to Pinard (PPL) for Marauder |
+Rawlings 52 | Jump Jets | Wasp |
+Rawlings 54 | Jump Jets | Hatchetman; To Northwind / NH (CW) for Black Watch |
+Durallex Light | Armor | Wasp & to Perdition (PPL) for Wasp; To Illiushin (VMI) for Commando |
+Durallex Light Ferro-Fibrous | Armor / FF | Locust; to Sterope (TTI) for Maultier |
+Durallex Medium | Armor | Hatchetman; To Illiushin (VMI) for Griffin |
+Durallex Super Medium FF | Armor / FF | Marshal & to Detroit / NCR (DCM) for Marshal |
+? (3 ton Hatchet) | Hatchet | Hatchetman |
+* According to the original Periphery Sourcebook, the TRB-D36
+Thunderbird is produced here as well, providing the Concordat with a
+second Thunderbird factory.
+* According to the Technical Readout Phoenix the LCT-5V is built in the TC but no factories are given. I'm upgrading both. MP
+IMPORTS
+Name | Component | Typical Use |
+Communicator | Communications System | From Dunianshire / MC (MMM) to Perdition (PPL) for Light SRM Carrier |
+Olmstead 30 | Communications System | From Betelgeuse / CC (AI) to Pinard (PPL) for Plainsman |
+FireScan with IndirecTrack | Targeting/Tracking System | From Dunianshire / MC (MMM) to Perdition (PPL) for Light SRM Carrier |
+Maxell TA55 | Targeting/Tracking System | From Andurien / FWL (BI) to Pinard (PPL) for Plainsman |
+Garret Mole | Target Acquisition Gear | From Mendham / FS (ME) to Perdition (PPL) for Fulcrum |
+Garret/Guardian Interface
+Model 2B | Guardian ECM Suite | From Mendham / FS (ME) to Perdition (PPL) for Fulcrum and Taurus (TTI) for Wasp |
+Harvester 20K | SRM-6 | From Betelgeuse / CC (AI) to Pinard (PPL) for Plainsman |
+Hellespont Lite Stealth | Armor / Stealth | From Sian / CC (HMW) to Taurus (TTI) for Wasp |

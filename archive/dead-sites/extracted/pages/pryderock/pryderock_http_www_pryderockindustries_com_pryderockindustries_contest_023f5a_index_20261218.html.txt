@@ -1,0 +1,155 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/contests/puyal_pn_1.html
+WAYBACK CAPTURE: 20040712160737
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_contest_023f5a_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/contests/puyal_pn_1.html
+
+BattleTech Vehicle Technical Readout
+Type/Model: |
+puyal PN 1 |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+V.T.O.L. |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Power Plant: |
+100 GTI aerofusion Fusion |
+Cruise Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Armor Type: |
+GTI standard aerograde Standard |
+Armament:
+1 PPC
+Manufacturer:    GTI aerospace
+Location:    New avalon
+Communications System:    Marconi Matra
+Targeting & Tracking System: Marconi telclear
+Overview:
+Designed as a cheap and easy to maintain troop transport the PN 1 Puyal (or storm in the designer's native tamil) is designed as a inexpensive airborne operations system.capable of hot dropping battlearmoured troops into enemy territory and then moving off to support them it is armed with either the obiqious standard PPC or the extended large laser,with the varients easily   switched within a couple of   days utilising the same bolt on armament as tthe minnal ASF designed by GTI(weapons components are interchangable between the puyal and minnal).as the tonnage of the PPC and the ER Large with its attendant heat sinks is the same, no reprogramming is needed for the fly by wire control systems
+Type/Model: |
+puyal PN 1 |
+Mass: |
+30 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+3.00 |
+Engine: |
+100 Fusion |
+0 |
+3.00 |
+Shielding & Trans Equip: |
+|
+0 |
+1.50 |
+Cruise MP: |
+8 |
+|
+|
+Flank MP: |
+12 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+3.00 |
+Armor Factor: |
+112 pts Standard |
+0 |
+7.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+40 |
+|
+Left / Right Sides: |
+3 |
+26/26 |
+|
+Rear: |
+3 |
+18 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 PPC |
+Front |
+10 |
+|
+1 |
+7.00 |
+infantry bay |
+Body |
+0 |
+|
+1 |
+4.00 |
+TOTALS: |
+|
+10 |
+|
+2 |
+30.00 |
+Items & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,270,000 C-Bills |
+Battle Value: |
+704 |
+Cost per BV: |
+1,803.98 |
+Weapon Value: |
+304 / 304 (Ratio = .43 / .43) |
+Damage Factors:     |
+SRDmg = 8; MRDmg = 6; LRDmg = 2 |
+BattleForce2: |
+MP: 8V,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: VA,    Point Value: 7 |
+|
+Specials: tran4 |
+Created with HeavyMetal Vee

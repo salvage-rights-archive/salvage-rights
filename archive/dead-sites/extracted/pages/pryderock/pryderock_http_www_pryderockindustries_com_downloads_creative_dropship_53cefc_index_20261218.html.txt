@@ -1,0 +1,208 @@
+SOURCE: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_motown_cheetah_cht_1rs_ms.html
+WAYBACK CAPTURE: 20040324182232
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_creative_dropship_53cefc_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_motown_cheetah_cht_1rs_ms.html
+
+BattleMech Technical Readout
+Type/Model: |
+Cheetah CHT-1RS-MS |
+Tech: |
+Mixed Tech / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Endo Steel (IS) |
+Power Plant: |
+300 XXL Fusion (IS) |
+Walking Speed: |
+108.0 km/h |
+Maximum Speed: |
+162.0 [216.0] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Reciprocating Saws*(IS)
+1 ER Small Laser (C)
+2 ER Medium Lasers (C)
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+This unique mech was build for the Scrapper from the planet Motown in the Outland Alliance as his personal ride it carries two of the giant Porter-Cable Tiger Saw II This mech is designed to be able to dismantal just about anything .The Scrapper likes to use it to salvage mechs ,with the pilots still driving them!
+Capabilities:
+The Porter Cable Tiger Saw II has quick change blades that can be chnged in one round by the pilot of the mech.While somewhat fragile and prone to dull rather quickly this quick change feature offsets that problem with the right blades even the largest mech has good reason to fear this strange machine aswell as its equaly strange pilot
+Battle History:
+The Scrapper loves to drop walls ,signs,Trees and other objects one his opponants another crazy stunt he likes to pull is to cut the head of a mech off with the pilot inside and pack it in a crate WITH THE PILOT STILL INSIDE !!! .Limb chopping is another favorite sport of this nutcase
+Variants:
+This mech is a much modified version of hte OLAs Chettah and is unique
+Notable 'Mechs & MechWarriors:
+This strange machine is the only one of its type in existance and the Scrapper is the only person strange enough to drive it
+Deployment
+The Scrapper is a wanderer and may show up anyware in the Spinward side of the perephery and innersphere looking for scrap and fun
+Type/Model: |
+Cheetah CHT-1RS-MS |
+Mass: |
+30 tons |
+Const. Options: |
+Fractional Accounting |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Endo Steel (IS) |
+14 |
+1.50 |
+(Endo Steel Loc: 3 LA, 3 RA, 3 LT, 3 RT, 1 LL, 1 RL)
+Engine: |
+300 XXL |
+18 |
+6.34 |
+Walking MP: |
+10 |
+|
+|
+Running MP: |
+15 [20] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double (IS) [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC (IS): |
+|
+2 |
+2.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+(C) |
+7 |
+5.47 |
+(Armor Crit Loc: 2 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+15 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+7 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+5 |
+10/10 |
+|
+L/R Leg: |
+7 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Reciprocating Saw* (IS) |
+RA |
+1 |
+|
+3 |
+3.00 |
+1 Reciprocating Saw* (IS) |
+LA |
+1 |
+|
+3 |
+3.00 |
+1 ER Small Laser (C) |
+RT |
+2 |
+|
+1 |
+.50 |
+1 ER Medium Laser (C) |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser (C) |
+HD |
+5 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+14 |
+|
+75 |
+29.81 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.19 |
+Calculated Factors: |
+Total Cost: |
+18,841,485 C-Bills |
+Battle Value: |
+974 |
+Cost per BV: |
+19,344.44 |
+Weapon Value: |
+699 / 699 (Ratio = .72 / .72) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 8; LRDmg = 1 |
+BattleForce2: |
+MP: 10,    Armor/Structure: 3/1 |
+|
+Damage PB/M/L: 6/2/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 10 |

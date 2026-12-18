@@ -1,0 +1,201 @@
+SOURCE: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_fokker_shadow_hawk_lam.html
+WAYBACK CAPTURE: 20040529020325
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_creative_dropship_0772c9_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_fokker_shadow_hawk_lam.html
+
+BattleMech Technical Readout
+Type/Model: |
+Shadow Hawk SHD-WOTD1 LAM |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Lang T1 Endo Steel |
+Power Plant: |
+275 Core Tek XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Pitban LFT-50 Standard Jump Jets |
+Jump Capacity: |
+150 meters [450 meters in AirMech mode] |
+Armor Type: |
+Maximillian 43 Standard |
+Armament:
+1 ER Medium Laser
+1 LRM 5 w/ Artemis IV
+1 Rotary AC/5
+1 Streak SRM 2
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Shadow Hawk SHD-WOTD1 LAM |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 5 LA, 5 RA, 4 RT)
+Engine: |
+275 XL |
+12 |
+8.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 [15] |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+152 pts Standard |
+0 |
+9.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+21 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+9 |
+12/12 |
+|
+L/R Leg: |
+13 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 5 w/ Artemis IV |
+RT |
+2 |
+24 |
+3 |
+4.00 |
+(Ammo Loc: 1 RT)
+1 Rotary AC/5 |
+LT |
+1 |
+60 |
+9 |
+13.00 |
+(Ammo Loc: 3 LT)
+1 Streak SRM 2 |
+HD |
+2 |
+50 |
+2 |
+2.50 |
+(Ammo Loc: 1 CT)
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+LAM Conversion Equipment: |
+|
+|
+|
+0 |
+5.50 |
+TOTALS: |
+|
+15 |
+|
+71 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,997,799 C-Bills |
+Battle Value: |
+1,979 |
+Cost per BV: |
+9,094.39 |
+Weapon Value: |
+1,070 / 1,019 (Ratio = .54 / .51) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 16; LRDmg = 3 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 20 |
+Created with HeavyMetal Pro

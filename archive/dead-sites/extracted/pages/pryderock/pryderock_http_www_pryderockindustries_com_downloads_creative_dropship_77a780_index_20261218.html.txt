@@ -1,0 +1,223 @@
+SOURCE: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/204th_major_tom_archer.html
+WAYBACK CAPTURE: 20040815221346
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_creative_dropship_77a780_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/204th_major_tom_archer.html
+
+BattleMech Technical Readout
+Type/Model: |
+Archer IIC ARC-00K |
+Tech: |
+Mixed Tech / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Type AR1 Standard (C) |
+Power Plant: |
+280 Clan Type XL Fusion (C) with Supercharger |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Forged Type HH32 with CASE Standard |
+Armament:
+4 ER Med Pulse Lasers(C)
+2 Type XXVI "Great Bow" LRM 20s(C)
+1 Angel ECM Suite(C)
+1 Series 1 Mk. 2a ER Small Laser(C)
+Manufacturer:    Arcadia BattleMech Plant CM-T15
+Location:    Arcadia
+Communications System:    Garret T10B
+Targeting & Tracking System: TRTTS Mark II
+Type/Model: |
+Archer IIC ARC-00K |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Standard (C) |
+0 |
+7.00 |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Engine Supercharger: |
+LT |
+1 |
+1.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+19 Double (C) [38] |
+16 |
+9.00 |
+(Heat Sink Loc: 3 LA, 3 RA, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+(C) |
+0 |
+14.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+33 |
+|
+Center Torso (Rear): |
+|
+11 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Med Pulse Laser (C) |
+RA |
+6 |
+|
+2 |
+2.00 |
+1 ER Med Pulse Laser (C) |
+LA |
+6 |
+|
+2 |
+2.00 |
+1 LRM 20 (C) |
+RT |
+6 |
+24 |
+8 |
+9.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 ER Med Pulse Laser (C) |
+RT |
+6 |
+|
+2 |
+2.00 |
+1 LRM 20 (C) |
+LT |
+6 |
+|
+4 |
+5.00 |
+1 ER Med Pulse Laser (C) |
+LT |
+6 |
+|
+2 |
+2.00 |
+1 Angel ECM Suite (C) |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 ER Small Laser (C) |
+HD |
+2 |
+|
+1 |
+.50 |
+CASE II Equipment (C): |
+|
+|
+|
+2 |
+1.00 |
+(CASE II Loc: 1 LT, 1 RT)
+TOTALS: |
+|
+38 |
+|
+77 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+20,656,899 C-Bills |
+Battle Value: |
+2,190 |
+Cost per BV: |
+9,432.37 |
+Weapon Value: |
+3,776 / 3,776 (Ratio = 1.72 / 1.72) |
+Damage Factors:     |
+SRDmg = 52; MRDmg = 37; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 7/6/2,    Overheat: 0 |
+|
+Class: MH,    Point Value: 22 |
+|
+Specials: if, ecm |
+Created with HeavyMetal Pro

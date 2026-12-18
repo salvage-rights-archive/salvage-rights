@@ -1,0 +1,167 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/vehicles/rhino_assault_tank_pr1.html
+WAYBACK CAPTURE: 20040928135216
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_vehicle_05ad2e_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/vehicles/rhino_assault_tank_pr1.html
+
+BattleTech Vehicle Technical Readout
+Type/Model: |
+Rhino Assault Tank PR1 |
+Tech: |
+Mixed Tech / 3062 |
+Config: |
+Tracked Vehicle |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+80 tons |
+Power Plant: |
+240 Pitban Fusion (IS) |
+Cruise Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Armor Type: |
+Rock Hard 2 Ferro-Fibrous |
+Armament:
+4 Fireswarm-C LRM 20s (C)
+2 Farstar-C ER Medium Lasers (C)
+Manufacturer:    Pryde Rock Industries
+Location:    Pryde Rock
+Communications System:    Rock Talk 10
+Targeting & Tracking System: Rock Trac 10
+Overview:
+Leopard Armor of Terra designed the Rhino in 2667 to have powerful weapons at long range. Other considerations were plainly secondary, as any Rhino crewman will agree. When PRI pushed out the final concept of their new Rhino in December   of 3062 however some modifications were made. The crew area was made more comfortable, though it is still substandard compared to many designs, but the ammunition storage area was not upgraded and is still ill-protected. Also, they did not change the engine at all, leaving the Rhino among the slowest military vehicles ever produced.
+Capabilities:
+When it appeared in 2669 to anchor defensive lines, the Rhino impressed commanders with its weaponry and thick slab armor. The PRI engineers lowered the armor weight, but replaced it with Rock Hard 2 Ferro-Fibrous, effectively increasing the protection level over the turret. Though still uncomfortable, the Rhino offers one of the nastiest weapons packages available. The Rhino relies mostly on its four Fireswarm-C missile launchers, three in the turret and one replacing the old Conan in the hull, but it also carries Farstar-C lasers in its turret in case it runs out of missiles.
+The LRM launchers provide heavy support for armored companies, with the effect of a miniature artillery barrage. Notably absent from the Rhino is a Cellular Ammunition Storage Equipment system for the missile reloads.
+Deployment
+As of July 23, 3063, Our agents have confirmed that four of these craft have been sent to an unidentified Com Guard Division. Unfortunately, we have lost two men before they could complete their data transfer. Unless we get more resources, PRI's security will continue to be a major annoyance.
+Type/Model: |
+Rhino Assault Tank PR1 |
+Mass: |
+80 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+40 pts Standard |
+0 |
+8.00 |
+Engine: |
+240 Fusion |
+0 |
+11.50 |
+Shielding & Trans Equip: |
+|
+0 |
+6.00 |
+Cruise MP: |
+3 |
+|
+|
+Flank MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+4.00 |
+Crew: |
+6 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+2.00 |
+Armor Factor: |
+278 pts Ferro-Fibrous (IS) |
+2 |
+15.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+8 |
+64 |
+|
+Left / Right Sides: |
+8 |
+54/54 |
+|
+Rear: |
+8 |
+40 |
+|
+Turret: |
+8 |
+66 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+3 LRM 20s (C) |
+Turret |
+0 |
+48 |
+4 |
+23.00 |
+2 ER Medium Lasers (C) |
+Turret |
+10 |
+|
+2 |
+2.00 |
+1 LRM 20 (C) |
+Front |
+0 |
+18 |
+1 |
+8.00 |
+TOTALS: |
+|
+10 |
+|
+9 |
+80.00 |
+Items & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,778,000 C-Bills |
+Battle Value: |
+1,679 |
+Cost per BV: |
+3,441.33 |
+Weapon Value: |
+2,977 / 2,977 (Ratio = 1.77 / 1.77) |
+Damage Factors:     |
+SRDmg = 59; MRDmg = 44; LRDmg = 22 |
+BattleForce2: |
+MP: 3T,    Armor/Structure: 0 / 11 |
+|
+Damage PB/M/L: 6/6/5,    Overheat: 0 |
+|
+Class: GA,    Point Value: 17 |
+|
+Specials: if |
+Created with HeavyMetal Vee

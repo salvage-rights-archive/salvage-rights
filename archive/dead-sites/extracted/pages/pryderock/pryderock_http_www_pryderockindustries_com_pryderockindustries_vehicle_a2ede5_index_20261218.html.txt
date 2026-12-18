@@ -1,0 +1,188 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/vehicles/kanga_heavy_hover-jump_tank_pr1.html
+WAYBACK CAPTURE: 20040926004122
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_vehicle_a2ede5_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/vehicles/kanga_heavy_hover-jump_tank_pr1.html
+
+BattleTech Vehicle Technical Readout
+Type/Model: |
+Kanga Heavy Hover-Jump Tank PR1 |
+Tech: |
+Mixed Tech / 3062 |
+Config: |
+Hovercraft |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Power Plant: |
+165 VOX Fusion (IS) |
+Cruise Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Jump Jets: |
+8 Rock Skipper 20 Standard Jump Jets |
+Jump Capacity:    |
+240 meters |
+Armor Type: |
+Rock Hard 2 Ferro-Fibrous |
+Armament:
+1 Lonworth Type V Autocannon/5 (IS)
+1 Fireswarm-C LRM 20 (C)
+1 Cruncher-C Streak SRM 6 (C)
+Manufacturer:    Pryde Rock Industries
+Location:    Pryde Rock
+Communications System:    Rock Talk 10
+Targeting & Tracking System: Rock Trac 10
+Overview:
+Medron Pryde was intrigued by the Kanga Hover/Jump tank, especially after seeing a lance of well-maintained Comstar Kanga's handily outflank one of his vehicle lances in a mock-combat on the Pryde Rock proving grounds. He researched the Kangas, finding their weaknesses, and developed several ideas to reduce them. He then sent his ideas to the PRI engineers who made his vision a reality.
+The first PRI Kanga performed its field testing in August, 3062, where it handily outmaneuvered and out-powered another Kanga. Other field tests in December showcased a full lance of Kangas totally destroying a lance of vintage Kangas, and fighting a full company of standard vehicles into the ground through nasty hit-and-run tactics.
+Capabilities:
+The old Janzen ICE engine was replaced with a VOX 165 fusion engine, giving the tank enough room to add an extra set of jump engines. PRI engineers used the new system to good effect, re-working it into a series of smaller, focused jump jets, similar to those on the Guardian or the ancient Harrier fighters. It looks nothing like the original because of this, but PRI engineers, and Medron himself, decided it was acceptable because the new systems didn't have the major explosive hazards of the older thrust bottles.
+The engineers left the Lonworth Autocannon alone, but replaced the General Datatech LRM/SRM system with their own Fireswarm-C and Cruncher-C missile systems. With double the average firepower in both systems, and extra ammunition for the LRM system, they can fire on average as long as the vintage Kanga's. They did, however, remove the Machine Gun, significantly lowering the vehicle's anti-infantry role.
+They also replaced the Durolex armor with Rock Hard 2 Ferro-Fibrous armor, increasing protection slightly, but still leaving it skimpy at best.
+PRI engineers also had to ship in Comstar experts to help them understand the AL2200 Computer, one of the so-called Artificial Intelligence series developed by the Nirasaki Computers Collective on Caph during the Star League era. They redesigned it into what is now called the PR1000. It automatically handles all routine functions, including gyro-stability during jumps and hover-maneuvers. The PR1000 can also operate the vehicle independently on a preprogrammed mission like the original system.
+Designed to work with Talk & Trac 10 comm. and targeting systems, the new Kanga is highly accurate. Able to simultaneously target and track more targets then most 'Mechs, even during jump-manuevers or evasive actions, the system is a hit with the crews. [+1 bonus to gunnery at all times and +1 bonus to initiative when leading a unit.]
+Deployment
+Still new, very few of these expensive vehicles have been seen in active deployment. We do predict though, they will be used fairly often in scout and skirmisher units. Fast enough to run from just about anything, and powerful enough to destroy anything they can't run from, they would be very good in either situation.
+Type/Model: |
+Kanga Heavy Hover-Jump Tank PR1 |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+5.00 |
+Engine: |
+165 Fusion |
+0 |
+6.67 |
+Shielding & Trans Equip: |
+|
+0 |
+3.33 |
+Cruise MP: |
+8 |
+|
+|
+Flank MP: |
+12 |
+|
+|
+Jump MP: |
+8 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.50 |
+Crew: |
+4 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+5.00 |
+Armor Factor: |
+(IS) |
+2 |
+3.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+5 |
+22 |
+|
+Left / Right Sides: |
+5 |
+14/14 |
+|
+Rear: |
+5 |
+13 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/5 (IS) |
+Front |
+0 |
+20 |
+2 |
+9.00 |
+1 LRM 20 (C) |
+Body |
+0 |
+12 |
+2 |
+7.00 |
+1 Streak SRM 6 (C) |
+Body |
+0 |
+15 |
+2 |
+4.00 |
+8 Standard Jump Jets: |
+|
+0 |
+|
+1 |
+4.00 |
+PR1000 Control Computer |
+Body |
+0 |
+|
+1 |
+.00 |
+TOTALS: |
+|
+0 |
+|
+10 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,097,000 C-Bills |
+Battle Value: |
+1,522 |
+Cost per BV: |
+2,691.85 |
+Weapon Value: |
+437 / 385 (Ratio = .29 / .25) |
+Damage Factors:    |
+SRDmg = 26; MRDmg = 17; LRDmg = 7 |
+BattleForce2: |
+MP: 8J,    Armor/Structure: 0 / 3 |
+|
+Damage PB/M/L: 3/3/2,    Overheat: 0 |
+|
+Class: GM,    Point Value: 15 |
+|
+Specials: if |
+Created with HeavyMetal Vee

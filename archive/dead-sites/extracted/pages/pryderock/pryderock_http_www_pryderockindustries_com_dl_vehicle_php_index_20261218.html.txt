@@ -1,0 +1,76 @@
+SOURCE: http://www.pryderockindustries.com/dl_vehicle.php
+WAYBACK CAPTURE: 20031012151110
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_dl_vehicle_php_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/dl_vehicle.php
+
+|
+|
+"The Best in BattleTech Programs" |
+PRI Pages
+|
+|
+Vehicle Designers
+Aerotech
+Small Vehicle Rules
+Vehicle Editor
+Vehicle Factory
+Aerotech: DOS
+An Aerotech design utility, I do not know how good it is as I can't run it
+on my P2 with Win 98. Comments are welcome.
+Small Vehicle Construction Rules Version 4 - Uploaded 10-09-2003
+Player-made rules based on current vehicle and ProtoMech construction rules that allow for the designing of vehicles from 50 to 4500 kilograms. Includes sample vehicles. Written by Boilerman and sent in pdf form to me by Discord. Thanks for the rules.
+Vehicle Editor, by Perrin: Min OS Unknown
+Vehicle Editor Homepage
+Vehicle Editor V1.1 - Full Program
+Vehicle Editor V1.1 - Update
+A very basic Vehicle Editor, this program claims to have all Level 1
+and Level 2 weaponry. I designed a quick test vehicle and noted it had MRMs
+so have no reason to doubt that claim. I did notice that it isn't the easiest
+program to use because of how you choose weapons, but I may not have found the
+best way in the whole five minutes I spent. It does comply to present Level 2
+rules though as far as I can see, so if you are suffering from Vehicle Editor
+withdrawals and want to start testing something out now, go for it. It doesn't
+print, but you can save as TRO html and it has fluff and some manufacturer
+capabilities. I'd suggest HMVee, but this could tide you over while waiting
+for it to arrive...;-)
+Vehicle Factory
+Designed by
+Masterful Creations .
+Base VB files
+These most be installed before you can install the Vehicle Factory programs.
+My experience is that if you install TDB first, you will not need to install these
+files before bringing up VF. Note: these are same files required for the Inner
+Sphere Planetary Locator.
+Vehicle Factory 1.12 vehicles min OS unknown
+Many FASA-designed vehicles for the Vehicle Factory. I am still looking to find
+this program, so I don't know which vehicles it has and which it doesn't.
+Vehicle Factory 2.0.37 min OS unknown
+The full version of this excellent program for designing vehicles, aerospace,
+and buildings for Battletech play.
+Vehicle Factory 2.0.37 upgrade min OS unknown
+Updates VF 2.0.21 to the .37 version.
+2750, 3025, 3026, and 3058
+Vehicle Factory 2 vehicle databases
+Vehicle Factory 3.0.13 Beta Win 9x
+This program is the best one out there for designing vehicles and aerospace
+fighters. Original design ideals were to also allow designing of dropships and
+warships, but that was abandoned when Masterful Creations stopped work on this
+and other BattleTech related programs. Vehicle database included.
+Vehicle Factory 3.0.18 Beta Patch Win 9x
+The last version of Vehicle Factory, this one has the most functions. You will
+have to update the databases I have here from 3.0.13 up to 3.0.18 before using
+them.
+2750
+|
+3025
+|
+3026
+|
+3058
+|
+File archives for Vehicle Factory 3.
+|
+Counter Disabled
+Since Sunday August 10, 2003
+Battletech, MechWarrior, BattleMech and 'Mech are registered trademarks and MechCommander is a Trademark of Wizkids Corporation. Any use of Wizkids' copyrighted material or trademarks in this file should not be viewed as a challenge to those copyrights or trademarks.
+Copyright (c) 2003 P.R.I.. All rights reserved. Reproduction in whole or in part in any form or in any medium without express written permission from PRI is prohibited. The P.R.I. name and P.R.I. logo are trademarks of P.R.I.. All other trademarks and trade names are the properties of their respective owners.

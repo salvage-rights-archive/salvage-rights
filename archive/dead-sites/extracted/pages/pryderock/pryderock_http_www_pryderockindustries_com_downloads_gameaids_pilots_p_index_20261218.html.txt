@@ -1,0 +1,38 @@
+SOURCE: http://www.pryderockindustries.com/downloads/gameaids/pilots.php
+WAYBACK CAPTURE: 20120902195614
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_gameaids_pilots_p_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/gameaids/pilots.php
+
+Dylan's BattleTech Pilot Generator
+Version: 1.1
+Contact Me - Download
+Usage:
+I would hope most everything is self explanatory, but I'll explain a few quirks.
+The text box for "Number of Warriors" can be filled with either a single number (ie: 155) or, with
+comma separated subdivided units (ie: 15,15,10,12 would get me two trinaries, a binary, and a company).
+The program further subdivides based on unit type as well. Into stars, lances, or level Is as the program
+deems appropriate. Which leads to the next quirk, for battle armor you do not put in your warriors by
+numbers of points/squads in a star/lance, you put in the total number for the whole star/lance. Which means
+for two binaries of clan elementals you would put 50,50 in the warriors box in order to get two stars of
+warriors in each binary. Make sure you put in the proper number of warriors for the unit type & divisions
+you're using or you'll just confuse yourself. I haven't implemented tank crews this way, or added
+"infantry" at all, because there are variable numbers of soldiers in each of those. Enjoy!
+Number of Warriors: |
+|
+Faction: |
+Inner Sphere
+Clan
+Periphery
+Mercenary
+Comstar
+Word of Blake
+|
+Type: |
+Mech
+Tank
+Aerospace
+Dropship
+Naval
+Wet Naval
+Battle Armor
+|

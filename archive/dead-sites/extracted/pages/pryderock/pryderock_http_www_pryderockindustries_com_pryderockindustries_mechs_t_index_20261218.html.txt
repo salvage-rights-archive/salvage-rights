@@ -1,0 +1,280 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/mechs/thug_thg_pr1.html
+WAYBACK CAPTURE: 20040921210643
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_mechs_t_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/mechs/thug_thg_pr1.html
+
+BattleMech Technical Readout
+Type/Model: |
+Thug THG-PR1 |
+Tech: |
+Mixed Tech / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Modified design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Earthwerks PR1 Endo Steel (IS) |
+Power Plant: |
+320 Pitban Fusion (IS) |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity:    |
+0 meters |
+Armor Type: |
+Rock Hard Mark 1 Standard |
+Armament:
+2 Starslayer-C ER PPCs (C)
+2 Cruncher-C Streak SRM 6s (C)
+1 Pinpricker-C Medium Pulse
+Laser (C)
+Manufacturer:
+Pryde Rock Industries
+Communications System:
+Rock Talk 10
+Targeting & Tracking
+System: Rock Trac 10
+Overview:
+After finding an old Castle Brian guarding a massive 'mech factory in 3058,
+the mercenary unit Terra's Pryde claimed the planet as their own,
+calling it Pryde Rock. They then called in Comstar, who
+they had done work for in the past, and gave the once mystical
+organization control of the facilities for 15 years in exchange for
+unknown concessions in other areas.
+The factory had complete specifications for several old Star League
+'mechs including the THG-11E Thug. Having more heat sinks
+then it needed, this mech was a prime candidate for
+retrofitting. Using Comstar's grasp on Clan technology,
+the entire weapon system was pulled out, replaced by clan
+equivalent weaponry, and was ready for full scale production by January of 3060.
+Every single part used to produce the Thug is built on Pryde Rock,
+rather than being shipped in from other planets. This
+results in a highly centralized design concept and keeps the
+construction of the mech from being dependent on other nations,
+therefore guaranteeing the Thug's continued production for years to come.
+Capabilities:
+The communications and targeting gear, often affectionately called
+the Talk & Trac 10 by techs, is one of the few non-weapon changes
+in the Thug. It came out of the discovery that the
+ancient TharHes targeting computer developed conflicts with the new
+clan weaponry after repeated firings. No one could figure
+out the problem, so the decision to completely redesign all of the
+electronic systems in the new 'mech was forced. From the
+beginning, the Rock Talk and Rock Trac were designed to work closely
+together but the end product far surpassed the original
+specifications. The combined Talk & Trac 10 system
+can monitor and maintain communications with dozens of
+units. Using these communications, it can build a
+reliable map of unit integrity for entire companies at a time, and
+pinpoint a weak link in the enemy order of battle. (Note:
+this effect can be simulated by giving any unit lead by a Thug a +1 initiative)
+The Thug maintains the same Endo-Steel construction as the original,
+as well as the massive 15.5 tons of armor. In addition,
+the Thug continues the use of the Pitban 320 standard fusion
+engine. While weighing more then an Extra-Light engine,
+the combination of heavy armor and the more compact Pitban makes the
+Thug extremely difficult to hurt. Add in the Cellular
+Ammunition Storage Equipment (CASE) protecting the ammo in both
+torsos, and the mech is nearly indestructible.
+The Thug's main weapons are the twin Starslayer-C Extended Range
+Particle Projection Cannons located in the arms. Offering
+the same firepower and range as their Clan equivalents, they provide
+unmatched punch against most Inner Sphere targets and keep Clans
+targets on their toes as well.
+Supporting the Particle Cannons, are two Cruncher-C Streak Short
+Range Missile systems in each side of the torso and one Pinpricker-C
+Medium Pulse Laser in the center torso. Like the orginal,
+these systems provide short-range firepower and free the Thug's arms
+for hand-to-hand combat. The entire weapon load works
+well, providing devastating firepower when unleashed all at once,
+though the heat buildup from such an Alpha Strike keeps it from
+happening more then three or four times before forcing the 'mech to
+cool down. Only the strongest 'mechs can withstand that
+kind of barrage.
+Battle History:
+What is believed to be the Prototype Thug fought with First Pryde in the St. Ives Compact against the Cappellan forces attempting to reunite the realm. After a series of small fire-fights across multiple worlds, First Pryde attempted to make a stand on St. Ives itself but was pushed off along with the other defenders. In one battle, a company of light and medium 'Mechs broke through the main battlelines and hit First Pryde's command lance. No one knows what happened as communications broke down after the battle began. It is known however that the Thug was the only 'Mech standing when First Pryde reinforcements arrived.
+'Mechs & Warriors:
+Pryde One, piloted by Medron Pryde, is the 'Mech involved in the fight above. While information is scarce, it is known that he did not pilot the Thug away from the battle field and he has never piloted a 'Mech since. Intelligence accounts suggest that his inner ear was badly damaged in the fight and he is now physically incapable of piloting. It is unclear at this time who will earn command of First Pryde and, by extension, pilot Pryde One.
+Variants:
+At present, Pryde Rock Industries offers only one variant of the
+THG-PR1 Thug. Product of an earlier design that was
+scratched because of excess heat, the version carries two FarStar-C
+Extended Range Medium Lasers in the center torso, replacing the
+Pinpricker laser. Though offering extended range, the
+company suggests using the standard configuration because of it's
+extended Alpha Strike capabilities.
+Deployment
+As with most present Comstar construction, half of the Thugs
+produced go to the Com Guards, with the other half going to the
+Rasalhague Kungsarme. Terra's Pryde is also known to field
+at least one of these 'mechs seen fighting under
+Terra's Pryde colors in the St. Ives Compact against invading Liao forces.
+Type/Model: |
+Thug THG-PR1 |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+|
+|
+|
+|
+Internal Structure: |
+122 pts Endo Steel (IS) |
+14 |
+4.00 |
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL) |
+Engine: |
+320 |
+6 |
+22.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+18 Double (IS) [36] |
+18 |
+8.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+(IS) |
+0 |
+15.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+38 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+17 |
+26/26 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+13 |
+26/26 |
+|
+L/R Leg: |
+17 |
+34/34 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC (C) |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC (C) |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 Streak SRM 6 (C) |
+RT |
+4 |
+30 |
+4 |
+5.00 |
+(Ammo Loc: 1 LT, 1 RT) |
+1 Streak SRM 6 (C) |
+LT |
+4 |
+|
+2 |
+3.00 |
+1 Medium Pulse Laser (C) |
+CT |
+4 |
+|
+1 |
+2.00 |
+CASE Equipment (IS): |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+42 |
+|
+76 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+|
+Total Cost: |
+9,123,241 C-Bills |
+Battle Value: |
+2,164 |
+Cost per BV: |
+4,215.92 |
+Weapon Value: |
+4,259 / 3,855 (Ratio = 1.97 / 1.78) |
+Damage Factors:    |
+SRDmg = 48; MRDmg = 30; LRDmg = 12 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 7/6/3,    Overheat: 1 |
+|
+Class: MA,    Point Value: 22 |
