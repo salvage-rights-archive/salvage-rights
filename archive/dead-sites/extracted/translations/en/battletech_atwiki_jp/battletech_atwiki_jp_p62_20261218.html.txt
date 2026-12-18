@@ -1,0 +1,693 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p62_20261218.html
+Title: フェニックスホーク
+Source URL: https://w.atwiki.jp/battletech/pages/62.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (7971 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/62.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p62_20261218.html
+TITLE: Phoenix Hawk
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+phoenix hawk
+Battletech Japanese Rules @ Wiki
+phoenix hawk
+Last updated: August 22, 2023 22:39
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+Overview
+Aircraft variations
+PXH-1 (standard machine)
+PXH-3K
+PXH-4M
+Overview
+At the end of the bloody era of war, the Phoenix Hawk appeared on the battlefields of the Inner Sphere and quickly assumed the role of heavy reconnaissance aircraft, skirmisher, light lance command aircraft, and anti-reconnaissance aircraft.
+The Phoenix Hawk's chassis has proven to be incredibly flexible, which no doubt contributes to its long service life. The Phoenix Hawk, an improved version of the Stinger, has been created in numerous variations as the Star League's top mech for land and air combat. Tens of thousands of them were built by Star League, and thousands more over the centuries, making this versatile machine now used by every military and major mercenary force.
+Aircraft variations
+PXH-1 (standard machine)
+Model |
+PXH-1 |
+Weight |
+45t |
+roll |
+Skirmisher |
+Rule level |
+Introduction |
+Technology base |
+inner sphere
+BattleMech |
+Manufacturing date |
+Star League |
+BV |
+1041 |
+Weapons and equipment |
+Right arm: machine gun
+Right arm: L laser
+Right arm: M laser
+Left arm: machine gun
+Left arm: M laser |
+Walking MP/Running MP |
+6/9 |
+Jump MP |
+6 |
+Heat dissipation |
+10 |
+fever
+Salvo/close range/long range |
+14/14/- |
+damage ability
+Salvo/close range/long range |
+22/22/- |
+Recommended attack distance (hex)
+Salvo/close range/long range |
+1-2 /1-2 /- |
+Armor Factor |
+128 |
+Engine type |
+Fusion |
+Ammunition |
+200MG: Central torso 1/11 |
+Source: Record Sheets: BattleTech ForcePacks Wave 1
+PXH-3K
+Model |
+PXH-3K |
+Weight |
+45t |
+roll |
+Striker |
+Rule level |
+Standard |
+Technology base |
+inner sphere
+BattleMech |
+Manufacturing date |
+Clan Invasion |
+BV |
+1359 |
+Weapons and equipment |
+Right arm: ER L laser
+Right arm: M pulse laser
+Left arm: ER L laser
+Left arm: M pulse laser |
+Walking MP/Running MP |
+6/9 |
+Jump MP |
+6 |
+Heat dissipation |
+12(24) |
+fever
+Salvo/close range/long range |
+32/32/24 |
+damage ability
+Salvo/close range/long range |
+28/28/16 |
+Recommended attack distance (hex)
+Salvo/close range/long range |
+1-6 /1-6 /1-14 |
+Armor Factor |
+143 |
+Engine type |
+XL Fusion |
+Ammunition |
+- |
+Source: Record Sheets: BattleTech ForcePacks Wave 1
+PXH-4M
+Model |
+PXH-4M |
+Weight |
+45t |
+roll |
+Striker |
+Rule level |
+Standard |
+Technology base |
+inner sphere
+BattleMech |
+Manufacturing date |
+Dark Age |
+BV |
+1327 |
+Weapons and equipment |
+Right arm: Light PPC
+Right arm: M X pulse laser
+Left arm: Light PPC
+Left arm: M X pulse laser
+Center body: S X pulse laser |
+Walking MP/Running MP |
+6/9 |
+Jump MP |
+6 |
+Heat dissipation |
+12(24) |
+fever
+Salvo/close range/long range |
+28/28/10 |
+damage ability
+Salvo/close range/long range |
+28/28/10 |
+Recommended attack distance (hex)
+Salvo/close range/long range |
+2-5 /2-5 /2-12 |
+Armor Factor |
+136 |
+Engine type |
+Light Fusion |
+Ammunition |
+- |
+Source: Record Sheets: BattleTech Alpha Strike Box
+Search for "Phoenix Hawk" in Wiki
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+Anastasius Focht
+Grayson Carlyle
+free lasalhug republic
+Crusader
+Theodore Kurita
+phoenix hawk
+Hunchback
+wolverine
+marauder
+See more
+Recently updated pages
+619 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+688 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+Anastasius Focht
+Grayson Carlyle
+free lasalhug republic
+Crusader
+Theodore Kurita
+phoenix hawk
+Hunchback
+wolverine
+marauder
+See more
+Recently updated pages
+619 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+688 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Mahjong Fight Girl Unofficial Wiki
+VCRSTORY summary wiki
+Eiketsu Taisen Wiki
+Cookie☆Explanation Wiki
+Medarot Dictionary@wiki
+NEWTOWN summary wiki
+Rockman Exe Summary @ Wiki
+Pokemon Works Narikiri Wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+SD Gundam G Generation Genesis Strategy Wiki
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

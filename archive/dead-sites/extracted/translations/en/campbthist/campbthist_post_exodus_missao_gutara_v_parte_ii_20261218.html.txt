@@ -1,0 +1,181 @@
+# English translation (machine translation)
+Source file: pages/campbthist/campbthist_post_exodus_missao_gutara_v_parte_ii_20261218.html
+Title: Campanha Battletech Histórias: exodus-missao-gutara-v-parte-ii
+Source URL: https://www.campbthist.club/post/exodus-missao-gutara-v-parte-ii
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (11813 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.campbthist.club/post/exodus-missao-gutara-v-parte-ii
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/campbthist/campbthist_post_exodus_missao_gutara_v_parte_ii_20261218.html
+TITLE: Battletech Campaign Stories: exodus-missao-gutara-v-part-ii
+top of page
+Login
+Home
+What is it?
+Rules
+Prelude
+Inner Sphere Missions
+Exodus Missions
+Posts
+Podcast
+Groups
+Chronology
+Members
+My Hangar
+Files
+Quiz
+Map Creation
+More
+Use tab to navigate through the menu items.
+All Posts
+First War of the Succession
+Second War of Succession
+Exodus
+Search
+EXODUS: Gutara Mission V - Part II
+Fernando Medalha
+Aug 31
+7 min read
+Updated: Nov 8
+Battletech Campaign Stories - Clans
+Last Stop - Part II
+Gutara V - 2785, January 3
+No System Localization within the Inner Sphere
+Planet Gutara V
+One of the unmapped outlying colonies used as secret military training sites before the Periphery Uprising in 2765. Although remote, it had an HPG system that kept it informed about events in the Inner Sphere, including rumors about the exodus from the Star League.
+This colony was the Exodus Fleet's last stop in search of supplies before heading into the unknown, however, they found a decadent community unfriendly to the presence of the SLDF.
+The planet is home to Fort Numantia, a secret base of the Rim Worlds Republic, which was also used as a military academy.
+After the Fleet's passage, there were no more records about the fate of Gutara V.
+Source: www.sarna.net
+Defender [Players]
+Fort Numantia - Republic of the Outer Worlds
+Attacker [MegaMek's GM or AI]
+Military Command - SLDF
+Exodus A01C01M06
+1:43
+Segeda Forest
+Loaded transport. Prisoners in custody. Extraction route drawn. At dawn, the convoy begins its journey towards the orbital evacuation point.
+During the march, the Military Command observed empty hangar structures — estimated capacity for a battalion of BattleMechs. Suspicious absence.
+Some time later, the doubt was resolved by multiple explosions.
+Munitions transports were hit, including the escort of some Steelneck Company BattleMechs.
+The origin of the shots: the dense forest to the north.
+Then, several hostile BattleMechs with the RWA logo burst through the woods, crossing the convoy line and destabilizing the formation.
+Captain Wen assumed immediate tactical command:
+"– Maintain formation! Protect the transports! Don't let these bastards dominate us!... Shoot at will!"
+Amid the chaos of radio messages, it was confirmed that Major Marcus Perry's prisoner transport had veered off course and was out of communication. Perry is the local commander of forces loyal to the Usurper.
+The captain ordered a containment maneuver:
+"– Steelnecks, hold back the enemies' advance! Military Command, cover me! I'm going after Perry... what the hell is this..."
+Its movement was interrupted by an enemy Assault BattleMech, blocking its advance.
+"- Keep going! I'll take care of this..."
+The Military Command is overloaded: hold back the enemy's advance, protect its part of the convoy and assist Captain Wen against the blockade.
+Situation
+The Fleet needs all the resources it can take, and Gutara V, an unmapped planet, is the last place in the Inner Sphere that the Fleet hopes to be able to replenish part of its resources, however, the population has always been faithful to the Usurper Amaris and consider him a hero, refusing to help the Fleet. Despite all this, the Star League is fair and is not tyrannical enough to take away what little this doomed planet has to survive.
+
+After being ambushed by the RWR – they were not civilians or rebels, but trained soldiers –, the Military Command and its ally, the SteelNeck Company, managed to take the RWR base, Fort Numantia, an RWR academy, a large arsenal and other military supplies were found and loaded onto the transports.
+However, no sign of BattleMechs was found, despite enough hangars to house a battalion.
+At dawn, as they returned to the transport ships, a new ambush occurred, but this time caused by the absent BattleMechs.
+Note: mission based on the short story “Last Stop” by Chriss Hussey.
+Game Setup
+Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
+For in-person games, place map sheets as similar as possible to the map shown below.
+Attacker: Team 1 [MegaMek's GM or AI]: Fort Mumantia - Republic of Outer Worlds
+Defender: Team 2 [Players]: Military Command - SLDF
+Map
+32x17 Holth Forest - before fire .zip
+Download ZIP • 3KB
+A 32x17 Holth Forest – before fire map, found on MegaMek, as shown above.
+Environmental Conditions
+Gravity: 0.95g;
+Temperature: 22ºC (controlled environment);
+Period: dawn;
+Visibility: +1 to the target number of all weapon attacks unless the target 'Mech is 25+ heat or illuminated.
+ATTACKER [MegaMek's GM or AI]
+Republic of the Outer Worlds: Fort Numantia
+The Striker is represented by RWA Fort Numantia personnel. These fanatical soldiers aim to someday restore the glory of the Rim Worlds Republic.
+The Attacker has 100% of the Defender's Strength and is made up of regular 4/5 units.
+All Striker units are regular 4/5 and are divided into two teams, with only the RWR (Main) team counting towards the team's Total BV:
+1. RWR (Blocking) Team: composed of a single unit:
+2. RWR Team (Main): counts on 100% of the Defender's Strength.
+DEFENDER [Players]
+SLDF: Military Command
+The Steelneck Company is part of the 26th Royal BattleMech Division (The Graham Division) and has combat experience for the SLDF in recent decades, such as the Periphery Revolt in 2765 and the Amaris Civil War in 2772. Its captain Renee Wen is a defender of the Star League's ideals of justice.
+The players' Military Command was sent to support the Steelnecks.
+This team is made up of three teams, with only the SLDF Team (Military Command) counting towards the calculation of the opposing team's BV:
+1. SLDF Team (Military Command): formed by players who must control the same unit used in the previous Mission or one of their choice if they did not participate in the previous Mission.
+As seen from the previous Mission Campaign Log, if their unit is crippled or destroyed, the player controls a 40T unit from the Introductory technology table provided by the SteelNeck Company.
+2. SLDF Team (Transport): players, as they wish, also control between them, three supply transport vehicles with regular 4/5 pilots.
+3. SLDF Team (Captain Wen): and finally, players, as they wish, also control Captain Wen's unit:
+Disembarkation
+Attacker (MegaMek's GM or AI): enters the map:
+1 hex from the north (top) edge on turn 1 with the RWR (Blocking) Team that is within 3 hexes of the opposing SLDF Team (Captain Wen).
+within 3 hexes of the south (bottom) edge on turn 1 with Team RWR (Main);
+Defender (Players): enters the map:
+up to 3 hexagons from the center of the map on turn 1 with the SLDF (Military Command) and SLDF (Transport) Teams.
+between 2 to 3 hexes from the north (top) edge on turn 1 with the SLDF Team (Captain Wen) that is within 3 hexes of the opposing RWR (Blocking) Team.
+Objectives
+
+Take them all down! (Attacker/Defender): destroy 25%, 50%, 75% or 100% of the Opponent's Strength before the end of Turn 10. (1 Point for every 25%)
+Don't Let Them Get Away! (Striker): Destroy the SLDF Team (Transport) and SLDF Team (Captain Wen) units before the end of Turn 10. (1 Point each)
+Escort the Assets! (Defender): escape along the western (left) edge with SLDF Team (Transport) units starting from Turn 4 and before the end of Turn 10. (1 Point each)
+Escort the Captain! (Defender): Escape through the north (upper) ledge with the SLDF Team (Captain Wen) after the start of Turn 4 and before the end of Turn 6. (1 Point)
+Break the Lock (Defender): Disable Team RWR (Block) before Team SLDF (Captain Wen) escapes the map. (1 Point)
+Extraction
+No units can leave the map. Leaving the map is considered destroyed.
+Match End Condition
+After the end of Turn 10 or when all units on one of the teams are deactivated.
+Special Rules
+Mechwarrior Highlander!
+No pilot will be lost in this Mission. If something happens, consider that he managed to escape death somehow, being rescued at the end of the mission.
+Escort
+A defending unit that is in the same hex or adjacent to an SLDF Team (Transport) unit is considered its escort. If the escort is between the attacker and the escorted target, the escort must be the target of the attack if it is a valid target.
+Conclusion
+ATTENTION: If the SLDF Team (Captain Wen) was destroyed during the Mission, read this excerpt before continuing:
+From the smoking wreckage of the Atlas, Captain Wen emerges, injured and nervous. She calls for support over the radio, and another Atlas from her company appears among the trees – his condition is also not the best, but it is enough to rescue his captain and continue the pursuit of Major Perry's transport.
+|
+Exodus A01C01M06 Final
+1:35
+Captain Wen locates the transport off the original route. The rear hatch is open — Major Marcus Perry was armed, using one of the escort soldiers as a hostage. The other crew members had been killed while taking over the vehicle.
+"- Captain, you forced me to act, to go too far. The other soldiers in the truck died fighting. Now is your chance to prove that you are better than me, as you say! Stop chasing us now, or this one's death is yours!"
+The captain refused to give in to blackmail. He ordered immediate surrender while taking aim with the Atlas' main armament.
+Perry executed the hostage with a point-blank shot. The body was discarded on the road.
+In response, the transport was fired upon. After being hit, he left the road and overturned into the embankment. Perry survived the impact but was disoriented.
+The captain approached and, before opening fire, declared:
+“– Do you know what Kerensky said to his beloved Amaris before executing him for his crimes?”
+“– We don’t negotiate with the devil!”
+Perry was executed on the spot.
+. . .
+The rebel base has been neutralized. Supplies and war material seized.
+Gutara V's HPG was deliberately disabled to prevent future rebel communications.
+The Fleet left the system fifteen days later.
+The civilian population, largely loyal to the Amaris regime, was left to fend for itself.
+The sector remains marked by the Usurper's scars - a reminder that, even defeated, his poison still courses through the Periphery's veins.
+Campaign Registration
+Apply rewards normally.
+If necessary, players return units they borrowed from the Stellneck Company.
+Note in the Campaign Log whether or not the SLDF unit (Captain Wen) was destroyed in this Mission.
+Created by:
+Fernando C.M.
+Suggestions, criticisms and compliments send an email to: campbthist@gmail.com
+Tags:
+Battletech Campaign Stories
+MegaMek
+Battletech
+Exodus
+Recent Posts
+See all
+
+EXODUS: Gutara Mission V - Part I
+EXODUS: New Samarkand Mission
+campbthist@gmail.com
+Battletech Campaign Stories© - created on 06/10/2022
+Proudly developed by  Rosemberg A. F.
+With support from Fernando C. M.
+We are part of the group
+Battletech Brazil
+Brazilian Battletech Community
+MechWarrior, BattleMech, Mech and Aerotech are registered trademarks of  The Topps Company, Inc.  All rights reserved.
+Catalyst Game Labs  and the  Catalyst Game Labs  logo  are registered trademarks of  InMediaRes Productions, LLC.
+bottom of page

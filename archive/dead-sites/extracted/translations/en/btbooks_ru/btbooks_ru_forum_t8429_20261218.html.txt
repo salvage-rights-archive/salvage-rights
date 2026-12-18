@@ -1,0 +1,236 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8429_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Техника с солнечного Регулуса
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8429
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 46689 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8429
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8429_20261218.html
+TITLE: Battletech Library Conference • View topic - Techniques from solar Regulus
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Technique from solar Regulus
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 22
+• Page 1 of 2 • 1 , 2
+Reply with a quote
+Technique from solar Regulus
+DoubleGreen » 05 Nov 2026, 19:31
+Technique from solar Regulus
+Dear friends, dear customers and everyone who loves when armor shines in the sun and guns sing!
+Mahindra Industries takes great pleasure in presenting the Kshatriya KSH-T01, a 75-ton warrior born under the hot sun of Regulus! We took good old Orion, who also served your great-grandfathers, and told him: “Stop sitting on pension. It's time to fight again." We added endosteel, a lightweight Vlar 300 engine, and what the old Orion lacked - wrist actuators, as well as the signature Regulan character. The result was a real kshatriya: a proud, stubborn and very dangerous warrior.
+What our solar hero can do:
+• Speed 43.2 / 64.8 km/h - classic, confident gait of a heavy fur. He doesn’t run headlong, but he doesn’t let him fall behind either.
+• The Zeus Slingshot gauss cannon in the right torso is no longer a weapon, but a death sentence. One accurate shot, and the enemy understands: today the gods of Regulus are not on his side.
+• LB 10-X Imperator Code Red in the left torso - a jack of all trades.
+• Two Small X-Pulse lasers on the hands - to finish off the one who is still moving and thinks that he managed to escape.
+• And our signature “spice” is two Magna 300A laser anti-missile systems (front and rear). The missiles are not reaching you. They burn in the air like flies over a hot tandoor.
+Full standard armor - 231 points 14.5 tons, CASE II in both torsos. Even if something goes wrong inside, the pilot will remain intact.
+Combat use
+In 3147, the Sea Foxes decided that solar Regulus was an easy target. They rained fire on the factory area and tried to break through to Mahindra's assembly shops. It was then that several Kshatriyas showed what it was like to meet a real Kshatriya.
+One of them, piloted by veteran Rajesh "Tiger" Singh, stood directly across the path of the advancing star. The very first shot of the gauss cannon pierced the cockpit of the leading clan mech. Next, LB 10-X unleashed such a hail of clusters on the others that the enemy’s formation crumbled like a house of cards. Rockets rained down from all sides - both anti-missile systems worked without respite, and not a single missile reached. Even having received severe damage to the left torso and having lost a fair amount of armor, the “Tiger” did not retreat a single step. He continued to fire until the Foxes turned back, leaving only burning debris and a strong smell of defeat on the battlefield.
+Options:
+KSH-T02 replaces the Gauss cannon with a Rotary AC/5 with four tons of shells, the laser anti-missile launcher is replaced with a conventional one with a ton of ammunition, a supercharger and Guardian electronic warfare are installed, now opponents have even less chance of escaping punishment.
+KSH-T03 replaces the LB 10-X with another Gauss cannon, although this required sacrificing 3 tons of armor and replacing Small X-Pulse with ER Small lasers.
+Why him?
+
+Because it's not just heavy fur. This is Orion, who went through the fire, received a new life and now defends his native land with a smile, confident gait and very angry guns. Assembled here on Regulus with love, attention to detail and a small dose of signature pride. Price: about 13.9 million C-Bills. For this money you are not getting a car. You get a legend.
+Order today.
+Because the enemies don't wait. And we are already ready.
+Mahindra Industries. Technique from solar Regulus.
+Code: Select all
+Kshatriya KSH-T01
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3146
+Dry Cost: 13,823,250 C-Bills
+Total Cost: 13,895,250 C-Bills
+Battle Value: 1,698
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Standard Armor
+Armament:
+1 Zeus Slingshot Gauss Rifle
+1 Imperator Code Red LB 10-X AC
+2 Diverse Optics Small X-Pulse Lasers
+2 Magna 300A Laser Anti-Missile Systems
+Manufacturer: Mahindra Industries
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+====================================================================================================
+Equipment           Type                     Rating                 Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel 114 points 4.00
+Internal Locations: 1 LT, 5 LA, 4 RA, 2 LL, 2 RL
+Engine:            Light Fusion Engine          300                    14.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:        Double Heat Sink             10(20)                  0.00
+Gyro:              Standard                                       3.00
+Cockpit:           Small                                          2.00
+Actuators:     L: SH+UA+LA+H     R: SH+UA+LA+H
+Armor:             Standard Armor             AV - 231               14.50
+CASE II Locations: 1 LT, 1 RT                                    2.00
+Internal       Armor
+Structure      Factor
+Head 3 9
+Center Torso 23 35
+Center Torso (rear) 11
+L/R Torso 16 24
+L/R Torso (rear) 8
+L/R Arm 12 24
+L/R Leg 16 32
+====================================================================================================
+Equipment                             Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                  HD        7         2         1.50
+(R) Laser Anti-Missile System CT 7 2 1.50
+Gauss Rifle                              RT        1         7        15.00
+LB 10-X AC                             LT        2       6        11.00
+Small X-Pulse Laser RA 3 1 1.00
+Small X-Pulse Laser                      LA        3         1         1.00
+@Gauss Rifle (16)                        RT        -         2         2.00
+@LB 10-X (Cluster) (10)                  LT        -         1         1.00
+@LB 10-X (Slug) (10)                   LT        -         1         1.00
+Free Critical Slots: 5
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     8     Points: 17
+4          3       3       3       0      3     0   Structure: 4
+Special Abilities: AMS, CASEII, SRCH, ES, SEAL, SOA, FLK 1/1/1
+Code: Select all
+Kshatriya KSH-T02
+Mass: 75 tons
+
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3132
+Dry Cost: 19,160,750 C-Bills
+Total Cost: 19,242,750 C-Bills
+Battle Value: 1,979
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h (86.4 km/h)
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Standard Armor
+Armament:
+1 Imperator Rotary AC/5
+1 Imperator Code Red LB 10-X AC
+2 Diverse Optics Small X-Pulse Lasers
+1 Magna 300A Laser Anti-Missile System
+1 Anti-Missile System
+1 Guardian ECM Suite
+Manufacturer: Tactical Advantage, LLC
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+====================================================================================================
+Equipment           Type                     Rating                 Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel 114 points 4.00
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL
+Engine:            Light Fusion Engine          300                    14.50
+Walking MP: 4
+Running MP: 6 (8)
+Jumping MP: 0
+Heat Sinks:        Double Heat Sink             10(20)                  0.00
+Gyro:              Standard                                       3.00
+Cockpit:           Small                                          2.00
+Actuators:     L: SH+UA+LA+H     R: SH+UA+LA+H
+Armor:             Standard Armor             AV - 231               14.50
+CASE II Locations: 1 LT, 1 RT                                    2.00
+Internal       Armor
+Structure      Factor
+Head 3 9
+Center Torso 23 35
+Center Torso (rear) 11
+L/R Torso 16 24
+L/R Torso (rear) 8
+L/R Arm 12 24
+L/R Leg 16 32
+====================================================================================================
+Equipment                             Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                  HD        7         2         1.50
+(R) Anti-Missile System CT 1 1 0.50
+Supercharger                           CT       0         1         1.50
+Rotary AC/5                              RT        1         6        10.00
+LB 10-X AC                             LT        2       6        11.00
+Small X-Pulse Laser RA 3 1 1.00
+Small X-Pulse Laser                      LA        3         1         1.00
+Guardian ECM Suite                     LA       0         2         1.50
+@Rotary AC/5 (60)                        RT        -         3         3.00
+@LB 10-X (Cluster) (10)                  LT        -         1         1.00
+@LB 10-X (Slug) (10)                   LT        -         1         1.00
+@Anti-Missile System (12)                  LT        -         1         1.00
+@Rotary AC/5 (20)                          RA        -         1         1.00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     8     Points: 20
+5          4       4       1       0      3     0   Structure: 4
+Special Abilities: AMS, ECM, CASEII, SRCH, ES, SEAL, SOA, FLK 1/1/1
+Code: Select all
+Kshatriya KSH-T03
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3132
+
+Dry Cost: 13,526,625 C-Bills
+Total Cost: 13,606,625 C-Bills
+Battle Value: 1,783
+Chassis: Endo-Steel
+Power Plant: 300 Light Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Standard Armor
+Armament:
+2 Zeus Slingshot Gauss Rifles
+2 Diverse Optics ER Small Lasers
+2 Magna 300A Laser Anti-Missile Systems
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+====================================================================================================
+Equipment           Type                     Rating                 Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel 114 points 4.00
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL
+Engine:            Light Fusion Engine          300                    14.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:

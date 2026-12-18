@@ -1,0 +1,568 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p148_20261218.html
+Title: テクノロジー
+Source URL: https://w.atwiki.jp/battletech/pages/148.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (9750 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/148.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p148_20261218.html
+TITLE: Technology
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+technology
+Battletech Japanese Rules @ Wiki
+technology
+Last updated: September 4, 2024 07:59
+battletech
+-
+view
+Can only be edited by administrator
+The most dramatic technological innovations in the world of Battletech occurred during the roughly 300 years from 1800 to 2100 AD. Steam, combustion, and electricity liberated humanity from physical exertion, and industrialization dramatically improved living standards and material wealth. He began using atoms for peace and war, and mastered computers and telecommunications. They developed space travel, left their home planet permanently, and began remaking other worlds to resemble Terra. And ships, both slower than light and faster than light, reached the stars. With a few exceptions, the subsequent centuries brought little truly new technology or science, most of which were improvements. The most notable exception is the BattleMech, a 25th century war machine that forever changed the face of warfare and captured human imagination for 600 years.
+Human technological innovation has not stagnated since 2100 AD. Technology has become undeniably more sophisticated over the centuries. The building-sized fusion reactors that Kearney and Fuchida helped make possible were shrunk in subsequent centuries to fit into battlefield units and private vehicles. Jumpships have evolved further, achieving shorter recharge times and improved reliability.
+HPG blossomed from a forgotten footnote in Kearney and Fuchida's paper into a means to enable humans to communicate with entire planetary worlds within days. In these and many other areas, Star League has reached the undisputed pinnacle of science and technology. The only areas in which the Clan and its Inner Sphere competitors outperformed the Star League were in a few primarily military technological areas.
+The Star League's interstellar economy was a vast web, with major sources of technology concentrated in a few regions, very often the Terran hegemony. This was also a practical problem. By the end of the 20th century, technology was no longer something that one city or one great power could fully master. The arcane industrial facilities needed to build 28th century computer chips, Warship fusion engines, K-F drives, and other advanced technologies were found only on a few worlds, requiring the wealth, knowledge, and support of many worlds. This concentration of critical technology was also a matter of desire and insecurity; those who owned the manufacturing plants held power. The Star League placed many factories in the Inner Sphere, preventing frontier nations from escaping its shackles. The Terran Hegemony also built many factories on their territory, making the Inner Sphere subordinate to Terra. And Terra maintained many military factories on the planet in order to remain its ruler.
+When the War of Succession began, the Successor Houses attempted to take over the worlds and factories of the Terran Hegemony, while destroying their opponents' factories to force their rivals out of the war. This strategy worked all too well. Any factory or research center supporting the war effort was a legitimate target, and everything from ball bearing factories to universities were destroyed by BattleMechs, warships, and orbital bombardment.
+The more advanced the facility, the more likely it is to become a crater. This strategy resulted in incredible damage.
+The frontier is perhaps the most vivid example of the devastating effects of this event, as hostile BattleMechs were rarely seen until pirates began to proliferate. With factories for high-tech products centralized, major peripheral countries had little industrial capacity or knowledge to build critical technologies. As a result, worlds dependent on off-planet food and water were destroyed.
+Planets like Apocryphal Comstock, which specialized too much in shoe manufacturing, fell into anarchy and poverty. Numerous worlds in the region of the fallen Rimworld Republic, often colonized by Terran hegemonies, were destroyed due to terraforming failures. Millions of people died on the frontier world, without a single hostile BattleMech landing (the process was later aided by the seizure of high-tech equipment by pirates).
+In the Inner Sphere, where nuclear warfare was as common as the use of BattleMechs, fewer worlds perished, but the damage was far more severe. In the world of the old hegemony, attacks and defenses were waged many times between the 2nd, 3rd, and even 4th armies, and the damage increased with each invasion. The regional capitals and industrial centers of the heir royal families were shattered. It is said that few worlds in the shrinking Capellan Confederation remained uninvaded, but the treatment of the Capellans by the Free Worlds Alliance and the Federated Suns was mild compared to the brutality of conflicts along the Free Worlds Alliance and Lyran border.
+In the Third Succession War, the strategy of destroying the other party's industrial and technological assets was abandoned. That strategy worked so well. Until 2870, everyone desperately needed those assets to "win" the Third Succession War. But this reversal came too late. The Star League's advanced technology has essentially become extinct, the scientific knowledge and skilled labor that once maintained the factories have perished, and the factories and universities themselves have been bombed and destroyed.
+By the end of the Third Succession War, the Inner Sphere's cutting-edge armies were traveling into battle in barely incomprehensible starships, fighting in battle machines they could barely build, and defending a hulk of a world that had sunk to the technological level of the 22nd or 23rd century due to a lack of critical parts once produced in distant star systems. Standard English in the Inner Sphere has acquired a new word: Rostec, the lost advanced technology of the Star League.
+
+If the Third Succession War had restarted in the same manner as the Second Succession War, the Inner Sphere might have lost its ability to travel between stars (which would have been a greater tragedy than it seems, considering ComStar and Clan's intentions towards the Inner Sphere). Instead, the slow pace of the Third Succession War allowed the Inner Sphere to take a breather. As the new millennium dawned, visionary leaders began to compile recovered files and books and establish new research centers. By 3025, the Successor Royal Houses had made some progress in recovering lost technology. The Helm Memory Core brought together some of the lost knowledge during this critical period; it was like a crystal dropped into a saturated solution. After the Fourth Succession War rocked the Inner Sphere, the next two decades were relatively quiet, as humanity focused on recovery rather than destruction. News headlines continued to read that Rostec had been restored.
+While the Inner Sphere destroyed itself into the Stone Age (and dragged the Frontier along with it), the Clans formed a technologically stable pocket in the far lands. The Clan culture that emerged after the horrific Exodus Civil War valued tightly controlled duels over warfare to maintain civilian populations and industry.
+The Clans' population was small (less than 100 million in the first century, reaching 1 billion within a decade of invasion) and incapable of extensive non-military innovation, but they were able to maintain Star League industry. In fact, the Clans have copied most of the non-military equipment needed by the Star League, so visitors to the Clans homeworld can feel like they have stepped into a Star League-era holodrama.
+If the Helm Memory Core was the catalyst for the Inner Sphere's technological recovery, the Clan Invasion spurred it to a hysterical pace. Efforts to counter the Clan's technological superiority are most evident on the battlefield, but each time the armies of the Great Houses deploy salvaged or improved weapons, vast pyramids of industry, including metallurgy, energy processing, materials processing, and computers, have been improved and updated. Because the military market is so small, most of these contractors immediately seek the civilian market to reap a respectable profit from their expensive new technology. Forty years later, these improvements are beginning to appear in everyday life, but are often delayed by a lack of educated customers necessary to take advantage of the advances.
+Search for "technology" in Wiki
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

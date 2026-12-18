@@ -1,0 +1,165 @@
+# English translation (machine translation)
+Source file: pages/campbthist/campbthist_post_1_missao_terra_20261218.html
+Title: Campanha Battletech Histórias: 1-missao-terra
+Source URL: https://www.campbthist.club/post/1-missao-terra
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (10933 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.campbthist.club/post/1-missao-terra
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/campbthist/campbthist_post_1_missao_terra_20261218.html
+TITLE: Battletech Campaign Stories: 1-earth-mission
+top of page
+Login
+Home
+What is it?
+Rules
+Prelude
+Inner Sphere Missions
+Exodus Missions
+Posts
+Podcast
+Groups
+Chronology
+Members
+My Hangar
+Files
+Quiz
+Map Creation
+More
+Use tab to navigate through the menu items.
+All Posts
+First War of the Succession
+Second War of Succession
+Exodus
+Search
+1st Earth Mission
+CBH
+May 23 2023
+6 min read
+Updated: Dec 13 2025
+Battletech Campaign Stories
+Operation SILVER SHIELD - 1st Phase
+Attackers [Players]
+ComStar
+Defenders [AI MegaMek]
+Federated Suns
+2788, June 25, 9am – Earth
+Hello Gentlemen, my name is Jerome Blake, now former Minister of Communications of the Star League, but in a short time, I will be Primus of the new ComStar!
+Well, my communications administrators at the big houses have already informed me about your reputation, we are in a change of course. The Houses are being destroyed, information and large records banks are being extinguished, the time has come to establish a neutral organization in the midst of all this chaos.
+Did they correctly receive the signed contract? I thought the price was a little expensive, but if that’s all they say… nusss – sorry for the excitement!
+Based on your Company's history, this last month was for training and leading the MechWarrios of the new ComStar, the Com Guards, although we have several Star League technologies in storage, our troops do not have enough experience in battle, requiring experienced MechWarrios to lead them.
+It is true that my time with you ends here, I have numerous high-level issues to resolve, I leave you under the command of my beautiful Major General Lauren Hayes.
+A beautiful, blonde woman with extremely blue eyes thanks Jerome Blake for her presence. She is over 50 years old, but her face is smooth and pleasant like a girl in her 30s, remarkably amazing!
+As he turns to the MechWarrios, his bright golden blonde hair falls into his face. With her artificial hand she removes them and speaks in a soft, almost hypnotizing voice:
+MechWarrios, you realized that we have already arrived in orbit of our homeland. You had 30 days to prepare our pilots and determine the Com Guards regiments and their respective targets.
+The time of fall has come! Let's start Operation Silver Shield. Transmissions from the entire Inner Sphere have been cut!
+No HPG will broadcast for 72 hours, that will be our time to take over the entire Earth.
+I don't need to remind you that damage to structures must be non-existent, we need all communication equipment in perfect condition.
+We will be assigned to Berlin, where we believe we will face strong resistance from Davion Units.
+Ready? As a sign of luck, may you lose your hand! Let's go to our Mechs.
+Everyone gets into their BattleMechs as Dropship Union 2708b descends into Earth's atmosphere towards Europa.
+Situation
+The players' Mercenary Company was hired by ComStar's Jerome Blake, and is under the command of Major General Lauren Hayes. All HPGs were paralyzed for 72 hours from 9 am on June 25, 2788, where operation Silver Shield began. Players have exactly 3 days to take Earth together with Hayes.
+While the Com Guards head to other parts of the planet, the players and Hayes were assigned to Berlin, Europe, where there is information that there will be strong resistance from Davion associates.
+
+Players must destroy the Davion forces and prevent Major General Hayes from being attacked, as she is the only one in the force who has the codes to disable the communications center in Berlin.
+This battle recreates the events that occurred in history, on June 25, 2788, where ComStar invades Earth to take over all communication in the Inner Sphere.
+Game Setup
+Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
+For in-person games, place map sheets as similar as possible to the map shown below.
+Place players in team 1 – Strikers, signed by ComStar.
+The MegaMek GM or administrator must create a 2nd player, being team 1 - Attacker, controlled by the AI ​​(Princess), to represent Major General Lauren Haues - ComStar.
+The MegaMek GM or administrator must create a 3rd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the Federated Suns.
+Map
+Download Map for MegaMek
+Attackers [Players]
+ComStar
+Each Battletech Stories Campaign player will be able to use any of their Mechs acquired in previous missions.
+For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there cannot be repeated Mehs between players:
+Master Unit List
+Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the Battletech Stories Campaign.
+In addition, Major General Lauren Hayes will join the attackers, but her BV will not count towards the formation of the opposing BV.
+Major General Lauren Hayes will be represented as per the table below:
+If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting.
+Defenders [AI MegaMek]
+Federated Suns
+To maintain space communications, each House maintained forces of approximately one Company on Earth. During the invasion of Earth by ComStar – SILVER SHIELD, Sóis Federados' associates refused to hand over the communications center located in Berlin, which forced a localized confrontation with ComStar.
+The GM or administrator of MegaMek must choose BattleMechs from Sóis Federados, according to the table below, in a way that tries to form a Company, that is, 3 spears (the standard formation of a spear is based on the following mechs: 1 light, 1 medium, 1 heavy and 1 assault) and that total 100% of the Attacker's BV (excluding the BV of Major General Lauren Hayes). Choose 1 of the Mechs as the leader and mark him.
+Master Unit List
+The MechWarriors of Sóis Federados have 4 Artillery and 5 Piloting skills, without Special Abilities, which can be changed by the GM, and must be controlled by the AI of the MegaMek program.
+Disembarkation
+Attacker [Players]: Team 1, will land on the southwest edge of the map (bottom left corner);
+Attacker [2nd Player]: Team 1, will land on the southwest edge of the map (bottom left corner);
+Defender [3rd Player]: Team 2, will disembark on the northeast edge of the map (top right corner), keep the Company leader identified;
+Objectives
+Striker [Players and 2nd Player]:
+Subdue them! (200) reduce the opponent's combat strength by 50% (200 achievement points);
+Vorpal! (200) destroy or incapacitate the opposing leader (200 achievement points).
+Defender [3rd Player]:
+Focus! (200) reduce the opponent's combat strength by 50% (200 achievement points);
+Vorpal! (200) destroy or incapacitate the opposing leader - Major General Lauren Hayes (200 achievement points).
+Extraction
+Attacker and Defender: cannot leave the map, if this occurs it will be considered destroyed.
+
+Match End Condition
+As soon as the Attackers or Defenders manage to defeat 50% of the opposing force and destroy the Company leader, the game must be finished.
+Environmental Conditions
+Gravity: 1.0g;
+Temperature: 25ºC;
+Period: morning (09 hours);
+Visibility: normal (natural lighting), partially cloudy.
+Special Rules
+Contract Discount
+Considering Major Hayes' request not to cause damage to buildings, for each firearm attack that misses the enemy, the weapon's damage must be deducted multiplied by 1000 in C-Bills at the end of the mission.
+Incapacitating Damage (optional)
+Any Mech that suffers incapacitating damage counts as destroyed for mission purposes, but remains in play. However, you must move in the direction where you entered the map until you can escape. No incapacitated Mech can fire.
+The Mech takes disabling damage when in one or more of the following situations:
+One or both legs are destroyed;
+All your weapons are destroyed;
+Your gyroscope is destroyed;
+Suffered two critical hits to the engine.
+Mechwarrior Highlander! (optional)
+At the beginning of the Chapter, the player must declare whether their MechWarrior is using this rule or not.
+If you are not using the rule, you will not be able to use this rule again until the end of the chapter.
+If the player is using this rule and the MechWarrior suffers damage to the point of death, it will not be considered dead, but it will not be able to complete the mission, but it can be used again in future battles.
+Booty
+Due to the sequence of events there is no time to recover the estate.
+Conclusion
+After 5 hours of combat, two Leopard ships arrive as reinforcements in Berlin, coming from other parts of Europe where there was no resistance in taking over the communication centers, thus ComStar's victory is consolidated on the continent.
+Back in the Comand Van, Major General Hayes receives an updated situation report on SILVER SHIELD, whereupon she punches the holographic table with her artificial hand, opening a hole in the projection crystal.
+I can't believe it, we didn't get the communications center in the Amazon, we are having problems with the resistance of the 71st and 123rd mechanized infantry of the SLDF.
+Mercenaries, prepare yourselves, we leave immediately for the South American continent.
+If you want to rest, sleep at DropShip. Grab your Mechs and board!
+Experience for MechWarriors
+After the battle, experience points and C-Bills must be tallied and distributed among players and their MechWarriors, according to the rules of the Battletech Stories Campaign.
+Players can now upgrade their MechWarriors and repair their Mechs.
+C06M01 MechCast - Silence and Information Control
+12:44
+Created by:
+Rosemberg A.F.
+Fernando C.M.
+Suggestions, criticisms and compliments send an email to:
+campbthist@gmail.com
+Tags:
+Battletech Campaign Stories
+MegaMek
+Battletech
+First War of the Succession
+Recent Posts
+See all
+3rd Earth Mission
+2nd Earth Mission
+Earth (History)
+campbthist@gmail.com
+Battletech Campaign Stories© - created on 06/10/2022
+Proudly developed by  Rosemberg A. F.
+With support from Fernando C. M.
+We are part of the group
+Battletech Brazil
+Brazilian Battletech Community
+MechWarrior, BattleMech, Mech and Aerotech are registered trademarks of  The Topps Company, Inc.  All rights reserved.
+Catalyst Game Labs  and the  Catalyst Game Labs  logo  are registered trademarks of  InMediaRes Productions, LLC.
+bottom of page

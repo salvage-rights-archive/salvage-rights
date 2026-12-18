@@ -1,0 +1,385 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8360_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Время для гантраков
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8360
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 21096 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8360
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8360_20261218.html
+TITLE: Battletech Library Conference • View topic - Guntruck Time
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Time for guntrucks
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 29
+• Page 1 of 2 • 1 , 2
+Reply with a quote
+Time for guntrucks
+acefalcon » 01 Oct 2026, 11:44
+What might different semi-improvised gantraks look like on the industrialized worlds of the Inner Sphere? Pictures made using Nano Banana 2
+Code: Select all
+Percheron Ultra AC Carrier
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: E/X-X-X-D
+Cost: 336,706 C-bills
+Source:
+Weight: 26 tons
+BV: 245
+Role: Sniper
+Movement: 4/6 (Wheeled)
+Engine: ICE
+Internal: 8
+Armor: 55 (BAR 7 Armor)
+Internal Armor
+--------------------------
+Front 25
+Right 2 10
+Left 2 10
+Rear 2 10
+Weapons    Loc
+-----------------
+Ultra AC/5 FR
+Ammo           Loc  Shots
+-----------------------------
+Ultra AC/5 Ammo BD 20
+Equipment           Loc
+-------------------------
+Basic Fire Control BD
+Chassis Modifications
+---------------------
+Off-Road
+A 6x4 off-road truck with an ultra-five from a broken Vedetta and a ton of ammunition. Maximum speed on the ground is 64 km/h. 2.5 tons of commercial BAR 7 armor, mostly on the muzzle. He may risk getting into trouble with some kind of "Scorpion" (although he will most likely get screwed) or with mechanized infantry. It can kill "Urbanmech", but this is not certain.
+Code: Select all
+Percheron Missile Carrier
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: C/X-X-X-C
+Cost: 440,559 C-bills
+Weight: 30 tons
+BV: 313
+Role: Missile Boat
+Movement: 4/6 (Wheeled)
+Engine: ICE
+Internal: 8
+Armor: 44 (BAR 7 Armor)
+Internal Armor
+--------------------------
+Front 2 16
+Right 2 10
+Left 2 10
+Rear 2 8
+Weapons      Location
+------------------
+LRM 20 FR
+Machine Gun FR
+Ammo                   Loc  Shots
+-------------------------------------
+LRM 20 Ammo BD 6
+Machine Gun Ammo [Half] BD 100
+Equipment           Loc
+-------------------------
+Basic Fire Control BD
+Chassis Modifications
+---------------------
+Off-Road
+The same chassis, but now with LRM 20. The curb weight has increased by four tons. And I can’t say that it turned out well - there is only four rounds of ammunition, the armor protection is half a ton worse, and it would be better to have an extra ton of rockets than a machine gun. But as they did, so they will fight.
+Code: Select all
+Guerilla Support Tank
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: D/X-X-X-D
+Cost: 1,399,613 C-bills
+Source:
+Weight: 80 tons
+BV: 682
+Movement: 3/5 (Tracked)
+Engine: ICE
+Internal: 40
+Armor: 126 (BAR 10 Armor)
+Internal Armor
+---------------------------
+Front 8 31
+Right 8 25
+Left 8 25
+Rear 8 20
+Turret 8 25
+Weapons Location
+--------------
+AC/5 TU
+AC/5 TU
+AC/5 TU
+Ammo       Loc  Shots
+-----------------------
+AC/5 Ammo BD 20
+AC/5 Ammo BD 20
+AC/5 Ammo BD 20
+Equipment            Loc
+----------------------------
+Advanced Fire Control BD
+Chassis Modifications
+---------------------
+Armored Chassis
+
+An attempt to reproduce the "Partizan" on the chassis of an industrial tracked transporter. The original was not the most successful tank, but this ersatz... However, it drives, shoots and can even survive some kind of return fire (at the level of a light-medium tank). How can a mobile anti-aircraft gun even shoot down something there?
+Last edited by acefalcon on Oct 5, 2026 10:17 am, edited 1 time in total.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+acefalcon » 02 Oct 2026, 16:59
+Let's continue to have fun. Zebu Carrier, civil tracked tractor
+Code: Select all
+Zebu Carrier
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: B/X-X-X-B
+Cost: 310,781 C-bills
+Weight: 50 tons
+BV: 81
+Movement: 4/6 (Tracked)
+Engine: ICE
+Internal: 20
+Armor: 38 (BAR 2 Armor)
+Internal Armor
+--------------------------
+Front 5 10
+Right 5 10
+Left 5 10
+Rear 5 8
+Equipment                 Loc
+---------------------------------
+Lift Hoist/Arresting Hoist RR
+Chassis Modifications
+---------------------
+Tractor
+Carrying Capacity
+-------------------------------
+Cargo Space (2 doors) - 17 tons
+And attempts by local forces to make a tank out of it. Well... he drives, shoots, and sometimes even gets hit. But he doesn't live long.
+Code: Select all
+Zebu Medium Tank
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: C/X-X-X-D
+Cost: 520,688 C-bills
+Weight: 50 tons
+BV: 395
+Movement: 4/6 (Tracked)
+Engine: ICE
+Internal: 20
+Armor: 104 (BAR 7 Armor)
+Internal Armor
+---------------------------
+Front 4 28
+Right 4 20
+Left 4 20
+Rear 4 16
+Turret 4 20
+Weapons              Loc
+----------------------------
+Rifle (Cannon, Heavy) TU
+Machine Gun           TU
+Machine Gun           FR
+Ammo                   Loc  Shots
+-------------------------------------
+Heavy Rifle Ammo BD 6
+Heavy Rifle Ammo BD 6
+Machine Gun Ammo [Half] BD 100
+Equipment            Loc
+----------------------------
+Basic Fire Control BD
+Chassis Modifications
+---------------------
+Armored Chassis
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Little Scorpio » 02 Oct 2026, 21:46
+acefalcon wrote: Maximum speed on ground 86 km/h
+On the highway, as I understand it. On the ground you have written 4/6, but on hard surfaces it will roll 5/8.
+acefalcon wrote: and it would be better to have an extra ton of missiles than a machine gun
+Why the hell does he need this ton? I shot one and dumped it until it was killed. And with a machine gun you can scare away some infantry. Or sassy RPG characters
+acefalcon wrote: An attempt to reproduce "Partizan"
+That is, it also has DQ: Anti-Aircraft Targeting? (why, in fact, not have it, if Advanced Fire Control, that is, some kind of military-style electronics is installed on it - maybe even the “partisan” AntiAir Flak Systems-1, which can work with the four guns of the original tracked “partisan”, and with two of the wheeled one - which means it will work with three of this brace) Then the attempt is quite meaningful, in general.
+acefalcon wrote: Well... he drives, shoots, and sometimes even hits. But he doesn't live long
+Heh. Nothing, it will do for Hinterland. Where there are a lot of people, there are also a lot of cars, and you can’t count them on one hand, as in all sorts of wastelands. And there is a civilian heavy industry to rivet such ersatz tanks with ersatz guns. He can also carry guntrailers with him, but buying these won’t be a big problem.
+
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+Strange_novice » 02 Oct 2026, 22:55
+The ersatz partisan turned out quite well.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+yoiuROKer » Oct 03, 2026 11:53 pm
+And "Guerrilla" AI sketched very well outwardly. I would correct his performance characteristics a little more, to suit the obvious presence of machine guns in the image))
+yoiuROKer
+Newbie
+Messages: 16
+Registered: 13 Aug 2025, 18:58
+Thanked (a): 6 times.
+Thanked: 31 times.
+Return to top
+Reply with a quote
+acefalcon » 07 Oct 2026, 19:00
+Anti-aircraft missile system using a commercial four-wheel drive heavy truck chassis and Jihad-era technology. For a wheeled tank of the 31st century, it’s slow, of course, but what did you want? It can also work against ground targets, although it turns out worse. The design of the launcher raises many questions among operators, but tactical missiles do not lie on the road, and one has to be content with what they could get.
+Code: Select all
+Protector Air Defense Vehicle
+Support Vehicle
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Cost: 718,953 C-bills
+Weight: 35 tons
+BV: 471
+Movement: 4/6 (Wheeled)
+Engine: Fuel Cell
+Internal: 16
+Armor: 55 (BAR 7 Armor)
+Internal Armor
+--------------------------
+Front 4 18
+Right 4 13
+Left 4 13
+Rear 4 11
+Weapons Location
+---------------
+Arrow IV FR
+Ammo                                      Loc  Shots
+--------------------------------------------------------------
+Arrow IV Air-Defense Arrow (ADA) Missiles Ammo BD 5
+Arrow IV Air-Defense Arrow (ADA) Missiles Ammo BD 5
+Equipment            Loc
+----------------------------
+Advanced Fire Control BD
+Chassis Modifications
+---------------------
+Off-Road
+Quirks
+-----------------------
+Anti-Aircraft Targeting
+Poor Workmanship
+And a transport-loading vehicle on the same chassis. There is more armor, and there are a couple of machine guns for self-defense. True, they are aimed solely by eye. Two cranes allow, in theory, to load missiles into two launchers at once, but their supply is only enough for one.
+Code: Select all
+Protector Transport-Loading Vehicle
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: C/X-X-X-B
+Cost: 253,800 C-bills
+Weight: 35 tons
+BV: 169
+Movement: 4/6 (Wheeled)
+Engine: Fuel Cell
+Internal: 20
+Armor: 66 (BAR 7 Armor)
+Internal Armor
+---------------------------
+Front 4 17
+Right 4 13
+Left 4 13
+Rear 4 10
+Turret 4 13
+Weapons      Location
+------------------
+Machine Gun TU
+Machine Gun TU
+Ammo                   Loc  Shots
+-------------------------------------
+Machine Gun Ammo [Half] BD 100
+Equipment                 Loc
+---------------------------------
+Lift Hoist/Arresting Hoist LS
+Lift Hoist/Arresting Hoist RS
+Chassis Modifications
+---------------------
+Off-Road
+Carrying Capacity
+-------------------------------
+Cargo Space (2 doors) - 10 tons
+Quirks
+-----------------------
+Poor Workmanship
+Both cars, of course, are factory, but the build quality leaves much to be desired.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+RatOgre » 07 Oct 2026, 20:01
+But does the protector have one trigger, or am I not able to read record sheets?
+RatOgre
+Newbie
+Messages: 36
+Registered: 27 Aug 2026, 20:40
+Thanked (a): 25 times.
+Thanked: 8 times.
+Return to top
+Reply with a quote
+Re:
+acefalcon » 08 Oct 2026, 01:02
+RatOgre wrote: But the protector only has one trigger, or am I not able to read record sheets?
+Yes, with ammunition for ten missiles. Actually, here they are. Instead of feeding the missiles one at a time into the launch pad, they are launched from individual tubes one at a time. Arrow IV is sometimes drawn like this.
+The design is unsuccessful, it is not suitable for mech, and not for every tank, which is why the developers were able to buy it
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Reported

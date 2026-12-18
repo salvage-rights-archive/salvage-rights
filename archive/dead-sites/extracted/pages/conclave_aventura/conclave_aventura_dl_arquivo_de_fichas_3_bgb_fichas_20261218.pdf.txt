@@ -1,0 +1,84 @@
+SOURCE: http://www.mediafire.com/file/5nuc2lm7pj2o982/Arquivo+de+fichas+3+-+BGB+fichas.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_arquivo_de_fichas_3_bgb_fichas_20261218.pdf
+TITLE: Arquivo+de+fichas+3+-+BGB+fichas.pdf
+
+Qty type         Loc Dmg Sht Med Lng
+
+1 Laser M�dio    HD 5   3 6        9
+
+1 SMR 6          PE 2/ml 3 6 9
+
+1 Laser Grande RA    8  5 10 15
+
+Ammo Type               Shots
+
+          SEM 6            15
+
+Qty type         Loc Dmg Sht Med Lng
+
+1 Laser Grande RA    8  5      10  15
+
+1 Laser M�dio    LA  5  3      6   9
+
+1 Laser M�dio    RA  5  3      6   9
+
+2 Laser Pequeno RT   3  1      2   3
+
+2 Machine Gun    CT  2  1      2   3
+
+
+Qty type       Loc Dmg Sht Med Lng
+
+1 Laser Grande RA   8  5  10  15
+
+1 Laser M�dio  LA   5  3  6   9
+
+1 Laser M�dio  RA   5  3  6   9
+
+2 Laser Pequeno RT  3  1  2   3
+
+2 Machine Gun  CT   2  1  2   3
+
+Qty type       Loc Dmg Sht Med Lng
+
+1 Laser Grande RA   8  5  10  15
+
+1 Laser M�dio  LA   5  3  6   9
+
+1 Laser M�dio  RA   5  3  6   9
+
+2 Laser Pequeno RT  3  1  2   3
+
+2 Machine Gun  CT   2  1  2   3
+
+
+Qty type       Loc Dmg Sht Med Lng
+
+1 Laser M�dio  RA   5   3 6  9
+
+1 Laser M�dio  LA   5   3 6  9
+
+2 Laser M�dio  RT   5   3 6  9
+
+1 Laser Pequeno HT  3   1 2  3
+
+1 Autocannon   RT   10  5 10 15
+
+Qty type       Loc Dmg Sht Med Lng
+
+1 Laser M�dio  RA   5   3 6  9
+
+1 Laser M�dio  LA   5   3 6  9
+
+2 Laser M�dio  RT   5   3 6  9
+
+1 Laser Pequeno HT  3   1 2  3
+
+1 Autocannon   RT   10  5 10 15
+
+
+ Este suplemento foi criado e Ilustrado por Erivaldo Fernandes da Silva para
+uso gratuito com Imagens Baseadas em artes do Livro Battletech, pode ser
+reproduzido e compartilhado mas n�o podendo ser comercializado, Este
+material � regido pelos termos da licen�a CC BY-NC-ND 4.0.

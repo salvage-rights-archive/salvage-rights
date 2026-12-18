@@ -1,0 +1,125 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_home_20261218.html
+Title: Conclave da Aventura - BattleTech (pt-BR)
+Source URL: https://conclavedaaventura.blogspot.com/
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 60520 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://conclavedaaventura.blogspot.com/
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_home_20261218.html
+TITLE: Adventure Conclave - BattleTech (pt-BR)
+Adventure Conclave
+A deposit of my RPG Publications. (Ready! Now you're in one place!)
+Blog Columns
+Home page
+Partnership with Stores.
+Battletech (Support - Brazil)
+Adventures - D&D5e
+13th Age Adventures
+Adventures - Old Dragon
+Wednesday, September 2, 2026
+Kawabanga! OPR Coop 2 scenario
+This weekend I finished writing the Teenage Mutant Ninja Turtles adaptation for OPRcoop.
+Well, after many adjustments and some changes, I finished the Teenage Mutant Ninja Turtles scenario and now I'm sharing this scenario with everyone, it will be the first scenario after the basic book. So, I put together the PDF with the basic book along with this scenario, I redid the difficulty balance to be fair and balanced.
+I even added an exclusive feature to this scenario: "pizza boxes" that can restore the Teenage Mutant Ninja Turtles' hit points during a match.
+I hope everyone enjoys it and that those using this download file leave positive comments, both about the system and this new mission, whether in the OPR group, on WhatsApp, or on Facebook.
+Files:
+Scenario and rules.
+NY Playmach
+Land to Build.
+NOTE: It was suggested that I put paper minis in the kit but I don't know if anyone will want that so consider an extra:  paper minis for this scenario.
+Posted by
+erivas
+at
+12:48
+Send by email Post on blog! Share on X Share on Facebook Share on Pinterest
+Tags:
+Boardgame,
+Plug,
+Grimdark,
+Miniatures,
+Ninja,
+Onepage,
+OPR,
+Print and Play,
+TMNT,
+Wargame
+Thursday, August 20, 2026
+One Page Rules - Cooperative - Download Book and Scenario. (System + Land)
+Hello, friends. It's been a while since we talked, right?
+Well, to put it bluntly, as you all know, I spent some time with a ruleset that adapted OPR for a cooperative mode.
+This is a slightly improved version of the test version, which I had named "Attack on the Sewers", and is now officially called "Grindark Future Cooperative" (GFC). But for most people who don't speak English, let's keep it as OPR Coop, okay?
+So, so that the majority of people who play and are interested in picking up this new game mode, I prepared a rule book with everything you need to play a game, an initial scenario, and nothing more fair than being the scenario that gave rise to this game mode.
+I will later be posting game scenarios for this game mode here on the blog, maybe once a month, a new scenario always with a new or adapted team of operatives, always with a new enemy and always with a "Fixed" set of rules and tokens.
+Although the game modes have "normal" and "advanced", most players will play normal mode. Each scenario will choose a set of rules, it can be the normal set of rules or the advanced set of rules, and make it clear in the scenario what the current rules are and what the objectives for victory are.
+I hope you all have fun and send us your opinions, ideas and reports on how you tried this new game mode, download link below.
+Download:  OPRcoop Rules
+Note: in addition to the link to download the rules and sheets, the link to download the lands in this scenario, for you to assemble, will also be published.
+Land to set up every scene on the map.
+Posted by
+erivas
+at
+12:10
+Send by email Post on blog! Share on X Share on Facebook Share on Pinterest
+Tags:
+40K,
+adaptation,
+cosmic,
+insert,
+free,
+Grimdark,
+Miniatures,
+Onepage,
+OPR,
+Print and Play,
+Wargame
+
+Monday, August 17, 2026
+Card editor for OPR, What grade do I give?
+Why have a card editor in OPR, after all, it already has Army Forge, why another one?
+For many months I have been saying the same thing: the OPR updates very quickly.
+And the support tool for creating chips, even though it is updated together, ends up becoming an impediment for new players to become interested in the game.
+The problem is not the updates. It's their frequency, the ideal for a rules update or safe rebalancing (for me) would be at least 6 months.
+The 6 months is a reasonable amount of time to test any changes with the public and also to safely maintain physical printed sheets for events. But OPR updates every almost 2 months.
+These updates invalidate 90% of the records that were written before. Whenever I arrange a meeting in Fortaleza, someone appears demanding to use the most current record, their own army assembled in the same week, and sometimes they open their cell phone to redo the list on the spot with their "AI Phone" because the rebalancing gives the army an advantage if they use the updated rule. After several times having to discard all my chips on the eve of an event, I stopped making special chips for OPR. (I'm not the only one...)
+We've reached the point where the cards just become "Simple text, standard black and white paper" in the basic generator. And that bothers me a lot...
+The solution?
+It could be the card creation tool. Last month they told me: "- Two people from the community started a chip generator project."
+But now the chips become cards. A much more effective and beautiful layout than the American publisher's standard.
+In my review of the tool:
+It fixes several layout errors and also creates beautiful and interesting cards. The OPR's official army creation tool, "for me", had a rating of six. I found it slow and very difficult to use on cell phones. The card creation tool was not just an evolution. It was a way of turning that ugly and unpleasant card into beautiful, minimally organized cardboard cards, to be attractive to new players. One of the features that I liked most was being able to add images to cards.
+This way, we not only customize it beautifully, but we also identify the units that are on the table.
+Before, the standard form didn't have any visual identification, you either knew who they were, or you didn't.
+This way, card forms are much more practical and much better designed.
+My personal rating: 10 for the card creation app.
+To know: opr-card-generator (Official Page)
+Posted by
+erivas
+at
+12:02
+Send by email Post on blog! Share on X Share on Facebook Share on Pinterest
+Tags:
+40K,
+Boardgame,
+Plug,
+free,
+game,
+Grimdark,
+One Page Adventure Adventure,
+Wargame
+Wednesday, June 24, 2026
+Why aren't you joining the new edition of the RPG? Did you unlearn how to read?
+Answer: "I can still read, but I don't want to read another system book."
+It's my official answer.
+I'm not old enough to read a Legacy/Based on another system book. I know it seems abrupt but it's not.
+This is a phrase that can be somewhat controversial in RPG groups and very unpleasant for some people who tend to say that this is the type of hobby that needs a lot of reading. But actually, I don't have the patience to read books anymore. It's a truth that many people don't understand, that with age and time, which is increasingly scarce, the forced habit of reading becomes unpleasant.
+
+Not the issue of reading the book itself, but having to decipher various and various bizarre formats that try to be more interesting or more intelligent than the previous classic formats. Books with completely colored pages, confusing information, rules mixed with Lore, things that are really difficult to understand at first reading by authors who often say that the old is no longer cool, that now the new is cool, that their rules, which are nothing more than reinterpretations of rules that have already been created for various systems, are better rules when in fact they are just the version that they themselves like to use.
+From my own experience, every RPG book that I opened, read, interpreted until the day of narration, had the same basic concepts a test or a test that should be passed or a test that should be compared with a target number against a dice roll, be it a simple dice roll or a complicated dice roll. It all came down to this. However, every few years, a new book is released, trying to reinvent the wheel, redoing what has already been done in a different way, but at the same time not changing too much in what was necessary to become the same. I'm tired of reading books, I'm tired of having to remember which rule belongs to which system, when in fact we've only played one system our whole lives, divided into several "Editions". Most people forget that when a new edition comes out, the old edition continues to exist. Players who like to play that game continue to like it and no one has the obligation to change to the new edition, just because some guy or guy insists that it is better, when in fact it is just a new look for something that has existed for a long time.
+An example that to this day leaves me very upset about new editions is the case of a national game called Terra Devastada.
+Terra Devastada, the first volume, was written in a very well written way. He mixed stories with rules. This way, you would read a short story and then read a rules chapter, creating a very good reading rhythm. The pace was so well written that I ended up reading the entire book in just one hour, a single hour, and the reading pace was constant, mixing between stories and rules. When I reached the end of the book, I didn't even realize that an hour had already passed. It was such a good read. However, with the launch of its new edition, the Revelation edition, the reading style was completely broken. Instead of a chronicle and short story reading, it was transformed into an "informative newspaper" style. Thus, the first chapter was as boring as a real news article, so poorly written and so uninteresting that I couldn't finish reading the entire first chapter. The information that in the first edition was very vague and left room for personal interpretation was explained down to the last detail, giving names, references, dates and other unsolicited information, to the point that a reading that should have taken ten minutes ended up being a boring narrative lasting almost two hours. It was impossible to read quickly and pleasantly, becoming one of the worst reads I've ever put my eyes on. This was not the only case of a second edition that completely destroyed its first edition by trying to become bigger, better and more elaborate, because in trying to become more "different", more elaborate, more detailed, more anything, it ended up losing its main source of creativity, the mystery of the outbreak, an edition that I regretted buying. Today the first edition is no longer for sale but if you have it, you won't get rid of it.
+
+This is a reflection of a practice of many Brazilian publishers. Instead of reprinting a book that sold a lot, they announced a new edition of the same game. The thinking is simplistic (and stupid in many cases). If we release a new edition, everyone who bought the first will be forced to buy the second. This way, we won't just sell to people who are looking for the first edition and couldn't buy it. We will sell it again to everyone who has already bought it. This thought ends up causing the investment that should be in a simple reprint, with guaranteed sales, to end up becoming many times greater and in an item that will be probed and possibly snubbed or simply not have the same value as the previous edition. In the case of Terra Devastada, whoever owns the first edition does not sell or exchange it because it is a game with everything needed to please players.

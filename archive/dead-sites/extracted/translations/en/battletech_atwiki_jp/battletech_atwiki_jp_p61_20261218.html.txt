@@ -1,0 +1,626 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p61_20261218.html
+Title: 武器と装備
+Source URL: https://w.atwiki.jp/battletech/pages/61.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (10709 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/61.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p61_20261218.html
+TITLE: Weapons and Equipment
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+weapons and equipment
+Battletech Japanese Rules @ Wiki
+weapons and equipment
+Last updated: February 11, 2025 21:48
+battletech
+-
+view
+Can only be edited by administrator
+weapon type
+weapon
+auto cannon
+gauss rifle
+missile
+laser
+equipment
+CASE
+C3 computer
+Specifying the C3 network
+ECM
+aiming computer
+Target acquisition gear (TAG)
+weapon type
+AE: Area-Effect Weapon
+Area-of-effect weapons deal damage to all units in the target hex. Some AE weapons can damage all surrounding hexes adjacent to the target hex. Area-of-effect weapons always deal full damage to each soldier in a battle armor unit, and double damage to regular infantry (this damage is further doubled if the regular infantry unit is in a clear hex). If an area-of-effect weapon hits a water hex, treat the water hex as a building hex and resolve damage appropriately. For example, an AE weapon that deals damage to a water hex will deal its standard damage to all units on the surface of that water hex (including hover vehicles in that hex), and half its standard damage (rounded up) to the level above the water surface (which deals damage if there is a WiGE vehicle), and to the one level below the water surface. For details, see Resolving Damage, TW, p. 173.
+AI: Anti-Infantry Weapon
+Anti-infantry weapons deal special damage to infantry instead of standard damage.
+Burst Fire Weapons: When a regular infantry platoon is hit by a burst fire weapon, the attacking player rolls damage based on the type of weapon used (see TW, page 217, Burst Fire Weapons vs. Regular Infantry Damage Table).
+C: Cluster Weapon
+Cluster weapons roll the cluster hit table to determine damage. Each weapon divides its damage into groups of different damage values. Separate hit areas are then assigned to each group (see TW, p. 116). LB-X weapons can be fired as direct-fire ballistic weapons or as cluster weapons.
+DE/DB: Direct-Fire Energy/Ballistic Weapon
+These weapon types (with the exception of flamethrowers and machine guns) can use targeting computers when attacking (see Targeting Computers, TW, p. 143).
+E: Electronics
+ECM systems can interfere with electronic equipment (see p.134ECM Suite). Type E equipment can be turned on/off during the end phase of the turn.
+F: Flak
+When used against a unit that currently has an air flight altitude and a surface flight altitude, or that has spent VTOL and WiGE MP, Thrust points that turn (even if it lands at the end of its movement phase), it applies the -2 to hit modifier in addition to any other modifiers this type of weapon provides. However, anti-aircraft fire does not give a bonus when fired from low altitudes or above.
+H: Heat-Causing Weapon
+This weapon type can deal additional heat, damage, or both. Additional heat applies only to 'Mechs and Aerosphere Fighters/Small Aircraft, as indicated in the appropriate Weapons and Equipment Table notes (see External Heat Sources, TW, p. 159 for effects on such weapons).
+M: Missile Weapon
+Missile weapons use the following rules:
+Missile weapons deal damage per missile equal to the number of hits for each missile (abbreviated as "X/Msl" in the Weapons and Equipment table, where "X" is the damage of each missile).
+Once the attacker determines the specific number of missiles that hit a target by rolling on the cluster hit table, the missile weapon actually divides the damage that hit the target into specific damage value groups that are then assigned to the target; how each missile weapon determines its damage value is described in the damage column of the appropriate weapon and equipment table. The number to the left of the slash indicates the maximum damage for each grouping. The number to the right of the slash indicates which column of the cluster hit table to use (see Cluster Hit, TW, p. 116).
+P: Pulse Weapon
+All weapon attacks of this type apply a -2 to hit modifier. This weapon type can use an aiming computer when making attacks other than aiming shots (see Aiming Computer, TW, p. 143).
+R: Rapid-Fire (Multi-Firing) Weapon
+Rapid-fire weapons use the following rules:
+Rapid-fire weapons can fire multiple shots in a single weapon attack phase. The number after "R" in the damage column of the applicable weapon and equipment table indicates the total number of shots that can be fired in rapid succession (for example, an R2 weapon can fire 1-2 shots per turn, an R6 weapon can fire 1-6 shots per turn). When using the rapid fire option, the weapon consumes as much ammunition and generates heat as the shots fired.
+Whenever a rapid-fire weapon fires more than one shot in a turn, the weapon may jam and become unusable for the rest of the game (see TW, p. 140, Rotary Autocannon for an exception); however, it will still fire. If you fire two or three shots and you roll a 2, you can't use the weapon for the rest of the game; add 1 to that number for each additional two shots you fire. In other words, in the case of 2 to 3 shots, the bullet jam will occur only if the hit judgment is 2, and in the case of 4 to 5 shots, the bullet jam will occur if the hit judgment is 3 or less.
+
+Rapid-fire weapons deal damage as cluster weapons and are resolved using the appropriate column of the Cluster Hits table (see Cluster Hits, p. 116). The grouping of each damage value is based on the rapid-fire weapon's single shot damage (abbreviated as "Sht" in the Weapons and Equipment table). Rapid-fire weapons are cluster weapons, so when attacking with more than one shot, the attacker rolls on the cluster hit table.
+Rapid-fire weapons can use an aiming computer when making an attack, but cannot use an aiming computer to make an aim shot if they fire more than one shot per turn (see TW, p. 143, Aiming Computer).
+S: Switchable Ammo Supply
+This type of weapon can have multiple ammunition types (see Special Ammo, page 140).
+X: Explosive Weapon
+This type of weapon explodes when damaged (see Gauss Rifle, page 135).
+weapon
+auto cannon
+gauss rifle
+missile
+laser
+equipment
+CASE
+C3 computer
+Game Rules: The C3 computer system can link up to 12 'Mechs through a communication network and share targeting information. When using the C3 computer network, range to a target is calculated from the networked 'Mech closest to the target. This means that a well-placed 'Mech can use the weapon's melee target modifier even when the attacker is at a long range.
+Weapon attacks using the C3 network must follow standard LOS limitations and cannot be fired beyond the maximum range. The C3 network itself has no maximum range, but only 'Mechs that are actually within the play area can benefit from or provide information to the network, and C3 Masters (or C3 Masters if using a company-sized network) must be within the play area.
+Indirect Fire: The C3 network is not useful when firing for indirect fire (see page 30) or spotting targets. However, note that it does give a benefit to TAG (which gives a spot benefit if hit).
+LOS: When conducting an attack using a C3 system, the 'Mech must have LOS to the target, but the C3 system itself does not need to have LOS.
+Minimum range: This is calculated from the actual attacker.
+Same Hex: If a networked 'Mech that is providing targeting data to other members of the network is in the same hex as a target (such as a building), attacks by other members on that target are still legal.
+Water: If a C3 computer (of any type) is above water, it cannot be linked to an underwater C3 system. Instead, a C3 that is underwater can only link to another C3 that is also underwater.
+Weapons and Equipment: The following items and rules interact with the C3 system in specific ways:
+ECM: ECM blocks C3-equipped 'Mechs from the network. Only C3 Mechs that can connect directly to the Master Mech without passing through the ECM's area of ​​effect can access the network. See ECM suite (page 112) for details.
+Stealth Armor: Stealth Armor's range penalty is calculated using the distance between the stealth-equipped 'Mech and the closest 'Mech in the network.
+TAG: The C3 Master (not including the C3 Slave) exactly reproduces the functionality of the TAG (see Target Acquisition Gear, p. 113).
+Variable Damage Weapons: When determining the damage of Type V (variable damage) weapons, always use the distance from the attacking 'Mech to the target.
+Specifying the C3 network
+Before play begins, the controller of the C3 network must clearly specify on his Mech's record sheet which C3 masters will control which C3 masters and/or C3 slaves, and which C3 masters will link three C3 masters to form a company-level (12 'Mech) C3 network. As mentioned above, the C3 network cannot scale beyond 12 mechs.
+Specifying a C3 network follows these rules:
+A C3 master can only control 1 to 3 C3 slaves or 1 to 3 C3 masters.
+A C3 master cannot control a C3 slave while controlling another C3 master.
+ECM
+aiming computer
+Target acquisition gear (TAG)
+Wiki search for "weapons and equipment"
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

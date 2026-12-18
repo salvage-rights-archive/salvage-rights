@@ -1,0 +1,15 @@
+# English translation (machine translation)
+Source file: pages/btkurgan/btkurgan_map_3067_20220401_20261218.zip
+Title: Карта на 3067 год (Inner Sphere and Clan map, Excel)
+Source URL: http://btkurgan.narod.ru/Download/Map_3067.zip
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (265 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://btkurgan.narod.ru/Download/Map_3067.zip
+WAYBACK CAPTURE: 20220401134836
+FILE: pages/btkurgan/btkurgan_map_3067_20220401_20261218.zip
+TITLE: Map for 3067 (Inner Sphere and Clan map, Excel)
+ZIP archive with 1 entries:
+  Map_3067.xls (558080 bytes)

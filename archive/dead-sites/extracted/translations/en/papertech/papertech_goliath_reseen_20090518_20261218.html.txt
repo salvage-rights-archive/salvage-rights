@@ -1,0 +1,108 @@
+# English translation (machine translation)
+Source file: pages/papertech/papertech_goliath_reseen_20090518_20261218.html
+Title: Goliath (reseen) at PaperTech
+Source URL: http://papertech.unblog.fr/2009/04/30/goliath-reseen/
+Source language: French (fr)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (1970 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://papertech.unblog.fr/2009/04/30/goliath-reseen/
+WAYBACK CAPTURE: 20090518073334
+FILE: pages/papertech/papertech_goliath_reseen_20090518_20261218.html
+TITLE: Goliath (reseen) at PaperTech
+\
+\
+\
+\
+\
+\
+\
+\
+")
+w.document.title = window.document.title + ' - Full Screen Video';
+w.focus();
+}
+function qt_openWindow(url){
+var w = window.open('','watchFullScreen', getFullScreenWindowParams());
+url = url.replace('&','&');
+w.document.write(" \
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+")
+w.document.title = window.document.title + ' - Full Screen Video';
+w.focus();
+}
+function gv_switchOn(turnOn, turnOff){
+var on = document.getElementById(turnOn);
+var off = document.getElementById(turnOff);
+on.style.display = 'block';
+off.style.display = 'none';
+}
+// -->
+PaperTech
+Classic Paper Battletech
+Blog
+About
+Index
+« Current models
+Naga »
+Goliath (reseen)
+Published April 30, 2009
+in 2 - Textures
+Another collaborative work. This time, I used a 3D model that was created by BLaaR from the mech3.org community. I modified the model to be more faithful to the figurine and to be convertible into paper. The creation of the base texture and the mapping are completed, all that remains is the addition of details and unfolding with Pepakura.
+The mech is a quad, an 80-ton Goliath in its reseen version.
+0 comments to “Goliath (reseen)”
+RSS feed for this article
+Trackback address
+No comments
+Leave a comment
+Name
+Email (will not be published)
+Website
+« Current models
+Naga »
+Categories
+-Miscellaneous
+3D creations
+1 - 3D
+2 - Textures
+3 - Beta
+Downloads
+1 - My models
+Calendar
+April 2009
+L |
+My |
+Me |
+J |
+V |
+S |
+D |
+|
+|
+May » |
+| 1 | 2 | 3 | 4 | 5 |
+6 | 7 | 8 | 9 | 10 | 11 | 12 |
+13 | 14 | 15 | 16 | 17 | 18 | 19 |
+20 | 21 | 22 | 23 | 24 | 25 | 26 |
+27 | 28 | 29 | 30 |
+|
+Links
+Battletech Simulator
+Create a Blog
+The Paper Forum
+Mechwarrior3.org
+unBlog.fr
+A Blog, Blogs - You too can create a free blog!

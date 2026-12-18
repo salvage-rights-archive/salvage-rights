@@ -1,0 +1,460 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Быстрый разведчик для Лиры. Или: нужен ли нам кузнец? )</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header4.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=b3bf554cb18d30f509ce1cbda24d358a" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=b3bf554cb18d30f509ce1cbda24d358a" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=b3bf554cb18d30f509ce1cbda24d358a" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="b3bf554cb18d30f509ce1cbda24d358a" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=b3bf554cb18d30f509ce1cbda24d358a" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=7745&amp;sid=b3bf554cb18d30f509ce1cbda24d358a&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=b3bf554cb18d30f509ce1cbda24d358a" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=b3bf554cb18d30f509ce1cbda24d358a" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=7745&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Быстрый разведчик для Лиры. Или: нужен ли нам кузнец? )</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7745&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=b3bf554cb18d30f509ce1cbda24d358a">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="7745" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="b3bf554cb18d30f509ce1cbda24d358a" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			1 сообщение
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p175611" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=175611&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p175611">Быстрый разведчик для Лиры. Или: нужен ли нам кузнец? )</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=175611&amp;sid=b3bf554cb18d30f509ce1cbda24d358a#p175611"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Strange_novice</a></strong> &raquo; 14 сен 2025, 17:20 </p>
+
+			
+
+			<div class="content">Давно мы не брали в руки ТСМ-ных шашек )<br /><br />    Как мы все хорошо помним - мехи ближнего боя с тройными миомерами <strike>не нужны</strike> всегда представляют из себя сложный компромисс. Потому что невозможно быть одновременно тяжёлым, быстрым, хорошо стрелять, оставаться при этом крайне живучим и относительно недорогим в производстве.<br />    Однако технологии не стоят на месте! Конец 60-х, начало 70-х привнесли в нашу скучную конструкторскую жизнь много интересных новинок. И пару таких мы использовали чтобы творчески переосмыслить &quot;чарджера&quot; в новом весе и новом формате. Давайте же <strike>поможем Даше сжечь всех еретиков</strike> посмотрим что у нас в итоге получилось.<br />Наша 100-тонная боевая машина предназначена исключительно для ближнего и рукопашного боя. С одной стороны это ограничивает её применение городскими боями и сильно пересечённой местностью (леса, холмы). С другой стороны мы получаем ценную боевую единицу в своей боевой нише. Рассмотрим же нашу новинку подробнее:<br /><br />    100 тонный боевой мех &quot;Кузнец&quot; (Iron Forger) модели IFQ-01 построен на стремительно набирающем популярность эндокомпозитном шасси стандартной двуногой компоновки. Это позволяет сэкономить вес, но при этом оставить достаточно места для оборудования без ухудшения прочности конструкции (как это происходит в случае хрупкой композитной структуры). Стандартный двигатель 300-го рейтинга и компактный гироскоп существенно добавляют нам живучести и высвобождают дополнительный объём в корпусе меха, дабы уместить туда всё необходимое. На долю рук остаётся лишь вспомогательное вооружение и пара охладителей. 18 тонн стандартной брони, с упором на защиту передних локаций, позволяют пережить несколько раундов под плотным огневым воздействием противника. Тройные миомеры поднимают нашу мобильность и силу волшебного пинка, позволяя тем самым, оперативнее доносить до противника нашу могучую точку зрения на происходящее на поле боя. Мех получается достаточно живучим и относительно подвижным. Начало (за исключением эндокомпозитного скелета) вполне нормальное. Однако дальше начинаются обещанные компромиссы.<br />    Первый компромисс состоит в том, что мы сразу ограничиваем наше вооружение исключительно оружием для ближнего боя. 10 средних лазеров Сферы при достаточном охлаждении позволяют сделать противнику больно, но при этом нам просто нечем стрелять дальше чем на 270 метров. Что же - для городских боёв или пересечёнки этого должно быть достаточно.<br />    Второй компромисс состоит в том, что нам необходимо любой ценой поднять собственную подвижность. И если установка турбонагнетателя (суперчарджера) в центр торса выглядит довольно обыденно - всё-таки рывок до скорости 86,4 км/ч выглядит неплохим способом добежать до противника побыстрее, то выделение 20% веса меха для установки пяти улучшенных прыжковых двигателей - довольно необычное решение. С одной стороны это сколько полезной массы и внутреннего пространства (расположены в ногах, центре и боковых торсах) тратится не на вооружение. А с другой стороны - возможность для 100 тонного меха покрыть 150 метров за 1 прыжок может быть критически важно для реализации рукопашной атаки.<br />    Третий компромисс состоит в том, что нам неизбежно придётся выполнять функции разведчика на поле боя. Кроме того, при плохом обзоре нам критически необходимы разведданные для своевременного выхода в клинч (прыжком, например) на ничего не подозревающего противника. Для этого в левый и правый торсы нашего &quot;Кузнеца&quot; установлены активный зонд &quot;бладхаунд&quot; (невидимки не пройдут!) и система РЭБ &quot;ангел&quot;. (передаём большой привет С3 сетям, стрик-ракетам, наводим помехи на системы прицеливания противника и боремся с РЭБ противника при необходимости). Также мы можем выполнять функции наводчика для союзной артиллерии. Для этого в правый торс нашего меха установлен стандартный модуль лазерной подсветки (TAG).<br />    Четвёртый компромисс - это минимально возможный набор вспомогательного вооружения. Его (к сожалению) недостаточно для выхода на необходимый нагрев за один залп, только за два, если не отключать охладители. В левой руке установлены обычный малый лазер и малый лазер увеличенной дальности, а в правой руке огнемёт увеличенной дальности. (заодно и пехоту попугать можем).<br />    Как вы можете заметить, по итогу мы получили боевой мех с приемлемой стоимостью и высокой фактической живучестью. Способный (при 100 тоннах веса) разгоняться до 86 км/ч и прыгать на 150 метров. При этом использование стандартных броневых листов и широко распространённых компонентов вооружения сильно облегчает ремонт и поиск запчастей. Однако, анализ боевых повреждений позволяет сделать вывод, что и этого может быть недостаточно! Хотя мы исключили из конструкции взрывоопасные компоненты, но всё ещё остаётся шанс потери боеспособности из-за обидного критического попадания в жизненно важный компонент нашей боевой машины. Поэтому, для увеличения живучести меха, мы приняли решение установить дополнительное бронирование на ряд важных компонентов. А именно: кокпит, гироскоп и бедренные сочленения ног меха. Теперь мы можем проигнорировать по одному попаданию в эти компоненты и не лишиться ноги из-за отрыва её от корпуса при удачном выстреле со стороны противника.<br />    Несмотря на все вышеперечисленные достоинства - есть у нашего &quot;Кузнеца&quot; и ряд конструктивных недостатков. Из-за некоторой спешки на этапе проектирования вспомогательное вооружение в руках получило блоки наведения с недостаточным быстродействием и страдает некоторой неточностью при стрельбе. Произошло это потому, что часть вычислительных ресурсов и была отдана под продвинутый блок сенсоров. Первоначальные расчёты показывали, что места быстродействия должно быть достаточно для всего. Однако добавление в конструкцию меха продвинутого активного зонда и необходимости сопряжения его со штатной бортовой системой, поставили инженеров перед сложным выбором. В итоге было решено, что боевая осведомлённость всё-таки важнее меткой стрельбы из вспомогательного вооружения. Всё-таки возможность узнать о засаде за 300 метров (ещё до того как в тебя начнут стрелять из крупнокалиберных пушек и стандартных пусковых для ракет ближнего боя) дорогого стоит.<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;">Iron Forger &#40;IFQ-01&#41; <br />Base Tech Level: Standard &#40;IS&#41;<br />Level   	   	Era   <br />Experimental   	   	3067-3081 &#40;Civil War to Early Republic&#41;   <br />Advanced   	   	3082-3088 &#40;Early Republic&#41;   <br />Standard   	   	3089+ &#40;Early Republic -&#41;   <br />Tech Rating: F/X-X-F-E<br /><br />Weight: 100 tons<br />BV: 2,382<br />Cost: 23,799,000 C-bills<br />Source: &#40;Unknown&#41;<br /><br />Movement: 3/5&#40;6&#41;/5<br />Engine: 300 Fusion<br />Double Heat Sinks: 16 [32]<br />Cockpit: Standard Cockpit &#40;armored&#41;<br />Gyro: Compact Gyro &#40;armored&#41;<br /><br />Internal: 152 &#40;Endo-Composite&#41;<br />Armor: 288/307 &#40;Standard&#41;<br />   	  Internal   	  Armor   	   	   <br />Head   	  3   	  9   	   	   <br />Center Torso   	  31   	  41   	   	   <br />Center Torso &#40;rear&#41;   	     	  10   	   	   <br />Right Torso   	  21   	  32   	   	   <br />Right Torso &#40;rear&#41;   	     	  10   	   	   <br />Left Torso   	  21   	  32   	   	   <br />Left Torso &#40;rear&#41;   	     	  10   	   	   <br />Right Arm   	  17   	  32   	   	   <br />Left Arm   	  17   	  32   	   	   <br />Right Leg   	  21   	  40   	   	   <br />Left Leg   	  21   	  40   	   	   <br /><br />Weapons    	   Loc    	   Heat    	     <br />Medium Laser   	  CT   	  3   	     <br />Medium Laser   	  RT   	  3   	     <br />Medium Laser   	  LT   	  3   	     <br />Medium Laser   	  LT   	  3   	     <br />Medium Laser   	  RT   	  3   	     <br />Medium Laser   	  LT   	  3   	     <br />Medium Laser   	  LT   	  3   	     <br />Medium Laser   	  RT   	  3   	     <br />Medium Laser   	  RT   	  3   	     <br />Medium Laser   	  HD   	  3   	     <br />Small Laser   	  LA   	  1   	     <br />ER Flamer   	  RA   	  4   	     <br />ER Small Laser   	  LA   	  2   	     <br />TAG   	  RT   	  0   	     <br /><br />Equipment   	  Loc   	     <br />Supercharger   	  CT   	     <br />Bloodhound Active Probe   	  LT   	     <br />Angel ECM Suite   	  RT   	     <br /><br />Quirks: Improved sensors, Inaccurate weapon &#40;Small laser, ER-Small laser, ER-Flamer&#41;.</div></div></div><br />Таким образом мы получаем сразу рукопашника, тяжёлого разведчика и наводчика артиллерии в одном флаконе.И всё это при исключительно высокой подвижности и по вполне демократичной (для Лиры конечно) цене! С вами был отдел перспективных разработок фирмы &quot;Стрендж Индастриз&quot;. Покупайте наши мехи и оставайтесь с нами!</div>
+
+			<div id="sig175611" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile175611">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=b3bf554cb18d30f509ce1cbda24d358a"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7745&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			1 сообщение
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=b3bf554cb18d30f509ce1cbda24d358a" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=b3bf554cb18d30f509ce1cbda24d358a" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=b3bf554cb18d30f509ce1cbda24d358a">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=b3bf554cb18d30f509ce1cbda24d358a">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

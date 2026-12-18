@@ -1,0 +1,244 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p55_20261218.html
+Title: 歩兵戦闘
+Source URL: https://w.atwiki.jp/battletech/pages/55.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 25138 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/55.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p55_20261218.html
+TITLE: Infantry Combat
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+infantry combat
+Battletech Japanese Rules @ Wiki
+infantry combat
+Last updated: November 23, 2023 19:42
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+Regular infantry using the infantry platoon construction rules found in the tech manual can have more than the one point of armor the soldier represents, but all of the common infantry units listed below have one square of armor per soldier (each square represents the actual body of the soldier, as shown by the infantry). This means that with the exception of Mechanized Infantry (see Attacks Against Regular Infantry, p. 215), each point of damage dealt to these infantry units eliminates one infantryman.
+Regular Infantry and Battle Armored Infantry: For the purposes of this rule, infantry refers to all infantry units, whether conventional or battle armored, as defined in Units (see Components p. 20). If a rule refers to only one type of infantry, the text specifies either regular infantry or battle armor infantry.
+infantry movement
+stacking
+falling
+infantry combat
+regular infantry
+normal infantry attack
+Attacks on regular infantry
+battle armor infantry
+battle armor attack
+Attack on battle armor
+Anti-Mech attack
+leg attack
+Swarm attack
+Repelling swarm attacks
+Attacks against units under swarm attack
+Swarm attack damage
+infantry transport
+Boarding
+infantry transport vehicle
+Getting off
+mechanized battle armor
+move
+Getting on and off
+Boarding parts for OmniMech and OmniVehicle
+combat
+Attack damage to soldiers
+infantry urban combat
+movement in buildings
+infantry with jumping ability
+Changing levels within a building
+fighting in a building
+Attacking infantry inside a building
+Battle inside the building
+building collapse
+infantry movement
+Infantry units have no fronts and can move in any direction unless blocked by impassable terrain. In general, infantry must pay the same movement costs as other units (see Movement Cost Table, page 52) (infantry cannot run, but can be considered running and use the minimum movement rules; TW, P49).
+Level Change: Infantry may only increase one level per hex when using ground movement. Additionally, it consumes an additional 2 MP.
+Jumping infantry and jumpable battle armor move according to the Mech's jump rules, with the exception that infantry may not enter water hexes with a water depth of 1 or greater (see Jumping, page 53); Inner Sphere battle armor units equipped with body-mounted missile launchers cannot use jump MP until the launcher is retired (the controlling player may declare a missile launcher retired at any time and note it on the appropriate record sheet). Infantry with VTOL and UMU MP move according to the rules for that type of movement (see VTOL and Underwater Movement, respectively).
+Mechanized Infantry: Mechanized infantry has a movement type and prohibited terrain depending on its vehicle type (see Movement Cost Table, page 52). For example, mechanized infantry using hovercraft can move over water at any depth, but cannot move through forests.
+Water: Infantry cannot move into bodies of water with a depth of 1 or more unless otherwise specified in the rules for a particular type of infantry; for example, a combat arms unit with UMU MP.
+Forest: When entering a forest hex, infantry only pays 1 MP (except mechanized infantry units, which pay 2 MP). Infantry only pays 2 MP to enter a forest hex.
+stacking
+At the end of each movement phase, up to two units from each side may occupy a hex (up to a maximum of four). These units can consist of a combination of vehicles and infantry, but only one of the four 'Mechs is allowed. This maximum value is called the stack limit.
+During the movement phase, units may move through hexes containing other friendly units. Units may enter hexes containing enemy units, but may not leave them during the same turn. Entering a hex containing an enemy unit automatically ends that unit's movement.
+If a unit inadvertently violates the stacking rules, the result is a domino effect (see Domino Effect, page 152). This often occurs when a 'Mech moves into a hex with a friendly unit and the terrain requires a Maneuvering Skill check. If the die fails, the entering 'Mech falls. If you are unable to get up and move out of that hex, a domino effect will occur.
+Mechs: If the only enemy units in a hex are infantry, they can leave the hex on the turn they enter it. If the enemy unit is any other unit, it must stop in that hex as described above.
+Infantry: Infantry in vehicles, battle armor in units using the Mechanized Battle Armor rules, and infantry in swarms with units do not count toward the stacking limit. This includes infantry using VTOL and underwater movement. Infantry dismounts in an adjacent hex of their operator's choice if dismounting in the same hex as the carrier violates stacking restrictions.
+falling
+If an infantry unit pushed by a domino effect moves into a hex two or more levels lower than the hex it was pushed from, that unit takes falling damage as shown on the Infantry Falling Damage Table (TW, see page 151).
+infantry combat
+The following rules apply to infantry combat. Unless otherwise specified, infantrymen follow all applicable standard rules (see page 98) regarding firing weapons, hitting procedures, etc.
+Infantry combat rules are divided into two categories: regular infantry and battle armor.
+
+Arc: All types of infantry have a 360 degree arc and can attack units in the same hex; when determining damage, attacks are assumed to be made from the front.
+Attacker Movement Modifier: Infantry units do not add attacker movement modifiers to their accuracy.
+Weapons and Equipment: Similar to the rules for Weapons and Equipment in the Combat section (see page 113), players normally determine whether an infantry platoon or battle armor unit's weapon has an additional hit modifier, or whether there are special rules that affect how that weapon fires, by first checking the record sheet and then referring to the appropriate weapon and equipment table. Players should also refer to "Other Combat Equipment" at the end of this section to see if any other equipment the unit may be equipped with affects the weapons it is using or weapon attacks against it.
+regular infantry
+normal infantry attack
+The Conventional Infantry Range Modification Table (see page 215) shows the hit modifier for each platoon type at range 0; for convenience, this table also shows the hit modifier for all common platoon types up to the maximum range in hexes. Normal infantry units can only make one weapon attack, so you can only target one unit with a weapon attack in a single weapon attack phase.
+The amount of damage that a regular infantry platoon can deal is based on its current number of soldiers and the type of weapon it is armed with, modified by the dice on the cluster hit table. After a successful attack, the player checks the unit's current active number of soldiers against the appropriate column on the table (see TW, p. 116); for example, a platoon with 19 survivors would use column 19 to roll on the Cluster Hit table (a platoon with only one man remaining would always roll a ``1'').
+After determining the appropriate column, the player rolls 2D6 and consults the cluster hit table to determine how many troops actually hit the target. The player then checks the number of models that hit the target against the Maximum Weapon Damage column for each platoon type on the Standard Infantry Damage Table (see page 216) to determine the actual damage dealt to the target; the player may also record this information on the Standard Infantry Record Sheet. Finally, the controlling player divides the damage into as many 2-damage groups as possible and rolls a die for that number. If there is at least 1 damage point left, roll the die separately for that hit point. If the target is a regular infantry platoon, the damage is simply dealt all at once.
+Machine Gun Platoon: An attacking machine gun platoon deals an additional 1D6 damage to regular infantry units.
+Attacks on regular infantry
+Unlike other units, infantry is usually spread out within a hex, with each soldier taking advantage of the terrain for maximum protection. This means that damage from one weapon does not magically transfer from one model to the next; that is, infantry units do not simply take damage equal to the weapon's damage value. Instead, the damage a normal infantry unit takes from a single weapon depends on the type and size of the weapon fired.
+If a non-conventional infantry unit makes a successful attack against a conventional infantry unit, determine the number of soldiers eliminated by looking at the ``Number of conventional soldiers hit'' column in the Non-Infantry Weapon Damage Table for Infantry (see page 216) and comparing it to the type and damage value of each weapon that successfully hit the target. For cluster weapon damage, use the maximum potential damage instead of rolling on the cluster hit table.
+Burst Fire Weapons: When a regular infantry platoon is hit by a burst fire weapon (labeled as Type AI on the Weapons and Equipment Table), the attacking player rolls damage based on the type of weapon used; see “Burst Fire Weapons vs. Regular Infantry Damage Table” on page 217.
+A battle armor unit equipped with a burst fire (AI) weapon that attacks a regular infantry platoon rolls the appropriate number of dice according to the Burst Fire Weapons vs. Regular Infantry Damage Table for each successful die roll on the Cluster Hit Table (see Battle Armor Attacks, page 217). Then add up the dice results for each hit. This total is the damage dealt to that unit.
+When damage is dealt, erase the squares representing the soldiers on the platoon's record sheet, one by one, from left to right, for each damage point dealt.
+Damage on Plains: Regular infantry hit by an attack while on plains (or other terrain without terrain-based hit modifiers) takes twice the normal damage. This includes damage taken from other infantry or burst-fire weapons, weapons from non-conventional infantry units, and area-of-effect (AE) weapons.
+Damage from Other Infantry Units: Damage dealt by regular infantry units to other regular infantry units is always equal to standard damage; it cannot be reduced using the Non-Infantry Weapon Damage to Infantry Table. When damage is dealt, erase one square representing the model on the platoon's record sheet from left to right for each point of damage dealt.
+Mechanized Infantry: A successful attack by a non-conventional infantry unit against regular mechanized infantry doubles the number of troops eliminated unless it is with a burst fire weapon.
+Successful attacks with regular infantry and burst fire weapons double the damage each mechanized infantry soldier can sustain before being eliminated. If such a model is not removed, that unit's record sheet always retains at least one square of armor until the model becomes disabled or dies (requiring 2 points of damage from infantry to remove).
+battle armor infantry
+battle armor attack
+When battle armor declares a weapon attack, all models in that unit use the same weapon against the same target, and their hit rolls are combined into one shot; each weapon of the same type fires at one target. Battle armor can also attack different targets for each weapon type, and the modifier is always +1. All weapon attacks against units in the same hex as the battle armor are considered to have range 1, except for antipersonnel weapons, which have range 0. Battle armor does not generate heat.
+Non-Missile Attacks: If a battle armor unit attacks with a weapon other than a missile, roll 2D6 and refer to the appropriate column of the Cluster Hit Table based on the number of models in that unit to determine how many models are hit. Units with only one model will always hit without this roll if the hit roll is successful. If each soldier's shot hits the target, the weapon deals normal damage. The hit location is determined individually for each hit. Attacks with weapons other than missiles do not record ammunition consumption.
+Missile Attack: When a Battle Armor unit launches a missile attack, first determine the number of missiles fired by multiplying the number of soldiers in the unit by the size of the launcher each model carries. Then roll 2D6 and refer to the cluster hit table (see page 116). If there is no column indicating the number of missiles fired, use the lowest column to calculate the appropriate number, up to the number of missiles fired. The hit location is determined individually for each hit. Example: If a 6-man squad battle armor unit with 9 missiles fires 54 missiles, the player rolls the 27 column twice (27x2=54).
+Attack on battle armor
+When a unit attacks a battle armor unit, the attack targets the entire unit, but individual soldiers take damage. A single member of a battle armor unit cannot be targeted for attack; the soldiers who receive damage from a successful attack are determined randomly. Also all standard modifications are used. In addition, all non-infantry units must have a +1 modifier to their attack accuracy to account for the battle armor unit's spread formation and tactics.
+For successful attacks against battle armor units, roll 1D6 for each group of damage values ​​to determine which battle armor model was hit. Each group hits a different randomly determined soldier. If the unit does not have a model matching that roll, or if the result shows a model that has already been destroyed, roll again. Excess damage from one damage group is discarded.
+Armor Value: Each soldier in a battle armor unit has a damage capacity equal to its armor value + 1 (representing the soldiers inside). A soldier in battle armor is destroyed only when it takes damage equal to its damage capacity. Even if all of the "armor" from a soldier is destroyed, leaving only the "+1" representing the soldier himself, that battle armored soldier will still operate at full capacity.
+Area Effect Weapons: Area Effect (AE) weapons always damage all models in a battle armor unit.
+Anti-Mech attack
+
+leg attack
+If an infantry unit begins its weapon attack phase in the same hex at the same height as an enemy 'Mech's legs, it can attack that 'Mech's legs instead of making a normal weapon attack. In a leg attack, infantry climbs onto the Mech's legs and places explosives in the joints, damaging the actuators.
+The basic hit value is the infantry unit's mech skill rate, modified by the number of troops currently active in that unit (see Leg Attack Table on page 221). The more troops there are, the higher the probability of success. Modify the base accuracy of infantry units as usual, applying things like target movement, current terrain, and whether the 'Mech is prone or immobilized.
+If the hit judgment is successful, the attacking player rolls in front of the corresponding "Mech Kick Parts Chart" (see page 147) and deals 4 points of damage to the selected part.
+In addition, the attacking player rolls 2D6 and consults the critical hit chart. If the result is 7 or less, that leg only takes the previously determined 4 points of damage. If one or more critical hits occur, resolve as normal (in this case, two rolls may occur on the critical hit table; one is an automatic roll if the attack's 4 damage hits the 'Mech's internal structures, and the other is an automatic roll if the leg attack is successful). A 'Mech can only be targeted by a leg attack once during that turn.
+Aim Shot: If the target unit is immobile, an infantry unit may make an aim shot (see page 110).
+Swarm attack
+If an infantry unit begins its weapon attack phase in the same hex at the same height as an enemy 'Mech, it can make a swarm attack instead of a normal weapon attack or leg attack. Swarm attacks are the most daring and dangerous attacks infantry can make against 'Mechs. A unit that makes a normal swarm attack will rush at the Mech, grab it, climb it, and then damage the MechWarrior or the top of the Mech on its next turn. Only one infantry unit can swarm a unit, and only one target can be swarmed per turn.
+The basic hit value is the infantry unit's mech skill rate, modified by the number of troops currently active in that unit (swarm attack table). The more troops there are, the higher the probability of success. Modify the base hit value of infantry units as usual, applying things like target movement, current terrain, and whether the 'Mech is prone or immobilized.
+The success of a swarm attack is determined only by whether the infantry unit is able to gain a foothold on the 'Mech. Infantry units do no damage to the 'Mech during the Weapon Attack or Physical Attack phases this turn.
+A swarming unit may not attack any other targets except against the swarmed unit or Mechanized Battle Armor carried by the swarmed unit. Also, a unit cannot be targeted by a weapon attack during a swarm attack. A unit in a swarm attack may end the swarm attack during the subsequent weapon attack phase. It is then repositioned to the target's hex and has no further effect.
+Aimed Shot: Similar to leg attacks, infantry units may make an aimed shot if the target unit is immobile.
+Stacking: Infantry units do not count toward the stacking limit for a hex while swarming a target. However, if a swarming 'Mech is destroyed in a hex that already has two enemy units, it automatically violates the stacking rules if the swarming infantry unit survives. In this case, the domino effect rule is used to randomly determine which of the two enemy units that have not swarmed will be redeployed.
+VS Mechanized Battle Armor: If the target unit is carrying friendly battle armor using the mechanized battle armor rules (see page 227), the attacking player applies an additional hit modifier by comparing the number of battle armor soldiers on that unit to the number of soldiers in the friendly unit attempting the swarm attack. See the Swarm Attack Modifiers table below; these modifiers apply in addition to all other standard modifiers.
+VS Vehicles: All standard modifiers listed above apply. In addition, the attacker receives a -2 hit modifier. This reflects the fact that climbing into a vehicle is inherently easier than climbing into a moving 'Mech.
+Repelling swarm attacks
+If an infantry unit successfully swarms a 'Mech, that 'Mech can attempt to remove the swarm unit using its arms instead of using melee attacks during the melee attack phase of the turn. The mech's player can make up to two maneuvering skill rolls (one for each arm) with a +4 modifier and the damage modifier applied to normal punch attacks. You cannot attempt this with an arm that fired a weapon during the weapon attack phase of the same turn, or with an arm equipped with a melee attack weapon (see page 146).
+A 'Mech attempting to remove a swarm unit in this manner cannot make any other melee attacks during the same turn. If you declare Death from Above or a Charged Attack during the Movement Phase, you cannot attempt to remove Swarm Infantry with your arms during the Melee Attack Phase of that turn.
+If the maneuvering skill roll is successful, the infantry unit is forced back into the hex by the 'Mech and resolves punch damage from that 'Mech. In this case, unlike normal infantry attacks with non-infantry weapons, they take all the standard damage.
+If the maneuvering skill roll fails, you must take punch damage from the corresponding arm because you are dealing damage to yourself trying to eliminate the infantry (instead of falling down as normal). The infantry remains attached.
+Roll 1D6 and refer to the front of the "Mech Punch Parts Chart" to determine the part of the damage. If you make two attempts to remove infantry, one may succeed and the other may fail. If a player declares that his 'Mech will make two attempts, the player must resolve both attempts, even if the first attempt succeeds (this could result in the first attempt succeeding and the second attempt failing, damaging the 'Mech). During the movement phase of the next turn, infantry units that do not fall to the ground move with their 'Mechs.
+A Mech with jumping ability can attempt to throw off the attacker during the movement phase. If the 'Mech makes a jump, the controlling player makes a +4 piloting skill roll upon landing (cumulative with any other piloting skill rolls required for the jump). If the roll is successful, the infantry unit falls into the hex where the 'Mech landed. The infantry unit cannot move or fire for the remainder of the turn, and each soldier takes 1 damage for each jump movement point used by the 'Mech in that phase. This damage is standard damage to infantry units, just like an attack from infantry. If the maneuvering skill roll to throw off the infantry fails, the infantry remains and the 'Mech does not fall.
+Tumble/Vertical Prone: If a swarmed 'Mech falls, infantry units fall off the 'Mech into its hex during a swarm attack. Like infantry knocked down by a jumping 'Mech, that infantry unit cannot move or fire for the rest of the turn. It also deals one hit to infantry units for 2D6 damage points, the same standard damage as an attack from infantry. A 'Mech can perform a vertical prone position (much more powerful than a normal prone position) to throw off an attacker, but this requires a successful Maneuver skill roll. If the roll fails, the 'Mech goes prone but cannot shake off the infantry. If this roll is successful, the infantry falls and takes the same damage as a falling 'Mech, as described above. The prone 'Mech also takes the same damage as if it were accidentally dropped, and the player must make an additional piloting skill roll to avoid taking damage to the pilot. If a fallen infantry unit violates the stacking limit for that hex, a domino effect occurs. Additionally, infantry units whose terrain is prohibited from entering are immediately destroyed.
+Water: If a swarmed 'Mech enters water with a depth of 2 or more, or goes prone in water with a depth of 1 or more, infantry units in the swarm are destroyed unless they have UMU MP. Similarly, if a Swarm medium infantry unit without a UMU is knocked off a 'Mech in a water hex with a water depth of 1 or more, it is immediately destroyed.
+
+Mechanized Battle Armor: Friendly battle armor units can board units under swarm attack to repel attacking enemy infantry. The battle armor unit must make a standard swarm attack for boarding, and must make all appropriate modifications. This includes the Swarm Attack Modifier's modifiers for the number of active enemy soldiers swarming a friendly transport unit and the number of active friendly battle armor soldiers attempting to board it; this modifier is applied as a negative number to the number of targets. For example, if 21 enemy regular infantry swarm a 'Mech and four friendly battle armor units attempt to board it to prevent a swarm attack, a -3 modifier (+3 in the table turned into a negative modifier) ​​is applied to the target number in addition to all standard modifiers. If this attack is successful, the mechanized battle armor can attack enemy infantry directly during the weapon attack phase of the next turn, ignoring all target movement and terrain modifiers.
+Vehicles: During the movement phase, vehicles under swarm attack can drive erratically to repel swarm units. The vehicle must be capable of moving at full speed; it is considered to be moving at full speed for the turn, but only cruise MP can be expended during the movement phase. All driving skill rolls receive a +1 modifier while the vehicle is driving erratically. At the end of the vehicle's movement, the player makes a driving skill roll with a +4 modifier (this includes the +1 modifier mentioned above); if the vehicle is using VTOL MP, this modifier becomes +2. If this roll is successful, the swarm infantry is knocked down by a jumping 'Mech.

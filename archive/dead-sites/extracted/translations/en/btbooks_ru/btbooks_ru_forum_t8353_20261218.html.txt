@@ -1,0 +1,318 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8353_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Лазерные платформы
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8353
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 15892 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8353
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8353_20261218.html
+TITLE: Battletech Library Conference • View topic - Laser Platforms
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Laser platforms
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 14
+• Page 1 of 1
+Reply with a quote
+Laser platforms
+acefalcon » 09 Sep 2026, 09:40
+In the discussion, the topic came up that energy weapons larger than a small laser in a BT cannot be placed on the chassis of a field gun (a small laser, after being modified with a file, becomes a heavy infantry support laser). Well, what minimum platform can it be plugged into?
+For a standard medium laser, this is the ML Carrier - a seven-ton support vehicle with half a ton of commercial armor. Maximum speed 32 km/h, nominal price 69 with kopecks of thousands of Comstar checks. There is no fire control system.
+Code: Select all
+ML Carrier
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: C/X-X-X-B
+Earliest Tech Date: 2290 (Age of War)
+Cost: 69,134 C-bills
+Weight: 8 tons
+BV: 54
+Movement: 2/3 (Wheeled)
+Engine: ICE
+Internal: 4
+Armor: 11 (BAR 7 Armor)
+Internal Armor
+--------------------------
+Front 1 8
+Right 1
+Left       1       1
+Rear       1       1
+Weapons       Loc
+-------------------
+Medium Laser FR
+For a standard large laser, you already need a carrier of 19 tons. The same half a ton of commercial armor, still no fire control system. The maximum speed is 21 km/h, the nominal price is about 158 ​​thousand Comstar checks. A normal light tank is already much more profitable.
+Code: Select all
+LL Carrier
+Support Vehicle
+Base Tech Level: Standard (IS)
+Tech Rating: C/X-X-X-B
+Earliest Tech Date: 2306 (Age of War)
+Cost: 157,995 C-bills
+Weight: 19 tons
+BV: 95
+Movement: 1/2 (Wheeled)
+Engine: ICE
+Internal: 8
+Armor: 11 (BAR 7 Armor)
+Internal Armor
+--------------------------
+Front 2 8
+Right 2 1
+Left       2       1
+Rear       2       1
+Weapons      Location
+------------------
+Large Laser FR
+The transition to clantech and chemical lasers gives a five-ton cart like this with a maximum speed of 54 km/h. The nominal price is 91 thousand Comstar checks (122 thousand including ammunition).
+Code: Select all
+ChML Carrier
+Support Vehicle
+Base Tech Level: Standard (Clan)
+Tech Rating: E/X-X-X-E
+Earliest Tech Date: 3059 (Clan Invasion)
+Cost: 121,885 C-bills
+Source:
+Weight: 5 tons
+BV: 66
+Movement: 3/5 (Wheeled)
+Engine: ICE
+Internal: 8
+Armor: 11 (BAR 7 Armor)
+Internal Armor
+--------------------------
+Front 2 8
+Right 2 1
+Left       2       1
+Rear       2       1
+Weapons              Loc
+----------------------------
+Medium Chemical Laser FR
+Ammo                    Loc  Shots
+----------------------------------------
+Medium Chemical Laser Ammo BD 30
+And all this is disposable crap, which will be dismantled from the flank in 10 seconds by an infantry squad with conventional machine guns. Moreover, without a fire control system, that is, the accuracy of your own shooting is lower.
+Overall, this is a bad idea. The best weapon for a guntruck or technical vehicle is rockets.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Little Scorpio » 09 Sep 2026, 10:37
+acefalcon wrote: The best weapon for a guntruck or technical vehicle is rockets
+
+I would even clarify that the rocket launchers are Rocket Launchers. This is how it generally appears in readouts and record sheet collections: an improvised combat vehicle a.k.a. technical equipment/guntruck is still no different in survivability, i.e. should be able to land one good hit. After which it can be written off as an expense, it has a chance to roll away, because the enemy is already almost uninteresting.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+Man-Kalash » 09 Sep 2026, 10:45
+Is LRM's "Locust" a good guntruck? (with his exorbitant booking)
+Kalash Man
+Reader
+Messages: 274
+Registered: 18 Dec 2020, 13:42
+From: Far East
+Thanked(s): 88 times.
+Thanked: 72 times.
+Return to top
+Reply with a quote
+alex56 » Sep 09, 2026, 11:39 am
+It seems that the Davions have “trailers”; wouldn’t they be easier for mounting various lasers on them?
+“What can you offer a generation that grew up learning that rain is poisonous and sex is deadly?”
+alex56
+Encyclopedist
+Messages: 1512
+Registered: 13 Aug 2010, 09:30
+Thanks (a): 1393 times.
+Thanked: 265 times.
+Awards: 1
+Return to top
+Reply with a quote
+Little Scorpio » 09 Sep 2026, 12:43
+alex56, they all have trailers. But the question is what lasers and why do you want to mount them on the trailer.
+A trailer is basically a stationary firing point that you drag from place to place in tow. It can, of course, shoot on the move while towing, adding firepower to the towing tank, but that’s how it goes.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+Imryk » 09 Sep 2026, 13:45
+Um and Savannah Master?
+Imryk
+Beginner
+Messages: 136
+Registered: 07 Feb 2024, 01:44
+From: Nizhny Novgorod region, Volodarsk
+Thanked (a): 230 times.
+Thanked: 116 times.
+Return to top
+Reply with a quote
+acefalcon » 09 Sep 2026, 14:35
+Little Scorpio
+BT-NURS (rocket launchers) do not fire overhead according to normal rules. Therefore, a cart with an LRM launcher makes sense - it can fire from cover without exposing itself.
+Imryk
+And the Savannah Master is an example of a real tank with a medium laser. But with a scarce thermonuclear engine of a rare rating. Moreover, which is typical, at face value it is only one and a half times more expensive than a practically defenseless and slow cart with a medium laser, which in theory could become a kind of “laser self-propelled weapon.”
+The conclusion from this is generally simple. There is no particular point in being petty in such matters. For thirty thousand Comstar money, you get a vehicle with completely different combat capabilities.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Re:
+» 09 Sep 2026, 14:52
+acefalcon wrote: Little Scorpio
+
+BT-NURS (rocket launchers) do not fire overhead according to normal rules. Therefore, a cart with an LRM launcher makes sense - it can fire from cover without exposing itself.
+Imryk
+And the Savannah Master is an example of a real tank with a medium laser. But with a scarce thermonuclear engine of a rare rating. Moreover, which is typical, at face value it is only one and a half times more expensive than a practically defenseless and slow cart with a medium laser, which in theory could become a kind of “laser self-propelled weapon.”
+The conclusion from this is generally simple. There is no particular point in being petty in such matters. For thirty thousand Comstar money, you get a vehicle with completely different combat capabilities.
+In general, if you have chemical lasers, you can do without reactors
+A 5 ton vehicle on tracks with a diesel engine or fuel cells (25 Fuel Cells) and a speed of 5/8 allows you to haul a ton of armor + 2 tons of payload
+medium chemical laser + bk - 58,625 C-bills
+4 rocket launchers 10 - 90,125 C-bills
+2 rocket launchers 15 - 90,125 C-bills
+and emnip fuel cells are quite a common thing for trucks
+Last edited by Imryk on 09 Sep 2026, 15:11, edited 2 times in total.
+Imryk
+Beginner
+Messages: 136
+Registered: 07 Feb 2024, 01:44
+From: Nizhny Novgorod region, Volodarsk
+Thanked (a): 230 times.
+Thanked: 116 times.
+Return to top
+Reply with a quote
+Re: Re:
+acefalcon » Sep 09, 2026 3:04 pm
+Imryk wrote:
+In general, if you have chemical lasers, you can do without reactors
+A 5 ton vehicle on tracks with fuel cells (25 Fuel Cells) and a speed of 5/8 allows you to haul a ton of armor + 2 tons of payload
+medium chemical laser + bk - 58,625 C-bills
+4 rocket launchers 10 - 90,125 C-bills
+2 rocket launchers 15 - 90,125 C-bills
+and emnip fuel cells are quite a common thing for trucks
+Well yes. But you get a full-fledged five-ton battalion commander with a loaded cost of 142 thousand. And I have a support vehicle on a civilian chassis for 122 thousand. Which again confirms: there is no need to be petty and save on matches
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Re: Re:
+» 09 Sep 2026, 15:16
+acefalcon wrote:
+Imryk wrote:
+In general, if you have chemical lasers, you can do without reactors
+A 5 ton vehicle on tracks with fuel cells (25 Fuel Cells) and a speed of 5/8 allows you to haul a ton of armor + 2 tons of payload
+medium chemical laser + bk - 58,625 C-bills
+4 rocket launchers 10 - 90,125 C-bills
+2 rocket launchers 15 - 90,125 C-bills
+and emnip fuel cells are quite a common thing for trucks
+Well yes. But you get a full-fledged five-ton battalion commander with a loaded cost of 142 thousand. And I have a support vehicle on a civilian chassis for 122 thousand. Which again confirms: there is no need to be petty and save on matches
+you can go even further and take a 13/20 hover with a conventional engine
+payload 1.5 tons + ton armor
+fit either 3 RL for 83,417 C-bills
+or the slightly more versatile RL10 + machine gun (2 if clan) and half a ton of ammunition for 56,467 C-bills
+Imryk
+Beginner
+Messages: 136
+Registered: 07 Feb 2024, 01:44
+From: Nizhny Novgorod region, Volodarsk
+Thanked (a): 230 times.
+Thanked: 116 times.
+Return to top
+Reply with a quote
+Fulcrum » 09 Sep 2026, 15:34
+It's funny that even the mechanized hover infantry looks more representative against the background of all this. For equal tonnage, it is much faster and more durable, and in terms of firepower it cannot be said that it is much worse.
+Added after 5 minutes 28 seconds:
+
+With fusion it turns out much better. To the medak we add a small, a tower and a bucket of movement points for only 15 thousand - you can confidently destroy enemy light armored personnel carriers, and even drive and pin scorpions in a crowd:
+Code: Select all
+New Tank
+Base Tech Level: Introductory (IS)
+Tech Rating: D/X-X-X-D
+Weight: 5 tons
+BV: 134
+Cost: 86,188 C-bills
+Movement: 5/8 (Tracked)
+Engine: 25 Fusion
+Internal: 5
+Armor: 16 (Standard)
+Internal Armor
+Front 1 5
+Right 1 3
+Left 1 3
+Rear 1 3
+Turret 1 2
+Weapons Loc Heat
+Medium Laser TU 3
+Small Laser TU 1
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Re:
+by alex56 » Sep 09, 2026, 05:41 pm
+Little Scorpio wrote: alex56, everyone has trailers. But the question is what lasers and why do you want to mount them on the trailer.
+A trailer is basically a stationary firing point that you drag from place to place

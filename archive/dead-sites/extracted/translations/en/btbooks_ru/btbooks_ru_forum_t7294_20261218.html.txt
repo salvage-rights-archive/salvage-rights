@@ -1,0 +1,250 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7294_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Lightbringer
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7294
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (11889 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7294
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7294_20261218.html
+TITLE: Battletech Library Conference • View topic - Lightbringer
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Lightbringer
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 7
+• Page 1 of 1
+Reply with a quote
+Lightbringer
+Strange_novice » 06 Feb 2022, 03:45
+Good afternoon ladies and gentlemen! The advanced development department of Strange Industries is with you again. Today we will present to your strict judgment our new creation - the command vehicle for the heavy and siege lens "Bringing Light". The name may seem overly pretentious to some, but the manufacturer guarantees that our development brings a huge amount of light and warmth into the ranks of the enemy, starting from the longest distances. At the same time, as expected, when approaching the source, the radiation concentration only increases. However, let's not get ahead of ourselves. We recently announced the release of the Sledgehammer siege machine, whose task was to inflict maximum damage on the enemy from a long distance while maintaining acceptable survivability and a low price. This specimen from our manufacturer cannot match such damage characteristics, but it is a typical representative of the glorious cohort of “zombie mechs” and can operate in isolation from supplies. At the same time, the range of hitting targets even increased slightly, but the price remained at the same level. We believe that our new product will primarily be of interest to mercenary units due to its low cost, survivability and widespread use of standard components in the design. Let's not hide that this development was inspired by "Awesome" fur. In turn, we did not spoil what already works well (survivability, sniper qualities, the ability to operate without supply), but at the same time we increased protection and added an impressive battery of weapons for close combat, paying for this only with a slightly increased weight and cost. Let’s not drag out the preface, as they say: it’s better to see with your own eyes once than to read an advertising brochure a hundred times. So, welcome!
+Lightbringer LGB-01T
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced 3068-3079
+Standard 3080+
+Tech Rating: E/X-X-E-D
+Weight: 100 tons
+BV: 2.183
+Cost: 11,186,000 C-bills
+Movement: 3/5
+Engine: 300 Fusion
+Double Heat Sinks: 23 [46]
+Cockpit: Small Cockpit
+Gyro: Standard Gyro
+Internal: 152
+Armor: 288/307
+Internal Armor
+Head 3 9
+Center Torso 31 41
+Center Torso (rear) 10
+Right Torso 21 32
+Right Torso (rear) 8
+Left Torso 21 32
+Left Torso (rear) 8
+Right Arm 17 34
+Left Arm 17 34
+Right Leg 21 40
+Left Leg 21 40
+Weapons Loc Heat
+ER PPC RA 15
+ER PPC RT 15
+ER PPC LT 15
+ER Medium Laser LA 5
+ER Medium Laser LL 5
+ER Medium Laser LL 5
+ER Medium Laser RL 5
+ER Medium Laser RL 5
+ER Medium Laser RA 5
+Medium Pulse Laser HD 4
+Medium Pulse Laser CT 4
+Medium Pulse Laser CT 4
+Medium Pulse Laser HD 4
+
+The hundred-ton vehicle is assembled on a standard structure and accelerates to 54 km/h with a standard 300-rated engine. Protection is provided by 18 tons of standard armor, distributed with an emphasis on the front locations. The legs and center of the torso will withstand a double impact from an AS-20 projectile, and the torso and arms will reflect a hit from two gauss cannon blanks or two hits from a large heavy clan laser. The machine's arms are not equipped with elbow and wrist actuators and can be turned backwards, so an overly presumptuous "backbiter" risks receiving enough damage to require a pilot test. The only weight-saving design element is the reduced cockpit. We have been reproached more than once for excessive Lyran patriotism, but we still believe that a 100-ton siege engine in itself is a more than stable platform and the presence of a reduced-size cabin cannot cause serious problems for an experienced driver. These design solutions allowed us to reserve 48 tons, almost half the weight, for armament and additional cooling of our combat vehicle. Let's see how our Advanced Development Department puts this impressive potential to use!
+The basis of the weapon design is made up of three extended-range proton emitters, distributed between the right arm and the torso. Cooling this arsenal of long-distance goodness is handled by 23 dual coolers (12 are located in the engine, and the rest are located in both arms and torso). This makes it possible to overcome the “ancestral” curse of all real awesomes and not overheat when shooting from a step. To protect the combat vehicle at medium distances, 6 medium extended-range lasers have been added to the design (2 in each leg and 1 in each hand), and when facing the enemy at point-blank range, 4 medium pulsating lasers located in the head and central torso locations can be connected to the case. This distribution allows us to continue shelling the enemy even with the most severe damage.
+How can we fight with this? Everything is very simple and fully corresponds to the stated concept. The commander’s job is to survey the battlefield and provide support to the entrusted unit. Already from 690 meters we can use 3 proton emitters with increased range. By the way, this will allow us to avoid enemy return fire from gauss cannons and rocket launchers while carefully maintaining the firing distance. When approaching 360 meters, we can combine a salvo of six extended-range medium lasers and one proton gun and again not get too hot from a step, and when firing at point-blank range, we can leave the proton guns alone and give the enemy an impressive energy kick from 6 extended-range medium lasers and 4 medium pulsating lasers. At the same time, we not only do not heat up, but even cool down a little.
+Does our development have other design options? Yes, there is a second modification, but we believe that it will not gain as much popularity as the main model. This option sacrifices three medium pulse lasers and slightly redistributes the battery of 6 medium extended range lasers in order to install three jump engines in the legs and central torso. The development department believes that this vehicle should coordinate on the battlefield, provide support, press with fire and armor in a decisive offensive and cover the retreat in the end. And galloping over mountains and valleys is the lot of lighter and more maneuverable combat vehicles. Nevertheless, we are ready, upon request, to provide the customer with this version of “The Bringer of Light”:
+Lightbringer LGB-02T
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced 3068-3079
+Standard 3080+
+Tech Rating: E/X-X-E-D
+Weight: 100 tons
+BV: 2,349
+Cost: 11,186,000 C-bills
+
+Movement: 3/5/3
+Engine: 300 Fusion
+Double Heat Sinks: 23 [46]
+Cockpit: Small Cockpit
+Gyro: Standard Gyro
+Internal: 152
+Armor: 288/307
+Internal Armor
+Head 3 9
+Center Torso 31 41
+Center Torso (rear) 10
+Right Torso 21 32
+Right Torso (rear) 8
+Left Torso 21 32
+Left Torso (rear) 8
+Right Arm 17 34
+Left Arm 17 34
+Right Leg 21 40
+Left Leg 21 40
+Weapons Loc Heat
+ER PPC RA 15
+ER PPC RT 15
+ER PPC LT 15
+ER Medium Laser RA 5
+ER Medium Laser LA 5
+ER Medium Laser RL 5
+ER Medium Laser HD 5
+ER Medium Laser HD 5
+ER Medium Laser LL 5
+Medium Pulse Laser CT 4
+As you can see, the increased maneuverability came at the cost of a significant reduction in the density of fire at close range.
+One way or another, this combat vehicle is distinguished by its low price, high survivability and good firepower at any distance. We are sure that we will see impressive battles with her participation again and again. Buy our products and stay with us!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Terlog » 06 Feb 2022, 03:54
+Support mech SM-15m "Lightbringer"
+Terlog
+Well-read
+Messages: 344
+Registered: 07 Jun 2010, 23:22
+Thanked (a): 59 times.
+Thanked: 230 times.
+Return to top
+Reply with a quote
+Strange_novice » 06 Feb 2022, 04:09
+Buy ours, it's much better
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » 06 Feb 2022, 22:40
+I think the letter T in the name didn’t just happen? A kind of weighted Penetrator, EVPOCHA.
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strange_novice » 07 Feb 2022, 01:00
+Of course Type-1, Type-2, and so on...
+Added after 3 minutes 21 seconds:
+Re:
+DELmar wrote: A kind of weighted Penetrator, EVPOCHYA.
+The penetrator must move forward. And here you can deal 30 damage from a long distance. If you want, be patient, if you want, run forward. At medium level, 40 damage will be thrown at you, and at close range it will be 54. Spinogryz risks getting 20 without penalty. The downside is not enough armor, a smaller cockpit and weapons in the legs. But which of us is ideal?
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » 07 Feb 2022, 14:00
+Strange_novice
+I took the conversation on a slightly different plane. The fur should be marked LBG, and under the spoiler we have LGB numbers, and, accordingly, the anal penetrator flew to the same steppe.
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strange_novice » 07 Feb 2022, 14:12
+I'm a designer, that's how I see it
+Seriously, the mech is designed to be a long-lasting pain in the ass of the enemy at any range. The model index seems to hint.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+
+Thanked: 1112 times.
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 7
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

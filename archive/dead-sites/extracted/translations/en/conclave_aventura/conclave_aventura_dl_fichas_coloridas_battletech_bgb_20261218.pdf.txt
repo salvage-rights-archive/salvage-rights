@@ -1,0 +1,41 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_dl_fichas_coloridas_battletech_bgb_20261218.pdf
+Title: Fichas_Coloridas_-_battletech_BGB.pdf
+Source URL: http://www.mediafire.com/file/joornzw59t8u1e4/Fichas_Coloridas_-_battletech_BGB.pdf/file
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (1295 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://www.mediafire.com/file/joornzw59t8u1e4/Fichas_Coloridas_-_battletech_BGB.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_fichas_coloridas_battletech_bgb_20261218.pdf
+TITLE: Fichas_Coloridas_-_battletech_BGB.pdf
+PDF for printing A4 sheets edited by Erivaldo Fernandes. (Erivas)
+1 LRM 15 RT 1/Msl 7 14 21
+1 LRM 15 RT 1/Msl 7 14 21
+2 Medium Laser LT 5 3 6 9
+1 Medium Laser LT 5 3 6 9
+1 Medium Laser LT 5 3 6 9
+Ammo Type Shots
+LRM 15 16
+LRM 15 16
+1 PPC HD 10 (DE) 8 12 10
+1 PPC HD 10 (DE) 8
+1 PPC HD 10 (DE) 8 12 10
+1 Smal Laser RT 3 (DE) 1
+                                      12 10
+                                      2 3
+1 LRM 15 RT 1/Msl 7 14 21
+1 SRM 2 RT 2/Msl 3 6 9
+3 Medium Laser LT 5 3 6 9
+1 Large Laser RA 8 5 10 15
+2 Machine Gun LA 2 1 2 3
+Ammo Type Shots
+LRM 15 16
+SMR2 50
+Machine Gun 200
+1 Medium Laser RA 5 (DE) 3 6 9
+1 Small Laser RA 3 (DE) 1 2 3
+1 Medium Laser LA 5 (DE) 3 6 9
+1 Small Laser LA 3 (DE) 1 2 3

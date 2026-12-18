@@ -1,0 +1,589 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p224_20261218.html
+Title: カオス・キャンペーン：傭兵
+Source URL: https://w.atwiki.jp/battletech/pages/224.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 12811 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/224.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p224_20261218.html
+TITLE: Chaos Campaign: Mercenary
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+Chaos Campaign: Mercenary
+Battletech Japanese Rules @ Wiki
+Chaos Campaign: Mercenary
+Last updated: April 2, 2025 21:28
+battletech
+-
+view
+Can only be edited by administrator
+Chaos Campaign: Mercenary
+Welcome to the life of a mercenary! You know how to fly a 'Mech, and you can occasionally hit a target. Now is the time to work outside and earn money. In Chaos Campaign: Mercenaries, you start as a new mercenary commander. Find contracts, complete missions, earn rewards and succeed. Or he may become a member of the ``Stolen Ones.''
+The system begins with each player creating their own mercenary force. Once each player is ready to take action, a contract is required. Contracts are mini (or non-mini) campaigns that decide where you fight and why you fight. The contract also determines how you will be compensated. Contracts are often for pairs of players, with one contract for each side, and each player can separately negotiate the various salary, support, and other rights terms of their contract. After all players have negotiated their contracts, the tracks on which they will play their contracts are listed. A track is an individual mission or battle. These are usually single sessions of playing Battletech, with enemy forces to defeat and objectives to complete. There may also be complex factors such as weather or bad information. Successful missions reward you with bonuses, reputation gains, salvage, and the potential to reduce losses for your troops. If you fail, your reputation will suffer and you will have a hard time maintaining the weapons you command. Between trucks, Chaos Campaign repairs, replaces, expands, trains, and otherwise maintains combat troops. One contract may have multiple tracks, and when the contract ends, you will be looking for a new contract.
+Chaos Campaign: Mercenary
+become a mercenary
+skill
+battlefield support
+military funds
+scale
+play chaos campaign
+time between tracks
+Repair, purchase, salvage, and other costs
+unit training
+formation training
+Time in the Hinterlands
+January 3151-March 3151
+April 3151-June 3151
+July 3151-September 3151
+become a mercenary
+Welcome to the ranks of mercenaries. You have recently chosen to lead your own mercenary force. He probably worked for other mercenaries, but left to become a commander himself. Or perhaps he has finished his mission in the Succession Royal Family's army and is looking to use his skills to make money. Or maybe they're running away from a pirate life, or a clan life. A mercenary's background can be chosen from one of the following, which determines the choice of starting 'Mech.
+The Master Unit List (www.masterunitlist.info) has a complete list of units available for each faction in each era. This online tool allows players to choose from more options than we can list here.
+You start Chaos Campaign: Mercenary with 3,000 Battle Value (BV), which you can spend on one or two 'Mechs. At this time, you can choose your favorite mech or variant from your existing box set or force pack. You must have one 'Mech, and you can have two. Cannot exceed 3000BV.
+skill
+Each 'Mech starts with Gunnery 4 and Maneuvering 5, but can receive two Skill Advances to improve (decrease) their skills. At this point, you cannot apply skill advance more than once to a single skill. You can reduce your Gunnery and Maneuvering by 1 each, or you can reduce your Gunnery by 1 and your allies' Gunnery by 1.
+battlefield support
+Battlefield support rules add air support, artillery support, and other non-Mech military hardware. The BattleMech Manual contains initial rules for battlefield support, and the new Mercenary box set updates and expands on these rules. If you are using rules from old BattleMech manuals, double the BSP costs listed in those rulebooks. No modifications are required when using the updated costs of the Mercenary Box Set.
+In addition to 'Mechs, you also have battlefield support forces. You receive 32 Battlefield Support Points (BSP) on each track. Also, unused BV out of 3,000 BV will be converted to BSP at a rate of 20 BV = 1 BSP (rounded down). Scale 1 can convert up to 640BV to +32BSP (see scale below). This is calculated for each track. Compare the forces you bring with you to the BV limit of 3,000 BV and receive the remaining unused BV in that truck converted to BSP. Note that the terms "battlefield" and "support" are used in different ways in these rules. However, only when the two are used together (i.e., ``Battlefield Support'') is this rule based on the rules written earlier in the book.
+If you do not wish to use Battlefield Support, see Company Options (p. 36).
+military funds
+Your Company starts with a war chest of 3,000 Support Points (SP). This military fund is used to maintain troops and add new forces (see ``Time Between Tracks'' on page 29). Also, reputation starts from 1. Congratulations, you're a mercenary commander. It's time to get a job.
+scale
+As you progress through a mercenary campaign, your command unit may grow to the size of a company or larger (see ``Changing Size'' on page 31). Manage this as a unit scale. The initial scale is 1.
+
+Note that when adding or subtracting your units on each track, scale 1 is capped at 3,000 BV. To use more units (more BV) on a track, you need to increase the scale. Even without increasing scale, it can be useful to select appropriate units based on track objectives, or to add reserve units so that you can commit your full strength on the next track even if you suffer losses in battle.
+play chaos campaign
+time between tracks
+What happens between the tracks is just as important to the campaign as the games played during the tracks. In the time between tracks, players can use SP to augment personnel, repair, rearm, and purchase new equipment. SP cannot be consumed during truck gameplay.
+When consuming SP between trucks, be aware of your current contract status. Mercenary units may need time and money to find new contracts.
+Repair, purchase, salvage, and other costs
+Support Points can be used directly for repairs or the purchase of new units and personnel, as shown in the SP Activity Cost Table on page 30.
+Repair: The cost of repairing a unit is determined by the severity of the damage being repaired. Least severe and least expensive if the unit is damaged only to its armor. If it has suffered internal structural damage or critical hits, it will be at the next repair level. It is more serious if it has reached a failure state, and the highest repair level is if it has been destroyed (not truly destroyed, see right). Pay only for the most serious necessary repairs.
+If necessary, units can only repair armor to save SP. In this case, internal structural damage will not be repaired, nor will critical effects be repaired.
+Repair Time: Multiple trucks in the same month may limit available repair options or result in some repaired units having to miss the next truck. If a unit repairs an internal structure or heals a wound on a MechWarrior, it cannot be used on the next track.
+OmniMech Configuration: The OmniMech can switch between different configurations between tracks.
+Purchased Units: The mission briefing will tell you which units are available for purchase, if any. Newly purchased units come with all ammunition. Note that players are limited to the scale allowed for their strength on each track. For scale 1, the limit is still 3,000 BV. Players can collect more units, but each truck is limited to 3,000 BV of scale 1.
+unit training
+Unit members who participated in the previous contract can improve their gunnery or maneuvering skills by paying support point costs on the skill improvement table between contracts.
+Unit members who did not participate in the previous contract can also improve their skills, but in that case they will need SP equal to twice the cost listed in the table. You can only improve one skill at a time between contracts. For example, a MechWarrior can increase either his artillery skill or his piloting skill by one level, but he cannot increase either skill by more than two levels between tracks, and he cannot increase both skills by one level.
+Special Pilot Abilities: Players can purchase special pilot abilities depicted on MechWarrior cards included in Mercenary Box Sets or Force Packs. If you purchase it, you cannot increase the MechWarrior's artillery or maneuvering skills at the same time. Mechwarriors receiving special pilot abilities must participate in a previous contract. A MechWarrior can only have one special pilot ability with a total SPA cost of 2 or less until he reaches Veteran Experience Points (average of Piloting and Gunnery skills rounded down to 3). Veteran pilots can have one or two special pilot abilities with a total SPA cost of 4 or less. If a MechWarrior reaches heroic experience (average of piloting and gunnery skills rounded down to 1 or less), he can have up to 3 special pilot abilities with a total SPA cost of 6 or less. Special pilot abilities that can be used multiple times with an additional SPA cost, such as Lucky SPA, count as one special pilot ability with an SPA cost equal to the number of uses.
+formation training
+Troops can spend months without trucks conducting coordination training. A unit can train in formation tactics if it meets the formation requirements and pays the SP activity costs required for training; in this case, the unit becomes a formation and benefits from that formation. This can also be used to change the formation type of an existing formation.
+Formation rules can be found in the Clan Invasion Box Set (Strength Building, see pages 16-23) or Campaign Operations (Formation Building, see pages 56-68). In this ruleset, each player must choose one organization type from Inner Sphere (Lance), Clan (Star), or ComStar (Level II) and train a formation for that number of units. The exception is that a player may only have one overstrength or understrength formation. For example, the Inner Sphere's troop composition requires 4 'Mechs per lance. A player can have 3 Lances and 4 Lances, but not 2 3 Lances, or 3 Lances and 5 Lances. Players are not required to put an entire Lance on the track, but if fewer than three units are put into a formation during gameplay (either not all units are put in, a unit is destroyed during combat, or a combination thereof), the formation's benefits are lost.
+Time in the Hinterlands
+The Hinterlands is a new setting in the world of Battletech. Campaigns in the Hinterlands generally don't care much about time, at least as long as they align with the canon timeline, for the sake of simplicity and fun. Hotspots and backgrounds fit into the Hinterlands' time frame of existence, but there's no need to stop a campaign just because it's "out of time", as the campaign fits into the Hinterlands' currently short-lived lifespan.
+However, if you want to add more of the canon timeline and its possible effects to your Hinterlands campaign, this section provides a simple timeline and possible effects for mercenaries and hotspots at various points along the timeline.
+Since most contracts are 3 months long, the timeline places events and effects within their markers so you can roughly see how far into the timeline the campaign is.
+January 3151-March 3151
+The first clashes in the Hinterlands began in January. Because I learned that all the Tumans of Clan Jade Falcon had left. There are no new interstellar nations in the Hinterlands. Clan Hell's Horse begins its march on Terra in Operation Stampede. The Brewers invade the Hinterlands.
+Available hotspots: None.
+April 3151-June 3151
+Vesper marches form in Melisia (technically by late March). For some time, most of the Hinterlands were unaware that the battle on Terra had ended with Clan Wolf's victory. Clan Jadefalcon is virtually destroyed, and their Tuman never return to the Hinterlands. Those left in the Hinterlands have no choice but to survive on their own.
+Kandersteg was originally the region's main mercenary employment center, primarily for recruiting mercenaries for the Lyran Republic and defending it against the Clans.
+Almotasen becomes a place where desperate people from the former occupied territories seek protection. Some pirates find it profitable to start a protectionist trade; they refrain from raiding your systems or businesses in return for receiving tribute. Pirates are beginning to look for larger targets further away from Almotasen.
+Gy Chistu leads a group of Jade Falcons into battle for Blair Atholl.
+The Republic of Lyra captures Guatavita, Poveda, and Westersted.
+Available hotspots: Piracy, Esteros, Mkuranga, Toland
+July 3151-September 3151
+The Aliina Commercial Federation is established through a battle in Aliina. Expanded to Waldorf and Twicross.
+
+The Tamaran Accord is formed in Arcturus and expands to Blue Diamond, Kelenfold, and Borghese.
+Kell Hound acquires Santana and Ark Royal.
+Gy Chistu becomes Khan of Clan Jade Falcon in Sudeten. They expanded to Grouse and Dompere.
+Vesper March expands to Chapultepec, Machida, Clermont, and Annunziata.
+The Republic of Lyra recaptured Horneburg in July and Cameron in August.
+Available hotspots: Chahar, Esteros, Krievchi, Mississauga, Mkuranga, Mogyorod, Toland
+Wiki search for "Chaos Campaign: Mercenary"
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary

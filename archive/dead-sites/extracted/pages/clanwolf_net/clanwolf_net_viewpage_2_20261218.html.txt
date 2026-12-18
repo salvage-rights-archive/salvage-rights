@@ -1,0 +1,214 @@
+SOURCE: https://www.clanwolf.net/viewpage.php?page_id=2
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_viewpage_2_20261218.html
+TITLE: Kampfsprache - ClanWolf Netzwerk
+
+| |
+01 Wir sind der Clan des Gründers!
+02 Wir leben nach der Vision Kerenskys!
+03 Wir existieren, um nach Terra zurück zu kehren!
+R8 CW greift Blair Atholl (CJF) an
+R8 CJF greift Romulus (CW) an
+R8 Romulus gehört jetzt CJF
+|
+|
+| |     |
+|
+|
+|
+|
+|
+|
+0 1 2 3 4 5 6 7 8 (*W6)
+0 1 2 3 (*W10)
+|
+|
+Meldric
+22.10.2026 08:53:19
+2W6(7)+0W10(0)=7
+Wurfliste
+|
+|
+PhoenixCon
+Rekrutierung
+Anforderungen
+Bewerbung
+Signaturen
+-----------------------
+Rituale
+Ritualablauf
+-----------------------
+Erinnerung
+Blutrecht
+Doktrin
+Touman
+Masterkodax
+Kodax
+-----------------------
+Avatar
+Dokumente
+Geschichte der IS
+Die Clans
+-----------------------
+Clan Wolf
+Clan-Sprache
+Clan-Militär
+Ränge
+Training planen
+-----------------------
+Training / Zeiten
+Kampfsprache
+Trainingsmodule
+Taktische Karten
+Operationsplanung
+Online Mechlab
+Forenbereich
+Do not show forum in menu
+Do not show forum in menu
+Do not show dice results in menu
+|
+|
+|
+|
+Frame an  /  aus ( Stats )
+Fenster öffnen
+|
+|
+●   Ulric
+|
+|
+|
+C3
+S1 / R8 [~-752h]
+- CW | 7.5.53 | > 2d      |
+- CJF | 7.5.53 | > 2d      |
+R8 |   |   CW | >> | Blair Atholl [CJF]     |
+R8 |   |    Romulus    >>   CJF     |
+|
+|
+Status:
+OFFLINE
+7.5.53
+|
+|
+Kampfsprache |
+Training
+|
+Kampfsprache
+|
+Module
+|
+Taktiken
+|
+|
+Kampfsprache |
+Kampfsprache
+Natürlich ist Funkdisziplin ein wichtiger Erfolgsfaktor. Darauf hat jeder Wolf jederzeit zu achten! Auch Missmutsäußerungen eines vermeintlich schlechten Spiels vor dessen Ende gehören dazu! Ein Spiel ist erst verloren, wenn es vorbei ist!
+In der Kommunikation MUSS Eindeutigkeit oberste Priorität haben. Zu sagen "Alpha ist weg!", konnte in der Vergangenheit z.B. bedeuten, dass Alpha in Deckung gegangen war und Raketen nicht mehr ankamen. Es konnte aber auch bedeuten, dass Alpha zerstört wurde. Beides kann sich negativ auswirken! Wenn z.B. gesagt wird, "Alpha ist weg!" und es ist gemeint, dass Alpha in Deckung ist, dann ist es schon passiert, dass sich ein Teil der Truppe von Alpha abwendet, weil sie davon ausgeht, dass Alpha zerstört wurde.
+Alphabet
+A - Alfa / Alpha
+B - Bravo
+C- Charlie
+D - Delta
+E - Echo
+F- Foxtrott / Fox
+G - Golf
+H - Hotel
+I - India
+J - Juliett
+K - Kilo
+L - Lima
+M - Mike
+N - November
+O - Oscar
+P - Papa
+Q - Quebec
+R - Romeo
+S - Sierra
+T - Tango
+U - Uniform
+V - Victor
+W - Whiskey
+X - X-Ray
+Y - Yankee
+Z - Zulu
+AA - Double Alfa
+BB - Double Bravo
+...
+Positionsangaben
+Angaben wie "da, wo damals die Geisterbären bei diesem einen Spiel standen, sind sie!" sind wertlos! Es könnte verschiedene Positionen geben, die gemeint sind, oder einzelne Wölfe waren bei besagtem Spiel nicht dabei. Ansagen wie "links", "rechts" oder "meine Position" können funktionieren, aber wenn einem Wolf unklar ist, wo er hinsoll, dann muss nachgefragt und auf Nachfrage auch spezifiziert (nicht diskutiert!) werden.
+Beispiel:
+DL: "Sammeln bei Position Rabatzbaer!"
+Meldric: "Position unklar! Angabe präzisieren!"
+DL: "Kraterrand in Charlie 4, unten!"
+Position kurz und präzise (immer mit einem Auge auf der Minikarte (auch eine zu trainierende Fähigkeit!))
+- Kontakt in Charlie 4.
+- Kontakt in Delta 5, zentral.
+- Kontakt Grenze Charlie 4 / C5.
+- Kontakt bewegt sich nach Bravo 3.
+- Kontakt verloren in Delta 4.
+- Kontakt steht in Delta 4 / Ecke Echo 5.
+- Kontakt an [Kartenpunkt]
+- Kontakt in Charlie 4, Blip*.
+* Blip ist ein kurzer Kontakt, der sofort wieder verschwindet.
+--> Definition der markanten Geländemerkmale sind verfügbar. Diese muss jeder Wolf kennen! Im Kampf wird nicht diskutiert, wie Geländemerkmale heissen könnten, weil es ZEIT KOSTET!
+Zielansagen (es werden Positivbeispiele gelistet):
+- Bravo, Hellbringer, Charlie 4, Center offen.
+- Mehrere Kontakte in Delta 2, Schwer.
+- Bewegung in Echo 4, Kommen rein.
+- ...
+Zielstatus (es werden Positivbeispiele gelistet):
+- Alpha hat Deckung.
+- Alpha steht frei (für Raketen) - im Gegensatz zu "ist offen"!
+- Alpha ist (center, links, rechts) offen! (Beschreibt den Zustand des Ziels
+- Alpha halbiert.
+- Alpha waffenlos.
+- Alpha zerstört.
+- Alpha im ECM.
+- Alpha gibt ECM. (Faktor bei der Wahl des Primärziels)
+- Alpha ist Artillerie-Mech.
+- Alpha ist Nahkämpfer.
+- Alpha ist Sniper.
+- Alpha ist Primär.
+- Alpha ignorieren.
+Befehle zur Basis:
+Um die eigene Basis von der gegnerischen Basis zu unterscheiden, wird die eigene Basis mit "blaue Basis" bezeichnet und die gegnerische Basis mit "rote Basis" (bzw. "red Base" / "blue Base"). So soll das Mißverständnis vermieden werden, dass immer wieder entsteht, wenn der Befehl "wir gehen zur Basis" im TS gegeben wird. Da unklar ist, welche Basis gemeint ist, teilen sich die Mechs oft auf.
+- Eigene Basis ist "Blaue Basis" oder "Blue Base"
+- Gegnerische Basis ist "Rote Basis" oder "Red Base"
+|
+|
+|
+Offene Rollenspiel-Threads |
+Ich bin der Eidmeister
+|
+offen
+|
+Prinzipien
+|
+offen
+|
+[R8] CW greift Blair Atholl (CJF) an
+|
+offen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Impressum     Datenschutz
+ClanWolf.net / Theme "ClanWolf" (© Meldric bzw. angegebene Verfasser 2007-2026).
+BattleTech, 'Mech, Mechwarrior [...] sind eingetragene Warenzeichen von
+Catalyst Gamelabs / InMediaRes / Wizkids.
+|
+|
+8,361,924 eindeutige Besuche
+|
+Sarna
+MegaMek
+Master Unit List
+|

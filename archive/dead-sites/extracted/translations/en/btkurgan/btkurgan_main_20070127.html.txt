@@ -1,0 +1,76 @@
+# English translation (machine translation)
+Source file: pages/btkurgan/btkurgan_main_20070127.html
+Title: Курганский BattleTech (Kurgan BattleTech)
+Source URL: http://www.btkurgan.narod.ru/
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (6513 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://www.btkurgan.narod.ru/
+WAYBACK CAPTURE: 20070127131202
+FILE: pages/btkurgan/btkurgan_main_20070127.html
+TITLE: Kurgan BattleTech (Kurgan BattleTech)
+Kurgan BattleTech Archive
+..........Hello, all BT people!
+..........Our league, group, community (I don’t even know what better to call it) BT people are quite young. Although I personally became fascinated by this universe back in 1995 and almost immediately began playing robots, and making my first attempts to come up with a board game (at that time I had no idea that a board game existed), we started playing a real board game in 2001. Our Kurgan BattleTech roster has only two active players (me and Simon-Phoenix), there are also four more, but they practically don’t play. Our league lives mainly on tabletop. We played in the following systems: BattleTech, BattleForce, BattleSpace, BattleTroops, AeroTech. We also played the sim before: MechWarrior 3 and MechWarrior 4, as well as MechCommander 2. Well, I think what else you need to download is that I - MechWarrior Vlad belong to the Jade Falcon Clan and am part of the 1st Falcon Hussars Cluster, and Simon-Phoenix is ​​a mercenary who commands his own unit - Black Centurions.
+..........Once upon a time I had a website, I tried to make a candy out of it, but there was a problem with my old computer and the site died :( Now I decided to open a small page on which the documents I made and various cool things about the BattleTech universe will be posted. All these files will be freely available for downloading and I will try to make additions more often. News from the site-page and our Kurgan BattleTech will also be published here.
+I hope you like it.
+08/16/05 The very first and saddest news. I don’t have a computer at home, but only at work. It seems that everything is not so bad, BUT! Our “favorite” computer department has closed access to all forums :( and blocked the ICQ channel :(, so the only communication is through soap or through my friend and eternal enemy on the table Simon-Phoenix.
+The second news of the day is the opening of the page and the first thing I want to post is a small campaign consisting of two scenarios.
+Campaign name: "Reconnaissance in Combat" (download)
+(PDF format, size 402 kb)
+08/17/05 Once upon a time, I made a map of the Inner Sphere and the Clan Worlds in Excel, and also compiled tables of troops for the period of 3067. They were on my old website, and now I am posting this data here. I’m also preparing a new map, also in Excel, but the worlds there are located according to coordinates, and each “square” has dimensions of 5x5 light years. Here is a “screenshot” of a new map, which shows the Occupation Zone of the Jade Falcon Clan, a special sighting grid that has a maximum radius of 30 light years and with its help you can “measure” the distance between worlds and a jump ship on the way. These elements can be moved around the map.
+I archived the files in three ways, the contents are the same, so download the archive that you like best.
+Map for 3067:
+(Download archive
+, size 105 kb, download archive
+, size 118 kb, download archive
+, size 178 kb)
+List of Inner Sphere forces for 3067:
+(Download archive
+, size 459 kb, download archive
+, size 513 kb, download archive
+, size 532 kb)
+List of Clan forces for 3067:
+(Download archive
+, size 514 kb, download archive
+, size 532 kb, download archive
+, size 587 kb)
+08/19/05 In addition to the map and troop lists, cape tables for 3067 from the Field Manual: Updates are also included.
+Tables for 3067:
+(Download archive
+, size 70.8 kb, download archive
+, size 107 kb, download archive
+, size 143 kb)
+
+08/23/05 I was doing research on the development of mechs by the Clans and compiled a small table. This table includes the development date, the name of the mech, and the clan that developed it. All TRO, FM and other sources were used in the analysis. The slope does not show exact data, but those that I accepted as possible. Any additions and comments will be considered and accepted.
+List of clan mechs: download (XLS format, size 29.5 kb)
+08.24.05 A little about us. Added a list of active participants in Kurgan BattleTech. The line "BT Experience" refers to the knowledge of the universe and the level of experience of the player in our league. A small amount of information, but it gives an idea of ​​how many of us there are and what we play. Well, if you wish, you can gather 3-4 more people I know to play the simulator.
+1.09.05 Work is progressing on a new map, also in Excel. The following factions have already been made: Lyran Alliance, Draconis Combine, Free Rasalhague Republic, Clan Jade Falcon Occupation Zone, Clan Wolf Occupation Zone, Ghost Bear Dominion. In addition to the fact that the scale has been introduced, i.e. 1 Excel square has sides of 5x5 light years, the map will have a special ruler-sight with which you can easily determine the distance, and jump ships with the cargo on board will also be displayed. Unfortunately Excel doesn't allow you to automate movements, but that's not too bad. It will look like a game with several magnets on a large metal sheet.
+7.10.05 A start has been made. The map is ready, but it does not yet show the worlds of the Clan periphery and various “little used” states of the distant Periphery, and the road of Exodus is not yet indicated. Now I’ll slightly modernize the map for 3067 and start placing troops. If there are any comments and suggestions, I am ready to listen to them.
+New map:
+(Download archive
+, size 70 kb, download archive
+, size 87.5 kb, download archive
+, size 143 kb)
+11/24/05 Done! A slightly modified map for the year 3067. Again with Excel, but with minor modifications and on a scale (to what extent I could do this). One square has dimensions of 5x5 light years. There is also a kind of “ruler” that allows you to measure up to 60 light years.
+Map for 3067, version 3:
+(Download archive
+, size 148 kb, download archive
+, size 184 kb, download archive
+, size 200 kb)
+12/13/05 A small program on my favorite Excel allows you to determine the cost of structural components of fur and create a purchase table.
+Structural components:
+(Download archive
+, size 31.3 kb, download archive
+, size 35.9 kb, download archive
+, size 82.8 kb)
+04/04/06 Files are not for BattleTech, but for the Babylon 5 gaming system. Here are the recording sheets for Omega Destroyer Model Alpha and Starfury. If anyone finds a link to the rules on the Internet, please post the link.
+Omega Destroyer:
+(Download archive
+, size 116 kb)
+Starfury:
+(Download archive
+, size 94.5 kb)
+Web-Master: MechWarrior Vlad, write me your comments and suggestions.

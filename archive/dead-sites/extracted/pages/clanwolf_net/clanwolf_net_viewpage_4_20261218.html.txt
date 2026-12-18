@@ -1,0 +1,210 @@
+SOURCE: https://www.clanwolf.net/viewpage.php?page_id=4
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_viewpage_4_20261218.html
+TITLE: Touman - ClanWolf Netzwerk
+
+| |
+01 Wir sind der Clan des Gründers!
+02 Wir leben nach der Vision Kerenskys!
+03 Wir existieren, um nach Terra zurück zu kehren!
+R8 CW greift Blair Atholl (CJF) an
+R8 CJF greift Romulus (CW) an
+R8 Romulus gehört jetzt CJF
+|
+|
+| |     |
+|
+|
+|
+|
+|
+|
+0 1 2 3 4 5 6 7 8 (*W6)
+0 1 2 3 (*W10)
+|
+|
+Meldric
+22.10.2026 08:53:19
+2W6(7)+0W10(0)=7
+Wurfliste
+|
+|
+PhoenixCon
+Rekrutierung
+Anforderungen
+Bewerbung
+Signaturen
+-----------------------
+Rituale
+Ritualablauf
+-----------------------
+Erinnerung
+Blutrecht
+Doktrin
+Touman
+Masterkodax
+Kodax
+-----------------------
+Avatar
+Dokumente
+Geschichte der IS
+Die Clans
+-----------------------
+Clan Wolf
+Clan-Sprache
+Clan-Militär
+Ränge
+Training planen
+-----------------------
+Training / Zeiten
+Kampfsprache
+Trainingsmodule
+Taktische Karten
+Operationsplanung
+Online Mechlab
+Forenbereich
+Do not show forum in menu
+Do not show forum in menu
+Do not show dice results in menu
+|
+|
+|
+|
+Frame an  /  aus ( Stats )
+Fenster öffnen
+|
+|
+●   Ulric
+|
+|
+|
+C3
+S1 / R8 [~-752h]
+- CW | 7.5.53 | > 2d      |
+- CJF | 7.5.53 | > 2d      |
+R8 |   |   CW | >> | Blair Atholl [CJF]     |
+R8 |   |    Romulus    >>   CJF     |
+|
+|
+Status:
+OFFLINE
+7.5.53
+|
+|
+Touman |
+Erinnerung
+|
+Blutrecht
+|
+Doktrin
+|
+Touman
+|
+Masterkodax
+|
+Kodax
+|
+|
+Symbol | CL | TRI | R | S | Pilot | Rufzeichen | Insignia |
+| Gamma Galaxy (The Wolf Hussars) | |
+| Gamma Galaxy ist beinhahe so traditionsbewußt wie Alpha. Zusätzlich zu den Traditionen, die alle Wolfseinheiten gemeinsam haben, tragen Gamma-Krieger stolz die Erinnerungs-Insignien. Gamma Galaxy beansprucht die Verwandschaft mit den Kriegern der SLDF und allen ehrenhaften Kriegern der Geschichte. Jeder Krieger, der in die Galaxy getestet wird, erhält das Abzeichen einer Einheit und muss die Geschichte dieser Einheit ebensogut kennen wir die des eigenen Clans.
+Die Führung der Gamma Galaxy ist in der Bronze Keshik organisiert. Die Bronze Keshik setzt sich aus verschiedenen Truppengattungen zusammen. Es gibt zwei MechSterne und einen Elementarstern, jeweils mit Luft/Raumjäger-Unterstützung.
+|
+|
+| Galaxy Gamma Command (The Bronze Keshik) | ', TITLE,'Galaxy Gamma Command (The Bronze Keshik)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 400, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+| Die Bronze Keshik besteht aus einer Trinary aus Mechs, Elementaren und Luft/Raumjägern. Dazu kommt eine Trinary Support, die je nach Bedarf eingesetzt werden kann.
+|
+|   | Trinary Galaxy Command (The Brazen Jinn) | ', TITLE,'Trinary Galaxy Command (The Brazen Jinn)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+| | Galaxy Commander | ', TITLE,'Galaxy Commander', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | GCom Dexter KERENSKY | NSC: Hunter | |
+|   |       |   | SCpt Lena FETLADRAL | NSC: Paladin | |
+|   |       |   | EPCom Gaven KERENSKY | NSC: Gaven | |
+|   |       |   | EPCom Gerram WARD | NSC: Gerram | |
+| | Alpha Command Star | ', TITLE,'Alpha Command Star', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCpt Dalk CARNS | NSC: Maneater | |
+|   |       |   | MW Murguia CARNS | NSC: Murguia | |
+|   |       |   | MW Palitrice RADICK | NSC: Palitrice | |
+|   |       |   | MW Livengood | NSC: Livengood | |
+|   |       |   | PPCom Librado LEROUX | NSC: Librado | |
+|   |       |   | Pilot Meredith | NSC: Meredith | |
+| | Bravo Command Star | ', TITLE,'Bravo Command Star', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCom Dane FETLADRAL | NSC: Dane | |
+|   |       |   | MW Beal | NSC: Beal | |
+|   |       |   | MW Leeam | NSC: Leeam | |
+|   |       |   | MW Res | NSC: Res | |
+|   |       |   | PPCom Diman CHIN | NSC: Diman | |
+|   |       |   | Pilot Zilla | NSC: Zilla | |
+| | Charlie Command Star | ', TITLE,'Charlie Command Star', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | ESCom Marvin TUTUOLA | NSC: Marvin | |
+|   |       |   | EPCom Graffam SHAW | NSC: Graffam | |
+|   |       |   | EPCom Elise SRADAC | NSC: Elise | |
+|   |       |   | EPCom Alyse MURPHY | NSC: Alyse | |
+|   |       |   | PPCom Arvil | NSC: Arvil | |
+|   |       |   | Pilot Kassinick | NSC: Kassinick | |
+|
+| 7th Battle Cluster (The Hungry Wolves) | ', TITLE,'7th Battle Cluster (The Hungry Wolves)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 400, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|
+|
+|   | Trinary Command (The Ravenous) | ', TITLE,'Trinary Command (The Ravenous)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+| | Cluster Commander | ', TITLE,'Cluster Commander', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCol Carmin WINSON | NSC: Carmin | |
+| | Alpha Command Star (The Proud Pack) | ', TITLE,'Alpha Command Star (The Proud Pack)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCpt Robert VICKERS | NSC: Robert | |
+|   |       |   | MW Cynth | NSC: Cynth | |
+|   |       |   | MW Galatea | NSC: Galatea | |
+|   |       |   | MW Moston Wolf | NSC: Moston | |
+|   |       |   | MW Rammee | NSC: Rammee | |
+| | Bravo Fire Star (Firewall) | ', TITLE,'Bravo Fire Star (Firewall)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCom Treh CARNS | NSC: Treh | |
+|   |       |   | MW Bainbridge | NSC: Bainbridge | |
+|   |       |   | MW Korl Wolf | NSC: Korl | |
+|   |       |   | MW Secriz Wolf | NSC: Secriz | |
+|   |       |   | MW Red | NSC: Red | |
+| | Charlie Battle Star (Anvil) | ', TITLE,'Charlie Battle Star (Anvil)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCom Jyll VICKERS | NSC: Jyll | |
+|   |       |   | MW Tabafunda | NSC: Tabafunda | |
+|   |       |   | MW Cassiton | NSC: Cassiton | |
+|   |       |   | MW Dwanick | NSC: Dwanick | |
+|   |       |   | MW Satalla Wolf | NSC: Satalla | |
+|
+| GeschKo (wahrgeboren) | |
+| Wahrgeborene Welpen werden in ihrer GeschKo (Geschwisterkompanie) ausgebildet. Eine Geschwisterkompanie ist eine Gruppe von Kindern des Zuchtprogramms der Kriegerkaste, die wahrscheinlich von denselben Eltern abstammen und gemeinsam aufgezogen werden. Während sie heranwachsen, werden sie ständig getestet. Bei jedem Test scheiden Mitglieder der GeschKo aus und werden in eine niedrigere Kaste eingegliedert. Eine GeschKo besteht aus etwa zwanzig Kindern, von denen beim abschließenden Test noch etwa vier oder fünf übrig sind.
+|
+| |       |   | MW Mikhael | Mikhael | |
+| |       |   | Wlp Alex | LingHuang | |
+|
+|
+Offene Rollenspiel-Threads |
+Ich bin der Eidmeister
+|
+offen
+|
+Prinzipien
+|
+offen
+|
+[R8] CW greift Blair Atholl (CJF) an
+|
+offen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Impressum     Datenschutz
+ClanWolf.net / Theme "ClanWolf" (© Meldric bzw. angegebene Verfasser 2007-2026).
+BattleTech, 'Mech, Mechwarrior [...] sind eingetragene Warenzeichen von
+Catalyst Gamelabs / InMediaRes / Wizkids.
+|
+|
+8,361,924 eindeutige Besuche
+|
+Sarna
+MegaMek
+Master Unit List
+|

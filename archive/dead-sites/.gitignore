@@ -89,3 +89,26 @@ pages/battletechfanon/*.webp
 pages/operation_lancaster/*.rar
 pages/kieran_sheets/*
 !pages/kieran_sheets/*.html
+
+# Pass 13 foreign-language fan content (2026-12-18): raw PDF, RAR, ZIP and XLS files stay local; HTML pages, extracts and English translations tracked.
+pages/clanwolf_net/*.pdf
+pages/btbooks_ru/*.pdf
+pages/btbooks_ru/*.rar
+pages/btbooks_ru/*.zip
+pages/btkurgan/*.pdf
+pages/btkurgan/*.xls
+pages/btkurgan/*.zip
+pages/bt_rising_hispania/*.pdf
+pages/conclave_aventura/*.pdf
+pages/conclave_aventura/*.rar
+pages/conclave_aventura/*.zip
+pages/papertech/*.pdf
+pages/papertech/*.zip
+pages/fevrierdorian/*.pdf
+pages/fevrierdorian/*.zip
+pages/battletech_atwiki_jp/*.pdf
+pages/battletech_atwiki_jp/*.zip
+pages/campbthist/*.pdf
+pages/hpgstation_de/*.pdf
+pages/samlib_ru/*.pdf
+pages/cargad_com/*.pdf

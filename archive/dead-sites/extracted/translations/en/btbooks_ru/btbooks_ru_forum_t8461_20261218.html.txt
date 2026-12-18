@@ -1,0 +1,331 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8461_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Марс, бог войны
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8461
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 27493 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8461
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8461_20261218.html
+TITLE: Battletech Library Conference • View topic - Mars, god of war
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Mars, god of war
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 10
+• Page 1 of 1
+Reply with a quote
+Mars, god of war
+acefalcon » Nov 12, 2026 1:06 pm
+... or what would have happened if, before the collapse of the Republic, the concept of a super-heavy three-legged omni-mech had been finalized.
+We all know that Poseidon and Ares are generally prototype cars that were not put into production because of a good life. What if you spend all your money?
+Mars MRS-O is just such a machine. Mixtech 200-ton three-legged omni-mech with almost the maximum possible armor protection (48.5 tons of ferrolamellar armor). The maximum speed is 32 km/h (2/3) - not a problem given the weight of the rhinoceros and the thickness of its skin.
+Even with the 16 dual clantech heat spreaders, Angel ECM, and drone control console built into the chassis, that leaves 80 tons and 44 critical slots for omnipods.
+Of course it is Difficult To Maintain and Oversized (plus Non-Standard Parts). The advantages are Command Mech (because this is the vehicle of the fortified area commander) and Stable.
+It’s better not to think about price and BV. At all. You don't need these numbers. This is the boss of the level, no less.
+Code: Select all
+Mars MRS-O
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 146,973,125 C-bills
+Weight: 200 tons
+BV: 5,480
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 46 [92]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal Armor
+----------------------------------------
+Head                   4       12
+Center Torso 60 90
+Center Torso (rear) 30
+Right Torso 42 64
+Right Torso (rear) 20
+Left Torso 42 64
+Left Torso (rear) 20
+Right Arm 33 65
+Left Arm 33 65
+Right Leg 42 83
+Left Leg 42 83
+Center Leg 42 83
+Weapons                 Loc  Heat  Omni
+-----------------------------------------
+ER PPC (Clan) RA 15 Pod
+ER PPC (Clan)            RT   15    Pod
+ER PPC (Clan) LT 15 Pod
+ER PPC (Clan)            LA   15    Pod
+ER PPC (Clan) RA 15 Pod
+ER PPC (Clan)            LA   15    Pod
+C3 Computer (Master) CT 0 Pod
+Small Pulse Laser (Clan) CT 2 Pod
+Equipment                   Loc   Omni
+----------------------------------------
+Angel ECM Suite CT Fixed
+Remote Drone Command Console HD Fixed
+Targeting Computer (Clan)      RT   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+The basic configuration is simple in its vulgarity: six clantech ER PPCs under an aiming computer with sufficient cooling. 90 points of damage at range with six chances for a fatal headshot, without exploding components or ammunition. The head computer of the C3 network can add interest in case there are some lighter and faster gunners at hand. Klantech Small Pulse Laser - for a snack, for fighting infantry.
+Code: Select all
+Mars MRS-OA
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+
+Tech Rating: F/X-X-X-F
+Cost: 143,894,375 C-bills
+Weight: 200 tons
+BV: 4.443
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 21 [42]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal Armor
+----------------------------------------
+Head                   4       12
+Center Torso 60 90
+Center Torso (rear) 30
+Right Torso 42 64
+Right Torso (rear) 20
+Left Torso 42 64
+Left Torso (rear) 20
+Right Arm 33 65
+Left Arm 33 65
+Right Leg 42 83
+Left Leg 42 83
+Center Leg 42 83
+Weapons                  Loc  Heat  Omni
+------------------------------------------
+Arrow IV (Clan) RA 10 Pod
+Arrow IV (Clan)             RT   10    Pod
+Arrow IV (Clan) LT 10 Pod
+Arrow IV (Clan)             LA   10    Pod
+Medium Pulse Laser (Clan) CT 4 Pod
+Medium Pulse Laser (Clan) CT 4 Pod
+Medium Pulse Laser (Clan) CT 4 Pod
+Medium Pulse Laser (Clan) CT 4 Pod
+Ammo           Loc  Shots  Omni
+-------------------------------
+Arrow IV Ammo RA 5 Pod
+Arrow IV Ammo RA 5 Pod
+Arrow IV Ammo RA 5 Pod
+Arrow IV Ammo RA 5 Pod
+Arrow IV Ammo LA 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LA 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LA 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LA 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LT 5 Pod
+Arrow IV Ammo LT 5 Pod
+Equipment                   Loc   Omni
+----------------------------------------
+Angel ECM Suite CT Fixed
+Remote Drone Command Console HD Fixed
+CASE II                      LT   Pod
+CASE II                    LA   Pod
+CASE II                      RA   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Alternate Configuration A is an artillery platform capable of launching four clantech Arrow IVs simultaneously. For self-defense in close combat there is a battery of clantech Medium Pulse Laser. Covered CASE II ammunition is enough for 20 full salvoes.
+Code: Select all
+Mars MRS-OB
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 146,223,125 C-bills
+Weight: 200 tons
+BV: 4.685
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 17 [34]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal Armor
+----------------------------------------
+Head                   4       12
+Center Torso 60 90
+Center Torso (rear) 30
+Right Torso 42 64
+Right Torso (rear) 20
+Left Torso 42 64
+Left Torso (rear) 20
+Right Arm 33 65
+Left Arm 33 65
+Right Leg 42 83
+Left Leg 42 83
+Center Leg 42 83
+Weapons                       Loc  Heat  Omni
+---------------------------------------------------
+Improved Heavy Gauss Rifle         LA    2    Pod
+Improved Heavy Gauss Rifle RA 2 Pod
+LRM 20 (Clan)                      RT    6    Pod
+ER Large Pulse Laser (Clan) LT 13 Pod
+ER Large Pulse Laser (Clan) LT 13 Pod
+Anti-BattleArmor Pods (B-Pods) (R) LL 0 Pod
+Anti-BattleArmor Pods (B-Pods) CL 0 Pod
+
+Anti-BattleArmor Pods (B-Pods) LL 0 Pod
+Anti-BattleArmor Pods (B-Pods) (R) CL 0 Pod
+Anti-BattleArmor Pods (B-Pods) RL 0 Pod
+Anti-BattleArmor Pods (B-Pods) (R) RL 0 Pod
+Ammo                       Loc  Shots  Omni
+-------------------------------------------------
+Improved Heavy Gauss Rifle Ammo RA 4 Pod
+Improved Heavy Gauss Rifle Ammo LA 4 Pod
+Improved Heavy Gauss Rifle Ammo LA 4 Pod
+Improved Heavy Gauss Rifle Ammo LA 4 Pod
+Improved Heavy Gauss Rifle Ammo RA 4 Pod
+Improved Heavy Gauss Rifle Ammo RA 4 Pod
+Improved Heavy Gauss Rifle Ammo LA 4 Pod
+Improved Heavy Gauss Rifle Ammo RA 4 Pod
+LRM 20 Ammo                   RT   6     Pod
+LRM 20 Ammo                   RT   6     Pod
+LRM 20 Ammo                   RT   6     Pod
+LRM 20 Ammo                   RT   6     Pod
+Equipment                   Loc   Omni
+----------------------------------------
+Angel ECM Suite CT Fixed
+Remote Drone Command Console HD Fixed
+CASE II                    LA   Pod
+CASE II                      RA   Pod
+Artemis IV FCS (Clan)          RT   Pod
+CASE II                      RT   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Alternate Configuration B is designed for long to medium range combat. A pair of Improved Heavy Gauss, ER Large Pulse Laser and a single clantech LRM 20 give a good salvo weight. The cooling on the alpha strike is a little lacking, but this is not critical. There is a lot of ammunition, as well as CASE II systems. The legs are stuffed with B-pods to prevent armored infantry from getting in.
+Code: Select all
+Mars MRS-OC
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 143,793,125 C-bills
+Weight: 200 tons
+BV: 4.216
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 24 [48]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal Armor
+----------------------------------------
+Head                   4       12
+Center Torso 60 90
+Center Torso (rear) 30
+Right Torso 42 64
+Right Torso (rear) 20
+Left Torso 42 64
+Left Torso (rear) 20
+Right Arm 33 65
+Left Arm 33 65
+Right Leg 42 83
+Left Leg 42 83
+Center Leg 42 83
+Weapons Loc Heat Omni
+------------------------
+MRM 40 LT 12 Pod
+MRM 40 RA 12 Pod
+MRM 40 LA 12 Pod
+MRM 40 RT 12 Pod
+Ammo         Loc  Shots  Omni
+-----------------------------
+MRM 40 Ammo LT 6 Pod
+MRM 40 Ammo LA 6 Pod
+MRM 40 Ammo LA 6 Pod
+MRM 40 Ammo LT 6 Pod
+MRM 40 Ammo RT 6 Pod
+MRM 40 Ammo RA 6 Pod
+MRM 40 Ammo RA 6 Pod
+MRM 40 Ammo LT 6 Pod
+MRM 40 Ammo LT 6 Pod
+MRM 40 Ammo RT 6 Pod
+MRM 40 Ammo RA 6 Pod
+MRM 40 Ammo RA 6 Pod
+MRM 40 Ammo LA 6 Pod
+MRM 40 Ammo LA 6 Pod
+MRM 40 Ammo RT 6 Pod
+MRM 40 Ammo RT 6 Pod
+Equipment                   Loc   Omni
+----------------------------------------
+Angel ECM Suite CT Fixed
+Remote Drone Command Console HD Fixed
+Apollo MRM FCS               LA   Pod
+Apollo MRM FCS               RT   Pod
+Apollo MRM FCS               RA   Pod
+Apollo MRM FCS               LT   Pod
+CASE II                    LA   Pod
+CASE II                      LT   Pod
+CASE II                      RT   Pod
+CASE II                      RA   Pod
+Carrying Capacity
+
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Alternate Configuration C is a Lot of Missiles at short to medium range. Four MRM 40 with Apollo control system. Nothing more. There is a lot of ammunition, but it is all covered by CASE II. There's just enough cooling. The main problem is that there is nothing to shoot beyond 450 meters (15 hexes), which can be painful for a 2/3 vehicle. If everyone suddenly hits, the enemy will be in trouble, but the likelihood of such an outcome is very doubtful.
+Code: Select all
+Mars MRS-OD
+Superheavy Tripod BattleMek
+Base Tech L

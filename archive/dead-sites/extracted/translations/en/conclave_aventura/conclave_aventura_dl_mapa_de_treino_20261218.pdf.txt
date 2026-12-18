@@ -1,0 +1,13 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_dl_mapa_de_treino_20261218.pdf
+Title: mapa+de+treino.pdf
+Source URL: https://www.mediafire.com/file/ucbm2ts3qysuass/mapa+de+treino.pdf/file
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (214 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.mediafire.com/file/ucbm2ts3qysuass/mapa+de+treino.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_mapa_de_treino_20261218.pdf
+TITLE: training+map.pdf

@@ -1,0 +1,146 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_simpletech_20261218.html
+Title: SimpleTech v3 - упрощённые фанатские правила (Russian fan rules)
+Source URL: http://forums.btbooks.ru/viewtopic.php?p=132332
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 35806 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?p=132332
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_simpletech_20261218.html
+TITLE: SimpleTech v3 - simplified fan rules (Russian fan rules)
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes
+Change font size
+Print version
+FAQ
+Medals
+Registration
+Login
+Simplified rules for tabletop Battletech
+A forum for all tabletop lovers. You are welcome to both experienced fur handlers and beginners. Everyone is welcome!!!
+Moderators: Siberian-troll, Torx
+Reply
+Posts: 35
+• Page 1 of 2 • 1 , 2
+Reply with a quote
+Simplified rules for tabletop Battletech
+Motormaster » June 30, 2015, 01:05
+Hello everyone
+Like many, I became acquainted with the Battletech universe in the 90s, through the famous series of books.
+The mention on the last pages of the existence of a tabletop version of the battle of Combat Robots (mechs) was not a little intriguing. But in those days there was no way to find out more about it, but with the advent of the Internet, the restrictions subsided.
+I became seriously interested in the universe tabletop about 3 years ago. During this time, I downloaded and re-read all the available rulebooks (mostly in English), and also acquired the latest editions of maps from the Catalysts, and a large lead army (including, in addition to mechs, also tanks, infantry, elementals and aerospace fighters).
+Threats, pleas and blackmail managed to force a couple of acquaintances to play several games. And although the exotic nature of the rules aroused some interest in them, in general what was happening on the field seemed rather boring to them.
+In a sense, I agree with them, because... The game is definitely overloaded. Such scrupulousness in describing the process of destroying a unit is more suitable for the format of a 1v1 duel than for playing an interesting tactical battle.
+Ideas arose regularly to speed up the battle process. But even the use of all the auxiliary gadgets invented by the community over 30 years could not get rid of the abundance of “roll2d6” and bureaucratic fuss with record sheets.
+Salvation was seen in a global simplification of the rules, but with the preservation of all the main features of Battletech.
+This option soon appeared, and was called Alpha Strike. However, in my opinion, the game has lost too much in this format. In particular, weapons and heating management. And battles in the field are still closer to Vakha; hexes are more familiar to Battletech.
+There was still a need for an intermediate version of the rules - something simpler than Total Warfare, but more complex than Alpha Strike.
+The result of careful deliberation was SimpleTech - a system for simplified calculation of mech battles, while preserving their individual configurations.
+The battle in SimpleTech is fought on one hex map, and only with mechs. You cannot break into buildings (but you can destroy them). Arson is not allowed. Only first level technologies are used (Level 1, according to the old classification).
+The phases of the game correspond to the original ones. Mechs can turn their torsos and lie down on the ground. All original movement modifiers remain the same.
+The basis of the system is a simplified Record Sheet:
+Values:
+Battlemech - Name of the mech, its model, and available MP in walk/run/jump modes. The indicators correspond to the original ones.
+Pilot – The name of the pilot, his Skill, and cockpit armor. Skill is the average value of accuracy and piloting, as in Alpha Strike.
+Weapon/Ammo – Weapon systems, ammo, and available firing arcs. Each type of weapon, including melee weapons, is registered separately, as is each ton of ammunition.
+Size – A number indicating the size of the mech: 1 – light, 2 – medium, 3 – heavy, 4 – assault.
+H.Sinks – A number indicating cooling power. The original power is divided by 2.5, rounded up.
+
+Armor/Inner Structure – The total number of points of armor and internal structure. The original number of armor points is divided by 10, rounded up. The same goes for the internal structure.
+Crits – Designation of critical hits to the Engine, Sensors, Chassis.
+Heat – Current fur heating.
+Filling example:
+Falls and stability roll.
+After a ramming, after a DFA, when taking severe one-time damage, and when entering a water hex, a rough hex, or a ruin hex, the pilot must make a 2d6 stability roll to avoid falling.
+After a missed ram attack, you need to roll more than 2+Skill +the class number of the attacking mech. After making a ram attack, you need to roll more than 2+Skill +the number of your own fur's class.
+After a missed DFA, you need to roll more than 4+Skill +class number of the attacking mech. After a successful DFA attack, you need to roll more than 4+Skill +the class number of your own fur. After a failed DFA attack, an automatic crash follows.
+After receiving 5+ points of damage in one attack, you need to roll more than 2+Skill.
+When entering a water, rough, or ruin hex, you must roll more than 2+Skill
+If the throw is unsuccessful, the fur falls and remains in a prone position for the entire current and next turn. The mech gets up automatically, but costs 2MP to do so. Lying fur takes one and a half times more damage from attacks. Modifiers when attacking downed fur correspond to the original ones.
+For falling, the mech receives damage equal to the number of its class +1 for each height level. If the mech falls onto a water hex, it receives +1 damage for every two levels of depth.
+After falling, as in the original, you need to roll 1d6 to determine the position of the fur on the ground. You also need to roll an additional 2d6 to determine the chance of critical damage.
+The rules for firing from a prone position correspond to the original ones.
+Critical damage.
+Critical Damage Roll:
+Critical damage table:
+Cockpit - the pilot dies.
+Ammo – one ton of ammunition is destroyed, at the choice of the attacked. The internal structure is damaged as much as there was in the destroyed ton of ammunition.
+Weapon – one weapon of the attacker’s choice is destroyed.
+Heat Sink – fur cooling efficiency is reduced by 1.
+Jump Jet – the number of Jumping Points of the fur is reduced by 1.
+A critical hit roll is made either if the internal structure is damaged, or if the hit roll is a 12, or if it is fired at a stationary target, or if the 'Mech falls.
+Heating and cooling.
+There is no heating when walking or standing up. For moving while running, heating is 1 point. For a jump to any distance, heating is 2 points. When standing in water depth 1, the 'Mech gains one point of additional cooling. When standing in water depth 2 or more, the 'Mech receives two points of additional cooling.
+The heating scale is reduced to ten points, with four zones:
+Heating results table:
+When ammunition detonates due to high temperature, the same rules apply as during a critical hit in the ammunition load.
+If the reactor stalls, the mech becomes a stationary target until the next Heat phase.
+Armament.
+Fire is fired by each type in turn, as in standard rules.
+The 'Mech retains its original firing arcs. Next to each type of weapon, you must indicate its sector of fire: torso or legs - central arch (C), arms - left or right arches (R) or (L), back - rear arch (Rear). Weapons in the back can only be used in the rear arch. Weapons in the hands can be used both in the side arches and in the central one. Weapons in the torso or legs can only be used in the central arch.
+
+There are three attack ranges: 1-5 hexes - close, 6-10 hexes - medium, 11-15 hexes - long. Each weapon deals damage at a certain distance. Mid-range attacks add a +1 modifier to the hit roll. When attacking at long range, the modifier will be +2.
+The flamethrower and machine gun damage 1 internal structure only. But can be used to attempt to score a critical hit on an armored target. In addition, the flamethrower additionally increases the heat of the attacked mech by 1.
+Damage inflicted on the 'Mech from its rear arch is increased by one and a half times (damage from each hit is multiplied by 1.5, rounded up).
+As in the original rules, LRMs can attack not directly, but using a spotter.
+The rules for shooting at multiple targets, stationary targets and prone targets correspond to the original ones.
+Heat, damage and ammo table:
+Physical attack.
+Physical attacks can only be used instead of weapon attacks. Physical attacks do not heat the fur (except for heat from movement). SimpleTech's physical attack is the Proto-Mech's equivalent of Frenzy.
+There are three types of physical attacks: standard, ramming, and DFA.
+The damage from a standard attack is equal to the mech's class number. No additional modifiers are required for the hit roll. The ax increases the damage from a normal physical attack by 2. The ax can be destroyed in the event of a critical hit on the Weapon.
+Damage from the ram is equal to the mech class number + 1 for every two hexes traveled. An additional modifier for an attack is the difference between the Attacker's Skill and the Attacked's Skill. In this case, the attacking mech receives damage equal to the class of the attacked mech. If hit, the attacked mech moves one hex in the direction opposite to the attack and must make a stability roll, and the attacking mech takes its place and must also make a stability roll. If the hex is lower in level, the attacked 'Mech receives an additional +2 modifier to its resilience roll. If a hex is two or more levels higher, the 'Mech moves in any other direction. If there is nowhere to move, then the attacked remains in his place, and the attacker stands in front of him. On a miss, the attacking 'Mech moves away from the attacker's hex and does not have to make a stability roll.
+The damage from DFA is equal to the mech class number multiplied by 3. The additional modifier for the attack is the difference between the attacker's Skill and the attacker's Skill. The displacement of the bellows occurs according to the same rules as during ramming. Also, in case of a hit, the attacking mech receives damage equal to its mech class number divided by 2 (rounded up), and in case of a miss, it receives damage equal to its mech class number multiplied by 3, not counting damage from a possible fall.
+You can interrupt physical attacks in the same way as in the original rules.
+Bottom line.
+I would be glad to receive any feedback from experienced strategists
+In my opinion, the game length is reduced by about half, bringing BattleTech closer to the standards of games like Vaha or X-Wing. And unlike Alpha Strike, here in miniature you feel more life and more Battletech.
+P.S.
+In the attached file, in addition to the above text, you can also find the rules for the small addition “Specializations and Orders”
+Attachments
+Record Sheet.rar
+RS template in Excel
+(11.78 KB) Downloads: 312
+Record Sheets.rar
+A4 for four empty RecordShita
+(17.43 KB) Downloads: 288
+Simplified rules for tabletop Battletech Ver.3.rar
+Rules in Word
+(47.65 KB) Downloads: 321
+Last edited by Motormaster on Sep 28, 2015 7:40 pm, edited 2 times in total.
+Motormaster
+Newbie
+Messages: 6
+Registered: 29 Jun 2015, 23:48
+Has thanked: 0 time
+Been thanked: 2 times
+Return to top
+Reply with a quote
+
+Re: Simplified rules for tabletop Battletech
+VadBus » June 30, 2015, 09:21
+Oh, okay, why simplify it, everything is so simple.
+For those who like simplicity and speed, there is Megamek.
+Some managed to play with its help without reading the rule book at all, they were shown how - and they played.
+Where is it even simpler?
+“...Whatever pebble you pick up, it will certainly turn out that it has a thousand sides, and it is this complexity that makes life difficult...” M. Semenova
+WadBus
+Advanced Reader
+Messages: 870
+Registered: 31 Jul 2009, 23:41
+From: Voronezh
+Has thanked: 272 times
+Been thanked: 123 times
+Medals: 2
+Return to top
+Reply with a quote
+Re: Simplified rules for tabletop Battletech
+Nexrist » June 30, 2015, 10:40 am
+Alpha Strike is an attempt to lower BT to a tabletop Warhamer, with all that it entails.
+Problem

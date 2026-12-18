@@ -1,0 +1,170 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7473_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Бронечеловечки от Стрэндж Индастриз. (обновлено)
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7473
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 24105 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7473
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7473_20261218.html
+TITLE: Battletech Library Conference • View topic - Armored Men from Strange Industries. (updated)
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Armored men from Strange Industries. (updated)
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 9
+• Page 1 of 1
+Reply with a quote
+Armored men from Strange Industries. (updated)
+Strange_novice » August 10, 2024, 8:29 pm
+Good afternoon, ladies and gentlemen! As you probably already guessed, this is the advanced development department of Strange Industries. And today we want to introduce you to our new line of front-line armored infantry. In our humble opinion, the role of these war workers is greatly underestimated. Indeed, in addition to direct support on the battlefield, armored infantry usually carries out security functions of the second echelon, allowing mechs, their larger brothers, not to think about such “little things” as cleaning, supplying and protecting the rear. Before the advent of new technologies, armored men "made in the Inner Sphere" represented a complex compromise between the desired and the possible. And not everyone could describe the result without using obscene vocabulary. One of three things (firepower, mobility or armor vulnerability, protection) were sacrificed in order to fit into the strict limitations of intrasphere technologies. However, new times are upon us and we are proud to present to you the future best sellers of the 70s, our line of armored "squire" suits! Improved armor has made it possible to bring protection up to the clan standard, and decent mobility does not limit armor operators in maneuvering on the battlefield. And at the same time, three or four weapon points will help make a significant contribution to the victory over the enemy and will not leave anyone indifferent. So, in order not to be unfounded, I propose to take a closer look at our examples of advanced design ideas!
+
+As you probably already understood, our armored suit is an average armored suit weighing a standard one ton. Protection is provided by 400 kilograms of advanced armor, which is an analogue of ferro-fiber armor for combat mechs. As we all remember well, the inclusion of diamond fibers provides good weight savings for the armor, but forces additional space to be reserved inside the finished product. But, despite the fact that the dimensions of the armor panels forced our development engineers to rack their brains over their correct placement, the use of new technologies allowed us to ultimately obtain a medium armored suit with the maximum possible armor protection. Which in itself is already an achievement in this class, and at the same time we did not skimp on mobility at all. And before we move on to a detailed analysis of the models, it should be clarified that in total there are four models in our line of promising armored suits, conditionally divided into universal combat ones (2 models) and specialized ones for urban combat (also 2 armored suit options). Front-line models are equipped with three jump engines, allowing armor operators to feel unconstrained. Armored suits for urban combat are equipped with more powerful myomeres, which increases running speed to 32 km/h. In dense urban areas, the ability to run quickly is much more important than the ability to change location by jumping. One way or another, all our models are quite mobile, reliably protected, and at the same time there is enough space and free weight for weapons. Let's see how our engineers managed to use this potential.
+Firstly, in all models we have abandoned the use of detachable missile launchers. Yes, this deprives us of the opportunity to fire a strong one-time salvo; on the other hand, we can immediately use jump packs in models equipped with them and can afford more serious built-in weapons. And good armor protection will allow us to live long enough for this argument to be valid. Well, now that you have a general impression of our new development, I propose to move on to a detailed analysis of the presented models.
+Esquire ESQ-01
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3070+ (Jihad -)
+Tech Rating: E/X-X-F-E
+BV: 268
+Cost: 2,494,000 C-bills
+Source: (Unknown)
+Movement: 1/1/3
+Internal: 4
+Armor: 40 BA Advanced
+Internal Armor
+Trooper 1 1 10
+Trooper 2 1 10
+Trooper 3 1 10
+Trooper 4 1 10
+Weapons Loc Heat
+Swarm Mek Squad 0
+Attack Swarmed Mek Squad 0
+Stop Swarm Attack Squad 0
+Leg Attack Squad 0
+Gauss Rifle [Magshot] (Body) Squad 0
+Needler (Firedrake) (Right arm) Squad 0
+Needler (Firedrake) (Left arm) Squad 0
+Equipment Location
+BA Manipulators [Manipulator (Basic)] (Left arm) Squad
+BA Manipulators [Manipulator (Basic)] (Right arm) Squad
+
+The 1st model "Squire" carries 10 points of armor, which allows it to survive a shot from an intrasphere PII, an AC-10 caliber autocannon, or a single hit from a clan large pulsating laser. The armored suit is equipped with three jump engines, which allows you to quickly move up to 90 meters in one jump. The armament allows you to start shelling the enemy from a distance of 270 meters, which makes it possible to avoid the aimed fire of conventional infantry or lightly armed vehicles. And all thanks to the gauss mugshot cannon built into the body of the armored suit. For short-range firefights, the operator has two fire-breathing dragon weapon systems at his disposal, in the left and right hands, allowing him to damage armor or bombard infantry with clouds of flechette shells. Impressive defense, speed and selection of weapons allow the “squire” to perform in any role on the battlefield. You can both carry out swarm attacks on enemy mechs and effectively fight infantry. However, the presence of a long-range barrel allows you to fire at the enemy from a distance; ambush actions are also possible. So this weapon system is a flexible tool in the right hands.
+The second version of the “squire” is more straightforward to use:
+Esquire ESQ-02
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3070+ (Jihad -)
+Tech Rating: E/X-X-F-E
+BV: 272
+Cost: 2,506,000 C-bills
+Source: (Unknown)
+Movement: 1/1/3
+Internal: 4
+Armor: 40 BA Advanced
+Internal Armor
+Trooper 1 1 10
+Trooper 2 1 10
+Trooper 3 1 10
+Trooper 4 1 10
+Weapons Loc Heat
+Swarm Mek Squad 0
+Attack Swarmed Mek Squad 0
+Stop Swarm Attack Squad 0
+Leg Attack Squad 0
+Machine Gun (Light) (Body) Squad 0
+Machine Gun (Light) (Body) Squad 0
+Machine Gun (Light) (Right arm) Squad 0
+Needler (Firedrake) (Left arm) Squad 0
+Equipment Location
+BA Manipulators [Manipulator (Basic)] (Left arm) Squad
+BA Manipulators [Manipulator (Basic)] (Right arm) Squad
+With identical protection and mobility, the main armament consists of three new-fangled light machine guns in the right hand and the body of the armored suit. The selection of weapons is completed by the same fire-breathing dragon in his left hand. Such an arsenal allows you to conduct dense shelling of a target from a distance of 180 meters and closer, effectively fight infantry and quite quickly gnaw on 'Mechs during swarm attacks. Of course, a specialized version of the armored suit can outperform us. But the versatility of this model will allow it to make a significant contribution to the common cause in most reasonable situations.
+Of course, the lack of missile launchers is a serious drawback, but maneuverability, firing range and high fire density should more than make up for this drawback.
+As we all remember, urban development is a headache and the inability to properly use standard weapon systems. Especially for the chaos of urban battles, we have developed two more models of our promising armored suit. So welcome!
+Esquire ESQ-03
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3070+ (Jihad -)
+Tech Rating: E/X-X-F-E
+BV: 242
+Cost: 1,962,000 C-bills
+Source: (Unknown)
+Movement: 3/3
+Internal: 4
+Armor: 40 BA Advanced
+Internal Armor
+Trooper 1 1 10
+Trooper 2 1 10
+Trooper 3 1 10
+Trooper 4 1 10
+Weapons Loc Heat
+Swarm Mek Squad 0
+Attack Swarmed Mek Squad 0
+Stop Swarm Attack Squad 0
+Leg Attack Squad 0
+Flamer [BA] (Right arm) Squad 3
+Flamer [BA] (Left arm) Squad 3
+TAG (Light) (Body) Squad 0
+Equipment Location
+BA Manipulators [Manipulator (Basic)] (Left arm) Squad
+BA Manipulators [Manipulator (Basic)] (Right arm) Squad
+Anti Personnel Weapon Mount (Left arm) Squad
+Searchlight [BA] (Right arm) Squad
+
+The 3rd model "Squire" lost its jump engines, but learned to rush at a speed of 32 km/h. His element is urban combat, his main specialization is fighting enemy infantry. To do this, he received a flamethrower in each hand. The best thing enemy infantry can do is flee the battlefield as quickly as possible. (2 damage rolls of 2+3D6 will literally vaporize normal infantry in staggering numbers). For wearable armor does not at all save you from the fury of the fiery element. Especially inside buildings. Just in case, the armored suit carries a suspension point for infantry weapons in the left hand and a built-in powerful flashlight in the right hand, so as not to reduce its operating efficiency inside dark, de-energized buildings. Also built into the body is a laser illumination system for targeting artillery and homing missiles. In the city this can be an important advantage. Despite the obvious specialization, speed, protection and firepower allow for quite successful swarm attacks if some mechanic gives the armored suit operators such an opportunity.
+And our selection is completed by the sibling of the 3rd model.
+Esquire ESQ-04
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3070+ (Jihad -)
+Tech Rating: E/X-X-F-E
+BV: 258
+Cost: 1,962,000 C-bills
+Source: (Unknown)
+Movement: 3/3
+Internal: 4
+Armor: 40 BA Advanced
+Internal Armor
+Trooper 1 1 10
+Trooper 2 1 10
+Trooper 3 1 10
+Trooper 4 1 10
+Weapons Loc Heat
+Swarm Mek Squad 0
+Attack Swarmed Mek Squad 0
+Stop Swarm Attack Squad 0
+Leg Attack Squad 0
+TAG (Light) (Body) Squad 0
+Machine Gun (Heavy) (Left arm) Squad 0
+Machine Gun (Heavy) (Right arm) Squad 0
+Equipment Location
+BA Manipulators [Manipulator (Basic)] (Left arm) Squad
+BA Manipulators [Manipulator (Basic)] (Right arm) Squad
+Anti Personnel Weapon Mount (Left arm) Squad
+Searchlight [BA] (Right arm) Squad
+The 4th model "Squire" is also designed for close-quarters urban combat. He is just as nimble, still can’t jump, and is just as “short-legged” as his brother in urban battles. The only significant difference is the replacement of flamethrowers with heavy machine guns. This choice is more versatile, has amazing firepower for a medium armored suit, but is a little worse at fighting enemy infantry. But you can easily cut clan armored suits in fireproof armor. At the same time, we retained the mounting point for infantry weapons, the built-in searchlight and the laser target illumination system.
+As you can easily see, our magnificent four are capable of effectively performing most of the tasks that arise during military and police operations. Of course, reconnaissance and ambushes are not their strong point. But for this there are more specialized combat units with stealth armor. Buy our armored suits and stay with us!
+Ladies and gentlemen, we have collected preliminary reviews and decided to expand our line of armored suits! Two conditionally field models, designed for shooting from a long distance (for armored suits) and two models apparently adapted for urban battles did not cause any particular complaints. However, the customer always wants something more universal. Because it is not always clear what you will encounter during a mission. Obviously, a station wagon will always be inferior to a specialized model. But a station wagon can always come in handy. The contradictory technical specification from the category “we want everything at once” is somewhat related

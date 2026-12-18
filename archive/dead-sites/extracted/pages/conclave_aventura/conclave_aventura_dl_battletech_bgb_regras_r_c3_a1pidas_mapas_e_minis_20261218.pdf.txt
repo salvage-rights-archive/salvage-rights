@@ -1,0 +1,592 @@
+SOURCE: https://www.mediafire.com/file/9u6wv7vgpnj11dv/Battletech+BGB+-+Regras+R%C3%A1pidas++mapas+e+minis.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_battletech_bgb_regras_r_c3_a1pidas_mapas_e_minis_20261218.pdf
+TITLE: Battletech+BGB+-+Regras+R%C3%A1pidas++mapas+e+minis.pdf
+
+Este e o 31� s�culo ap�s a guerra que obrigou a humanidade a cruzar o espa�o colonizando novos
+planetas, foi o inicio de �picos combates nas estrelas, entre imp�rios gal�cticos e seus battlemechs, ao
+decorrer destes 30 anos a humanidade pilotou rob�s humanoides munidos de armas letais para decidir
+quem teria dom�nio das col�nias.
+
+ A frente sua for�a de elite os mechwarriors , pilotando seus tit�s de asso no campo de batalha,
+ostentando a bandeira de sua fac��o para expandir sua gloria. Voc� se tornara uma lenda ou ser�
+esquecido facilmente?
+
+                  Apenas suas habilidades e sorte determinam seu destino!
+
+         Jogando o Jogo                   iniciativa maior agora pode declarar
+                                          quais armas vai disparar.
+Battletech e dividido em fases de jogo,
+cada rodada tem quatro fases de jogo       Quando ambos tiverem declarado
+distintas:                                armas e quais alvos foram escolhidos,
+- iniciativa                              agora os dois devem resolver o acerto
+                                          das armas declaradas, todos os ataques
+- Movimento                               de armas de uma unidade devem ser
+                                          resolvidos antes de outra unidade iniciar
+- Disparo de Armas.                       a resolu��o dos seus. Ao acertarem os
+                                          ataques, devem resolver a localiza��o
+- Finaliza��o de Rodada.                  do dano, aplicar�o seus valores nas
+                                          fichas de seus oponentes.
+   Iniciativa
+                                               Fase Final.
+na fase de iniciativa cada jogador rola
+2d6, esta rolagem vai determinar qual      Os efeitos dos danos n�o entram em
+lado inicia jogando primeiro, se os       vigor ate o fim da fase de disparo de
+valores forem iguais role novamente       armas na fase final , Isso significa que
+todos os dados. A iniciativa e rolada     todos os disparos de armas declarados
+novamente em todas as rodadas.            ser�o resolvidos mesmo que a arma
+                                          tenha sido destru�da durante a adi��o do
+   Movimento                              dano nas partes da unidade. Ao final
+                                          desta faze a rodada termina e uma nova
+A fase de movimento inicia com o lado     se inicia. A fase final � a fase onde os
+de tirar o menor valor na iniciativa,     jogadores riscam as armas destru�das na
+seguido do que tira o valor maior, nesta  folha de seus mechas, e os efeitos da
+fase todos devem dar uma a��o de          destrui��o s�o aplicados, mechas
+movimento a suas unidades, n�o se         destru�dos s�o retirados do campo.
+mover e considerado uma a��o de
+movimento.                                Os dois jogadores iniciam uma nova
+                                          rodada, rolando novamente a fase de
+ Disparo de armas                         iniciativa, as fases se repetem ate o fim
+                                          da partida.
+Na fase de disparo de armas o lado que
+tirou a iniciativa menor declara qual       conclavedaaventura.blogspot.com/
+armas vai disparar contra seu oponente,
+dando uma a��o de ataque a sua
+unidade, ele pode declarar que n�o vai
+disparar armas se quiser, o lado com a
+
+02
+
+
+  Lendo a Ficha de Jogo                 2 Dados do Mech.
+
+Primeiramente vamos enumerar e          A tabela do lado esquerdo tem as
+explicar os elementos da ficha de jogo  informa��es principais do Mech. (Seu
+dos Mechs nas regras BGB, as 4 �rias    peso, Valores de deslocamento e de
+em destaque s�o:                        Armas.)
+
+1 Diagrama de Blindagem.                3 Dados do Piloto.
+
+O diagrama do lado direito superior da  Esta guia tem o valor da Habilidade de
+ficha mostra os pontos de Blindagem     Artilharia. (Gunnery Skill)
+das partes do Mech. Sempre que
+receber dano, o jogador vai marcar      4 Tabela de Acertos
+estes pontos, caso acerte uma �ria que
+j� foi destru�da, o dano ser�           Esta tabela mostra os locais onde os
+transferido usando a tabela de          tiros do oponente acertam, role 2d6 e
+transfer�ncia de dano.                  compare o resultado com esta tabela
+                                        para definir o local que receber� os
+                                        pontos de dano.
+
+Nota do Tradutor: Durante todo este documento vamos nos referir as regras como BGB, que seria
+a abrevia��o do termo "Beginner Box", que � de onde estas regras foram copiladas e traduzidas.
+
+                                                                                                                                         03
+
+
+Capitulo 1 - (Fase de Movimento)         Saltar (Pular)
+                                          Unidades que possuam pontos de
+Tipos de Movimentos
+o deslocamento das unidades durante      Movimento (PM) em SALTO podem
+a fase de movimento, pode ser            escolher esta op��o para se mover, ele
+realizado com tr�s tipos de movimento:   vai deslocar sua unidade pelo tabuleiro
+Andar, correr e saltar. N�o se mover     gastando Pontos de movimento (PM)
+tamb�m e considerado uma a��o de         para cada espa�o que saltar, ele pode
+movimento.                               girar seu eixo para mudar o lado onde
+                                         seu arco frontal est� apontado depois
+Manter posi��o (n�o mover)               de realizar a a��o, a a��o SALTO
+esta a��o manter a unidade no mesmo      ignora "terrenos e unidades inimigas"
+espa�o que ocupa, n�o haver� gasto       em seu caminho durante o movimento,
+de "moviment points" (MP), n�o e         mas ao termino do movimento a
+poss�vel girar no eixo da unidade para   unidade n�o pode ocupar um espa�o
+mudar seu arco frontal de posi��o.       ocupado por outra unidade. Pular soma
+                                         +3 ao calculo do ataque.
+Andar (deslocamento lento)
+com esta a��o, o jogador vai deslocar      (ATAQUER MOVIMENT MODFIER)
+sua unidade pelo tabuleiro gastando
+pontos de movimento (PM) para cada       Pontos De Movimento (MP)
+espa�o que ele andar, ele pode ao          Cada a��o de movimento declarada
+custo de 1 PM girar seu eixo para
+mudar o lado onde seu arco frontal esta  gera um valor em pontos de
+apontado, alem de se deslocar de         movimento, eles s�o usados para se
+costas. Andar soma +1 ao calculo do      deslocar pelos Hex�gonos do
+ataque.                                  tabuleiro. (Chamado neste documento
+                                         algumas vezes de Espa�os)
+  (ATAQUER MOVIMENT MODFIER)
+                                          A unidade gasta 1PM para passar de
+Correr (deslocamento acelerado)          um espa�o para outro adjacente, todo
+ Com esta a��o o jogador vai se          MP n�o utilizado na fase de movimento
+                                         desta rodada � perdido, n�o sendo
+deslocar rapidamente e em uma            poss�vel acumular para usar na pr�xima
+distancia maior, ele vai deslocar sua    rodada.
+unidade pelo tabuleiro gastando Pontos
+de movimento (PM) para cada espa�o
+que andar, ele pode ao custo de 1 PM
+girar seu eixo para mudar o lado onde
+seu arco frontal esta apontado, mas
+n�o pode se deslocar de costas. Correr
+soma +2 ao calculo do ataque.
+
+  (ATAQUER MOVIMENT MODFIER)
+
+04
+
+
+Posicionamento (Arco frontal)              Andar um hex�gono.                       1 PM
+                                                             Deslocamento especial  2 PM
+Veja que cada espa�o do tabuleiro tem                                               3 PM
+seis lados retos, cada lado � uma          Andar em terreno Leve. (Light)
+"frente". Girar a unidade em seu eixo      Andar em terreno pesado. (Heavy)         1 PM
+para mudar sua posi��o frontal gasta
+1PM para cada lado percorrido. Por                         A��o de Movimento extra
+exemplo:
+                                           Girar sobre o eixo uma Face.
+ Olhando o exemplo, custa 3 PM girar para
+ficar de frente com o que estava em suas
+costas.
+
+                                           Capitulo 2 - (Fase de ATAQUE.)
+
+ Para andar s� � poss�vel se                 Depois que todos os jogadores
+locomover para o espa�o adjacente ao       completarem a Fase de Movimento de
+lado que esta apontado o Arco Frontal      um turno, as unidades entram em
+da Unidade. Andando � poss�vel             combate. Os jogadores das unidades
+retroceder, que � a a��o de adentrar o     disparam usando armas como m�sseis,
+espa�o que esta no arco traseiro da        lasers, canh�es autom�ticos e outros.
+unidade. Uma tabela mostra valores         Em Battletech, as armas causam dano
+para se locomover em terrenos              � armadura que protege cada unidade.
+especiais logo a frente.
+                                            Quando um ataque ou uma s�rie de
+Terrenos Especiais.                        ataques destr�i todos os pontos de
+                                           escudo de um local (c�rculos na folha
+Floresta Leve possui algumas arvores       de controle) todos os danos restantes
+espa�adas, � dif�cil se locomover          s�o transferidos para uma armadura
+nestas Arias, por isto gasta-se 1 PM a     adjacente mais pr�xima da parte de
+mais para entrar no espa�o                 dentro do mecha, como aparece no
+caracterizado como Leve (Light),           diagrama de Transfer�ncia de danos
+Floresta Pesada tem mais arvores           nas folhas de controle das Unidades.
+juntas e � muito mais dif�cil de se
+locomover, gasta-se 2PM a mais para
+entrar no espa�o caracterizado como
+Pesado (Heavy).
+
+                                                                                          05
+
+
+    Linha de Tiro (LDT)                      se o dificuldade de sua NA for maior
+                                             que 12) o jogador deve rolar o ataque.
+    Para que uma unidade atire em outra,     Desta forma, entende-se que os
+    a unidade atacante deve ter uma linha    mechas destru�dos antes de rolar
+    de vis�o v�lida do alvo, o alvo deve     ataques, ainda v�o resolver suas
+    estar dentro do alcance de fogo das      rolagens normalmente.
+    armas e do �ngulo do Arco frontal da
+    unidade do jogador atacante, depois de
+    declarar todas as armas que ser�o
+    usadas no ataque, ele deve calcular o
+    Numero Alvo e na fase seguinte
+    resolver as rolagens de acerto de cada
+    uma individualmente.
+    O jogador atacante calcula a
+    possibilidade de um tiro atingir o alvo
+    com base na formula G.A.T.O.R.
+
+    Arco frontal
+
+     Os tr�s espa�os a frente do Mecha       Linha de Vis�o (LDV)
+    s�o chamados de Arco frontal, a partir
+    deles se calcula a linha de tiro do      Primeiro confira a Linha de vis�o Para
+    atacante, unidades fora do �ngulo de     atacar um alvo, deve haver uma linha
+    disparo est�o impossibilitadas de        de vis�o (LDV) limpo entre o alvo e o
+    serem atacadas.                          atacante. A LDV entre duas unidades �
+                                             uma linha reta que vai do centro do
+    Declara��o de ataque.                    hex�gono da unidade atacante para o
+                                             centro do hex�gono da unidade alvo.
+    Conforme descrito em Sequ�ncia de        Qualquer hex�gono que cruza a linha
+    jogos, todos os ataques s�o              Faz parte do LDV, mesmo que a linha
+    declarados antes que qualquer um seja    cruze apenas um Canto do hex�gono.
+    resolvido. Somente ataques declarados    Se o LDV passar exatamente entre
+    durante a declara��o de ataque com       dois hex�gonos, o player que controla
+    armas podem ser resolvidos, armas        a unidade atacada decide qual dos
+    n�o declaradas n�o podem ser             dois hex�gonos atravesse o LDV.
+    disparadas, todas as rolagens s�o
+    resolvidos na fase de ataque de armas.    O hex�gono escolhido � usado para
+    Todos os Ataques declarados por uma      todos os ataques entre essas duas
+    unidade devem ser resolvidos antes de    unidades pelo resto do turno.
+    outra unidade poder resolver os seus
+    ataques, mesmo que o alvo desejado        Os hex�gonos que cont�m as
+    seja destru�do antes de todos os         unidades atacantes e alvo, n�o
+    ataques contra ele forem finalisados     contam com a finalidade de determinar
+    (embora um ataque possa ser abortado     o LDV e nunca interferem com o LDV.
+
+06
+
+
+     Calculo do G.A.T.O.R                  Somados todos os valores, o numero
+                                         resultante � o numero alvo da rolagem
+ Antes de mais nada, para acertar o      de dados, a rolagem deve alcan�ar
+alvo de um ataque � preciso obter um     um numero maior ou igual ao alvo
+numero alvo para a rolagem de dados,     para um ataque ser bem sucedido.
+este numero alvo � calculado com a
+formula G.A.T.O.R, esta sigla � um        OBS: Um valor 12 na rolagem dos
+conjunto de termos em ingl�s, para       2d6 n�o � acerto autom�tico, um
+entender melhor vou explicar o que �     numero alvo maior que 12 para
+a sigla G.A.T.O.R:                       acertar � considerado Falha autom�tica.
+
+G Gunnery Skill Rating -                 Rolando Disparos
+
+  Habilidade de tiro do piloto. Na          Explicado como funciona a linha de
+  Amostra de regras da Beginner Box       tiro vamos falar das rolagens que
+  (BGB) ela est� fixa em 4. Mas           definem se o tiro acertou ou n�o o seu
+  usando cartas de pilotos ela muda de    alvo. Como j� foi dito, usando a
+  acordo com o piloto.                    formula: G.A.T.O.R , somamos todos
+                                          os modificadores para obter um valor
+A Attacker movement -                     de NA (Numero Alvo) rolamos 2d6 e o
+                                          valor dos n�meros rolados nos dados
+  O modificador do tipo de movimento      deve ser maior ou igual ao NA
+  realizado pelo atacante que declarou    (Numero Alvo).
+  o tiro. (0 para ficar parado, 1 para
+  andar, 2 para correr e 3 para pular.)  Capitulo 3 - (Regras de Dano)
+
+T Target movement -                        Depois da fase de combate entra a
+                                          fase final, � nesta fase ocorre a
+   Um modificador � somado ao valor       rolagem de local de acerto e a
+  do numero alvo de acordo com a          distribui��o do dano.
+  quantidade de Espa�os percorrido
+  pela unidade Alvo. (Vide tabela no        Dano � o valor que as armas
+  fim do arquivo.)                        disparadas subtraem da armadura de
+                                          um mech. (OBS: As fichas de BGB tem
+O Other modifiers -
+                                          apenas o valor de estrutura externa.)
+  Neste ponto entra o modificador de
+  terreno, se houverem florestas leves       Quando um mech recebe dano ele
+  ou pesadas na linha de tiro. (+1 para   rola 2d6 para definir onde ele foi
+  Leve e +2 para Pesado)                  alocado, de acordo com a tabela de
+                                          aloca��o de dano em sua ficha.
+R Range modifiers -                        Sempre que um ataque for resolvido,
+                                          com um acerto , ele causa o valor de
+     As armas possuem modificadores       "Dano" da arma, na sua Ficha ele �
+ de tiro para distancias diferentes em    representado por um numero na
+ cada arma, as distancias s�o Curto,      coluna.
+ m�dio e Longo. (Em ingl�s descritos
+
+ como Short , Medium e Long)
+
+                                                                                  07
+
+
+     Aqui est�o marcados em verde na              Exemplo de Calculo:
+    imagem de exemplo. Armas de M�sseis           Vamos calcular a linha de tiro do
+    tem um valor de dano por m�ssil               mech da imagem. O mech B Correu
+    disparado, � preciso rolar 2d6 em uma         5 hex�gonos, o Mech A andou 3
+    tabela para saber quantos m�sseis             hex�gonos e virou uma face, para seu
+    acertaram o alvo durante o ataque.            alvo ficar em seu arco frontal, assim
+                                                  terminando a fase de movimento, o
+      (Dica: O dano de m�sseis � agrupado em      Mech A declaram ataque com sua
+                                                  arma, o Laser Grande. Calculando
+      conjuntos de 5, durante a rolagem de local  seu Tiro pela Rota 1 da imagem.
+       acertado role um para cada 5 pontos de     Usando G.A.T.O.R na pr�tica, G. �
+                                                  Artilharia - Seu valor Base de piloto �
+               dano que acertarem o alvo.)        4. A. Movimento do atacante - Andar
+                                                  soma +1 ao total. T. Movimento do
+    Acertando ou n�o, algumas armas               alvo - o alvo deslocou 5 espa�os, na
+    possuem Carga de disparos limitada,           tabela corresponde a +2. O. Outros
+    nestes casos marque o uso de uma              modificadores - a rota 1 tem duas
+    muni��o , para saber a quantidade             florestas leves, isso soma +2 ao total.
+    basta consultar a guia:                       R. Alcance da arma - O alvo est� a
+                                                  exatos 4 espa�os do atacante, o
+          Tipo de muni��o (Ammo Type)             Laser tem alcance Curto (+0) para o
+      (A guia esta grifada em Azul no exemplo.)   alvo.
+
+                                                   Assim a NA do Laser Grande fica 9,
+                                                  rolando 9 ou mais ele acerta o tiro.
+
+08
+
+
+Alcance de Disparo                       Por exemplo:
+
+ As armas de um mech tem tr�s tipos       O SRM6 tem a sigla DE (LT), indicando que
+de alcance, s�o eles Curto, M�dio e      est� alocado no Dorso esquerdo (Left
+Longo. Alcance de armas � o ultimo       Torso), se esta parte for destru�da a arma e
+modificador da formula de GATOR, ele     qualquer outra equipada neste local, n�o
+conta quantos hex�gonos o alvo est�      pode mais atirar.
+de dist�ncia do atacante e define um
+modificador.                              Efeito das pernas destru�das
+
+ Curto: dentro deste alcance o            Se uma perna de um Mecha �
+ modificador � +0. (ou nulo)              destru�da ele n�o pode mais mover
+                                          correndo ou saltando, quando
+ M�dio: Dentro deste alcance o            ambas as pernas s�o destru�das, n�o
+ modificador � +2.                        pode mais fazer qualquer a��o de
+                                          movimento, n�o pode virar no pr�prio
+ Longo: Dentro deste alcance o            eixo para mudar sua linha de tiro
+ modificador da rolagem � +4. Fora        durante o resto do jogo. No entanto,
+ deste alcance o alvo N�o pode ser        voc� pode disparar suas armas
+ atingido com a arma.                     normalmente at� ser completamente
+                                          destru�do.
+   Destrui��o do Mecha
+
+Se o torso direito ou esquerdo de um     Destruindo uma unidade
+mecanismo perde todos os seus
+pontos de durabilidade (c�rculos), o     Um mecha � considerado destru�do e
+bra�o correspondente � arrancado         fora do jogo se "sua cabe�a ou seu
+imediatamente e n�o pode sofrer mais     torso central" forem completamente
+danos. A perna Correspondente n�o        destru�dos.
+est� danificado. Se o torso central for
+destru�do, todo o mecanismo entra em      As unidades destru�das s�o
+colapso e o Mecha � destru�do.           removidas do mapa na fase final, da
+Ao destruir um bra�o ou dorso lateral,   rodada em que foram destru�dos.
+todas as armas que estavam
+equipadas nesta pe�a s�o inutilizadas
+para as pr�ximas rodadas, para
+identificar na coluna Local (loc) � uma
+sigla que representa onde no mecha a
+arma est�.
+
+                                                                                       09
+
+
+    Dano de M�sseis                         Capitulo 4 - (Fim de Partida)
+
+    Diferente das outras armas, os            Depois da fase de combate acontece
+    m�sseis tem uma peculiaridade, uma       a fase final, depois de resolver as
+    vez que o ataque seja bem sucedido,      rolagens de ataque e aplicar o dano
+    � rolado o numero individual de          nas planilhas das unidades, o jogador
+    m�sseis que acertaram o alvo.            risca as armas inutilizadas e retira os
+    Para isto usamos esta tabela:            mechas que foram destru�dos do
+                                             campo de batalha.
+    Role          TABELA DE Acerto            Um mecha que tenha Seu Dorso
+                         de m�sseis          central ou sua Cabe�a destru�da �
+                                             considerado Incapaz de continuar o
+          N� de m�sseis da arma disparada.   combate. Ter uma destas pe�as
+                                             "Destru�das" indica a derrota do Mech.
+     O numero rolado define quantos
+    m�sseis a arma acertou, isto tamb�m      OBS: As maquinas que n�o tenham
+    define o dano, algumas armas tem o       mais condi��o de continuar no
+    dano de 1 ponto por m�ssil, j� outras    combate, por perderem os seus dois
+    tem 2 pontos por m�ssil. Se 4 m�sseis    bra�os e duas pernas tamb�m s�o
+    de 1 ponto acertam o alvo, ele sofre 4   declaradas como derrotadas.
+    pontos de dano, se forem de 2 pontos
+    ele sofre 8 pontos de dano.                Quando � declarado fim da fase final
+                                             � rolada uma nova iniciativa e o jogo
+     O dano de m�sseis est� sujeito a        volta para a primeira fase
+    regra de agrupamento de dano.            novamente, � declarado vencedor o
+                                             jogador que ainda estiver com
+                                             mechas capazes de se mover em seu
+                                             time ou que tenha completado um
+                                             objetivo.
+
+                                                Fim do resumo de regras BGB
+
+    Agrupamento de Dano.
+
+    Sempre que uma arma de �ria como
+    Lan�adores de m�sseis � disparada, o
+    dano deve ser dividido em grupos de
+    5 Pontos. Caso o dano n�o seja um
+    m�ltiplo de 5, a divis�o ter� um grupo
+    com os pontos restantes.
+
+10
+
+
+   Transfer�ncia de Dano               Em um combate algumas armas
+                                       acertam o alvo no Bra�o Esquerdo.
+Quando causamos dano em uma            Elas s�o CDP, Laser Grande e
+parte do alvo, aplicamos os pontos de  MLA10, o CDP causa 10 pontos, o
+dano na �ria rolada, mas o que         MLA causa 10 e o Laser causa 8
+acontece se aplicarmos mais dano do    pontos. Para aplicar o dano do MLA �
+que os pontos de armadura do alvo      preciso dividir em dois grupos de
+podem aguentar?                        5 pontos de dano, assim o bra�o
+Bem... Temos a op��o de fazer a        recebe 28 pontos de dano no total.
+transfer�ncia do dano que sobrou
+para a armadura de uma das �rias        Sua armadura tem 22 pontos, ao
+adjacentes do alvo. Embora tenhamos    aplicar sobram 6 pontos, eles v�o
+falado isto no come�o deste            para a �ria do Dorso onde est�
+documento, pode ser um pouco           alocado o bra�o, ent�o estes pontos
+confuso como isso funciona, ent�o      ser�o enviado pela transfer�ncia de
+vamos ver um pequeno exemplo.          dano para a armadura do dorso
+                                       esquerdo.
+
+Diagrama de Blindagem
+
+                                                                                                         Diagrama de transfer�ncia da dano
+
+ Este livro n�o � uma tradu��o direta das regras do livro Beginner Box
+de Battltech, ele foi escrito com base em um resumo das regras e est�
+dispon�vel para c�pia e impress�o, apenas para uso pessoal. N�o pode
+ser comercializado ou negociado. O tradutor Erivaldo Fernandes (Erivas)
+espera que todos apreciem esta iniciativa.
+
+  A todos que quiserem distribuir c�pias deste livro, queria agradecer
+seu esfor�o pela expans�o da comunidade, muito obrigado.
+
+                                                                                                                                            11
+
+
+    - Iniciativa                                         Andar um hex�gono.                         1 PM
+    - Movimento                                                            Deslocamento especial    2 PM
+    - Disparo de Armas.                                                                             3 PM
+    - Finaliza��o de Rodada.                             Andar em terreno Leve. (Light)
+                                                         Andar em terreno pesado. (Heavy)           1 PM
+    G Gunnery Skill Rating - Valor de Acerto de tiro do
+                                                                         A��o de Movimento extra
+        Piloto. (Nestas regras fixo em 4.)
+                                                         Girar sobre o eixo uma Face.
+    A Attacker movement - Modificador do tipo de
+
+       Movimento do atacante.
+
+    T Target movement - Modificador referente a
+
+        quantos espa�os o alvo se moveu.
+
+    O Other modifiers - Modificadores de terreno.
+    R Range modifiers - .Modificadores de Dist�ncia.
+
+                                                                                     2      Dorso Central
+
+                                                                                     3      Bra�o Direito
+
+                                                                                     4      Bra�o Direito
+
+                                                                                     5      Perna Direita
+
+                                                                                     6      Dorso Direito
+
+    Acerto do Piloto (GATOR)                             Base 4                      7      Dorso Central
+                  Deslocamento do Atacante (GATOR)
+                                                           +0                        8      Dorso Esquerdo
+    Manter posi��o (Marcador Azul)                         +1
+    Andar (Marcador verde)                                 +2                        9      Perna Esquerda
+    Correr (Marcador Vermelho)                             +3
+    Pular (Marcador Amarelo)                                                         10     Bra�o Esquerdo
+                                                           +0
+                       Movimento do Alvo (GATOR)           +1                        11     Bra�o Esquerdo
+                                                           +2
+    Moveu de 0 a 2 Hex�gonos.                              +3                        12     Cabe�a
+    Moveu de 3 a 4 Hex�gonos.                              +4
+    Moveu de 5 a 6 Hex�gonos.                                                        Role    N� DE M�SSEIS DA ARMA DISPARADA.
+    Moveu de 7 a 9 Hex�gonos.                                                               2 4 5 6 10 15 20
+    Moveu 10 + Hex�gonos.                                                            (2D6)  1 11 2 3 5 6
+                                                                                            1 22 2 3 5 6
+                     Modificador de Terreno (GATOR)                                    2    1 22 3 4 6 9
+                                                                                       3    1 2 3 3 6 9 12
+    Limpo                                                +0                            4    1 2 3 4 6 9 12
+                                                                                       5    1 3 3 4 6 9 12
+    Floresta Leve (Light)                                +1 *                          6    2 3 3 4 6 9 12
+                                                                                       7    2 3 4 5 8 12 16
+    Floresta Pesada (Heavy)                              +2 *                          8    2 3 4 5 8 12 16
+                                                                                       9    2 4 5 6 10 15 20
+                   Modificador de Terreno (GATOR)                                     10    2 4 5 6 10 15 20
+                                                                                      11
+    Alcance Curto                                        +0                           12
+
+    Alcance M�dio                                        +1
+
+    Alcance Longo                                        +2
+
+    *Cumulativo por terreno atravessado , se o alvo estiver "dentro" do terreno +1.
+
+12
+
+
+Modelo: Griffin GRF-1N      TONELAGEM:   55
+Pontos de Movimento         CATEGORIA:   M�dio
+Andando: 5                  TECNOLOGIA:  Esfera Interior
+Correndo: 8
+Saltando: 5
+
+Invent�rio de Armas                 +0 +2 +4
+                                    Curt M�d Long
+Qnt Tipo         Local      Dano
+ 1 PPC                       10      6 12 18
+ 1 LRM 10        (BD)                7 14 21
+                 (DD)       1/MS
+
+Tipo de Muni��o             Cargas
+      *LRM10                   12
+
+2D6          Local          2D6          Local
+
+2         Dorso Central     8 Dorso Esquerdo
+
+3         Bra�o Direito     9 Perna Esquerda
+
+4         Bra�o Direito     10 Bra�o Esquerdo
+
+5         Perna Direita     11 Bra�o Esquerdo
+
+6         Dorso Direito     12           Cabe�a
+
+7         Dorso Central
+
+Ficha para Battletech BGB diagramada e traduzida para uso gratuito por Erivaldo Fernandes. (Erivas)
+
+Modelo: Wolverine WVR-6M
+
+Pontos de Movimento         TONELAGEM:   55
+                                         M�dio
+Andando: 5                  CATEGORIA:   Esfera Interior
+
+Correndo: 8                 TECNOLOGIA:
+
+Saltando: 5
+
+Invent�rio de Armas                 +0 +2 +4
+
+Qnt Tipo             Local  Dano    Curt M�d Long
+                            2/MS
+1 SRM6               (DE)           3    6       9
+                              8
+1 L. Grande          (BD)     5     5 10 15
+                              5
+1 L. M�dio           (CA)           3    6       9
+
+1 L. M�dio           (BD)           3    6       9
+
+Tipo de Muni��o             Cargas
+         *SRM6               15
+
+2D6          Local          2D6          Local
+
+2         Dorso Central     8 Dorso Esquerdo
+
+3         Bra�o Direito     9 Perna Esquerda
+
+4         Bra�o Direito     10 Bra�o Esquerdo
+
+5         Perna Direita     11 Bra�o Esquerdo
+
+6         Dorso Direito     12           Cabe�a
+
+7         Dorso Central
+
+Ficha para Battletech BGB diagramada e traduzida para uso gratuito por Erivaldo Fernandes. (Erivas)
+
+
+
+
+
+
+       Usando dados coloridos
+      Para marcar movimentos.
+
+Os dados de movimento ajudam os jogadores a lembrar quais Mechs se moveram
+e de que maneira.
+
+ N�o � obrigat�rio, � altamente recomendado que os jogadores usem esta regra,
+normalmente os dados Verdes s�o usados para marcar 'Mechs que andaram,
+dados Vermelhos para aqueles que correram e dados pretos para aqueles que
+pularam.
+
+ O n�mero exibido no dado � o N�mero Alvo gerado como resultado do
+movimento, um dado branco marca que o mech N�o Moveu e como n�o tem um
+numero zero, o numero "6" fica indicando um modificador de 0 (n�o se moveu), o
+movimento n�o pode ser alterado uma vez que um dado de movimento �
+colocado.
+
+  � melhor usar dados de tamanho e / ou cor diferente daqueles usados para os
+ataques de rolamento, para evitar confus�o depois que todas as armas de fogo
+forem completadas, remova todos os dados de movimento do tabuleiro no fim da
+rodada final.

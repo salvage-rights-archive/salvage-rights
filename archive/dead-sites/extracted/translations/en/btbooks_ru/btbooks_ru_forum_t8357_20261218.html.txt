@@ -1,0 +1,88 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8357_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Кастомы корпорации Titanium Era Arsenal
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8357
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 29529 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8357
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8357_20261218.html
+TITLE: Battletech Library Conference • View topic - Titanium Era Arsenal customs
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Titanium Era Arsenal customs
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 19
+• Page 1 of 1
+Reply with a quote
+Titanium Era Arsenal customs
+yoiuROKer » Sep 20, 2026 09:39 pm
+I thought and thought, let my custom ones lie here too, why not?)
+T-2 Smilodon
+A medium tank designed for mass supplies to planetary militias and mercenary units. Created proactively at the beginning of the Republican era by the young tank-building corporation Titanium Era Arsenal (TEA for short) as their first product on the Inner Sphere arms market. The T-2 combines good mobility, protection and weapons, while maintaining an adequate price tag due to the use of a fuel cell engine rather than a reactor. Smilodon's financial success allowed TEA to move on to riskier and more expensive projects.
+Added after 8 minutes 15 seconds:
+Stahlerner Tod ST10
+A super-heavy tank developed by the TEA tank-building corporation at the request of a number of Lyran military leaders. The ST10 embodies the "palace guard" concept put forward by TEA marketers at the beginning of the Dark Age. The Guardsman is a versatile and incredibly powerful combat unit, designed to strengthen the defense of key facilities such as sector capitals or critical industrial complexes. Before the start of the Landing and the migration of the Wolves, TEA did not even have the funds to design such a vehicle, even given the success of their T-2 tank. But defeats from the clans and fears about their future fate forced the Lyran aristocrats to fork out cash.
+The main armament of the ST10 is four plasma cannons, extremely versatile in use and dangerous for any target from armored infantry squads to mechs. Long-range combat on the tank is carried out by two LRM20 launchers, made on the basis of clan technology (for which we should thank the Sea Fox merchants). Perimeter-mounted missile defense systems and rapid-fire anti-personnel gauss protect the ST10 from a variety of small threats.
+In close urban combat, the ST10 is theoretically capable of destroying even a clan mech star one-on-one, but in open areas the super-heavy tank is not so effective. A total of about ten ST10s were produced, used for the defense of key palace and industrial complexes throughout the Lyran Commonwealth.
+Added after 11 minutes 39 seconds:
+Sauropod AE-4
+
+An ambitious project of a super-heavy tank from the TEA tank-building corporation. Developed after the limited success of their previous ST10 superheavy, the AE-4 was intended to be the first truly mass-produced superheavy tank in the Inner Sphere. Realizing that due to their low speed, such vehicles are poorly suited for the role of conventional armored vehicles, TEA decided to create not a tank but a super-heavy assault weapon. All AE-4 weapons are capable of indirect fire, which means it doesn’t matter that more moving targets can move out of the tank’s line of sight. Three Long Tom guns in a non-full rotation turret are not only capable of inflicting significant damage, but due to their large explosion radius they can easily deal with the most mobile enemy. During field testing, the AE-4 prototype easily emerged victorious in a fight with the spear of modern light 'Mechs, an extremely unpleasant opponent for such slow machines. Additional weapons are represented by two LRM20 launchers produced in the Internal Sphere, in order to reduce the cost of the project.
+Promoted on the arms market as a “land cruiser,” the AE-4 did not arouse the expected interest among potential customers. The main questions were about the strategic and operational mobility of the vehicle. Any unit equipped with Sauropods was only inferior in mobility to non-motorized infantry units. However, several batches of vehicles were acquired by the Capella Confederacy and the League of Free Worlds. Both powers used these tanks in battles with mobile mechs of the Clans, and with proper use of the AE4 they showed excellent results. But due to logistical problems, new batches of “land cruisers” were not ordered from the TEA.
+Last edited by yoiuROKer on Sep 21, 2026 00:26 am, edited 1 time in total.
+yoiuROKer
+Newbie
+Messages: 16
+Registered: 13 Aug 2025, 18:58
+Thanked (a): 6 times.
+Thanked: 31 times.
+Return to top
+Reply with a quote
+DELmar » Sep 20, 2026 11:22 pm
+Typical Lyran MBTs))). Didn't they send a prototype of the second tank to fight the rebellious Zulus?
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Re:
+yoiuROKer » Sep 21, 2026 00:31
+DELmar wrote: They didn’t send a prototype of the second tank to fight the rebellious Zulus?
+His distant ancestor, as the name hints at)
+Added after 32 minutes 48 seconds:
+I'll continue little by little...
+T-6 Lunokhod
+A heavy tank designed to operate in conditions where weapons of mass destruction are used. For a long time after the first two Succession Wars, the use of nuclear, biological and chemical weapons in the Inner Sphere was under an unspoken ban. In the era of Jihad, this restriction fell. As the experience of battles of that period showed, most of the armored vehicles of the Inner Sphere were poorly suited for operations in conditions of radiation and biological contamination. One of the first projects created by the tank-building corporation Titanium Era Arsenal was a tank capable of surviving such threats. But due to the long period of disarmament at the beginning of the Republic, work on it was suspended. Only after the destruction of the interstellar communication system did the TEM leadership assume that, due to the high probability of the outbreak of new global conflicts, such a tank would finally find buyers. And although the mass use of nuclear and biological weapons has not yet happened, the highly protected T-6 Lunokhod, capable of operating even on airless planets, has aroused interest in the arms market.
+
+T-6A is a combat vehicle for urban battles based on the Lunokhod heavy tank. The success of the basic T-6 in the arms market prompted TEM leadership to immediately approve the creation of its modifications and improved versions. The first problem that the engineers tried to solve was the mediocre firepower of a conventional Lunokhod. They approached the issue radically and installed a class 20 ultra-autocannon, which even required slightly weakening the turret armor. On paper everything turned out well, the weight of the salvo increased 4 times. But in reality, the T-6A suffered from insufficient range in open areas, and its small ammunition load let it down in cities and on rugged terrain. It is not surprising that this modification was most often purchased by planetary governments with little understanding of military affairs, mainly for intimidation at parades.
+T-6S is a support tank based on the T-6 Lunokhod heavy tank. The first truly successful modification of the Lunokhod was the version with the installation of twin LB-X class 5 autocannons. These versatile guns are well suited for countering light armored vehicles, as well as helicopters and even AKIs. In addition, the T-6S was equipped with a micro pulse laser, which is well suited for defense against infantry. Mobility and armor were retained from the basic Lunokhod. Often the T-6S was bought together with conventional T-6s, as a support and escort vehicle.
+T-6BD is an artillery tank based on the T-6 Lunokhod heavy tank. After the failure of the T-6A project, TEM engineers did not abandon the idea of ​​equipping the T-6 with powerful artillery weapons. For the second time, their gaze fell on a lightweight Sniper-type weapon. In terms of its effect on armor, it was not inferior to the main caliber of a conventional Lunokhod, but due to the large amount of explosives it could hit several targets at once. The price for this was a much shorter firing range. The same T-6A was taken as the basis, retaining the weakened turret armor. The T-6BD turned out better than its predecessor, but still did not find popularity. Its gun performed well against moving light targets and infantry, but in battle against heavy equipment it was of little use. And the expensive Lunokhod was mainly purchased to counter serious threats.
+T-6M - further modernization of the T-6 Lunokhod heavy tank. In connection with the success of the basic version of the T-6, the TEM leadership decided not to hesitate and immediately begin modernizing the tank. Two programs were launched, the first involved strengthening the defensive potential with an increase in the weight of the tank. The second focused on the tank's armament. The result of work in the second direction was the T-6M version. The installation of a proton particle emitter made it possible to fully utilize the power of the onboard reactor. The LRM-15 long-range missile launcher was used both for firing at the enemy and for utilitarian tasks, such as laying mines or smoke. For defense against infantry, a machine gun was installed in the turret. The T-6M was unable to fully repeat the success of its predecessor due to increased prices, but still brought significant profits to TEM.
+
+T-6Ts is a modernization option for the T-6 Lunokhod heavy tank using clan weapons. The success of the T-6 did not go unnoticed by the merchants of the Sea Fox clan, who offered cooperation to the TEM leadership. The Foxes were willing to provide the corporation with access to some advanced technologies in exchange for shipments of tanks. Subsequently, the Foxes planned to sell Lunokhod-Ts mainly to the states of the Internal Sphere. The TEA, which had already purchased clan technology from the Foxes for a number of projects, requested access to the latest chemical lasers, ideal for tanks. Even though it was the technology of the Hell Horse Clan, the Foxes managed to obtain a batch of large chemical lasers. Three such lasers were installed in the T-6Ts. But the desired effect did not work out. The firepower was only slightly superior to the basic version, and the lasers themselves were difficult to maintain. Kony was also dissatisfied, having learned about the use of their technologies in such a project without their consent. As a result, only a small batch of T-6Ts was produced, which was handed over to the Foxes, and subsequently sent to the garrisons of the Clan Protectorate.
+T-7 "Mars Rover" - a deep modernization of the heavy tank T-6 "Lunokhod". In connection with the success of the basic version of the T-6, the TEM leadership decided not to hesitate and immediately begin modernizing the tank. Several programs were launched, one of which involved strengthening the defensive potential by increasing the weight of the tank to 75 tons. Within its framework, it was planned to strengthen the reservation, install an advanced laser active protection system and a smoke screen system. It was planned to install a bulldozer blade on the tank. We updated the electronics by placing a C3 computer on the “Slave” type network. For marketing reasons, the designation and name of the tank were changed. The newest T-7s were introduced to the market at the end of the 3140s, but did not arouse interest. For its weight and price, it was an extremely under-armed tank, although it was distinguished by its survivability.
+T-7Sh - modification of the T-7 "Mars Rover" assault tank with the installation of a mine trawl. It differs from the basic version in that it has slightly weakened frontal hull armor due to the installation of a trawl and dismantled smoke grenade launchers. The T-7Sh unexpectedly turned out to be successful on the arms market. But not like a tank, but like an armored mine clearing vehicle. The T-7Sh is head and shoulders above all its analogues in terms of survivability on the battlefield, and its lack of weapons is no longer such a significant disadvantage. As a result, by the early 3150s, sales of the T-7Sh exceeded the conventional Mars Rover by an order of magnitude.
+yoiuROKer
+Newbie
+Messages: 16
+Zaregis

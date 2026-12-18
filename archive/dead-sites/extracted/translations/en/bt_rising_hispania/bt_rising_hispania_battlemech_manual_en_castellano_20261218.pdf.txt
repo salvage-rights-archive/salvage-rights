@@ -1,0 +1,101 @@
+# English translation (machine translation)
+Source file: pages/bt_rising_hispania/bt_rising_hispania_battlemech_manual_en_castellano_20261218.pdf
+Title: BATTLEMECH MANUAL EN CASTELLANO
+Source URL: https://drive.google.com/file/d/10GRdx_ys6ND3oHP4Tx4B4G_Geo3QVI93/view
+Source language: Spanish (es)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 825802 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://drive.google.com/file/d/10GRdx_ys6ND3oHP4Tx4B4G_Geo3QVI93/view
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/bt_rising_hispania/bt_rising_hispania_battlemech_manual_en_castellano_20261218.pdf
+TITLE: BATTLEMECH MANUAL IN SPANISH
+CREDITS
+BattleTech Original Design Project Development Production Staff Cover Art
+   Jordan K. Weisman Keith Hann Art Director Alex Iglesias
+   L. Ross Babcock III Assistant Development Brent Evans
+   Sam Lewis Ray Arrastia Assistant Art Director Interior Artwork
+                                  Randall N. Bills Ray Arrastia
+BattleTech Line Developer Mary Kaempen Graphic Design & Layout Ray Arrastia Michael Kormarck
+   Ray Arrastia Additional Writing Ray Arrastia
+                                  Randall N. Bills David Kerber Doug Chaffee Marco Mazzoni
+BattleTech Line Editor Keith Hann
+   Aaron Cahall Chris Hart Matthew Cross Florian Mellies
+                                                                                                                         Ken Fairclough Neil Roberts
+                                                                                                                         Mark Hayden Anthony Scroggins
+                                                                                                                         Alex Iglesias Florian Stitz
+                                                                                                                         Alex Immerzeel Franz Vohwinkel
+Additional Review and Proofing Special Thanks From Keith Hann FIND US ONLINE:
+   Doug Buchanan, Rich Cencarik, Joshua M. DeBoe, To Ray, for a phone call out of the blue that got this precentor_martial@catalystgamelabs.com
+                                                                                                                               (email address for any BattleTech questions)
+Johannes Heidler, Andy Holtkamp, Alex Kaempen, ball rolling, and for making this baby look beautiful;        http://bg.battletech.com/
+Jan Prowell, Craig Reed, Scott Roberts, Geoff Swift, to Randall, for trusting some random freelancer (official BattleTech web pages)
+James Topa, Chris Wheeler, Matthew Wilsbacher, to run terrible experiments on his baby; to CA, http://www.CatalystGameLabs.com
+Peter Wort.                                                   Muninn, and Liao for invaluable help and fun IRC (Catalyst web pages)
+                                                              times; to c_gee, for a great chapter idea and putting http://store.catalystgamelabs.com
+Online Feedback some random stranger up; and lastly, to the helpful (online ordering)
+   Thanks to everyone online that provided initial General and his staff, who lived up to their legendary
+
+reputation for polite, civil discourse and provided Corrected fifth printing.
+BattleMech Manual suggestions: excellent feedback while piecing together this book.                 Published by Catalyst Game Labs,
+                                                                                                                             an imprint of InMediaRes Productions, LLC.
+   ActionButler, Asmo, Bartholomew bartholomew, Special Thanks From Randall Bills
+Bosefius, c_gee, cavingjan, cmoreland, This is the fourth BattleTech rulebook I've had the 7108 S. Pheasant Ridge Drive
+CrazyGrasshopper, Daemion, Daryk, Descronan, Spokane, Washington 99224
+Empyrus, fuzbuckle, Hammer, Hellraiser, Hobbes, honor of working across almost twenty years.
+I am Belch II, Ice_Trey, jackpot4, JadedFalcon, It's because of you, the amazing community of
+jimdigris, Karasu, Kharim, Lionheart, MadCapellan, BattleTech players, that this wonderful universe is
+Maingunnery, Martius, nckestrel, NeonKnight, still growing and experiencing a renaissance in so
+Nicolai_Malthus, Pa Weasely, Probable Koz, sadlerbw, many ways. Thank you for the privilege of being a
+Sartris, SCC, Scotty, SeeM, Sigil, skiltao, Stinger, part of this brilliant experience.
+Tai Dai Cultist, Vampire_Seraphin, Weirdo, Welshman,
+Wolf Reaper, worktroll, Wrangler.
+TOTAL WARFARE CREDITS & ACKNOWLEDGEMENTS
+                            Project Development: Randall N. Bills � Development Assistance: Herbert A. Beas III
+Additional design and development Playtesters/Proofers/Fact Checkers Mike Miller, Jeffrey "Fej" Morgan, Darrell "FlailingDeath"
+The following people have been involved in the creation The playtesters for any game line are a necessary Myers, Lou "Nukeloader" Myers, Andrew Norris, Mike
+and development of BattleTech rules, either by writing component in the creation of a solid product. However, Pfister, Max "Medron Pryde" Prohaska, Ben Rome,
+material that was assimilated into the main body of the when tackling something on the scope of Total Warfare, Richard Sardi�as, Christopher K. Searls, Chris Sheldon,
+rules, serving as the BattleTech line developer in the past, which involves the melding of twenty years worth of Alyson Sjardijn, Paul Sjardijn, Scott Stansbury, Joel
+or otherwise contributing to the game in a better way.         rules into a unified whole that far exceeds it constitute "Septicemia" Steverson, Rob Strathmann, Terry
+                                                              parts (particular when set against the millions-of-words Sweetapple, Dr. Geoff "97jedi" Swift, Lee Thoms, Roland
+Samuel B. Baker, Herb Beas, Randall N. Bills, Forest G. background of the vast scale of BattleTech history and Thigpen, Todd "BlueWeasel" Thrash, Andrew Timson,
+Brown, Chuck Crain, Chris Hartford, Clare Hess, Scott continuity) their roles are not only greatly expanded, John Unchelenko, Chris Wheeler, Paul Wolf, Patrick
+Jenkins, J. Andrew Keith, James R. Kellar, Dale Kemper, but become vital. A testament to the strength of Wynne; Gravedigger Arms Limited: James Humpula,
+L.R. "Butch" Leeper, Bryan LiBrandi, Jim Long, David the BattleTech community, their dedication knew Darlene Morgan, Aaron "Gravedigger" Pollyea, Jeff
+
+McCulloch, Jim Musser, Bryan Nystul, Mike Nystul, Blaine no bounds: the product is far superior due to their Skidmore, Charles "IronSphinx" Wilson; Singapore
+Pardoe, Boy F. Peterson Jr., Rick Raisley, Jerry Stenson, significant contributions.                                 Longshoremen: Jason Chodara, Leonard Conklin, Dan
+Christoffer Trossen, Wm. John Wheeler.                                                                                   Eastwood, Tom Evans, Rick "Rick Steele" Remmer, Chris
+                                                              Joel Agee, Brian Alter, Ray Arrastia, Ron Barter, Terren "Chungalo" Smith, Sam "Wasp" Snell, Jeremy Zuvich;
+Acknowledgments "Tel Hazen" Bruce, Rick Casarez, Doug Davidhizar, Brent Seacoast BattleTech Society: Debra Atkinson, David
+To the core group of people who, to one extent or Dill, Benjamin Disher, John "Quentil" Dzieniszewski, Baughman, James Bernard, Josh Carter, Alex Ellis, Korac
+another, have significantly contributed to keeping Dave Fanjoy, David Ferguson, Thomas Ferrell, Bruce MacArthur, Clayton Poland; Steel City MechWarriors:
+BattleTech not simply alive these last five years, but Ford, Eugen Fournes, John "AngelRipper" Frideres, Rich Cencarik, Rich Darr, Brian Golightly, Dave Lang,
+thriving once more: Ray Arrastia, Herb Beas, Loren Aaron "Bear" Gregory, Eric Hawkins, Glenn Hopkins, Drew Martin.
+Coleman, Warner Doles, David M. Stansel-Garner, Diane Ken Horner, John "Bleusman" Hudson, Darryl Hunt,
+Piron-Gelman, Jason Hardy, Chris Hartford, Jason Knight, Stephen "Blayde" King, Rod Klatt, Nadine Klatt, Michael And to all the players who fought through the endless
+Chris Lewis, David McCulloch, Ben Rome, Matt Plog, Paul "Konan" Koning, Peter LaCasse, Edward "Tenaka delays to get on-line questions answered over the years;
+Sjardijn, Peter Smith, Scott Taylor, Christoffer Trossen, Furey" Lafferty, Mark Maestas, Eberhard "Rote Baron" your questions generated numerous FAQs off of which
+ �ystein Tvedten, and Jason Vargas.                            von Massenbach, Brian McAuliffe, Tim McAuliffe, much clarification came about in this book.
+ �2017, 2021 The Topps Company, Inc. All Rights Reserved. BattleMech Manual, Classic BattleTech, BattleTech, 'Mech, BattleMech, MechWarrior and Topps logo are registered trademarks and/or trademarks of The
+Topps Company, Inc. in the United States and/or other countries. No part of this work may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, without the prior permission in
+writing of the Copyright Owner, nor be otherwise circulated in any form other than that in which it is published. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+CREDITS OF THE TRANSLATION INTO SPANISH
+You have before you the translation of the Battlemech Manual based on the 5th Printing. This translation has been possible
+thanks to the selfless work of Battletech fans, who, given the impossibility of obtaining the regulations in
+the Spanish language decided to proceed with its translation in a selfless and non-profit manner.
+We understand that if you have this translation it is because you also have the original manual in your possession.
+The regulations have been translated according to the knowledge of each of the people who have collaborated on it.
+English language and the game in particular. You may find denominations in it that do not coincide with those you
+know or use or that other words are not used or used in your play group. Don't worry, you're free
+
+to continue using them. This manual is an unofficial translation and as such is not canon, everyone can change the
+Name the weapons as you wish (not the rules we see you coming ;P ). If in your group you call the massive laser a laser
+superheavy (precisely that is one of the words that gave us the most headaches in translation) continues
+calling it that, nothing happens. Here you will have the reference with another name but you are not obliged to use it.
+Just remember, this manual has been translated by a group of fans with a great love for the
+game and in a totally disinterested way, not by a professional translator who charges for it. What's more, you're going to see
+some things that are going to seem strange to you, such as several tables that do not match the page on which they are
+they explain. The reason for this is very simple.

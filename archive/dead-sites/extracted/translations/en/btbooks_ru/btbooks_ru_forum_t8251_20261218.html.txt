@@ -1,0 +1,339 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8251_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Разные читерские самолетики
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8251
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (9891 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8251
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8251_20261218.html
+TITLE: Battletech Library Conference • View topic - Various cheat airplanes
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Various cheat airplanes
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 4
+• Page 1 of 1
+Reply with a quote
+Various cheat airplanes
+acefalcon » 09 Jul 2026, 17:13
+Somehow I thought, why not sketch a few pieces. Experts, what are your thoughts? Sad cheating or not?
+Code: Select all
+Hellcat II HCT-230
+Aerospace Fighter
+Base Tech Level: Standard (IS)
+Cost: 6,534,417 C-bills
+Weight: 50 tons
+BV: 1.786
+Movement: 7/11
+Engine: 250 XL
+Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Fuel Points: 480 (6.0 tons)
+Structural Integrity: 7
+Armor: 347 Heavy Ferro-Aluminum
+Armor
+-------------------
+Nose 104
+Left Wing 87
+Right Wing 87
+Aft           69
+Weapons            Loc Heat
+--------------------------------
+Large X-Pulse Laser NOS 14
+Large X-Pulse Laser NOS 14
+Medium Laser LWG 3
+Medium Laser RWG 3
+Medium Laser         AFT    3
+HCT-215 with revised weapons and armor. To hell with melee, let's throw 2 to 9 with increased accuracy on medium. The main gun has been moved to the nose, which is the dream of all witch pilots. In principle, the 215th already has two firing points there, somehow lasers will fit in. The armor is noticeably weaker.
+Code: Select all
+Thunderbird TRB-D60
+Aerospace Fighter
+Base Tech Level: Standard (IS)
+Cost: 16,511,400 C-bills
+Weight: 100 tons
+BV: 2,560
+Movement: 5/8
+Engine: 300 XL
+Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Fuel Points: 640 (8.0 tons)
+Structural Integrity: 10
+Armor: 421 Ferro-Aluminum
+Armor
+-------------------
+Nose 127
+Left Wing 105
+Right Wing 105
+Aft           84
+Weapons           Loc Heat
+------------------------------
+Light Gauss Rifle NOS 1
+Light Gauss Rifle NOS 1
+Light Gauss Rifle NOS 1
+Light Gauss Rifle NOS 1
+ER Medium Laser NOS 5
+ER Medium Laser LWG 5
+ER Medium Laser RWG 5
+ER Medium Laser AFT 5
+Ammo                   Loc  Shots
+-------------------------------------
+Light Gauss Rifle Ammo FSLG 16
+Light Gauss Rifle Ammo FSLG 16
+Light Gauss Rifle Ammo FSLG 16
+Light Gauss Rifle Ammo FSLG 16
+Gutted and rebuilt TRB-D56, designed for extreme long-range combat. The firepower is very so-so, but the bird will peck at the grain, especially when the target has nothing to respond to. Melee lasers... they just are.
+Code: Select all
+Sholagar SL-30
+Aerospace Fighter
+Base Tech Level: Standard (IS)
+Cost: 4,576,958 C-bills
+Weight: 35 tons
+BV: 949
+Movement: 10/15
+Engine: 280 XL
+Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Fuel Points: 640 (8.0 tons)
+Structural Integrity: 10
+Armor: 138 Heavy Ferro-Aluminum
+Armor
+-------------------
+Nose 41
+Left Wing 35
+Right Wing 35
+Aft           27
+Weapons                     Loc  Heat
+-----------------------------------------
+Binary Laser (Blazer) Cannon NOS 16
+Sholagar SL-21, which was very well done. Apart from the fuselage, nothing else remained. Much more armor and fuel. The only weapon is the Big Cannon in the nose, with good armor penetration.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+DELmar » 10 Jul 2026, 13:20
+
+At the same time, I, reading a fanfic about mechs against the Earth, just stopped at a meeting discussing AQIs like Helkets and Thunderbirds)))
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strub » 10 Jul 2026, 14:01
+acefalcon wrote:
+Hellcat II HCT-230
+For ASF, pulses and x-pulses shoot at the same range - medium. They heat up noticeably higher.
+If the topic is “cheat airplanes,” I would recommend throwing out all the weapons and putting two LPPC+capacitor in the nose and polishing the target with a computer, one SSRM-4 and one ton of missiles in the wings. SSRMs are obviously against smart guys with reflective armor.
+Well, or at least replace the X-pulses with normal ones.
+acefalcon wrote: Thunderbird TRB-D60
+Reimagining the "piano" Thunderbird? Well why not.
+Although it looks a lot like Two Aquillas welded together.
+acefalcon wrote: Sholagar SL-30
+Fat Seydlitz?
+Well, if you twist it, then again at a medium distance LPPC+capacitor can compete even with a pack of ERML, the “old” Bombast loses greatly in this regard.
+In terms of weight, it is 1 Bombast vs almost 2 LPPC+cap and 12 damage vs 2x10. It’s better to find a ton and put two ten each in the nose.
+Well, or I would advise not to change the concept of the machine much at all and rely on ERPPC + capacitor.
+Strub
+Well-read
+Messages: 334
+Registered: 29 Dec 2021, 00:14
+Thanked (a): 26 times.
+Thanked: 133 times.
+Return to top
+Reply with a quote
+Strange_novice » Jul 10, 2026, 11:08 pm
+The XL engine is good, but very expensive. I once assembled high-energy 100-ton AKIs using standard engines. 2 100t with standard engine or one with XL? Alas, the housekeeper of war is merciless to such developments. By the way, standard armor is also cheaper and simpler.
+Theia II THE II-01
+Aerospace Fighter
+Base Tech Level: Standard (IS)
+Tech Rating*: E/X-F-D-D
+Earliest Tech Date*: 2605 (Star League)
+Availability Era
+Prototype* -
+Production* -
+Common* 3045+ (Late Succession Wars - Renaissance and onwards)
+Cost: 6,737,250 C-bills
+Source: (Unknown)
+Weight: 100 tons
+BV: 2.272
+Movement: 5/8
+Engine: 300 Fusion
+Heat Sinks: 32 [64]
+Cockpit: Standard Cockpit
+Fuel Points: 0/400 (5.0 tons)
+Structural Integrity: 10
+Armor: 336 Standard
+Armor
+Nose 102
+Left Wing 81
+Right Wing 81
+Aft 72
+Weapons Loc Heat
+ER Large Laser NOS 12
+ER Large Laser NOS 12
+ER Large Laser NOS 12
+ER Large Laser NOS 12
+ER Large Laser NOS 12
+Small Laser (Q) RWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) LWG 1
+Quirks
+Combat Computer
+Atmospheric Flyer
+Easy to Pilot
+Easy to Maintain
+Rumble Seat (Legacy)
+Distracting
+Weapon Quirks
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+And a model for working on the ground, although it is also quite suitable for covering drops:
+Theia II THE II-02
+Aerospace Fighter
+Base Tech Level: Standard (IS)
+Tech Rating*: E/X-X-E-D
+Earliest Tech Date*: 3062 (Civil War)
+Availability Era
+Prototype* -
+Production* -
+Common* 3072+ (Jihad and onwards)
+Cost: 6,342,000 C-bills
+Source: (Unknown)
+Weight: 100 tons
+BV: 2.483
+Movement: 5/8
+Engine: 300 Fusion
+Heat Sinks: 26 [52]
+Cockpit: Standard Cockpit
+Fuel Points: 0/400 (5.0 tons)
+Structural Integrity: 10
+Armor: 336 Standard
+Armor
+Nose 102
+Left Wing 81
+
+Right Wing 81
+Aft 72
+Weapons Loc Heat
+Small Laser (Q) RWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) RWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) LWG 1
+Small Laser (Q) LWG 1
+Heavy PPC NOS 15
+Heavy PPC NOS 15
+Heavy PPC NOS 15
+Small Laser NOS 1
+Small Laser NOS 1
+Quirks
+Combat Computer
+Atmospheric Flyer
+Easy to Pilot
+Easy to Maintain
+Rumble Seat (Legacy)
+Weapon Quirks
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (RWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Small Laser (LWG): Inaccurate Weapon
+Strong, biting, cheap brick that does not require safety. If you throw it at an enemy, the enemy will be hurt. Easy to fly, there is a place for a pilot-instructor. The armor is standard. What more could you want?
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 4
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

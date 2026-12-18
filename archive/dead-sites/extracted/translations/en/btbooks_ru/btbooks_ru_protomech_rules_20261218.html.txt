@@ -1,0 +1,87 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_protomech_rules_20261218.html
+Title: Правила для протомехов Кланов (Clan ProtoMech rules, Russian translation)
+Source URL: http://btbooks.ru/html/ProtoMechRules.htm
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (11242 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://btbooks.ru/html/ProtoMechRules.htm
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_protomech_rules_20261218.html
+TITLE: Rules for Clan ProtoMechs (Clan ProtoMech rules, Russian translation)
+GAME
+RULES FOR CLAN PROTOMECHS
+Participation in the game
+Each of the five ProtoMechs at the Point is a separate combat unit. However, announcing the firing of an entire Point counts as a single announcement, and the player counts all of the Point's attacks before another player moves.
+unit.
+Warriors
+The unique nature of ProtoMechs means that their pilots do not need to make Piloting Rolls, and therefore only have a Shooting Skill.
+Damage to Pilot: A ProtoMech pilot can take the same amount of wounds as a normal BattleMech driver, and these wounds have the same effect. However, the ProtoMech pilot receives damage in more than just the standard way. He receives 1 point of damage each time a critical box is crossed out. Note that the pilot is not automatically wounded when a shot hits the head.
+Movement
+ProtoMechs move according to the same rules as combat robots, but with the following exceptions.
+Altitude Change: ProtoMech can only change altitude by 1 per hex (like Infantry or Vehicles), at a cost of 1 AP per level (like Combat Mech)
+Hex Congestion: For purposes of determining the hex congestion limit, the ProtoMech is counted as a vehicle. ProtoMechs cannot make an attack against a unit in the same hex as themselves.
+Buildings: ProtoMechs enter and move into buildings following infantry rules.
+Piloting Rolls: One of the advantages of ProtoMechs is their mobility. Because they are more
+Small and agile, proto-mechs cannot fall like combat robots. Although enemy attacks can cause the ProtoMech's leg to be torn off, the unit does not take damage from falling and
+immediately rises on the remaining leg.
+In game terms, this means that ProtoMechs do not need to make Pilot Rolls. They cannot fall, lie down or
+slip. Even destroying the ProtoMech's legs does not result in a game crash, although one in this case
+considered incapable of movement.
+Fight
+ProtoMechs perform and are subject to attacks in the same way as combat robots, with the following exceptions.
+Line of Sight: When determining Line of Sight (LOS), treat the ProtoMech as a vehicle. Unlike combat robots, they do not rise 1 height level above the terrain (although this rule can be waived if players use miniatures to play the game).
+Partial Cover: Because Since they are of low height, ProtoMechs cannot be in partial cover.
+WEAPON ATTACKS
+All standard rules for attacking combat robots with weapons apply to ProtoMechs. They can fire each of their weapons once per turn (though off-hand weapons cannot fire on the same turn as the main gun) and can attack one or more targets with standard modifiers.
+Firing Zones: ProtoMechs use the firing zones of combat robots and can rotate their torso according to standard rules. If the ProtoMech carries the main cannon, then this weapon can fire in the front, left and right zones, and therefore, taking into account the rotation of the torso, has a firing zone of 360 degrees.
+Missile Launchers: When firing missiles from non-standard missile launchers (such as the RBD-5 or RDD-7), roll on the Missile Hit Table column with a higher value. If the result of the roll shows that more missiles hit than were launched, then all the missiles hit the target. If the missile launcher has only one guide, then the attack is calculated as for a conventional weapon (i.e., if the attack is successful, the missile automatically hits the target).
+Lying combat robots:
+
+ProtoMechs cannot lie down or be considered prone.
+LOCATION OF IMPACT
+The location of the hit is determined by rolling a die on a separate ProtoMech Hit Location Table. This table is in the standard ProtoMech record sheet. A hit to a ProtoMech has no direction, and therefore they do not have a division of armor into rear and front. Both legs are considered one location, as is the torso.
+Near Miss: ProtoMechs are extremely difficult to target due to their agility and small size. Proto-Mechs are constantly on the move, and their limbs are small and difficult to hit. As a result, an attack (or part of an attack, in the case of missiles and similar weapons) that
+would hit a combat robot, it might pass by. As shown in the Impact Location Table for ProtoMechs, impact locations of 3 or 11 are considered to be a gap near the target. As a result, the ProtoMech does not receive any damage, although the attack is considered to have hit the target.
+Targeting Computer: Proto-Mechs are so small that even a targeting computer cannot help the pilot aim at their specific location. However, the standard -1 modifier still applies.
+DAMAGE
+The damage first destroys the armor at the point of impact and then causes internal damage, just as with combat robots. When a location is destroyed, the damage is reassigned as usual; damage from all locations is reassigned to the torso, including head damage.
+Roll for the Determining Critical Hits Table if
+the internal structure was damaged. Each location has a number of critical hit squares shown on the record sheet. Cross them out from left to right when the ProtoMech receives critical damage. Each time you cross off a critical hit box, the pilot receives a point of damage.
+When a location is destroyed, all critical hit cells
+are automatically crossed out, and all equipment in this location is destroyed.
+Critical hits are not reassigned, and extra critical hits on a location have no effect.
+The effects of various critical hits and location destructions are described below.
+Hand: For the first critical hit, add a +1 modifier to the hit value for all attacks from that hand, both for weapons mounted on it and for the main cannon. The second hit destroys the hand, along with the weapon on it (if any). After one of the arms has been destroyed, add a +2 modifier to all attacks from the main cannon. If both arms are destroyed, the main weapon cannot fire.
+Legs: The first critical hit to the legs reduces the ProtoMech's Step AP by 1 (recalculate the Run AP). A second critical hit reduces the Step's AP to half its initial value (round up,
+recalculate Run's AP). A third critical hit removes the legs and makes movement impossible, although the ProtoMech can still change direction to the 1st side of the hex during the Movement Phase. With the legs destroyed, the ProtoMech can no longer rotate its torso, but can fire its weapons.
+Torso: The first critical hit reduces Jump AP by 1, and can also destroy weapons built into the torso. To determine whether a weapon is damaged, roll 1D6. On a result of 1-2, Torso Weapon A [listed in the list of weapons] is destroyed. On a result of 3-4, Torso Weapon B is destroyed. Result 5-6 has no effect. The result indicating an empty or destroyed weapon slot is not transferred.
+A second critical hit reduces Jump's AP to half its original value (round up) and can also destroy the weapon (see above)
+The third critical hit destroys the engine and ProtoMech, and kills the pilot.
+Main Gun: The main gun cannot survive a critical hit.
+
+Attention, all hand damage effects for determining the main cannon firing modifier are cumulative. Those. if one arm is destroyed and the other is damaged, the overall modifier will be +3.
+Head: The first critical hit damages the sensors, adding a +1 to-hit modifier to all attacks (weapon or physical). The second critical hit destroys the head, giving a total +2 modifier to all attacks. Moreover, a ProtoMech with a destroyed head cannot attack targets within
+long range shooting.
+Because the pilot sits in the torso, then the ProtoMech experiences the destruction of the head.
+PHYSICAL ATTACKS
+Proto-Mechs are too small to punch or kick, and have too little mass to push, charge, or death-from-above. However, the ProtoMech can perform a single physical attack, which is a combination of punches, kicks, and other attacks. The total result of such efforts is a separate attack that inflicts 1 point of damage if the ProtoMech weighs from 1 to 5 tons, or 2 points for ProtoMechs from 6 to 9 tons. The base hit value for this attack is 4, with all the standard modifiers as for a kick. The attack can only be performed against a target in the front firing zone, and this zone does not change due to the rotation of the torso (just like for a kick). Unlike a kick, this attack does not force the target
+make a Pilot Roll. If the attack is successful, the location of the hit will be determined by the Hit Table when
+Pinke. If the target is a combat robot one level lower than the ProtoMech, use the Hit Table for Punch. When attacking vehicles, simply use the table in the appropriate direction.
+The ProtoMech itself can be the target of a physical attack, following the same rules as vehicles (i.e. kick if on the same level as the attacker; punch if 1 level higher than the attacker). Although he cannot be the target of a charge attack, he can be attacked with a jump attack. The attack uses the standard Impact Table for ProtoMechs, and since they cannot fall yet, an attack from above against a ProtoMech is practically useless.
+HEAT
+ProtoMechs cannot experience overheating. They are specially designed to dissipate all the heat generated.
+Special rules
+The same special rules apply to ProtoMechs as to combat robots, with the following exception.
+Anti-BattleMech Infantry: Proto-Mechs cannot be the target of anti-BattleMech infantry attacks.
+Battle Values: Since ProtoMech pilots do not have Piloting Skill, in order to determine the skill modifier for non-standard troops, use the 5th column in the BV Skill Multipliers Table.
+Landing (Dropping) of troops: Proto-mechs can carry out combat drops in the same way as combat robots. Because ProtoMech pilots do not have the Piloting Skill, then determine landing safety and dispersal as for armored infantry, making a separate roll for each ProtoMech.
+Ammo Drop: ProtoMechs cannot drop ammunition.
+Ejection: Proto-Mechs do not have such systems.
+Fire: Because Since they do not have a heat scale, fire (and Hell missiles) affect ProtoMechs as if they were vehicles.
+Environment: ProtoMechs tolerate extreme temperatures similar to vehicles. ProtoMech's APs do not increase for low gravity, although they decrease for high gravity. ProtoMechs cannot get stuck in a swamp, although they must pay additional AP like other units.
+Arm Swing: Regardless of the equipment in their hands, ProtoMechs cannot
+unfold (rotate) your hands.
+on the bookshelf

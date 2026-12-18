@@ -1,0 +1,187 @@
+# English translation (machine translation)
+Source file: pages/clanwolf_net/clanwolf_net_rpg_invasion_2017_warchest_20261218.pdf
+Title: CWG_RPG_Invasion_2017_Warchest.pdf
+Source URL: https://www.clanwolf.net/Dokumente/Szenarien/Warchest/CWG_RPG_Invasion_2017_Warchest.pdf
+Source language: German (de)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 206702 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.clanwolf.net/Documents/Szenarien/Warchest/CWG_RPG_Invasion_2017_Warchest.pdf
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_rpg_invasion_2017_warchest_20261218.pdf
+TITLE: CWG_RPG_Invasion_2017_Warchest.pdf
+Operation Revival
+            CLAN WOLF
+                                 Touman
+                                     vs.
+             INNER SPHERE
+                         Combined Forces
+                                 Alphastrike Scenarios
+                               3rd clan meeting, Clan Wolf Germany / Gamma (CWG)
+                                                           February 2017
+         What is the difference between Clan Wolf and other internet Clans?
+It is our friendship and our shared interests which are more than a game called MWO.
+           It is the drive to meet and spend time together. We are a community!
+                    We are Clan Wolf!
+                                                   MechWarrior, BattleMech, `Mech and
+                                                             AeroTech are registered
+                                                 trademarks of The Topps Company, Inc.
+                                                                All Rights Reserved.
+                                                                                                                                                                    2
+                                           www.clanwolf.net
+Operation Revival
+            CLAN WOLF
+                                 Touman
+                                     vs.
+             INNER SPHERE
+                         Combined Forces
+                                 Alphastrike Scenarios
+                               3rd clan meeting, Clan Wolf Germany / Gamma (CWG)
+                                                           February 2017
+                                                                                                                                                          3
+                           Content p.005
+                                    p.006
+1. Background "Operation Revival" p.008
+2. Forces at Play: Inner Sphere p.018
+3. Forces at Play: Clan Wolf p.019
+4. War Chest Campaign Rules p.031
+5. Campaign p.041
+6. Rules Addendum p.042
+7. Sequence of Play p.043
+8. Victory Points
+9. Alpha Strike Cards
+Inner Sphere 3048
+                                           4
+                    Operation Revival
+The Clan Invasion (known to the Clans as Operation Revival) refers to the massive Clan Invasion of
+the Inner Sphere, commencing with the arrival of Clans Jade Falcon, Wolf, Ghost Bear, and Smoke
+Jaguar in the near, coreward Periphery (The Rift and The Draconian Drift) in August, 3049. The Clan
+Invasion would continue for two and a half years, and increase in scope to include three more
+Invading Clans, but would end with the Battle of Tukayyid in June, 3052.
+Overview
+Operation Revival was intended to be the great return of General Kerensky's heirs. Ostensibly, the
+Clans intended to free the people of the Inner Sphere from the greed and corruption of the constantly
+warring Successor States, and recreate the great Star League. As such, the Clan Invaders focused
+their attention and their campaigns almost exclusively on units pledged to the Lords of the Great
+Houses. Only on rare occasions were neutral forces engaged, specifically the Com Guard garrisons.
+Although ComStar facilities were present on many of the planets conquered during Operation Revival,
+the Com Guards were ordered to remain neutral - the new Clan Invaders would simply be a different
+
+lord to whom ComStar could provide communication services. In an unlikely twist, these neutral Com
+Guards became the military which stopped the Clan invasion.
+Following the death of the invasion force's leader, ilKhan Leo Showers, in the Radstadt system in
+3050, the Clans briefly paused their invasion to return to their homeworlds and elect a new leader.
+With the resumption of hostilities, the "reserve" Clans Steel Viper and Nova Cat were added to the
+invasion force, supposedly to aid the efforts of Clans Jade Falcon and Smoke Jaguar respectively. A
+seventh Clan, Clan Diamond Shark, was put on reserve status. However, the additions of these
+reserve Clans were actually meant to hinder the progress by Clan Wolf's rivals, a machination by
+newly-elected ilKhan Ulric Kerensky of Clan Wolf: Clans Steel Viper and Nova Cat were intentionally
+assigned to invasion corridors already assigned to their bitter rivals.
+In another machination by ilKhan Ulric, the Clans "revealed" the ultimate goal of the Clan Invasion to
+ComStar in 3051 - Terra, ComStar's home. The rationale behind the Terran conquest was simple:
+the Clan capable of successfully conquering mankind's homeworld would become the ilClan, the
+Clan which would guide/control the creation of the new Star League. IlKhan Ulric (who was a
+Warden and so opposed to the invasion in the first place) gambled that ComStar would not stand idly
+while Terra was conquered. While the less sophisticated armies of the Successor Lords could not
+stop the Clans for some time, Ulric hoped either the more sophisticated Com Guards would stop the
+Clan invasion...or ensure Clan Wolf would become the ilClan. In either eventuality, Ulric's Warden
+stance would become ascendant.
+IlKhan Ulric Kerensky's gamble worked. His "revelation" prompted Precentor Martial Anastasius
+Focht to muster the Com Guard in defense of a proxy world - the Com Guards would defend a pair of
+objectives against each Clan on Tukayyid, a small "backwater" world in the Free Rasalhague
+Republic. Should the Com Guard fail, ComStar offered to surrender Terra rather than fight. After a
+month of combat, ComStar emerged victorious, and the ensuing Truce of Tukayyid, signed shortly
+thereafter between ilKhan Ulric Kerensky and ComStar Precentor Martial Anastasius Focht,
+stipulating the Clan Invasion could not commence again for 15 years.
+Source: "Sarna"
+                                                                                                                                                                      5
+The Inner Sphere at a Glance
+ Draconis Combine
+ The Combine is ruled by the Coordinator, the head of House Kurita. His court is
+ located on Luthien. The Coordinator is a hereditary dictator who rules over him
+ domain armed with a well-equipped, fanatical military and an ever-pervasive,
+ all-seeing civilian bureaucracy. The Combine employs a large, skilled military force
+ Draconis Combine Mustered Soldiery, which has often been used to expand the realm.
+ Federated Commonwealth
+ The FedCom was an alliance between the Federated Suns and the Lyran
+ Commonwealth.In the spring of 3022 the two rulers of both Successor States meat
+ on Terra with Comstar as witness to the signing of the contract. The two realms
+ started training together for an eventual campaign of conquest, launching Operation
+ Galahad. On August 20, 3028, at the marriage ceremony of First Prince Hanse and
+ Archon-Designate Melissa, they started the 4th Succession War and later fought the
+ War of 3039. In early 3041 the Armed Forces of the Federated Commonwealth was
+ officially established.
+ Confederation Capella
+ It's a socialistic police state with strong Chinese and Russian influences, the
+ Confederation is ruled by the authoritarian Chancellor, who has almost always been a
+
+member of House Liao. During the years of the Succession Wars the Capellan
+ Confederation was the perpetual underdog, losing territory to its aggression
+ neighbors and perished on the brink of total collapse. Its current capital world is Sian.
+ Free Worlds League
+ The oldest of the Successor States and also the most democratic, although for many
+ of its history it was ruled under martial law by a Captain-General.. This post was
+ almost always held by a member of House Marik. It was mercantile and multicultural,
+ with strong European, Asian, American and Hindu influences and offered great
+ autonomy to its regions, which were a source of strength and weakness.
+ Free Rasalhague Republic
+ It was a nation born in the wake of the Fourth Succession War. Rasalhague's procla-
+ mation of independence on March 13, 3034 was quickly recognized by ComStar and
+ the Draconis Combine. Some Kuritan troops refused to obey Theodore's orders, but
+ he crushed them in the Ronin War.Lyran ruler Katrina Steiner turned over captured
+ Rasalhague planets to the FRR. The new state sought to appease both the Com-
+ monwealth and the Combine through neutrality.
+ ComStar
+ Founded in 2788 by the "Blessed" Jerome Blake, ComStar guards and maintains the
+ hyperpulse generator communications network. In 2788, Blake took control of Terra
+ and declared it a neutral world. He offered secure interstellar communication to all
+ Successful States that would pledge to respect the neutrality of the hyperpulse
+ generator stations and personnel. The Inner Sphere leaders recognized that open
+ communications were crucial to their survival and agreed to Blake's demands.
+ Source: "Sarna" et al., modified
+                                                                                                                                         6
+        Forces at Play: Inner Sphere
+          Inner Sphere SPECIAL COMMAND ABILITIES
+Planet Unit Skill Special Ability
+The Rock Kell Hounds, Elite Off-Map Movement,
+          First Kell Hounds Improved Mobility (Urban),
+                                                   Improved Initiative (Water),
+                                                   Improved Combat (Woods),
+                                                   Tactical adjustments
+          Phelan Kell Elite Lucky (2), Human TRO, Tact. Genius
+          Pirates* Reg Improved Combat (Urban)
+Icar Twelfth Star Guard, Reg Sharp Shooters,
+          Third Regiment Environmental Specialist (Woods),
+                                            Environmental Specialist (Rough)
+Rasalhague First Drak�ns* Vet Communications Disruption
+                   (roll 1-2)
+                                            Attack Specialization
+          Second Drak�ns* Vet Improved Initiative (Hills)
+          (roll 2-3)
+                                            Brawlers
+          Third Freeman* Vet Sharp Shooters
+          (roll 4-5)
+                                            Improved Mobility (Urban)
+          Rasalhague Militia* Green -
+Tamar Kelswa Guards* Reg Defense Specialization
+          Tamar War College* Reg Sharp Shooters
+Satalice Third Drak�ns* Vet Improved Combat (Open)
+                                            Communications disruption
+          First Satalice Armored* Vet Improved Initiative (Woods)
+          Division (1-3) Overrun Combat
+          Second Satalice Vet Off-Map Movement
+                                            Brawlers
+          *Armored Division (4-6)
+Tukayyid ComGuards 10th Army* Vet Focht Table
+
+Communication disruption
+* rolled AS Companion p. , rest canon Special Command Abilities - AS Companion p.44
+                                                                                                                                               7
+                       Forces at Play: Inner Sphere
+Inner Sphere Generic Force
+                                                                                                                                       8
+      Forces at Play: Inner Sphere
+    Clan Wolf
+            Then the order came, "Furl the sails.
+               Ready to jump, mighty warriors.

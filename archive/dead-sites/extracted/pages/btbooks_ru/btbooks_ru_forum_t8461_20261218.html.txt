@@ -1,0 +1,753 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8461
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8461_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - Марс, бог войны
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+Марс, бог войны
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+Сообщений: 10
+• Страница 1 из 1
+Ответить с цитатой
+Марс, бог войны
+acefalcon » 12 ноя 2026, 13:06
+... или что бы было, если бы перед развалом Республики довели до ума концепцию сверхтяжёлого трехногого омнимеха.
+Все мы знаем, что Poseidon и Ares -- машины в общем-то прототипные, в серию пошедшие не от хорошей жизни. А что если размахнуться на все деньги?
+Mars MRS-O -- как раз такая машина. Микстеховый 200-тонный трёхногий омнимех с почти максимально возможной бронезащитой (48,5 т ферроламелярной брони). Максимальная скорость 32 км/ч (2/3) -- не проблема при весе носорога и толщине его шкуры.
+Даже с учётом встроенных в шасси 16 двойных клантеховых теплорассеивателей, Angel ECM и консоли для управления дронами, для омниподов остаётся 80 тонн и 44 критических слота.
+Конечно же он Difficult To Maintain и Oversized (плюс Non-Standard Parts). Из плюсов -- Command Mech (потому что это машина командира укрепрайона) и Stable.
+О цене и BV лучше не думать. Вообще. Не нужны вам эти циферки. Это босс уровня, не меньше.
+Код: Выделить всё
+Mars MRS-O
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 146,973,125 C-bills
+Weight: 200 tons
+BV: 5,480
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 46 [92]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons                   Loc  Heat  Omni
+-----------------------------------------
+ER PPC (Clan)              RA   15    Pod
+ER PPC (Clan)              RT   15    Pod
+ER PPC (Clan)              LT   15    Pod
+ER PPC (Clan)              LA   15    Pod
+ER PPC (Clan)              RA   15    Pod
+ER PPC (Clan)              LA   15    Pod
+C3 Computer (Master)       CT    0    Pod
+Small Pulse Laser (Clan)   CT    2    Pod
+Equipment                     Loc   Omni
+----------------------------------------
+Angel ECM Suite                CT  Fixed
+Remote Drone Command Console   HD  Fixed
+Targeting Computer (Clan)      RT   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Базовая конфигурация проста в своей пошлости: шесть клантеховых ER PPC под прицельным компьютером с достаточным охлаждением. 90 единиц урона на дальней с шестью шансами на смертельный хедшот, без взрывающихся компонентов и боекомплекта. Головной компьютер C3-сети может добавить интереса на случай, если вдруг под рукой есть какие-нибудь наводчики полегче и пошустрее. Клантеховый Small Pulse Laser -- на закуску, для борьбы с пехотой.
+Код: Выделить всё
+Mars MRS-OA
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 143,894,375 C-bills
+Weight: 200 tons
+BV: 4,443
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 21 [42]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons                    Loc  Heat  Omni
+------------------------------------------
+Arrow IV (Clan)             RA   10    Pod
+Arrow IV (Clan)             RT   10    Pod
+Arrow IV (Clan)             LT   10    Pod
+Arrow IV (Clan)             LA   10    Pod
+Medium Pulse Laser (Clan)   CT    4    Pod
+Medium Pulse Laser (Clan)   CT    4    Pod
+Medium Pulse Laser (Clan)   CT    4    Pod
+Medium Pulse Laser (Clan)   CT    4    Pod
+Ammo           Loc  Shots  Omni
+-------------------------------
+Arrow IV Ammo   RA    5     Pod
+Arrow IV Ammo   RA    5     Pod
+Arrow IV Ammo   RA    5     Pod
+Arrow IV Ammo   RA    5     Pod
+Arrow IV Ammo   LA    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LA    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LA    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LA    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Arrow IV Ammo   LT    5     Pod
+Equipment                     Loc   Omni
+----------------------------------------
+Angel ECM Suite                CT  Fixed
+Remote Drone Command Console   HD  Fixed
+CASE II                        LT   Pod
+CASE II                        LA   Pod
+CASE II                        RA   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Альтернативная конфигурация A -- артиллерийская платформа, способная запускать одновременно четыре клантеховых Arrow IV. Для самообороны в ближнем бою есть батарея клантеховых же Medium Pulse Laser. Прикрытого CASE II боекомплекта хватит на 20 полных залпов.
+Код: Выделить всё
+Mars MRS-OB
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 146,223,125 C-bills
+Weight: 200 tons
+BV: 4,685
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 17 [34]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons                             Loc  Heat  Omni
+---------------------------------------------------
+Improved Heavy Gauss Rifle           LA    2    Pod
+Improved Heavy Gauss Rifle           RA    2    Pod
+LRM 20 (Clan)                        RT    6    Pod
+ER Large Pulse Laser (Clan)          LT   13    Pod
+ER Large Pulse Laser (Clan)          LT   13    Pod
+Anti-BattleArmor Pods (B-Pods) (R)   LL    0    Pod
+Anti-BattleArmor Pods (B-Pods)       CL    0    Pod
+Anti-BattleArmor Pods (B-Pods)       LL    0    Pod
+Anti-BattleArmor Pods (B-Pods) (R)   CL    0    Pod
+Anti-BattleArmor Pods (B-Pods)       RL    0    Pod
+Anti-BattleArmor Pods (B-Pods) (R)   RL    0    Pod
+Ammo                             Loc  Shots  Omni
+-------------------------------------------------
+Improved Heavy Gauss Rifle Ammo   RA    4     Pod
+Improved Heavy Gauss Rifle Ammo   LA    4     Pod
+Improved Heavy Gauss Rifle Ammo   LA    4     Pod
+Improved Heavy Gauss Rifle Ammo   LA    4     Pod
+Improved Heavy Gauss Rifle Ammo   RA    4     Pod
+Improved Heavy Gauss Rifle Ammo   RA    4     Pod
+Improved Heavy Gauss Rifle Ammo   LA    4     Pod
+Improved Heavy Gauss Rifle Ammo   RA    4     Pod
+LRM 20 Ammo                       RT    6     Pod
+LRM 20 Ammo                       RT    6     Pod
+LRM 20 Ammo                       RT    6     Pod
+LRM 20 Ammo                       RT    6     Pod
+Equipment                     Loc   Omni
+----------------------------------------
+Angel ECM Suite                CT  Fixed
+Remote Drone Command Console   HD  Fixed
+CASE II                        LA   Pod
+CASE II                        RA   Pod
+Artemis IV FCS (Clan)          RT   Pod
+CASE II                        RT   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Альтернативная конфигурация B предназначена для боя на дальней и средней дистанции. Пара Improved Heavy Gauss, ER Large Pulse Laser и единственная клантеховая LRM 20 дают неплохой вес залпа. Охлаждения на альфа-страйк чуть-чуть не хватает, но это не критично. Боекомплекта много, систем CASE II -- тоже. Ноги забиты B-pod, чтобы бронепехота не лезла.
+Код: Выделить всё
+Mars MRS-OC
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 143,793,125 C-bills
+Weight: 200 tons
+BV: 4,216
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 24 [48]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons  Loc  Heat  Omni
+------------------------
+MRM 40    LT   12    Pod
+MRM 40    RA   12    Pod
+MRM 40    LA   12    Pod
+MRM 40    RT   12    Pod
+Ammo         Loc  Shots  Omni
+-----------------------------
+MRM 40 Ammo   LT    6     Pod
+MRM 40 Ammo   LA    6     Pod
+MRM 40 Ammo   LA    6     Pod
+MRM 40 Ammo   LT    6     Pod
+MRM 40 Ammo   RT    6     Pod
+MRM 40 Ammo   RA    6     Pod
+MRM 40 Ammo   RA    6     Pod
+MRM 40 Ammo   LT    6     Pod
+MRM 40 Ammo   LT    6     Pod
+MRM 40 Ammo   RT    6     Pod
+MRM 40 Ammo   RA    6     Pod
+MRM 40 Ammo   RA    6     Pod
+MRM 40 Ammo   LA    6     Pod
+MRM 40 Ammo   LA    6     Pod
+MRM 40 Ammo   RT    6     Pod
+MRM 40 Ammo   RT    6     Pod
+Equipment                     Loc   Omni
+----------------------------------------
+Angel ECM Suite                CT  Fixed
+Remote Drone Command Console   HD  Fixed
+Apollo MRM FCS                 LA   Pod
+Apollo MRM FCS                 RT   Pod
+Apollo MRM FCS                 RA   Pod
+Apollo MRM FCS                 LT   Pod
+CASE II                        LA   Pod
+CASE II                        LT   Pod
+CASE II                        RT   Pod
+CASE II                        RA   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Альтернативная конфигурация C -- это Очень Много Ракет на ближней и средней дистанции. Четыре MRM 40 c СУО Apollo. Больше ничего. Боекомплекта очень много, но он весь прикрыт CASE II. Охлаждения хватает впритык. Главная проблема -- нечем стрелять дальше 450 метров (15 гексов), что для машины 2/3 может быть больно. Если вдруг попадёт всем, противнику не поздоровится, но вероятность такого исхода очень сомнительная.
+Код: Выделить всё
+Mars MRS-OD
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 142,908,125 C-bills
+Source: (Unknown)
+Weight: 200 tons
+BV: 4,862
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 18 [36]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons                Loc  Heat  Omni
+--------------------------------------
+ER Large Laser (Clan)   LA   12    Pod
+ER Large Laser (Clan)   LA   12    Pod
+ER Large Laser (Clan)   RA   12    Pod
+ER Large Laser (Clan)   RA   12    Pod
+MML 7                   LA    4    Pod
+MML 7                   RA    4    Pod
+MML 7                   LA    4    Pod
+MML 7                   RA    4    Pod
+Rotary AC/5 (Clan)      RT    1    Pod
+Rotary AC/5 (Clan)      LT    1    Pod
+Ammo              Loc  Shots  Omni
+----------------------------------
+MML 7 SRM Ammo     LA    14    Pod
+MML 7 SRM Ammo     RA    14    Pod
+MML 7 SRM Ammo     LA    14    Pod
+MML 7 SRM Ammo     RA    14    Pod
+MML 7 LRM Ammo     RA    17    Pod
+MML 7 LRM Ammo     RA    17    Pod
+MML 7 LRM Ammo     LA    17    Pod
+MML 7 LRM Ammo     LA    17    Pod
+Rotary AC/5 Ammo   RA    20    Pod
+Rotary AC/5 Ammo   LA    20    Pod
+Rotary AC/5 Ammo   LA    20    Pod
+Rotary AC/5 Ammo   RA    20    Pod
+Equipment                     Loc   Omni
+----------------------------------------
+Angel ECM Suite                CT  Fixed
+Remote Drone Command Console   HD  Fixed
+Targeting Computer (Clan)      CT   Pod
+CASE II                        RA   Pod
+CASE II                        LA   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Альтернативная конфигурация D сильно перегружена разноплановым оружием -- четыре клантеховых ER Large Laser и две Rotary AC/5 под прицельным компьютером, четыре MML 7. Боекомплекта, прикрытого CASE II, традиционно много. Охлаждения едва хватает на стрельбу половиной из всего этого богатства.
+Код: Выделить всё
+Mars MRS-OE
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 156,550,625 C-bills
+Weight: 200 tons
+BV: 4,177
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 16 [32]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons                 Loc  Heat  Omni
+---------------------------------------
+Extended LRM 20          CT   10    Pod
+Extended LRM 20          RT   10    Pod
+Extended LRM 20          LT   10    Pod
+C3 Computer (Master)     RT    0    Pod
+C3 Computer (Master)     LT    0    Pod
+ER Medium Laser (Clan)   CT    5    Pod
+ER Medium Laser (Clan)   CT    5    Pod
+Ammo                  Loc  Shots  Omni
+--------------------------------------
+Extended LRM 20 Ammo   LT    4     Pod
+Extended LRM 20 Ammo   LT    4     Pod
+Extended LRM 20 Ammo   LT    4     Pod
+Extended LRM 20 Ammo   LT    4     Pod
+Extended LRM 20 Ammo   LT    4     Pod
+Extended LRM 20 Ammo   RT    4     Pod
+Extended LRM 20 Ammo   LT    4     Pod
+Extended LRM 20 Ammo   RT    4     Pod
+Extended LRM 20 Ammo   RT    4     Pod
+Extended LRM 20 Ammo   RT    4     Pod
+Extended LRM 20 Ammo   RT    4     Pod
+Extended LRM 20 Ammo   RT    4     Pod
+Equipment                     Loc   Omni
+----------------------------------------
+Angel ECM Suite                CT  Fixed
+Remote Drone Command Console   HD  Fixed
+CASE II                        LT   Pod
+CASE II                        RT   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Альтернативная конфигурация E -- дальнобойная машина командира C3-роты. Огневая мощь для такой махины на первый взгляд скромная -- три LRM 20 вдали, два клантеховых ER Medim Laser вблизи и на средней. Но ракетные пусковые не обычные, а повышенной дальности, так что ближе километра к ближайшему противнику этой машине обычно и подходить не надо. Единственная конфигурация, у которой есть кисти рук -- для самообороны от любителей ближнего боя с ракетными платформами.
+Код: Выделить всё
+Mars MRS-OU
+Superheavy Tripod BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating: F/X-X-X-F
+Cost: 148,581,875 C-bills
+Weight: 200 tons
+BV: 5,093
+Role: Juggernaut
+Movement: 2/3
+Engine: 400 XL
+Double Heat Sinks: 31 [62]
+Cockpit: Superheavy Tripod Cockpit
+Gyro: Superheavy Gyro
+Internal: 340 (Endo Steel)
+Armor: 679 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     4       12
+Center Torso            60       90
+Center Torso (rear)              30
+Right Torso             42       64
+Right Torso (rear)               20
+Left Torso              42       64
+Left Torso (rear)                20
+Right Arm               33       65
+Left Arm                33       65
+Right Leg               42       83
+Left Leg                42       83
+Center Leg              42       83
+Weapons                            Loc  Heat  Omni
+--------------------------------------------------
+ER PPC (Clan)                       RA   15    Pod
+ER PPC (Clan)                       LA   15    Pod
+HAG/40 (Clan)                       RT    8    Pod
+Large Pulse Laser (Clan)            LT   10    Pod
+Large Pulse Laser (Clan)            LT   10    Pod
+Improved Heavy Large Laser (Clan)   LA   18    Pod
+Improved Heavy Large Laser (Clan)   RA   18    Pod
+Ammo                               Loc  Shots  Omni
+---------------------------------------------------
+Hyper-Assault Gauss Rifle/40 Ammo   RT    3     Pod
+Hyper-Assault Gauss Rifle/40 Ammo   RT    3     Pod
+Hyper-Assault Gauss Rifle/40 Ammo   RT    3     Pod
+Hyper-Assault Gauss Rifle/40 Ammo   RT    3     Pod
+Hyper-Assault Gauss Rifle/40 Ammo   RT    3     Pod
+Hyper-Assault Gauss Rifle/40 Ammo   RT    3     Pod
+Equipment                         Loc   Omni
+--------------------------------------------
+Angel ECM Suite                    CT  Fixed
+Remote Drone Command Console       HD  Fixed
+CASE II                            RT   Pod
+BattleMech/Vehicle HarJel System   LL   Pod
+BattleMech/Vehicle HarJel System   RL   Pod
+BattleMech/Vehicle HarJel System   LA   Pod
+BattleMech/Vehicle HarJel System   LT   Pod
+BattleMech/Vehicle HarJel System   CT   Pod
+BattleMech/Vehicle HarJel System   RT   Pod
+BattleMech/Vehicle HarJel System   CL   Pod
+BattleMech/Vehicle HarJel System   RA   Pod
+CASE II                            RA   Pod
+CASE II                            LA   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+---------------------
+Oversized
+Stable
+Difficult to Maintain
+Command Mech
+Non-Standard Parts
+Альтернативная конфигурация U предназначена для действий в вакууме, поэтому большинство локаций, кроме головы, защищены от разгерметизации харгелем. Высокая огневая мощь на дальней дистанции обеспечивается сочетание двух клантеховых ER PPC, двух Large Pulse laser и HAG/40, на средней протонники можно заменить на Improved Heavy large Laser'ы. Охлаждение примерно в полтора раза хуже, чем хотелось бы. Неплохо подходит для борьбы с АКИ, пытающимися штурмовать лунные базы (хотя при малой гравитации HAG/40 работает хуже, чем при невесомости).
+Jack, you have debauched my sloth!
+acefalcon
+Академик
+Сообщения: 6537
+Зарегистрирован: 25 янв 2011, 12:26
+Откуда: Желтогорск
+Благодарил (а): 1764 раз.
+Поблагодарили: 3662 раз.
+Награды: 6
+Вернуться к началу
+Ответить с цитатой
+Маленький Скорпион » 12 ноя 2026, 15:21
+acefalcon писал(а): шесть клантеховых ER PPC под прицельным компьютером с достаточным охлаждением
+...и если прибавить, что в кабине такого меха скорее окажется опытный стрелок с абилкой на ер-пипсы, чем регуляр, то секир-башка вражеским мехам он будет делать регулярно через called shots
+acefalcon писал(а): Четыре MRM 40 c СУО Apollo.
+В свете нового правила по saturation mode тоже штука зело полезная.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. № ∞
+S. Принимать до полного окобрения
+---------------------------------------------
+Справка действительна по предъявлении справки о наличии справки
+з.ы. Your logic sucks, bro.
+Маленький Скорпион
+Модератор
+Сообщения: 13124
+Зарегистрирован: 27 мар 2007, 22:52
+Откуда: няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17
+Благодарил (а): 2668 раз.
+Поблагодарили: 6184 раз.
+Награды: 3
+Сайт
+Вернуться к началу
+Ответить с цитатой
+Fulcrum » 12 ноя 2026, 20:56
+Как и в прошлый раз, скажу, что МРМ любят К3. 80 МРМ под К3 это страшно
+Fulcrum
+Продвинутый читатель
+Сообщения: 1024
+Зарегистрирован: 02 сен 2014, 18:24
+Благодарил (а): 187 раз.
+Поблагодарили: 468 раз.
+Вернуться к началу
+Ответить с цитатой
+Strange_novice » 12 ноя 2026, 21:39
+Скромное очарование микстеха (турнирное, если что).
+200 тонн, квад, 6 клановских больших пульсирующих лазеров, достаточное охлаждение, пусковая ракет ближнего боя с одной тонной дымовых ракет, ЕЦМ на всякий случай и 620 пунктов упрочнённой брони. Просто и без изысков - обкидываемся дымами (желательно действовать парами), ложимся в направлении противника (желательно в густой лес) и начинаем давить на гашетку. На ответный огонь можно очень долго не обращаться внимания. В принципе, даже потеря всех четырёх ног и одного полуторса не приведёт к выходу меха из строя. А ковырять эквивалент 1240 пунктов обычной брони можно очень и очень долго. Упасть мы не можем - мы уже лежим, штрафов на стрельбу за лежачее положение квад не имеет. Дымовое облако как раз высоты 2 (равно как и лес), так что добавляет сложности попадания по лежачему сверхбольшому меху, -1 за попадание за наш размер как раз компенсирует +1 за наше лежачее положение. Таранить нас всё равно нельзя (по крайней мере так считает мека), а подбегать и пинать под 6 клановских тяжёлых пульсов - ну милости просим. Пульсирующие лазеры с их -2 на стрельбу с лихвой компенсируют неточность сверхтяжёлого меха +1 на попадание по обычным мехам. Мелочь, а приятно. Вот это действительно босс )))
+N.B. А структура у нас внутрисферная, так что чисто технически шасси у нас внутрисферной выделки.
+AT-ST-2 ATS-02
+Superheavy Quad BattleMek
+Base Tech Level: Advanced Mixed (Base IS)
+Tech Rating*: F/X-X-F-F
+Earliest Tech Date*: 3077 (Jihad)
+Availability Era
+Prototype* -
+Production* 3080+ (Jihad and onwards)
+Common* -
+Cost: 106,456,000 C-bills
+Source: (Unknown)
+Weight: 200 tons
+BV: 4,882
+Movement: 2/2
+Engine: 400 XL
+Double Heat Sinks: 31 [62]
+Cockpit: Superheavy Cockpit
+Gyro: Superheavy Gyro
+Internal: 316 (Endo Steel)
+Armor: 620 (Hardened)
+Internal Armor
+Head 4 12
+Center Torso 60 100
+Center Torso (rear) 20
+Right Torso 42 64
+Right Torso (rear) 20
+Left Torso 42 64
+Left Torso (rear) 20
+Front Right Leg 42 80
+Front Left Leg 42 80
+Rear Right Leg 42 80
+Rear Left Leg 42 80
+Weapons Loc Heat
+Large Pulse Laser (T) (Clan) LT 10
+Large Pulse Laser (T) (Clan) LT 10
+Large Pulse Laser (T) (Clan) LT 10
+Large Pulse Laser (Clan) RT 10
+Large Pulse Laser (Clan) RT 10
+Large Pulse Laser (T) (Clan) LT 10
+SRM 6 (Clan) CT 4
+Ammo Loc Shots
+SRM 6 (Clan) Smoke Ammo RLL 15
+Equipment Loc
+BattleMech Turret (Quad) LT
+Angel ECM Suite HD
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+Маленький Скорпион » 13 ноя 2026, 07:47
+Strange_novice , вот это слоник так слоник
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. № ∞
+S. Принимать до полного окобрения
+---------------------------------------------
+Справка действительна по предъявлении справки о наличии справки
+з.ы. Your logic sucks, bro.
+Маленький Скорпион
+Модератор
+Сообщения: 13124
+Зарегистрирован: 27 мар 2007, 22:52
+Откуда: няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17
+Благодарил (а): 2668 раз.
+Поблагодарили: 6184 раз.
+Награды: 3
+Сайт
+Вернуться к началу
+Ответить с цитатой
+DELmar » 13 ноя 2026, 10:53
+Strange_novice
+для полного счастья только прицельного комплюхтеру не хватаеть)))
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Ответить с цитатой
+evil_one » 13 ноя 2026, 11:26
+Прицельный компьютер был на втором таком мехе. Мы со Стренджем на них затащили международный турнир. В финале против нас было 2 суперхеви: с 4 HAG40 и 19 Streak SRM 6.
+Russian Jade Falcon, Gyrfalcon Galaxy
+evil_one
+Продвинутый читатель
+Сообщения: 889
+Зарегистрирован: 07 окт 2009, 20:35
+Откуда: Красноярск
+Благодарил (а): 227 раз.
+Поблагодарили: 565 раз.
+Награды: 9
+ICQ
+Вернуться к началу
+Ответить с цитатой
+DoubleGreen » 13 ноя 2026, 11:56
+Император одобряет.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+Fulcrum » 13 ноя 2026, 23:37
+Стрендж прошел батлтех
+Fulcrum
+Продвинутый читатель
+Сообщения: 1024
+Зарегистрирован: 02 сен 2014, 18:24
+Благодарил (а): 187 раз.
+Поблагодарили: 468 раз.
+Вернуться к началу
+Ответить с цитатой
+yoiuROKer » 14 ноя 2026, 05:01
+Мой старенький подход к 200-тонному триподу. Шесть стрик ЛРМ 20, четыре клановых больших ЕР лазера. Не оптимально, но вышло прикольно.
+yoiuROKer
+Новичок
+Сообщения: 16
+Зарегистрирован: 13 авг 2025, 18:58
+Благодарил (а): 6 раз.
+Поблагодарили: 31 раз.
+Вернуться к началу
+Показать сообщения за: Все сообщения 1 день 7 дней 2 недели 1 месяц 3 месяца 6 месяцев 1 год
+Поле сортировки Автор Время размещения Заголовок по возрастанию по убыванию
+Ответить
+Сообщений: 10
+• Страница 1 из 1
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

@@ -1,0 +1,166 @@
+# English translation (machine translation)
+Source file: pages/fevrierdorian/fevrierdorian_battletech_quick_start_traduction_20261218.html
+Title: BattleTech - Quick-Start Rules (Traduction française)
+Source URL: https://fevrierdorian.com/carnet/pages/battletech-quick-start-rules-traduction.html
+Source language: French (fr)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 41049 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://fevrierdorian.com/carnet/pages/battletech-quick-start-rules-traduction.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/fevrierdorian/fevrierdorian_battletech_quick_start_traduction_20261218.html
+TITLE: BattleTech - Quick-Start Rules (French translation)
+Home
+All pages
+Mayan
+BattleTech - Quick-Start Rules
+About translation
+Introduction
+Quick Start Rules
+Fiction
+Green, Veteran and Elite
+Note
+Green
+Veteran
+Elite
+Pawns
+Record Sheets
+Game board
+The dice
+Training scenarios
+Green
+Game sequence
+Initiative Phase
+Movement Phase
+Weapon Attack Phase
+Resolve weapon fire
+Determine the damage
+End phase
+Travel
+The Basics of Travel
+Empty
+Lightly Woody
+Heavily Wooded
+Direction of Travel
+Moving backwards
+Guidance
+Change of direction
+Travel Mode
+Stay still
+Walk
+Run
+Crowding
+Combat
+Reporting of Attacks
+Line of Sight
+Interfering Terrain
+Lightly Woody
+Heavily Wooded
+Other units
+Weapon Attack
+Ammunition expenditure
+Shooting Bow
+Shooting Weapons
+Base to-hit number
+to-hit number Modified
+To-hit number modifiers
+Range Modifier
+Attacker Movement
+Target Movement
+Terrain Modifiers
+Lightly Woody
+Heavily Wooded
+Multiple Targets
+To-hit throw
+Location Affected
+Determine the Affected Location
+Damage
+Note the Damage
+Torso Destruction
+Leg Destruction
+Damage Resolution
+1. Does the location have an available armor point?
+2. Is there any unapplied damage left?
+Transfer Damage
+Destroy a Unit
+Green Training Scenario
+Setting up
+Defender
+Deployment
+Attacker
+Deployment
+Victory Conditions
+Special Rules
+BattleTech Introductory Box Set
+About translation
+This page is the translation of the PDF from Catalyst Game Labs: BattleTech - Quick-Start Rules.
+The images, logos and names presented in this translation are the exclusive property of Catalyst Game Labs.
+It is strongly recommended to keep the original PDF within reading range, as the translation refers to placements, diagrams and others that should be seen to best appreciate the explanations given.
+The two BattleCorps.com news items, as well as the Veteran (yellow) and Elite (red) portions of this PDF have not been translated.
+Certain terms have deliberately not been translated due to their importance in the rules and to avoid making the overall terminology too cumbersome. The idea being that a person who has read the rules below will not be lost if they read rules in English later.
+Introduction
+It's the 31st century, a time of endless wars rages in a space colonized by men. As star empires clash, these epic wars are won and lost by BattleMechs®, 30-foot-tall (10-meter) humanoid robots. Equipped with lasers, autocannons and dozens of other deadly weapons; enough firepower to demolish entire cities. MechWarriors®, your elite troops, lead these iron behemoths into battle, proudly brandishing your faction's flag, attempting to expand the power and glory of your kingdom. At their disposal, support units such as armored vehicles and heavy infantry can come to their aid for ultimate victory. Will they become legends, or forgotten victims? Only your skills and luck will determine their destinies!
+Quick Start Rules
+
+We have specially designed these quick-start rules to throw you into the battlefield of the 31st century in just a few minutes, with everything you need to play (a map and unit “tokens” are provided). All you need is your imagination and two six-sided dice!
+Fiction
+Fiction plays an important role in BattleTech, fleshing out and expanding its world and characters, bringing it to life. To throw players directly into the BattleTech universe, a complete, short story can be found on pages 4 and 5 of these quick-start rules. This little story is the first part of another, longer one; the second part can be found and read for free at www.battlecorps.com.
+Although the fiction provides information on the setting of the universe, players who wish can go directly to page 12 and begin learning the game itself. Fiction can be read during leisure time.
+Green, Veteran and Elite
+These quick-start rules are presented in the form of three easily digestible sections:
+Green: In blue. The section you are reading now.
+Veteran: In yellow.
+Elite: In red.
+These sections offer an easy-to-understand progression starting with the basics then adding more units and rules to intensify the fun of the game. At the end of each section, a training scenario propels players into the mechanics of BattleTech, adding what they have just learned to each step of the quick-start rules.
+Note
+The Green section is an introduction to the rules of Mechs, as presented in the BattleTech Introductory Rulebook,
+while the Veteran and Elite sections are an introduction to additional unit rules and concepts, as presented in BattleTech Total Warfare.
+Also note that the icons used in the various diagrams represent a generic Mech;
+players should not confuse these with the specific images of the Mechs used in the examples.
+Green
+For new BattleTech players, read this section once (it shouldn't take too long), then play the Green training scenario. Your first training scenario will be a quick fight between two Mechs but the basics described in the Green section (how to move, shoot and take damage) apply to the entire game, with specific exceptions for vehicles and infantry, respectively described in the Veteran and Elite sections.
+And remember: You don't have to read another section of this quick-start rules to get into the game.
+Veteran
+Once you're comfortable with the basics of movement and combat and have done the training scenario, the Veteran section introduces vehicles, as well as some advanced weapon rules. Once you have read this section, which builds on your knowledge of the Green section, you can move on to its training scenario.
+Elite
+Now that you're familiar with the first two sections, the Elite section introduces infantry. The training scenario in this section unleashes the entire BattleTech arsenal!
+Pawns
+This quick-start rules contains several tokens that you can cut out, representing your infantry, vehicles and BattleMechs.
+These tokens are used to display the position of each unit on the board and keep track of their movements during the game.
+Record Sheets
+
+Mech, vehicle and infantry “Record Sheets” are used to keep track of damage done to each unit during combat as well as display unit weapons and movement stats (see: “Record Sheets” p.22).
+Game board
+In BattleTech, games are played on a 22-by-17-inch mapsheet, divided into six-dimensional squares called hexes, which regulate movement and combat between different units. The game board can contain woods, rivers, lakes, mountains, etc. To make the first games easier, the game board included in the quick-start rules only contains Weakly Wooded (“Light Woods”) and Heavily Wooded (“Heavy Woods”) terrain.
+The dice
+In BattleTech, you will use two six-sided dice. If the situation requires you to roll a dice, the rules indicate this via the shortcut: 1D6.
+Unless otherwise stated, the abbreviation 2D6 means that you must roll two dice and add their results.
+Training scenarios
+BattleTech is a game for two or more players. For the sake of simplicity, the Green section training scenario was designed for two players, with each player controlling a single Mech. Each Mech, vehicle or infantry troop is considered a unit. In the Veteran and Elite training scenarios, if additional players are available, they must be divided equally between the two teams, with each player supporting a single unit. If no additional players are available, the Veteran and Elite training scenarios have been designed to help the player approach control of a single unit and then build up to the pleasure of controlling several.
+In the many training scenarios provided with these rules, your only objective is to destroy the opposing team. The last one with at least one unit remaining on the game board wins the game. When you are more familiar with these rules, you can start maneuvering several units at the same time, propose your own objectives, move on to the next level of the complete rules of Mechs from the BattleTech Introductory Box Set, or even on the complete rules (vehicles, infantry and more...) with the BattleTech Total Warfare rulebook!
+Green
+Game sequence
+A game of BattleTech takes place in a series of rounds. During each turn, all units on the map have the opportunity to move and fire using their weapons. Each round is divided into several smaller segments of time called phases. During each phase, players engage in some type of action, such as moving or combat. Keep in mind that the word “unit” is used to indicate any unit: Mech, Vehicle, or Infantry.
+Each round includes the following phases, in order:
+Initiative Phase.
+Movement Phase.
+Weapon attack phase.
+End phase.
+Initiative Phase
+A player from each side rolls 2D6 to determine their team's Initiative. The team with the highest result has the Initiative until the end of the round.
+Movement Phase
+The team that loses the Initiative chooses a unit and moves it first.
+The team that won the Initiative then moves one of these units.
+Movements alternate between the two camps until all units have executed their movement.
+Whenever a player must move a unit, he may do so on any unit that has not been destroyed,
+even if the movement in question consists of simply remaining in place.
+Weapon Attack Phase
+
+The team that lost the Initiative chooses a unit and declares its shots first. The player must declare the attacks he plans to make using his unit's weapons, specifying which weapons he will fire and at which target(s).
+The team that won the Initiative then chooses a unit whose shots it wishes to declare. The player must declare the attacks he plans to make using his unit's weapons in the same way as specified above.
+The declaration of attacks alternates between players until all shots have been declared. Each time a player must declare an attack, they may do so for each unit that has not been destroyed, even if the attack in question is to not fire.
+Resolve weapon fire
+Players resolve weapon fire one unit at a time. The order in which attacks are resolved is chosen by the player controlling the unit. All weapon fires from a unit must be resolved before those from the next unit, in order to simplify tracking which weapons have been fired.
+Determine the damage
+Damage from weapon fire takes

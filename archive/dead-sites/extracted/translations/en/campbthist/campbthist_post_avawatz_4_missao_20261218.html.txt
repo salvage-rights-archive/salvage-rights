@@ -1,0 +1,237 @@
+# English translation (machine translation)
+Source file: pages/campbthist/campbthist_post_avawatz_4_missao_20261218.html
+Title: Campanha Battletech Histórias: avawatz-4-missao
+Source URL: https://www.campbthist.club/post/avawatz-4-missao
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 16175 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.campbthist.club/post/avawatz-4-missao
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/campbthist/campbthist_post_avawatz_4_missao_20261218.html
+TITLE: Battletech Campaign Stories: avawatz-4-missao
+top of page
+Login
+Home
+What is it?
+Rules
+Prelude
+Inner Sphere Missions
+Exodus Missions
+Posts
+Podcast
+Groups
+Chronology
+Members
+My Hangar
+Files
+Quiz
+Map Creation
+More
+Use tab to navigate through the menu items.
+All Posts
+First War of the Succession
+Second War of Succession
+Exodus
+Search
+Avawatz - 4th Mission
+CBH
+Aug 28 2025
+9 min read
+Updated: Sep 28 2025
+Battletech Campaign Stories
+Echo over the shadow
+Avawatz - 2801, October 27
+Location of the System in the Inner Sphere
+System
+Technical Information
+AVAWATZ
+|
+​
+|
+AVAWATZ SYSTEM
+|
+​
+|
+Star Type (cooldown time)
+|
+F0V (171 hours)
+|
+Charging Station
+|
+Zenith, Nadir
+|
+AVAWATZ
+|
+​
+|
+Belonging Faction
+|
+Federated Suns
+|
+Type of Planet
+|
+Terrestrial
+|
+Diameter
+|
+11,700.0 km
+|
+Position in the System
+|
+4 (2,560 AU)
+|
+Time to Jump Point
+|
+21.93 days
+|
+Length of the Year
+|
+4.3 Earth years
+|
+Length of Day
+|
+22 hours
+|
+Surface Gravity
+|
+0.97g
+|
+Atmosphere
+|
+Breathable
+|
+Atmospheric Pressure
+|
+High
+|
+Atmospheric Composition
+|
+Nitrogen and Oxygen, plus waste gases
+|
+Equatorial Temperature
+|
+36ºC
+|
+Surface Water
+|
+33%
+|
+Greater Native Life
+|
+Pisces
+|
+Satellites
+|
+None
+|
+Territories (Capital City)
+|
+Coney's Den (Coney's Den City), Snider, Peters, harrison, Gordon, Weber's Mistake
+|
+Population
+|
+7,090,387,617
+|
+Industrial Socio Level
+|
+Technological Sophistication B: Advanced world. Access to many new technologies; hosts universities; good medical care available (although most cutting-edge medical technologies are lacking); basic microelectronics industry.
+Industrial Development A: Moderately industrialized. Can produce a limited quantity and range of complex products.
+Raw Material Dependency B: Mostly self-sufficient. The system produces all the necessary raw materials and can export a small surplus.
+Industrial Production A: High yield. The world has a broad industrial and commercial base capable of exporting most of its surplus production if sufficient space transportation is available.
+Agricultural Dependence D: Poor agriculture. Minimal agricultural production forces a heavy dependence on imports from outside the world to support the local population.
+|
+HPG Class
+|
+Class HPG type B
+|
+Source: MegaMekHQ
+Striker [Players]
+Federated Suns - Mercenary Company
+Defender [AI MegaMek]
+Draconis Combine
+C24M04 Home
+2:21
+2801, October 27th - Avawatz
+The setting sun of Avawatz tinted the skies with shades of rust and amber, reflecting off the long runways of Snider Air Force Base as a harbinger of an inevitable confrontation. At 6pm, the structure was buzzing with activity: mechanized patrols from the Combined Draconis, movement in the hangars and defense towers on full alert. The base was not abandoned — it was alive, in full operation.
+The AFFS advance on Avawatz was imminent but stalled. Intelligence information indicated that the Combined Draconis could be storing warheads of mass destruction in the air base facilities — fission weapons, hydrogen or other high lethality devices. The fear was clear: any direct offensive against the planet's capital cities could trigger a retaliatory attack from this installation.
+To avoid this catastrophic scenario, Marshal Thomas Halder-Davion, responsible for the tactical assignments of the counteroffensive, personally summoned the Mercenary Company. Amid the buzz of sensors and preparations for the mission, his voice boomed in an improvised command room:
+
+— “They still have the advantage of the unknown. We will not give in the element of surprise with a blind assault. I need you to find out what is hidden in this base — before the next missile brings the end of an entire city. You have complete freedom of action, but remember: if these bombs exist, time is the greatest enemy.”
+The plan was bold: infiltrate the base in full operation and carry out complete reconnaissance of the hangars marked D, H1, H2, H3 and H4, scanning for signs of warheads and, if identified, capturing them from the location. The installation was protected by seven turrets with LRM-10s and DCMS BattleMechs. The fuel depots and parts area in the southwest corner of the base indicated that the structure was ready for immediate use.
+As the base's lights came on and routine alarms echoed through the corridors, the mercenaries' engines crossed the southern rim railroad and highway. It was time to pierce the enemy's heart—with caution, speed, and conviction.
+Avawatz was not a ruin of the past. It was a living threat. And it needed to be silenced.
+Situation
+Snider Air Base at Avawatz, located among mountainous regions and forests in the southern quadrant of the planet, is active under the rule of the Draconis Combine and represents a direct threat to the Davion offensive. With two operational runways — one in the south-north axis (36L-18C) and the other in the center-northwest direction (30L-12C) — the base serves as an interception, logistics and strategic retaliation point.
+Intelligence reports from the Combined Draconis, intercepted by AFFS channels, indicate the possible presence of nuclear warheads or mass destruction devices in the facilities of hangars D, H1, H2, H3 and H4. The defense plan suggests the use of these weapons as an immediate response to a total invasion of the planet.
+The Mercenary Company was assigned a full tactical reconnaissance and infiltration mission of the air base. The goal is to accurately verify, scan, and capture these critical artifacts before the AFFS advance against major cities begins.
+The site is under heavy surveillance, with seven towers equipped with LRM-10 and an enemy mechanized contingent prepared for all-out combat. The parts sector to the southwest and the fuel tanks to the center-south indicate strong logistical capacity to withstand a prolonged offensive.
+The success of the mission will define whether Avawatz will be a beachhead for liberation... or a poisoned tomb for the liberators.
+This battle recreates the events that occurred in history, on October 27, 2801.
+Game Setup
+Use the MegaMek program, https://megamek.org/  to serve as a base for the game.
+For in-person games, place map sheets as similar as possible to the map shown below.
+Place the players on team 1 – Striker, signed by Sóis Federados.
+The MegaMek GM or administrator must create a 2nd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the towers of the Draconis Combination.
+The MegaMek GM or administrator must create a 3rd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the Draconis Combined Mechs.
+Map
+Download Map for MegaMek
+50x50 Avawatz .zip
+Download ZIP • 1.07MB
+Striker [Players]
+Federated Suns - Mercenary Company
+Each Battletech Stories Campaign player will be able to use any of their Mechs acquired in previous missions.
+For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there cannot be repeated Mechs between players:
+Master Unit List
+Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the Battletech Stories Campaign.
+
+If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting.
+Defender [AI MegaMek]
+Draconis Combine
+The MegaMek GM or administrator must choose Draconis Combined Units according to the tables below:
+2nd Player composed of 7 LRM 10 towers, which have 50 CF each;
+3rd Player composed of 125% of the Attacker's BV (players), being from BattleMech or Vehicle type units.
+Master Unit List
+The Draconis Combined MechWarriors have 4 Artillery and 5 Piloting skills, without Special Abilities, which can be changed by the GM, and must be controlled by the AI of the MegaMek program.
+Disembarkation
+Attacker [Players]: Team 1, will land within 3 hexes of the south edge of the map (bottom side);
+Defender [2nd Player]: Team 2, will land in hexes 0630, 0637, 0837, 0836 3105, 3326 and 3726;
+Defender [3rd Player]: Team 2, will land in the center of the map.
+Objectives
+Striker [Players]:
+Oops! (+100) Scan and if the artifact is identified, then capture the artifacts (bombs), located in hexes 1810, 3011, 3014, 3017 and 3020 and take them to one of the edges of the map. To capture the component, the player must observe the Special Rule - Incursion described below. (100 achievement points for each artifact removed from the map);
+Defender [2nd and 3rd Players]:
+None of that! (+100)   Prevent the opposing force from removing explosive devices from the map (100 achievement points for each artifact - bomb);
+Extraction
+Attacker (Players):  can leave the map from any edge;
+Defender: You will not be able to leave the map, if you do, the unit will be considered destroyed.
+Match End Condition
+When one or more of the options below are achieved:
+When all Attackers are destroyed/disabled;
+When the Attackers deliver the three explosive devices to the edge of the map;
+When all Attackers leave the map;
+When one of the Attackers, carrying an artifact, is destroyed. In this situation, after this event, all enemies and allies will automatically be destroyed.
+Environmental Conditions
+Gravity: 0.97g;
+Temperature: 31ºC;
+Period: late afternoon (6 pm);
+Visibility: dusk (natural lighting), clear weather.
+Special Rules
+Light Scanning:
+The act of "light scanning" a building consists of approaching the BattleMech to an adjacent hex to verify a certain situation.
+Specifically in this mission there are 5 possible locations for the explosive devices (bombs) to be, in hexes 1810, 3011, 3014, 3017 and 3020. To know if the location is correct, the BattleMech must scan the building while in one of these hexes, determine the contents of the building by playing 1D4 and consult the result below:
+Thermonuclear Bomb (Hydrogen);
+Fission Bomb (Atomic);
+Thermobaric Pump;
+Empty hangar
+Attention:  an artifact (bomb) must never come out in the first building (play again) and any of the results can never be repeated (play again).
+If the BattleMech carrying an artifact of this magnitude is destroyed, the mission ends immediately due to the bomb detonating, which will cause all other enemy and allied Mechs to be automatically destroyed.
+Raid
+An Attacker unit that ends its turn near an objective building can take an objective component. How many she can carry depends on the type of unit, available hands, and any assistance she can get. Assist units must be infantry and have finished their movement adjacent to the unit picking up components.
+
+A 'Mech unit or vehicle can carry a maximum number of components equal to its weight class. Light (up to 35 tons) = 1, Medium (40-55 tons) = 2, Heavy (60-75 tons) = 3, Assault (80-100 tons) = 4.
+Requires time to pick up or carry components (cannot attack that turn), depending on the availability of manual actuators and assistance. Listed below is the number of components that can be picked up or carried each turn. If the unit can carry more components, it must spend more turns carrying or carry less than its maximum load.
+’Handsless mech or vehicle, unassisted: 0 components.
+’Handsless mech or vehicle, with assistance: 1 component.
+’Mech with a m

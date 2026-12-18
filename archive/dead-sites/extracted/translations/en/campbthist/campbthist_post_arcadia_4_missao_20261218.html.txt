@@ -1,0 +1,198 @@
+# English translation (machine translation)
+Source file: pages/campbthist/campbthist_post_arcadia_4_missao_20261218.html
+Title: Campanha Battletech Histórias: arcadia-4-missao
+Source URL: https://www.campbthist.club/post/arcadia-4-missao
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 17894 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.campbthist.club/post/arcadia-4-missao
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/campbthist/campbthist_post_arcadia_4_missao_20261218.html
+TITLE: Battletech Campaign Stories: arcadia-4-mission
+top of page
+Login
+Home
+What is it?
+Rules
+Prelude
+Inner Sphere Missions
+Exodus Missions
+Posts
+Podcast
+Groups
+Chronology
+Members
+My Hangar
+Files
+Quiz
+Map Creation
+More
+Use tab to navigate through the menu items.
+All Posts
+First War of the Succession
+Second War of Succession
+Exodus
+Search
+Arcadia - 4th Mission
+CBH
+Apr 20 2025
+10 min reading
+Updated: Jun 1 2025
+Battletech Campaign Stories
+Run Forrest
+Arcadia - 2798, July 13
+Location of the System in the Inner Sphere
+Solar System
+Technical Information
+ARCADIA
+|
+​
+|
+ARCADIA SYSTEM
+|
+​
+|
+Star Type (cooldown time)
+|
+M3V (176 hours)
+|
+Charging Station
+|
+Nadir
+|
+PLANET ARCADIA
+|
+​
+|
+Belonging Faction
+|
+Federated Suns
+|
+Type of Planet
+|
+Terrestrial
+|
+Diameter
+|
+12,600.0 km
+|
+Position in the System
+|
+1 (0.120 AU)
+|
+Time to Jump Point
+|
+2.7 days
+|
+Length of the Year
+|
+0.5 Earth year
+|
+Length of Day
+|
+23 hours
+|
+Surface Gravity
+|
+1.14g
+|
+Atmosphere
+|
+Breathable
+|
+Atmospheric Pressure
+|
+High
+|
+Atmospheric Composition
+|
+Nitrogen and Oxygen, plus waste gases
+|
+Equatorial Temperature
+|
+30ºC
+|
+Surface Water
+|
+43%
+|
+Greater Native Life
+|
+Birds
+|
+Satellites
+|
+6J21 (medium), 6J22 (medium), 6J23 (medium)
+|
+Territories (Capital City)
+|
+Byrd (Young), McCabe, Conklin, Marshall, Willis, Harris
+|
+Population
+|
+604,675,104
+|
+Industrial Socio Level
+|
+Technological Sophistication   C : Moderately advanced world. Medium local education and health care; minimal mecroelectronics industry.
+Industrial Development   D : Basic heavy industry. Equivalent to approximate 22nd century technology; fusion technology is possible, but no complex products (including BattleMechs).
+Raw Material Dependence   A : Completely self-sufficient. The system produces all the necessary raw materials and can export in large quantities.
+Industrial Production l D: Insignificant output. The global industrial base is sufficient for major exports; depends on imported products.
+Agricultural Dependence   D : Poor agriculture. Minimal agricultural production forces a heavy dependence on imports from outside the world to support the local population.
+|
+HPG Class
+|
+Class HPG type B
+|
+Source: MegaMekHQ
+Planetary Description
+
+In 2789, First Prince John Davion ordered a mass muster of as large a space fleet as possible in the Arcadia system. DCMS forces had been crossing the border since the Draconis Combined invasion began in 2787, and were rapidly conquering the systems of the Federated Suns, destroying communications systems, JumpShips and WarShips, and units of the Federated Suns Military as they advanced. Prince John's first attempt to slow or stop the invasion, Operation SOLAR SHIELD, was a failure, but he was undeterred and began preparing a second attempt immediately as the Dragon continued to advance. Gathering every WarShip he could find, including every ship that could be spared from the Federated Suns' borders with the Capellan Confederacy and the Outskirts, as well as many WarShips assigned to defend systems near New Avalon, Prince John managed to assemble a fleet of over a hundred WarShips and assault DropShips, along with a similar number of aerospace fighter wings. The largest space naval fleet to be assembled since the Age of War, the task force would be commanded by Admiral Kenneth Jones, the best of Prince John's available fleet commanders, and its mission was to contain the Combine's advance by moving from system to system and destroying as many Kurite ships as possible, with tasks such as assisting active resistance groups and providing evacuations to be secondary to the destruction of the Combine's naval advantage. Jones' task force set out on their mission in late 2789.
+Arcadia was invaded during the second half of the great invasion of the Federated Suns launched by the Combined Draconis in May 2791. In December 2797, First Prince John Davion and his son Joshua Davion were assassinated in Ipava while planning a counter-offensive against the Combined Draconis, even as renegade AFFS forces began launching vengeful raids and cross-border assaults in retaliation for the genocide waged against the civilian population of Kentares. IV under the direction of Coordinator Jinjiro Kurita. The title of First Prince fell to Paul Davion, who was only nineteen years old and untested, but one of his first acts was to retrospectively give official approval to those spontaneous and uncoordinated attacks that were launched and proved successful. Not only did he take some credit for these victories, but he also deflected the perception of them from being instances of poor discipline and instead made them victories for all the men and women of the Federated Suns. Faced with overstretched supply lines, the eruption of spontaneous rebellions on many worlds, and falling morale, the DCMS found itself the target of frenzied and vengeful attacks at the hands of AFFS units whose tactics often bordered on recklessness. Many of these uncoordinated actions were unsuccessful, but some were notable successes—and during 2798 these spontaneous actions saw Arcadia, Coloma, Saginaw, and Strawn return to the control of the Federated Suns as the people of the Federated Suns raged against their would-be conquerors.
+Arcadia would no longer be a pillar of force moving within the Federated Suns. The Draconis Combined offensive came within a single jump of New Avalon; the Combined forces never went beyond Arcadia, as the beleaguered AFFS rallied to drive out the invaders in a long, slow, and brutal campaign, and the fighting in Arcadia was as brutal as any.
+Attackers [Players]
+Federated Suns
+Defender [AI MegaMek]
+Draconis Combine
+C22M04
+4:02
+July 13, 2798 - Arcadia
+
+The fire of the Federated Suns' vengeance burned brighter than ever. Since Paul Davion had ascended the throne, each battle was not just a territorial dispute, but a reckoning for the massacre of Kentares and the Dragon's years of oppression. And now, with Colonel Adrian Hawthorne at his side, Davion had a new weapon against the Draconis Combine: the deep strategic knowledge that only an experienced commander could provide.
+Hawthorne wasn't just a rescued prisoner—he was the missing piece on the board. With access to Combined's internal information, he knew where, when and how to strike the Kuritas with surgical precision. Your first target: Arcadia.
+Arcadia was a vital point in the defensive lines of the Draconis Combine, a well-garrisoned fortress that served as a springboard for offensive operations against the Federated Suns. Its proximity to New Avalon made it a constant threat. If the Kurites maintained control over the planet, they could launch a direct attack on the heart of the Davion Federation. If Arcadia fell, the Dragon would retreat further, forcing a desperate defense.
+Paul Davion gave Hawthorne carte blanche. The Colonel then designed a simple and lethal plan: suffocate Arcadia until the planet itself expelled its invaders.
+The attack began with overwhelming fury. AFFS forces surrounded Arcadia with a series of strategic blockades, cutting off supply lines, undermining defenses, and bombarding key positions. The Kuritas were running out of options.
+At the heart of enemy resistance was Kiryuu Base, a fortress reinforced with heavy artillery and battalions of veteran DCMS Mechs. Knowing that a frontal attack could be costly, Hawthorne decided to tighten the siege until the Kurites were forced to flee.
+For days, orbital bombardments devastated the base's surroundings, while infantry and armored units harassed the defenses, eliminating supplies and weakening the enemies. Davion's heavy mechs advanced in controlled waves, maintaining the pressure and forcing the Combine to fight for every meter. Kiryuu Base was slowly becoming a tomb for its own defenders.
+Inside the fortress, General Shojiro Tanaka, commander of the Kurite forces, watched helplessly as his garrison fell. His MechWarriors were exhausted, his troops were in disarray, and panic was beginning to grip the officers. Resistance had turned into a prolonged nightmare, and with each passing hour, the victory of the Federated Suns became more inevitable.
+So, finally, Tanaka made the only decision he had left.
+"Withdraw south! All Mechs available, immediate evacuation!"
+It was exactly what Adrian Hawthorne wanted.
+The Colonel had intentionally left an escape route unprotected south of the base. A calculated deception. The Kurites, desperate, took the route without knowing that they were running straight into the trap.
+In the hills to the south, hidden like lurking predators, were the mercenaries. The Mercenary Company, veterans of Kentares, Coloma and Strawn, waited patiently, scanners adjusted, fingers on the trigger.
+The Kuritas came in droves. A line of damaged Mechs and damaged armor emerged from the smoke, advancing at top speed, trying to escape Kiryuu's carnage. And then, the mercenaries attacked.
+The first shot cut through the twilight like thunder.
+An Archer Kurita exploded in a ball of fire as a salvo of LRM missiles hit it squarely. Combined forces attempted to respond, but were met by PPC fire and autocannon barrages. Panic gripped the retreat — Mechs ran aimlessly, some trying to regroup, others just trying to survive.
+
+But there was nowhere to run.
+Now, the final blow is due to the Mercenary MechWarriors.
+Situation
+Retaking Arcadia is a strategic priority for the Federated Suns. The planet's proximity to New Avalon makes it a critical point for the defense of the Federated Suns and an imminent threat if it remains under the control of the Draconis Combine.
+With information obtained after the rescue of Colonel Adrian Hawthorne, Paul Davion authorized an all-out offensive to expel the Kurites from the planet. AFFS forces carried out a relentless siege of Kiryuu Base, the main enemy fortification, isolating Kurite troops and forcing their surrender or withdrawal. Orbital bombardments, coordinated ground attacks, and the collapse of supply lines placed the defenders in an untenable position.
+Faced with inevitable defeat, General Shojiro Tanaka, Combined Draconis ordered a retreat south of the base, falling directly into the trap set by Colonel Hawthorne. Now, the Mercenary Company waits in the hills for the final blow. No Kurita can escape, destroying the Kurita force before it escapes.
+This battle recreates the events that occurred in history, on July 13, 2798, when the Federated Suns reversed the advance of the Combined Draconis due to the massacre of Kentares and the murder of Prince John Davion and his son.
+Game Setup
+Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
+Place the players in team 1 – Striker, signed by Sóis Federados.
+The MegaMek GM or administrator must create a 2nd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the Combined Draconis;
+Map
+16x68 ArcadiaFS .zip
+Download ZIP • 4KB
+For in-person games, place map sheets as similar as possible to the map shown above.
+Striker [Players]
+Federated Suns
+Each Battletech Stories Campaign player will be able to use any of their Mechs acquired in previous missions.
+For free play (outside of the Battletech Stories Campaign), each player must choose only

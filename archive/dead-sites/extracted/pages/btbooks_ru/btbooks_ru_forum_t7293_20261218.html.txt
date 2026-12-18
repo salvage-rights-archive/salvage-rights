@@ -1,0 +1,593 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7293
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7293_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - Кастом - Taskmaster
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+Кастом - Taskmaster
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+Сообщений: 13
+• Страница 1 из 1
+Ответить с цитатой
+Кастом - Taskmaster
+Den [WM] » 29 янв 2022, 03:39
+История эта началась давно, больше 20 лет назад.
+Как почти каждый вовлеченный в БТ, я придумал свой собственный мех.
+Ничего особенного. Эра наследных войн. 50 тонн.
+TSM-1X Taskmaster
+Mass: 50 tons
+Power Plant: Magna 250 Fusion
+Cruising Speed: 54 kph
+Maximum Speed: 86 kph
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Starshield
+Armament:
+2 Magna Mk II Medium Lasers
+1 Mydron Model C Autocannon/5
+1 Holly LRM 5 Rack
+1 Hovertec Quad SRM 4 Rack
+Communications System: Corean TransBand-J9
+Targeting & Tracking System: Corean B-Tech
+Type: Taskmaster
+Technology Base: Inner Sphere
+Tonnage: 50
+Battle Value: 830
+Код: Выделить всё
+Equipment           Mass
+Internal Structure           5
+Engine   250       12,5
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:   10       0
+Gyro:           3
+Cockpit:           3
+Armor Factor:   152       9,5
+Internal
+Structure   Armor
+Value
+Head   3   9
+Center Torso   16   24
+Center Torso (rear)       7
+R/L Torso   12   16
+R/L Torso (rear)       6
+R/L Arm   8   14
+R/L Leg   12   20
+Weapons & Ammo   Location   Critical   Tons
+2 Medium Lasers   RA   2   2
+AC/5   LA   4   8
+Ammo (AC) 20   LA   1   1
+LRM 5   LT   1   2
+Ammo (LRM) 24   LT   1   1
+SRM 4   CT   1   2
+Ammo (SRM) 25   LT   1   1
+И придумал я их тогда кучу вариантов. И с ППЧ (типа Гриффина), и с АП/10 (типа Цента), и с РБД-10 (типа Гладиатора или Дервиша) и с джампами (почти повторял ШэдовХавка). Были варианты и с ЗЛ-технологиями, и с клантехом...
+Но со сменой компов, умиранием HDD, варианты куда-то прое...лись. Остался только основной вариант(((
+Хочу попросить форумчан помочь воссоздать пропавшее.
+ЗЫ главный ствол всегда в левой руке. Правая рука всегда должна быть полноценной, с кистью. Джампы допускаются.
+Автору самого интересного варианта (по одному из четырех эр: Войны за Наследство,Вторжение Кланов, Джихад и Темные времена) я обещаю выслать миню, представляющий его вариант (3Д-печать)
+Это необязательно должен быть вымаксованный вариант. Квирки не в ходу...
+Леонид , Strange_novice , Маленький Скорпион , Siberian-troll , acefalcon прошу выступить арбитрами... Или позже запилю голосовалку...
+Последний раз редактировалось Den [WM] 29 янв 2022, 17:51, всего редактировалось 1 раз.
+Den [WM]
+Энциклопедист
+Сообщения: 1987
+Зарегистрирован: 03 июн 2009, 22:46
+Откуда: Саров
+Благодарил (а): 1170 раз.
+Поблагодарили: 868 раз.
+Награды: 2
+ICQ
+Вернуться к началу
+Ответить с цитатой
+Fulcrum » 29 янв 2022, 15:06
+На самом деле я не думаю, что там мог быть такой вариант, но почему бы не пофантазировать на тему...
+Код: Выделить всё
+Taskmaster TSEMP
+Base Tech Level: Experimental (IS)
+Tech Rating: E/X-X-X-E
+Weight: 50 tons
+BV: 2,016
+Cost: 11,480,000 C-bills
+Movement: 5/8/8
+Engine: 250 XL
+Double Heat Sinks: 10 [20]
+Gyro: Standard Gyro
+Internal: 83 Armor: 152/169
+Loc                  Internal   Armor
+Head                     3         9
+Center Torso               16         24
+Center Torso (rear)                  7
+Right Torso               12         16
+Right Torso (rear)                  6
+Left Torso               12         16
+Left Torso (rear)                  6
+Right Arm               8         14
+Left Arm               8         14
+Right Leg               12         20
+Left Leg               12         20
+Weapons               Loc         Heat
+TSEMP Cannon            LA         10
+ER Medium Laser         RA         5
+SRM 4                  CT         3
+LRM 5                  LT         2
+Medium X-Pulse Laser   RA         6
+Ammo               Loc         Shots
+SRM 4 Ammo         LT            25
+LRM 5 Ammo         LT            24
+Fulcrum
+Продвинутый читатель
+Сообщения: 1024
+Зарегистрирован: 02 сен 2014, 18:24
+Благодарил (а): 187 раз.
+Поблагодарили: 468 раз.
+Вернуться к началу
+Ответить с цитатой
+Re:
+Den [WM] » 29 янв 2022, 17:49
+Fulcrum писал(а): На самом деле я не думаю, что там мог быть такой вариант, но почему бы не пофантазировать на тему...
+А почему нет? Насколько я могу вспомнить, мех задумывался как франкенмех, исходя из описания "Катафракта", приведенного в "Кровавом наследстве." А также из найденных на скудных тогда просторах интернета описаний франкенмехов из фэнзинов и сценариопака "Иррегуляры Снорда".
+ЗЫ так же думаю, можно добавить и технологии временного отрезока ДаркЭйдж.
+Den [WM]
+Энциклопедист
+Сообщения: 1987
+Зарегистрирован: 03 июн 2009, 22:46
+Откуда: Саров
+Благодарил (а): 1170 раз.
+Поблагодарили: 868 раз.
+Награды: 2
+ICQ
+Вернуться к началу
+Ответить с цитатой
+DoubleGreen » 29 янв 2022, 18:35
+Код: Выделить всё
+Taskmaster TSM-5X
+Mass: 50 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-D
+Production Year: 3073
+Dry Cost: 4 679 750 C-Bills
+Total Cost: 4 772 750 C-Bills
+Battle Value: 1 483
+Chassis: Unknown Endo-Steel
+Power Plant: Magna 250 Fusion Engine
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Starshield Ferro-Fibrous w/ CASE
+Armament:
+1 Mydron Tornado Rotary AC/5
+2 Magna Mk VI ER Medium Lasers
+2 Holly 3-Tube MML-3s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Corean TransBand-J9
+Targeting and Tracking System: Corean B-Tech
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                    83 points                2,50
+Internal Locations: 1 HD, 5 LT, 2 RT, 2 LA, 2 LL, 2 RL
+Engine:             Fusion Engine                250                      12,50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 152                  8,50
+Armor Locations: 6 LT, 5 RT, 3 LA
+CASE Locations: 1 RT                                                   0,50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     16           24
+Center Torso (rear)                  7
+L/R Torso     12           16
+L/R Torso (rear)                  6
+L/R Arm     8            14
+L/R Leg     12           20
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+MML-3                                        CT        2         2         1,50
+MML-3                                        RT        2         2         1,50
+Rotary AC/5                                  RA        1         6        10,00
+2 ER Medium Lasers                           LA        10        2         2,00
+@MML-3 (SRM) (33)                            RT        -         1         1,00
+@MML-3 (LRM) (40)                            RT        -         1         1,00
+@Rotary AC/5 (60)                            RA        -         3         3,00
+Free Critical Slots: 3
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 15
+5          4       4       1       0      2     0   Structure:  4
+Special Abilities: CASE, SRCH, ES, SEAL, SOA
+Джихадовский апгрейд, дешево и сердито.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+Re: Re:
+Fulcrum » 29 янв 2022, 23:58
+Den [WM] писал(а): А почему нет?
+Потому что 20 лет назад тсемпа, насколько я знаю, в правилах не было)) И в исходном ТЗ даркейдж не заявлен.
+Но раз можно, то ок.
+Fulcrum
+Продвинутый читатель
+Сообщения: 1024
+Зарегистрирован: 02 сен 2014, 18:24
+Благодарил (а): 187 раз.
+Поблагодарили: 468 раз.
+Вернуться к началу
+Ответить с цитатой
+Strange_novice » 30 янв 2022, 01:25
+Неправильный у вас средний мех! Он слаб и нерешителен Для укрепления мы добавим ему миомеры тройной силы, а для решительного натиска прикрутим 5 прыжковых двигателей. Основным оружием служат 2 снаба в полуторсах. Малые лазеры дают необходимый нагрев и позволяют без проблем пользоваться прыжками. Хотим - кружим и долбаем снабами, хотим - идём в рукопашную (руки, кстати свободны и актуаторы все на месте) и пинаемся словно взаправдашний стотонник. Броня, увы, слегка не дотягивает до гордого звания вершины штурмового мехостроения. Всего-то 10,5 тонн. Броня стандартная, структура эндосталь. Довольно недорого.
+Taskmaster TSK-A1
+Base Tech Level: Standard (IS)
+Level Era
+Experimental -
+Advanced 3067
+Standard 3068+
+Tech Rating: E/X-X-F-D
+Weight: 50 tons
+BV: 1,619
+Cost: 6,164,750 C-bills
+Movement: 5/8/5
+Engine: 250 Fusion
+Double Heat Sinks: 11 [22]
+Gyro: Standard Gyro
+Internal: 83 (Endo-Steel)
+Armor: 168/169
+Internal Armor
+Head 3 9
+Center Torso 16 23
+Center Torso (rear) 8
+Right Torso 12 18
+Right Torso (rear) 6
+Left Torso 12 18
+Left Torso (rear) 6
+Right Arm 8 16
+Left Arm 8 16
+Right Leg 12 24
+Left Leg 12 24
+Weapons Loc Heat
+ER Small Laser RT 2
+ER Small Laser RT 2
+ER Small Laser RT 2
+ER Small Laser LT 2
+Small Laser CT 1
+Small Laser RT 1
+Snub-Nose PPC LT 10
+Snub-Nose PPC RT 10
+Equipment Loc
+Triple Strength Myomer RA
+Triple Strength Myomer RA
+Triple Strength Myomer RA
+Triple Strength Myomer RA
+Triple Strength Myomer RA
+Triple Strength Myomer RA
+Добавлено спустя 43 минуты 11 секунд:
+Несмотря на зажигательный характер вышеупомянутого проекта, к сожалению он не соответствует заявленному ТЗ. Поэтому фирма Стрэндж Индастриз подготовила проект соответствующий заданному. Двигатель стандартный, броня ферроволокно, структура из эндостали. Вооружение: Снаб в левой руке, два средних пульсирующих лазера в правой, стрик-срм-4 в центре торса с тонной боезапаса там же, ммл-5 в левом торсе, две тонны боезапаса складированы в той же локации, 11 двойных охладителей. (10 в двигателе, один в правом полуторсе). Мех очевидно заточен под ближний бой. Может с небольшим перегревом выдать до 40 урона за залп.
+Taskmaster TSK-A2
+Base Tech Level: Standard (IS)
+Level Era
+Experimental 3067
+Advanced 3068-3071
+Standard 3072+
+Tech Rating: E/X-X-F-D
+Weight: 50 tons
+BV: 1,254
+Cost: 4,895,000 C-bills
+Movement: 5/8
+Engine: 250 Fusion
+Double Heat Sinks: 11 [22]
+Gyro: Standard Gyro
+Internal: 83 (Endo-Steel)
+Armor: 161/169 (Ferro-Fibrous)
+Internal Armor
+Head 3 9
+Center Torso 16 22
+Center Torso (rear) 8
+Right Torso 12 18
+Right Torso (rear) 6
+Left Torso 12 18
+Left Torso (rear) 6
+Right Arm 8 16
+Left Arm 8 16
+Right Leg 12 21
+Left Leg 12 21
+Weapons Loc Heat
+Snub-Nose PPC LA 10
+MML 5 LT 3
+Medium Pulse Laser RA 4
+Medium Pulse Laser RA 4
+Streak SRM 4 CT 3
+Ammo Loc Shots
+Streak SRM 4 Ammo CT 25
+MML 5 LRM Ammo LT 24
+MML 5 SRM Ammo LT 20
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+Re:
+Den [WM] » 30 янв 2022, 06:03
+Strange_novice писал(а): Неправильный у вас средний мех! Он слаб и нерешителен Для укрепления мы добавим ему миомеры тройной силы, а для решительного натиска прикрутим 5 прыжковых двигателей. Основным оружием служат 2 снаба в полуторсах. Малые лазеры дают необходимый нагрев и позволяют без проблем пользоваться прыжками. Хотим - кружим и долбаем снабами, хотим - идём в рукопашную (руки, кстати свободны и актуаторы все на месте) и пинаемся словно взаправдашний стотонник. Броня, увы, слегка не дотягивает до гордого звания вершины штурмового мехостроения. Всего-то 10,5 тонн. Броня стандартная, структура эндосталь. Довольно недорого.
+Taskmaster TSK-A1
+Простые малые лазеры спецом добавлены или ошибка, и должны быть УР лазеры? А расположение имеет смысл? могут ли они сгруппированы по 2 в RT, LT, CT?
+Den [WM]
+Энциклопедист
+Сообщения: 1987
+Зарегистрирован: 03 июн 2009, 22:46
+Откуда: Саров
+Благодарил (а): 1170 раз.
+Поблагодарили: 868 раз.
+Награды: 2
+ICQ
+Вернуться к началу
+Ответить с цитатой
+Strange_novice » 30 янв 2022, 12:09
+Простые малые лазеры добавлены специально. Это позволяет передвигаться шагом и не терять взятого нагрева, продолжая стрелять из обоих снабов. В центральном торсе расположен пятый прыжковый двигатель и малый лазер, свободных слотов нет. Батарея ER-Small лазеров позволяет не терять нагрев при прыжках. А перекос в размещении по полуторсам связан с наличием в другом 11-го охладителя. Равномерное заполнение уменьшает шанс прохода плавкрита в центральную секцию. Наличие двух простых малых лазеров - это обычный резерв на случай крита сквозь броню.
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+Ворон » 30 янв 2022, 14:45
+Хороший средний мех - это недорогой средний мех! Стандартный двигатель, отсутствие потребности в боеприпасах и высокая точность - это очень хорошо. Правда, невысокая скорость не совсем компенсируется хорошим бронированием, но идеальных мехов не бывает.
+Итак, гроза легких мехов, Taskmaster для ближнего боя - TSK-QCM !
+Taskmaster TSK-QCM
+Base Tech Level: Standard (IS)
+Level Era
+Experimental -
+Advanced -
+Standard 3060+
+Tech Rating: E/X-X-E-D
+Weight: 50 tons
+BV: 1,278
+Cost: 4,585,250 C-bills
+Movement: 5/8
+Engine: 250 Fusion
+Double Heat Sinks: 11 [22]
+Gyro: Standard Gyro
+Internal: 83 (Endo-Steel)
+Armor: 169/169 (Ferro-Fibrous)
+Internal Armor
+Head 3 9
+Center Torso 16 25
+Center Torso (rear) 7
+Right Torso 12 17
+Right Torso (rear) 7
+Left Torso 12 17
+Left Torso (rear) 7
+Right Arm 8 16
+Left Arm 8 16
+Right Leg 12 24
+Left Leg 12 24
+Weapons Loc Heat
+Large Pulse Laser LA 10
+Medium Pulse Laser RT 4
+Large Pulse Laser LA 10
+Medium Pulse Laser RT 4
+Small Pulse Laser CT 2
+Не знаю, я долго думал построить его вокруг большой пушки, но спарка мне больше по душе вышла.
+Ворон
+Читатель
+Сообщения: 257
+Зарегистрирован: 25 ноя 2011, 16:40
+Откуда: Россия
+Благодарил (а): 307 раз.
+Поблагодарили: 590 раз.
+Вернуться к началу
+Ответить с цитатой
+Den [WM] » 30 янв 2022, 15:48
+Ворон
+Два БПЛ в левой руке, два СПЛ - в правом торсе, МПЛ - центре торса?
+Закину идею дизайнеру
+Den [WM]
+Энциклопедист
+Сообщения: 1987
+Зарегистрирован: 03 июн 2009, 22:46
+Откуда: Саров
+Благодарил (а): 1170 раз.
+Поблагодарили: 868 раз.
+Награды: 2
+ICQ
+Вернуться к началу
+Ответить с цитатой
+Strange_novice » 30 янв 2022, 20:54
+Касательно меха под ТСМ. Все они страдают от пары проблем - мало скорости (для тсм-щиков только два варианта: скорости мало и скорости всё равно мало, но более массивный двигатель уже не впихнуть) и нет возможности держать нагрев при потере полуторсов. Данная модель исправляет эти недостатки. Мех оборудован суперчарджером и грамотно подобранным вспомогательным вооружением. Броня ферроволокно, структура эндосталь. 11 двойных охладителей, 10 в двигателе и 1 в левом полуторсе. 5 прыжковых двигателей распределены между ногами и правым полуторсом. После отрыва обоих полуторсов мех всё также жизнерадостно будет бегать, ходить и пинаться. Но за всё приходится платить. В данном случае устанавливается компактный гироскоп (это мелочь) и кокпит (маней домини бы одобрили)). А установка на двигатель суперчарджера здорово поднимает цену за готовое изделие. Но модель всё равно получилась интересная, живучая и быстрая. Итоговая формула движения после разогрева миомеров 6/9(12)/5.
+Taskmaster TSK-A1s
+Base Tech Level: Experimental (IS)
+Level Era
+Experimental 3067-3072
+Advanced 3073-3089
+Standard 3090+
+Tech Rating: E/X-X-F-D
+Weight: 50 tons
+BV: 1,810
+Cost: 11,407,250 C-bills
+Movement: 5/8(10)/5
+Engine: 250 Fusion
+Double Heat Sinks: 11 [22]
+Cockpit: Small Cockpit
+Gyro: Compact Gyro
+Internal: 83 (Endo-Steel)
+Armor: 169/169 (Ferro-Fibrous)
+Internal Armor
+Head 3 9
+Center Torso 16 24
+Center Torso (rear) 8
+Right Torso 12 18
+Right Torso (rear) 6
+Left Torso 12 18
+Left Torso (rear) 6
+Right Arm 8 16
+Left Arm 8 16
+Right Leg 12 24
+Left Leg 12 24
+Weapons Loc Heat
+Small Laser CT 1
+ER Medium Laser CT 5
+ER Small Laser CT 2
+Snub-Nose PPC RT 10
+Snub-Nose PPC HD 10
+Equipment Loc
+Triple Strength Myomer LA
+Triple Strength Myomer LA
+Triple Strength Myomer LA
+Triple Strength Myomer LA
+Triple Strength Myomer LA
+Triple Strength Myomer LA
+Supercharger CT
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+Tatoshkin » 30 янв 2022, 21:42
+Хороший мех может нанести урон противнику на любой дистанции (Plasma Riffle, ER Medium, 2 ER Small), отпинать его в рукопшной (hatchet), быстро бегать (350 XL engine), быть мобильным (5 JJ), отлично защищённым (11 тонн стандартной брони), а главное - делать это всё в отрыве от линии снабжения (поэтому почти всё оружие энергетическое).
+Правда, для этого пришлось пожертвовать комфортом (Small cockpit), а левая рука лишилась кисти, но кого это беспокоит, кроме пилота, который умудрился уронить свой мех?
+Taskmaster TSM-6
+Mass: 50 tons
+Cruising Speed: 75.6 kph
+Maximum Speed: 118.8 kph
+Introduction Year: 3123
+Tech Rating/Availability: E/X-X-E-D
+Cost: 13,471,000 C-bills
+Type: Taskmaster
+Technology Base: Inner Sphere (Advanced)
+Tonnage: 50
+Battle Value: 1,493
+Internal Structure Endo Steel
+Engine 350 XL
+Walking MP: 7
+Running MP: 11
+Jumping MP: 5
+Double Heat Sink: 10 [20]
+Standard Gyro
+Small Cockpit
+Armor Standard 169/169
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 16 24
+Center Torso (rear) 8
+R/L Torso 12 18
+R/L Torso (rear) 6
+R/L Arm 8 16
+R/L Leg 12 24
+Right Arm Actuators: Shoulder, Upper Arm, Lower Arm, Hand
+Left Arm Actuators: Shoulder, Upper Arm
+Weapons
+and Ammo Location Critical Heat Tonnage
+2 Jump Jet LL 2 - 1.0
+Jump Jet CT 1 - 0.5
+2 ER Small Laser RT 2 2 1.0
+Plasma Rifle LA 2 10 6.0
+Plasma Rifle Ammo (10) LA 1 - 1.0
+ER Medium Laser LT 1 5 1.0
+2 Jump Jet RL 2 - 1.0
+Hatchet RA 4 - 4.0
+Tatoshkin
+Новичок
+Сообщения: 40
+Зарегистрирован: 07 июл 2019, 21:10
+Благодарил (а): 26 раз.
+Поблагодарили: 21 раз.
+Вернуться к началу
+Ответить с цитатой
+Re:
+Ворон » 31 янв 2022, 17:17
+Den [WM] писал(а): Ворон
+Два БПЛ в левой руке, два СПЛ - в правом торсе, МПЛ - центре торса?
+Закину идею дизайнеру
+Да. Оружие разнесено для хоть какой-нибудь гибкости в ближнем бою, правая рука полноценная и свободна для подраться. Конечно, утрата левой руки приведет к ужасающему падению огневой мощи, но таково ТЗ.
+Ворон
+Читатель
+Сообщения: 257
+Зарегистрирован: 25 ноя 2011, 16:40
+Откуда: Россия
+Благодарил (а): 307 раз.
+Поблагодарили: 590 раз.
+Вернуться к началу
+Показать сообщения за: Все сообщения 1 день 7 дней 2 недели 1 месяц 3 месяца 6 месяцев 1 год
+Поле сортировки Автор Время размещения Заголовок по возрастанию по убыванию
+Ответить
+Сообщений: 13
+• Страница 1 из 1
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

@@ -1,0 +1,13 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_dl_caixa_bgb_nova_arquivo_final_20261218.pdf
+Title: Caixa+BGB+nova+-+Arquivo+final.pdf
+Source URL: https://www.mediafire.com/file/anafxx6b8ap96el/Caixa+BGB+nova+-+Arquivo+final.pdf/file
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (260 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.mediafire.com/file/anafxx6b8ap96el/Caixa+BGB+nova+-+Arquivo+final.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_caixa_bgb_nova_arquivo_final_20261218.pdf
+TITLE: Box+BGB+new+-+File+final.pdf

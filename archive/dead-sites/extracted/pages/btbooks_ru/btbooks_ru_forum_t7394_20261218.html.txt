@@ -1,0 +1,138 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7394
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7394_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - Нейро-Арчер
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+Нейро-Арчер
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+1 сообщение
+• Страница 1 из 1
+Ответить с цитатой
+Нейро-Арчер
+acefalcon » 07 сен 2023, 10:15
+Нейросеть Artflow нарисовала очень понравившийся мне баттлмех а-ля Archer. Посмотрим, какой рефит можно подогнать под эту картинку.
+Код: Выделить всё
+Archer ARC-2RG Gorynich
+Mass: 70 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Succession Wars
+Tech Rating/Era Availability: D/X-E-D-D
+Production Year: 3011
+Dry Cost: 5 801 533 C-Bills
+Total Cost: 5 801 533 C-Bills
+Battle Value: 1 432
+Chassis: Earthwerk Archer
+Power Plant: VOX 280
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Armor: Maximillian 100
+Armament:
+2  Large Lasers
+5  Medium Lasers
+4  Flamers
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus
+Communications System: Neil 9000
+Targeting and Tracking System: RCA Instatrac Mark XII
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     107 points                7,00
+Engine:             Fusion Engine                280                      16,00
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Single Heat Sink             19                        9,00
+Heat Sink Locations: 2 LT, 2 RT, 2 LL, 2 RL
+Gyro:               Standard                                               3,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Armor:              Standard Armor               AV - 208                 13,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     22           33
+Center Torso (rear)                  10
+L/R Torso     15           24
+L/R Torso (rear)                  6
+L/R Arm     11           22
+L/R Leg     15           26
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Laser                                 CT        3         1         1,00
+Large Laser                                  RT        8         2         5,00
+Medium Laser                                 RT        3         1         1,00
+Large Laser                                  LT        8         2         5,00
+Medium Laser                                 LT        3         1         1,00
+2 Flamers                                    RA        6         2         2,00
+Medium Laser                                 RA        3         1         1,00
+2 Flamers                                    LA        6         2         2,00
+Medium Laser                                 LA        3         1         1,00
+Free Critical Slots: 28
+"Горыныч" - личный мех провинциального куритянского дворянина Масами Бергквиста. Старенький "Арчер", построенный на Геспере ещё во времена Звездной Лиги, достался ему в очень плохом состоянии как трофей после неудачного налета про-штайнеровских наёмников. Запчастей для восстановления стандартного ARC-2R не было, но нашлись специалисты, которые переделали ракетную лодку в мех с чисто энергетическим оружием для боя на средней-ближней дистанции. К сожалению, кистевые актуаторы починить не удалось, поэтому мех не так хорош в рукопашной, как стандартные "Арчеры".
+Свое имя мех получил из-за четырех огнеметов. Один из работавших над проектом инженеров вспомнил про многоглавого огнедышащего дракона из русской мифологии. Бергквист не сразу научился правильно выговаривать это название.
+Бергквист погиб вместе с "Горынычем" во время Ронинской войны 3034 года под бомбоштурмовым ударом АКИ своего бывшего сюзерена. Баттлмех признали не подлежащим восстановлению и разобрали на запчасти.
+Jack, you have debauched my sloth!
+acefalcon
+Академик
+Сообщения: 6537
+Зарегистрирован: 25 янв 2011, 12:26
+Откуда: Желтогорск
+Благодарил (а): 1764 раз.
+Поблагодарили: 3662 раз.
+Награды: 6
+Вернуться к началу
+Ответить
+1 сообщение
+• Страница 1 из 1
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

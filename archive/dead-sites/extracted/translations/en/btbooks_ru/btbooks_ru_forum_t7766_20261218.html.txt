@@ -1,0 +1,257 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7766_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Charger 1A1. Полезный.
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7766
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 13908 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7766
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7766_20261218.html
+TITLE: Battletech Library Conference • View topic - Charger 1A1. Useful.
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Charger 1A1. Useful.
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 15
+• Page 1 of 1
+Reply with a quote
+Charger 1A1. Useful.
+Fulcrum » 25 Nov 2025, 17:32
+I won’t talk about what kind of fur it is and what its problems are - everyone already knows that. Let's move on immediately to what to do? Here's what.
+First, we return the hand actuator to the left hand.
+Secondly, we remove all these funny lasers and finish off the tonnage with armor.
+Thirdly... Thirdly! Installing Industrial TSM. 0 tons, 12 slots. This version of TSM gives a +1 penalty on piloting, +2 on physical attacks and does not give speed bonuses, BUT! Industrial TCM does not require warming up - it always works!
+Why do we need this system if we have fines for physical attacks because of it? Then, to shoot! What if we took off all the weapons?..
+Of course, you already guessed it. We will carry weapons in our hands! Let's arm our charger with “mech pistols”, which an ordinary mech can carry at the rate of tonnage/10, but thanks to the industrial TCM, our charger will be able to carry tonnage/5 - as much as 16 tons of weapons. How will we manage them?
+To choose from. Come on!
+1xAC/20 + 1 ton ammo + 1 ton armor - damage dealer for the city
+4xSRM6 + 2 tots ammo + 2 tons armor - in support of him
+1xAC/10 + 1 tons ammo + machine gun + 0.5 ton ammo + 2 tons armor - all-rounder for combat with combined forces
+2xLRM-15 + 1 ton ammo + 1 ton armor - fire support, so it hurts, but not for long
+1xLRM-20 + 4 ton ammo + 2 tons armor - fire support, so it doesn’t hurt so much, but it takes a long time or with a special armor
+3xMedium Laser + 9 heat sinks + MG + 0.5 ton ammo + 3 tons armor - for raids
+1xLB-10X + 2 tons ammo + MG + 0.5 ton ammo + 2 tons armor - an even more versatile pistol for combat with combined forces
+2xLB-2X + 2 tons ammo + 2 tons armor - for special purpose sniping
+1xLight Gauss Rifle + 2 tons ammo + 2 tons armor - later sniper
+1xMRM-40 + 2 tons ammo + 2 tons armor - for samurai
+1xMech Mortar 8 + 5 tons ammo + 1 ton armor - if the enemy is particularly well entrenched and cannot be smoked out so easily
+2xMML9 + 2 tons ammo + 2 tons armor - universal rocket launcher
+1xThunderbolt-15 + 3 tons ammo + 2 tons armor - damage like that!
+4xMagshot + 2 tons ammo + Heavy Flamer + 4 heat sinks + SRM-6 + 1 ton ammo + 2.5 tons armor - for total destruction of infantry. Mugshots are long-range and do not shoot into the mech warrior’s head when detonated!
+1xExtended LRM15 + 3 tons ammo + 1 ton armor - to shoot everyone at a distance
+1xNARC + 2 tons ammo + TAG + 3xSRM-4 + 2 tons ammo + 2 tons armor - no, we have a Heavy Recon Charger or what?
+2xImproved NARC + 4 tons ammo + 2 tons armor - more recon for the recon god! Special beacons to the throne of special beacons!
+1xArrow-4 + 1 ton ammo - who said it’s bad? Or is it really impossible?..
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+alex56 » 25 Nov 2025, 17:48
+Fulcrum
+Just 3 questions:
+1. How quickly are “mech pistols” replaced according to the rules? How easy is it to produce in the field? And how to transport these “mech pistols” when they are not in the hands of a mech?
+2 The “barrel” itself + the armor/ammunition/heat sink you specified come in one housing?
+3. To what era does the “mech-pistol” technology belong?
+
+“What can you offer a generation that grew up learning that rain is poisonous and sex is deadly?”
+alex56
+Encyclopedist
+Messages: 1512
+Registered: 13 Aug 2010, 09:30
+Thanks (a): 1393 times.
+Thanked: 265 times.
+Awards: 1
+Return to top
+Reply with a quote
+Fulcrum » 25 Nov 2025, 18:03
+1) It’s easy to change - the mech just needs to put down what it’s carrying in its hands and pick up a new block. That is, in principle, it is not a particular problem to change weapons even directly in battle, as long as there is supply, especially since in the new block taken both the armor is new and the ammunition is freshly loaded - the main thing is that the enemy does not crash the supply truck ahead of time. Snipers, who are usually located in relative safety, can generally deliver new pistols directly to the position and immediately take out the shot and tattered ones for reloading ammunition and repairing armor.
+2) Yes, all this is in a single building. And it even has a chance of absorbing some damage coming into the fur, which is why it is armored, otherwise it will fly apart from the first hit. Arta is just not armored for me, but she is normal and should not be in the line of fire. In fact, it is not a fact that artillery can be used in this way...
+3) I don’t know for sure about the era. In fact, I don’t know about industrial TCM either...
+If anything, you can look at the Handheld weapon in the rules - this is it.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+DELmar » 25 Nov 2025, 18:44
+A field primitive omni option is obtained))))
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Re:
+Imryk » 25 Nov 2025, 18:57
+alex56 wrote: Fulcrum
+Just 3 questions:
+1. How quickly are “mech pistols” replaced according to the rules? How easy is it to produce in the field? And how to transport these “mech pistols” when they are not in the hands of a mech?
+2 The “barrel” itself + the armor/ammunition/heat sink you specified come in one housing?
+3. To what era does the “mech-pistol” technology belong?
+carry weapon
+3055 invention
+3080 working structures
+industrial tsm after 3040
+Imryk
+Beginner
+Messages: 136
+Registered: 07 Feb 2024, 01:44
+From: Nizhny Novgorod region, Volodarsk
+Thanked (a): 230 times.
+Thanked: 116 times.
+Return to top
+Reply with a quote
+Re:
+Fulcrum » 25 Nov 2025, 19:14
+DELmar wrote: A field primitive omni option is obtained))))
+Sort of like that, yeah
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Re:
+Den [WM] » 25 Nov 2025, 19:39
+alex56 wrote: Fulcrum
+Just 3 questions:
+1. How quickly are “mech pistols” replaced according to the rules? How easy is it to produce in the field? And how to transport these “mech pistols” when they are not in the hands of a mech?
+2 The “barrel” itself + the armor/ammunition/heat sink you specified come in one housing?
+3. To what era does the “mech-pistol” technology belong?
+read about Handheld weapons
+XTRO Steiner and TRO Prototypes - Axman
+XTRO Corporation and TRO Prototypes - Kvikdro
+Den [WM]
+Encyclopedist
+Messages: 1987
+Registered: 03 Jun 2009, 22:46
+From: Sarov
+Thanked (a): 1170 times.
+Thanked: 868 times.
+Awards: 2
+ICQ
+Return to top
+Reply with a quote
+Man-Kalash » November 26, 2025, 03:34
+And what about the prices? And the difficulty of repairs.
+
+So something decent based on the War Horse starts with the CGR-1A5 Charger. Available from 3023 and costs 7.5 lamas. Relatively early bird without any Losttech contamination. For close combat it is quite good, although it is demanding when it comes to the supply of ammunition.
+Kalash Man
+Reader
+Messages: 274
+Registered: 18 Dec 2020, 13:42
+From: Far East
+Thanked(s): 88 times.
+Thanked: 72 times.
+Return to top
+Reply with a quote
+acefalcon » Nov 26, 2025 10:18 am
+The idea is funny. But replacing myomeres is a high-class refit that requires a mechanical plant. In practice, it is more profitable to rebuild existing vehicles into more powerful configurations, at least the same 1A5 or 1A9. Not super-powerful vehicles, but combat-ready and still cheap.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Fulcrum » 26 Nov 2025, 16:16
+Well, I would say that not everything is so simple. 1A5 and 1A9 require an engine replacement, and the 'Mech's engine can cost (and in the case of a Charger it probably actually costs) more than the rest of the 'Mech.
+On the other hand, the invention of mech pistols was in 3055, a time when even a charger modernized in this way would have big problems, because in the form proposed here it had only grown to a more or less adequate intro. In 3080, modernization will look very weak. Although it will be fine for the Periphery if it pulls off such a change.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Little Scorpio » 26 Nov 2025, 16:46
+Fulcrum, a change in the rating (not type) of an engine still fits into a class D refit. A change in the type of myomeres is a class F refit.
+Added after 2 minutes 7 seconds:
+Fulcrum wrote: In 3080, modernization will look very weak
+Especially against the backdrop of jihad retrotech
+Added after 21 minutes 26 seconds:
+z.y. In general, it makes sense to do this not as a refit of existing Chargers, but as a new car based on the CGR project. Just like any retrotech out there, in principle, civil mechanical engineering factories that have limited access to military developments should pull in.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+Fulcrum » 26 Nov 2025, 17:15
+F versus D is, of course, F versus D, but 900 thousand for ITSM versus 3-4 lyama for a new engine is 900 thousand for ITSM versus 3-4 lyama for a new engine... In theory, the cost should compete with the qualifications (i.e., the complexity and duration of training) and the number of man-hours spent on production, but here it’s worth checking the relevant rules.
+Added after 1 minute 51 seconds:
+If you are making a new car, then you can just take some Hatamoto-Chi HTM-28T or Warlord BLR-2D and not worry about it
+Added after 18 minutes 41 seconds:
+I looked, in principle, that the production of a new engine, that the production of new myomeres has a base time of 3600 minutes, so yes, the labor intensity is comparable.
+Engine replacement has a -1 bonus - it is unclear whether this applies to fabrication and/or refit.
+The refit itself has a -1 bonus in favor of the engine for the refit class.
+So it seems like yes, replacing the engine will be a simpler task. But then I don’t quite understand why it costs so much.
+Fulcrum
+Advanced Reader
+Messages: 1024
+
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Little Scorpio » 26 Nov 2025, 20:18
+Fulcrum wrote: If you make a new car, you can just take
+Where possible, they were made for Jihad. Where for some reason it was impossible - they indulged in retrotech and other crap (and the factory that makes referees, by the way, can pull off a refit F - this is about the issue of the periphery).
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+N

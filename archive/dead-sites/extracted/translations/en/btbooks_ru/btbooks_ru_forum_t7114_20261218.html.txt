@@ -1,0 +1,153 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7114_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Amaris Timeline TRO (3038): Piranha Aerospace Fighter
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7114
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 24842 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7114
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7114_20261218.html
+TITLE: Battletech Library Conference • View topic - Amaris Timeline TRO (3038): Piranha Aerospace Fighter
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Amaris Timeline TRO (3038): Piranha Aerospace Fighter
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 7
+• Page 1 of 1
+Reply with a quote
+Amaris Timeline TRO (3038): Piranha Aerospace Fighter
+Little Scorpio » 16 Nov 2019, 02:24
+PNH-3R PIRANHA
+Mass: 50 tons
+Frame: Type 941
+Power Plant: Olympus 250
+Armor: Republic UltraWeave
+Armament:
+• 1 Republic Mk.VII Autocannon/10
+• 1 Firefly Type III Large Laser
+• 2 Firefly Type II Medium Lasers
+Manufacturer: Republic Weapon Systems
+Primary Factory: Malaga
+Communications System: Tangerine 7a
+Targeting and Tracking System: XH558 Archer
+REVIEW
+The question is the development of a new aerospace fighter - less expensive and easier to maintain than the “Vulcan” already in service, superior to it in thrust-to-weight ratio, i.e. speed and maneuverability - it was first raised following the results of the Wolf War. However, the thirty-ton prototype PNH-1X, presented at the beginning of 3028, was found by Admiral Flavio Amaris (who led the acceptance of the object) to be underarmed and underarmored. In addition, the admiral demanded an increase in the bomb load and, consequently, the total weight of the vehicle, up to the ability to carry a class II tactical nuclear missile (“Alamo”) or at least ten promising suspended NURS containers. The war that began then slowed down the work, which even after the conclusion of the truce moved neither shaky nor slow until Davletshin's coup and a new war with the Lyran Commonwealth. Only in October 3033, Augusta Amaris, who took the consular throne, forced the designers to make up for lost time so that within a month and a half, new aircraft began to enter the troops.
+CHARACTERISTICS
+The armament, avionics and some of the other structural elements of the “Piranha” are unified with those of the “Vulcan”, which has been in service with Amarisovo aviation for half a thousand years. Thanks to this, the costs of launching it into mass production were indeed lower than usual in such a situation. The serial “piranha” is about one and a half times cheaper than the “Vulcan”-5N. Its armament consists of a single large-caliber automatic cannon, the Republic Mk. VII, mounted in the fuselage above the cockpit, two wing-mounted Type II firefly lasers, and a tail emitter equipped with a large Type III firefly laser. Slightly more powerful than that of the Vulcan, the engine, with one and a half times less weight, gives it operating accelerations of 35 - 55 meters per second squared without suspended weapons or 25 - 40 with a full set of them.
+DEPLOYMENT
+The Fourth Separate and Fifth Ground Aerowings received the first forty piranhas in the first months of the Lyran-Rifter War and immediately put them into use.
+
+During the Battle of Lushun, the 4th UAC supported the counter-offensive of three Amarisovsky Dragoon Regiments and the 4th Amarisovsky Fusiliers Regiments against the positions of the Federated Commonwealth troops. In the battle of Mukden, the light fighters of the 3rd New Damascus air wing were powerless against the numerous “piranhas” carrying out bombing attacks on the positions of the 39th Avalonian Hussars RCT and the mercenary regiment “Black Hearts”. The transfer of the "Flying Lions" - the mercenary air wing of its own, numbering more than forty aircraft in nine squadrons - to the empty airfields of the 3rd New Damascus could change the situation, and then the syntagmatarch of Lihtovaara personally led the attack of five squadrons of his air wing on the relocating mercenaries. At the same time, 7 of the 18 “piranhas” participating in it were used as carriers of tactical nuclear weapons. Only one of these seven aircraft was shot down by heavy Lion interceptors before it could drop its cargo. The nuclear strike itself paralyzed the work of all three main airfields, and in the evening of the same day, the Amarisovo aces achieved another success, covering on the march a column of the engineer battalion of the 39th RCT, which had advanced to restore them. Thanks to this, the effectiveness of the air support of the Fedsodrovsky formation dropped to almost zero, and for the next days the 4th UAC dominated the air over Mukden.
+OPTIONS
+The first production model of the "piranha" PNH-2R made its debut in the New Year's battle at Oporto on December 31, 3033, when the 8th naval air wing of the Amarisovo air corps, operating from the heavy aircraft "Admiral Vbika" (Vengence type), defeated the 712th and 1119th air wings of the Commonwealth covering the jumpships Lyran transport fleet in this system. Unlike the modified third model, it lacks a tail firing point, but the capacity of the fuel tanks has been doubled, which allows it to remain in free flight in outer space longer and increases the combat radius in the atmosphere.
+Developed before the start of the Fourth Succession War, the PNH-1X prototype was protected by only five tons of armor and armed with a large and three medium lasers, but could accelerate up to 60 meters per second squared in afterburner.
+IMPROVEMENTS
+Introduced shortly before the clan invasion, the PNH-3RR model replaces the “morally obsolete” automatic cannon with a gauss rifle with two tons of ammunition; Instead of a large laser, another medium one is installed at the tail firing point.
+FAMOUS PILOTS
+Russell Lihtovaara took command of the 4th Oak before the Battle of Abukir in the Wolf War, already one of the Republic's top aces, with fourteen individual and group victories to his name. By the Battle of Lushun, this tally had grown to fifty-six victories. Syntagmatarch Lihtovaara remained commander of the 4th separate air wing for another decade and a half, participated in the war of 3038, the Mahrach Campaign and the War of Hellion's Fury, where he brought his tally to seventy-seven victories, and after being wounded in the Battle of Dijon in February 3051 was declared unfit to fly. Despite this, he remained in service, as a teacher, and then as head of the department of aerospace tactics at the Farkrai Aerospace Academy.
+
+Jalil Faragavai grew up aboard a merchant starship and learned to fly the craft before he was sixteen. Having the makings of a natural pilot, he entered military service shortly before the Wolf War, and after it became one of the testers of the “piranha” prototype. His career as an ace began in the Fourth Succession War and continued into the subsequent wars of the 3030s and 3040s. After the Makhrakh campaign, he went to work teaching at FAKA, but the invasion of the ice hellions forced Tagmatarch Faragavai to return to the active army. Flying a Piranha 2R in the Battle of Dijon, he distinguished himself by shooting down nine Clan fighters in two days of fighting. The battle on January 30 (3051) was equally impressive, when a squadron of five piranha-3RRs under his command shot down the Hellion Titan, losing only two aircraft along with the pilots.
+Julian Carter. The youngest son of the general director of the Carter Transport Concern - the largest interstellar transport company in the Gorgon province - Julian, according to family tradition, received a military education at FAKA and, after serving the required five years in the Amaris Aerocorps, became a mercenary. But instead of serving in the CTC security forces, as the same tradition dictated, he went free, and after several years of service in the Eclipse mercenary battalion, he founded his own team, Carter's Chariots. In 3067, this mercenary squadron entered into a contract with the revolutionary movement of the New Indian Republic. His Space Hound, the Piranha-3RR, armed with Clan long-range lasers and equipped with a dual cooling circuit, became one of the symbols of the revolutionary people's army, just as Julian Carter himself became the best of the Red Aces, with forty-nine victories to his name.
+NOTES: Features the following Design Quirks: Easy to Maintain
+Code: Select all
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name:  Piranha PNH-3R
+Tech:           Inner Sphere / 3034
+Vessel Type:      Aerospace Fighter
+Rules:          Level 1, Standard design
+Rules Set:        AeroTech2
+Mass:             50 tons
+Power Plant:      250 Fusion
+Safe Thrust:      7
+Maximum Thrust: 11
+Armor Type:       Standard
+Armament:
+1 Autocannon/10
+2 Medium Laser
+1 Large Laser
+-------------------------------------------------------------------------------
+Class/Model/Name:  Piranha PNH-3R
+Mass:             50 tons
+Equipment:                                                   Mass
+Power Plant: 250 Fusion                                          12.50
+Thrust: Safe Thrust: 7
+Maximum Thrust: 11
+Structural Integrity: 7                                             00
+Total Heat Sinks:   10 Single                                     ,00
+Fuel:                                                         5.00
+Cockpit & Attitude Thrusters:                                     3.00
+Armor Type: Standard (152 total armor pts)                        9.50
+Standard Scale Armor Pts
+Location:                       L/R
+Nose:                          51
+Left/Right Wings:               38/38
+Aft:                             25
+Weapons and Equipment      Loc        SRV    MRV    LRV    ERV  Heat    Mass
+-------------------------------------------------------------------------------
+1 Autocannon/10            Nose        10     10     --     --    3     12.00
+Ammo (AC/10) 10          ---                                     1.00
+1 Medium Laser             RW           5     --     --     --    3      1.00
+1 Medium Laser             LW           5     --     --     --    3      1.00
+1 Large Laser              Aft          8      8     --     --    8      5.00
+-------------------------------------------------------------------------------
+
+TOTALS:                                         Heat: 17      50.00
+Tons Left:                                                     ,00
+Calculated Factors:
+Total Cost:       2,576,042 C-Bills
+Battle Value: 902
+Cost per BV:      2,855.92
+Weapon Value:     1,473 (Ratio = 1.63)
+Damage Factors:   SRV = 15;  MRV = 8;  LRV = 0;  ERV = 0
+BattleForce2: MP: 7, Armor/Structure: 4 / 0
+Damage PB/M/L: 2/1/-, Overheat: 0
+Class: FM;  Point Value: 9
+Code: Select all
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name:  Piranha PNH-2R
+Tech:             Inner Sphere / 3033
+Vessel Type:      Aerospace Fighter
+Rules:          Level 1, Standard design
+Rules Set:        AeroTech2
+Mass:             50 tons
+Power Plant:      250 Fusion
+Safe Thrust:      7
+Maximum Thrust: 11
+Armor Type:       Standard
+Armament:
+1 Autocannon/10
+2 Medium Laser
+-------------------------------------------------------------------------------
+Class/Model/Name:  Piranha PNH-2R
+Mass:             50 tons
+Equipment:                                                   Mass
+Power Plant: 250 Fusion                                          12.50
+Thrust: Safe Thrust: 7
+Maximum Thrust: 11
+Structural Integrity: 7                                             00
+Total Heat Sinks:   10 Single                                     ,00
+Fuel:                                                      10.00
+Cockpit & Attitude Thrusters:                                     3.00
+Armor Type: Standard (152 total armor pts)                        9.50
+Standard Scale Armor Pts
+Location:                       L/R
+Nose:                          51
+Left/Right Wings:               38/38
+Aft:                             25
+Weapons and E

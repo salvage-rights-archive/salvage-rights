@@ -1,0 +1,1071 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8429
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8429_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - Техника с солнечного Регулуса
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+Техника с солнечного Регулуса
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+Сообщений: 22
+• Страница 1 из 2 • 1 , 2
+Ответить с цитатой
+Техника с солнечного Регулуса
+DoubleGreen » 05 ноя 2026, 19:31
+Техника с солнечного Регулуса
+Дорогие друзья, уважаемые покупатели и все, кто любит, когда броня блестит на солнце, а пушки поют!
+Махиндра Индастриз с огромным удовольствием представляет вам Kshatriya KSH-T01 — 75-тонного воина, рождённого под жарким солнцем Регулуса! Мы взяли старого доброго Ориона который ещё вашим прадедам служил — и сказали ему: «Хватит сидеть на пенсии. Пора снова в бой». Добавили эндосталь, лёгкий двигатель Vlar 300 и то чего не хватало старичку Ориону - кистевые актуаторы, а так же фирменный Регуланский характер. Получился настоящий кшатрий: гордый, упрямый и очень опасный воин.
+Что умеет наш солнечный богатырь:
+• Скорость 43,2 / 64,8 км/ч — классическая, уверенная походка тяжёлого меха. Не бежит сломя голову, но и отставать не даёт.
+• Гаусс-пушка Zeus Slingshot в правом торсе — это уже не оружие, а приговор. Один точный выстрел, и враг понимает: сегодня боги Регулуса не на его стороне.
+• LB 10-X Imperator Code Red в левом торсе — универсальный мастер на все руки.
+• Два Small X-Pulse лазера на руках — чтобы добить того, кто ещё шевелится и думает, что успел убежать.
+• И наша фирменная «специя» — две лазерных противоракетных системы Magna 300A (спереди и сзади). Ракеты к вам не долетают. Они сгорают в воздухе, как мухи над раскалённым тандыром.
+Полная стандартная броня — 231 очко 14,5 тонн, CASE II в обоих торсах. Даже если внутри что-то бабахнет, пилот останется цел.
+Боевое применение
+В 3147 году Морские Лисы решили, что солнечный Регулус — лёгкая добыча. Они обрушили огонь на заводской район и попытались прорваться к сборочным цехам Махиндры. Именно тогда несколько Kshatriya показали, каково это — встретить настоящего кшатрия.
+Один из них, пилотируемый ветераном Раджешем «Тигром» Сингхом, встал прямо поперёк дороги наступающей звезде. Первый же выстрел пушки гаусса прошил кабину ведущего кланового меха. Следом LB 10-X обрушил на остальных такой град кластеров, что строй противника рассыпался, как карточный домик. Ракеты посыпались со всех сторон — обе противоракетные системы работали без передышки, и ни одна ракета не долетела. Даже получив тяжёлые повреждения левого торса и потеряв изрядную часть брони, «Тигр» не отступил ни на шаг. Он продолжал вести огонь, пока Лисы не повернули назад, оставив на поле боя только горящие обломки и сильный запах поражения.
+Варианты:
+KSH-T02 меняет пушку Гаусса на Rotary AC/5 с четырьмя тоннами снарядов, лазерная противоракетная установка заменена на обычную с тонной боеприпасов, установлен суперчарджер и РЭБ Гардиан, теперь у противников еще меньше шансов избежать наказания.
+KSH-T03 меняет LB 10-X на еще одну пушку Гаусса, правда для этого пришлось пожертвовать 3 тоннами брони и заменить Small X-Pulse на ER Small лазеры.
+Почему именно он?
+Потому что это не просто тяжёлый мех. Это Орион, который прошёл через огонь, получил новую жизнь и теперь защищает родную землю с улыбкой, уверенной поступью и очень злыми пушками. Собирается у нас, на Регулусе, с любовью, вниманием к деталям и небольшой порцией фирменной гордости. Цена — около 13,9 миллиона C-Bills. За эти деньги вы получаете не машину. Вы получаете легенду.
+Заказывайте сегодня.
+Потому что враги не ждут. А мы — уже готовы.
+Махиндра Индастриз. Техника с солнечного Регулуса.
+Код: Выделить всё
+Kshatriya KSH-T01
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3146
+Dry Cost: 13 823 250 C-Bills
+Total Cost: 13 895 250 C-Bills
+Battle Value: 1 698
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Standard Armor
+Armament:
+1 Zeus Slingshot Gauss Rifle
+1 Imperator Code Red LB 10-X AC
+2 Diverse Optics Small X-Pulse Lasers
+2 Magna 300A Laser Anti-Missile Systems
+Manufacturer: Mahindra Industries
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 1 LT, 5 LA, 4 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 231                 14,50
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           35
+Center Torso (rear)                  11
+L/R Torso     16           24
+L/R Torso (rear)                  8
+L/R Arm     12           24
+L/R Leg     16           32
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Laser Anti-Missile System                CT        7         2         1,50
+Gauss Rifle                                  RT        1         7        15,00
+LB 10-X AC                                   LT        2         6        11,00
+Small X-Pulse Laser                          RA        3         1         1,00
+Small X-Pulse Laser                          LA        3         1         1,00
+@Gauss Rifle (16)                            RT        -         2         2,00
+@LB 10-X (Cluster) (10)                      LT        -         1         1,00
+@LB 10-X (Slug) (10)                         LT        -         1         1,00
+Free Critical Slots: 5
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 17
+4          3       3       3       0      3     0   Structure:  4
+Special Abilities: AMS, CASEII, SRCH, ES, SEAL, SOA, FLK 1/1/1
+Код: Выделить всё
+Kshatriya KSH-T02
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3132
+Dry Cost: 19 160 750 C-Bills
+Total Cost: 19 242 750 C-Bills
+Battle Value: 1 979
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h (86,4 km/h)
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Standard Armor
+Armament:
+1 Imperator Rotary AC/5
+1 Imperator Code Red LB 10-X AC
+2 Diverse Optics Small X-Pulse Lasers
+1 Magna 300A Laser Anti-Missile System
+1  Anti-Missile System
+1  Guardian ECM Suite
+Manufacturer: Tactical Advantage, LLC
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6 (8)
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 231                 14,50
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           35
+Center Torso (rear)                  11
+L/R Torso     16           24
+L/R Torso (rear)                  8
+L/R Arm     12           24
+L/R Leg     16           32
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Anti-Missile System                      CT        1         1         0,50
+Supercharger                                 CT        0         1         1,50
+Rotary AC/5                                  RT        1         6        10,00
+LB 10-X AC                                   LT        2         6        11,00
+Small X-Pulse Laser                          RA        3         1         1,00
+Small X-Pulse Laser                          LA        3         1         1,00
+Guardian ECM Suite                           LA        0         2         1,50
+@Rotary AC/5 (60)                            RT        -         3         3,00
+@LB 10-X (Cluster) (10)                      LT        -         1         1,00
+@LB 10-X (Slug) (10)                         LT        -         1         1,00
+@Anti-Missile System (12)                    LT        -         1         1,00
+@Rotary AC/5 (20)                            RA        -         1         1,00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 20
+5          4       4       1       0      3     0   Structure:  4
+Special Abilities: AMS, ECM, CASEII, SRCH, ES, SEAL, SOA, FLK 1/1/1
+Код: Выделить всё
+Kshatriya KSH-T03
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3132
+Dry Cost: 13 526 625 C-Bills
+Total Cost: 13 606 625 C-Bills
+Battle Value: 1 783
+Chassis: Endo-Steel
+Power Plant: 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Standard Armor
+Armament:
+2 Zeus Slingshot Gauss Rifles
+2 Diverse Optics ER Small Lasers
+2 Magna 300A Laser Anti-Missile Systems
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 184                 11,50
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           30
+Center Torso (rear)                  5
+L/R Torso     16           24
+L/R Torso (rear)                  5
+L/R Arm     12           15
+L/R Leg     16           26
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Laser Anti-Missile System                CT        7         2         1,50
+Gauss Rifle                                  RT        1         7        15,00
+Gauss Rifle                                  LT        1         7        15,00
+ER Small Laser                               RA        2         1         0,50
+ER Small Laser                               LA        2         1         0,50
+@Gauss Rifle (16)                            RT        -         2         2,00
+@Gauss Rifle (16)                            LT        -         2         2,00
+Free Critical Slots: 4
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 18
+4          4       4       3       0      3     0   Structure:  4
+Special Abilities: AMS, CASEII, SRCH, ES, SEAL, SOA
+p.s. Писать помогала нейронка. Насколько я понимаю точно не известно высаживались ли в 3147 году Морские Лисы на Регул или нет, известно только о том что была блокада и был бой на орбите.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+DELmar » 06 ноя 2026, 11:32
+Поймал себя на мысли, что правильный Лиговский Кшатрий был бы с двумя легкими гауссами))) А на оставшийся вес купил автомобиль москвич забронировался по самые брови назад)))
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Ответить с цитатой
+Re:
+DoubleGreen » 06 ноя 2026, 12:05
+DELmar писал(а): Поймал себя на мысли, что правильный Лиговский Кшатрий был бы с двумя легкими гауссами))) А на оставшийся вес купил автомобиль москвич забронировался по самые брови назад)))
+Прошла уже мода вставлять легкие гауссовки куда можно и куда нельзя, тем более их ещё желательно комбинить еще с чем ни будь дальнобойным чтобы можно было накидывать на проброс пилотирования.
+Добавлено спустя 1 час 9 минут 11 секунд:
+Партия сказала надо, комсомол ответил есть. Версия с парой легких гауссовок и парой лайт ппч.
+Код: Выделить всё
+Kshatriya KSH-T04
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: F/X-X-F-D
+Production Year: 3132
+Dry Cost: 14 088 375 C-Bills
+Total Cost: 14 128 375 C-Bills
+Battle Value: 1 589
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Light Ferro-Fibrous
+Armament:
+2 Imperator Light Gauss Rifles
+2 Fusigon Shorttooth Light PPCs
+2 Magna 300A Laser Anti-Missile Systems
+Manufacturer: Mahindra Industries
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 1 LT, 5 LA, 4 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             11(22)                    1,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Light Ferro-Fibrous          AV - 228                 13,50
+Armor Locations: 2 LT, 2 RT, 1 LA, 2 RA
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           35
+Center Torso (rear)                  10
+L/R Torso     16           24
+L/R Torso (rear)                  8
+L/R Arm     12           24
+L/R Leg     16           31
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Laser Anti-Missile System                CT        7         2         1,50
+Light Gauss Rifle                            RT        1         5        12,00
+Light Gauss Rifle                            LT        1         5        12,00
+Light PPC                                    RA        5         2         3,00
+Light PPC                                    LA        5         2         3,00
+@Light Gauss Rifle (16)                      RT        -         1         1,00
+@Light Gauss Rifle (16)                      LT        -         1         1,00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 16
+4          2       3       3       0      3     0   Structure:  4
+Special Abilities: AMS, CASEII, SRCH, ES, SEAL, SOA
+Правда теперь получается мех поддержки, а не линейный как было задумано
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+DELmar » 06 ноя 2026, 13:50
+DoubleGreen
+Должна быть в мехе изюминка)) Так можно на полноценный ленс наковырять, не хватает только ракетной лодки на этом шасси. Прародитель кстати в основе имел пусковые.
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Ответить с цитатой
+Re:
+DoubleGreen » 06 ноя 2026, 18:32
+DELmar писал(а): DoubleGreen
+Должна быть в мехе изюминка)) Так можно на полноценный ленс наковырять, не хватает только ракетной лодки на этом шасси. Прародитель кстати в основе имел пусковые.
+Ракетная лодка на основе Ориона уже есть это Pandarus.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+Strange_novice » 06 ноя 2026, 19:27
+Дорого! Слишком дорого. Предлагаю вспомнить разработку "Стрендж Индастриз" под названием "Кувалда", которую мы можем реализовать на базе 5-го "Кинг Краба" (готовое шасси и схема бронирования, готовый двигатель, готовые миомеры, отлаженная двойная схема охлаждения и плюсом командирское оборудование в кокпите).
+Да, нам пришлось пойти на некоторые компромиссы, но итоговое скромное очарование Внутренней Сферы вряд ли оставит вас равнодушным. И при этом цена очень демократична. Всего-то 11 миллионов за живучий штурмовой мех с внушительным залпом на дальней дистанции.
+Sledgehammer SLM-01
+BattleMek
+Base Tech Level: Standard (IS)
+Tech Rating*: E/X-X-E-D
+Earliest Tech Date*: 3055 (Clan Invasion)
+Availability Era
+Prototype* 3062-3066 (Civil War)
+Production* 3067-3079 (Civil War to Jihad)
+Common* 3080+ (Jihad and onwards)
+Cost: 11,122,000 C-bills
+Source: Technical Readout: 3050
+Weight: 100 tons
+BV: 2,435
+Role: Juggernaut
+Movement: 3/5
+Engine: 300 Fusion
+Double Heat Sinks: 16 [32]
+Cockpit: Small Cockpit
+Gyro: XL Gyro
+Internal: 152 (Endo Steel)
+Armor: 296 (Standard)
+Internal Armor
+Head 3 9
+Center Torso 31 44
+Center Torso (rear) 15
+Right Torso 21 30
+Right Torso (rear) 10
+Left Torso 21 30
+Left Torso (rear) 10
+Right Arm 17 34
+Left Arm 17 34
+Right Leg 21 40
+Left Leg 21 40
+Weapons Loc Heat
+Gauss Rifle RA 1
+Gauss Rifle LA 1
+ER PPC RT 15
+ER PPC LT 15
+Ammo Loc Shots
+Gauss Rifle Ammo [IS] LL 8
+Gauss Rifle Ammo [IS] LL 8
+Gauss Rifle Ammo [IS] RL 8
+Gauss Rifle Ammo [IS] RL 8
+Quirks
+Command Mech
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+Re: Техника с солнечного Регулуса
+Den [WM] » 07 ноя 2026, 01:09
+DoubleGreen писал(а): Техника с солнечного Регулуса
+Дорогие друзья, уважаемые покупатели и все, кто любит, когда броня блестит на солнце, а пушки поют!
+Махиндра Индастриз с огромным удовольствием представляет вам Kshatriya KSH-T01 — 75-тонного воина, рождённого под жарким солнцем Регулуса! Мы взяли старого доброго Ориона который ещё вашим прадедам служил — и сказали ему: «Хватит сидеть на пенсии. Пора снова в бой». Добавили эндосталь, лёгкий двигатель Vlar 300 и то чего не хватало старичку Ориону - кистевые актуаторы, а так же фирменный Регуланский характер. Получился настоящий кшатрий: гордый, упрямый и очень опасный воин.
+Что умеет наш солнечный богатырь:
+• Скорость 43,2 / 64,8 км/ч — классическая, уверенная походка тяжёлого меха. Не бежит сломя голову, но и отставать не даёт.
+• Гаусс-пушка Zeus Slingshot в правом торсе — это уже не оружие, а приговор. Один точный выстрел, и враг понимает: сегодня боги Регулуса не на его стороне.
+• LB 10-X Imperator Code Red в левом торсе — универсальный мастер на все руки.
+• Два Small X-Pulse лазера на руках — чтобы добить того, кто ещё шевелится и думает, что успел убежать.
+• И наша фирменная «специя» — две лазерных противоракетных системы Magna 300A (спереди и сзади). Ракеты к вам не долетают. Они сгорают в воздухе, как мухи над раскалённым тандыром.
+Полная стандартная броня — 231 очко 14,5 тонн, CASE II в обоих торсах. Даже если внутри что-то бабахнет, пилот останется цел.
+Боевое применение
+В 3147 году Морские Лисы решили, что солнечный Регулус — лёгкая добыча. Они обрушили огонь на заводской район и попытались прорваться к сборочным цехам Махиндры. Именно тогда несколько Kshatriya показали, каково это — встретить настоящего кшатрия.
+Один из них, пилотируемый ветераном Раджешем «Тигром» Сингхом, встал прямо поперёк дороги наступающей звезде. Первый же выстрел пушки гаусса прошил кабину ведущего кланового меха. Следом LB 10-X обрушил на остальных такой град кластеров, что строй противника рассыпался, как карточный домик. Ракеты посыпались со всех сторон — обе противоракетные системы работали без передышки, и ни одна ракета не долетела. Даже получив тяжёлые повреждения левого торса и потеряв изрядную часть брони, «Тигр» не отступил ни на шаг. Он продолжал вести огонь, пока Лисы не повернули назад, оставив на поле боя только горящие обломки и сильный запах поражения.
+Варианты:
+KSH-T02 меняет пушку Гаусса на Rotary AC/5 с четырьмя тоннами снарядов, лазерная противоракетная установка заменена на обычную с тонной боеприпасов, установлен суперчарджер и РЭБ Гардиан, теперь у противников еще меньше шансов избежать наказания.
+KSH-T03 меняет LB 10-X на еще одну пушку Гаусса, правда для этого пришлось пожертвовать 3 тоннами брони и заменить Small X-Pulse на ER Small лазеры.
+Почему именно он?
+Потому что это не просто тяжёлый мех. Это Орион, который прошёл через огонь, получил новую жизнь и теперь защищает родную землю с улыбкой, уверенной поступью и очень злыми пушками. Собирается у нас, на Регулусе, с любовью, вниманием к деталям и небольшой порцией фирменной гордости. Цена — около 13,9 миллиона C-Bills. За эти деньги вы получаете не машину. Вы получаете легенду.
+Заказывайте сегодня.
+Потому что враги не ждут. А мы — уже готовы.
+Махиндра Индастриз. Техника с солнечного Регулуса.
+Код: Выделить всё
+Kshatriya KSH-T01
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3146
+Dry Cost: 13 823 250 C-Bills
+Total Cost: 13 895 250 C-Bills
+Battle Value: 1 698
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Standard Armor
+Armament:
+1 Zeus Slingshot Gauss Rifle
+1 Imperator Code Red LB 10-X AC
+2 Diverse Optics Small X-Pulse Lasers
+2 Magna 300A Laser Anti-Missile Systems
+Manufacturer: Mahindra Industries
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 1 LT, 5 LA, 4 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 231                 14,50
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           35
+Center Torso (rear)                  11
+L/R Torso     16           24
+L/R Torso (rear)                  8
+L/R Arm     12           24
+L/R Leg     16           32
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Laser Anti-Missile System                CT        7         2         1,50
+Gauss Rifle                                  RT        1         7        15,00
+LB 10-X AC                                   LT        2         6        11,00
+Small X-Pulse Laser                          RA        3         1         1,00
+Small X-Pulse Laser                          LA        3         1         1,00
+@Gauss Rifle (16)                            RT        -         2         2,00
+@LB 10-X (Cluster) (10)                      LT        -         1         1,00
+@LB 10-X (Slug) (10)                         LT        -         1         1,00
+Free Critical Slots: 5
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 17
+4          3       3       3       0      3     0   Structure:  4
+Special Abilities: AMS, CASEII, SRCH, ES, SEAL, SOA, FLK 1/1/1
+Код: Выделить всё
+Kshatriya KSH-T02
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3132
+Dry Cost: 19 160 750 C-Bills
+Total Cost: 19 242 750 C-Bills
+Battle Value: 1 979
+Chassis: Advantage KSH Endo-Steel
+Power Plant: Vlar 300 Light 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h (86,4 km/h)
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Guardian II Light Ferro-Fibrous w/CASE II Standard Armor
+Armament:
+1 Imperator Rotary AC/5
+1 Imperator Code Red LB 10-X AC
+2 Diverse Optics Small X-Pulse Lasers
+1 Magna 300A Laser Anti-Missile System
+1  Anti-Missile System
+1  Guardian ECM Suite
+Manufacturer: Tactical Advantage, LLC
+Primary Factory: Regulus
+Communications System: Garret C22A
+Targeting and Tracking System: Wasat Aggressor Type 5
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6 (8)
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 231                 14,50
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           35
+Center Torso (rear)                  11
+L/R Torso     16           24
+L/R Torso (rear)                  8
+L/R Arm     12           24
+L/R Leg     16           32
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Anti-Missile System                      CT        1         1         0,50
+Supercharger                                 CT        0         1         1,50
+Rotary AC/5                                  RT        1         6        10,00
+LB 10-X AC                                   LT        2         6        11,00
+Small X-Pulse Laser                          RA        3         1         1,00
+Small X-Pulse Laser                          LA        3         1         1,00
+Guardian ECM Suite                           LA        0         2         1,50
+@Rotary AC/5 (60)                            RT        -         3         3,00
+@LB 10-X (Cluster) (10)                      LT        -         1         1,00
+@LB 10-X (Slug) (10)                         LT        -         1         1,00
+@Anti-Missile System (12)                    LT        -         1         1,00
+@Rotary AC/5 (20)                            RA        -         1         1,00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 20
+5          4       4       1       0      3     0   Structure:  4
+Special Abilities: AMS, ECM, CASEII, SRCH, ES, SEAL, SOA, FLK 1/1/1
+Код: Выделить всё
+Kshatriya KSH-T03
+Mass: 75 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: E/X-X-F-D
+Production Year: 3132
+Dry Cost: 13 526 625 C-Bills
+Total Cost: 13 606 625 C-Bills
+Battle Value: 1 783
+Chassis: Endo-Steel
+Power Plant: 300 Light Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Standard Armor
+Armament:
+2 Zeus Slingshot Gauss Rifles
+2 Diverse Optics ER Small Lasers
+2 Magna 300A Laser Anti-Missile Systems
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   114 points                4,00
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL
+Engine:             Light Fusion Engine          300                      14,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0,00
+Gyro:               Standard                                               3,00
+Cockpit:            Small                                                  2,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 184                 11,50
+CASE II Locations: 1 LT, 1 RT                                          2,00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           30
+Center Torso (rear)                  5
+L/R Torso     16           24
+L/R Torso (rear)                  5
+L/R Arm     12           15
+L/R Leg     16           26
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Laser Anti-Missile System                    HD        7         2         1,50
+(R) Laser Anti-Missile System                CT        7         2         1,50
+Gauss Rifle                                  RT        1         7        15,00
+Gauss Rifle                                  LT        1         7        15,00
+ER Small Laser                               RA        2         1         0,50
+ER Small Laser                               LA        2         1         0,50
+@Gauss Rifle (16)                            RT        -         2         2,00
+@Gauss Rifle (16)                            LT        -         2         2,00
+Free Critical Slots: 4
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 18
+4          4       4       3       0      3     0   Structure:  4
+Special Abilities: AMS, CASEII, SRCH, ES, SEAL, SOA
+p.s. Писать помогала нейронка. Насколько я понимаю точно не известно высаживались ли в 3147 году Морские Лисы на Регул или нет, известно только о том что была блокада и был бой на орбите.
+гдето я уже это видел, точно у мариков но на другой платформе
+Den [WM]
+Энциклопедист
+Сообщения: 1987
+Зарегистрирован: 03 июн 2009, 22:46
+Откуда: Саров
+Благодарил (а): 1170 раз.
+Поблагодарили: 868 раз.
+Награды: 2
+ICQ
+Вернуться к началу
+Ответить с цитатой
+DoubleGreen » 07 ноя 2026, 02:05
+Den [WM]
+Был вроде бы тяж с Гусем и Кластеркой но на xl движке и по моему не у Мариков.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+Re:
+Den [WM] » 08 ноя 2026, 02:00
+DoubleGreen писал(а): Den [WM]
+Был вроде бы тяж с Гусем и Кластеркой но на xl движке и по моему не у Мариков.
+Банши, был такой мех
+Den [WM]
+Энциклопедист
+Сообщения: 1987
+Зарегистрирован: 03 июн 2009, 22:46
+Откуда: Саров
+Благодарил (а): 1170 раз.
+Поблагодарили: 868 раз.
+Награды: 2
+ICQ
+Вернуться к началу
+Ответить с цитатой
+Re:
+Маленький Скорпион » 08 ноя 2026, 09:49
+DoubleGreen писал(а): Den [WM]
+Был вроде бы тяж с Гусем и Кластеркой но на xl движке и по моему не у Мариков.
+У них самых: CRN-7M Carronade , 70 тонн
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. № ∞
+S. Принимать до полного окобрения
+---------------------------------------------
+Справка действительна по предъявлении справки о наличии справки
+з.ы. Your logic sucks, bro.
+Маленький Скорпион
+Модератор
+Сообщения: 13124
+Зарегистрирован: 27 мар 2007, 22:52
+Откуда: няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17
+Благодарил (а): 2668 раз.
+Поблагодарили: 6184 раз.
+Награды: 3
+Сайт
+Вернуться к началу
+Ответить с цитатой
+Re: Re:
+DoubleGreen » 09 ноя 2026, 22:08
+Маленький Скорпион писал(а):
+DoubleGreen писал(а): Den [WM]
+Был вроде бы тяж с Гусем и Кластеркой но на xl движке и по моему не у Мариков.
+У них самых: CRN-7M Carronade , 70 тонн
+У Карронады 1 Гусь и 1 Silver Bullet Гусь, а ещё XL двигло. Я под похожим имел ввиду Dragon Fire.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+DELmar » 09 ноя 2026, 22:34
+Давайте лучше про танчики и иже с ними. Мехов и так вагон и маленькая тележка, больших и малых.
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Ответить с цитатой
+Re:
+DoubleGreen » 09 ноя 2026, 22:42
+DELmar писал(а): Давайте лучше про танчики и иже с ними. Мехов и так вагон и маленькая тележка, больших и малых.
+У меня в пыльной папке с кастомами танчиков вагон и маленькая тележка, в своё время от безделья нагородил на старой работе для MEKHQ кучу, как перешел на удаленку думал будет больше времени для моих не здоровых увлечений но как же я ошибался
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+DELmar » 09 ноя 2026, 22:53
+DoubleGreen
+стоит сдуть пыль с талмудов и явить миру... Ну не знаю очередной Железный Капут от той-же Лиги Свободных Миров или княжества Регула.
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Ответить с цитатой
+Darth Val » 10 ноя 2026, 02:27
+давайте мощь 11 стволов))
+Без жалости
+Darth Val
+Продвинутый читатель
+Сообщения: 952
+Зарегистрирован: 30 янв 2009, 03:01
+Благодарил (а): 719 раз.
+Поблагодарили: 112 раз.
+Награды: 2
+Вернуться к началу
+Ответить с цитатой
+Re:
+Strange_novice » 10 ноя 2026, 20:06
+Darth Val писал(а): давайте мощь 11 стволов))
+Да без проблем, Стрендж Индастриз умеет и не такое.
+Скромное очарование клантеха. 100 тонн, сверхлёгкий двигатель, 316 единиц ферроволокна, всё оружие умещается в титанических размеров башне танка. Попытка подойти к нему поближе точно хорошо для вас не окончится. К пушке гаусса 24 выстрела, к химическим лазерам по 15 на ствол.
+Alchemy Alm
+Combat Vehicle
+Base Tech Level: Standard (Clan)
+Tech Rating*: F/X-X-E-E
+Earliest Tech Date*: 3059 (Clan Invasion)
+Availability Era
+Prototype* -
+Production* 3060-3082 (Clan Invasion to Early Republic)
+Common* 3083+ (Early Republic and onwards)
+Cost: 19,618,000 C-bills
+Source: (Unknown)
+Weight: 100 tons
+BV: 2,259
+Movement: 3/5 (Tracked)
+Engine: 300 XL
+Internal: 50
+Armor: 316 (Ferro-Fibrous)
+Internal Armor
+Front 10 70
+Right 10 60
+Left 10 60
+Rear 10 50
+Turret 10 76
+Weapons Loc
+Large Chemical Laser TU
+Large Chemical Laser TU
+Large Chemical Laser TU
+ER Large Laser TU
+Gauss Rifle TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Ammo Loc Shots
+Large Chemical Laser Ammo BD 10
+Large Chemical Laser Ammo BD 10
+Large Chemical Laser Ammo BD 10
+Gauss Rifle Ammo [Clan] BD 8
+Gauss Rifle Ammo [Clan] BD 8
+Medium Chemical Laser Ammo BD 30
+Medium Chemical Laser Ammo BD 30
+Medium Chemical Laser Ammo BD 30
+Medium Chemical Laser Ammo BD 30
+Gauss Rifle Ammo [Clan] BD 8
+Large Chemical Laser Ammo BD 10
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+DoubleGreen » 11 ноя 2026, 09:18
+Strange_novice
+Надо что ни будь поставить во фронт и по бокам, криты ловить.
+DoubleGreen
+Продвинутый читатель
+Сообщения: 1068
+Зарегистрирован: 25 июн 2009, 19:09
+Откуда: Терра
+Благодарил (а): 274 раз.
+Поблагодарили: 225 раз.
+Награды: 2
+Сайт
+Вернуться к началу
+Ответить с цитатой
+DELmar » 11 ноя 2026, 20:50
+Не хватает еще танчиков с плазмой, дабы нести очищение огнем неверным еретикам, пережившим карающий ядерный удар регулянских феодов. )))
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Ответить с цитатой
+Strange_novice » 11 ноя 2026, 22:12
+Штош... Пришлось сильно пересмотреть концепцию. В итоге вдали мы можем предложить противнику две пушки гаусса с 20-ю перезарядками на ствол (5 тонн боезапаса), на средней дистанции подключится квартет клановских средних лазеров, а для тех умников, кто захочет подбежать поближе заготовлено ещё пять средних клановских химических лазеров с 12-ю выстрелами на каждый. В качестве критоловок и для борьбы с пехотой у нас установлено 2 пулемёта спереди и по одному в каждом борту.
+Итого (без учёта пулемётов) мы выдадим 30 урона на дальней дистанции, 58 на средней и 83 урона на ближней дистанции. 297 единиц брони - это конечно мало, но для вольняг сойдёт ))
+Так что выбор у противника будет так себе - или терпеть по два снаряда гаусса каждую перезарядку или попытаться подойти поближе и стать героем )
+А чтобы шальное попадание в боеукладку с патронами не уничтожало весь танк - мы установили систему раздельного хранения боезапаса. "Стрендж Индастриз" всегда рады интересным заказам )
+Alchemy Alm
+Combat Vehicle
+Base Tech Level: Standard (Clan)
+Tech Rating*: F/X-X-E-E
+Earliest Tech Date*: 3059 (Clan Invasion)
+Availability Era
+Prototype* -
+Production* 3060-3082 (Clan Invasion to Early Republic)
+Common* 3083+ (Early Republic and onwards)
+Cost: 19,696,000 C-bills
+Source: (Unknown)
+Weight: 100 tons
+BV: 2,420
+Movement: 3/5 (Tracked)
+Engine: 300 XL
+Internal: 50
+Armor: 297 (Ferro-Fibrous)
+Internal Armor
+Front 10 62
+Right 10 60
+Left 10 60
+Rear 10 45
+Turret 10 70
+Weapons Loc
+ER Medium Laser TU
+ER Medium Laser TU
+ER Medium Laser TU
+ER Medium Laser TU
+Gauss Rifle TU
+Gauss Rifle TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Medium Chemical Laser TU
+Machine Gun FR
+Machine Gun LS
+Machine Gun FR
+Machine Gun RS
+Ammo Loc Shots
+Gauss Rifle Ammo [Clan] BD 8
+Gauss Rifle Ammo [Clan] BD 8
+Gauss Rifle Ammo [Clan] BD 8
+Gauss Rifle Ammo [Clan] BD 8
+Gauss Rifle Ammo [Clan] BD 8
+Medium Chemical Laser Ammo BD 30
+Medium Chemical Laser Ammo BD 30
+Machine Gun Ammo [Half] BD 100
+Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!
+Strange_novice
+Энциклопедист
+Сообщения: 1608
+Зарегистрирован: 14 апр 2014, 13:44
+Откуда: Санкт-Петербург
+Благодарил (а): 1935 раз.
+Поблагодарили: 1112 раз.
+Вернуться к началу
+Ответить с цитатой
+Маленький Скорпион » 11 ноя 2026, 22:14
+Strange_novice , ну есть же канонный Ontos (Chemical Laser) всего за 16,7 ляма у.е. -- восемь ларжей в башне, машина-зверь, слющай!
+А вапче -- вот, дёшево и сердито:
+Код: Выделить всё
+Chemical Laser Carrier
+Mass: 60 tons
+Movement Type: Tracked
+Power Plant: InterComBust 180 I.C.E.
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Armor: Simple Armor Plate  Standard
+Armament:
+6 Large Chemical Laser
+Manufacturer: Collective Weaponry
+Primary Factory: Ingvolstand, Chainelane Isles
+Communication System: Communicator
+Targeting & Tracking System: FireScan
+Introduction Year: 3149
+Tech Rating/Availability: E/X-X-X-F
+Cost: 1,392,000 C-bills
+Type: Carrier
+Technology Base: Mixed (Standard)
+Movement Type: Tracked
+Tonnage: 60
+Battle Value: 840
+Equipment                                          Mass
+Internal Structure                                    6
+Engine                        180 ICE                14
+Cruising MP: 3
+Flank MP: 5
+Heat Sinks:                   0                       0
+Control Equipment:                                  3.0
+Power Amplifier:                                    0.0
+Armor Factor                  48                      3
+Internal   Armor
+Structure  Value
+Front                   6         12
+R/L Side               6/6      12/12
+Rear                    6         12
+Weapons
+and Ammo                         Location    Tonnage
+6 Large Chemical Laser            Front        30.0
+Large Chemical Laser Ammo (40)     Body        4.0
+От 130 тыщ керенских (по курсу) штучка, 400 -- кучка, а в кучке три штучки и при покупке трёх штучек боеприпасы и ремкомплект вы получаете бесплатно.
+Сорок выстрелов на шесть стволов. Где с-π-здили химлазеры, мы вам не скажем, а остальное сами, своими руками. Покупайте наших слонов!
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. № ∞
+S. Принимать до полного окобрения
+---------------------------------------------
+Справка действительна по предъявлении справки о наличии справки
+з.ы. Your logic sucks, bro.
+Маленький Скорпион
+Модератор
+Сообщения: 13124
+Зарегистрирован: 27 мар 2007, 22:52
+Откуда: няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17
+Благодарил (а): 2668 раз.
+Поблагодарили: 6184 раз.
+Награды: 3
+Сайт
+Вернуться к началу
+След.
+Показать сообщения за: Все сообщения 1 день 7 дней 2 недели 1 месяц 3 месяца 6 месяцев 1 год
+Поле сортировки Автор Время размещения Заголовок по возрастанию по убыванию
+Ответить
+Сообщений: 22
+• Страница 1 из 2 • 1 , 2
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

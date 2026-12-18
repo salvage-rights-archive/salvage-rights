@@ -1,0 +1,579 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p189_20261218.html
+Title: イニシアティブ・デッキ
+Source URL: https://w.atwiki.jp/battletech/pages/189.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (8540 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/189.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p189_20261218.html
+TITLE: Initiative Deck
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+initiative deck
+Battletech Japanese Rules @ Wiki
+initiative deck
+Last updated: February 4, 2024 15:42
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+Battletech: Initiative Deck
+suit and face
+If the units are not the same
+initiative effect
+initiative phase
+Initiative order
+Battletech: Initiative Deck
+Maneuvers and positioning are the biggest tactical elements in Battletech, and the order of initiative determines who has the upper hand in these critical arenas each turn. The BattleTech Initiative Deck is a breath of fresh air into the initiative determination process in BattleTech and AlphaStrike, and can be used in a variety of other ways. The following rules and references are necessary to use the Initiative Deck, and assume that players are based on Total Warfare (TW) or BattleMech Manual (BM).
+Initiative decks can be used as follows:
+Alternative Initiative: A simple alternative system that uses an initiative deck to determine initiative.
+Initiative Effects: Another version of Initiative that uses effects written on each card to add an element of chaos and excitement to the game every turn.
+Poker: With some modifications, this deck can play all variations of this classic game.
+Drax: An ancient relative of poker, this popular League of the Free Worlds game is played in all the Inner Sphere's gaming halls in both four-card and five-card versions.
+suit and face
+It is immediately obvious that the playing cards of the 31st and 32nd centuries are descendants of the playing cards of the past millennium and a half. Decks are divided into categories called suits. Each card has an emblem that distinguishes the suit to which it belongs. Depending on the specific purpose of the initiative deck, anywhere from two to five suits may be used. The five suits commonly used in the Inner Sphere are Dragon, Eagle, Fist, Sun, and Sword. Each suit is numbered in ascending order: 2, 3, 4, 5, 6, 7, 8, 9, 10.
+In addition, each suit has three "Court" cards, whose names and designs vary depending on the region, but which have a value of 10 or more and are arranged in ascending order: MechWarrior (M), Duke (D), and Successor Lord (L). Additionally, each suit has an Ace (A) card, which has a value of 1 but is valued higher than the Successor Lord in most games. Finally, the deck contains one or two cards called Star-Lords, but most games do not use these cards.
+If the units are not the same
+initiative effect
+initiative phase
+If a player (or formation) does not have an initiative card, deal that player a card from the initiative deck. If you run out of cards in your initiative deck, shuffle the pile and create a new initiative deck.
+After all players (or formations) have obtained their initiative cards, starting with the highest-valued card, the players with the Communication Interference cards must declare whether they want to activate them. After the Communication Interference Card is activated, each player declares whether or not to activate the Initiative Card to take advantage of its effect, starting with the card with the highest value. When activating a card, a player turns the card sideways to indicate that the card's effect is active.
+However, initiative cards must be activated during the initiative phase in order to be used that turn, unless the card specifies otherwise. A player does not have to activate an initiative card every turn; the card can be used from that turn onwards until it is activated or discarded.
+Initiative order
+The order of initiative in each phase is determined by the initiative card (activated or not) and goes in the following order: A, 2, 3, 4, 5, 6, 7, 8, 9, 10, M, D, L. The player (or formation) with the lowest card gives an action to one of its units (if any). After that unit takes an action, the player with the next lowest card takes an action on one of those units. After all players have taken an action, repeat this process until all units on the battlefield have taken an action. If one or more players have more units in play than other players, see page 2 "Unequal Units".
+Draws: Draws are handled by suit order, alphabetically starting with Dragon, followed by Eagle, Fist, Sun, and Sword. For example, if one player has 6 of Eagles and another player has 6 of Swords, the player with 6 of Eagles plays first.
+Dragon > Eagle > Fist > Sun > Sword
+Wiki search for "Initiative Deck"
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

@@ -1,0 +1,210 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7345_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Полярный лис (внутрисферный)
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7345
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (11391 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7345
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7345_20261218.html
+TITLE: Battletech Library Conference • View topic - Arctic Fox (Intrasphere)
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Arctic Fox (Intrasphere)
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 6
+• Page 1 of 1
+Reply with a quote
+Arctic Fox (Intrasphere)
+Strange_novice » 18 Nov 2022, 15:10
+Good afternoon, ladies and gentlemen! The advanced development department of Strange Industries is with you again! And today we want to offer to your strict judgment our next new product - the concept of melee and very melee combat "Polar Fox". Yes, we remember that we already have a project with a similar name. However, the widespread use of Clan components in its design makes its implementation “in metal” extremely unlikely. Therefore, we have modified our development to fit the intra-sphere technological base. As we all remember, the requirements for such combat vehicles are extremely contradictory. They must have increased speed, excellent armor, incredible survivability, a devastating salvo, high accuracy, maneuverability, stand firmly on their feet and be able to work at long range if close combat is undesirable for a number of reasons. "This is impossible!" - you exclaim. But still this is not so. We are proud to present you our fur, which meets all the stated requirements and does a little more.
+So here you have a 100 tonne standard quad chassis. As we all know, the four-legged platform has exceptional stability and the ability to shoot from behind hills and cover, exposing less than half of its frontal projection to the enemy. Impressive, isn't it? This will be useful to us both when performing physical attacks and when shooting from afar. Standard 300 rated engine, compact gyro and standard cockpit. The machine must be tenacious and stand firmly on its feet. To increase this parameter, the cockpit and gyroscope are armored. Now the offensive defeat of the most critical components through the armor will not stop our development. Well, at least the first time. To survive under enemy fire, the vehicle carries the maximum possible armor: 20.5 tons (323 points) of armor. The armor is, of course, standard, to simplify logistics and maintenance. The design also features the pinnacle of Capellan electronic warfare "angel" systems development. Due to lack of free space, it had to be placed in the left rear limb of the combat vehicle. On the one hand, this is a little unexpected. On the other hand, why not? At least the role of the left rear leg of our quad in the battle has noticeably increased. And of course, our combat vehicle is equipped with triple-strength myomeres. Tremble, enemies! We're coming. Thus, our car turned out to be quite durable and quite fast. After activating myomeres, we can rush across the battlefield at a speed of 64 km/h. Moreover, our development is equipped with a turbocharger in the central section near the engine. So short bursts of up to 86 km/h are possible. Agree, this has its own deadly charm.
+
+So, our development is fast, strong, strong, tenacious, built on exclusively in-sphere components and is quite difficult to knock down. All that remains is to equip the combat vehicle with decent weapons and good cooling. Let's see what we got. Our “polar fox” is cooled by 16 double coolers, 12 of which fit into the engine, 3 located in the left torso location and one in the right. Two proton emitters with extended range are responsible for harming the enemy from a long distance. The cooling is quite enough to shoot from them on the run and not overheat. One proton emitter is located in the left torso, and the second in the center, where it (along with the turbocharger) fits perfectly thanks to the compact gyroscope. Ideally, of course, you need to stand in the forest in a partial and take advantage of the fact that our long-range firing range is greater than that of intra-sphere gauss cannons, long-range missiles and large extended-range lasers. Sooner or later, two splashes in a turn for 10 units of damage will force the enemy to either move closer or retreat. However, the “polar fox” is most dangerous in close combat, especially at its melee range. In the right torso, 7 medium pulsating lasers and 1 small are waiting in the wings. Which gives us a very impressive 45 units of potential damage with increased accuracy. Well, the 100-ton kick of heated myomeres should not be discounted either. As we all know very well, the quad chassis has a very limited destruction sector for torso-mounted weapons. But not in our case! All pulsating lasers of the right torso location are installed in a turret and have a 360-degree firing range. So you can completely calmly shoot even behind your back. As long as the goal is within reach. The cooling is just enough to shoot all eight pulsating lasers while running without overheating. To simplify heating when shooting from a step, a simple small laser is installed in the head section. When shooting from a standstill (who would stand on the battlefield anyway?) you will have to combine a proton gun, a small laser and pulsating lasers, but this does not pose a big problem.
+Polar Fox PLX-01
+Base Tech Level: Experimental (IS)
+Level Era
+Experimental-
+Advanced 3080+
+Standard -
+Tech Rating: F/X-X-F-E
+Weight: 100 tons
+BV: 2.713
+Cost: 23,156,500 C-bills
+Movement: 3/5(6)
+Engine: 300 Fusion
+Double Heat Sinks: 16 [32]
+Cockpit: Standard Cockpit (armored)
+Gyro: Compact Gyro (armored)
+Internal: 160
+Armor: 323/323
+Internal Armor
+Head 3 9
+Center Torso 31 52
+Center Torso (rear) 10
+Right Torso 21 32
+Right Torso (rear) 10
+Left Torso 21 32
+Left Torso (rear) 10
+Front Right Leg 21 42
+Front Left Leg 21 42
+Rear Right Leg 21 42
+Rear Left Leg 21 42
+Weapons Loc Heat
+ER PPC CT 15
+ER PPC LT 15
+Medium Pulse Laser (T) RT 4
+Medium Pulse Laser (T) RT 4
+Medium Pulse Laser (T) RT 4
+Medium Pulse Laser (T) RT 4
+Medium Pulse Laser (T) RT 4
+Medium Pulse Laser (T) RT 4
+Medium Pulse Laser (T) RT 4
+Small Pulse Laser (T)RT 2
+Small Laser HD 1
+Equipment Location
+Angel ECM Suite RLL
+BattleMech Turret (Quad) RT
+Supercharger CT
+Triple Strength Myomer FRL
+Triple Strength Myomer FRL
+Triple Strength Myomer FLL
+Triple Strength Myomer FLL
+Triple Strength Myomer RRL
+Triple Strength Myomer RRL
+What role can our fleet-footed “fox” play on the battlefield?
+
+In addition to the obvious, charge and die, we can play the role of a sniper, waiting for the right moment to rush at the enemy. You can also hunt the fleet-footed Gonzales. Because the speed under the myomeres is enough, and 7 medium pulsating lasers with a 360-degree firing sector are themselves capable of cooling the ardor of almost any lover of other people's backs. An excellent electronic warfare system allows you to both destroy C3 networks yourself and make it difficult for enemy electronic warfare machines to perform a similar function. The proud title of "mecha zombie" is also quite applicable. Standard engine, maximum armor, armored gyro and cockpit. So we can easily “hold” the line or act as the leader of a heavy/assault lens. As you can see, our machine can be useful not only at the range of using a chainsaw. The only downside is the lack of jump engines. So using our “fox” on difficult terrain is not always advisable.
+The Polar Fox also has a number of design features. The vehicle is well suited for long raids without full maintenance, but there are some complaints about the pointing accuracy of the small laser. Due to the armored cockpit, there is not enough space left for the correct operation of the guidance systems of this weapon.
+Quirks: Rugged (1), Inaccurate weapon (small laser).
+Buy our furs and stay with us!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Little Scorpio » 18 Nov 2022, 15:40
+One hundred tons is more like a boar than a fox.
+Even if it's a frisky pig.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+Strange_novice » 18 Nov 2022, 16:02
+Well, in that case, the name should probably be changed to Wild boar WBR-01? Wild boar?
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » 18 Nov 2022, 21:27
+That's the case when you like first, and then you start reading the description))))
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Snyker » 21 Nov 2022, 21:50
+This is a complete arctic fox
+AFTER 3117 NO BT FOR ME!!!!
+Snyker
+Academician
+Messages: 2334
+Registered: 20 Feb 2009, 00:04
+Thanked(s): 173 times.
+Thanked: 309 times.
+Return to top
+Reply with a quote
+Strange_novice » November 21, 2022, 11:29 pm
+Yes! Exactly! After all, the polar fox is not fat, he is plump! Thank you, now it’s clear that there is no need to change the name))
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 6
+
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

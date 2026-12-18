@@ -1,0 +1,760 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Lightbringer</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=287d30e50b63aa1e918e67ae7fb48180" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header5.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=287d30e50b63aa1e918e67ae7fb48180" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=287d30e50b63aa1e918e67ae7fb48180" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=287d30e50b63aa1e918e67ae7fb48180" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="287d30e50b63aa1e918e67ae7fb48180" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=287d30e50b63aa1e918e67ae7fb48180" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=7294&amp;sid=287d30e50b63aa1e918e67ae7fb48180&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=287d30e50b63aa1e918e67ae7fb48180" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=287d30e50b63aa1e918e67ae7fb48180" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=7294&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Lightbringer</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=287d30e50b63aa1e918e67ae7fb48180" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7294&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=287d30e50b63aa1e918e67ae7fb48180">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="7294" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="287d30e50b63aa1e918e67ae7fb48180" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			Сообщений: 7
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p165038" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165038&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p165038">Lightbringer</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165038&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165038"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a></strong> &raquo; 06 фев 2022, 03:45 </p>
+
+			
+
+			<div class="content">Добрый день дамы и господа! С вами снова отдел перспективных разработок фирмы &quot;Стрэндж Индастриз&quot;. Сегодня мы представим на ваш строгий суд наше новое творение - командирская машина для тяжёлого и осадного ленса &quot;Приносящий свет&quot;. Кому-то название может показаться излишне пафосным, однако фирма изготовитель гарантирует, что наша разработка привносит огромное количества света и тепла в ряды неприятеля, начиная с самых дальних дистанций. При этом, как и положено, при приближение к источнику концентрация излучения только растёт. Однако не будем забегать вперёд. Недавно мы анонсировали выпуск осадной машины <a href="http://forums.btbooks.ru/viewtopic.php?f=44&amp;t=7259" class="postlink-local">&quot;Кувалда&quot;</a>, задачей которой было нанесение противнику максимума урона с дальней дистанции при сохранении приемлемой живучести и невысокой цены. Данный же экземпляр от нашего производителя не может похватать подобными характеристиками урона, зато является типичным представителем славной когорты &quot;зомби-мехов&quot; и может действовать в отрыве от снабжения. При этом дальность поражения целей даже немного возросла, а цена осталась на прежнем уровне. Полагаем, наша новинка в первую очередь заинтересует наёмные отряды из-за невысокой стоимости, живучести и широкого использования в конструкции стандартных компонентов. Не будем скрывать, на данную разработку нас вдохновил мех <a href="https://www.sarna.net/wiki/Awesome" class="postlink" rel="nofollow" onclick="this.target='_blank';">&quot;Awesome&quot;</a>. В свою очередь, мы не стали портить то, что и так хорошо работает (живучесть, снайперские качества, возможность действовать в отрыве от снабжения), но при этом повысили защиту и добавили впечатляющую батарею оружия для ближнего боя, расплатившись за это лишь немного возросшим весом и стоимостью. Не будем затягивать предисловие, как говорится: лучше один раз увидеть своими глазами, чем сто раз прочитать рекламный буклет. Итак, встречайте!<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;">Lightbringer LGB-01T<br />Base Tech Level: Standard &#40;IS&#41;<br />Level 	Era <br />Experimental 	- <br />Advanced 	3068-3079 <br />Standard 	3080+ <br />Tech Rating: E/X-X-E-D<br /><br />Weight: 100 tons<br />BV: 2,183<br />Cost: 11,186,000 C-bills<br /><br />Movement: 3/5<br />Engine: 300 Fusion<br />Double Heat Sinks: 23 [46]<br />Cockpit: Small Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 152<br />Armor: 288/307<br />	Internal 	Armor 		<br />Head 	3 	9 		<br />Center Torso 	31 	41 		<br />Center Torso &#40;rear&#41; 		10 		<br />Right Torso 	21 	32 		<br />Right Torso &#40;rear&#41; 		8 		<br />Left Torso 	21 	32 		<br />Left Torso &#40;rear&#41; 		8 		<br />Right Arm 	17 	34 		<br />Left Arm 	17 	34 		<br />Right Leg 	21 	40 		<br />Left Leg 	21 	40 		<br /><br />Weapons 	Loc 	Heat 	<br />ER PPC 	RA 	15 	<br />ER PPC 	RT 	15 	<br />ER PPC 	LT 	15 	<br />ER Medium Laser 	LA 	5 	<br />ER Medium Laser 	LL 	5 	<br />ER Medium Laser 	LL 	5 	<br />ER Medium Laser 	RL 	5 	<br />ER Medium Laser 	RL 	5 	<br />ER Medium Laser 	RA 	5 	<br />Medium Pulse Laser 	HD 	4 	<br />Medium Pulse Laser 	CT 	4 	<br />Medium Pulse Laser 	CT 	4 	<br />Medium Pulse Laser 	HD 	4</div></div></div><br />Стотонная машина собрана на стандартной структуре и разгоняется до 54 км/ч стандартным двигателем рейтинга 300. За защиту отвечают 18 тонн стандартной брони, распределённой с упором на передние локации. Ноги и центр торса выдержат двухкратное воздействие снаряда из АС-20, а полуторсы и руки отразят попадание двух болванок пушки гаусса или два удара большого тяжёлого клановского лазера. Руки машины не укомплектованы локтевыми и кистевыми актуаторами и могут выворачиваться назад, так что слишком зарвавшийся &quot;спиногрыз&quot; рискует получить достаточно урона чтобы возникла необходимость прохождения проверки на пилотирование. Единственным весосберегающим элементом конструкции является уменьшенный кокпит. Нас уже не раз упрекали в излишнем лиранском патриотизме, однако мы всё равно считаем что 100-тонная осадная машина сама по себе является более чем устойчивой платформой и наличие кабины уменьшенного размера не может причинить серьёзных проблем опытному мехводу. Данные конструкторские решения позволили нам зарезервировать на вооружение и дополнительное охлаждение нашей боевой машины 48 тонн, почти половину веса. Давайте же посмотрим как наш отдел перспективных разработок распорядился этим впечатляющим потенциалом!<br />Основу оружейной схемы составляют три протонных излучателя увеличенной дальности, распределённые между правой рукой и полуторсами. За охлаждение этого арсенала привнесения добра на дальние дистанции отвечают 23 двойных охладителя (12 находятся в двигателе, а остальные размещены в обоих руках и полуторсах). Это даёт возможность преодолеть &quot;родовое&quot; проклятье всех настоящих awesome`ов и не перегреваться при стрельбе с шага. Для защиты боевой машины на средних дистанциях в конструкцию добавлены 6 средних лазеров увеличенной дальности (по 2 в каждой ноге и по 1 в каждой руке), а при схождении с противником в упор к делу можно подключить 4 средних пульсирующих лазера, расположеных в головной и центральной торсовой локациях.Данное распределение позволяет нам продолжать обстрел неприятеля даже при самых тяжёлых повреждениях.<br />Как же на этом воевать? Всё очень просто и полностью соответствует заявленной концепции. Дело командира обозревать поле боя и оказывать поддержку вверенному подразделению. Уже с 690 метров мы можем пустить в дело 3 протонных излучателя увеличенной дальности. Кстати это позволит нам избежать ответного огня противника из пушек гаусса и ракетных установок при тщательном соблюдении дистанции стрельбы. При сближении на 360 метров можно скомбинировать залп из шести средних лазеров увеличенной дальности и одного протонника и снова не нагреться с шага, а при стрельбе в упор мы можем оставить в покое протонники и отвесить противнику впечатляющий энергетический пинок из 6 средних лазеров увеличенной дальности и 4 средних пульсирующих лазеров. При этом мы не только не греемся, но даже немного охлаждаемся.<br />Есть ли у нашей разработки другие варианты исполнения? Да, есть вторая модификация, однако мы считаем, что она не завоюет такой популярности как основная модель. Данный вариант жертвует тремя средними пульсирующими лазерами и немного перераспределяет батарею из 6-ти средних лазеров увеличенной дальности ради установки в ноги и центральный торс трёх прыжковых двигателей. Отдел разработок считает, что данная машина должна осуществлять координацию на поле боя, оказывать поддержку, давить огнём и бронёй в решительном наступлении и прикрывать отход в конце-концов. А скакать по горам и по долам - удел более лёгких и маневренных боевых машин. Тем не менее мы готовы по запросу предоставить заказчику такой вариант исполнения &quot;Приносящего свет&quot;:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;">Lightbringer LGB-02T<br />Base Tech Level: Standard &#40;IS&#41;<br />Level 	Era <br />Experimental 	- <br />Advanced 	3068-3079 <br />Standard 	3080+ <br />Tech Rating: E/X-X-E-D<br /><br />Weight: 100 tons<br />BV: 2,349<br />Cost: 11,186,000 C-bills<br /><br />Movement: 3/5/3<br />Engine: 300 Fusion<br />Double Heat Sinks: 23 [46]<br />Cockpit: Small Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 152<br />Armor: 288/307<br />	Internal 	Armor 		<br />Head 	3 	9 		<br />Center Torso 	31 	41 		<br />Center Torso &#40;rear&#41; 		10 		<br />Right Torso 	21 	32 		<br />Right Torso &#40;rear&#41; 		8 		<br />Left Torso 	21 	32 		<br />Left Torso &#40;rear&#41; 		8 		<br />Right Arm 	17 	34 		<br />Left Arm 	17 	34 		<br />Right Leg 	21 	40 		<br />Left Leg 	21 	40 		<br /><br />Weapons 	Loc 	Heat 	<br />ER PPC 	RA 	15 	<br />ER PPC 	RT 	15 	<br />ER PPC 	LT 	15 	<br />ER Medium Laser 	RA 	5 	<br />ER Medium Laser 	LA 	5 	<br />ER Medium Laser 	RL 	5 	<br />ER Medium Laser 	HD 	5 	<br />ER Medium Laser 	HD 	5 	<br />ER Medium Laser 	LL 	5 	<br />Medium Pulse Laser 	CT 	4</div></div></div><br />Как вы видите, за возросшую маневренность пришлось расплатиться существенным снижением плотности огня на ближней дистанции.<br />Так или иначе данная боевая машина отличается низкой ценой, высокой живучестью и хорошей огневой мощью на любой дистанции. Мы уверены, что ещё не раз ещё увидим впечатляющие сражения с её участием. Приобретайте нашу продукцию и оставайтесь с нами!</div>
+
+			<div id="sig165038" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165038">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p165039" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165039&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p165039"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165039&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165039"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=705&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Terlog</a></strong> &raquo; 06 фев 2022, 03:54 </p>
+
+			
+
+			<div class="content"><img src="https://live.staticflickr.com/7455/26722406072_f88754433c_b.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Support mech SM-15m &quot;Lightbringer&quot;</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165039">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=705&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=705_1275946358.jpg" width="100" height="92" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=705&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Terlog</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начитанный</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 344</dd><dd><strong>Зарегистрирован:</strong> 07 июн 2010, 23:22</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=705&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">59</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=705&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">230</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p165041" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165041&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p165041"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165041&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165041"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a></strong> &raquo; 06 фев 2022, 04:09 </p>
+
+			
+
+			<div class="content">Покупайте наш, он гораздо лучше <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			<div id="sig165041" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165041">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p165053" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165053&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p165053"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165053&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165053"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=287d30e50b63aa1e918e67ae7fb48180">DELmar</a></strong> &raquo; 06 фев 2022, 22:40 </p>
+
+			
+
+			<div class="content">Буква Т в названии думаю не просто так оказалась? <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> Эдакий утяжеленный Пенетратор, ЕВПОЧЯ.</div>
+
+			<div id="sig165053" class="signature">«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165053">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=343_1534362891.png" width="130" height="131" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=287d30e50b63aa1e918e67ae7fb48180">DELmar</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 3645</dd><dd><strong>Зарегистрирован:</strong> 07 авг 2009, 23:22</dd><dd><strong>Откуда:</strong> Брянск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=343&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">2741</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=343&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">855</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p165056" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165056&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p165056"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165056&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165056"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a></strong> &raquo; 07 фев 2022, 01:00 </p>
+
+			
+
+			<div class="content">Конечно <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> Тип-1, Тип-2, ну и так далее...<br /><br /><span style="font-size: 85%; line-height: 116%;"><span style="color: green">Добавлено спустя 3 минуты 21 секунду:</span></span><br /><span style="font-size: 85%; line-height: 116%;"><span style="color: green">Re:</span></span><br /><blockquote><div><cite>DELmar писал(а):</cite>Эдакий утяжеленный Пенетратор, ЕВПОЧЯ.</div></blockquote><br />Пенетратор должен идти вперёд. А тут можно наносить 30 урона уже с дальней дистанции. Хочешь - терпи, хочешь беги вперёд. На средней в тебя полетит уже 40 урона, а вблизи так и вообще 54. Спиногрыз рискует получить 20 без штрафа. В качестве недостатка - маловато брони, уменьшенный кокпит и оружие в ногах. Но кто из нас идеален?</div>
+
+			<div id="sig165056" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165056">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p165067" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165067&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p165067"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165067&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165067"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=287d30e50b63aa1e918e67ae7fb48180">DELmar</a></strong> &raquo; 07 фев 2022, 14:00 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Strange_novice</span><br />Я несколько в другую плоскость вел разговор. Маркировка у меха LBG должна быть, а под спойлером у нас LGB-циферкиT, ну и соответственно <strike>анальный</strike> проникатель в ту же степь полетел.</div>
+
+			<div id="sig165067" class="signature">«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165067">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=343_1534362891.png" width="130" height="131" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=287d30e50b63aa1e918e67ae7fb48180">DELmar</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 3645</dd><dd><strong>Зарегистрирован:</strong> 07 авг 2009, 23:22</dd><dd><strong>Откуда:</strong> Брянск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=343&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">2741</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=343&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">855</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p165068" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=165068&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p165068"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=165068&amp;sid=287d30e50b63aa1e918e67ae7fb48180#p165068"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a></strong> &raquo; 07 фев 2022, 14:12 </p>
+
+			
+
+			<div class="content">Я конструктор, я так вижу <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Если серьёзно, мех спроектирован так, чтобы быть долгоиграющей занозой в заднице у противника на любой дистанции. Индекс моделей как-бы намекает.</div>
+
+			<div id="sig165068" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile165068">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=287d30e50b63aa1e918e67ae7fb48180">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<form id="viewtopic" method="post" action="./viewtopic.php?f=44&amp;t=7294&amp;sid=287d30e50b63aa1e918e67ae7fb48180">
+
+	<fieldset class="display-options" style="margin-top: 0; ">
+		
+		<label>Показать сообщения за: <select name="st" id="st"><option value="0" selected="selected">Все сообщения</option><option value="1">1 день</option><option value="7">7 дней</option><option value="14">2 недели</option><option value="30">1 месяц</option><option value="90">3 месяца</option><option value="180">6 месяцев</option><option value="365">1 год</option></select></label>
+		<label>Поле сортировки <select name="sk" id="sk"><option value="a">Автор</option><option value="t" selected="selected">Время размещения</option><option value="s">Заголовок</option></select></label> <label><select name="sd" id="sd"><option value="a" selected="selected">по возрастанию</option><option value="d">по убыванию</option></select> <input type="submit" name="sort" value="Перейти" class="button2" /></label>
+		
+	</fieldset>
+
+	</form>
+	<hr />
+
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7294&amp;sid=287d30e50b63aa1e918e67ae7fb48180" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			Сообщений: 7
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=287d30e50b63aa1e918e67ae7fb48180" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=287d30e50b63aa1e918e67ae7fb48180" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=287d30e50b63aa1e918e67ae7fb48180">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=287d30e50b63aa1e918e67ae7fb48180">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

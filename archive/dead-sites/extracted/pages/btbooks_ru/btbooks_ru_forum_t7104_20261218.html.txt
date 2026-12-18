@@ -1,0 +1,419 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7104
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7104_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - AT (3025/3038 -- 3050) Zeus
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+AT (3025/3038 -- 3050) Zeus
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+1 сообщение
+• Страница 1 из 1
+Ответить с цитатой
+AT (3025/3038 -- 3050) Zeus
+Маленький Скорпион » 26 окт 2019, 22:04
+Внезапно тут вспомнил Амарисовский таймлайн и набросал в ретроспективе:
+Код: Выделить всё
+Zeus ZEU-6A
+Mass: 80 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Succession Wars
+Tech Rating/Era Availability: D/X-E-D-A
+Production Year: 2980
+Cost: 7459320 C-Bills
+Battle Value: 1289
+Chassis: Chariot Type III Standard
+Power Plant: Pitban 320 Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Valiant Lamellor Standard Armor
+Armament:
+1 Republic Mk.VIII-G Autocannon/10
+1 Jackson Dart LRM-10 Missile Rack LRM-10
+3 Defiance B3M Medium Lasers
+Manufacturer: Diplass BattleMechs
+Primary Factory: Kwangjong-ni (refit only)
+Communications System: TharHes Calliope ZE-2
+Targeting and Tracking System: TharHes Ares-7
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     122 points                8,00
+Engine:             Fusion Engine                320                      22,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Single Heat Sink             17                        7,00
+Heat Sink Locations: 1 CT, 2 LL, 2 RL
+Gyro:               Standard                                               4,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA
+Armor:              Standard Armor               AV - 184                 11,50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     25           26
+Center Torso (rear)                  9
+L/R Torso     17           18
+L/R Torso (rear)                  6
+L/R Arm     13           22
+L/R Leg     17           24
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Laser                                 CT        3         1         1,00
+Medium Laser                                 RT        3         1         1,00
+Medium Laser                                 LT        3         1         1,00
+LRM-10                                       RA        4         2         5,00
+Autocannon/10                                LA        3         7        12,00
+@LRM-10 (24)                                 RT        -         2         2,00
+@AC/10 (20)                                  LT        -         2         2,00
+Free Critical Slots: 27
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 13
+4          3       4       1       0      4     0   Structure:  6
+Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0, IF 1
+Амарисовский рефит "зевса" -- конец Третьей войны за наследство. Переделка лиранских трофеев на свой вкус: вместо родных АС/5 и LRM15 ставим АС/10 и LRM10 от "рампэйджа"; как и у него -- по две тонны боеприпасов к тому и другому оружию, в правой руке полнофункциональный кулак. Большой лазер демонтируем, три средних смотрят вперёд. Бронирование и охлаждение без изменений. Выпускает это чудо, то бишь, рефитит трофейных лиранцев завод "Дипласс Бэттлмехс" на Кванчхон-ни, тот же, что делает насекомых .
+Дальше у нас Четвёртая война за наследство и появление рокет-лончеров. Которые надо совать куда ни попадя, и почему бы не в трофейный "зевс".
+Код: Выделить всё
+Zeus ZEU-6R
+Mass: 80 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Succession Wars
+Tech Rating/Era Availability: D/X-X-D-A
+Production Year: 3029
+Cost: 7639320 C-Bills
+Battle Value: 1319
+Chassis: Chariot Type III Standard
+Power Plant: Pitban 320 Fusion Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Valiant Lamellor Standard Armor
+Armament:
+1 Republic Mk.VIII-G Autocannon/10
+2 Defiance B3M Medium Lasers
+2 FireStorm XX Rocket Launcher 20s
+3 FireStorm XV Rocket Launcher 15s
+4 FireStorm X Rocket Launcher 10s
+Manufacturer: Diplass BattleMechs
+Primary Factory: Kwangjong-ni (refit only)
+Communications System: TharHes Calliope ZE-2
+Targeting and Tracking System: TharHes Ares-7
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     122 points                8,00
+Engine:             Fusion Engine                320                      22,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Single Heat Sink             17                        7,00
+Heat Sink Locations: 1 CT, 2 LL, 2 RL
+Gyro:               Standard                                               4,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA
+Armor:              Standard Armor               AV - 184                 11,50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     25           26
+Center Torso (rear)                  9
+L/R Torso     17           18
+L/R Torso (rear)                  6
+L/R Arm     13           22
+L/R Leg     17           24
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+(R) Rocket Launcher 10                       HD        3         1         0,50
+(R) Rocket Launcher 10                       CT        3         1         0,50
+Medium Laser                                 RT        3         1         1,00
+(R) Rocket Launcher 10                       RT        3         1         0,50
+2 Rocket Launcher 15s                        RT        8         4         2,00
+Medium Laser                                 LT        3         1         1,00
+(R) Rocket Launcher 10                       LT        3         1         0,50
+Rocket Launcher 15                           LT        4         2         1,00
+2 Rocket Launcher 20s                        RA        10        6         3,00
+Autocannon/10                                LA        3         7        12,00
+@AC/10 (20)                                  LT        -         2         2,00
+Free Critical Slots: 16
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 13
+4          3       3       0       0      4     0   Structure:  6
+Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0
+Установку LRM убираем, медаков остаётся всего два. Зато в правой руке у нас два лончера-20, на мощной груди три лончера-15 и четыре лончера-10 мы ещё расставим ромбиком на затылке, спине и жопе, чтоб подбирающихся с этой стороны лиранцев как следует удивить. В общем, что-то такое, из разряда творений сумрачного.
+Дальше из старых набросков, не помню, выкладывал я их или нет.
+После войны 38-го года на вооружение частей досрочно объединившихся AFFC идёт седьмая серия, отсутствовавшая в ОТ:
+Код: Выделить всё
+Zeus ZEU-7S
+Mass: 80 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3041
+Cost: 17466600 C-Bills
+Battle Value: 1378
+Chassis: Chariot Type III Standard
+Power Plant: Pitban 320 Fusion XL Engine
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Glasgow Limited Primo  Ferro-Fibrous w/ CASE
+Armament:
+1 BlazeFire Sweetshot ER Large Laser
+1 Coventry Starfire LRM-15
+1 General Motors Nova-5 Ultra AC/5
+2 Defiance P3M Medium Pulse Lasers
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus II
+Communications System: TharHes Calliope ZE-2
+Targeting and Tracking System: TharHes Ares-7
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     122 points                8,00
+Engine:             XL Fusion Engine             320                      11,50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Single Heat Sink             25                       15,00
+Heat Sink Locations: 1 CT, 5 LT, 3 RT, 2 LL, 2 RL
+Gyro:               Standard                                               4,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Armor:              Ferro-Fibrous                AV - 197                 11,00
+Armor Locations: 1 HD, 4 RT, 3 LA, 6 RA
+CASE Locations: 1 RT                                                   0,50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     25           26
+Center Torso (rear)                  8
+L/R Torso     17           25
+L/R Torso (rear)                  6
+L/R Arm     13           22
+L/R Leg     17           24
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Pulse Laser                           CT        4         1         2,00
+ER Large Laser                               LT        12        2         5,00
+(R) Medium Pulse Laser                       LT        4         1         2,00
+LRM-15                                       RA        5         3         7,00
+Ultra AC/5                                   LA        1         5         9,00
+@LRM-15 (8)                                  RT        -         1         1,00
+@Ultra AC/5 (20)                             LA        -         1         1,00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 14
+4          3       3       3       0      4     0   Structure:  4
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1
+Дальнобойная пипса "дифайенс-1001" ещё не готова, поэтому с Катиля везут джи-эмовскую скорострельную пушку "нова-5". Из той же капелланской марки -- с Нового Сырта -- привозят и большой дальнобойный лазер, взамен "циклопа XII", чьё производство отделилось вместе со Скаи. ХЛ-версию двигла "питбан-320" выпускает или всё та же Капелланская марка -- GM -- или Сент-Ив ( HildCo Interplanetary ). Про удар по лиранскому двигателестроению, который наносит потеря "Эдасих Моторс", я уже говорил когда-то, но так эту тему толком и не развил. Если возьмусь редактировать Амарисовский таймлайн, то ещё подумаю. Тут например можно сказать, что с переходом от фризеров к настоящим двойным хитсинкам возникли проблемы, поэтому "зевс"-7S пошёл в серию с одинарными. Которых, правда, у него много, полные бока и ноги. "Дифайенс" успела вооружить его медпульсами и переодеть в новую ферроволоконную броню -- чуть попрочнее старой и с протектированной боеукладкой единственной тонны дальнобойных ракет. Ну... это же "зевс". У него так и былó даже в канонической девятой серии.
+Уже после клановского вторжения на фурилосском заводе "Дифайенс" (снова ставшем "Толсэнд Вар-Воркс" после раскола Фед-Содра) под крылышком старушки Айрис Штайнер начинают клепать "зевс"-7Y, который по сути развитие мелкосерийного ZEU-6Y статридцатилетней давности:
+Код: Выделить всё
+Zeus ZEU-7Y
+Mass: 80 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-F-A
+Production Year: 3054
+Cost: 20515200 C-Bills
+Battle Value: 1564
+Chassis: Chariot Type III-b  Endo-Steel
+Power Plant: LTV  400 Fusion XL Engine
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Lexington Ltd. High Grade Ferro-Fibrous
+Armament:
+1 Thunderboltd-B5M Binary Laser Cannon
+1 Coventry Star-XT Extended LRM-10
+1 Imperator Ultra AC/5
+Manufacturer: Defiance Industries/Tolsand WarWorks (destroyed 3066)
+Primary Factory: Furillo
+Communications System: TharHes Calliope ZE-2
+Targeting and Tracking System: TharHes Aers-7
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   122 points                4,00
+Internal Locations: 2 CT, 5 LT, 3 RT, 2 LL, 2 RL
+Engine:             XL Fusion Engine             400                      26,50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             11(22)                    1,00
+Gyro:               Standard                                               4,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Armor:              Ferro-Fibrous                AV - 197                 11,00
+Armor Locations: 1 HD, 4 LT, 1 RT, 3 LA, 5 RA
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     25           26
+Center Torso (rear)                  8
+L/R Torso     17           25
+L/R Torso (rear)                  6
+L/R Arm     13           22
+L/R Leg     17           24
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Binary Laser Cannon                          RT        16        4         9,00
+Extended LRM-10                              RA        6         4         8,00
+Ultra AC/5                                   LA        1         5         9,00
+@ELRM-10 (9)                                 RT        -         1         1,00
+@Ultra AC/5 (20)                             LA        -         1         1,00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 16
+5          3       3       2       0      4     0   Structure:  4
+Special Abilities: SRCH, ES, SEAL, SOA
+Блязер, потому что Йося и Айрис Штайнер любят блязеры.
+ELRM, потому что против кланов нужно дальнобойное оружие.
+Импортная мариковская ультра-АС/5, потому что Атрей ближе Нового Сырта, и тут с Мариками тоже договорились за военные поставки по АКК. Ферроволоконная броня без КЕЙСов, тут увы и ах. Зато эндостальной каркас. И двигло 400ХЛ -- теперь наш "зевс" бегает быстро, как и положено среднему меху. Если вы думаете, что он не средний -- вы не лиранец ))
+Вообще говоря, с двиглом 400ХЛ за пару лет до клановского вторжения пустили восьмую серию:
+Код: Выделить всё
+Zeus ZEU-8S
+Mass: 80 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3047
+Cost: 20632200 C-Bills
+Battle Value: 1648
+Chassis: Chariot Type III Standard
+Power Plant: LTV 400 Fusion XL Engine
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Glasgow Limited Primo  Ferro-Fibrous w/ CASE
+Armament:
+1 Defiance 1001 ER PPC
+1 BlazeFire Sweetshot ER Large Laser
+1 Coventry Starfire LRM-15
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus II
+Communications System: TharHes Calliope ZE-2
+Targeting and Tracking System: TharHes Ares-7
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     122 points                8,00
+Engine:             XL Fusion Engine             400                      26,50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             17(34)                    7,00
+Heat Sink Locations: 1 RT
+Gyro:               Standard                                               4,00
+Cockpit:            Standard                                               3,00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Armor:              Ferro-Fibrous                AV - 197                 11,00
+Armor Locations: 1 HD, 1 RT, 6 LA, 6 RA
+CASE Locations: 1 RT                                                   0,50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     25           26
+Center Torso (rear)                  8
+L/R Torso     17           25
+L/R Torso (rear)                  6
+L/R Arm     13           22
+L/R Leg     17           24
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               LT        12        2         5,00
+LRM-15                                       RA        5         3         7,00
+ER PPC                                       LA        15        3         7,00
+@LRM-15 (8)                                  RT        -         1         1,00
+Free Critical Slots: 16
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 16
+5          3       3       3       0      4     0   Structure:  4
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1
+Как раз, ДИ довели до ума дальнобойную пипсу и двойные хитсинки. Но после вторжения Кеннет Брюэр сказал: ну его нах, и в серию, наконец, пошёл ZEU-9S, такой же, как в основном таймлайне. Который был снят с производства после раскола Фед-Содра -- ради "виктора"-9Д, более приличествующего подданным Дэвионов.
+И вместо флаффа вам сиськи и няшечку, которая курит... что-то она там такое забористое курит, зуб Виктора Дэвиона даю.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. № ∞
+S. Принимать до полного окобрения
+---------------------------------------------
+Справка действительна по предъявлении справки о наличии справки
+з.ы. Your logic sucks, bro.
+Маленький Скорпион
+Модератор
+Сообщения: 13124
+Зарегистрирован: 27 мар 2007, 22:52
+Откуда: няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17
+Благодарил (а): 2668 раз.
+Поблагодарили: 6184 раз.
+Награды: 3
+Сайт
+Вернуться к началу
+Ответить
+1 сообщение
+• Страница 1 из 1
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

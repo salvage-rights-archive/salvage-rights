@@ -1,0 +1,147 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7394_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Нейро-Арчер
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7394
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (5588 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7394
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7394_20261218.html
+TITLE: Battletech Library Conference • View topic - Neuro-Archer
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Neuro-Archer
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+1 message
+• Page 1 of 1
+Reply with a quote
+Neuro-Archer
+acefalcon » Sep 07, 2023 10:15 am
+The Artflow neural network drew a battlemech a la Archer that I really liked. Let's see what refit can be adjusted to this picture.
+Code: Select all
+Archer ARC-2RG Gorynich
+Mass: 70 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Succession Wars
+Tech Rating/Era Availability: D/X-E-D-D
+Production Year: 3011
+Dry Cost: 5,801,533 C-Bills
+Total Cost: 5,801,533 C-Bills
+Battle Value: 1,432
+Chassis: Earthwerk Archer
+Power Plant: VOX 280
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Armor: Maximillian 100
+Armament:
+2 Large Lasers
+5 Medium Lasers
+4 Flamers
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus
+Communications System: Neil 9000
+Targeting and Tracking System: RCA Instatrac Mark XII
+====================================================================================================
+Equipment           Type                     Rating                 Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard 107 points 7.00
+Engine:          Fusion Engine               280                     16.00
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:        Single Heat Sink             19                      9.00
+Heat Sink Locations: 2 LT, 2 RT, 2 LL, 2 RL
+Gyro:              Standard                                       3.00
+Cockpit:           Standard                                       3.00
+Actuators:     L: SH+UA+LA     R: SH+UA+LA
+Armor:             Standard Armor             AV - 208               13.00
+Internal       Armor
+Structure      Factor
+Head 3 9
+Center Torso 22 33
+Center Torso (rear) 10
+L/R Torso 15 24
+L/R Torso (rear) 6
+L/R Arm 11 22
+L/R Leg 15 26
+====================================================================================================
+Equipment                             Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Laser                           CT        3         1         1.00
+Large Laser                            RT        8         2         5.00
+Medium Laser                             RT        3         1         1.00
+Large Laser LT 8 2 5.00
+Medium Laser                           LT        3         1         1.00
+2 Flamers                                RA        6         2         2.00
+Medium Laser                           RA        3         1         1.00
+2 Flamers                              LA        6         2         2.00
+Medium Laser                             LA        3         1         1.00
+Free Critical Slots: 28
+
+"Gorynych" is the personal fur of the provincial Kurita nobleman Masami Bergkvist. The old "Archer", built on Hesperus back in the days of the Star League, was given to him in very poor condition as a trophy after an unsuccessful raid by pro-Steiner mercenaries. There were no spare parts to restore the standard ARC-2R, but specialists were found who converted the missile boat into a mech with purely energy weapons for combat at medium-to-short range. Unfortunately, the wrist actuators could not be repaired, so the mech is not as good in hand-to-hand combat as standard Archers.
+The 'Mech got its name from its four flamethrowers. One of the engineers working on the project remembered the multi-headed fire-breathing dragon from Russian mythology. Bergkvist did not immediately learn to pronounce this name correctly.
+Bergkvist died along with "Gorynych" during the Ronin War of 3034 under an AKI bomb attack by his former overlord. The BattleMech was deemed beyond repair and was dismantled for parts.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply
+1 message
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

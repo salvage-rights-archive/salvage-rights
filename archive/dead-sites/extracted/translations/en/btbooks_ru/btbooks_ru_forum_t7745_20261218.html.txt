@@ -1,0 +1,143 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7745_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Быстрый разведчик для Лиры. Или: нужен ли нам кузнец? )
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7745
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (9399 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7745
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7745_20261218.html
+TITLE: Battletech Library Conference • View topic - Fast scout for Lyra. Or: do we need a blacksmith? )
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Fast scout for Lyra. Or: do we need a blacksmith? )
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+1 message
+• Page 1 of 1
+Reply with a quote
+Fast scout for Lyra. Or: do we need a blacksmith? )
+Strange_novice » Sep 14, 2025, 5:20 pm
+It's been a long time since we picked up TCM checkers)
+As we all remember well, melee mechs with triple myomeres are not needed and are always a difficult compromise. Because it is impossible to be at the same time heavy, fast, shoot well, and at the same time remain extremely durable and relatively inexpensive to produce.
+However, technology does not stand still! The late 60s and early 70s brought many interesting new products into our boring design life. And we used a couple of these to creatively reimagine the Charger in a new weight and new format. Let's help Dasha burn all the heretics and see what we got in the end.
+Our 100-ton combat vehicle is designed exclusively for close and hand-to-hand combat. On the one hand, this limits its use to urban battles and very rough terrain (forests, hills). On the other hand, we get a valuable combat unit in our combat niche. Let's take a closer look at our new product:
+The 100-ton Iron Forger combat mech, model IFQ-01, is built on the rapidly gaining popularity endocomposite chassis of a standard bipedal design. This saves weight while still allowing enough room for equipment without sacrificing structural strength (as would happen with a fragile composite structure). A standard 300-rated engine and a compact gyroscope significantly add to our survivability and free up additional space in the 'Mech's body to fit everything we need. Only auxiliary weapons and a couple of coolers are left to the hands. 18 tons of standard armor, with an emphasis on protecting front locations, allows you to survive several rounds under heavy enemy fire. Triple myomeres increase our mobility and the power of the magic kick, thereby allowing us to more quickly convey to the enemy our powerful point of view on what is happening on the battlefield. The fur turns out to be quite durable and relatively mobile. The onset (with the exception of the endocomposite skeleton) is quite normal. However, then the promised compromises begin.
+The first compromise is that we immediately limit our weapons to close combat weapons only. 10 medium Sphere lasers with sufficient cooling allow us to hurt the enemy, but at the same time we simply have nothing to shoot further than 270 meters. Well, this should be enough for urban battles or intersections.
+
+The second compromise is that we need to increase our own mobility at any cost. And if installing a turbocharger (supercharger) in the center of the torso looks quite ordinary - after all, a dash to a speed of 86.4 km/h looks like a good way to reach the enemy faster, then allocating 20% ​​of the mech's weight to install five improved jump engines is a rather unusual solution. On the one hand, this is how much useful mass and internal space (located in the legs, center and side torsos) is not spent on weapons. On the other hand, the ability for a 100-ton mech to cover 150 meters in 1 jump can be critically important for implementing a melee attack.
+The third trade-off is that we will inevitably have to act as a scout on the battlefield. In addition, with poor visibility, we critically need intelligence to timely enter a clinch (by jumping, for example) on an unsuspecting enemy. For this purpose, an active “Bloodhound” probe (invisible cameras will not penetrate!) and an “Angel” electronic warfare system are installed in the left and right torsos of our “Blacksmith”. (we say hello to C3 networks, streak missiles, interfere with enemy targeting systems and fight enemy electronic warfare if necessary). We can also serve as a gunner for allied artillery. To do this, a standard laser illumination module (TAG) is installed in the right torso of our mech.
+The fourth compromise is the minimum possible set of auxiliary weapons. It (unfortunately) is not enough to reach the required heating in one salvo, only in two, if you do not turn off the coolers. The left hand has a regular small laser and an extended range small laser, and the right hand has an extended range flamethrower. (at the same time we can scare the infantry).
+As you can see, as a result, we received a combat mech with an acceptable cost and high actual survivability. Capable (with 100 tons of weight) to accelerate to 86 km/h and jump 150 meters. At the same time, the use of standard armor plates and widely used weapon components greatly facilitates repairs and the search for spare parts. However, analysis of combat damage allows us to conclude that this may not be enough! Although we have excluded explosive components from the design, there is still a chance of loss of combat effectiveness due to an offensive critical hit on a vital component of our combat vehicle. Therefore, to increase the survivability of the 'Mech, we decided to install additional armor on a number of important components. Namely: the cockpit, the gyroscope and the thigh joints of the 'Mech's legs. Now we can ignore one hit at a time in these components and not lose a leg due to it being torn off from the body during a successful shot from the enemy.
+Despite all the above advantages, our “Kuznets” also has a number of design flaws. Due to some haste at the design stage, the auxiliary weapons in the hands received guidance units with insufficient speed and suffer from some inaccuracy when firing. This happened because part of the computing resources was allocated to an advanced sensor unit. Initial calculations showed that there should be enough performance space for everything. However, the addition of an advanced active probe to the design of the mech and the need to interface it with the standard on-board system presented the engineers with a difficult choice. As a result, it was decided that combat awareness was still more important than accurate shooting from auxiliary weapons. Still, the opportunity to find out about an ambush 300 meters away (even before they start shooting at you from large-caliber guns and standard launchers for melee missiles) is worth a lot.
+Iron Forger (IFQ-01)
+Base Tech Level: Standard (IS)
+Level Era
+Experimental 3067-3081 (Civil War to Early Republic)
+
+Advanced 3082-3088 (Early Republic)
+Standard 3089+ (Early Republic -)
+Tech Rating: F/X-X-F-E
+Weight: 100 tons
+BV: 2.382
+Cost: 23,799,000 C-bills
+Source: (Unknown)
+Movement: 3/5(6)/5
+Engine: 300 Fusion
+Double Heat Sinks: 16 [32]
+Cockpit: Standard Cockpit (armored)
+Gyro: Compact Gyro (armored)
+Internal: 152 (Endo-Composite)
+Armor: 288/307 (Standard)
+Internal Armor
+Head 3 9
+Center Torso 31 41
+Center Torso (rear) 10
+Right Torso 21 32
+Right Torso (rear) 10
+Left Torso 21 32
+Left Torso (rear) 10
+Right Arm 17 32
+Left Arm 17 32
+Right Leg 21 40
+Left Leg 21 40
+Weapons Loc Heat
+Medium Laser CT 3
+Medium Laser RT 3
+Medium Laser LT 3
+Medium Laser LT 3
+Medium Laser RT 3
+Medium Laser LT 3
+Medium Laser LT 3
+Medium Laser RT 3
+Medium Laser RT 3
+Medium Laser HD 3
+Small Laser LA 1
+ER Flamer RA 4
+ER Small Laser LA 2
+TAG RT 0
+Equipment Location
+Supercharger CT
+Bloodhound Active Probe LT
+Angel ECM Suite RT
+Quirks: Improved sensors, Inaccurate weapon (Small laser, ER-Small laser, ER-Flamer).
+Thus, we immediately get a melee fighter, a heavy reconnaissance and an artillery gunner in one bottle. And all this with exceptionally high mobility and at a very affordable (for Lyra, of course) price! The advanced development department of Strange Industries was with you. Buy our furs and stay with us!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply
+1 message
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

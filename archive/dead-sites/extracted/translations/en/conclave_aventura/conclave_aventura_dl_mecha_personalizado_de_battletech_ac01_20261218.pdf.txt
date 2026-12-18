@@ -1,0 +1,13 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_dl_mecha_personalizado_de_battletech_ac01_20261218.pdf
+Title: Mecha+personalizado+de+Battletech+-+AC01.pdf
+Source URL: http://www.mediafire.com/file/xfy2of1chdorwnl/Mecha+personalizado+de+Battletech+-+AC01.pdf/file
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (289 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://www.mediafire.com/file/xfy2of1chdorwnl/Mecha+personalizado+de+Battletech+-+AC01.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_mecha_personalizado_de_battletech_ac01_20261218.pdf
+TITLE: Battletech+custom+mecha+-+AC01.pdf

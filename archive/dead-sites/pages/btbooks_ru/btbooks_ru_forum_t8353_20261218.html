@@ -1,0 +1,1202 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Лазерные платформы</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header5.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="67cd6a7fc2cb32cb4b9577b32686ba2d" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=8353&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=8353&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Лазерные платформы</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=8353&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="8353" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="67cd6a7fc2cb32cb4b9577b32686ba2d" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			Сообщений: 14
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p178891" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178891&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p178891">Лазерные платформы</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178891&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178891"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">acefalcon</a></strong> &raquo; 09 сен 2026, 09:40 </p>
+
+			
+
+			<div class="content">В <a href="http://forums.btbooks.ru/viewtopic.php?f=17&amp;t=8350" class="postlink-local">обсуждении</a> всплыла тема того, что энергооружие крупнее малого лазера в БТ нельзя поставить на шасси полевой пушки (малый лазер после доработки напильником становится тяжелым лазером поддержки пехоты). Ну а на какую минимальную по характеристикам платформу его все-таки можно воткнуть?<br /><br />Для стандартного среднего лазера это ML Carrier - семитонная машина поддержки с полутонной коммерческой брони. Максимальная скорость 32 км/ч, номинальная цена 69 с копейками тысяч чеков Комстара. Системы управления огнем нет.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>ML Carrier<br />Support Vehicle<br /><br />Base Tech Level: Standard (IS)<br />Tech Rating: C/X-X-X-B<br />Earliest Tech Date: 2290 (Age of War)<br /><br />Cost: 69,134 C-bills<br /><br />Weight: 8 tons<br />BV: 54<br /><br />Movement: 2/3 (Wheeled)<br />Engine: ICE<br /><br />Internal: 4<br />Armor: 11 (BAR 7 Armor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />--------------------------<br />Front&nbsp; &nbsp; &nbsp; 1&nbsp; &nbsp; &nbsp; &nbsp;8&nbsp; &nbsp; &nbsp; &nbsp; <br />Right&nbsp; &nbsp; &nbsp; 1&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br />Left&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br />Rear&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp; <br />-------------------<br />Medium Laser&nbsp; &nbsp;FR&nbsp; &nbsp; <br /></code></dd></dl><br /><br />Для стандартного большого лазера нужен уже носитель в 19 т. Те же полтонны коммерческой брони, всё так же нет СУО. Максимальная скорость 21 км/ч, номинальная цена около 158 тысяч чеков Комстара. Нормальный лёгкий танк уже гораздо выгоднее.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>LL Carrier<br />Support Vehicle<br /><br />Base Tech Level: Standard (IS)<br />Tech Rating: C/X-X-X-B<br />Earliest Tech Date: 2306 (Age of War) <br /><br />Cost: 157,995 C-bills<br /><br />Weight: 19 tons<br />BV: 95<br /><br />Movement: 1/2 (Wheeled)<br />Engine: ICE<br /><br />Internal: 8<br />Armor: 11 (BAR 7 Armor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />--------------------------<br />Front&nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp;8&nbsp; &nbsp; &nbsp; &nbsp; <br />Right&nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br />Left&nbsp; &nbsp; &nbsp; &nbsp;2&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br />Rear&nbsp; &nbsp; &nbsp; &nbsp;2&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Weapons&nbsp; &nbsp; &nbsp; Loc&nbsp; &nbsp; <br />------------------<br />Large Laser&nbsp; &nbsp;FR&nbsp; &nbsp; <br /></code></dd></dl><br /><br />Переход на клантех и химлазеры дает вот такую пятитонную тачанку с максимальной скоростью 54 км/ч. Номинальная цена 91 тысяч чеков Комстара (122 тысячи с учетом боекомплекта).<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>ChML Carrier<br />Support Vehicle<br /><br />Base Tech Level: Standard (Clan)<br />Tech Rating: E/X-X-X-E<br />Earliest Tech Date: 3059 (Clan Invasion)<br /><br />Cost: 121,885 C-bills<br />Source:<br /><br />Weight: 5 tons<br />BV: 66<br /><br />Movement: 3/5 (Wheeled)<br />Engine: ICE<br /><br />Internal: 8<br />Armor: 11 (BAR 7 Armor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />--------------------------<br />Front&nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp;8&nbsp; &nbsp; &nbsp; &nbsp; <br />Right&nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br />Left&nbsp; &nbsp; &nbsp; &nbsp;2&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br />Rear&nbsp; &nbsp; &nbsp; &nbsp;2&nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; &nbsp; <br />----------------------------<br />Medium Chemical Laser&nbsp; &nbsp;FR&nbsp; &nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Shots&nbsp; &nbsp; <br />----------------------------------------<br />Medium Chemical Laser Ammo&nbsp; &nbsp;BD&nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />И всё это одноразовая хрень, которую с фланга за 10 секунд разберёт на лом отделение пехоты с обычными автоматами. Да еще и без СУО, то есть точность собственной стрельбы ниже.<br /><br />В общем, дурная это идея. Лучшее оружие гантрака или технички - это ракеты.</div>
+
+			<div id="sig178891" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178891">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">1764</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">3662</a> раз.</dd>
+		<dd><strong>Награды:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178893" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178893&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178893"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178893&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178893"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 09 сен 2026, 10:37 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>acefalcon писал(а):</cite>Лучшее оружие гантрака или технички - это ракеты</div></blockquote><br />Я б даже уточнил, что ракетомёты -- <span style="font-style: italic">Rocket Launchers</span>. Как оно, в общем, и всплывает в ридаутах и сборниках рекордшитов: импровизированная боевая машина a.k.a. техничка/гантрак живучестью всё равно не отличается, т.е. должна быть способна нанести один хороший удар. После которого <strike>её можно списывать в расход</strike> имеет шанс укатить, потому как противнику уже почти неинтересна.</div>
+
+			<div id="sig178893" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178893">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178895" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178895&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178895"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178895&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178895"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2979&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Человек-Калаш</a></strong> &raquo; 09 сен 2026, 10:45 </p>
+
+			
+
+			<div class="content">LRM-ная &quot;Саранча&quot; - хороший <span style="font-style: italic">гантрак</span>? <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" />  (с его-то запредельным бронированием)</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178895">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2979&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=2979_1608285044.jpg" width="129" height="109" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2979&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Человек-Калаш</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 274</dd><dd><strong>Зарегистрирован:</strong> 18 дек 2020, 13:42</dd><dd><strong>Откуда:</strong> ДВ</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2979&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">88</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2979&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">72</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178897" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178897&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178897"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178897&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178897"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=742&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">alex56</a></strong> &raquo; 09 сен 2026, 11:39 </p>
+
+			
+
+			<div class="content">Вроде у дэвионов есть &quot;прицепы&quot;, они не будут проще для монтирования на них различных лазеров?</div>
+
+			<div id="sig178897" class="signature">&quot;Что можно предложить поколению, которое росло, узнавая, что дождь отравлен, а секс - смертельно опасен?&quot;</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178897">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=742&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=742_1298111360.jpg" width="130" height="87" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=742&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">alex56</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1512</dd><dd><strong>Зарегистрирован:</strong> 13 авг 2010, 09:30</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=742&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">1393</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=742&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">265</a> раз.</dd>
+		<dd><strong>Награды:</strong> 1</dd>
+			<dd>
+				
+					<img src="./images/medals/CS_company.gif" border="0" alt="Покраска по форме IS - р (1)" title="Покраска по форме IS - р (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178899" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178899&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178899"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178899&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178899"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 09 сен 2026, 12:43 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">alex56</span>, у всех есть прицепы. Но вопрос в том, какие лазеры и для чего ты хочешь на прицеп монтировать. <br />Прицеп это по большому счёту стационарная огневая точка, которую ты перетаскиваешь с места на место на буксире. Может, конечно, стрелять на ходу во время буксирования, прибавляя огневой мощи буксирующему танчику, но это уже как получится.</div>
+
+			<div id="sig178899" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178899">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178902" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178902&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178902"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178902&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178902"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a></strong> &raquo; 09 сен 2026, 13:45 </p>
+
+			
+
+			<div class="content">Эм  а Savannah Master?</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178902">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=3219_1710355767.png" width="127" height="127" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начинающий</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 136</dd><dd><strong>Зарегистрирован:</strong> 07 фев 2024, 01:44</dd><dd><strong>Откуда:</strong> нижегородская область, володарск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">230</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">116</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178905" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178905&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178905"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178905&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178905"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">acefalcon</a></strong> &raquo; 09 сен 2026, 14:35 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Маленький Скорпион</span><br />БТ-НУРСЫ (ракетометы) не стреляют по нормальным правилам навесом. Поэтому как раз-таки тачанка с пусковой LRM имеет смысл - может вести огонь из укрытия, не подставляясь.<br /><br /><span style="font-weight: bold">Imryk</span><br />А Саванна Мастер - это пример настоящего танка со средним лазером. Но с дефицитным термоядерным движком редкого рейтинга. При этом что характерно, по номиналу всего лишь в полтора раза дороже практически беззащитной и медленной тележки со средним лазером, которая в теории могла бы стать этаким &quot;лазерным самодвижущимся орудием&quot;.<br /><br />Вывод из этого в общем-то простой. Крохоборствовать в таких вопросах особого смысла нет. За тридцать тысяч комстаровских сверху получается машина с совершенно иными боевыми возможностями.</div>
+
+			<div id="sig178905" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178905">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">1764</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">3662</a> раз.</dd>
+		<dd><strong>Награды:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178907" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178907&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178907">Re:</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178907&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178907"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a></strong> &raquo; 09 сен 2026, 14:52 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>acefalcon писал(а):</cite><span style="font-weight: bold">Маленький Скорпион</span><br />БТ-НУРСЫ (ракетометы) не стреляют по нормальным правилам навесом. Поэтому как раз-таки тачанка с пусковой LRM имеет смысл - может вести огонь из укрытия, не подставляясь.<br /><br /><span style="font-weight: bold">Imryk</span><br />А Саванна Мастер - это пример настоящего танка со средним лазером. Но с дефицитным термоядерным движком редкого рейтинга. При этом что характерно, по номиналу всего лишь в полтора раза дороже практически беззащитной и медленной тележки со средним лазером, которая в теории могла бы стать этаким &quot;лазерным самодвижущимся орудием&quot;.<br /><br />Вывод из этого в общем-то простой. Крохоборствовать в таких вопросах особого смысла нет. За тридцать тысяч комстаровских сверху получается машина с совершенно иными боевыми возможностями.</div></blockquote><br />вообще если есть химлазеры можно и без реакторов обойтись <br />5 тонная машинка  на гусеницах с дизелем или  топливными ячейками(25 Fuel Cell)  и скоростью 5/8 вполне позволяет тащить тонну брони + 2 тонны полезной нагрузки <br />медиум хим лазер +бк  - 58,625 C-bills<br />4 рокет лаунчера 10 - 90,125 C-bills<br />2 рокетлаунчера 15 - 90,125 C-bills<br />и емнип топливные ячейки вполне распространенная вещь для грузовиков</div>
+
+			
+				<div class="notice">Последний раз редактировалось <a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a> 09 сен 2026, 15:11, всего редактировалось 2 раз(а).
+					
+				</div>
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178907">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=3219_1710355767.png" width="127" height="127" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начинающий</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 136</dd><dd><strong>Зарегистрирован:</strong> 07 фев 2024, 01:44</dd><dd><strong>Откуда:</strong> нижегородская область, володарск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">230</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">116</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178908" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178908&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178908">Re: Re:</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178908&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178908"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">acefalcon</a></strong> &raquo; 09 сен 2026, 15:04 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Imryk писал(а):</cite><br />вообще если есть химлазеры можно и без реакторов обойтись <br />5 тонная машинка  на гусеницах с топливными ячейками(25 Fuel Cell)  и скоростью 5/8 вполне позволяет тащить тонну брони + 2 тонны полезной нагрузки <br />медиум хим лазер +бк  - 58,625 C-bills<br />4 рокет лаунчера 10 - 90,125 C-bills<br />2 рокетлаунчера 15 - 90,125 C-bills<br />и емнип топливные ячейки вполне распространенная вещь для грузовиков</div></blockquote><br /><br />Ну да. Но у тебя получается полноценный пятитонный комбат вихайкл со снаряженной стоимостью 142 тысячи. А у меня машина поддержки на гражданском шасси за 122 тысячи <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> Что опять-таки подтверждает: не надо крохоборствовать и экономить на спичках</div>
+
+			<div id="sig178908" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178908">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">1764</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">3662</a> раз.</dd>
+		<dd><strong>Награды:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178909" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178909&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178909">Re: Re:</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178909&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178909"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a></strong> &raquo; 09 сен 2026, 15:16 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>acefalcon писал(а):</cite><blockquote><div><cite>Imryk писал(а):</cite><br />вообще если есть химлазеры можно и без реакторов обойтись <br />5 тонная машинка  на гусеницах с топливными ячейками(25 Fuel Cell)  и скоростью 5/8 вполне позволяет тащить тонну брони + 2 тонны полезной нагрузки <br />медиум хим лазер +бк  - 58,625 C-bills<br />4 рокет лаунчера 10 - 90,125 C-bills<br />2 рокетлаунчера 15 - 90,125 C-bills<br />и емнип топливные ячейки вполне распространенная вещь для грузовиков</div></blockquote><br /><br />Ну да. Но у тебя получается полноценный пятитонный комбат вихайкл со снаряженной стоимостью 142 тысячи. А у меня машина поддержки на гражданском шасси за 122 тысячи <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> Что опять-таки подтверждает: не надо крохоборствовать и экономить на спичках</div></blockquote><br /><br />можно пойти еще дальше взять ховер 13/20  с обычным движком <br />полезная нагрузка 1,5 тонны + тонна брони<br />влезают либо  3 РЛ за 83,417 C-bills<br />либо чуть более универсальные РЛ10 + пулемет(2 если клановые) и полутонна бк за 56,467 C-bills</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178909">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=3219_1710355767.png" width="127" height="127" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начинающий</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 136</dd><dd><strong>Зарегистрирован:</strong> 07 фев 2024, 01:44</dd><dd><strong>Откуда:</strong> нижегородская область, володарск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">230</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">116</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178911" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178911&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178911"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178911&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178911"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Fulcrum</a></strong> &raquo; 09 сен 2026, 15:34 </p>
+
+			
+
+			<div class="content">Забавно, что даже механайзед ховер инфантри на фоне этого всего выглядит более представительно. На равный тоннаж она намного более быстрая и живучая и по огневой мощи не сказать что сильно хуже.<br /><br /><span style="font-size: 85%; line-height: 116%;"><span style="color: green">Добавлено спустя 5 минут 28 секунд:</span></span><br />С фьюжном получается очень сильно лучше. К медаку добавляем смолл, башню и ведро мувпойнтов всего за 15 тысяч - можно уверенно разносить вражеские легкие БТР, а толпой даже загонять и запинывать скорпионы:<br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>New Tank<br />Base Tech Level: Introductory (IS)<br />Tech Rating: D/X-X-X-D<br />Weight: 5 tons<br />BV: 134<br />Cost: 86,188 C-bills<br /><br />Movement: 5/8 (Tracked)<br />Engine: 25 Fusion<br />Internal: 5<br />Armor: 16 (Standard) <br />  <br />Internal Armor  <br />Front 1 5<br />Right 1 3<br />Left 1 3<br />Rear 1 3<br />Turret 1 2<br /><br />Weapons Loc Heat<br />Medium Laser TU 3<br />Small Laser TU 1<br /></code></dd></dl></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178911">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Fulcrum</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1024</dd><dd><strong>Зарегистрирован:</strong> 02 сен 2014, 18:24</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">187</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">468</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178914" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178914&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178914">Re:</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178914&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178914"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=742&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">alex56</a></strong> &raquo; 09 сен 2026, 17:41 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Маленький Скорпион писал(а):</cite><span style="font-weight: bold">alex56</span>, у всех есть прицепы. Но вопрос в том, какие лазеры и для чего ты хочешь на прицеп монтировать. <br />Прицеп это по большому счёту стационарная огневая точка, которую ты перетаскиваешь с места на место на буксире. Может, конечно, стрелять на ходу во время буксирования, прибавляя огневой мощи буксирующему танчику, но это уже как получится.</div></blockquote><br />Да не, с этим не спорю))<br />Просто все началось с &quot;энергооружие крупнее малого лазера в БТ нельзя поставить на шасси полевой пушки&quot;. Вот я и вспомнил про прицепы. <br />Можно ли на их базе создать что-то уж прям сосем дешевое энергетическое? Понятно, что буксируемое, понятно, что с оговорками. Но если прям уж дешево, то значит можно и много напилить.</div>
+
+			<div id="sig178914" class="signature">&quot;Что можно предложить поколению, которое росло, узнавая, что дождь отравлен, а секс - смертельно опасен?&quot;</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178914">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=742&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=742_1298111360.jpg" width="130" height="87" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=742&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">alex56</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1512</dd><dd><strong>Зарегистрирован:</strong> 13 авг 2010, 09:30</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=742&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">1393</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=742&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">265</a> раз.</dd>
+		<dd><strong>Награды:</strong> 1</dd>
+			<dd>
+				
+					<img src="./images/medals/CS_company.gif" border="0" alt="Покраска по форме IS - р (1)" title="Покраска по форме IS - р (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178915" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178915&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178915">Re: Re:</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178915&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178915"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a></strong> &raquo; 09 сен 2026, 19:03 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>alex56 писал(а):</cite><blockquote><div><cite>Маленький Скорпион писал(а):</cite><span style="font-weight: bold">alex56</span>, у всех есть прицепы. Но вопрос в том, какие лазеры и для чего ты хочешь на прицеп монтировать. <br />Прицеп это по большому счёту стационарная огневая точка, которую ты перетаскиваешь с места на место на буксире. Может, конечно, стрелять на ходу во время буксирования, прибавляя огневой мощи буксирующему танчику, но это уже как получится.</div></blockquote><br />Да не, с этим не спорю))<br />Просто все началось с &quot;энергооружие крупнее малого лазера в БТ нельзя поставить на шасси полевой пушки&quot;. Вот я и вспомнил про прицепы. <br />Можно ли на их базе создать что-то уж прям сосем дешевое энергетическое? Понятно, что буксируемое, понятно, что с оговорками. Но если прям уж дешево, то значит можно и много напилить.</div></blockquote><br />очень сложно, по трем причинам <br />1  у не термоядерных движков отсутствуют  &quot;бесплатные&quot; по массе  встроенные 10 радиаторов<br />2 на технику вообще  нельзя ставить двойные радиаторы <br />3 лазерному оружию при использовании с дизелем в добавок к полному охлаждению радиаторами  нужен инвертор требующий 1/10 веса каждого лазера с округлением вверх до 0,5 тонн <br />как итог  обычный сфероидный  медлазер  вместо 1 тонны требует 4,5т  обычный лардж лазер все 13,5т что уже чуть больше чем ас10 + тонна бк  хотя и дешевле<br />а самый компактный из  лазеров клановый микролазер  стандарто весящий 0,25т  при установке займет все 2т</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178915">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d"><img src="./download/file.php?avatar=3219_1710355767.png" width="127" height="127" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=3219&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Imryk</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начинающий</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 136</dd><dd><strong>Зарегистрирован:</strong> 07 фев 2024, 01:44</dd><dd><strong>Откуда:</strong> нижегородская область, володарск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">230</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3219&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">116</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p178920" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=178920&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p178920">Re:</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=178920&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d#p178920"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3080&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Strub</a></strong> &raquo; 10 сен 2026, 20:38 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>acefalcon писал(а):</cite>А Саванна Мастер - это пример настоящего танка со средним лазером. <br /></div></blockquote><br /><br />Слишком много ошибок в слове Gabriel,  имхо. Без башни Саванна слишком неудобна в использовании. Габриэль гораздо более комфортабелен.<br />В сущности со своими вариантами Габр закрывает вопрос &quot;5т ховер тачанка с ML/RL&quot;.<br />если есть желание можно на нём ML на ERML поменять и с видами брони поиграться.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile178920">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=3080&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Strub</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начитанный</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 334</dd><dd><strong>Зарегистрирован:</strong> 29 дек 2021, 00:14</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3080&amp;give=true&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">26</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3080&amp;give=false&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">133</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<form id="viewtopic" method="post" action="./viewtopic.php?f=44&amp;t=8353&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">
+
+	<fieldset class="display-options" style="margin-top: 0; ">
+		
+		<label>Показать сообщения за: <select name="st" id="st"><option value="0" selected="selected">Все сообщения</option><option value="1">1 день</option><option value="7">7 дней</option><option value="14">2 недели</option><option value="30">1 месяц</option><option value="90">3 месяца</option><option value="180">6 месяцев</option><option value="365">1 год</option></select></label>
+		<label>Поле сортировки <select name="sk" id="sk"><option value="a">Автор</option><option value="t" selected="selected">Время размещения</option><option value="s">Заголовок</option></select></label> <label><select name="sd" id="sd"><option value="a" selected="selected">по возрастанию</option><option value="d">по убыванию</option></select> <input type="submit" name="sort" value="Перейти" class="button2" /></label>
+		
+	</fieldset>
+
+	</form>
+	<hr />
+
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=8353&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			Сообщений: 14
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=67cd6a7fc2cb32cb4b9577b32686ba2d">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

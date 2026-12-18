@@ -1,0 +1,461 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8427
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8427_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - "Саладин", который много кушал...
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+"Саладин", который много кушал...
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+Сообщений: 5
+• Страница 1 из 1
+Ответить с цитатой
+"Саладин", который много кушал...
+acefalcon » 28 окт 2026, 17:44
+... и стал "Львиным сердцем".
+Изображение создано с помощью Gemini.
+Lionheart, сверхтяжёлый омни-ховер. Для штурмового танка бронирование в пересчёте на локацию не очень хорошее (борта слишком большие, 13 тонн размазались по ним), но штурмовые танки обычно со скоростью 130 км/ч и не ездят. Рефлективная броня помогает защищаться от любителей стрелять по танкам из импульсных лазеров.
+Разогнать 80-тонный танк до таких скоростей непросто даже на воздушной подушке, поэтому двигатель очень большой и очень дорогой. Изначально планировался XXL-реактор, но потом до инженеров дошло: выигрыш в массе на 315 рейтинге смешной (полтонны), а разница в цене пятикратная. Поэтому поставили просто XL.
+22,5 тонны массы для омниподов оставляют простор для фантазии. Интересная особенность: принципиально не используется клантех.
+Сверхтяжёлый военный ховер -- штука редкая, и у Lionheart куча оригинальных запчастей, которые нигде больше не используются (DQ: Non-Standard Parts). На танк установлен первоклассный сенсорный массив (DQ: Improved Sensors)
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  O
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Cost: 27,064,375 C-bills
+Weight: 80 tons
+BV: 1,984
+Movement: 8/12 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons         Loc  Omni
+-------------------------
+Thunderbolt 20   FR   Pod
+Light Blazer     TU   Pod
+Medium Laser     TU   Pod
+Ammo                 Loc  Shots   Omni
+--------------------------------------
+Thunderbolt 20 Ammo   BD    3    Pod
+Thunderbolt 20 Ammo   BD    3    Pod
+Thunderbolt 20 Ammo   BD    3    Pod
+Equipment             Loc  Omni
+-------------------------------
+ECM Suite (Guardian)   BD   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Базовая конфигурация -- дальняя ракетная поддержка, с лёгким блазером и средним лазером в башне для самообороны. Пусковая Thunderbolt в башню не поместилась. Ракет маловато, на один короткий бой максимум.
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OA
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Cost: 24,807,250 C-bills
+Weight: 80 tons
+BV: 1,115
+Movement: 8/12/8 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons  Loc  Omni
+------------------
+MML 3     TU   Pod
+MML 3     TU   Pod
+Ammo                    Loc  Shots  Omni
+----------------------------------------
+MML 3 LRM Ammo           BD    40    Pod
+MML 3 SRM Ammo           BD    33    Pod
+MML 3 SRM Inferno Ammo   BD    33    Pod
+Carrying Capacity
+-------------------------------------
+One battle armor squad
+Infantry Compartment - 8.0 tons (Pod)
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Альтернативная конфигурация A -- очень тяжёлый бронетранспортёр, способный возить по полю боя взвод средней бронепехоты (два отделения внутри и одно снаружи). Скромное вооружение из двух MML 3 может разве что лёгкий танк напугать. А вот зрелище прыгающей на 240 метров в длину и почти на 50 метров в высоту 80-тонной чушки -- кого угодно. Особенно непривычных пассажиров на внешней подвеске.
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OB
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Cost: 27,196,813 C-bills
+Weight: 80 tons
+BV: 1,820
+Movement: 8/12 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons          Loc  Omni
+--------------------------
+Plasma Rifle      TU   Pod
+Enhanced LRM 15   TU   Pod
+Ammo                  Loc  Shots  Omni
+--------------------------------------
+Plasma Rifle Ammo      BD    10    Pod
+Plasma Rifle Ammo      BD    10    Pod
+Enhanced LRM 15 Ammo   BD    8     Pod
+Enhanced LRM 15 Ammo   BD    8     Pod
+Equipment            Loc  Omni
+------------------------------
+C3 Computer (Slave)   BD   Pod
+Conventional Mine     RR   Pod
+Conventional Mine     RR   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Альтернативная конфигурация B спроектирована как универсальный боец на любых дистанциях с возможностью работать в c3-сети. Не слишком популярные Enhanced LRM создают проблемы снабженцам, но в целом это сбалансированная машина, способная как-то вести бой с любым противником.
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OC
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Earliest Tech Date: 3058 (Clan Invasion)
+Cost: 36,895,625 C-bills
+Weight: 80 tons
+BV: 2,103
+Movement: 8/12(16) (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons          Loc  Omni
+--------------------------
+Ultra AC/20       FR   Pod
+ER Medium Laser   TU   Pod
+ER Medium Laser   TU   Pod
+TAG               TU   Pod
+Ammo              Loc  Shots  Omni
+----------------------------------
+Ultra AC/20 Ammo   BD    5     Pod
+Ultra AC/20 Ammo   BD    5     Pod
+Equipment     Loc  Omni
+-----------------------
+Supercharger   BD   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Альтернативная конфигурация C -- это тот самый "Саладин-переросток", ради которого всё и затевалось. Автопушка в башню не влезла, равно как не поместился и изначально запланированный прицельный компьютер. Благодаря турбонагнетателю может очень быстро сблизиться с целью и попытаться отвесить большую оплеуху. TAG помогает наводить авиацию, артиллерию и ракетные платформы.
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OD
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E                          -
+Cost: 25,809,063 C-bills
+Weight: 80 tons
+BV: 1,629
+Movement: 8/12 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons         Loc  Omni
+-------------------------
+MRM 30           FR   Pod
+MRM 30           TU   Pod
+ER Small Laser   RR   Pod
+Ammo         Loc  Shots  Omni
+-----------------------------
+MRM 30 Ammo   BD    8     Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Альтернативная конфигурация D -- главный "позор семьи". Конечно, вес залпа у неё (в теории) огромный, но ракет всего лишь на четыре залпа, да и точность у MRM известно какая. Установленный в корме ER Small Laser сложно воспринимать всерьёз.
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OE
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: F/X-X-X-E
+Cost: 33,109,375 C-bills
+Weight: 80 tons
+BV: 1,561
+Movement: 8/12 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons               Loc  Omni
+-------------------------------
+C3 Computer (Master)   FR   Pod
+Anti-Missile System    TU   Pod
+PPC                    TU   Pod
+SRM 4                  FR   Pod
+SRM 4                  FR   Pod
+Ammo                           Loc  Shots  Omni
+-----------------------------------------------
+Anti-Missile System Ammo [IS]   BD    12    Pod
+SRM 4 Ammo                      BD    25    Pod
+SRM 4 Inferno Ammo              BD    25    Pod
+Equipment        Loc  Omni
+--------------------------
+Angel ECM Suite   BD   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Альтернативная конфигурация E - командная машина c3-взвода. Старомодное вооружение эпохи Наследных войн сочетается с современной электроникой. Огневая мощь для штурмового танка скромная, но Lionheart в принципе не отличается высокой огневой производительностью...
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OF
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Cost: 26,282,750 C-bills
+Weight: 80 tons
+BV: 1,794
+Movement: 8/12 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons       Loc  Omni
+-----------------------
+Medium Laser   TU   Pod
+Medium Laser   TU   Pod
+Medium Laser   TU   Pod
+SRM 6          FR   Pod
+SRM 6          FR   Pod
+SRM 6          FR   Pod
+SRM 6          FR   Pod
+SRM 6          FR   Pod
+Ammo                Loc  Shots  Omni
+------------------------------------
+SRM 6 Ammo           BD    15    Pod
+SRM 6 Ammo           BD    15    Pod
+SRM 6 Ammo           BD    15    Pod
+SRM 6 Inferno Ammo   BD    15    Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+... кроме альтернативной конфигурации F. Батареи средних лазеров в башне и SRM 6 во лбу заставляют занервничать кого угодно. Дальнобойность всего этого монструозного арсенала небольшая, но при скорости "Львиного сердца" это не такая уж и проблема.
+Код: Выделить всё
+Lionheart Superheavy Hover Tank  OG
+Superheavy Combat Vehicle (Hovercraft)
+Base Tech Level: Advanced (IS)
+Tech Rating: E/X-X-X-E
+Earliest Tech Date: 3059 (Clan Invasion)
+Cost: 25,507,625 C-bills
+Weight: 80 tons
+BV: 1,534
+Movement: 8/12 (Hover)
+Engine: 315 XL
+Internal: 56
+Armor: 208 (Reflective)
+Internal  Armor
+--------------------------------
+Front            8       40
+Front Right      8       29
+Front Left       8       29
+Rear Right       8       29
+Rear Left        8       29
+Rear             8       23
+Turret           8       29
+Weapons      Loc  Omni
+----------------------
+HVAC/10       FR   Pod
+Large Laser   TU   Pod
+M-Pod         RR   Pod
+Ammo          Loc  Shots  Omni
+------------------------------
+HVAC/10 Ammo   BD    8     Pod
+HVAC/10 Ammo   BD    8     Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+------------------
+Non-Standard Parts
+Improved Sensors
+Последняя конфигурация G рассчитана на бой на дальней дистанции. Любовью экипажей из-за склонной к катастрофическим поломкам пушки не пользуется. Зато в ней хоть как-то решена проблема с уязвимостью танка к пинкам -- кормовой M-Pod должен заставить задуматься слишком наглых мех-жокеев.
+Jack, you have debauched my sloth!
+acefalcon
+Академик
+Сообщения: 6537
+Зарегистрирован: 25 янв 2011, 12:26
+Откуда: Желтогорск
+Благодарил (а): 1764 раз.
+Поблагодарили: 3662 раз.
+Награды: 6
+Вернуться к началу
+Ответить с цитатой
+Fulcrum » 28 окт 2026, 17:50
+На D просится К3 слейв.
+МРМ - оружие очень специфическое из-за короткой малой дистанции и штрафа на попадание (из-за чего фактическая дальнобойность СРМ даже выше), но под К3 превращаются во что-то зверское и даже ультимативное, ибо для такой подвижности 60 урона (пусть и кластерного) на дальность 15 гексов - это нифига не мало, вот вообще ни разу. Чувствительно к ЕЦМ, да, но на каждый ЕЦМ (в теории) найдется свой ЕЦЦМ.
+Fulcrum
+Продвинутый читатель
+Сообщения: 1024
+Зарегистрирован: 02 сен 2014, 18:24
+Благодарил (а): 187 раз.
+Поблагодарили: 468 раз.
+Вернуться к началу
+Ответить с цитатой
+acefalcon » 28 окт 2026, 19:24
+Fulcrum
+Не помещается. Полтонны свободной массы не хватает, а резать нельзя - это же конфигурация омниса. Потому и боекомплект такой смешной, что даже вторая тонна не влезла
+Jack, you have debauched my sloth!
+acefalcon
+Академик
+Сообщения: 6537
+Зарегистрирован: 25 янв 2011, 12:26
+Откуда: Желтогорск
+Благодарил (а): 1764 раз.
+Поблагодарили: 3662 раз.
+Награды: 6
+Вернуться к началу
+Ответить с цитатой
+Fulcrum » 28 окт 2026, 19:41
+Вот не помню, вес башни у омни можно менять? Наверное, все же нет... Тогда набрать десятых МРМок под тот же вес залпа - две тонны выигрыш, можно слейв и вторую тонну бк поставить. Будет норм.
+А так прикольный ховер, только дорогой очень.
+Fulcrum
+Продвинутый читатель
+Сообщения: 1024
+Зарегистрирован: 02 сен 2014, 18:24
+Благодарил (а): 187 раз.
+Поблагодарили: 468 раз.
+Вернуться к началу
+Ответить с цитатой
+DELmar » 28 окт 2026, 20:18
+И делают этот 80-тонный почти летающий кирпич на богатой лиранщине, я так думаю ))))
+«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)
+DELmar
+Академик
+Сообщения: 3645
+Зарегистрирован: 07 авг 2009, 23:22
+Откуда: Брянск
+Благодарил (а): 2741 раз.
+Поблагодарили: 855 раз.
+Вернуться к началу
+Показать сообщения за: Все сообщения 1 день 7 дней 2 недели 1 месяц 3 месяца 6 месяцев 1 год
+Поле сортировки Автор Время размещения Заголовок по возрастанию по убыванию
+Ответить
+Сообщений: 5
+• Страница 1 из 1
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

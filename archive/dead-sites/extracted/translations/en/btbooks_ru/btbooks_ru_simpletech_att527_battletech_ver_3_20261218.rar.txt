@@ -1,0 +1,14 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_simpletech_att527_battletech_ver_3_20261218.rar
+Title: Упрощённые правила настольного Battletech Ver.3.rar
+Source URL: http://forums.btbooks.ru/download/file.php?id=527
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (261 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/download/file.php?id=527
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_simpletech_att527_battletech_ver_3_20261218.rar
+TITLE: Simplified rules for tabletop Battletech Ver.3.rar
+RAR archive part (48794 bytes).

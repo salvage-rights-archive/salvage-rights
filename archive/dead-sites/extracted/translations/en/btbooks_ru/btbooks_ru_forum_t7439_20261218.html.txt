@@ -1,0 +1,347 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7439_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Имбострой индастриз представляет
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7439
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 12265 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7439
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7439_20261218.html
+TITLE: Battletech Library Conference • View topic - Imbostroy Industries presents
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Imbostroy Industries presents
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 16
+• Page 1 of 1
+Reply with a quote
+Imbostroy Industries presents
+Fulcrum » 25 Feb 2024, 03:25
+I haven't come up with a story yet, but...
+Simple.
+Turn it on.
+Called.
+Up.
+Shot.
+This will be the ability to shoot at the top table at the cost of a +3 accuracy penalty.
+For those who don't know, the M-Pod works like a disposable LB-15X with a range of 1/2/3 without a hit bonus. So we will make the enemy assolts run, whether they want it or not.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Strange_novice » 25 Feb 2024, 13:48
+Strange Industries looks at you in surprise. Why are such strange solutions needed when there is a time-tested remedy? Nothing explodes and the range is much greater. You can shoot at least one at a time in one gulp.
+One Way Ticket OWT-01
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3071+ (Jihad -)
+Tech Rating: E/X-X-C-C
+Weight: 20 tons
+BV: 508
+Cost: 497,000 C-bills
+Source: (Unknown)
+Movement: 8/12 (Hover)
+Engine: 75 ICE
+Internal: 8
+Armor: 56
+Internal Armor
+Front 2 25
+Right 2 12
+Left 2 12
+Rear 2 7
+Weapons Loc Heat
+Rocket Launcher 20 5
+Rocket Launcher 20 5
+Rocket Launcher 20 5
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Added after 5 minutes 11 seconds:
+Moreover, I like it even more in the WTOL version, since there is no hassle with LOS. And there will be benefit in the form of illumination of the battlefield after the missiles are loaded.
+Swarm master SWM-01
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3071+ (Jihad -)
+Tech Rating: E/X-X-C-C
+Weight: 20 tons
+BV: 522
+Cost: 652,778 C-bills
+Source: (Unknown)
+Movement: 8/12 (VTOL)
+Engine: 65 ICE
+Internal: 10
+Armor: 56
+Internal Armor
+Front 2 20
+Right 2 12
+Left 2 12
+Rear 2 10
+Rotor 2 2
+Weapons Loc Heat
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 10 3
+Rocket Launcher 20 5
+Rocket Launcher 20 5
+Rocket Launcher 20 5
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Fulcrum » 25 Feb 2024, 15:11
+Strange and RL have a penalty to hit, and coldap is difficult to use without pulses. Well, I have more groups to hit, and the whole point of a cold stand is to give hits to the pilot, or to blow his head off. You have more damage per group, so I will need an average of 36 groups of hits, and you have 18, but I have 90 clusters, and you have 24.
+In fact, even I don’t have enough clusters, since the koldap with its +3 will also miss half the shots even in a good situation.
+Rocket launchers are an interesting weapon, but your version is more focused on “direct” firepower and therefore, in my opinion, it is more about spin-gnawing than cold-capping.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Strange_novice » 25 Feb 2024, 15:19
+Hmm, it’s true that there is a +1 penalty to hit, and the prototype also has a -1 to roll on the cluster table. On the other hand, we don’t need to go at point-blank range so that there is no penalty for the distance. And a kick from a heavy fur could easily destroy us. So what's this? I would also argue with which weapon it is more difficult to deliver damage. But what's there to argue about? 5 hexes and +1 to hit or no penalty only when shooting at point blank range. I choose the first option.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Fulcrum » 25 Feb 2024, 15:26
+Well, I have already created a specific tactical niche for my cuttlefish: the goal is to one-shot the enemy pilot) The pilot himself, yes.
+After one time my elems with a cold shot at point-blank range killed a completely intact, brand new Assault after 6 hits to the pilot, and with a second cold shot they knocked out the pilot of the second Assault, giving him 4 hits, after which the actually dead one was beaten to death... I began to respect the top table for +3.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Related » 29 Feb 2024, 09:49
+Not imbued, but IMHO a gauss cannon on a VTOL with a fusion power plant in combination with advanced fire control and targeting the computer under the protection of the ECM, albeit due to the speed (162/248), should at least make you worry because it can fly in without caring about fuel consumption from who knows where and shoot from afar.
+It’s not that it’s a one-shotter because it normally shoots only from a maximum distance...
+Or do only mechs count here?
+I'm just a wanderer passing by...
+Related
+Well-read
+Messages: 555
+Registered: 25 Dec 2009, 20:21
+From: Belarus
+Thanked(s): 161 times.
+Thanked: 135 times.
+Return to top
+Reply with a quote
+Fulcrum » 29 Feb 2024, 11:59
+The task is to kill assolt in one gulp as cheaply as possible
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Re:
+Related » 29 Feb 2024, 19:14
+Fulcrum wrote: The task is to kill assolt in one gulp as cheaply as possible
+Do you mean in one gulp?
+I had a project for a 40-ton mech with 4 LRM-20s and a target computer...
+But 7.5 lyama C-bills is not cheap by any means.
+I'm just a wanderer passing by...
+Related
+Well-read
+Messages: 555
+Registered: 25 Dec 2009, 20:21
+From: Belarus
+Thanked(s): 161 times.
+Thanked: 135 times.
+Return to top
+Reply with a quote
+Little Scorpio » 29 Feb 2024, 20:21
+Related, the t-comp works only for energy and barrel ballistics (except for LB-X cluster ammunition), and is not interfaced with missiles. If you want to give a -1 bonus to two-hit missiles, put them in handles with A.E.S. and/or use design quirks.
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+Re:
+Related » 29 Feb 2024, 20:31
+
+Little Scorpio wrote: Related, the t-comp works only for energy and barrel ballistics (except for LB-X cluster ammunition), and does not interface with missiles. If you want to give a -1 bonus to two-hit missiles, put them in handles with A.E.S. and/or use design quirks.
+I see... Well, even so, four twenties LRM is four twenties.
+I'm just a wanderer passing by...
+Related
+Well-read
+Messages: 555
+Registered: 25 Dec 2009, 20:21
+From: Belarus
+Thanked(s): 161 times.
+Thanked: 135 times.
+Return to top
+Reply with a quote
+Strange_novice » 29 Feb 2024, 20:32
+Artemis V Fire Control System gives -1 to hit with missiles and +3 to throw clusters. But this is an experimental technology of the clans. So it’s either clantech or mixtech)
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Fulcrum » 01 Mar 2024, 02:34
+4 LRM20 is of course good, but this is only 80 damage edge, more likely even 40-50. Assolt will not kill. And even if we talk about called up shot, there will most likely be about 12 groups. Considering that the group has 5 points of damage, the chance to blow your head off is unpleasant, but it’s unlikely to happen in one volley. Taking into account that there will be misses, four moves are needed, perhaps (although in my case, most likely, two hovers will be needed, the weapon is disposable).
+If you need to kill the assolt by demolishing the structure, then you can take a 50-ton aspirated tank and pack it with as many rocket launchers as possible, and also add suspended radars. Then the chance is non-zero. True, this mutant will fly to the first AKI. Well, the optional option is a 100-ton AKI with bombs, but that's a bit of a cheat and not cheap at all.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Related » 01 Mar 2024, 09:29
+Then take my hundred-ton tancheg with four Gauss and a targetcomp.
+I had to reduce the ammunition to four tons, the speed to 46 km/h and the armor to 12 tons and the price of 89.5 lyams, but there is no perfection in the world.
+Is sixty pumpkin damage enough for a one-shot?
+I'm just a wanderer passing by...
+Related
+Well-read
+Messages: 555
+Registered: 25 Dec 2009, 20:21
+From: Belarus
+Thanked(s): 161 times.
+Thanked: 135 times.
+Return to top
+Reply with a quote
+Strange_novice » 02 Mar 2024, 02:31
+In general, the cheapest way is to load a suitable mech with an atomic charge and bang. It won't be any cheaper)
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Re:
+Related » 02 Mar 2024, 09:24
+Strange_novice wrote: In general, the cheapest thing is to load a suitable mech with an atomic charge and bang. It won't be any cheaper)
+Well, that's what I wanted to do at first.
+LRM-20 nuclear warhead version.
+But then I remembered that this is not according to the rules and in general, since he didn’t remember about the nyaki, the topicstarter needs a conventional one.
+I'm just a wanderer passing by...
+Related
+Well-read
+Messages: 555
+Registered: 25 Dec 2009, 20:21
+From: Belarus
+Thanked(s): 161 times.
+Thanked: 135 times.
+Return to top
+Reply with a quote
+Re:
+Fulcrum » 02 Mar 2024, 13:12
+Related wrote: Then take my hundred-ton tancheg with four Gauss and a targetcompom
+This is also a slightly different niche. Although it will also be effective, albeit more expensive (but it is possible to conduct a “fair” battle through the removal of armor and structure).
+See also
+viewtopic.php?f=44&t=7086
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 16
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?

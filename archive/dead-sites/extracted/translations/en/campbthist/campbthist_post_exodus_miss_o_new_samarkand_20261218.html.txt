@@ -1,0 +1,240 @@
+# English translation (machine translation)
+Source file: pages/campbthist/campbthist_post_exodus_miss_o_new_samarkand_20261218.html
+Title: Campanha Battletech Histórias: exodus-missão-new-samarkand
+Source URL: https://www.campbthist.club/post/exodus-missão-new-samarkand
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 14537 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.campbthist.club/post/exodus-missão-new-samarkand
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/campbthist/campbthist_post_exodus_miss_o_new_samarkand_20261218.html
+TITLE: Battletech Campaign Stories: exodus-mission-new-samarkand
+top of page
+Login
+Home
+What is it?
+Rules
+Prelude
+Inner Sphere Missions
+Exodus Missions
+Posts
+Podcast
+Groups
+Chronology
+Members
+My Hangar
+Files
+Quiz
+Map Creation
+More
+Use tab to navigate through the menu items.
+All Posts
+First War of the Succession
+Second War of Succession
+Exodus
+Search
+EXODUS: New Samarkand Mission
+Fernando Medalha
+Jul 18
+8 min read
+Battletech Campaign Stories - Clans
+Shiro's Hope
+New Samarkand - 2784, November 11
+Location of the System in the Inner Sphere
+Technical Information
+NEW SAMARKAND
+|
+|
+NEW SAMARKAND SYSTEM
+|
+|
+Star Type (cooldown time)
+|
+F0IV (171 hours)
+|
+Charging Station
+|
+Zenith, Nadir
+|
+PLANET KESAI IV
+|
+|
+Belonging Faction
+|
+Draconis Combine
+|
+Type of Planet
+|
+Earth Giant
+|
+Diameter
+|
+12,782.0 km
+|
+Position in the System
+|
+6 (4,480 AU)
+|
+Time to Jump Point
+|
+21.95 days
+|
+Length of the Year
+|
+9.6 Earth years
+|
+Length of Day
+|
+18.0 hours
+|
+Surface Gravity
+|
+1.05g
+|
+Atmosphere
+|
+Breathable
+|
+Atmospheric Pressure
+|
+Standard
+|
+Atmospheric Composition
+|
+Nitrogen and Oxygen, plus waste gases
+|
+Equatorial Temperature
+|
+35ºC
+|
+Surface Water
+|
+70%
+|
+Greater Native Life
+|
+Mammals
+|
+Satellites
+|
+Chúai (medium)
+Jimmu (medium)
+Köshö (midfielder)
+|
+Territories (Capital City)
+|
+Nippon
+|
+Population
+|
+974,907,982
+|
+Industrial Socio Level
+|
+Technological Sophistication C :
+Moderately advanced world. Medium local education and health care; minimal microelectronics industry.
+Industrial Development A:
+Heavily industrialized. Capable of manufacturing any and all complex products.
+Raw Material Dependency C:
+Self-sustainable. The System produces some of the necessary raw materials and imports the rest.
+Industrial Production A:
+High yield. The world has a broad industrial and commercial base capable of exporting most of its surplus production if sufficient space transportation is available.
+Agricultural Dependency A:
+Bread basket. Planetary agribusinesses satisfy all local needs and support a thriving export trade, as enabled by available space transportation.
+|
+HPG Class
+|
+Type A
+|
+Source: MegaMekHQ
+New Samarkand flag
+Planet New Samarkand
+One of the first colonized planets, originally divided into several city-states in constant conflict. In 2296, the brothers Shiro and Urizen Kurita unified the planet, beginning the rise of House Kurita and, later, the founding of Combined Draconis in 2319.
+The capital of the Combined Draconis remained in New Samarkand until 2617, when it was moved to Lúthien by Coordinator Sanethia Kurita. As a result, the planet went into decline, losing its political and industrial importance.
+Located on the planet, the Sun Zhang MechWarrior Academy makes good use of the ruins of abandoned cities for training. Its graduates receive a daishō  as a symbol of honor, and dishonor requires seppuku  or results in the loss of BattleMech, land, titles, rank, and family honor.
+It houses two DCMS regiments, the Eleventh Galedon Regulars and the Fifth Sun Zhang Academy Cadre.
+In 2784, the planet was chosen as a meeting point for the Exodus Fleet, led by Aleksandr Kerensky. The huge Fleet, made up of 1,349 Jumpships, 402 Warships and more than 5,000 Dropships, carrying almost six million people, a third of which were SLDF soldiers and the rest were civilians and family members, took about a full day until the last ship left the system.
+
+One of his last acts still in the Inner Sphere, following a suggestion from one of his commanders, was to publicly deliver the body of the Usurper (Stefan Amaris) to the medical faculty of the University of New Samarkand – a far from glamorous ending for the one who brought so much suffering to the Star League.
+Source: www.sarna.net
+Attackers [Players]
+Military Command & Blackhearts - SLDF
+Defender [MegaMek's GM or AI]
+Shiro's Hope Guard - Draconic Combo
+Exodus A01C01M04 Home
+1:10
+2784, November 11 - Zenith Jump Point
+Pulsing red light bathes the cramped interior of the infiltration ship. The deep roar of the thrusters mixes with the tense silence of the soldiers, about to dock at the Shiro's Hope Space Station. Commander Lisa Buhallin stands up and speaks firmly:
+"-The day has finally come for us to leave the Inner Sphere. In recent months, Kerensky's plans have received support from the Minister of Communications, Jerome Blake, and the SLDF officers who have decided to stay. We can trust them, but not the Houses.”
+She points to the Station through the ship's window.
+"-Our mission: stealthily infiltrate, disable communications, navigation and weaponry. While Kerensky distracts Representative Kurita, we ensure that no eager officers attempt to disrupt the Exodus."
+"Military Command, you deal with the reactor. My other agents take care of the other sectors."
+Facing each of the soldiers, she concludes:
+-"Get ready, Blackhearts! Make Kerensky's dream happen! In hoc signo vinces!"
+Situation
+Since October 2, 2784, SLDF ships arrived and accumulated in the orbit of New Samarkand.
+With their departure imminent, there was a clear risk: the Kurita Space Recharge Station, Shiro's Hope, a watchful eye in space, under the command of chu-sa Raymond Sainze, an outcast from his own family.
+To avoid any hostile action, Kerensky invited officer Raymond Sainze aboard his ship, the McKenna's Pride – a diplomatic diversionary maneuver while SLDF commandos infiltrate key points of the Kurita station's monitoring system to disable them without much fanfare.
+To avoid causing any incident, the task was assigned to the Blackhearts, an elite anti-terrorist unit of the SLDF recruited directly from the Terran Hegemony and which primarily operates in the Taurian Concordat. It has a reputation for brutally eradicating terrorist cells. Regular military personnel who know about their operations call them “Black Heart” after the calling card they leave on the bodies of their victims. Its unofficial motto is: “in hoc signo vinces” (means: “with this sign, you will win”).
+Blackhearts have equipment, but do not have enough agents for this Mission. For this reason, commander Lisa Buhalin makes use of the players' Military Command.
+Outside the cockpit of their BattleMechs and using state-of-the-art SLDF-exclusive Battle Armor that has yet to hit the market, players are put to the test once again.
+Despite the lack of training, using Battle Armors shouldn't be that complicated...
+Note: This Mission is designed for use by infantry and Battle Armor in a closed environment only. Another option is to adapt this Mission into an RPG-style adventure according to the preferences of each gaming group.
+|
+Nighthawk PA(L) Battle Armor
+Game Setup
+Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
+For in-person games, place map sheets as similar as possible to the map shown below.
+Striker: Team 1 [Players]: Military Command & Blackhearts - SLDF
+Defender: Team 2 [MegaMek's GM or AI]: Shiro's Hope Guard - Combined Draconis
+Map
+Download Map for MegaMek
+21x21 Defiance Interior .zip
+Download ZIP • 3KB
+
+A 21x21 Defiance Interior map or any other map that can simulate the interior of a Station.
+Consider the lava area on the map as the inaccessible area representing the nuclear power of the Station's reactor.
+Attention: activate in the RPG Related tab of the Game Options of MegaMek: Begin Game Shutdown .
+Environmental Conditions
+Gravity: 1.00g (controlled environment);
+Temperature: 25ºC (controlled environment);
+Period: indifferent;
+Visibility: normal (artificial lighting).
+ATTACKER [Players]
+SLDF: Military Command & Blackhearts
+Each Player (including new Players) controls a unit made up of a squad (6 soldiers) of regular 4/5 Battle Armor (Artillery/Anti-Mech), being allowed to control more than one squad until the team has at least 5 squads.
+The squad is using non-lethal ammunition (nothing changes in the rules, it's just representative).
+DEFENDER [MegaMek's GM or AI]
+Combined Draconis: Shiro's Hope Guard
+The Defender Force is made up of infantry units, of your choice, being: 2 Foot Squad, 1 Jump Squad and 1 Motorized Squad for each Attacker squad; plus one UrbanMech-type BattleMech unit (or two with 7+ Striker squads). All are regular 4/5 soldiers.
+Disembarkation
+Attacker [Players]: Team 1 enters the map within 3 hexes of the center two hexes of the south (bottom) edge of the map on turn 1.
+The Attacker has the option to hack the Station system and receive benefits, at a cost of 25 SP per player for each benefit chosen:
+Access the Station Plan: allows you to choose to enter the map through a hexagon containing a level marking (yellow outline with numbered double vertical arrow); and/or
+Disable the Station Camera System: the BattleMech Defender starts in hexagon 1115 in shutdown mode (activate the Begin Game Shutdown option in the game options to access this option in the lobby).
+Defender [MegaMek's GM or AI]: Team 2, will disembark as follows:
+within 3 hexes of the center of the map on turn 1 with your Foot Sqaud and BattleMech(s) units.
+in any unoccupied hex containing a level marker (yellow outline with numbered double vertical arrow) at the start of turn 3 with your Jump Squad units;
+within 3 hexes of any edge at the start of turn 4 with your Motorized Squad units.
+Objectives
+Shut down the Reactor! (Attacker): deactivate the reactor until the end of Turn 10, arriving at the same time with a unit in each of hexes 1108 and 1111. At the end of the turn in which this occurs, both units roll 2d6 and the difference between the results must be between 0 and 1 to synchronize (succeed). (2 Points)
+Take down Goliath! (Striker): Destroy the enemy BattleMech unit by the end of Turn 10. (1 Point).
+Protect the Station! (Defender): prevent the reactor from being deactivated until the end of Turn 10. (2 Points)
+Step on them! (Defender): The BattleMech Defender must destroy at least 1 enemy unit with a Physical Attack by the end of Turn 10. (1 Point)
+Extraction
+No units can leave the map. Leaving the map (voluntarily or not) is considered destroyed.
+Match End Condition
+After the end of Turn 10 or when all units on one of the teams are deactivated.
+Special Rules
+Incapacitating Damage (optional):
+Highlander: no pilot will be lost in this Mission. If something happens, consider that he managed to escape death somehow, being rescued at the end of the mission.
+Anti-Mech: BattleArmors and infantry have the Anti-Mech ability in place of Piloting, which allows them to make localized attacks against BatteMechs when they are in the same hex as the target. MegaMek covers the testing and results of these attacks. For non-MegaMek matches, see pages 220 to 223 of Total Warfare.
+Conclusion
+
+Exodus A01C01M04 Final
+2:28
+The action of the Blackhearts and Military Command agents  infiltrated Shiro's Hope Station, combined with Kerensky's diplomacy, ensured that the SLDF Fleet began the exodus safely, without fanfare and without persecution.
+Raymond Sainze, DCMS officer who was sent to the SLDF flagship, McKenna's Pride, to discover Aleksandr Kerensky's plans in light of the concentration of SLDF ships in the New Samarkand system.
+Kerensky explains that the SLDF is leaving and half the fleet has already jumped. Faced with Sainze's reaction, Nicholas Kerensky, Aleksandr's son, reprimands him by assuming hostility to the Draconis Combination, while Andery, Nicholas' brother, softens the atmosphere by pointing out that the League

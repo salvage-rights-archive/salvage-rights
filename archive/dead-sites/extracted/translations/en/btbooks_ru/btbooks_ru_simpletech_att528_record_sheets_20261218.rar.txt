@@ -1,0 +1,14 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_simpletech_att528_record_sheets_20261218.rar
+Title: Record Sheets.rar
+Source URL: http://forums.btbooks.ru/download/file.php?id=528
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (224 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/download/file.php?id=528
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_simpletech_att528_record_sheets_20261218.rar
+TITLE: Record Sheets.rar
+RAR archive part (17849 bytes).

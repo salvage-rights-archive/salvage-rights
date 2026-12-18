@@ -1,0 +1,589 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p57_20261218.html
+Title: 横滑り
+Source URL: https://w.atwiki.jp/battletech/pages/57.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (10325 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/57.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p57_20261218.html
+TITLE: Skidding
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+skidding sideways
+Battletech Japanese Rules @ Wiki
+skidding sideways
+Last updated: September 4, 2023 05:21
+battletech
+-
+view
+Can only be edited by administrator
+If a moving 'Mech turns on a paved hex at any point in the turn and then attempts to enter the next hex in the same turn, the player must make a Maneuvering skill roll to determine if the 'Mech skids before actually entering that hex. This die is modified based on the total number of hexes moved that turn (to reach the current hex) using the sideslip modifier table (see below).
+If successful, the 'Mech may continue moving by entering the next hex without skidding; it may make multiple die rolls during the turn based on the unit's movement.
+If it fails, the 'Mech falls; it takes normal fall damage and then skids. The 'Mech skids in the direction it was traveling before making the turn that caused it, by the number of hexes it moved in that turn (not MP spent; turns are ignored) divided by 2 (rounded up).
+If a 'Mech skids out of the play area, it is treated as destroyed for the remainder of the scenario. Otherwise, each hex you skid takes additional damage equal to 1/2 your normal fall damage (rounded up). After the skid ends, add up the damage from both the fall and the skid and divide it into groups of 5 points of damage. To determine the part that inflicts this damage, use the column of the hit part table determined by the previous fall.
+Even if there is MP left after skidding, the 'Mech's movement ends.
+Combat Effect: Adds a +2 target modifier to all weapon fire and melee attacks made against the 'Mech during the skid turn. Additionally, during the skid turn, all weapon fire and melee attacks made by the 'Mech are subject to a +1 target modifier.
+Skidding due to fall while charging
+When a charging 'Mech falls during the weapon attack phase, it may fall into a pavement hex. In this case, at the end of the weapon attack phase, it skids by half the number of hexes it entered in the movement phase (rounded up). If you skid into a hex containing a 'Mech that was attempting a charge attack, you have made an unexpected charge (see below).
+skidding interruption
+Accidental Fall: If the level of the hex it enters is at least 2 levels lower than the skidding 'Mech's current hex level, the 'Mech automatically falls. If a 'Mech is already present in the hex, an accidental fall from above will occur. Regardless, that hex ends that player's skid.
+Collision: A collision may cause a skid to come to a complete stop, but this is treated separately.
+Damage: Damage can be applied at various stages during a skid and is resolved immediately when applied. If destroyed at any point during a skid, the skid ends immediately and no further effects occur.
+Terrain: If a skidding 'Mech enters a terrain hex other than a clear and/or paved hex (does not include buildings, steps, or water), that terrain reduces the distance it skids. Each time you enter such a hex, subtract the movement points required to enter that terrain from the remaining hexes you skid, as shown in the Movement Cost Table, page 17. The terrain does not apply additional damage. By entering that hex, you enter that hex and end your movement there even if the remaining movement hexes become 0 (or less).
+For example, if a 'Mech skids through 6 hexes and enters a forest in the third hex, subtract 2 from the number of hexes left to skid (a forest hex is 2 MP), and the number of hexes left to skid becomes 2. If the next hex it enters is a forest hex, it subtracts 3 hexes (3 MP if it's a forest hex), and there are no skid hexes left to enter it, but it skids into that hex regardless and ends its movement there.
+Additionally, if the level of the hex it enters is one or more levels higher than the level of the skidding 'Mech's current hex, the skidding 'Mech automatically crashes into that hex and comes to a stop.
+Underwater: A 'Mech automatically ends skid when it enters a water hex with a depth of 1 or more. Entering this watery hex will not cause additional damage, but submerged unarmored parts will be destroyed normally.
+Collision with a stationary object
+If there is an obstacle in the skidding path, the skidding 'Mech may collide with it.
+Tipping damage (if any) and skidding damage due to the number of hexes traveled before the collision are applied and must be resolved before resolving any part of the collision. If you continue to skid after a collision, the additional damage will be applied after all damage from the collision has been applied.
+For example, if a 'Mech tumbles and skids 4 hexes, hits a building hex in the second hex of the skid, destroys that building, and continues skidding, the damage from the tumble and skid 2 hexes is applied first, then the damage from the collision is applied, then the damage from the collapsed building is applied, and the additional skid damage (if any) is applied.
+Buildings: A skidding 'Mech automatically collides with a building if it enters a building hex. The building hex takes damage as if the skidding 'Mech had successfully made a charge attack. The 'Mech also takes damage equal to the building hex's current CF divided by 10 (rounded up). Check to see if there is an underground floor, and if there is (if the building has sustained enough damage to collapse), the fall will occur first before the building collapses.
+If the building hex is not destroyed (or there is an underground level), the 'Mech's skid ends and it remains in the building hex.
+
+If a building hex is destroyed, there is no subterranean level, and the skidding 'Mech still has hexes left to skid, look at the MP cost column on the building modifier table and subtract the number of MP for the type of building hex destroyed from the remaining skidding hexes. After deducting, if there are still hexes left to skid, continue skidding.
+For example, if a 'Mech skids into a medium building hex, destroys that building hex, and still has 4 hexes left to skid, the 'Mech subtracts 2 MP (see the MP cost column on the Building Hex table), leaving 2 hexes left for the 'Mech to skid. If the building hex is not destroyed, or if subtracting the MP cost from the building type leaves 0 hexes remaining to skid, at that point the skidding ends and the skidding 'Mech remains in that building hex.
+Level: If the level of the hex it enters is one or more levels higher than the hex the skidding player is currently in, the skidding 'Mech automatically crashes into the hex and comes to a stop. The 'Mech takes 1 point of damage for every 20 tons of its weight, rounded up (use the front/back column to apply damage; hits always occur from the front).
+Collision with mech
+As with collisions with stationary objects, tumbling damage (if any) and skidding damage due to the number of hexes traveled before collision are applied and must be resolved before resolving collisions with 'Mechs.
+A skidding 'Mech must successfully perform a charge attack (i.e., an unintentional charge) against a 'Mech in the skidding path. Apply +3 modifier to unexpected charges; no modifier due to difference in maneuvering skill between attacker and target.
+If the surprise charge is successful and the target does not evade (see below), the skidding 'Mech deals the same damage as a normal charge (see BMM, p. 35). Damage calculations use the distance the 'Mech traveled before skidding. Damage to the target 'Mech is rolled on the Kick Areas table (unless the target is prone, in which case use the appropriate column on the Hit Areas table; see BMM, page 33). This resolves instantly and, unlike a standard charge, can affect 'Mechs that have not yet moved.
+After the collision is resolved, if the target 'Mech is destroyed, continue skidding. Otherwise, the target 'Mech is pushed into a hex adjacent to the direction in which the attacker skidded (see BMM, page 55), the attacker advances to the target hex, and the skid ends. If the unexpected charge fails, the skidding 'Mech will continue skidding, passing through the target Mech instead of hitting it.
+If you continue to skid after a collision, the resulting additional skid damage is applied after all collision damage.
+Note that skidding is one of the few instances in which a player can enter and exit an enemy hex in the same movement phase.
+Collision Avoidance: A 'Mech that has not yet moved during its current movement phase can attempt to evade a successful unintentional charge against itself.
+Before the skidding 'Mech enters the target's hex, the target 'Mech must make a Maneuvering skill roll. If successful, the target can move immediately (but cannot move again during this movement phase). On a failure, the target remains in that hex (this failure does not cause a fall).
+Objectives inside the building
+If a 'Mech charges a target inside a building, that building absorbs damage normally (see "Attacking 'Mechs Inside a Building" on page 71). Entering a building hex requires a normal damage avoidance PSR and adds a +3 target number modifier in addition to the building modifier (see ``Moving into a Building'' on page 67).
+Search for "side skidding" in Wiki
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+Anastasius Focht
+Grayson Carlyle
+free lasalhug republic
+Crusader
+Theodore Kurita
+phoenix hawk
+Hunchback
+wolverine
+marauder
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+Anastasius Focht
+Grayson Carlyle
+free lasalhug republic
+Crusader
+Theodore Kurita
+phoenix hawk
+Hunchback
+wolverine
+marauder
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Mahjong Fight Girl Unofficial Wiki
+VCRSTORY summary wiki
+Eiketsu Taisen Wiki
+Cookie☆Explanation Wiki
+Medarot Dictionary@wiki
+NEWTOWN summary wiki
+Rockman Exe Summary @ Wiki
+Pokemon Works Narikiri Wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+SD Gundam G Generation Genesis Strategy Wiki
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

@@ -1,0 +1,603 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p37_20261218.html
+Title: カオス・キャンペーン：継承権戦争
+Source URL: https://w.atwiki.jp/battletech/pages/37.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (9642 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/37.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p37_20261218.html
+TITLE: Chaos Campaign: War of Succession
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+Chaos Campaign: War of Succession
+Battletech Japanese Rules @ Wiki
+Chaos Campaign: War of Succession
+Last updated: October 15, 2023 17:32
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+Introduction
+What do you need?
+Scenario VS Chaos Campaign
+How to use this module
+Military funds point system
+Planetary Invasion Mini Campaign
+planetary environment
+Campaign special rules
+Mech airdrop
+Battlefield support (minefield)
+flowchart
+Introduction
+A competent commander can win a battle, but only true leaders with skill, courage, and vision can win wars. Do you have what it takes to turn the tide of the Succession Wars and make your mark on history?
+Based on Battletech: Beginner Box and Battletech: A Game of Armored Combat, Chaos Campaign: War of Succession provides rules for selecting troops and embarking on planetary invasion mini-campaigns, as well as tools for creating your own campaigns.
+The scenarios included in these two boxed sets were intended to be one-off battles that did not affect subsequent encounters. This module introduces you to playing a Chaos campaign, with influences between individual missions, motivating you to pursue specific objectives while conserving your troops, and providing ways to improve your strength as you progress.
+Note: Important terms are in bold the first time they are used. In addition, exceptionally important parts of the text may be bolded for easier reference.
+What do you need?
+This rule assumes that the player owns Battletech: A Game of Armored Combat (CAT3500D). It also uses materials from ``Beginner Box'' (CAT35020), ``Map Pack: Plains'' (CAT35150), and ``Record Sheet: Succession War'' (E-CAT35RS220), but this module can be used without these products. However, each is a reasonable complement to the BattleTech: A Game of Armored Combat box set, and is a recommended first purchase to get into the BattleTech experience.
+The module concludes with guidance for using other rulebooks and sourcebooks that introduce new unit types, eras to play, and additional tracks.
+Scenario VS Chaos Campaign
+The Beginner Box and Battletech: A Game of Armored Combat include scenarios. These are ready-made set pieces with attackers, defenders, map sheets, and objectives fully detailed. All players need to do is gather the necessary materials, set up according to the instructions, and start playing.
+However, Battletech games can be played out in a variety of ways on the table. The Chaos Campaign System embraces such flexibility and allows players to be the masters of the game. Choose a map, choose your army, and decide which battles to wage: you become the commander of the battlefield, so to speak.
+By doing so, you can enjoy Battletech on a whole new level.
+How to use this module
+Playing a Chaos Campaign involves managing each battle as a track. Players build a campaign by playing through a series of tracks, and the success or failure of a track's objectives affects the availability of subsequent tracks. Each track provides a general framework to help game masters and players create attacking and defensive forces, and add battlefield environments and objectives.
+Players choose the direction of their campaigns using the Warchest Point System. Warfare Points (WP) allow players to repair damaged units, upgrade 'Mechs and pilots, and most importantly, gain access to the next track to continue the campaign. The military funding system will be explained in detail below.
+Terminology: The following terms are used in this rule:
+Unit: When the term unit is used, it refers to a single game piece, a BattleMech.
+Forces: The term force refers to the total number of units available to a given side.
+OpFor: The opponent's force (OpFor) plays against the player's force.
+Game Master: A Chaos Campaign assumes a single Game Master (GM) and a group of players consisting of one or more individuals.
+It is the GM's job to look over the next track selected by the player, set the OpFor, provide limited information to the player at the start of the track, and use that to guide the player in choosing their troops. The GM controls OpFor during the track and performs all movements and attacks against the players. The GM must pay the truck cost for each truck, and collect and spend war chest points just like the players. As such, it is impossible to play a Chaos campaign with just one player. Some groups may want to rotate the role of GM between different players on a track-by-track basis. Also, if the OpFor consists of a large number of units, one or more players may need to assist the GM during the game.
+
+Player vs. Player: With some tweaks, you can even have two players' troops fight trucks without the GM. In that case, one group would be the attacker and the other would be the defender, but both groups would each have to pay the full truck cost using this method. Despite the lack of a GM, one player still needs to see the next track completely, decide what each player knows, and trigger events such as minefields as needed during gameplay. Individuals in this role should not have overall command of their side if possible, and this role should alternate between sides on a track-by-track basis. One way to ensure a fair game is for players in this role to not participate in force selection. After each side has shared what information it knows, other players can select forces without input from individuals who have already read the track in its entirety.
+Military funds point system
+See link above
+Planetary Invasion Mini Campaign
+The campaign focuses on a planetary invasion campaign in which players attempt to seize control of each other's planets. Conquering a planet is accomplished through a series of battles, the outcome of which changes depending on the outcome of each battle. As the campaign drags on, attrition becomes a key factor in determining victory and defeat, so players must carefully consider the number of units they send into each battle.
+The strength of each truck must match in tonnage, but the strength of the defender cannot exceed the strength of the attacker.
+planetary environment
+Campaign special rules
+Mech airdrop
+Battlefield support (minefield)
+flowchart
+A campaign flowchart helps explain the progression of a campaign based on wins and losses for each track. If the attacker wins, the next track to be played is indicated by a red arrow marked "A". If the defender wins, the next track to be played is indicated by a blue arrow marked "D". This is also written in the "Next Track" section of each track's description.
+Meeting Engagement
+Breakthrough
+Assault
+Counterattack Counterattack
+Pursuit
+Defense
+Wiki search for "Chaos Campaign: War of Succession"
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

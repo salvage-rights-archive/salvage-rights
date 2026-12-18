@@ -1,0 +1,117 @@
+SOURCE: https://www.mediafire.com/file/1fe3a0o78670wjb/Panfleto_Alpha_Strike_-Regras%252BTabela%252Btrena.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_panfleto_alpha_strike_regras_252btabela_252btrena_20261218.pdf
+TITLE: Panfleto_Alpha_Strike_-Regras%252BTabela%252Btrena.pdf
+
+Leitura de Ficha (Cart�o de Combate)                            Sobreaquecimento                                     Tradu��o de Erivaldo Fernandes e Erik Israel Salcedo Silva .
+                                                                    Muitos `mechs tem um valor de Sobreaquecimento
+       Tipo de unidade. C�digo que define tipo de mech.             (OV) na sua carta. Este numero reflete o fato de muitos
+                                                                    `mechs dispararem apenas em modo seguro. Um piloto
+         Tamanho de unidade. (cada numero representa uma            pode for�ar sua maquina aos limites para causar dano
+categoria. Por exemplo 2 � m�dio.)                                  extra, no entanto isso o sobreaquecer� ,interferindo nos
+                                                                    sistemas de armas.
+            "Target Moviment Mod" Modificador de velocidade         Usando o Valor de Sobreaquecimento
+de movimento, este valor � o que define o numero alvo de            O jogador deve anunciar o sobreaquecimento antes do
+ataque para acertar um mech.                                        ataque ser feito. Uma unidade pode usar de 0 pontos
+                                                                    ao valor m�ximo descrito no Sobreaquecimento (valor
+           Movimento, define quantas polegadas o mech pode          depois das letras OV). No caso de um ataque bem
+se mover em seu turno. O numero seguido representa                  sucedido, causa dano extra em curta e media distancia
+quantas polegadas o mech pode se mover. Por exemplo: 6"             igual aos pontos de sobreaquecimento usados. Para
+                                                                    cada ponto usado, um ponto de aquecimento �
+            Quando um "J esta atr�s do numero ou h� um              acrescentado na escala de calor, se a unidade estiver na
+numero com j abaixo do movimento, isto indica que a                 �gua, reduza a escala de calor em 1.
+unidade pode realizar a a��o de movimento salto.                    Marcando o Calor.
+                                                                    As caixas numeradas e com a letra "S" a direita do
+                  Define se o alvo esta a Curta, m�dia ou Longa     Sobreaquecimento (OV) representam a escala de calor
+distancia do atirador, cada distancia tem um modificador            da unidade. O valor marcado no sobreaquecimento �
+de dificuldade de tiro diferente, valor em par�nteses.              acrescentado aos ataques e subtra�do do total de
+(S= Curto / M= M�dio / L=Longo.)                                    polegadas do movimento da unidade. Lembre-se todos
+                                                                    os efeitos somente s�o considerados na Fase Final,
+           Cada distancia tem um valor de dano, o numero em         portanto qualquer penalidade s� ser� aplicada no turno
+baixo da distancia, ao acertar o tiro, aplique este valor.          seguinte.
+                                                                    Desligamento
+      "Over heat" este valor define que o mech pode gastar          O m�ximo de n�vel de calor na escala � 4, representado
+um valor igual ao seu OV para aumentar o seu dano atual             na ficha com a letra "S", uma unidade com este n�vel
+em +1. somando o valor a sua escala de calor.                       na escala de calor n�o poder� se mover ou atacar no
+                                                                    turno seguinte. Ela ser� Desligada subitamente,
+                  A escala de calor vai de 1 at� 4. cada vez que o  ataques contra uma unidade desligada, recebem um
+calor aumenta, o valor � somando a dificuldade de Acerto            modificador de -4 e ignora qualquer modificador de
+nos tiros do Mech. ( Somar 4 pontos de calor, desliga o mech.)      movimento. (TMM do alvo)
+                                                                    Resfriamento
+   Armadura, todo dano � subtra�do deste valor.                     Os n�veis de calor somente diminuir�o nos seguintes
+                                                                    casos:
+    Estrutura, ao fim do valor de Armadura, o dano passa a          *Uma unidade que iniciar e terminar um turno
+ser subtra�do deste valor.                                          desligada, na Fase Final diminui seu n�vel de calor
+                                                                    para 0.(ZERO)
+        Valor de Pilotagem da unidade.                              *Uma unidade que n�o fizer nenhum ataque com
+                                                                    armas reduz seu n�vel de calor para 0.
+
+                                                                     Battletech � uma marca da editora Catalyt Game Labs,
+                                                                     com todos os direitos reservados. Esta � uma tradu��o
+                                                                     n�o oficial de Erivaldo Fernandes e
+                                                                     Erik Israel Salcedo Silva Para uso
+                                                                     pessoal e n�o comercial.
+
+
+ Fase de Iniciativa                               Os 3 tipos de movimento padr�o s�o:                            Passo3: Verificando alcance
+Cada jogador joga 2d6, o maior resultado ganha    Ficar parado.                                                  Para verificar a alcance simplesmente verifique o valor em
+a iniciativa daquele turno. Devido ao movimento                                                                  polegadas na r�gua ou a quantidade de polegadas indicada
+e combate ser considerado simult�neo, o mech      N�o mover ajusta seu ataque em -1. (facilita ser               na ficha.
+ganhador da iniciativa executa o movimento e o    acertado tamb�m em -1.)                                        Passo4: Determinando valor de ataque
+ataque depois do jogador com a iniciativa mais                                                                   O valor de ataque vai depender da soma:
+baixa, isso reflete o conhecimento da situa��o    Mover no solo.
+t�tica.                                                                                                             Pilotagem (Skill) + Mod. distancia+ o TMM do alvo + Vari�veis.
+                                                  Mover seu mech no solo n�o afeta seu ataque, mas
+Fase de Movimento                                 dependendo de sua velocidade (TMM), isso afeta a               Verifique a tabela para conferir os modificadores.
+O jogador com a menos iniciativa move uma de      capacidade de ser acertado.( Soma o valor de TMM               Passo5: Jogando para atacar
+suas unidades primeiro e vai se alternando com o  no calculo.)                                                   Depois de verificado o passo anterior e determinado o
+jogador com a iniciativa maior, o jogador com a                                                                  numero de acerto, jogue 2d6, se o resultado for igual ou
+iniciativa maior dever� mover a ultima unidade.   Saltar.                                                        superior ao numero alvo, o ataque foi um sucesso, caso
+                                                                                                                 contrario ser� uma falha. Um valor de 12 no resultado de 2
+Fase de Combate                                   Mover seu mech com salto s� � poss�vel se em sua               dados sempre � considerado um acerto.
+Da mesma forma o jogador com a menor              ficha tiver marcado um `J no cart�o. O valor de                Passo6: Determinando e aplicando dano
+iniciativa ataca primeiro, mas n�o � mais         salto esta marcado com o J, saltar ignora todos os             A quantidade de dano aplicado varia de acordo com o alcance
+necess�rio alternar, pode atacar com todas as     obst�culos, ap�s o salto o mech pode se posicionar de          do ataque, na ficha das unidades � poss�vel verificar o dano
+unidades, seguido depois do jogador com a         frente para qualquer lado, saltar dificulta seu a              total que uma unidade causa de acordo com a distancia.
+maior iniciativa. Todos os ataques e danos s�o    taque com um modificador de +2 na rolagem. Saltar              Ataques que acertem o arco traseiro de uma unidade sempre
+resolvidos, mas penalidades e consequ�ncias dos   afeta a capacidade de ser acertado em TMM+1.                   causam +1 de dano a mais no total.
+danos deste turno, somente ser�o aplicados na                                                                    Passo7: Jogar para determinar cr�ticos (se aplic�vel)
+Fase Final, portanto unidades que poderiam,       Face (Fronte)                          Fronte                  Sempre que o dano � suficiente para danificar a estrutura
+neste turno, ser consideradas destru�das ainda    Depois de executado o movimento a                              interna de um mech ou veiculo, jogue 2d6 e consulte a tabela
+poder�o atacar normalmente.                       unidade pode mudar sua face pra                                de critico. Caso o critico seja aplicado, marque o efeito rolado
+                                                  dire��o que desejar, isto define para                          na ficha e ele estar� ativo no pr�ximo turno.
+Fase Final                                        qual lado estar� seu arco de tiro.
+Agora aplique todos os redutores e retire os                                                                                                                                          ____________________________________
+marcadores de a��o, retire tamb�m os Mechs        Resolvendo Ataques                     Costas
+destru�dos do campo. Ap�s esta fase reinicie
+a sequencia pela fase de iniciativa.              A sequencia para resolver um ataque � a seguinte:
+
+       A seguir detalhamento das regras:          Passo1: Verificando LDT (Linha de Tiro)                              Exemplo de Calculo:
+                                                  Para verificar a Linha de Tiro simplesmente trace uma          Um Chameleon salta e atira em um Atlas, que est�
+                                                  linha reta entre a unidade atacante e a unidade alvo. Se       a distancia m�dia. O Atlas parado detr�s de um
+                                                  menos de um ter�o de uma unidade estiver vis�vel a linha de    escombro e atirara em resposta.
+                                                  tiro se considera bloqueada, se mais de 6" de floresta
+                                                  estiverem se interpondo, tamb�m ser� considerada como               Charmeleon (PV24) / Atlas (PV19)
+                                                  bloqueada, unidades adjacentes sempre ser�o consideradas
+                                                  com LDT v�lida uma para a outra, mechs em n�vel 1 de �gua      Skill 4 (Base fixa para ambos.)
+                                                  ser�o considerados em cobertura parcial, mechs em n�vel 2
+                                                  de �gua ser�o considerado totalmente submersos (portanto       Movimento Salto +2 / ficar parado -1
+                                                  LDT bloqueada). No caso de usando obst�culos, eleva��es de
+                                                  valor 1 entre o alvo e o atacante fornecem cobertura parcial,  TMM  Atlas 1 / Chameleon 2 (+1salto)
+                                                  eleva��es de 2 ou maiores bloqueiam totalmente a LDT.
+                                                  Passo2: Verificando arco                                       Terreno +2 Cobertura / +2 Cobertura
+                                                  Verifique a linha frontal para saber se o mech pode disparar
+                                                  ou n�o de acordo com o tipo de medi��o do jogo (r�gua ou       Dist�ncia M (+2) dano 1. / M (+2) dano 2.
+                                                  trena).
+                                                                                                                 Numero alvo: NA 11 / NA 10
+
+                                                                                                                 O Chameleon pode acertar o tiro, rolando 11 ou
+                                                                                                                 mais, e causar� 1 ponto de dano, j� o Atlas acerta
+                                                                                                                 com 10 ou mais e causa 2 pontos de dano.
+
+* Medida em polegadas. Com uma r�gua calcule como 2,5 cm para cada 1" (polegada).
+
+
+
+
+Trena para montar. Imprimir em A4 para ficar na escala de tamanho correto.

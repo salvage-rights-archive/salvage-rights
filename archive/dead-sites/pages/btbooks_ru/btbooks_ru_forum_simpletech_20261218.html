@@ -1,0 +1,1593 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Упрощённые правила настольного Battletech</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '20';
+	var base_url = './viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=en&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header2.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="0b5250bc3d673092bbf0c1f5d0e83597" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Бешеные кубики</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Просмотр медалей">Medals</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Упрощённые правила настольного Battletech</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Форум для всех любителей &quot;настола&quot;. Милости просим, как опытных меховодов, так и начинающих. Рады всем!!!<br /></div>
+	<p>
+			<strong>Модераторы:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=1158&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Torx</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=0b5250bc3d673092bbf0c1f5d0e83597">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="6316" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="0b5250bc3d673092bbf0c1f5d0e83597" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			Сообщений: 35
+			 &bull; <a href="#" onclick="jumpto(); return false;" title="Перейти на страницу…">Страница <strong>1</strong> из <strong>2</strong></a> &bull; <span><strong>1</strong><span class="page-sep">, </span><a href="./viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597&amp;start=20">2</a></span>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p132332" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132332&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p132332">Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132332&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132332"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a></strong> &raquo; 30 июн 2015, 01:05 </p>
+
+			
+
+			<div class="content">Всем привет  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br />Как и многие, с вселенной Battletech познакомился в 90е, посредством известной серии книг.<br />Упоминание на последних страницах существования настольного варианта битвы Боевых Роботов (мехов) не слабо интриговало. Но в те времена не было никакой возможности узнать больше об этом, однако с появлением интернета ограничения спали.<br /><br />Серьёзно заинтересовался настолом по вселенной примерно 3 года назад. За это время выкачал и перечитал все доступные рулбуки (в основном на английском), а так же обзавёлся свежими изданиями карт от Каталистов, и не маленькой свинцовой армией (включающей помимо мехов так же танки, пехоту, элементалов и аэрокосмические истребители).<br />Угрозами, мольбами и шантажом удалось заставить пару знакомых сыграть несколько партий. И хотя экзотичность правил вызывала у них некоторый интерес, в целом происходящее на поле показалось им довольно нудным.<br /><br />В каком-то смысле я с ними согласен, т.к. игра определённо перегружена. Подобная скрупулезность описания процесса уничтожения юнита больше подходит к формату дуэли 1на1, чем для розыгрыша интересной тактической битвы.<br />Регулярно возникали идеи, призванные ускорить процесс боя. Но даже использование всех вспомогательных приблуд придуманных сообществом за 30 лет не могло избавить от обилия «roll2d6» и бюрократической возни с рекордшитами.<br />Спасение виделось в глобальном упрощении правил, но с сохранением всех основных фишек Баттлетеха.<br /><br />Такой вариант вскоре появился, и назвался Alpha Strike. Однако, на мой взгляд, игра в этом формате потеряла слишком много. В частности менеджмент вооружения и нагрева. Да и битвы в поле это всё-таки ближе к Вахе, для Баттлетеха гексы роднее.<br />Сохранялась потребность в промежуточном варианте правил - что бы проще, чем Total Warfare, но комплекснее, чем в Alpha Strike.<br /><br />Итогом тщательных измышлений стал <span style="font-weight: bold">SimpleTech</span> - система упрощённого расчета сражений мехов, с сохранением их индивидуальных конфигураций.<br /><br />Бой в <span style="font-weight: bold">SimpleTech</span> ведётся на одной гексовой карте, и только мехами. В здания вламываться нельзя (но можно их уничтожать). Поджоги делать нельзя. Используются только технологии первого уровня (Level 1, по старой классификации). <br />Фазы игры соответствуют оригинальным. Мехи могут поворачивать торсы и ложится на землю. Все оригинальные модификаторы за передвижения остаются прежними.<br />Основа системы - это упрощённый Record Sheet: <br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i58.tinypic.com/2isxlxg.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />Значения:<br /><br /><span style="font-weight: bold">Battlemech</span> – Название меха, его модель, и доступные MP в режимах ходьбы/бега/прыжка. Показатели соответствуют оригинальным.<br /><span style="font-weight: bold">Pilot</span> – Имя пилота, его Skill, и броня кокпита. Skill это усреднённое значение меткости и пилотирования, как в Alpha Strike.<br /><span style="font-weight: bold">Weapon/Ammo</span> – Системы вооружения, боеприпасы, и доступные арки стрельбы. Каждый вид вооружения, включая оружие ближнего боя, прописывается отдельно, как и каждая тонна боеприпасов.<br /><span style="font-weight: bold">Size</span> – Число обозначающее размер меха: 1 – лёгкий, 2 – средний, 3 – тяжёлый, 4 – штурмовой.<br /><span style="font-weight: bold">H.Sinks</span> – Число обозначающее мощность охлаждения. Оригинальная мощность делится на 2,5 с округлением вверх.<br /><span style="font-weight: bold">Armor/Inner Structure</span> – Совокупное количество пунктов брони и внутренней структуры. Оригинальное количество пунктов брони делится на 10 с округлением вверх. То же и для внутренней структуры.<br /><span style="font-weight: bold">Crits</span> – Обозначение критических попаданий в Двигатель, Сенсоры, Ходовую часть.<br /><span style="font-weight: bold">Heat</span> – Текущий нагрев меха.<br /><br />Пример заполнения:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i58.tinypic.com/29w4jk0.gif" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />	<span style="font-weight: bold"><span style="font-style: italic">Падения и бросок на устойчивость.</span></span><br /><br />После тарана, после DFA, при получении сильных единовременных повреждений, и при входе на на водный гекс, неровный гекс или гекс с руинами пилот должен делать бросок на устойчивость 2d6, что бы избежать падения.<br /><br />После пропущенной атаки тараном нужно выбросить больше чем 2+Skill +число класса атаковавшего меха. После сделанной атаки тараном нужно выбросить больше чем 2+Skill +число класса собственного меха.<br />После пропущенной DFA нужно выбросить больше чем 4+Skill +число класса атаковавшего меха. После удачной атаки DFA нужно выбросить больше чем 4+Skill +число класса собственного меха. После неудачной атаки DFA следует автоматическое падение.<br />После получения в одной атаке повреждений на 5+ пунктов нужно выбросить больше чем 2+Skill.<br />При входе на водный, неровный, или гекс с руинами нужно выбросить больше чем 2+Skill<br /><br />Если бросок неудачный, то мех падает и остаётся в лежачем положении весь текущий и следующий ход. Мех встаёт автоматически, но тратит на это 2MP. Лежачий мех получает в полтора раза больше повреждений от атак. Модификаторы при атаке по лежачему меху соответствуют оригинальным.<br />За падение мех получает повреждения равные числу своего класса +1 за каждый уровень высоты. Если мех упал на водный гекс, то он получает +1 повреждений за каждые два уровня глубины.<br />После падения, как и в оригинале, нужно бросить 1d6 что бы определить положение меха на земле. Также необходимо дополнительно бросить 2d6 что бы определить вероятность критического повреждения.<br /><br />Правила ведения огня из лежачего положения соответствуют оригинальным.<br /><br />	<span style="font-style: italic"><span style="font-weight: bold">Критические повреждения.</span></span><br /><br />Бросок на вероятность критических повреждений:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i59.tinypic.com/2n07siq.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />Таблица критических повреждений:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i62.tinypic.com/25je7tt.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br /><span style="font-weight: bold">Cockpit</span> – пилот погибает.<br /><span style="font-weight: bold">Ammo</span> – уничтожается одна тонна боеприпасов, на выбор атакуемого. Внутренней структуре наноситься столько повреждений, сколько было в уничтоженной тонне боеприпасов.<br /><span style="font-weight: bold">Weapon</span> – уничтожается одно оружие, на выбор атакуемого.<br /><span style="font-weight: bold">Heat Sink</span> – эффективность охлаждения меха снижается на 1.<br /><span style="font-weight: bold">Jump Jet</span> – количество Jumping Points меха снижается на 1.<br /><br />Бросок на вероятность критического попадания делается либо в случае повреждения внутренней структуры, либо в случае выпадения 12 при броске на попадание, либо в случае стрельбы по неподвижной цели, либо после падения меха.<br /><br />	<span style="font-style: italic"><span style="font-weight: bold">Нагрев и охлаждение.</span></span><br /><br />За перемещение шагом и вставание нагрева нет. За перемещение бегом нагрев 1 пункт. За прыжок на любое расстояние нагрев 2 пункта. Стоя в воде глубиной 1, мех получает один пункт дополнительного охлаждения. Стоя в воде глубиной 2 и больше, мех получает два пункта дополнительного охлаждения.<br /><br />Шкала нагрева сокращается до десяти пунктов, с четырьмя зонами:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i62.tinypic.com/x28p79.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />Таблица результатов нагрева:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i62.tinypic.com/f3u9ah.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /> 	 <br />При подрыве боеприпасов из-за высокой температуры, действуют те же правила, что и во время критического попадания в боекомплект.<br />Если реактор глохнет, то мех становится неподвижной мишенью до следующей Heat-фазы.  <br /><br />	<span style="font-style: italic"><span style="font-weight: bold">Вооружение.</span></span><br /><br />Огонь ведётся поочерёдно каждым видом, как в стандартных правилах. <br /><br />У меха сохраняются оригинальные арки стрельбы. Рядом с каждым видом оружия необходимо указать его сектор обстрела: торс или ноги – центральная арка (C), руки – левая или правая арки (R) или (L), спина – задняя арка (Rear). Оружие в спине можно использовать только в задней арке. Оружие в руках можно использовать как в боковых арках, так и в центральной. Оружие в торсе или ногах можно использовать только в центральной арке. <br /><br />Существует три дистанции для атаки: 1-5 гексов – ближняя, 6-10 гексов – средняя, 11-15 гексов – дальняя. Каждое оружие наносит повреждения на определённой дистанции. При атаке в средней дистанции добавляется модификатор +1 для броска на попадание. При атаке в дальней дистанции модификатор будет +2.<br /><br />Огнемёт и пулемёт наносят повреждения 1 только внутренней структуре. Но могут использоваться для попытки нанести критическое попадание по бронированной цели. Кроме того, огнемёт дополнительно повышает нагрев атакуемого меха на 1.<br /><br />Повреждения нанесённые меху из его задней арки усиливается в полтора раза (повреждения от каждого попадания умножаются на 1,5 с округлением вверх).<br /><br />Как и в оригинальных правилах, LRM могут атаковать не напрямую, а используя споттера.<br /><br />Правила стрельбы по множественным целям, неподвижным целям и лежачим целям соответствуют оригинальным.<br /><br />Таблица нагрева, урона и боеприпасов:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://i59.tinypic.com/28rfj1d.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />	<span style="font-style: italic"><span style="font-weight: bold">Физическая атака.</span></span><br /><br />Физическая атака может использоваться только вместо оружейной. Физическая атака не греет мех (за исключением нагрева от движения). Физическая атака в SimpleTech является аналогом Frenzy у Прото-Мехов.<br /><br />Есть три типа физической атаки: стандартная, таран, и DFA.<br />Урон от стандартной атаки равен числу класса меха. Никаких дополнительных модификаторов для броска на попадание не требуется. Секира увеличивает урон от обычной физической атаки на 2. Секира может быть уничтожена в случае критического попадания в Оружие. <br />Урон от тарана равен числу класса меха + 1 за каждые два пройденных гекса. Дополнительный модификатор для атаки это разница между Skill атакующего и  Skill атакуемого. При этом атакующий мех получает повреждения равные числу класса атакуемого меха. В случае попадания атакуемый мех смещается на один гекс в направлении противоположенном атаке и должен сделать бросок на устойчивость, а атакующий мех занимает его место и так же должен сделать бросок на устойчивость. Если этот гекс ниже уровнем, то атакованный мех получает дополнительный модификатор +2 к броску на устойчивость. Если гекс выше на два и более уровней, то мех смещается в любом другом направлении. Если смещаться некуда, то атакуемый остаётся на своём месте, а атаковавший становится перед ним. В случае промаха, атакующий мех смещается в сторону от гекса атакуемого, и не должен делать броска на устойчивость.<br />Урон от DFA равен числу класса меха умноженному на 3. Дополнительный модификатор для атаки это разница между Skill атакующего и  Skill атакуемого. Смещение мехов происходит по тем же правилам, как и при таране. Так же, в случае попадания атаковавший мех получает повреждения равные своему числу класса меха разделённому на 2 (с округлением вверх), а в случае промаха получает повреждения равные своему числу класса меха умноженному на 3, не считая урона от возможного падения.<br /><br />Прервать физические атаки можно так же, как и в оригинальных правилах.<br /><br /><br /><span style="font-style: italic"><span style="font-weight: bold">Итог.</span></span><br /><br />Буду рад любым отзывам опытных стратегов  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br />На мой же взгляд, длительность игры сокращается примерно вдвое, приближая BattleTech к стандартам таких игр как Ваха или Икс Винг. Да и в отличие от Альфа Страйка здесь в миниатюре чувствуется больше жизни и больше Баттлетеха.<br /><br />P.S.<br />В прикреплённом файле, помимо вышеприведённого текста, можно найти так же правила небольшого дополнения &quot;Специализации и приказы&quot;  <img src="./images/smilies/ico_redface.gif" alt=":oops:" title="Embarassed" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			
+				<dl class="attachbox">
+					<dt>Вложения</dt>
+					
+						<dd>
+		<dl class="file">
+			<dt><img src="./styles/prosilver/imageset/icon_topic_attach.gif" width="7" height="10" alt="" title="" /> <a class="postlink" href="./download/file.php?id=529&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Record Sheet.rar</a></dt>
+			<dd><em>Шаблон RS в Экселе</em></dd>
+			<dd>(11.78 КБ) Скачиваний: 312</dd>
+		</dl>
+		</dd>
+					
+						<dd>
+		<dl class="file">
+			<dt><img src="./styles/prosilver/imageset/icon_topic_attach.gif" width="7" height="10" alt="" title="" /> <a class="postlink" href="./download/file.php?id=528&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Record Sheets.rar</a></dt>
+			<dd><em>А4 на четыре пустых РекордШита</em></dd>
+			<dd>(17.43 КБ) Скачиваний: 288</dd>
+		</dl>
+		</dd>
+					
+						<dd>
+		<dl class="file">
+			<dt><img src="./styles/prosilver/imageset/icon_topic_attach.gif" width="7" height="10" alt="" title="" /> <a class="postlink" href="./download/file.php?id=527&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Упрощённые правила настольного Battletech Ver.3.rar</a></dt>
+			<dd><em>Правила в Ворде</em></dd>
+			<dd>(47.65 КБ) Скачиваний: 321</dd>
+		</dl>
+		</dd>
+					
+				</dl>
+			
+				<div class="notice">Последний раз редактировалось <a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a> 28 сен 2015, 19:40, всего редактировалось 2 раз(а).
+					
+				</div>
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132332">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./images/avatars/gallery/Clans/WOLVER.gif" width="80" height="78" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Новичок</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6</dd><dd><strong>Зарегистрирован:</strong> 29 июн 2015, 23:48</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> 0 time</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2258&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">2</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132337" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132337&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132337">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132337&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132337"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">ВадБус</a></strong> &raquo; 30 июн 2015, 09:21 </p>
+
+			
+
+			<div class="content">Ой, ладно, чего там упрощать, всё и так просто.<br /><br />Для любителей простоты и скорости есть Megamek.<br />Некоторые умудрялись играть с его помощью вообще не читая книги правил, им показали как - и они играли.<br />Куда же ещё проще то.</div>
+
+			<div id="sig132337" class="signature">&quot;...Какой камешек не подними - непременно окажется, что у него тысяча граней, и из этой-то непростоты и сложна жизнь...&quot; М. Семенова<br /><br /><img src="http://s54.radikal.ru/i143/1112/32/df19c26cb3d3.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132337">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=326_1258654013.jpg" width="129" height="132" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">ВадБус</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 870</dd><dd><strong>Зарегистрирован:</strong> 31 июл 2009, 23:41</dd><dd><strong>Откуда:</strong> Воронеж</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=326&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">272</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=326&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">123</a> times</dd>
+		<dd><strong>Medals:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132340" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132340&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132340">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132340&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132340"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2199&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Nexrist</a></strong> &raquo; 30 июн 2015, 10:40 </p>
+
+			
+
+			<div class="content">Alpha Strike - это попытка опустить БТ до настольного Вархамера, со всеми вытекающими.<br /><br /> Проблема сложности и длительности конечно есть, но она как раз актуальна именно для смешанных боев с разнородными юнитами. Мехи на мехи - относительно просто и так. Тем паче если играть тока по первому техлевлу. Чего там еще упрощать то...<br /><br /> П.С.<br /> Кстати.<br /> Самое унылое это откидывание кучи кластерных попаданий.<br />  Кто как эту проблему решает?<br /> Речь идет именно о партии настола, а не игры на компе по сети.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132340">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2199&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Nexrist</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 964</dd><dd><strong>Зарегистрирован:</strong> 17 фев 2015, 15:56</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2199&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">45</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2199&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">71</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132341" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132341&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132341">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132341&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132341"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">acefalcon</a></strong> &raquo; 30 июн 2015, 10:44 </p>
+
+			
+
+			<div class="content">Что мне резко не нравится:<br />1. Отсутствие падений от физатак и урона<br />2. Уравнивание дальностей оружия<br />3. Дурацкие, идиотские, ничем не оправданные штрафы на стрельбу баллистикой и ракетами<br />4. Невозможность проводить и оружейную, и физатаку в один раунд</div>
+
+			<div id="sig132341" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132341">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">1764</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">3662</a> times</dd>
+		<dd><strong>Medals:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132342" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132342&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132342">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132342&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132342"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">ВадБус</a></strong> &raquo; 30 июн 2015, 11:01 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Nexrist писал(а):</cite> П.С.<br /> Кстати.<br /> Самое унылое это откидывание кучи кластерных попаданий.<br />  Кто как эту проблему решает?<br /> Речь идет именно о партии настола, а не игры на компе по сети.</div></blockquote><br /><br />&quot;Ведро кубов (тм)&quot; - самое то.<br />Покупаешь за сущие копейки пакетик кубов, например, для той же настольной вахи.<br />Там и для игры, и для каунтеров - для всего хватит. Они там ещё и разноцветные, чтоб не перепутать.</div>
+
+			<div id="sig132342" class="signature">&quot;...Какой камешек не подними - непременно окажется, что у него тысяча граней, и из этой-то непростоты и сложна жизнь...&quot; М. Семенова<br /><br /><img src="http://s54.radikal.ru/i143/1112/32/df19c26cb3d3.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132342">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=326_1258654013.jpg" width="129" height="132" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=326&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">ВадБус</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 870</dd><dd><strong>Зарегистрирован:</strong> 31 июл 2009, 23:41</dd><dd><strong>Откуда:</strong> Воронеж</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=326&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">272</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=326&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">123</a> times</dd>
+		<dd><strong>Medals:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132343" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132343&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132343">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132343&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132343"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=162&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Andos</a></strong> &raquo; 30 июн 2015, 13:46 </p>
+
+			
+
+			<div class="content">Падения надо проработать. Пронести 20 дамага и получить шанс свалить приближающийся или убегающий мех одна из ключевых фишек.<br /><br />В общем на мой первый взгляд консерватора всё равно перегружено и мало что поменялось. Если можно выучить это, то можно было выучить и TW intro rules.<br />Арки стрельбы не поменялись. Оружие сопоставимо с классикой, только поменяны дальности.<br /><br />После прочтения только несколько советов про ускорение TW: из кусочка про точность оружие видно что наибольшее занудство вызвало определение to hit. Ускорялкой в виде определения модификаторов и отмечания их цветным дайсом около сходившего меха вы пользовались? <br /><br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://s30.postimg.org/823rns0wh/Move_Dice_notes.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />К слову говоря для определенного веса физический урон так же можно ускорить, он обычно не меняется, кроме тарана, эти таблички надо просто раз просчитать, заламинировать и кинуть в папку с рекордшитами. А то и на обороте рекордшита прописать.<br /><br />Кластеров раз бросить легко при помощи этого. <br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://img.photobucket.com/albums/v290/Shiberude/BT%20Guild/Clusterbox.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div><br /><br />Минибаффы и специализации забавны.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132343">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=162&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=162_1285628248.jpg" width="96" height="96" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=162&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Andos</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 2735</dd><dd><strong>Зарегистрирован:</strong> 28 апр 2008, 18:46</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=162&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">618</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=162&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">274</a> times</dd>
+		<dd><strong>Medals:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/wyrm.gif" border="0" alt="Великое червие - 2010 (1)" title="Великое червие - 2010 (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132345" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132345&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132345">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132345&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132345"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2199&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Nexrist</a></strong> &raquo; 30 июн 2015, 14:14 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Andos писал(а):</cite><br />Кластеров раз бросить легко при помощи этого. <br /><img src="http://img.photobucket.com/albums/v290/Shiberude/BT%20Guild/Clusterbox.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /></div></blockquote><br /><br /> Какая ОРХИНЕТИТЕЛЬНЕЙШАЯ штуковина!!!   <img src="./images/smilies/ico_bowl.gif" alt=":bowl:" title="pray" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /> <img src="./images/smilies/ico_plus1.gif" alt="'+1'" title="+1" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132345">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2199&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Nexrist</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 964</dd><dd><strong>Зарегистрирован:</strong> 17 фев 2015, 15:56</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2199&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">45</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2199&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">71</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132346" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132346&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132346">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132346&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132346"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a></strong> &raquo; 30 июн 2015, 14:58 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>ВадБус писал(а):</cite>Ой, ладно, чего там упрощать, всё и так просто.<br /><br />Для любителей простоты и скорости есть Megamek.<br />Некоторые умудрялись играть с его помощью вообще не читая книги правил, им показали как - и они играли.<br />Куда же ещё проще то.</div></blockquote><br /><br />Миньки на гексах трушнее  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br /><blockquote><div><cite>Nexrist писал(а):</cite>Alpha Strike - это попытка опустить БТ до настольного Вархамера, со всеми вытекающими.<br /><br /> Проблема сложности и длительности конечно есть, но она как раз актуальна именно для смешанных боев с разнородными юнитами. Мехи на мехи - относительно просто и так. Тем паче если играть тока по первому техлевлу. Чего там еще упрощать то...<br /></div></blockquote><br /><br />Лэнс на лэнс на первом левеле при TW получается где то 3-5 часов, а здесь можно уложиться в 1,5-3<br /><br /><blockquote><div><cite>acefalcon писал(а):</cite>Что мне резко не нравится:<br />1. Отсутствие падений от физатак и урона<br />2. Уравнивание дальностей оружия<br />3. Дурацкие, идиотские, ничем не оправданные штрафы на стрельбу баллистикой и ракетами<br />4. Невозможность проводить и оружейную, и физатаку в один раунд</div></blockquote><br /><br />1. Броски на пилотирование в принципе одна из заноз оригинала. Хотелось вообще уйти от них. Оставил только автоматические падения с высоты. Кроме того в редакции SimpleTech, без валяния на земле, урон от падения являлся бы по сути просто бонусом к стандартному урону атакующего.<br />2. Так же считал это проблемой TW. Уж очень нудно было считать модификаторы и гексы для каждого вида оружия. Но в SimpleTech это упрощение смотрится лучше чем в AlphaStrike. Здесь сохраняется индивидуальность стволов (а значит и минек), а так же отчасти улучшается баланс (баффнут S.Laser, занерфен нагревом M.Laser, и т.д.)<br />3. Для баллистики это в первую очередь баланс, т.к. на первом уровне нагрев большая проблема, то энергетическому оружию был необходим небольшой бафф. Ракеты из-за плавающего дамага, и не слишком удобных зон поражения имели худшую эффективность и в оригинальных правилах. Ну и щепотка БТ-реализма - стрельба от бедра крупнокалиберными снарядами и запуск практически неуправляемых ракет априори затруднён  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />4. По сути, в SimpleTech физическая атака это оружие которое нельзя уничтожить, без нагрева, с бесконечным боезапасом, и потенциалом к кумулятивности урона. На мой взгляд это требует определённого ограничения. Иначе все нахватают секир и устроят средневековый беспредел  <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br /><blockquote><div><cite>Andos писал(а):</cite>Падения надо проработать. Пронести 20 дамага и получить шанс свалить приближающийся или убегающий мех одна из ключевых фишек.</div></blockquote><br /><br />Про падения отметил выше. Без броска на пилотирование они всё равно будут не слишком сбалансированы.<br />А так можно просто автоматически сваливать мех при нанесении ему единовременного дамага на 5+<br /><br />N.B.<br /><br />Как видно из цифр, броня мехов уменьшена в десять раз, а мощность оружия примерно в пять. Т.е. всё оружие усилено вдвое, по сравнению с оригиналом.<br /><br /><blockquote><div><cite>Andos писал(а):</cite>В общем на мой первый взгляд консерватора всё равно перегружено и мало что поменялось. Если можно выучить это, то можно было выучить и TW intro rules.<br />Арки стрельбы не поменялись. Оружие сопоставимо с классикой, только поменяны дальности.</div></blockquote><br /><br />Главное отличие: в TW, из-за огромного количества расчётов дальности/кластеров/локаций/критов больше играешь в Record Sheet, а в SimpleTech (название дурацкое, но лучше не придумал  <img src="./images/smilies/icon_confused.gif" alt=":?" title="Confused" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> ) больше играешь в миниатюры.<br /><br /><blockquote><div><cite>Andos писал(а):</cite>После прочтения только несколько советов про ускорение TW: из кусочка про точность оружие видно что наибольшее занудство вызвало определение to hit. Ускорялкой в виде определения модификаторов и отмечания их цветным дайсом около сходившего меха вы пользовались? <br /><br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://s30.postimg.org/823rns0wh/Move_Dice_notes.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div></div></blockquote><br /><br />Да, конечно. Кубики офигенный ускоритель оригинальных игр! <br />Первую игру играли без них, так пришлось дополнительно вести записи в блокноте  <img src="./images/smilies/ico_dash2.gif" alt=":dashboard:" title=":dashboard:" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />В SimpleTech кубики то же востребованы. И с общим упрощением, позволяют вычислять to hit за несколько секунд.<br /><br /><blockquote><div><cite>Andos писал(а):</cite>К слову говоря для определенного веса физический урон так же можно ускорить, он обычно не меняется, кроме тарана, эти таблички надо просто раз просчитать, заламинировать и кинуть в папку с рекордшитами. А то и на обороте рекордшита прописать.</div></blockquote><br /><br />Кстати, странно, что в TW урон от физической атаки (таран, или DFA) не уменьшается, если у меха, например, оторваны обе руки  <img src="./images/smilies/icon_rolleyes.gif" alt=":roll:" title="Rolling Eyes" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br /><blockquote><div><cite>Andos писал(а):</cite>Кластеров раз бросить легко при помощи этого. <br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="http://img.photobucket.com/albums/v290/Shiberude/BT%20Guild/Clusterbox.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div></div></blockquote><br /><br />Да такую штуку то же пользовали. Дико шумная  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132346">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./images/avatars/gallery/Clans/WOLVER.gif" width="80" height="78" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Новичок</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6</dd><dd><strong>Зарегистрирован:</strong> 29 июн 2015, 23:48</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> 0 time</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2258&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">2</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132347" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132347&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132347">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132347&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132347"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">acefalcon</a></strong> &raquo; 30 июн 2015, 15:15 </p>
+
+			
+
+			<div class="content"><blockquote class="uncited"><div>Миньки на гексах трушнее</div></blockquote><br />Партию &quot;Таллинн-Владивосток&quot; так сыграть сложновато)<br /><blockquote class="uncited"><div>Броски на пилотирование в принципе одна из заноз оригинала. Хотелось вообще уйти от них</div></blockquote><br />Точнее одна из наиболее интересных особенностей игры)))<br /><blockquote class="uncited"><div>Так же считал это проблемой TW. Уж очень нудно было считать модификаторы и гексы для каждого вида оружия</div></blockquote><br />Это если что основа всей БТ-тактики. Выйти на удобную для твоего оружия дистанцию, оставив противника на неудобной для него. Аэротех (в котором все оружие делится на четыре группы по дальности) в этом плане гораздо более скучен - проверено<br /><blockquote class="uncited"><div>Для баллистики это в первую очередь баланс, т.к. на первом уровне нагрев большая проблема, то энергетическому оружию был необходим небольшой бафф</div></blockquote><br />Мы про одну и ту же игру вообще говорим? бафать энергооружие в БТ? как правило бафф нужен баллистике)))<br /><blockquote class="uncited"><div>Ракеты из-за плавающего дамага, и не слишком удобных зон поражения имели худшую эффективность и в оригинальных правилах.</div></blockquote><br />Мы точно говорим про разную игру<br /><blockquote class="uncited"><div>По сути, в SimpleTech физическая атака это оружие которое нельзя уничтожить, без нагрева, с бесконечным боезапасом, и потенциалом к кумулятивности урона. На мой взгляд это требует определённого ограничения.</div></blockquote><br />Лечится ограничениями на физатаку при Motive critical. На ИС1 пинок - оружие победы)))<br /><blockquote class="uncited"><div>Как видно из цифр, броня мехов уменьшена в десять раз, а мощность оружия примерно в пять. Т.е. всё оружие усилено вдвое, по сравнению с оригиналом.</div></blockquote><br />Зачем? Фишка ИС1 - относительно слабое оружие против крепкой брони. Это на ИС2 и на клантехе можно убивать противника одним хорошим залпом)))<br /><br />З.Ы. Не надо ломать то, что и так неплохо работает. Если охота сделать скирмиш по Баттлтеху - надо слить в унитаз классические правила и написать новые с нуля (или взять от другой системы). Визкидс попытались это сделать с МВДА, и задумка-то была не самая плохая, но получилось в итоге не очень</div>
+
+			<div id="sig132347" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132347">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">1764</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">3662</a> times</dd>
+		<dd><strong>Medals:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132353" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132353&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132353">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132353&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132353"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=1446&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Lima Zulu</a></strong> &raquo; 30 июн 2015, 16:19 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Motormaster писал(а):</cite>Лэнс на лэнс на первом левеле при TW получается где то 3-5 часов, а здесь можно уложиться в 1,5-3...<br />...Главное отличие: в TW, из-за огромного количества расчётов дальности/кластеров/локаций/критов больше играешь в Record Sheet, а в SimpleTech (название дурацкое, но лучше не придумал  <img src="./images/smilies/icon_confused.gif" alt=":?" title="Confused" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> ) больше играешь в миниатюры.</div></blockquote><br />сириусли, стоит попробовать альфастрайк. В него и по гексам играть можно, если так труевее.</div>
+
+			<div id="sig132353" class="signature">Make war, not sense.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132353">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=1446&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Lima Zulu</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1254</dd><dd><strong>Зарегистрирован:</strong> 31 авг 2012, 12:05</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=1446&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">367</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=1446&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">604</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132358" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132358&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132358">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132358&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132358"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=500&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">evil_one</a></strong> &raquo; 30 июн 2015, 18:47 </p>
+
+			
+
+			<div class="content">&quot;А давайте из игры про мехи уберем мехи и попробуем в это сыграть&quot;.</div>
+
+			<div id="sig132358" class="signature">Russian Jade Falcon, Gyrfalcon Galaxy</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132358">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=500&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=500_1285080820.jpg" width="130" height="203" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=500&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">evil_one</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 889</dd><dd><strong>Зарегистрирован:</strong> 07 окт 2009, 20:35</dd><dd><strong>Откуда:</strong> Красноярск</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=500&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">227</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=500&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">565</a> times</dd>
+		<dd><strong>Medals:</strong> 9</dd>
+			<dd>
+				
+					<img src="./images/medals/redcorsair.gif" border="0" alt="Красный Корсар (1)" title="Красный Корсар (1)"  width="45"  />
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/irregularsvswings.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe2st.png" border="0" alt="Великое Гранд Кишение-11, 2ст. (1)" title="Великое Гранд Кишение-11, 2ст. (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/BO3113_gold.png" border="0" alt="BO-3113 золото (1)" title="BO-3113 золото (1)"  width="45"  />
+				
+					<img src="./images/medals/13grandkishe3st.png" border="0" alt="Великое Осенее Кишение-13, 3ст (1)" title="Великое Осенее Кишение-13, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/vesen2.gif" border="0" alt="Великое Весеннее Кише-14, 2ст (1)" title="Великое Весеннее Кише-14, 2ст (1)"  width="45"  />
+				
+					<img src="./images/medals/Dragon_Silver_Scales.png" border="0" alt="Уроборос-2014 серебро (1)" title="Уроборос-2014 серебро (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="icq-icon"><a href="http://www.icq.com/people/338783403/" onclick="popup(this.href, 550, 320); return false;" title="ICQ"><span>ICQ</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132359" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132359&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132359">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132359&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132359"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=296&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Josif</a></strong> &raquo; 30 июн 2015, 19:26 </p>
+
+			
+
+			<div class="content">Ядреный онанизм какой-то получается.<br /><br />Скачай мегамек и не сношайся в мозг.<br /><br />И ответь на вопрос.<br /><br />Вот ты ручкой пишешь одной рукой - зачем тебе две? Отчекрыжь себе одну - упростись и познай счастье.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132359">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=296&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=296_1424015992.jpg" width="110" height="110" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=296&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Josif</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1247</dd><dd><strong>Зарегистрирован:</strong> 13 июл 2009, 03:53</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=296&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">944</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=296&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">652</a> times</dd>
+		<dd><strong>Medals:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/redcorsair.gif" border="0" alt="Красный Корсар (1)" title="Красный Корсар (1)"  width="45"  />
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/goldo.gif" border="0" alt="Великое Летнее Кишение-10, 1ст (1)" title="Великое Летнее Кишение-10, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/wyrm.gif" border="0" alt="Великое червие - 2010 (1)" title="Великое червие - 2010 (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/uruboros2013-3.png" border="0" alt="Уроборос-2013 бронза (1)" title="Уроборос-2013 бронза (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132361" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132361&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132361">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132361&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132361"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=363&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Rogue_koenig</a></strong> &raquo; 30 июн 2015, 20:01 </p>
+
+			
+
+			<div class="content">Ну в АльфаСтрайк и по гексам можно играть, как выше уже сказали. И ремонт под нее есть. И падения можно добавить простейшим хомяком. Да, сбита система распределения дамажа по дистанции. Если хочешь уйти от больших рекордшитов, возьми TW, выкинь локации и возьми таблицу критов от Альфастрайка, со всякими ENE. Получится тот же лист AS только каждое оружие отдельной строкой и хитов больше. И нагрев от TW.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132361">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=363&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Rogue_koenig</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Начинающий</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 115</dd><dd><strong>Зарегистрирован:</strong> 29 авг 2009, 19:36</dd><dd><strong>Откуда:</strong> Калининград</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> 0 time</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=363&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">16</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132365" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132365&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132365">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132365&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132365"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a></strong> &raquo; 30 июн 2015, 23:30 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>Миньки на гексах трушнее</div></blockquote><br />Партию &quot;Таллинн-Владивосток&quot; так сыграть сложновато)</div></blockquote><br /><br />Такие эпики точно не для вечерних посиделок в комнате  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br /><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>Броски на пилотирование в принципе одна из заноз оригинала. Хотелось вообще уйти от них</div></blockquote><br />Точнее одна из наиболее интересных особенностей игры)))</div></blockquote><br /><br /><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>Так же считал это проблемой TW. Уж очень нудно было считать модификаторы и гексы для каждого вида оружия</div></blockquote><br />Это если что основа всей БТ-тактики. Выйти на удобную для твоего оружия дистанцию, оставив противника на неудобной для него. Аэротех (в котором все оружие делится на четыре группы по дальности) в этом плане гораздо более скучен - проверено</div></blockquote><br /><br />Слишком уж много времени занимают эти расчёты. Хорошо для дуэли, либо если всё считает программа. Не слишком интересно за две минуты передвинуть миниатюры, а потом полтора часа что-то рисовать в Record Sheet<br />В SimpleTech старался всё сделать комплекснее и тактичнее чем в Аэротехе, но одновременно проще чем в TW<br /><br /><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>Для баллистики это в первую очередь баланс, т.к. на первом уровне нагрев большая проблема, то энергетическому оружию был необходим небольшой бафф</div></blockquote><br />Мы про одну и ту же игру вообще говорим? бафать энергооружие в БТ? как правило бафф нужен баллистике)))</div></blockquote><br /><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>Ракеты из-за плавающего дамага, и не слишком удобных зон поражения имели худшую эффективность и в оригинальных правилах.</div></blockquote><br />Мы точно говорим про разную игру</div></blockquote><br /><br />Бафф необходим энергетике в условиях редакции SimpleTech  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />Если посмотреть по таблице, то видно, что самые лучшие стволы - баллистические.<br />LRM оригинала редко имели to hit меньше +2, а SRM размазывались двойками по всем локациям. Здесь же SRM получились лучшим оружием ближнего боя, а LRM стали гораздо убойней.<br /><br />Можно конечно отказаться от этих штрафов, но тогда в игре станут рулить скучные кастомные лодоки  <img src="./images/smilies/icon_sad.gif" alt=":(" title="Sad" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br /><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>По сути, в SimpleTech физическая атака это оружие которое нельзя уничтожить, без нагрева, с бесконечным боезапасом, и потенциалом к кумулятивности урона. На мой взгляд это требует определённого ограничения.</div></blockquote><br />Лечится ограничениями на физатаку при Motive critical. На ИС1 пинок - оружие победы)))</div></blockquote><br /><br />Всегда было интересно, как панчит Катапульта  <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />Физическую атаку в SimpleTech можно сравнить с Frenzy Attack протомехов. Т.е. мех просто набрасывается на своего противника и начинает наносить ему дамаг всеми доступными конечностями.<br /><br /><blockquote><div><cite>acefalcon писал(а):</cite><blockquote class="uncited"><div>Как видно из цифр, броня мехов уменьшена в десять раз, а мощность оружия примерно в пять. Т.е. всё оружие усилено вдвое, по сравнению с оригиналом.</div></blockquote><br />Зачем? Фишка ИС1 - относительно слабое оружие против крепкой брони. Это на ИС2 и на клантехе можно убивать противника одним хорошим залпом)))</div></blockquote><br /><br />Только ради ускорения игры.<br />Хотя в последних играх TW пользовали домашнее правило для общего залпа: это когда например для трёх PPC делается только один бросок на попадание, но в случае успеха весь дамаг идёт в одну локацию <img src="./images/smilies/ico_cool.gif" alt=":cool:" title="Cool" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> Кланеры тогда одержали чистую победу за четыре хода  <img src="./images/smilies/icon_surprised.gif" alt=":o" title="Surprised" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br /><br /><blockquote><div><cite>acefalcon писал(а):</cite>З.Ы. Не надо ломать то, что и так неплохо работает. Если охота сделать скирмиш по Баттлтеху - надо слить в унитаз классические правила и написать новые с нуля (или взять от другой системы). Визкидс попытались это сделать с МВДА, и задумка-то была не самая плохая, но получилось в итоге не очень</div></blockquote><br /><br />Так по сути SimpleTech это практически новые правила с сильным влиянием от X-Wing  <img src="./images/smilies/icon_confused.gif" alt=":?" title="Confused" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />Это скорее альтернатива не оригинальному TW, а AS. Что бы не отпугивать людей громадным объёмом бумажной работы, но в то же время показать особенности боя BattleTech.<br /><br /><blockquote><div><cite>Lima Zulu писал(а):</cite><blockquote><div><cite>Motormaster писал(а):</cite>Лэнс на лэнс на первом левеле при TW получается где то 3-5 часов, а здесь можно уложиться в 1,5-3...<br />...Главное отличие: в TW, из-за огромного количества расчётов дальности/кластеров/локаций/критов больше играешь в Record Sheet, а в SimpleTech (название дурацкое, но лучше не придумал  <img src="./images/smilies/icon_confused.gif" alt=":?" title="Confused" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> ) больше играешь в миниатюры.</div></blockquote><br />сириусли, стоит попробовать альфастрайк. В него и по гексам играть можно, если так труевее.</div></blockquote><br /><br />Гексовый альфастрайк это даже печальнее чем обычный  <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />Ну не чувствуются там мехи совершенно. Сравнить например Firestarter из TW и из AS.<br /><br /><blockquote><div><cite>Josif писал(а):</cite>Ядреный онанизм какой-то получается.<br /><br />Скачай мегамек и не сношайся в мозг.<br /><br />И ответь на вопрос.<br /><br />Вот ты ручкой пишешь одной рукой - зачем тебе две? Отчекрыжь себе одну - упростись и познай счастье.</div></blockquote><br /><br />Мегамек, пробки вместо минек - это другое. Хочется красивого тактического настола, что бы нравилось как можно большему количеству людей.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132365">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./images/avatars/gallery/Clans/WOLVER.gif" width="80" height="78" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2258&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Motormaster</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Новичок</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6</dd><dd><strong>Зарегистрирован:</strong> 29 июн 2015, 23:48</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> 0 time</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2258&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">2</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132368" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132368&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132368">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132368&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132368"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=886&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Sam08</a></strong> &raquo; 01 июл 2015, 00:20 </p>
+
+			
+
+			<div class="content">Интересно, для чего городить огород, когда есть упрощенные правила быстрого старта.  <img src="./images/smilies/icon_confused.gif" alt=":?" title="Confused" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			<div id="sig132368" class="signature"><img src="http://s9.uploads.ru/pucbS.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="http://s8.uploads.ru/JMcU5.png" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132368">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=886&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=886_1383381120.png" width="100" height="100" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=886&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Sam08</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 2968</dd><dd><strong>Зарегистрирован:</strong> 30 ноя 2010, 02:59</dd><dd><strong>Откуда:</strong> спроси любого, меня все знают</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=886&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">466</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=886&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">1516</a> times</dd>
+		<dd><strong>Medals:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/vlk32.gif" border="0" alt="Великое Летнее Кишение-12, 2ст (1)" title="Великое Летнее Кишение-12, 2ст (1)"  width="45"  />
+				
+					<img src="./images/medals/velstkish02.png" border="0" alt="Великое Звёздное Кишение13 2ст (1)" title="Великое Звёздное Кишение13 2ст (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132370" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132370&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132370">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132370&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132370"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 01 июл 2015, 00:31 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Motormaster писал(а):</cite> Такие эпики точно не для вечерних посиделок в комнате  <br /></div></blockquote><br />Ни разу не эпик, обычная бытовуха. Когда один из игроков находится в Москве, другой в Саратове, третий во Владике, четвёртый и вовсе в Куратии. В одной комнате хрен соберёшься.  <br /><blockquote><div><cite>Motormaster писал(а):</cite> Слишком уж много времени занимают эти расчёты. </div></blockquote><br />Вопрос привычки, на самом деле. И тут уже подсказывали: на бывшем втором левеле дамага на рыло становится поболее, юниты сдуваются быстрее. В формате рота на роту то же самое, за счёт большей концентрации огня. <br /><blockquote><div><cite>Motormaster писал(а):</cite> Всегда было интересно, как панчит Катапульта </div></blockquote><br />Хреново и слабо. Тебе никогда не приходилось толкаться плечом? <br /><blockquote><div><cite>Motormaster писал(а):</cite> Хочется красивого тактического настола</div></blockquote><br />Тогда упрощенчество не выход. Настол будет или красивым тактическим за счёт кучи опций, или простым.</div>
+
+			<div id="sig132370" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132370">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">2668</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">6184</a> times</dd>
+		<dd><strong>Medals:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132371" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132371&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132371">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132371&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132371"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=162&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Andos</a></strong> &raquo; 01 июл 2015, 01:30 </p>
+
+			
+
+			<div class="content">Прочитал второй раз. Как минимум пилить и обрабатывать напильником.<br /><br />Хоумрул лодыря для общего залпа с дамагом в одну локацию это путь к поражению. Просто статистически. Стоят два зомби-штурмовика на разных концах карты и друг к другу не идут. Один стреляет один раз to hit 11 с 30 дамага при удаче, другой три раза to hit 11 с 10 дамага. Легко можешь проверить сам с другом. Посчитай мне ожидание выпадения попадания, чтобы ещё потом попало в голову или в центр торса. а не в руку. <br /><br />Такое бешеное количество бросков это и есть механика TW. Чем больше бросков на попадание, тем опаснее мех. Мимо меха с одним броском to hit я могу спокойно пешком прогуливатся. А вот мимо &quot;лазерных пил&quot; или мимо &quot;ракетных лодок&quot; я лишний раз подумаю. Увы кому то эта механика может показаться занудной, так начните учить и учится с лёгкого класса мехов, они кончаются быстрее, не успев вогнать оппонента в зевоту.<br /><br />На Сфере на бывшем первом левеле там достаточно мехов с одним-двумя типами вооружений. Берите их. Если под миньки затачиваетесь, у каждой модели есть достаточно вариантов для выбора от примитивов до эксперименталов.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132371">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=162&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=162_1285628248.jpg" width="96" height="96" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=162&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Andos</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 2735</dd><dd><strong>Зарегистрирован:</strong> 28 апр 2008, 18:46</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=162&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">618</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=162&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">274</a> times</dd>
+		<dd><strong>Medals:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/wyrm.gif" border="0" alt="Великое червие - 2010 (1)" title="Великое червие - 2010 (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132372" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132372&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132372">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132372&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132372"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=1803&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Loiso_Pondohva</a></strong> &raquo; 01 июл 2015, 06:59 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Motormaster</span><br />Буду краток. <br />1.Молодцом, что вносишь интересности к игре. <br />2.Не придумывай велосипед, и если уж все таки уже докручиваешь педали, то пляши от AS, там уже все что нужно упростили.<br />3.Не путай холодное с мягким. Есть стартегический БТ, а есть тактический БТ и господа Каталисты нам дали и то и другое. Одно в классике, другое в AS.<br />4. Все эти таблицы, модификаторы и пр заучиваются невольно при большом количестве игр. Копье на копье можно отыграть легко за 1,5-2 часа, поверь моему опыту. В AS копье на копье, ИМХО, минимальный формат для нубасов, отыгрывается за 25-30 минут.<br />5. Альфа страйк на карте - это норма. Опять же, играть копье на копье скучно. Пробуй роту на роту и будет тебе те же 2 часа счастья <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />P.S. Будешь у нас на колыме, забегай, блесну навыком в уме подсчета модификаторами, да и вообще поиграем <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			<div id="sig132372" class="signature"><span style="font-style: italic">Вижу вас как на яву...</span></div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132372">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=1803&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=1803_1380699894.jpg" width="100" height="100" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=1803&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Loiso_Pondohva</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 287</dd><dd><strong>Зарегистрирован:</strong> 22 сен 2013, 10:52</dd><dd><strong>Откуда:</strong> Железногорск</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=1803&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">66</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=1803&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">148</a> times</dd>
+		<dd><strong>Medals:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/CS_company.gif" border="0" alt="Покраска по форме IS - р (1)" title="Покраска по форме IS - р (1)"  width="45"  />
+				
+					<img src="./images/medals/CS_star.jpg" border="0" alt="Покраска по форме Cl - з (1)" title="Покраска по форме Cl - з (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132374" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132374&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132374">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132374&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132374"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">acefalcon</a></strong> &raquo; 01 июл 2015, 11:27 </p>
+
+			
+
+			<div class="content"><blockquote class="uncited"><div>Слишком уж много времени занимают эти расчёты.</div></blockquote><br />Дело практики. Баттлтех - игра с высоким порогом вхождения.<br /><blockquote class="uncited"><div>LRM оригинала редко имели to hit меньше +2</div></blockquote><br />Вы просто не умеете играть ракетоносцами<br /><blockquote class="uncited"><div>Хотя в последних играх TW пользовали домашнее правило для общего залпа: это когда например для трёх PPC делается только один бросок на попадание, но в случае успеха весь дамаг идёт в одну локацию</div></blockquote><br />Hunchback II при таком правиле может убить ЛЮБОЙ мех за один раунд. 80 урона в одну локацию<br /><blockquote class="uncited"><div>Так по сути SimpleTech это практически новые правила с сильным влиянием от X-Wing</div></blockquote><br />Секрет скорости игры в X-Wing - движение юнитов по заранее заданным шаблонам. Это резко упрощает расчет фазы движения. Про один выстрел с одного корабля в ход я вообще молчу (да, у Республики есть пара топовых корабликов, де-факто стреляющих два раза в ход, но это редкость)</div>
+
+			<div id="sig132374" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132374">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">1764</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">3662</a> times</dd>
+		<dd><strong>Medals:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p132377" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=18&amp;p=132377&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p132377">Re: Упрощённые правила настольного Battletech</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=132377&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597#p132377"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=235&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Snyker</a></strong> &raquo; 01 июл 2015, 12:11 </p>
+
+			
+
+			<div class="content"><blockquote class="uncited"><div>Но в те времена не было никакой возможности узнать больше об этом,</div></blockquote><br /><strike>Ин совиет раша</strike> в моем детстве я сам создавал правила.<br /><br /><blockquote class="uncited"><div>Угрозами, мольбами и шантажом удалось заставить пару знакомых сыграть несколько партий.</div></blockquote><br />И задолбал буквально всех своих друзей.</div>
+
+			<div id="sig132377" class="signature">ПОСЛЕ 3117 ДЛЯ МЕНЯ бт НЕТ!!!!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile132377">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=235&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597"><img src="./download/file.php?avatar=235_1590947184.jpg" width="130" height="109" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=235&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Snyker</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 2334</dd><dd><strong>Зарегистрирован:</strong> 20 фев 2009, 00:04</dd>
+			<dd><strong>Has&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=235&amp;give=true&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">173</a> times</dd>
+			<dd><strong>Been&nbsp;thanked:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=235&amp;give=false&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">309</a> times</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<form id="viewtopic" method="post" action="./viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">
+
+	<fieldset class="display-options" style="margin-top: 0; ">
+		<a href="./viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597&amp;start=20" class="right-box right">След.</a>
+		<label>Показать сообщения за: <select name="st" id="st"><option value="0" selected="selected">Все сообщения</option><option value="1">1 день</option><option value="7">7 дней</option><option value="14">2 недели</option><option value="30">1 месяц</option><option value="90">3 месяца</option><option value="180">6 месяцев</option><option value="365">1 год</option></select></label>
+		<label>Поле сортировки <select name="sk" id="sk"><option value="a">Автор</option><option value="t" selected="selected">Время размещения</option><option value="s">Заголовок</option></select></label> <label><select name="sd" id="sd"><option value="a" selected="selected">по возрастанию</option><option value="d">по убыванию</option></select> <input type="submit" name="sort" value="Перейти" class="button2" /></label>
+		
+	</fieldset>
+
+	</form>
+	<hr />
+
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			Сообщений: 35
+			 &bull; <a href="#" onclick="jumpto(); return false;" title="Перейти на страницу…">Страница <strong>1</strong> из <strong>2</strong></a> &bull; <span><strong>1</strong><span class="page-sep">, </span><a href="./viewtopic.php?f=18&amp;t=6316&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597&amp;start=20">2</a></span>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=18&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597" class="left-box left" accesskey="r">Вернуться в Бешеные кубики</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=0b5250bc3d673092bbf0c1f5d0e83597" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18" selected="selected">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 8</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=0b5250bc3d673092bbf0c1f5d0e83597">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=0b5250bc3d673092bbf0c1f5d0e83597">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

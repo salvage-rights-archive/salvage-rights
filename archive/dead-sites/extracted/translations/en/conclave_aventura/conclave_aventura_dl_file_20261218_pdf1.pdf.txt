@@ -1,0 +1,13 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_dl_file_20261218_pdf1.pdf
+Title: file
+Source URL: http://www.mediafire.com/file/js3wqadudzs8488/file
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (175 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://www.mediafire.com/file/js3wqadudzs8488/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_file_20261218_pdf1.pdf
+TITLE: file

@@ -1,0 +1,221 @@
+SOURCE: https://www.clanwolf.net/viewpage.php?page_id=17
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_viewpage_17_20261218.html
+TITLE: Militär - ClanWolf Netzwerk
+
+| |
+01 Wir sind der Clan des Gründers!
+02 Wir leben nach der Vision Kerenskys!
+03 Wir existieren, um nach Terra zurück zu kehren!
+R8 CW greift Blair Atholl (CJF) an
+R8 CJF greift Romulus (CW) an
+R8 Romulus gehört jetzt CJF
+|
+|
+| |     |
+|
+|
+|
+|
+|
+|
+0 1 2 3 4 5 6 7 8 (*W6)
+0 1 2 3 (*W10)
+|
+|
+Meldric
+22.10.2026 08:53:19
+2W6(7)+0W10(0)=7
+Wurfliste
+|
+|
+PhoenixCon
+Rekrutierung
+Anforderungen
+Bewerbung
+Signaturen
+-----------------------
+Rituale
+Ritualablauf
+-----------------------
+Erinnerung
+Blutrecht
+Doktrin
+Touman
+Masterkodax
+Kodax
+-----------------------
+Avatar
+Dokumente
+Geschichte der IS
+Die Clans
+-----------------------
+Clan Wolf
+Clan-Sprache
+Clan-Militär
+Ränge
+Training planen
+-----------------------
+Training / Zeiten
+Kampfsprache
+Trainingsmodule
+Taktische Karten
+Operationsplanung
+Online Mechlab
+Forenbereich
+Do not show forum in menu
+Do not show forum in menu
+Do not show dice results in menu
+|
+|
+|
+|
+Frame an  /  aus ( Stats )
+Fenster öffnen
+|
+|
+●   Ulric
+|
+|
+|
+C3
+S1 / R8 [~-752h]
+- CW | 7.5.53 | > 2d      |
+- CJF | 7.5.53 | > 2d      |
+R8 |   |   CW | >> | Blair Atholl [CJF]     |
+R8 |   |    Romulus    >>   CJF     |
+|
+|
+Status:
+OFFLINE
+7.5.53
+|
+|
+Militär |
+Innere Sphäre
+|
+Clans
+|
+Clan Wolf
+|
+Sprache
+|
+Militär
+|
+Ränge
+|
+|
+Einheit | Besteht aus | Kommando | Beschreibung |
+Point
+Strahl
+|
+1 Mech
+2 Panzer
+2 Jäger
+5 Protomechs
+5 Elementare
+25 Infanterie |
+MW
+PCom |
+Fünf Strahlen bilden einen Stern. Ein Strahl besteht aus einem BattleMech, zwei Luft/Raumjägern, zwei Fahrzeugen, fünf Elementaren oder 25 reguläre Infanteristen. Ein Strahl wird von einem Strahlcommander befehligt. Strahlcommander können von Strahl eins (niedrigester Strahl) bis Strahl fünf (höchster Strahl) eingeteilt sein. Bei einem Stern BattleMechs werden die Strahlränge verwendet, um die Position eines Mechkriegers im Stern zu repräsentieren.
+|
+Star
+Stern
+|
+5 Points |
+SCom |
+Ein Stern basiert auf der für die Clans typischen 5er-Einteilung, er wird von fünf Strahlen gebildet. Ein Stern Mechs besteht dabei aus 5 Mechs, ein Stern Luft/Raumjäger aus 10 Maschinen, ein Stern Panzerfahrzeuge aus 10 Fahrzeugen, ein Stern der Raumflotte aus 5-6 Schiffen und ein Stern der gepanzerten Infanterie aus 25 Elementaren bzw. 125 ungepanzerte Infanteristen.
+|
+Nova
+|
+1 Stern Mechs
+1 Stern Elementare |
+SCom |
+Eine Nova ist ein Binärstern, der aber hohen Wert auf Combined Arms Training legt. Das befähigt eine Nova im Regelfall, ihr Gegenstück auszumanövrieren. Der Nachteil wird dann deutlich, wenn die einzelnen Sterne einer Nova gezwungen sind, separat zu agieren.
+|
+Binary
+|
+2 Sterne oder
+2 Novas |
+SCpt |
+Der Binärstern besteht aus einem Verbund von zwei Sternen. |
+Supernova
+|
+2 Novas |
+SCpt |
+Zwei Novas können in einer Supernova zusammengefaßt werden.
+|
+Trinary
+|
+3 Sterne oder
+3 Novas |
+SCpt |
+Der Trinärstern besteht aus einem Verbund von drei Sternen. |
+Supernova Trinary
+|
+3 Novas |
+SCpt |
+Drei Novas können in einem Supernova Trinärstern zusammengefaßt werden.
+|
+Cluster
+|
+3-5 Binaries,
+Trinaries,
+Supernovas
+und/oder
+Supernova Trinaries |
+SCol |
+Ein Sternhaufen (Cluster) kann zwischen 3 und 5 Binär- bzw. Trinärsterne umfassen. Das sind zwischen 30 und 75 Mechs. Ein Elementar-Sternhaufen besteht aus 2 Trinärsternen und einem Kommandostern, also aus 155 Elementaren. |
+Galaxy
+|
+3-5 Cluster |
+GCom |
+Die größte organisatorische Einheit der Clans ist die Galaxie. Eine weise Entscheidung von Nicholas Kerensky war es, nie zu versuchen, die Organisation einer Galaxie vorzuschreiben. Da schon auf der Ebene der Sternhaufen relative Flexibilität herrscht, werden Galaxien nicht primär aufgrund der offensiven Stärke zusammengestellt, sondern mehr aufgrund von logistischen Überlegungen. Die durchschnittliche Galaxie besteht aus 4 Sternhaufen und einem zusätzlichen Kommandotrinärstern oder einem Kommandosternhaufen. Es gibt aber auch Galaxien, die nur aus 2 Sternhaufen bestehen.
+|
+Keshik |
+verschieden |
+Khan |
+Der Khan befehligt die erste von zwei Elite-Kampfeinheiten
+des Clans, eine Keshik. Die Keshik kann alles sein, von einem Binärstern bis hin zu einem Sternhaufen. Die Keshik dient normalerweise als Kommandoeinheit einer speziellen Galaxie, was dieser große Ehre einbringt. In einigen Clans ist die Keshik auch eine eigene Einheit, die, je nach Bedarf, den Befehl über eine beliebige Galaxie übernehmen kann.
+|
+Touman |
+4+ Galaxien |
+Khan |
+Die Gesamtheit der militärischen Kräfte des Clans.
+|
+|
+|
+Offene Rollenspiel-Threads |
+Ich bin der Eidmeister
+|
+offen
+|
+Prinzipien
+|
+offen
+|
+[R8] CW greift Blair Atholl (CJF) an
+|
+offen
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Impressum     Datenschutz
+ClanWolf.net / Theme "ClanWolf" (© Meldric bzw. angegebene Verfasser 2007-2026).
+BattleTech, 'Mech, Mechwarrior [...] sind eingetragene Warenzeichen von
+Catalyst Gamelabs / InMediaRes / Wizkids.
+|
+|
+8,361,925 eindeutige Besuche
+|
+Sarna
+MegaMek
+Master Unit List
+|

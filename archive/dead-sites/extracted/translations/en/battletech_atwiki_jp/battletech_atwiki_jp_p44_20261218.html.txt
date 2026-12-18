@@ -1,0 +1,448 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p44_20261218.html
+Title: メック戦闘：クイックリファレンス
+Source URL: https://w.atwiki.jp/battletech/pages/44.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 35749 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/44.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p44_20261218.html
+TITLE: Mech Combat: Quick Reference
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+Mech Combat: Quick Reference
+Battletech Japanese Rules @ Wiki
+Mech Combat: Quick Reference
+Last updated: May 19, 2024 23:46
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+Flow of play (quick reference)
+1. Initiative phase
+End of initiative phase
+2. Movement phase
+Select movement mode
+[Walking]
+[Running]
+[Jump]
+[Stationary]
+[stands up]
+[Lay down]
+[Declaration of charge attack]
+[Declaration of death from the sky (DFA) attack]
+terrain
+About immobility
+End of movement phase
+3.Weapon attack phase
+[Discovery of the club]
+[Declaration of weapon attack]
+Weapon attack resolution
+Aftermath of weapon attack
+End of weapon attack phase
+4.Melee attack phase
+[Declaration of kick attack]
+[Declaration of punch attack]
+[Declaration of club attack]
+Kick/Punch/Club Attack Resolution
+[Declaration of push attack] and solution
+Charge attack resolution
+Solving death from above (DFA) attacks
+Aftermath of a melee attack
+End of melee attack phase
+5. Heat phase
+Accounting for fever
+Accounting for heat radiation
+heat effect
+End of thermal phase
+6. End phase
+end of end phase
+Other actions
+Piloting Skill Roll (PSR)
+Performing a piloting skill roll
+Pilot skill roll timing
+Fall/fall
+Position after fall
+Direction after fall
+Mech tumble/fall damage
+Fall damage to Mechwarrior
+Accidental fall from above
+extrusion
+domino effect
+Damage to Mechwarrior
+consciousness roll
+common misconceptions
+Flow of play (quick reference)
+1. Initiative phase
+Both players roll 2D6, and the player with the higher roll wins the initiative roll. In case of a tie, roll again until a settlement is reached. From then on, the player who gained the initiative will basically act later (because it is more advantageous to make a move after watching the opponent's actions).
+End of initiative phase
+Once initiative is determined, move on to the movement phase.
+2. Movement phase
+Alternately move one unit at a time, starting with the player who loses the initiative roll. If both players do not have the same number of units or have lost the same number of units, see the section on examples of moves with different numbers.
+Select movement mode
+To move the mech, select one of three modes (walking, running, jumping) and use MP (movement points) to execute it. Mechs have MP specific to each mode, and only one type can be consumed in a single move.
+MP reduction due to critical damage: If one hip is destroyed, walking MP will be halved (rounded up). Then -1 MP for each leg/foot actuator destroyed. The walking MP thus determined is then multiplied by 1.5 (rounded up) to calculate the running MP. If both hips are destroyed, walking MP will be 0 (note that you are not in a state of being unable to move). Also, if a jump jet is destroyed, jump MP will be reduced by 1 for each location.
+MP decrease due to leg destruction: A Mech that loses one leg has 1 walking MP and cannot run (jumping is possible, and minimal movement is also possible as an exception). A Mech that loses both legs is unable to stand and has 0 MP (but is still not immobilized).
+Walking MP decrease due to heat: Heat scale:
+5-9 is MP-1; 10-14 is MP-2; 15-19 is MP-3; 20-24 is MP-4; 25+ is MP-5
+[Walking]
+You can move forward/backward towards the hex directly in front of/behind you by consuming 1 walking MP for each hex. However, the level (altitude) cannot be changed when retreating. You can also change direction by 1 hex for each walking MP consumed (as long as you have walking MP, you can change direction as many times as you like at any time while walking). After moving, place a white die next to the miniature to indicate how many hexes it has moved from its original position. +1 heat during heat phase.
+[Running]
+You can move forward toward the hex directly in front of you by consuming 1 traveling MP for each hex. You can't back down. You can also change direction by 1 hex for every 1 traveling MP consumed (as long as you have enough traveling MP, you can change direction as many times as you like at any time while traveling). You cannot drive into a water hex with a depth greater than 1 (with some exceptions). However, they can change direction underwater and move from a water hex to a land hex. After the miniature has finished moving, place a black die next to it to indicate how many hexes it has moved from its original position. +2 heat during heat phase.
+Minimum Movement: While driving, if a hex has 1 or more remaining Travel MP to expend, 2) is not prohibited from entering that hex, and 3) does not change direction during the movement, it can enter a hex even if it does not have enough Travel MP to enter it. Also, only in this case can you enter a watery hex even if you are driving.
+Effects of Critical Damage: If a 'Mech takes critical damage to the hip or gyro and uses its driving MP, it must immediately make a piloting skill roll (PSR) after moving (counts and modifiers are cumulative).
+▷Click here for PSR correction value (open/close)
+PSR target number correction due to critical damage already received
+Leg/foot actuator destruction: +1 each
+Waist destruction: +2 each (in this case, other leg critical modifiers for that part are ignored)
+Gyro damage: +3
+Leg destruction (one side): +5 (in this case, other leg critical modifiers for that part are ignored)
+[]
+If it fails, it will do another PSR (seat belt check, all modifications carried over), and if it fails, it will do 1 damage + consciousness roll to the Mech Warrior (before damaging the Mech).
+▷Click here for information on what to do in case of a fall (open/close)
+What to do in the event of a fall/fall
+① Determine the direction after falling using the direction chart
+② Damage to the corresponding part of the mech:
+[Tons/10 (rounded up) x (fall level +1)]
+*Damage divided by 2 when underwater
+Applied in 5 damage groups
+[]
+[Jump]
+
+Mechs that have Jump MP and are standing can perform jump movements. Jump movement allows you to move 1 hex per MP in any direction. The orientation of the mech at the landing point is also free. Jump movement ignores terrain in the hexes of the path. Therefore, there is no need to perform PSR even when moving through hexes that would normally require PSR. However, the hex in which it lands follows the normal rules. You can also use 1 MP to jump to the current hex. If you have jump MP of 1 or more, you can jump down to any level. When jumping up, you can only pass through/land in a hex with a level up to the "level of the jump starting hex" + "level equal to the available jump MP value at the start of the jump." Also, you cannot enter a hex that already has a 'Mech in it without a deadly attack from above. After moving, place a red die next to the miniature to indicate how many hexes it has moved from its original position. During the heat phase, you first get +3 heat, and if you move more than 4 hexes, you get an additional +1 heat for each hex you move.
+Effects of Water: When attempting to jump from a watery hex, the jump jets on the legs cannot be used if the depth is 1 (reducing MP accordingly), and the jump cannot be made if the depth is 2 or higher. Also, if you land in a watery hex with a depth of 1 or more, perform a PSR without applying depth corrections (the number and corrections are cumulative). If you fail, you will fall into the water by the depth (damage halved, fractions are rounded down).
+▷Click here for PSR correction value (open/close)
+PSR target number correction due to critical damage already received
+Leg/foot actuator destruction: +1 each
+Waist destruction: +2 each (in this case, other leg critical modifiers for that part are ignored)
+Gyro damage: +3
+Leg destruction (one side): +5 (in this case, other leg critical modifiers for that part are ignored)
+[]
+If it fails, it will do another PSR (seat belt check, all modifications carried over), and if it fails, it will do 1 damage + consciousness roll to the Mech Warrior (before damaging the Mech).
+▷Click here for information on what to do in case of a fall (open/close)
+What to do in the event of a fall/fall
+① Determine the direction after falling using the direction chart
+② Damage to the corresponding part of the mech:
+[Tons/10 (rounded up) x (fall level +1)]
+*Damage divided by 2 when underwater
+Applied in 5 damage groups
+[]
+Effects of Critical Damage: If a 'Mech uses Jump MP with loss of one leg or critical damage to its hip actuators, leg/foot actuators, or gyro, it must immediately make a Piloting Skill Roll (PSR) after moving (counts and modifiers are cumulative).
+▷Click here for PSR correction value (open/close)
+PSR target number correction due to critical damage already received
+Leg/foot actuator destruction: +1 each
+Waist destruction: +2 each (in this case, other leg critical modifiers for that part are ignored)
+Gyro damage: +3
+Leg destruction (one side): +5 (in this case, other leg critical modifiers for that part are ignored)
+[]
+If it fails, it will do another PSR (seat belt check, all modifications carried over), and if it fails, it will do 1 damage + consciousness roll to the Mech Warrior (before damaging the Mech).
+▷Click here for information on what to do in case of a fall (open/close)
+What to do in the event of a fall/fall
+① Determine the direction after falling using the direction chart
+② Damage to the corresponding part of the mech:
+[Tons/10 (rounded up) x (fall level +1)]
+*Damage divided by 2 when underwater
+Applied in 5 damage groups
+[]
+[Stationary]
+Mechs that do not consume MP or move (or change direction) are considered stationary. I don't have a fever.
+[stands up]
+A prone 'Mech can attempt to stand up using 2 Walking MP/Running MP. The 'Mech makes a piloting skill roll (PSR). Each attempt adds +1 heat to the heat phase. As an exception to the rule, this PSR is not cumulative (modifiers are cumulative) even if multiple rolls occur due to damage or other causes.
+▷Click here for PSR correction value (open/close)
+PSR target number correction due to critical damage already received
+Leg/foot actuator destruction: +1 each
+Waist destruction: +2 each (in this case, other leg critical modifiers for that part are ignored)
+Gyro damage: +3
+Leg destruction (one side): +5 (in this case, other leg critical modifiers for that part are ignored)
+[]
+If it fails, it will do another PSR (seat belt check, all modifications carried over), and if it fails, it will do 1 damage + consciousness roll to the Mech Warrior (before damaging the Mech).
+▷Click here for information on what to do in case of a fall (open/close)
+What to do in the event of a fall/fall
+① Determine the direction after falling using the direction chart
+② Damage to the corresponding part of the mech:
+[Tons/10 (rounded up) x (fall level +1)]
+*Damage divided by 2 when underwater
+Applied in 5 damage groups
+[]
+Success: You may choose any direction, stand up, and use your remaining MP to continue moving.
+Failure: Handle the fall as normal. Determine the direction in which you will fall based on the direction in which you were initially lying face down. If you haven't jumped that turn, you can try to stand up as many times as you want as long as you have MP. If you were using driving MP, you can also try using MP1 according to the minimum movement rule above (only once at the end, of course).
+Effects of Part Breaking: Mechs missing legs, or arms and legs, cannot attempt to stand up. A Mech without a leg can stand up, but can only attempt once per turn. At that time, you must use driving MP.
+[Lay down]
+A standing 'Mech can be placed prone using 1 walking MP/running MP. This can be done at any time during these movements and there is no PSR requirement or heat generation. While moving, a prone 'Mech can only attempt to stand up or use walking/running MP to change direction.
+[Declaration of charge attack]
+Attackers can only charge attack Mechs that have finished moving. Mechs cannot be targeted during charge attacks or death attacks from above. You must have enough walking/running MP to enter the target's hex and be able to enter legally. The attacker uses walking/running MP to stop 1 hex away from the target and declare a charge; there is no need to move in a straight line to charge. From that moment until the charge is finally resolved, resolving actions against the charging Mech treat it as if it had moved that distance in that hex. The 'Mech does not actually finish moving and enter the target hex until the melee attack phase.
+Multiple Attacks: A 'Mech can only be targeted by a charge attack, death attack from above, or push attack once per turn.
+Shutdown Targets: When determining the target for a charge attack, a Mech that was shut down or had an unconscious pilot that turn is treated as having already taken the move action, regardless of the order in which the actions were taken.
+[Declaration of death from the sky (DFA) attack]
+The attacker can only DFA attack a Mech that has finished moving. Mechs cannot be targeted during charge attacks or death attacks from above. In addition to the normal jump MP needed to reach the target's hex, you must have the required MP for the height requirement (add 2 to the height of the target's hex, since a standing 'Mech is 2 levels taller). The attacker uses jump MP to stop 1 hex away from the target and declares a DFA: from that moment until the DFA is finally resolved, resolving actions against the DFA attacking 'Mech treat it as if it had moved that distance in that hex. It does not actually finish moving and enter the target hex until the melee attack phase.
+Multiple Attacks: A 'Mech can only be targeted by a charge attack, death attack from above, or push attack once per turn.
+Shutdown Targets: When determining targets for DFA attacks, Mechs that are shut down or begin their turn with an unconscious pilot are treated as having already taken a move action, regardless of the actual order of their actions.
+Stacking: A 'Mech that makes a DFA attack does not count toward stacking hexes until it lands.
+terrain
+Depending on the terrain, additional MP consumption or piloting skill rolls (PSR) may be required upon entry. All multiple elements are cumulative.
+Forest hex: additionally consumes +1 MP.
+Forest hex: Additional MP +2 consumed.
+Wasteland hex: additionally consumes +1 MP.
+Water hex: Depth 1 has +1 MP consumption and -1 modifier PSR. Depth 2 is MP + 3 consumption and PSR with 0 modifier. At depth 3 or above, MP +3 consumption and PSR modifier +1. While moving, perform a PSR immediately each time you enter a hex (counts and modifiers are cumulative). Mechs that are prone at depth 1 or at depth 2 or higher are completely underwater.
+▷Click here for PSR correction value (open/close)
+PSR target number correction due to critical damage already received
+Leg/foot actuator destruction: +1 each
+
+Waist destruction: +2 each (in this case, other leg critical modifiers for that part are ignored)
+Gyro damage: +3
+Leg destruction (one side): +5 (in this case, other leg critical modifiers for that part are ignored)
+[]
+If it fails, it will do another PSR (seat belt check, all modifications carried over), and if it fails, it will do 1 damage + consciousness roll to the Mech Warrior (before damaging the Mech).
+▷Click here for information on what to do in case of a fall (open/close)
+What to do in the event of a fall/fall
+① Determine the direction after falling using the direction chart
+② Damage to the corresponding part of the mech:
+[Tons/10 (rounded up) x (fall level +1)]
+*Damage divided by 2 when underwater
+Applied in 5 damage groups
+[]
+Level (altitude) change: Going up or down by 1 level consumes +1 MP. 2nd level increase/decrease is MP +2. 3rd level or higher increase is not allowed under any circumstances. Descending below 3 levels is considered a fall.
+About immobility
+Examples of immobilized states: buildings, hexes, shut down 'Mechs, abandoned 'Mechs, 'Mechs missing all limbs, 'Mechs whose MechWarriors are unconscious.
+Examples of non-immobilized mechs: a stationary Mech, a prone Mech, a Mech with both legs destroyed, a Mech with 0 MP for some reason, a Mech with a destroyed gyro.
+Immobilized 'Mechs can also be added to the permutations for mobile unit selection and fire declaration. Also, if a PSR is requested, it will automatically fail.
+End of movement phase
+Once all units have finished moving and any units destroyed during this phase have been removed, the weapon attack phase begins.
+3.Weapon attack phase
+Starting with the player who loses the initiative roll, each unit takes turns declaring a weapon attack. At this time, you can also try to find the club instead. If both players do not have the same number of units or have lost the same number of units, see the section on examples of moves with different numbers.
+[Discovery of the club]
+Mechs can search for and pick up clubs in their hexes. The 'Mech cannot fire weapons or make melee attacks during the turn it picks up the club. The club occupies both of the Mech's hands. The mech with the club is:
+You cannot fire weapons equipped on your arm in the same turn.
+Must have both shoulder actuators intact.
+There must be two undamaged hand actuators.
+Limbed Club: An arm or leg of a 'Mech blown off by a critical hit or dropped by side torso destruction remains in its hex and can be used as a club.
+Wooden Club: If a 'Mech is in a forest hex, it can pull up a tree and use it as a club. The tree can only withstand one successful attack as a club.
+[Declaration of weapon attack]
+Can use all weapons that can be fired. Specify the weapons and attack targets for each person (if used, special ammunition, special shooting modes, etc.). The target must be within the firing arc and have no LOS (line of sight) to be selected (exception: indirect attacks). Also, if torso rotation or arm reversal is required, declare it at the same time. Declarations made here cannot be changed.
+Firing Arc: There are four arcs: forward arc (both arms/body weapon), left arc (left arm weapon), right arc (right arm weapon), and rear arc (back weapon).
+LOS: A straight line from the center of the attacker's hex through the center of the target hex defines the LOS. Intervening hills of level 2 or higher and forests of level 3 or higher block the LOS (Forest +1/Forest +2). LOS is always mutual and can see each other. Mechs in adjacent hexes have LOS to each other. If the LOS passes exactly between two hexes, the target 'Mech player decides which one (and uses this LOS for the remainder of the turn). A standing 'Mech is 2 levels tall; a prone 'Mech is 1 level tall.
+During a DFA attack, a 'Mech is considered adjacent to the target hex on its jump path. If the jump path passes exactly between two hexes adjacent to the target, the attacker chooses one. It is considered to be two levels above the level of the target's hex or the attacker's hex, whichever is higher, on the LOS.
+Intervening Terrain: Terrain along the LOS between the attacker/target (not including the current hex) is intervening if:
+- Its level is greater than or equal to the level of both Mechs.
+- Its level is greater than or equal to the attacker's level, and it is adjacent.
+- Its level is greater than or equal to the level of the target side, and it is adjacent to it.
+Partial Cover: A target 'Mech that is in the attacker's LOS and stands adjacent to an intervening hex (for hills/buildings; no bridges) that is one level higher than the base hex it is in receives Partial Cover. However, this does not apply if the attacker is of a higher level than the target. Modifier +1, if the hit area is the leg, the attack will damage the cover (does not hit the 'Mech).
+A 'Mech standing in a water hex at depth 1 receives partial cover. This also applies to attacks from higher level opponents.
+Indirect Fire: LRM can attack targets without LOS. Possible under the following conditions. Has LRM; target has no LOS; ally (spotter) has LOS on target (up to one each); spotter is not charging/DFA attacking
+*Spotter can attack with weapons, but adds +1 to himself.
+Aim Shot: You can attempt to hit a specified part of the target. Possible under the following conditions. Target is immobile; weapon type not AE/C/F; not indirect attack or R (repeated fire mode)
+Torso Rotation: Arm and torso weapon firing arcs are shifted one hex to the left or right. However, the arc of leg weapons (and kick attacks) is unaffected.
+Arm Reversal: Mechs designed without lower arm/hand actuators on both arms can flip both arms and fire in a backward arc instead of the normal arc.
+Prone position: Mechs with two arms can support themselves with one arm and fire while prone. Support arm and leg weapons cannot be used. Modification value +2
+Mech in charge attack: Cannot make weapon attacks.
+Mech in DFA attack: Cannot make weapon attacks.
+Weapon attack resolution
+Resolve weapon attacks one unit at a time, starting with the player who loses the initiative roll. Select the declared weapons in any order, fully resolving each hit before moving on to the next weapon (even for weapons that hit multiple times, such as missiles, fully resolve each hit before moving on to the next one). Similarly, after all weapons are fully resolved, move on to resolving the next 'Mech. All units' weapon attacks are simultaneous, so attacks declared during this phase are guaranteed to occur even if they are destroyed.
+Determination of target number (GATOR)
+Add them all together to determine the final value.
+Gunnery skill rating G gunnery
+Make Mechwarrior's gunnery skill the basic target number.
+Attacker movement modification A ttacker
+In the movement phase:
+Stand still +0; Walking +1; Running +2; Jumping +3; Prone state +2
+Target side movement correction T target
+Number of hexes moved:
++0 for 0-2; +1 for 3-4; +2 for 5-6; +3 for 7-9; +4 for 10-17; +5 for 18-24; +6 for 25 or more;
+Jump +1; Prone +1 (-2 if next to you); Unable to move -4
+Other fixes
+Intervening terrain modification: Forest hex +1; Forest hex +2
+Partial Cover: +1 if on target (including 'Mechs standing in water hexes at depth 1)
+Modification of target terrain: Forest hex +1; Forest hex +2
+Heat correction: Heat scale:
++0 for 0-7; +1 for 8-12; +2 for 13-16; +3 for 17-23; +4 for 24 and above
+Critical damage modification: Damage received up to the previous phase (ignoring damage during this phase) is:
+Sensor +2 (until the first time, unable to shoot if hit twice);
+Shoulder +4 (overwrites the modification values of other actuators in that arm);
+Upper arm/lower arm actuator each +1
+Special attack fix
+Indirect fire: ①Indirect fire modifier +1; ②Standard modifier for attacker/target (intervening terrain and partial cover is LOS of spotter); ③Standard modifier for spotter movement; ④Distance modifier from attacker to target (including minimum range modifier); ⑤+1 when attacking spotter's weapon
+Aim shot: Hit on 6-8 with -4,2d6 other than head; Hit with 6-8 with head +3,2d6
+*If 2d6 fails, parts are determined as usual.
+Multiple target correction: The second target is:
++1 each for front arc; +2 each for side/rear arcs
+Distance correction Range
+Short range +0; Medium range +2; Long range +4;
+(Minimum range value) - (Hex to target) +1
+Determining the hit location
+damage arc
+The direction of a standing Mech's legs determines its orientation, ignoring torso rotation. When determining the direction of attack to the damage arc, use the LOS at the time of attack.
+Prone 'Mech: Use the hex the prone 'Mech's head is facing as its front direction. Treat the 'Mech as if it were standing on its side facing the damage arc.
+Hit area
+For each hit, roll the hit part table and determine the part in the column that corresponds to the damage arc. At this time, never combine rolls from multiple parts.
+Hit area table
+
+2D6 |
+Left side |
+Front/Back |
+Right side |
+2 |
+Left torso (critical) |
+Central torso (critical) |
+Right torso (critical) |
+3 |
+left leg |
+Right arm |
+Right leg |
+4 |
+left arm |
+Right arm |
+Right arm |
+5 |
+left arm |
+Right leg |
+Right arm |
+6 |
+left leg |
+Right torso |
+Right leg |
+7 |
+Left torso |
+Central torso |
+Right torso |
+8 |
+Central torso |
+Left torso |
+Central torso |
+9 |
+Right torso |
+left leg |
+Left torso |
+10 |
+Right arm |
+left arm |
+left arm |
+11 |
+Right leg |
+left arm |
+left leg |
+12 |
+head |
+Head |
+head |
+*Partial cover: If the hit area is determined to be the leg, the attack will damage the cover (does not hit the 'Mech).
+Applying damage
+Follow the flowchart in the link below to deal with the damage. If part destruction or critical damage occurs, please refer to the link below.
+Damage resolution steps
+Part destruction and critical damage effects
+Aftermath of weapon attack
+Once all unit weapon attacks have been resolved, make all consciousness rolls resulting from damage to the MechWarrior this phase (1 point for head hits, 2 points for ammunition explosions). If successful, or if no consciousness roll was required, make a piloting skill roll (PSR) with all modifiers and counts due to damage in this phase (counts and modifiers are cumulative).
+▷Click here for PSR induction status (open/close)
+Situation that triggers PSR (does not apply the "already received" modifier for the damage itself)
+20 or more points of damage in 1 phase: +1
+engine shutdown

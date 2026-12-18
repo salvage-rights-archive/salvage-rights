@@ -1,0 +1,999 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Марс, бог войны</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header2.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="32b7609c6c70e9ceb0e14bb2954b2995" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=8461&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=8461&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Марс, бог войны</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=8461&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=32b7609c6c70e9ceb0e14bb2954b2995">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="8461" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="32b7609c6c70e9ceb0e14bb2954b2995" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			Сообщений: 10
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p179552" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179552&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p179552">Марс, бог войны</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179552&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179552"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">acefalcon</a></strong> &raquo; 12 ноя 2026, 13:06 </p>
+
+			
+
+			<div class="content">... или что бы было, если бы перед развалом Республики довели до ума концепцию сверхтяжёлого трехногого омнимеха.<br /><br />Все мы знаем, что Poseidon и Ares -- машины в общем-то прототипные, в серию пошедшие не от хорошей жизни. А что если размахнуться на все деньги?<br /><br />Mars MRS-O -- как раз такая машина. Микстеховый 200-тонный трёхногий омнимех с почти максимально возможной бронезащитой (48,5 т ферроламелярной брони). Максимальная скорость 32 км/ч (2/3) -- не проблема при весе носорога и толщине его шкуры.<br /><br />Даже с учётом встроенных в шасси 16 двойных клантеховых теплорассеивателей, Angel ECM и консоли для управления дронами, для омниподов остаётся 80 тонн и 44 критических слота.<br /><br />Конечно же он Difficult To Maintain и Oversized (плюс Non-Standard Parts). Из плюсов -- Command Mech (потому что это машина командира укрепрайона) и Stable.<br /><br />О цене и BV лучше не думать. Вообще. Не нужны вам эти циферки. Это босс уровня, не меньше.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-O<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Cost: 146,973,125 C-bills<br /><br />Weight: 200 tons<br />BV: 5,480<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 46 &#91;92&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />-----------------------------------------<br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />C3 Computer (Master)&nbsp; &nbsp; &nbsp; &nbsp;CT&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Small Pulse Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 2&nbsp; &nbsp; Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />Targeting Computer (Clan)&nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Базовая конфигурация проста в своей пошлости: шесть клантеховых ER PPC под прицельным компьютером с достаточным охлаждением. 90 единиц урона на дальней с шестью шансами на смертельный хедшот, без взрывающихся компонентов и боекомплекта. Головной компьютер C3-сети может добавить интереса на случай, если вдруг под рукой есть какие-нибудь наводчики полегче и пошустрее. Клантеховый Small Pulse Laser -- на закуску, для борьбы с пехотой.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-OA<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 143,894,375 C-bills<br /><br />Weight: 200 tons<br />BV: 4,443<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 21 &#91;42&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />------------------------------------------<br />Arrow IV (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Arrow IV (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Arrow IV (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Arrow IV (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Medium Pulse Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />Medium Pulse Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />Medium Pulse Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />Medium Pulse Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-------------------------------<br />Arrow IV Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Arrow IV Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Альтернативная конфигурация A -- артиллерийская платформа, способная запускать одновременно четыре клантеховых Arrow IV. Для самообороны в ближнем бою есть батарея клантеховых же Medium Pulse Laser. Прикрытого CASE II боекомплекта хватит на 20 полных залпов.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-OB<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Cost: 146,223,125 C-bills<br /><br />Weight: 200 tons<br />BV: 4,685<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 17 &#91;34&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />---------------------------------------------------<br />Improved Heavy Gauss Rifle&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 2&nbsp; &nbsp; Pod&nbsp; <br />Improved Heavy Gauss Rifle&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 2&nbsp; &nbsp; Pod&nbsp; <br />LRM 20 (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp; 6&nbsp; &nbsp; Pod&nbsp; <br />ER Large Pulse Laser (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;13&nbsp; &nbsp; Pod&nbsp; <br />ER Large Pulse Laser (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;13&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods) (R)&nbsp; &nbsp;LL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods)&nbsp; &nbsp; &nbsp; &nbsp;CL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods)&nbsp; &nbsp; &nbsp; &nbsp;LL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods) (R)&nbsp; &nbsp;CL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods)&nbsp; &nbsp; &nbsp; &nbsp;RL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods) (R)&nbsp; &nbsp;RL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-------------------------------------------------<br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Improved Heavy Gauss Rifle Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />LRM 20 Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />LRM 20 Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />LRM 20 Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />LRM 20 Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />Artemis IV FCS (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Альтернативная конфигурация B предназначена для боя на дальней и средней дистанции. Пара Improved Heavy Gauss, ER Large Pulse Laser и единственная клантеховая LRM 20 дают неплохой вес залпа. Охлаждения на альфа-страйк чуть-чуть не хватает, но это не критично. Боекомплекта много, систем CASE II -- тоже. Ноги забиты B-pod, чтобы бронепехота не лезла.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-OC<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 143,793,125 C-bills<br /><br />Weight: 200 tons<br />BV: 4,216<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 24 &#91;48&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />------------------------<br />MRM 40&nbsp; &nbsp; LT&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />MRM 40&nbsp; &nbsp; RA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />MRM 40&nbsp; &nbsp; LA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />MRM 40&nbsp; &nbsp; RT&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-----------------------------<br />MRM 40 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />MRM 40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />Apollo MRM FCS&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />Apollo MRM FCS&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />Apollo MRM FCS&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />Apollo MRM FCS&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Альтернативная конфигурация C -- это Очень Много Ракет на ближней и средней дистанции. Четыре MRM 40 c СУО Apollo. Больше ничего. Боекомплекта очень много, но он весь прикрыт CASE II. Охлаждения хватает впритык. Главная проблема -- нечем стрелять дальше 450 метров (15 гексов), что для машины 2/3 может быть больно. Если вдруг попадёт всем, противнику не поздоровится, но вероятность такого исхода очень сомнительная.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-OD<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 142,908,125 C-bills<br />Source: (Unknown)<br /><br />Weight: 200 tons<br />BV: 4,862<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 18 &#91;36&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />--------------------------------------<br />ER Large Laser (Clan)&nbsp; &nbsp;LA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />ER Large Laser (Clan)&nbsp; &nbsp;LA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />ER Large Laser (Clan)&nbsp; &nbsp;RA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />ER Large Laser (Clan)&nbsp; &nbsp;RA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />MML 7&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />MML 7&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />MML 7&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />MML 7&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br />Rotary AC/5 (Clan)&nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />Rotary AC/5 (Clan)&nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />----------------------------------<br />MML 7 SRM Ammo&nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 14&nbsp; &nbsp; Pod&nbsp; <br />MML 7 SRM Ammo&nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 14&nbsp; &nbsp; Pod&nbsp; <br />MML 7 SRM Ammo&nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 14&nbsp; &nbsp; Pod&nbsp; <br />MML 7 SRM Ammo&nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 14&nbsp; &nbsp; Pod&nbsp; <br />MML 7 LRM Ammo&nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 17&nbsp; &nbsp; Pod&nbsp; <br />MML 7 LRM Ammo&nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 17&nbsp; &nbsp; Pod&nbsp; <br />MML 7 LRM Ammo&nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 17&nbsp; &nbsp; Pod&nbsp; <br />MML 7 LRM Ammo&nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 17&nbsp; &nbsp; Pod&nbsp; <br />Rotary AC/5 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 20&nbsp; &nbsp; Pod&nbsp; <br />Rotary AC/5 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 20&nbsp; &nbsp; Pod&nbsp; <br />Rotary AC/5 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 20&nbsp; &nbsp; Pod&nbsp; <br />Rotary AC/5 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 20&nbsp; &nbsp; Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />Targeting Computer (Clan)&nbsp; &nbsp; &nbsp; CT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Альтернативная конфигурация D сильно перегружена разноплановым оружием -- четыре клантеховых ER Large Laser и две Rotary AC/5 под прицельным компьютером, четыре MML 7. Боекомплекта, прикрытого CASE II, традиционно много. Охлаждения едва хватает на стрельбу половиной из всего этого богатства.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-OE<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 156,550,625 C-bills<br /><br />Weight: 200 tons<br />BV: 4,177<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 16 &#91;32&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />---------------------------------------<br />Extended LRM 20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Extended LRM 20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Extended LRM 20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />C3 Computer (Master)&nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />C3 Computer (Master)&nbsp; &nbsp; &nbsp;LT&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />ER Medium Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 5&nbsp; &nbsp; Pod&nbsp; <br />ER Medium Laser (Clan)&nbsp; &nbsp;CT&nbsp; &nbsp; 5&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />--------------------------------------<br />Extended LRM 20 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;LT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Extended LRM 20 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Альтернативная конфигурация E -- дальнобойная машина командира C3-роты. Огневая мощь для такой махины на первый взгляд скромная -- три LRM 20 вдали, два клантеховых ER Medim Laser вблизи и на средней. Но ракетные пусковые не обычные, а повышенной дальности, так что ближе километра к ближайшему противнику этой машине обычно и подходить не надо. Единственная конфигурация, у которой есть кисти рук -- для самообороны от любителей ближнего боя с ракетными платформами.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Mars MRS-OU<br />Superheavy Tripod BattleMek<br /><br />Base Tech Level: Advanced Mixed (Base IS)<br />Tech Rating: F/X-X-X-F&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 148,581,875 C-bills<br /><br />Weight: 200 tons<br />BV: 5,093<br />Role: Juggernaut<br /><br />Movement: 2/3<br />Engine: 400 XL<br />Double Heat Sinks: 31 &#91;62&#93;<br />Cockpit: Superheavy Tripod Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 340 (Endo Steel)<br />Armor: 679 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 60&nbsp; &nbsp; &nbsp; &nbsp;90&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 20&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 33&nbsp; &nbsp; &nbsp; &nbsp;65&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 42&nbsp; &nbsp; &nbsp; &nbsp;83&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />--------------------------------------------------<br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />ER PPC (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp;15&nbsp; &nbsp; Pod&nbsp; <br />HAG/40 (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RT&nbsp; &nbsp; 8&nbsp; &nbsp; Pod&nbsp; <br />Large Pulse Laser (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Large Pulse Laser (Clan)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp;10&nbsp; &nbsp; Pod&nbsp; <br />Improved Heavy Large Laser (Clan)&nbsp; &nbsp;LA&nbsp; &nbsp;18&nbsp; &nbsp; Pod&nbsp; <br />Improved Heavy Large Laser (Clan)&nbsp; &nbsp;RA&nbsp; &nbsp;18&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />---------------------------------------------------<br />Hyper-Assault Gauss Rifle/40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Hyper-Assault Gauss Rifle/40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Hyper-Assault Gauss Rifle/40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Hyper-Assault Gauss Rifle/40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Hyper-Assault Gauss Rifle/40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Hyper-Assault Gauss Rifle/40 Ammo&nbsp; &nbsp;RT&nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />--------------------------------------------<br />Angel ECM Suite&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; CT&nbsp; Fixed&nbsp; <br />Remote Drone Command Console&nbsp; &nbsp; &nbsp; &nbsp;HD&nbsp; Fixed&nbsp; <br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;LL&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;RL&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;LT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;CT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;RT&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;CL&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />BattleMech/Vehicle HarJel System&nbsp; &nbsp;RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br />CASE II&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;Pod&nbsp; &nbsp;<br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />---------------------<br />Oversized&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Difficult to Maintain&nbsp; <br />Command Mech&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Non-Standard Parts&nbsp; &nbsp; &nbsp;<br /></code></dd></dl><br /><br />Альтернативная конфигурация U предназначена для действий в вакууме, поэтому большинство локаций, кроме головы, защищены от разгерметизации харгелем. Высокая огневая мощь на дальней дистанции обеспечивается сочетание двух клантеховых ER PPC, двух Large Pulse laser и HAG/40, на средней протонники можно заменить на Improved Heavy large Laser'ы. Охлаждение примерно в полтора раза хуже, чем хотелось бы. Неплохо подходит для борьбы с АКИ, пытающимися штурмовать лунные базы (хотя при малой гравитации HAG/40 работает хуже, чем при невесомости).</div>
+
+			<div id="sig179552" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179552">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">1764</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">3662</a> раз.</dd>
+		<dd><strong>Награды:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179555" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179555&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179555"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179555&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179555"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 12 ноя 2026, 15:21 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>acefalcon писал(а):</cite>шесть клантеховых ER PPC под прицельным компьютером с достаточным охлаждением</div></blockquote><br />...и если прибавить, что в кабине такого меха скорее окажется опытный стрелок с абилкой на ер-пипсы, чем регуляр, то секир-башка вражеским мехам он будет делать регулярно через <span style="font-style: italic">called shots</span><br /><blockquote><div><cite>acefalcon писал(а):</cite>Четыре MRM 40 c СУО Apollo.</div></blockquote><br />В свете нового правила по <span style="font-style: italic">saturation mode</span> тоже штука зело полезная.</div>
+
+			<div id="sig179555" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179555">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179556" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179556&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179556"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179556&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179556"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Fulcrum</a></strong> &raquo; 12 ноя 2026, 20:56 </p>
+
+			
+
+			<div class="content">Как и в прошлый раз, скажу, что МРМ любят К3. 80 МРМ под К3 это страшно <img src="./images/smilies/icon_surprised.gif" alt=":o" title="Surprised" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179556">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Fulcrum</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1024</dd><dd><strong>Зарегистрирован:</strong> 02 сен 2014, 18:24</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">187</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">468</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179558" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179558&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179558"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179558&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179558"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Strange_novice</a></strong> &raquo; 12 ноя 2026, 21:39 </p>
+
+			
+
+			<div class="content">Скромное очарование микстеха (турнирное, если что).<br />200 тонн, квад, 6 клановских больших пульсирующих лазеров, достаточное охлаждение, пусковая ракет ближнего боя с одной тонной дымовых ракет, ЕЦМ на всякий случай и 620 пунктов упрочнённой брони. Просто и без изысков - обкидываемся дымами (желательно действовать парами), ложимся в направлении противника (желательно в густой лес) и начинаем давить на гашетку. На ответный огонь можно очень долго не обращаться внимания. В принципе, даже потеря всех четырёх ног и одного полуторса не приведёт к выходу меха из строя. А ковырять эквивалент 1240 пунктов обычной брони можно очень и очень долго. Упасть мы не можем - мы уже лежим, штрафов на стрельбу за лежачее положение квад не имеет. Дымовое облако как раз высоты 2 (равно как и лес), так что добавляет сложности попадания по лежачему сверхбольшому меху, -1 за попадание за наш размер как раз компенсирует +1 за наше лежачее положение. Таранить нас всё равно нельзя (по крайней мере так считает мека), а подбегать и пинать под 6 клановских тяжёлых пульсов - ну милости просим. Пульсирующие лазеры с их -2 на стрельбу с лихвой компенсируют неточность сверхтяжёлого меха +1 на попадание по обычным мехам. Мелочь, а приятно. Вот это действительно босс )))<br />N.B. А структура у нас внутрисферная, так что чисто технически шасси у нас внутрисферной выделки.<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;">AT-ST-2 ATS-02<br />Superheavy Quad BattleMek<br /><br />Base Tech Level: Advanced Mixed &#40;Base IS&#41;<br />Tech Rating*: F/X-X-F-F<br />Earliest Tech Date*: 3077 &#40;Jihad&#41;<br />Availability 	     	Era 	     <br />Prototype* 	     	- 	     <br />Production* 	     	3080+ &#40;Jihad and onwards&#41; 	     <br />Common* 	     	- 	     <br /><br />Cost: 106,456,000 C-bills<br />Source: &#40;Unknown&#41;<br /><br />Weight: 200 tons<br />BV: 4,882<br /><br />Movement: 2/2<br />Engine: 400 XL<br />Double Heat Sinks: 31 [62]<br />Cockpit: Superheavy Cockpit<br />Gyro: Superheavy Gyro<br /><br />Internal: 316 &#40;Endo Steel&#41;<br />Armor: 620 &#40;Hardened&#41;<br />	     	Internal 	     	Armor 	     		     		     <br />Head 	     	4 	     	12 	     		     		     <br />Center Torso 	     	60 	     	100 	     		     		     <br />Center Torso &#40;rear&#41; 	     		     	20 	     		     		     <br />Right Torso 	     	42 	     	64 	     		     		     <br />Right Torso &#40;rear&#41; 	     		     	20 	     		     		     <br />Left Torso 	     	42 	     	64 	     		     		     <br />Left Torso &#40;rear&#41; 	     		     	20 	     		     		     <br />Front Right Leg 	     	42 	     	80 	     		     		     <br />Front Left Leg 	     	42 	     	80 	     		     		     <br />Rear Right Leg 	     	42 	     	80 	     		     		     <br />Rear Left Leg 	     	42 	     	80 	     		     		     <br /><br />Weapons 	     	Loc 	     	Heat 	     		     <br />Large Pulse Laser &#40;T&#41; &#40;Clan&#41; 	     	LT 	     	10 	     		     <br />Large Pulse Laser &#40;T&#41; &#40;Clan&#41; 	     	LT 	     	10 	     		     <br />Large Pulse Laser &#40;T&#41; &#40;Clan&#41; 	     	LT 	     	10 	     		     <br />Large Pulse Laser &#40;Clan&#41; 	     	RT 	     	10 	     		     <br />Large Pulse Laser &#40;Clan&#41; 	     	RT 	     	10 	     		     <br />Large Pulse Laser &#40;T&#41; &#40;Clan&#41; 	     	LT 	     	10 	     		     <br />SRM 6 &#40;Clan&#41; 	     	CT 	     	4 	     		     <br /><br />Ammo 	     	Loc 	     	Shots 	     		     <br />SRM 6 &#40;Clan&#41; Smoke Ammo 	     	RLL 	     	15 	     		     <br /><br />Equipment 	     	Loc 	     		     <br />BattleMech Turret &#40;Quad&#41; 	     	LT 	     		     <br />Angel ECM Suite 	     	HD</div></div></div></div>
+
+			<div id="sig179558" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179558">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179561" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179561&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179561"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179561&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179561"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 13 ноя 2026, 07:47 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Strange_novice</span>, вот это слоник так слоник <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			<div id="sig179561" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179561">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179562" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179562&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179562"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179562&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179562"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">DELmar</a></strong> &raquo; 13 ноя 2026, 10:53 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Strange_novice</span><br />для полного счастья только прицельного комплюхтеру не хватаеть)))</div>
+
+			<div id="sig179562" class="signature">«А мы построим свое человечество, без пороков и политических проституток!» А. Керенеский (С)</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179562">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=343_1534362891.png" width="130" height="131" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=343&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">DELmar</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 3645</dd><dd><strong>Зарегистрирован:</strong> 07 авг 2009, 23:22</dd><dd><strong>Откуда:</strong> Брянск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=343&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">2741</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=343&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">855</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179563" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179563&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179563"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179563&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179563"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=500&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">evil_one</a></strong> &raquo; 13 ноя 2026, 11:26 </p>
+
+			
+
+			<div class="content">Прицельный компьютер был на втором таком мехе. Мы со Стренджем на них затащили международный турнир. В финале против нас было 2 суперхеви: с 4 HAG40 и 19 Streak SRM 6.</div>
+
+			<div id="sig179563" class="signature">Russian Jade Falcon, Gyrfalcon Galaxy</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179563">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=500&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=500_1285080820.jpg" width="130" height="203" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=500&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">evil_one</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 889</dd><dd><strong>Зарегистрирован:</strong> 07 окт 2009, 20:35</dd><dd><strong>Откуда:</strong> Красноярск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=500&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">227</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=500&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">565</a> раз.</dd>
+		<dd><strong>Награды:</strong> 9</dd>
+			<dd>
+				
+					<img src="./images/medals/redcorsair.gif" border="0" alt="Красный Корсар (1)" title="Красный Корсар (1)"  width="45"  />
+				
+					<img src="./images/medals/catn.gif" border="0" alt="Кольца вокруг гнезда (1)" title="Кольца вокруг гнезда (1)"  width="45"  />
+				
+					<img src="./images/medals/irregularsvswings.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe2st.png" border="0" alt="Великое Гранд Кишение-11, 2ст. (1)" title="Великое Гранд Кишение-11, 2ст. (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/BO3113_gold.png" border="0" alt="BO-3113 золото (1)" title="BO-3113 золото (1)"  width="45"  />
+				
+					<img src="./images/medals/13grandkishe3st.png" border="0" alt="Великое Осенее Кишение-13, 3ст (1)" title="Великое Осенее Кишение-13, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/vesen2.gif" border="0" alt="Великое Весеннее Кише-14, 2ст (1)" title="Великое Весеннее Кише-14, 2ст (1)"  width="45"  />
+				
+					<img src="./images/medals/Dragon_Silver_Scales.png" border="0" alt="Уроборос-2014 серебро (1)" title="Уроборос-2014 серебро (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="icq-icon"><a href="http://www.icq.com/people/338783403/" onclick="popup(this.href, 550, 320); return false;" title="ICQ"><span>ICQ</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179564" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179564&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179564"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179564&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179564"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=280&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">DoubleGreen</a></strong> &raquo; 13 ноя 2026, 11:56 </p>
+
+			
+
+			<div class="content"><img src="./images/smilies/icon_surprised.gif" alt=":o" title="Surprised" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> Император одобряет.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179564">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=280&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995"><img src="./download/file.php?avatar=280_1597690761.jpg" width="130" height="220" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=280&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">DoubleGreen</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1068</dd><dd><strong>Зарегистрирован:</strong> 25 июн 2009, 19:09</dd><dd><strong>Откуда:</strong> Терра</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=280&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">274</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=280&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">225</a> раз.</dd>
+		<dd><strong>Награды:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/vesen1.gif" border="0" alt="Великое Весеннее Кише-14, 1ст (1)" title="Великое Весеннее Кише-14, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="https://www.youtube.com/@Dekard_Cain" title="WWW: https://www.youtube.com/@Dekard_Cain"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179573" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179573&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179573"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179573&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179573"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Fulcrum</a></strong> &raquo; 13 ноя 2026, 23:37 </p>
+
+			
+
+			<div class="content">Стрендж прошел батлтех  <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179573">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Fulcrum</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1024</dd><dd><strong>Зарегистрирован:</strong> 02 сен 2014, 18:24</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">187</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">468</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p179578" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179578&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p179578"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179578&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995#p179578"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3784&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">yoiuROKer</a></strong> &raquo; 14 ноя 2026, 05:01 </p>
+
+			
+
+			<div class="content">Мой старенький подход к 200-тонному триподу. Шесть стрик ЛРМ 20, четыре клановых больших ЕР лазера. Не оптимально, но вышло прикольно.<br /><br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;"><img src="https://sun9-87.vkuserphoto.ru/s/v1/ig2/8ZEtBvEd9_94t-PX9yekqihk5YsDoi24qnLXhtJpkOYsFjgtyxqnegGdNSAv4abKKnBtyc00CAYSk4Vk5cBf7gHC.jpg?quality=95&amp;as=32x28,48x42,72x63,108x94,160x139,240x209,360x313,480x417,540x470,640x556,720x626,958x833&amp;from=bu&amp;u=diYlicQVf4a29eTcEafRSM5VCpkd2bgSPVfpmLVefJg&amp;cs=958x0" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><img src="https://sun9-56.vkuserphoto.ru/s/v1/ig2/1X1g4JgltChr7YRqOl8rBkFiKUV-MPpOil1uAkUeWFmISGttpfMeWJ3_7CFVMDxXJVV_sL8fIYw8u9-5U2PUnXCG.jpg?quality=95&amp;as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&amp;from=bu&amp;u=KDv2QTp0H5DmODsSNczd-zZFQhFf-TocKI2FFc1KWb0&amp;cs=2560x0" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div></div></div></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179578">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=3784&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">yoiuROKer</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Новичок</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 16</dd><dd><strong>Зарегистрирован:</strong> 13 авг 2025, 18:58</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3784&amp;give=true&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">6</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=3784&amp;give=false&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">31</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<form id="viewtopic" method="post" action="./viewtopic.php?f=44&amp;t=8461&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">
+
+	<fieldset class="display-options" style="margin-top: 0; ">
+		
+		<label>Показать сообщения за: <select name="st" id="st"><option value="0" selected="selected">Все сообщения</option><option value="1">1 день</option><option value="7">7 дней</option><option value="14">2 недели</option><option value="30">1 месяц</option><option value="90">3 месяца</option><option value="180">6 месяцев</option><option value="365">1 год</option></select></label>
+		<label>Поле сортировки <select name="sk" id="sk"><option value="a">Автор</option><option value="t" selected="selected">Время размещения</option><option value="s">Заголовок</option></select></label> <label><select name="sd" id="sd"><option value="a" selected="selected">по возрастанию</option><option value="d">по убыванию</option></select> <input type="submit" name="sort" value="Перейти" class="button2" /></label>
+		
+	</fieldset>
+
+	</form>
+	<hr />
+
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=8461&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			Сообщений: 10
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=32b7609c6c70e9ceb0e14bb2954b2995" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=32b7609c6c70e9ceb0e14bb2954b2995">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=32b7609c6c70e9ceb0e14bb2954b2995">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

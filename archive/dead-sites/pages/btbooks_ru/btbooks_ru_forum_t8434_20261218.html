@@ -1,0 +1,480 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Сверхсобака</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=432e7ac536a3dbeba1490a1622300587" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header2.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=432e7ac536a3dbeba1490a1622300587" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=432e7ac536a3dbeba1490a1622300587" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=432e7ac536a3dbeba1490a1622300587" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="432e7ac536a3dbeba1490a1622300587" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=432e7ac536a3dbeba1490a1622300587" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=432e7ac536a3dbeba1490a1622300587">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=432e7ac536a3dbeba1490a1622300587">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=432e7ac536a3dbeba1490a1622300587">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=8434&amp;sid=432e7ac536a3dbeba1490a1622300587&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=432e7ac536a3dbeba1490a1622300587" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=432e7ac536a3dbeba1490a1622300587" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=432e7ac536a3dbeba1490a1622300587">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=432e7ac536a3dbeba1490a1622300587" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=8434&amp;sid=432e7ac536a3dbeba1490a1622300587">Сверхсобака</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=432e7ac536a3dbeba1490a1622300587" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=8434&amp;sid=432e7ac536a3dbeba1490a1622300587" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=432e7ac536a3dbeba1490a1622300587">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="8434" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="432e7ac536a3dbeba1490a1622300587" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			1 сообщение
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p179490" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=179490&amp;sid=432e7ac536a3dbeba1490a1622300587" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p179490">Сверхсобака</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=179490&amp;sid=432e7ac536a3dbeba1490a1622300587#p179490"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=432e7ac536a3dbeba1490a1622300587">acefalcon</a></strong> &raquo; 06 ноя 2026, 22:41 </p>
+
+			
+
+			<div class="content">Попытка Вольчей империи в 3160-х запустить в производство &quot;относительно простой и эффективный&quot; омнимех для Третьей лиги. Назван в честь вымершего терранского хищника эпициона, самого крупного из псовых.<br /><br />Получилось... специфично. Шасси даже на бумаге не впечатляющее - 40 т, 97 км/ч, 10 тонн ферроламеллярной брони (хотя это впечатляет -- защита не хуже, чем у иных тяжёлых мехов), 10 двойных теплорассеивателей и XL-реактор. Удачная конструкция гироскопа обеспечивает устойчивость (DQ: Stable), а вот с защитой кокпита намудрили (DQ: Weak Head Armor (1)). Но главная проблема -- для упрощения проектирования и производства в корпусе омниподов нет. Все 16 тонн полезной нагрузки только в руках и ногах, а места там не очень много. Зато бронепехоту носить удобно.<br /><br />Картинка сделана новой GPT Image<br /><br /><a href="https://ltdfoto.ru/image/GhR3YA" class="postlink" rel="nofollow" onclick="this.target='_blank';"><img src="https://ltdfoto.ru/images/2026/11/06/gpt-image-2.5-sunburst_b_A_battlemech.jpg" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></a><br /><br />Prime - простой и понятный универсальный боец. ER LPL и ATM 12 с тремя тоннами боекомплекта -- разумное сочетание, к которому сложно придраться. Охлаждения немного не хватает, но это не критично.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Epicyon Prime<br />BattleMek<br /><br />Base Tech Level: Advanced (Clan)<br />Tech Rating: F/X-X-X-E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Cost: 9,476,950 C-bills<br /><br />Weight: 40 tons<br />BV: 1,678<br /><br />Movement: 6/9<br />Engine: 240 XL<br />Double Heat Sinks: 10 &#91;20&#93;<br />Cockpit: Standard Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 67 (Endo Steel)<br />Armor: 137 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;9&nbsp; &nbsp; &nbsp; &nbsp; <br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp;18&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5&nbsp; &nbsp; &nbsp; &nbsp; <br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />-----------------------------------------<br />ATM 12&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 8&nbsp; &nbsp; Pod&nbsp; <br />ER Large Pulse Laser (Q)&nbsp; &nbsp;RA&nbsp; &nbsp;13&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />--------------------------------------------<br />Extended-Range ATM/12 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />High-Explosive ATM/12 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Standard ATM/12 Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />-------------------<br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Weak Head Armor (1)&nbsp; <br /><br />Weapon Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />--------------------------------------------------<br />ER Large Pulse Laser (RA): Jettison-Capable Weapon&nbsp; <br /></code></dd></dl><br /><br />Альтернативная конфигурация A рассчитана на прокручивание больших дыр на ближней дистанции. Пара Improved Heavy Large Laser стреляют мощно, греются тоже. Охлаждения без использования экстренных мер (Coolant Pod) не хватает.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Epicyon A <br />BattleMek<br /><br />Base Tech Level: Advanced (Clan)<br />Tech Rating: F/X-X-X-E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 9,321,200 C-bills<br /><br />Weight: 40 tons<br />BV: 1,606<br /><br />Movement: 6/9<br />Engine: 240 XL<br />Double Heat Sinks: 16 &#91;32, 48 with Coolant Pod&#93;<br />Cockpit: Standard Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 67 (Endo Steel)<br />Armor: 137 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;9&nbsp; &nbsp; &nbsp; &nbsp; <br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp;18&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5&nbsp; &nbsp; &nbsp; &nbsp; <br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />-----------------------------------------------<br />Improved Heavy Large Laser (Q)&nbsp; &nbsp;RA&nbsp; &nbsp;18&nbsp; &nbsp; Pod&nbsp; <br />Improved Heavy Large Laser (Q)&nbsp; &nbsp;LA&nbsp; &nbsp;18&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-----------------------------<br />Coolant Pod&nbsp; &nbsp;RA&nbsp; &nbsp; 1&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />Coolant Pod&nbsp; &nbsp;LA&nbsp; &nbsp; 1&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />-------------------<br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Weak Head Armor (1)&nbsp; <br /><br />Weapon Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />--------------------------------------------------------<br />Improved Heavy Large Laser (RA): Jettison-Capable Weapon&nbsp; <br />Improved Heavy Large Laser (LA): Jettison-Capable Weapon&nbsp; <br /></code></dd></dl><br /><br />Альтернативная конфигурация B -- вспомогательная. Тот случай, когда на одно шасси просто навалили оружие и оборудование для любой вспомогательной задачи, которая пришла в голову конструкторам, а потом воинов поставили перед фактом: теперь вы на этом сражаетесь. Низкая дальность прыжка (всего 120 м) связана с тем, что ни пятый, ни шестой прыжковый ускорители в торс не влезли (там же нет омниподов!). Огневая мощь... ну стрелять есть чем, и на том спасибо.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Epicyon B<br />BattleMek<br /><br />Base Tech Level: Advanced (Clan)<br />Tech Rating: F/X-X-X-E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 10,754,100 C-bills<br /><br />Weight: 40 tons<br />BV: 1,510<br /><br />Movement: 6/9/4<br />Engine: 240 XL<br />Double Heat Sinks: 10 &#91;20&#93;<br />Cockpit: Standard Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 67 (Endo Steel)<br />Armor: 137 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;9&nbsp; &nbsp; &nbsp; &nbsp; <br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp;18&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5&nbsp; &nbsp; &nbsp; &nbsp; <br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />----------------------------------<br />Plasma Cannon (Q)&nbsp; &nbsp;RA&nbsp; &nbsp; 7&nbsp; &nbsp; Pod&nbsp; <br />AP Gauss Rifle&nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />AP Gauss Rifle&nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />AP Gauss Rifle&nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />AP Gauss Rifle&nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />TAG&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />SRM 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 3&nbsp; &nbsp; Pod&nbsp; <br />SRM 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 3&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-------------------------------------------------<br />Plasma Cannon Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp; 10&nbsp; &nbsp; Pod&nbsp; <br />Anti-Personnel Gauss Rifle Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 40&nbsp; &nbsp; Pod&nbsp; <br />SRM 4 Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp; 25&nbsp; &nbsp; Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Omni&nbsp; <br />--------------------------<br />Angel ECM Suite&nbsp; &nbsp;RA&nbsp; &nbsp;Pod&nbsp; <br />Active Probe&nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp;Pod&nbsp; <br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />-------------------<br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Weak Head Armor (1)&nbsp; <br /><br />Weapon Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />-------------------------------------------<br />Plasma Cannon (RA): Jettison-Capable Weapon&nbsp; <br /></code></dd></dl><br /><br />Альтернативная конфигурация C явно создавалась под тлетворным соколиным влиянием, иначе чем ещё объяснить связку кластерной автопушки с одной тонной боекомплекта и когтей? Последние были бы неплохим оружием <strike>ного</strike>рукопашной, если бы сочетались с TSM или были бы установлены на машине потяжелее.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Epicyon C <br />BattleMek<br /><br />Base Tech Level: Advanced (Clan)<br />Tech Rating: F/X-X-X-E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 8,603,175 C-bills<br /><br />Weight: 40 tons<br />BV: 1,278<br /><br />Movement: 6/9<br />Engine: 240 XL<br />Double Heat Sinks: 10 &#91;20&#93;<br />Cockpit: Standard Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 67 (Endo Steel)<br />Armor: 137 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;9&nbsp; &nbsp; &nbsp; &nbsp; <br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp;18&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5&nbsp; &nbsp; &nbsp; &nbsp; <br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />-----------------------------------<br />LB 5-X AC (Q)&nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />ER Large Laser (Q)&nbsp; &nbsp;RA&nbsp; &nbsp;12&nbsp; &nbsp; Pod&nbsp; <br />ER Flamer&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-------------------------------------<br />LB 5-X Cluster Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 20&nbsp; &nbsp; Pod&nbsp; <br /><br />Equipment&nbsp; &nbsp;Loc&nbsp; &nbsp;Omni&nbsp; <br />----------------------<br />Talons&nbsp; &nbsp; &nbsp;RL/LL&nbsp; &nbsp;Pod&nbsp; <br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />-------------------<br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Weak Head Armor (1)&nbsp; <br /><br />Weapon Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />--------------------------------------------<br />LB 5-X AC (LA): Jettison-Capable Weapon&nbsp; &nbsp; &nbsp; &nbsp;<br />ER Large Laser (RA): Jettison-Capable Weapon&nbsp; <br /></code></dd></dl><br /><br />Альтернативная конфигурация D строится вокруг среднекалиберной ультра-автопушки (что само по себе неплохо). Вопросы вызывает подборка вспомогательного вооружения, рассчитанная в основном на то, чтобы не вляпаться в пехоту или бронепехоту.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Epicyon D<br />BattleMek<br /><br />Base Tech Level: Advanced (Clan)<br />Tech Rating: F/X-X-X-E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Cost: 8,617,350 C-bills<br />Source: (Unknown)<br /><br />Weight: 40 tons<br />BV: 1,272<br /><br />Movement: 6/9<br />Engine: 240 XL<br />Double Heat Sinks: 10 &#91;20&#93;<br />Cockpit: Standard Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 67 (Endo Steel)<br />Armor: 137 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;9&nbsp; &nbsp; &nbsp; &nbsp; <br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp;18&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5&nbsp; &nbsp; &nbsp; &nbsp; <br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />-----------------------------------------------<br />Ultra AC/10 (Q)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp; 3&nbsp; &nbsp; Pod&nbsp; <br />ER Micro Laser (R)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LL&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />ER Micro Laser&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />ER Micro Laser&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />ER Micro Laser (R)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RL&nbsp; &nbsp; 1&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods)&nbsp; &nbsp;RL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Anti-BattleArmor Pods (B-Pods)&nbsp; &nbsp;LL&nbsp; &nbsp; 0&nbsp; &nbsp; Pod&nbsp; <br />Heavy Medium Laser&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 7&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />----------------------------------<br />Ultra AC/10 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 10&nbsp; &nbsp; Pod&nbsp; <br />Ultra AC/10 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 10&nbsp; &nbsp; Pod&nbsp; <br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />-------------------<br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Weak Head Armor (1)&nbsp; <br /><br />Weapon Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br />-----------------------------------------<br />Ultra AC/10 (RA): Jettison-Capable Weapon&nbsp; <br /></code></dd></dl><br /><br />Альтернативная конфигурация U -- неожиданно разумная (для Epicyon) подборка оружия для действий под водой. Четыре UMU обеспечивают приемлемую мобильность, а две LRT 20 и Medium Pulse Laser -- более чем солидную огневую мощь на дистанциях, на которых не адаптированным для подводных боёв мехов редко когда есть чем ответить. Стоит верхней части корпуса высунуться из воды, как эта конфигурация почти беспомощна.<br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Epicyon U<br />BattleMek<br /><br />Base Tech Level: Advanced (Clan)<br />Tech Rating: F/X-X-X-E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br /><br />Cost: 9,167,200 C-bills<br /><br />Weight: 40 tons<br />BV: 1,793<br /><br />Movement: 6/9/0/4<br />Engine: 240 XL<br />Double Heat Sinks: 10 &#91;20&#93;<br />Cockpit: Standard Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 67 (Endo Steel)<br />Armor: 137 (Ferro-Lamellor)<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Internal&nbsp; Armor&nbsp; &nbsp; &nbsp; <br />----------------------------------------<br />Head&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;9&nbsp; &nbsp; &nbsp; &nbsp; <br />Center Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp;18&nbsp; &nbsp; &nbsp; &nbsp;<br />Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5&nbsp; &nbsp; &nbsp; &nbsp; <br />Left Torso&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;15&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp; <br />Right Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Arm&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;12&nbsp; &nbsp; &nbsp; &nbsp;<br />Right Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br />Left Leg&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 10&nbsp; &nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp;<br /><br />Weapons&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Heat&nbsp; Omni&nbsp; <br />-----------------------------------<br />LRT 20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LA&nbsp; &nbsp; 6&nbsp; &nbsp; Pod&nbsp; <br />LRT 20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RA&nbsp; &nbsp; 6&nbsp; &nbsp; Pod&nbsp; <br />Medium Pulse Laser&nbsp; &nbsp;RA&nbsp; &nbsp; 4&nbsp; &nbsp; Pod&nbsp; <br /><br />Ammo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Loc&nbsp; Shots&nbsp; Omni&nbsp; <br />-----------------------------<br />LRT 20 Ammo&nbsp; &nbsp;RA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br />LRT 20 Ammo&nbsp; &nbsp;LA&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;Pod&nbsp; <br /><br />Equipment&nbsp; Loc&nbsp; Omni&nbsp; <br />--------------------<br />UMU&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LL&nbsp; &nbsp;Pod&nbsp; <br />UMU&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RL&nbsp; &nbsp;Pod&nbsp; <br />UMU&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LL&nbsp; &nbsp;Pod&nbsp; <br />UMU&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;RL&nbsp; &nbsp;Pod&nbsp; <br /><br />Carrying Capacity&nbsp; &nbsp; &nbsp; &nbsp;<br />----------------------<br />One battle armor squad&nbsp; <br /><br />Quirks&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />-------------------<br />Stable&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />Weak Head Armor (1)&nbsp; <br /></code></dd></dl></div>
+
+			<div id="sig179490" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile179490">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=432e7ac536a3dbeba1490a1622300587"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=432e7ac536a3dbeba1490a1622300587">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=432e7ac536a3dbeba1490a1622300587">1764</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=432e7ac536a3dbeba1490a1622300587">3662</a> раз.</dd>
+		<dd><strong>Награды:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=8434&amp;sid=432e7ac536a3dbeba1490a1622300587" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			1 сообщение
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=432e7ac536a3dbeba1490a1622300587" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=432e7ac536a3dbeba1490a1622300587" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=432e7ac536a3dbeba1490a1622300587">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=432e7ac536a3dbeba1490a1622300587">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=432e7ac536a3dbeba1490a1622300587">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

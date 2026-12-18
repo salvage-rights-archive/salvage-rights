@@ -1,0 +1,220 @@
+# English translation (machine translation)
+Source file: pages/clanwolf_net/clanwolf_net_viewpage_4_20261218.html
+Title: Touman - ClanWolf Netzwerk
+Source URL: https://www.clanwolf.net/viewpage.php?page_id=4
+Source language: German (de)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (7977 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.clanwolf.net/viewpage.php?page_id=4
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_viewpage_4_20261218.html
+TITLE: Touman - ClanWolf Network
+| |
+01 We are the founder's clan!
+02 We live according to Kerensky's vision!
+03 We exist to return to Terra!
+R8 CW attacks Blair Atholl (CJF).
+R8 CJF attacks Romulus (CW).
+R8 Romulus is now owned by CJF
+|
+|
+| |     |
+|
+|
+|
+|
+|
+|
+0 1 2 3 4 5 6 7 8 (*W6)
+0 1 2 3 (*W10)
+|
+|
+Meldric
+10/22/2026 8:53:19 AM
+2d6(7)+0d10(0)=7
+Litter list
+|
+|
+PhoenixCon
+Recruitment
+Requirements
+Application
+Signatures
+----------------------
+Rituals
+Ritual process
+----------------------
+Memory
+Blood law
+Doctrine
+Touman
+Master Codex
+Codex
+----------------------
+Avatar
+Documents
+History of IS
+The clans
+----------------------
+Clan Wolf
+Clan language
+Clan military
+Ranks
+Plan training
+----------------------
+Training / times
+Combat language
+Training modules
+Tactical maps
+Operation planning
+Online Mechlab
+Forum area
+Do not show forum in menu
+Do not show forum in menu
+Do not show dice results in menu
+|
+|
+|
+|
+Frame on / off (stats)
+Open window
+|
+|
+●   Ulric
+|
+|
+|
+C3
+S1/R8 [~-752h]
+-CW | 7.5.53 | > 2d      |
+- CJF | 7.5.53 | > 2d      |
+R8 |   |   CW | >> | Blair Atholl [CJF]     |
+R8 |   |    Romulus    >>   CJF     |
+|
+|
+Status:
+OFFLINE
+7.5.53
+|
+|
+Touman |
+Memory
+|
+Blood law
+|
+Doctrine
+|
+Touman
+|
+Master Codex
+|
+Codex
+|
+|
+Icon | CL | TRI | R | S | Pilot | Call sign | Insignia |
+| Gamma Galaxy (The Wolf Hussars) | |
+| Gamma Galaxy is almost as traditional as Alpha. In addition to the traditions common to all Wolf units, Gamma Warriors proudly wear the commemorative insignia. Gamma Galaxy claims kinship with the warriors of the SLDF and all honorable warriors throughout history. Each warrior who is tested in the Galaxy receives a unit's badge and must know the history of that unit as well as that of their own clan.
+The leadership of the Gamma Galaxy is organized in the Bronze Keshik. The Bronze Keshik is made up of various military branches. There are two MechStars and one Elemental Star, each with air/space fighter support.
+|
+|
+| Galaxy Gamma Command (The Bronze Keshik) | ', TITLE,'Galaxy Gamma Command (The Bronze Keshik)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 400, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+| The Bronze Keshik consists of a trinary of Mechs, Elementals and Aerospace Fighters. There is also a trinary support that can be used as required.
+|
+|   | Trinary Galaxy Command (The Brazen Jinn) | ', TITLE,'Trinary Galaxy Command (The Brazen Jinn)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+| | Galaxy Commander | ', TITLE,'Galaxy Commander', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | GCom Dexter KERENSKY | NPC: Hunter | |
+|   |       |   | SCpt Lena FETLADRAL | NPC: Paladin | |
+|   |       |   | EPCom Gaven KERENSKY | NPC: Gaven | |
+|   |       |   | EPCom Gerram WARD | NPC: Gerram | |
+| | Alpha Command Star | ', TITLE,'Alpha Command Star', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCpt Dalk CARNS | NPC: Maneater | |
+|   |       |   | MW Murguia CARNS | NPC: Murguia | |
+|   |       |   | MW Palitrice RADICK | NPC: Palitrice | |
+|   |       |   | MW Livengood | NPC: Livengood | |
+|   |       |   | PPCom Librado LEROUX | NPC: Librado | |
+
+|   |       |   | Pilot Meredith | NPC: Meredith | |
+| | Bravo Command Star | ', TITLE,'Bravo Command Star', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCom Dane FETLADRAL | NPC: Dane | |
+|   |       |   | MW Beal | NPC: Beal | |
+|   |       |   | MW Leeam | NPC: Leeam | |
+|   |       |   | MW Res | NPC: Res | |
+|   |       |   | PPCom Diman CHIN | NPC: Diman | |
+|   |       |   | Pilot Zilla | NPC: Zilla | |
+| | Charlie Command Star | ', TITLE,'Charlie Command Star', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | ESCom Marvin TUTUOLA | NPC: Marvin | |
+|   |       |   | EPCom Graffam SHAW | NPC: Graffam | |
+|   |       |   | EPCom Elise SRADAC | NPC: Elise | |
+|   |       |   | EPCom Alyse MURPHY | NPC: Alyse | |
+|   |       |   | PPCom Arvil | NPC: Arvil | |
+|   |       |   | Pilot Kassinick | NPC: Kassinick | |
+|
+| 7th Battle Cluster (The Hungry Wolves) | ', TITLE,'7th Battle Cluster (The Hungry Wolves)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 400, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|
+|
+|   | Trinary Command (The Ravenous) | ', TITLE,'Trinary Command (The Ravenous)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+| | Cluster Commander | ', TITLE,'Cluster Commander', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCol Carmin WINSON | NPC: Carmin | |
+| | Alpha Command Star (The Proud Pack) | ', TITLE,'Alpha Command Star (The Proud Pack)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCpt Robert VICKERS | NPC: Robert | |
+|   |       |   | MW Cynth | NPC: Cynth | |
+|   |       |   | MW Galatea | NPC: Galatea | |
+|   |       |   | MW Moston Wolf | NPC: Moston | |
+|   |       |   | MW Rammee | NPC: Rammee | |
+| | Bravo Fire Star (Firewall) | ', TITLE,'Bravo Fire Star (Firewall)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCom Treh CARNS | NPC: Treh | |
+|   |       |   | MW Bainbridge | NPC: Bainbridge | |
+|   |       |   | MW Korl Wolf | NPC: Korl | |
+|   |       |   | MW Secriz Wolf | NPC: Secriz | |
+|   |       |   | MW Red | NPC: Red | |
+| | Charlie Battle Star (Anvil) | ', TITLE,'Charlie Battle Star (Anvil)', BGCOLOR,'#eee', BORDERCOLOR, '#666', WIDTH, 0, TITLEPADDING, 2, PADDING, 2, BORDERWIDTH, 1, FONTCOLOR,'#666');' onmouseout='UnTip();'> |
+|   |       |   | SCom Jyll VICKERS | NPC: Jyll | |
+|   |       |   | MW Tabafunda | NPC: Tabafunda | |
+|   |       |   | MW Cassiton | NPC: Cassiton | |
+|   |       |   | MW Dwanick | NPC: Dwanick | |
+|   |       |   | MW Satalla Wolf | NPC: Satalla | |
+|
+| GeschKo (trueborn) | |
+| Trueborn puppies are trained in their GeschKo (sibling company). A sibling company is a group of children of the warrior caste's breeding program, likely descended from the same parents and raised together. As they grow, they are constantly tested. With each test, members of the GeschKo are eliminated and placed in a lower caste. A GeschKo consists of around twenty children, of which around four or five are left at the final test.
+|
+| |       |   | MW Michael | Michael | |
+| |       |   | Wlp Alex | Ling Huang | |
+|
+|
+
+Open Roleplay Threads |
+I am the Oathmaster
+|
+open
+|
+Principles
+|
+open
+|
+[R8] CW attacks Blair Atholl (CJF).
+|
+open
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Imprint     Data protection
+ClanWolf.net / Theme “ClanWolf” (© Meldric or stated author 2007-2026).
+BattleTech, 'Mech, Mechwarrior [...] are registered trademarks of
+Catalyst Gamelabs / InMediaRes / Wizkids.
+|
+|
+8,361,924 unique visits
+|
+Sarna
+MegaMek
+Master Unit List
+|

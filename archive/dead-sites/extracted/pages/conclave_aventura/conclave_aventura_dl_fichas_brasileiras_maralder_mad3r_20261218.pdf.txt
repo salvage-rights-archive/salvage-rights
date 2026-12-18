@@ -1,0 +1,267 @@
+SOURCE: https://www.mediafire.com/file/ork9zd7agv98j1e/Fichas+Brasileiras+-+maralder+MAD3R.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_fichas_brasileiras_maralder_mad3r_20261218.pdf
+TITLE: Fichas+Brasileiras+-+maralder+MAD3R.pdf
+
+Modelo: Marauder MAD-3R
+
+Pontos de Movimento      TONELAGEM:     75
+                                        Pesado
+Andando: 4               CATEGORIA:     Esfera Interior
+
+Correndo: 6              TECNOLOGIA:
+
+Saltando: 0
+
+Invent�rio de Armas                  +0 +2 +4
+
+Qnt Tipo             Local Dano Min Curt M�d Long
+
+1 PPC                (BE) 10 3 6 12 18
+
+1 PPC                (BD) 10 3 6 12 18
+
+1 Autocanh�o 5 (DD) 5             3 6 12 18
+
+1 Laser M�dio (BD) 5              -- 3  6      9
+
+1 Laser M�dio (BE) 5              -- 3  6      9
+
+Tipo de Muni��o      Cargas
+
+* Autocanh�o 5           20
+
+2D6          Local           2D6        Local
+
+2         Dorso Central      8 Dorso Esquerdo
+
+3         Bra�o Direito      9 Perna Esquerda
+
+4         Bra�o Direito      10 Bra�o Esquerdo
+
+5         Perna Direita      11 Bra�o Esquerdo
+
+6         Dorso Direito      12       Cabe�a
+
+7         Dorso Central
+
+Modelo: Marauder MAD-3R
+
+Pontos de Movimento      TONELAGEM:     75
+                                        Pesado
+Andando: 4               CATEGORIA:     Esfera Interior
+
+Correndo: 6              TECNOLOGIA:
+
+Saltando: 0
+
+Invent�rio de Armas                  +0 +2 +4
+
+Qnt Tipo             Local Dano Min Curt M�d Long
+
+1 PPC                (BE) 10 3 6 12 18
+
+1 PPC                (BD) 10 3 6 12 18
+
+1 Autocanh�o 5 (DD) 5             3 6 12 18
+
+1 Laser M�dio (BD) 5              -- 3  6      9
+
+1 Laser M�dio (BE) 5              -- 3  6      9
+
+Tipo de Muni��o      Cargas
+
+* Autocanh�o 5           20
+
+2D6          Local           2D6        Local
+
+2         Dorso Central      8 Dorso Esquerdo
+
+3         Bra�o Direito      9 Perna Esquerda
+
+4         Bra�o Direito      10 Bra�o Esquerdo
+
+5         Perna Direita      11 Bra�o Esquerdo
+
+6         Dorso Direito      12       Cabe�a
+
+7         Dorso Central
+
+
+Modelo: Marauder MAD-3R
+
+Pontos de Movimento      TONELAGEM:        75
+                                           Pesado
+Andando: 4               CATEGORIA:        Esfera Interior
+
+Correndo: 6              TECNOLOGIA:
+
+Saltando: 0
+
+Invent�rio de Armas                  +0 +2 +4
+
+Qnt Tipo             Local Dano Min Curt M�d Long
+
+1 PPC                (BE) 10 3 6 12 18
+
+1 PPC                (BD) 10 3 6 12 18
+
+1 Autocanh�o 5 (DD) 5                3 6 12 18
+
+1 Laser M�dio (BD) 5                 -- 3  6      9
+
+1 Laser M�dio (BE) 5                 -- 3  6      9
+
+Tipo de Muni��o         Cargas
+
+* Autocanh�o 5           20
+
+2D6          Local              2D6        Local
+
+2         Dorso Central         8 Dorso Esquerdo
+
+3         Bra�o Direito         9 Perna Esquerda
+
+4         Bra�o Direito         10 Bra�o Esquerdo
+
+5         Perna Direita         11 Bra�o Esquerdo
+
+6         Dorso Direito         12    Cabe�a
+
+7         Dorso Central
+
+Modelo: Marauder MAD-3R
+
+Pontos de Movimento      TONELAGEM:        75
+                                           Pesado
+Andando: 4               CATEGORIA:        Esfera Interior
+
+Correndo: 6              TECNOLOGIA:
+
+Saltando: 0
+
+Invent�rio de Armas                   +0 +2 +4
+
+Qnt Tipo             Local Dano Min Curt M�d Long
+
+1 PPC                (BE) 10 3 6 12 18
+
+1 PPC                (BD) 10 3 6 12 18
+
+1 Autocanh�o 5 (DD) 5                3 6 12 18
+
+1 Laser M�dio (BD) 5                 -- 3  6       9
+
+1 Laser M�dio (BE) 5                 -- 3  6       9
+
+Tipo de Muni��o         Cargas
+
+* Autocanh�o 5           20
+
+2D6              Local          2D6        Local
+
+2         Dorso Central         8 Dorso Esquerdo
+
+3         Bra�o Direito         9 Perna Esquerda
+
+4         Bra�o Direito         10 Bra�o Esquerdo
+
+5         Perna Direita         11 Bra�o Esquerdo
+
+6         Dorso Direito         12    Cabe�a
+
+7         Dorso Central
+
+
+Pontos de Movimento                                               Artilharia:_____ Pilotagem: ____                         OOOO     OOOOO      OOOOO  OOOOO            OOOO
+                                                                                                                           OOOO     OOOOO      OOOOO  OOOOO            OOOO
+Andando: 4                                                        Dano recebido: 1 2 3 4 5 6                               OOOO     OOOOO      OOOOO  OOOOO            OOOO
+Correndo: 6                                                          Consci�ncia: 3 5 7 10 11 X                            OOOO                OOOOO  OO               OOOO
+Saltando: 0                                                                                                                OOOO            OO  OOOOO                   OOOO
+                                                                                                                                               OOOOO
+                                  TONELAGEM:           75                                                                     OO .             OOOOO                     OO
+                                  TECNOLOGIA:
+                                  Esfera Interior (x)  Clans ( )
+
+Qnt Tipo             Local Calor Dano Min Curt M�d Long
+ 1 PPC
+ 1 PPC               (BE) 10      10 3 6               12 18                                                                           OOO            OOO
+ 1 Autocanh�o 5      (BD) 10      10 3 6               12 18                                                                           OOO            OOO
+ 1 Laser M�dio       (DD) 1       5 36                 12 18                                                                          OOO              OOO
+ 1 Laser M�dio       (BD) 3       5 --3                6 9                                                                           OOO
+                     (BE) 3       5 --3                6 9                                                                          OOO                 OOO
+                                                                                                                                    OOO                  OOO
+                                                                                                                                                          OOO
+
+Arma             Muni��o Dispon�vel / Usado                                                                                                    OOOO
+                                                                                                                                               OOOO
+*Auto Canh�o 5                    10                                                                                                OOOO              OOOO
+                                                                                                                                    OOOO         OO   OOOO
+
+          1 Ombro                    1 Suporte de Vida                                 1 Ombro                                                                               30
+1-3 2 Atuador do Bra�o               2 Sensores                                        2 Atuador do Bra�o
+                                     3 Cokpit                                1-3 3 Atuador do Antebra�o                                                                    29
+          3 Atuador do Antebra�o     4 Role Novamente.                                 4 PPC
+          4 PPC                      5 Sensores                                        5 PPC                                                                                 28
+          5 PPC                      6 Suporte de Vida                                 6 PPC
+          6 PPC                                                                        1 Laser M�dio                                                                       27
+          1 Laser M�dio                     1 Reator                                   2 Role Novamente.
+          2 Role Novamente.                 2 Reator                                                                                                                         26
+                                  1-3 3 Reator                               4-6 3 Role Novamente.
+4-6 3 Role Novamente.                       4 Girosc�pio                                                                                                                   25
+                                            5 Girosc�pio                               4 Role Novamente.
+          4 Role Novamente.                 6 Girosc�pio                               5 Role Novamente.                                                                   24
+          5 Role Novamente.                 1 Girosc�pio                               6 Role Novamente.
+          6 Role Novamente.                 2 Reator                                                                                                                       23
+                                                                                       1 Autocanh�o 5
+          1 Muni��o(AC5) 20       4-6 3 Reator                                         2 Autocanh�o 5                                                                      22
+          2 Role Novamente.                                                  1-3 3 Autocanh�o 5
+1-3 3 Role Novamente.                       4 Reator                                   4 Autocanh�o 5                                                                      21
+          4 Role Novamente.                 5 Role Novamente                           5 Role Novamente.
+          5 Role Novamente.                 6 Role Novamente                           6 Role Novamente.                                                                     20
+          6 Role Novamente.                                                            1 Role Novamente.
+          1 Role Novamente.                     Reator:                                2 Role Novamente.                                                                     19
+          2 Role Novamente.              Girosc�pio:
+                                                                             4-6 3 Role Novamente.                                                                           18
+4-6 3 Role Novamente.                       Sensores:
+                                  Suporte de Vida:                                     4 Role Novamente.                                                                   17
+          4 Role Novamente.                                                            5 Role Novamente.
+          5 Role Novamente.                                                            6 Role Novamente.                                                                     16
+          6 Role Novamente.
+                                                                                                                                                                           15
+          1 Quadril
+          2 Atuador Superior                                                                                                                                                 14
+          3 Atuador Inferior
+          4 Atuador de P�                                                                                                           30 Desligamento.                       13
+          5 Dissipadores
+          6 Dissipadores                                                                                                            28 Explos�o de muni��o (suspens�o 8+)    12
+
+                                                                                                                                    26 Desligamento ( suspens�o 10+)
+
+                                                                                                                                    25 -5 pontos de movimento              11
+
+                                                                                                                                    24 Modificador de +4 em disparos. 10
+                                                                                                                                    23 Explos�o de Muni��o (Suspens�o 6+)
+                                                                                                                                                                             9
+                                                                                                                                    22 Desligamento ( suspens�o 8+)
+
+                                                                                                                                    20 -4 pontos de movimento                8
+
+                                                                                                                                    19 Explos�o de Muni��o (Suspens�o 4+) 7
+                                                                                                                                    18 Desligamento ( suspens�o 6+)
+                                                                                                       1 Quadril                                                             6
+                                                                                                       2 Atuador Superior           17 Modificador de +3 em disparos.
+                                                                                                       3 Atuador Inferior
+                                                                                                       4 Atuador de P�              15 -3 pontos de movimento                5
+                                                                                                       5 Dissipadores
+                                                                                                       6 Dissipadores               14 Desligamento ( suspens�o 4+)          4
+
+                                                                                                                                    13 Modificador de +2 em disparos.        3
+
+                                                              Diagrama de                                                           10 -2 pontos de movimento
+                                                              Transfer�ncia
+                                                                                                                                    8 Modificador de +1 em disparos.         2
+                                                                 de Dano.
+                                                                                                                                    5 -1 ponto de movimento 1
+
+Ficha de Battletech traduzida, arquivo n�o oficial, para uso pessoal por Erivaldo Fernandes. (Erivas)

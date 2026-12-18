@@ -1,0 +1,370 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t8463_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Верхом на большой пушке
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=8463
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (10993 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8463
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8463_20261218.html
+TITLE: Battletech Library Conference • View topic - Riding the Big Gun
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Riding the big gun
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 9
+• Page 1 of 1
+Reply with a quote
+Riding the big gun
+acefalcon » 04 Dec 2026, 15:52
+I think that customs have not been strong enough lately. Therefore Ramjet!
+Yes, it's a quad with an ultra-ten in the center of the torso. And what?
+And actually nothing more. The armor is quite decent - 178 out of 185 points of light ferrofiber. Speed ​​4/6/4... well, Hunchback 4/6 and nothing, somehow lives. Ammunition for CASE. You can fight, especially since the car is inexpensive and durable. The heat dissipators are single, but it doesn’t get particularly hot.
+The chassis is very compact (DQ: Narrow/Low Profile), but the cockpit is also very cramped for a medium car (DQ Cramped Cockpit)
+Code: Select all
+Ramjet RMJ-1T
+Quad BattleMek
+Base Tech Level: Standard (IS)
+Tech Rating: E/X-X-X-D
+Cost: 5,842,250 C-bills
+Weight: 50 tons
+BV: 1.155
+Movement: 4/6/4
+Engine: 200 Compact
+Heat Sinks: 10
+Cockpit: Standard Cockpit
+Gyro: Compact Gyro
+Internal: 91 (Endo Steel)
+Armor: 178 (Light Ferro-Fibrous)
+Internal Armor
+----------------------------------------
+Head                   3       9
+Center Torso 16 24
+Center Torso (rear) 7
+Right Torso 12 18
+Right Torso (rear) 5
+Left Torso 12 18
+Left Torso (rear) 5
+Front Right Leg 12 23
+Front Left Leg 12 23
+Rear Right Leg 12 23
+Rear Left Leg 12 23
+Weapons      Loc  Heat
+------------------------
+Ultra AC/10 CT 4
+Ammo            Loc  Shots
+------------------------------
+Ultra AC/10 Ammo LT 10
+Ultra AC/10 Ammo RT 10
+Equipment Location
+----------------
+CASE        LT
+CASE        RT
+Quirks
+------------------
+Cramped Cockpit
+Narrow/Low Profile
+The RMJ-2T is for those who need more fire. The two plasma cannons are still in the center of the torso under the cockpit. A very durable vehicle, and even with additional cockpit armor. This time the heat dissipators are double.
+Code: Select all
+Ramjet RMJ-2T
+Quad BattleMek
+Base Tech Level: Standard (IS)
+Tech Rating: E/X-X-X-D
+Cost: 6,370,250 C-bills
+Weight: 50 tons
+BV: 1.449
+Movement: 4/6/4
+Engine: 200 Compact
+Double Heat Sinks: 11 [22]
+Cockpit: Standard Cockpit (armored)
+Gyro: Compact Gyro
+Internal: 91 (Endo Steel)
+Armor: 178 (Light Ferro-Fibrous)
+Internal Armor
+----------------------------------------
+Head                   3       9
+Center Torso 16 24
+Center Torso (rear) 7
+Right Torso 12 18
+Right Torso (rear) 5
+Left Torso 12 18
+Left Torso (rear) 5
+Front Right Leg 12 23
+Front Left Leg 12 23
+Rear Right Leg 12 23
+Rear Left Leg 12 23
+Weapons       Loc  Heat
+-------------------------
+Plasma Rifle CT 10
+Plasma Rifle CT 10
+Ammo             Loc  Shots
+-------------------------------
+Plasma Rifle Ammo RT 10
+Plasma Rifle Ammo LT 10
+Quirks
+------------------
+Cramped Cockpit
+Narrow/Low Profile
+
+RMJ-3T - a sniper for standing in the forest on the reverse slope of a hill. The firepower is so-so, but try to smoke him from the position. CASE II will help you continue the fight even after the gaussian detonation. Single heat dissipators.
+Code: Select all
+Ramjet RMJ-3T
+Quad BattleMek
+Base Tech Level: Standard (IS)
+Tech Rating: E/X-X-X-D
+Cost: 6,031,250 C-bills
+Source: (Unknown)
+Weight: 50 tons
+BV: 1.154
+Movement: 4/6/4
+Engine: 200 Compact
+Heat Sinks: 10
+Cockpit: Standard Cockpit
+Gyro: Compact Gyro
+Internal: 91 (Endo Steel)
+Armor: 178 (Light Ferro-Fibrous)
+Internal Armor
+----------------------------------------
+Head                   3       9
+Center Torso 16 24
+Center Torso (rear) 7
+Right Torso 12 18
+Right Torso (rear) 5
+Left Torso 12 18
+Left Torso (rear) 5
+Front Right Leg 12 23
+Front Left Leg 12 23
+Rear Right Leg 12 23
+Rear Left Leg 12 23
+Weapons           Loc Heat
+------------------------------
+Light Gauss Rifle CT 1
+ER Medium Laser CT 5
+Ammo                  Loc  Shots
+------------------------------------
+Light Gauss Rifle Ammo LT 16
+Light Gauss Rifle Ammo RT 16
+Equipment Location
+----------------
+CASE II CT
+Quirks
+------------------
+Cramped Cockpit
+Narrow/Low Profile
+Ramjet RMJ-4T is a close combat vehicle. The ammunition load, of course, was not enough - enough for five full missile salvoes, but there was no more room. The weight of the salvo is the largest in the family. There are double heat dissipators, so it doesn't get hot.
+Code: Select all
+Ramjet RMJ-4T
+Quad BattleMek
+Base Tech Level: Standard (IS)
+Tech Rating: E/X-X-X-D
+Cost: 6,082,250 C-bills
+Weight: 50 tons
+BV: 1.262
+Role: Brawler
+Movement: 4/6/4
+Engine: 200 Compact
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: Compact Gyro
+Internal: 91 (Endo Steel)
+Armor: 178 (Light Ferro-Fibrous)
+Internal Armor
+----------------------------------------
+Head                   3       9
+Center Torso 16 24
+Center Torso (rear) 7
+Right Torso 12 18
+Right Torso (rear) 5
+Left Torso 12 18
+Left Torso (rear) 5
+Front Right Leg 12 23
+Front Left Leg 12 23
+Rear Right Leg 12 23
+Rear Left Leg 12 23
+Weapons         Loc Heat
+----------------------------
+Streak SRM 6 CT 4
+Streak SRM 6 CT 4
+Streak SRM 6 CT 4
+ER Medium Laser CT 5
+Ammo             Loc  Shots
+-------------------------------
+Streak SRM 6 Ammo RT 15
+Equipment Location
+----------------
+CASE        RT
+Quirks
+------------------
+Cramped Cockpit
+Narrow/Low Profile
+All modifications were drawn using Gemini 3.8
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Strange_novice » 04 Dec 2026, 18:35
+Perhaps it would be worthwhile to also add a “compact mech” quirk and carry them in pairs in one mechbey. This would give the Ramjets a serious advantage. (Like the “harelope” for example).
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Little Scorpio » 04 Dec 2026, 19:04
+Strange_novice, everything is good in moderation. And in general, two quads in one mechbay is debauchery. At least they made regulane))
+Rp.: Acidum Ascobrinici 96% -- 100500
+D.t.d. No. ∞
+S. Take until full
+---------------------------------------------
+The certificate is valid upon presentation of a certificate confirming the availability of the certificate
+
+z.y. Your logic sucks, bro.
+Little Scorpio
+Moderator
+Messages: 13124
+Registered: 27 Mar 2007, 22:52
+From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
+Thanks (a): 2668 times.
+Thanked: 6184 times.
+Awards: 3
+Website
+Return to top
+Reply with a quote
+DELmar » 04 Dec 2026, 22:54
+Little Scorpio
+upon disembarkation there will already be 3 of them)))
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Fulcrum » 05 Dec 2026, 17:32
+I have an internal weakness for symmetrical mechs, so the cannon in the CG is straight up!
+Do you sell or just show?
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+acefalcon » 07 Dec 2026, 15:52
+We show.
+Initially I wanted a twenty with a torso split, but then it was decided to do it without compromise. It's more fun this way.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Re:
+Fulcrum » 07 Dec 2026, 16:39
+acefalcon wrote: Showing
+Beautiful...
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+Re:
+Fulcrum » 07 Dec 2026, 23:08
+acefalcon wrote: then it was decided to do it without compromises
+Well, it definitely has its own style. The fur may not be sky-high efficiency, but it is definitely memorable.
+Fulcrum
+Advanced Reader
+Messages: 1024
+Registered: 02 Sep 2014, 18:24
+Thanked(s): 187 times.
+Thanked: 468 times.
+Return to top
+Reply with a quote
+acefalcon » 09 Dec 2026, 03:37
+By the way, the idea is something like this: we designed it based on minimizing the target profile (Narrow/Low Profile). Only the designers did not take into account that the armored volume turned out to be absolutely minuscule and a normal weapon would not fit into the torso. We started looking for a way out. Someone suggested placing weapons in the central heating center. After installing a compact reactor and a gyroscope, this is what happened
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 9
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

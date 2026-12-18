@@ -1,0 +1,420 @@
+SOURCE: http://www.mediafire.com/file/j47v1wx4fb052lj/Regras_de_Battletech_-_PT_Conclave_da_aventura.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_regras_de_battletech_pt_conclave_da_aventura_20261218.pdf
+TITLE: Regras_de_Battletech_-_PT_Conclave_da_aventura.pdf
+
+Este e o 31� s�culo ap�s a guerra que obrigou a humanidade a cruzar o
+espa�o colonizando novos planetas, foi o inicio de �picos combates nas
+estrelas, entre imp�rios gal�cticos e seus battletechs, ao decorrer destes 30
+anos a humanidade pilotou rob�s humanoides munidos de armas letais para
+decidir quem teria dom�nio das col�nias.
+
+   A frente sua for�a de elite mechwarriors , pilotando seus tit�s de asso no
+campo de batalha, ostentando a bandeira de sua fac��o para expandir
+sua gloria. Voc� se tornara uma lenda ou ser� esquecido facilmente?
+Apenas suas habilidades e sorte determinam seu destino!
+
+                                 Jogando o Jogo
+
+Battletech e dividido em fases de jogo, cada rodada tem tr�s fases de jogo
+distintas:
+- iniciativa
+- Movimento
+- Disparo de Armas.
+
+Iniciativa
+na fase de iniciativa cada jogador rola 2d6, esta rolagem vai determinar qual
+lado inicia jogando primeiro, se os valores forem iguais role novamente
+todos os dados. A iniciativa e rolada novamente em todas as rodadas.
+
+Movimento
+A fase de movimento inicia com o lado de tirar o menor valor na iniciativa,
+seguido do que tira o valor maior, nesta fase todos devem dar uma a��o de
+movimento a suas unidades, n�o se mover e considerado uma a��o de
+movimento.
+
+Disparo de armas
+Na fase de disparo de armas o lado que tirou a iniciativa menor declara qual
+armas vai disparar contra seu oponente, dando uma a��o de ataque a sua
+unidade, ele pode declarar que n�o vai disparar armas se quiser, o lado com
+a iniciativa maior agora pode declarar quais armas vai disparar. Quando
+ambos tiverem declarado armas e quais alvos foram escolhidos, agora os
+dois devem resolver o acerto das armas declaradas, todos os ataques de
+armas de uma unidade devem ser resolvidos antes de outra unidade iniciar
+a resolu��o dos seus. Ao acertarem os ataques devem resolver a
+localiza��o do dano, aplicar�o seus valores nas fichas de seus oponentes.
+Os efeitos dos danos n�o entram em vigor ate o da fase de disparo de
+armas, Isso significa que todos os disparos de armas declarados ser�o
+resolvidos mesmo que a arma tenha sido destru�da durante a adi��o do
+dano nas partes da unidade.
+
+         Ao final desta faze a rodada termina e uma nova se
+inicia iniciando novamente a fase de iniciativa, as fases se
+repetem ate o fim da partida.
+
+
+                 -Detalhando as Fases do jogo-
+
+Etapa 1 - (Fase de Movimento)
+
+Tipos de Movimentos
+o deslocamento das unidades durante a fase de movimento, pode ser realizado
+com tr�s tipos de movimento:
+Andar, correr e saltar. N�o se mover tamb�m e considerado uma a��o de
+movimento.
+
+Manter posi��o (n�o mover)
+esta a��o manter a unidade no mesmo espa�o que ocupa, n�o haver� gasto de
+"moviment points" (MP), n�o e poss�vel girar no eixo da unidade para mudar seu
+arco frontal de posi��o.
+
+Andar (deslocamento lento)
+com esta a��o, o jogador vai deslocar sua unidade pelo tabuleiro gastando pon-
+tos de movimento (PM) para cada espa�o que ele andar, ele pode ao custo de 1
+PM girar seu eixo para mudar o lado onde seu arco frontal esta apontado, alem
+de se deslocar de costas. Andar soma +1 ao calculo do ataque. (ATAQUER
+MOVIMENT MODFIER)
+
+Correr (deslocamento acelerado)
+Com esta a��o o jogador vai se deslocar rapidamente e em uma distancia maior,
+ele vai deslocar sua unidade pelo tabuleiro gastando Pontos de movimento (PM)
+para cada espa�o que andar, ele pode ao custo de 1 PM girar seu eixo para mu-
+dar o lado onde seu arco frontal esta apontado, mas n�o pode se deslocar de
+costas. Correr soma +2 ao calculo do ataque. (ATAQUER MOVIMENT MODFIER)
+
+Saltar (Pular)
+Unidades que possuam pontos de Movimento (PM) em SALTO podem escolher
+esta op��o para se mover, ele vai deslocar sua unidade pelo tabuleiro gastando
+Pontos de movimento (PM) para cada espa�o que saltar, ele pode ao custo de 1
+PM girar seu eixo para mudar o lado onde seu arco frontal est� apontado antes
+do salto ou depois,a a��o SALTO ignora "terrenos e unidades inimigas" em seu
+caminho durante o movimento, mas ao termino do movimento a unidade n�o
+pode ocupar um espa�o ocupado por outra unidade. Pular soma +3 ao calculo do
+ataque. (ATAQUER MOVIMENT MODFIER)
+
+
+Pontos De Movimento (MP)
+  Cada a��o de movimento declarada gera um valor em pontos de
+
+movimento, eles s�o usados para se deslocar pelos Hex�gonos do
+tabuleiro. (Chamados neste documento de Espa�os)
+A unidade gasta 1PM para passar de um espa�o para outro adjacente,
+todo MP n�o utilizado na fase de movimento desta rodada � perdido,
+n�o sendo poss�vel acumular para usar na pr�xima rodada.
+Posicionamento (Arco frontal)
+Frente, cada espa�o do tabuleiro tem seis lados retos, cada lado �
+uma "frente". Girar a unidade em seu eixo para mudar sua posi��o
+frontal gasta 1PM para cada lado. Por exemplo: se custa 3 PM girar
+para ficar de frente com o que estava em suas costas.
+
+ Para andar s� � poss�vel se locomover para o espa�o adjacente ao
+lado que esta apontado o Arco Frontal da Unidade. Andando � poss�vel
+retroceder, que � a a��o de adentrar o espa�o que esta no arco
+traseiro da unidade. Uma tabela mostra valores para se locomover em
+terrenos especiais logo a frente.
+
+Floresta Leve possui algumas arvores espa�adas, � dif�cil se
+locomover nestas Arias, por isto gasta-se 1 PM a mais para entrar no
+espa�o caracterizado como Leve (Light) , Floresta Pesada tem arvores
+mais juntas e � muito mais dif�cil de se locomover, Gasta-se 2PM a
+mais para entrar no espa�o caracterizado como Pesado (Heavy).
+
+
+Etapa 2 (Fase de ATAQUE.)
+
+Depois que todos os jogadores completarem a Fase de Movimento de um turno,
+as unidades entram em combate. Os jogadores das unidades disparam usando
+armas como m�sseis, lasers, canh�es autom�ticos e outros. Em Battletech, as
+armas causam dano � armadura que protege cada unidade. Quando um ataque
+ou uma s�rie de ataques destr�i todos os pontos de escudo de um local (c�rculos
+na folha de controle) todos os danos restantes s�o transferidos para uma
+armadura adjacente mais pr�xima da parte de dentro, como aparece no diagrama
+de Transfer�ncia de danos nas folhas de controle das Unidades.
+Linha de Tiro e Chance de Acerto.
+Para que uma unidade atire em outra, a unidade atacante deve tenha uma linha
+de vis�o v�lida com o alvo, o alvo deve estar dentro do alcance de fogo das ar-
+mas e do �ngulo do Arco frontal da unidade do jogador atacante, Depois de de-
+clarar todas as armas que ser�o usadas no ataque ele deve resolver as rolagens
+de acerto de cada uma individualmente.
+O jogador atacante ent�o calcula a possibilidade de um tiro atingir o alvo com ba-
+se na dist�ncia do alvo, movimento do atacante e do objetivo, o terreno interfe-
+rente e outros fatores.
+
+Arco frontal
+Os tr�s espa�os a frente do Mecha s�o chamados de Arco frontal, a
+partir deles se calcula a linha de tiro do atacante, unidades fora do
+�ngulo de disparo est�o impossibilitadas de serem atacadas.
+Declara��o de ataque.
+Conforme descrito em Sequ�ncia de jogos, todos os ataques s�o
+declarados antes que qualquer um seja resolvido. Somente ataques
+declarados durante a declara��o de ataque com armas podem ser
+resolvidos, armas n�o declaradas n�o podem ser disparadas, todas as
+rolagens s�o resolvidos na fase de ataque de armas. Todos os Ataques
+declarados por uma unidade devem ser resolvidos antes de outra
+unidade poder resolver seus ataques, mesmo que o alvo desejado seja
+destru�do antes de todos os ataques contra ele forem feitos (embora
+um ataque possa ser abortado se o dificuldade � maior que 12) o
+jogador deve rolar o ataque. Desta forma, entende-se que os
+jogadores n�o podem fazer ataques que n�o foram declarados.
+
+
+Linha de Vis�o (LDV)
+
+Primeiro confira a Linha de vis�o Para atacar um alvo, deve haver uma linha de
+vis�o (LDV) limpo entre o alvo e o atacante. LDV entre duas unidades � uma
+linha reta que vai do centro da hex�gono da unidade atacante para o centro do
+hex�gono da unidade alvo. Qualquer hex�gono que cruza a linha Faz parte do
+LDV, mesmo que a linha cruze apenas um Canto do hex�gono. Se o LDV passar
+exatamente entre dois hex�gonos, o player que controla a unidade atacada
+decide qual dos dois hex�gonos atravesse o LDV. O hex�gono escolhido � usado
+para todos os ataques entre essas duas unidades pelo resto do turno.
+Os hex�gonos que cont�m as unidades atacantes e alvo eles n�o contam com a
+finalidade de determinar o LDV e nunca interferem com o LDV.
+
+Calculo do G.A.T.O.R
+
+Antes de mais nada, para acertar o alvo de um ataque � preciso obter um numero
+alvo para a rolagem de dados, este numero alvo � calculado com a formula
+G.A.T.O.R, esta sigla � um conjunto de termos em ingl�s, para entender melhor
+vou explicar o que � a sigla G.A.T.O.R:
+
+G Gunnery Skill Rating - Habilidade de tiro do piloto. Na Amostra de
+  regras da Beginner Box (BGB) ela est� fixa em 4. Mas usando cartas
+  de pilotos ela muda de acordo com o piloto.
+
+A Attacker movement - O modificador do tipo de movimento realizado
+  pelo atacante que declarou o tiro. (0 para ficar parado, 1 para andar,
+  2 para correr e 3 para pular.)
+
+T Target movement - Um modificador � somado ao valor do numero
+  alvo de acordo com a quantidade de Espa�os percorrido pela
+  unidade Alvo. (Vide tabela no fim do arquivo.)
+
+O Other modifiers - Neste ponto entra o modificador de terreno, se
+  houverem florestas leves ou pesadas na linha de tiro. (+1 para Light e
+  +2 para Heave)
+
+R Range modifiers - As armas possuem modificadores de tiro para
+    distancias diferentes em cada arma, as distancias s�o Curto, m�dio
+    e Longo.
+      (Cada uma com valores pr�prios de Short , Medium e Long)
+
+Somados todos os valores, o numero resultante � o numero alvo da rolagem de
+dados, a rolagem deve alcan�ar um numero maior ou igual ao alvo para um
+ataque ser bem sucedido. OBS: Um valor 12 na rolagem dos 2d6 n�o � acerto
+autom�tico, um numero alvo maior que 12 � considerado Falha autom�tica.
+
+
+Etapa 3 - (Resolu��o de ataques e danos)
+
+Causando danos.
+Sempre que um ataque for resolvido, com um acerto , ele causa Dano, toda arma
+tem um valor de "DmG" na sua Ficha (Espa�o Verde). Aqui est�o os valores de
+Dano das armas representados por um numero. Armas de M�sseis tem um valor
+Por m�ssil disparado, � preciso rolar 2d6 em uma tabela para saber quantos
+m�sseis acertaram o alvo durante o ataque. (Dica: O dano de m�sseis � agrupado
+em conjuntos de 5, durante a rolagem de local acertado role um para cada 5
+m�sseis que acertarem o alvo.) Acertando ou n�o, algumas armas possuem
+Carga de disparos limitada, nestes casos marque o uso de muni��o , para saber
+a quantidade basta consultar a guia Ammo Type e ver quantos Shots (Tiros) cada
+arma possui. (A guia esta grifada em Azul.)
+Uma vez que o valor de dano esta definido agora � hora de rolar os dados para
+saber em que parte da estrutura o dano ser� aplicado, role 2d6 e compare com a
+tabela de acertos na armadura, cada numero representa uma regi�o da unidade,
+o esquema da unidade possui c�rculos que representam os pontos de durabilida-
+de da armadura que esta no Mecha, se uma �ria for sorteada um numero de
+bolinhas igual ao valor de DmG � pintado no esquema(A guia esta grifada em
+Verde), se a �ria for completamente preenchida, o dano restante � transferido
+para um �ria adjacente (J� mostrado no esquema da unidade) at� ser
+completamente absorvido.
+
+Destrui��o do tronco Superior
+Se o torso direito ou esquerdo de um mecanismo perde todos os seus
+pontos de durabilidade (c�rculos), o bra�o correspondente � arrancado
+imediatamente e n�o pode sofrer mais danos. A perna
+Correspondente n�o est� danificado. Se o torso central for destru�do,
+todo o mecanismo entra em colapso e o Mecha � destru�do (veja destruindo uma
+unidade, logo a frente.)
+Weapons Inventory
+
+ Nesta parte da ficha tem o nome das armas e suas informa��es de Alcance e
+Dano. SHT Alcance Curto, MED Alcance M�dio e LNG Alcance Longo. Armas
+cujo nome termina em um numero usam a tabela de "Acerto de M�sseis".
+
+                          Exemplo: SRM 6 usa a coluna 6 da tabela.
+
+
+Destrui��o de uma perna
+Se uma ou ambas as pernas de um Mecha s�o destru�das, ele n�o
+pode mover ou fazer qualquer outra a��o de movimento, n�o pode virar
+no pr�prio eixo para mudar sua linha de tiro durante o resto do jogo.
+No entanto, voc� pode disparar suas armas normalmente at� ser
+completamente destru�do (veja destruindo uma unidade, Logo A frente).
+Destruindo uma unidade
+Um mecha � considerado destru�do e fora do jogo se "sua cabe�a
+ou seu torso central" forem completamente destru�dos.
+As unidades destru�das s�o removidas do mapa no final da fase de
+Ataque em que foram destru�dos e n�o t�m mais efeito no jogo.
+OBS: Todos os danos a uma unidade s�o aplicados, mas s� podem ter
+efeito real, ao fim da fase de ataque, unidades destru�das que ainda
+tem ataques declarados V�o resolver seus ataques normalmente,
+podendo at� influenciar o resultado ao final da rodada.
+
+OBS: Eu n�o traduzi os locais de acerto nem o nome das armas nas
+fichas.
+
+
+Cen�rio
+Inicialmente, os jogadores estar�o montando uma partida simples,o
+mapa de treinamento mais indicado � o que apresenta o Deserto ou a
+Plan�cie*, para um jogo inicial. Para definir o "Game Set-up" escolha
+um destes terrenos, ap�s escolhido os jogadores jogam 2d6 para
+decidir quem ir� adicionar terrenos ao mapa, os jogadores devem
+colocar todos os terrenos em uma pequena pilha, aquele que tirar o
+maior valor na rolagem escolhe a posi��o do primeiro terreno, em
+seguida o jogador que tirou o valor menor escolhe a posi��o do
+pr�ximo terreno da pilha, eles v�o alternar quem adiciona um novo
+terreno ate todos os terrenos da pilha acabarem, por regra nenhum
+terreno pode estar a menos de 3 espa�os da borda do mapa, nenhuma
+unidade pode iniciar sua partida antes de todos os terrenos serem
+definidos. A unidade que tirou a maior numera��o escolhe um dos
+lados do mapa, seu jogador pode posicionar a sua unidade em um
+espa�o dentro de um raio de at� 2 Hex�gonos na borda escolhida, o
+outro jogador deve posicionar sua unidade na borda oposta. (seguindo
+a mesma regra de estar num raio de ate dois Hex�gonos da borda
+escolhida.)
+
+Condi��es de Vit�ria
+
+Um combate termina com a destrui��o
+de todas as unidades do outro jogador
+ou com a destrui��o dos alvos protegidos
+pelos mechas.
+
+
+                                Regras Extras
+
+Quando h� muitos mechs em linha as regras mudam um pouco:
+
+Fase de movimento: o lado que perdeu a iniciativa escolhe uma
+unidade que se move primeiramente, o lado que venceu a iniciativa
+pode mover um mecha, agora as a��es de movimento ser�o
+alternadas ate que todas as unidades dentro do Mapa tenham ganhado
+uma a��o de movimento. Toda vez que um jogador tiver de mover uma
+unidade eles podem designar um movimento para qualquer unidade
+sem seguir uma ordem fixa, basta a unidade n�o ter realizado a��es de
+movimento desta rodada para ser eleg�vel de receber esta nova a��o.
+A unidade pode realizar a a��o de movimento "Manter posi��o" com
+esta a��o. Durante a fase de movimento as unidades podem se
+deslocar atrav�s de espa�os ocupados por aliados.
+
+Fase de Ataque: O lado que perdeu a iniciativa escolhe uma unidade e
+Declara seus ataques, especificando quais de suas armas v�o atirar e
+em qual alvo deseja atirar. O lado que venceu a iniciativa faz o mesmo,
+Os dois lados declarar�o ataques de forma alternada, ate que todos os
+ataques tenham sido declarados. Cada rodada o jogador precisa
+declarar o ataque, toda vez que um jogador tiver de declarar ataque de
+uma unidade eles podem escolher qualquer uma no mapa, basta a
+unidade n�o ter tido Ataques declarados na faze de ataque desta
+rodada para ser eleg�vel de receber esta nova declara��o. A unidade
+pode realizar a a��o de "N�o atacar" com esta a��o. Por fim , todos os
+ataques declarados devem ser resolvidos, mesmo que o alvo j� tenha
+sido destru�do por ataques anteriores.
+
+M�ltiplos ataques: Uma unidade n�o pode declarar um ataque de
+armas contra mais de um alvo por turno.
+M�ltiplas unidades: Enquanto � f�cil aprender o b�sico do jogo em
+um combate um contra um, Battletech � muito mais divertido quando
+temos m�ltiplas Unidades em ambos os lados. Para seu pr�ximo jogo,
+adicione em cada lado mais uma unidade, Use as fichas adicionais
+para uma partida de duplas, duas unidades de cada lado.
+
+Atacante: Duas unidades Wolverine.
+Defensor: Duas unidades Griffin.
+
+Ap�s esta batalha � poss�vel ter Uma nova Experi�ncia usando um
+time completo de 4 unidades. Composto dos seguintes Mechas:
+
+             1 Griffin,1 Wolverine,1 Locust e 1 Tunderbolt
+
+
+Balanceamento de For�as:
+Enquanto voc� pode combinar tais for�as entre ataque e defesa, cada
+jogador deve ter o mesmo numero de unidades e o mesmo total de
+Tonelagem. (A Tonelagem de cada Battlemech esta registrada nas suas
+fichas.)
+Vit�ria Jogando com m�ltiplas mechas:
+H� pequenas altera��es nas regras b�sicas quando usamos mais de
+uma unidade em ambos os lados. Uma delas � as condi��es de vitorias
+alternativas. A forma mais simples e f�cil de ganhar � destru�do todos
+os mechas da for�a opositora, objetivos mais complexos ir�o
+transformar seu estilo de jogo e transformar�o tamb�m seu estilo de
+jogo.
+
+                            Considera��es de tradu��o
+Primeiramente esta tradu��o das regras n�o oficial levou muito tempo
+para ser escrita, tradu��o feita com dificuldade estrema e muita
+D�vida com termos em ingl�s. Eu passei em certo ponto a anotar como
+eu entedia as regras, n�o abordando uma tradu��o ao p� da letra de
+tudo que tinha nas paginas do livro.
+Joguei gravando uma partida teste e coloquei empenho em aprender
+as regras para poder digitar de forma minimamente satisfat�ria esta
+vers�o Brasileira do manual da Beginner Box de Battletech, fechei um
+arquivo e depois disso fui editar fichas de unidades que estavam na
+caixa para oferecer um grupo de PDFs que ajudem iniciantes a
+aprender a jogar este incr�vel Wargame. Espero que apreciem este
+manual, n�o planejo fazer o mesmo pelas regras completas, pois s�
+este livreto j� deu muito mais trabalho do que eu estou acostumado,
+jogadores experientes podem n�o precisar dele mas os iniciantes
+precisam. Por falta de pessoa melhor para traduzir, acabou sendo eu,
+Joguem e se divirtam.
+
+
+- Iniciativa                                      Andar um hex�gono.                           1 PM
+- Movimento                                                            Deslocamento especial   2 PM
+- Disparo de Armas.                                                                            3 PM
+                                                  Andar em terreno Leve. (Light)
+G Gunnery Skill Rating - Valor de Acerto de tiro  Andar em terreno pesado. (Heavy)             1 PM
+
+   do Piloto. (Nestas regras fixo em 4.)                              A��o de Movimento extra
+
+A Attacker movement- Modificador do tipo de       Girar sobre o eixo uma Face.
+
+   Movimento do atacante.
+
+T Target movement - Modificador referente a
+
+   quantos espa�os o alvo se moveu.
+
+O Other modifiers - Modificadores de terreno.
+R Range modifiers - .Modificadores de Dist�ncia.
+
+Acerto do Piloto (GATOR)                          Base 4
+              Deslocamento do Atacante (GATOR)
+                                                    +0
+Manter posi��o (Marcador Azul)                      +1
+Andar (Marcador verde)                              +2
+Correr (Marcador Vermelho)                          +3
+Pular (Marcador Amarelo)
+                                                    +0
+                   Movimento do Alvo (GATOR)        +1
+                                                    +2
+Moveu de 0 a 2 Hex�gonos.                           +3
+Moveu de 3 a 4 Hex�gonos.                           +4
+Moveu de 5 a 6 Hex�gonos.
+Moveu de 7 a 9 Hex�gonos.                           +0
+Moveu 10 + Hex�gonos.                              +1 *
+                                                   +2 *
+                 Modificador de Terreno (GATOR)
+                                                    +0
+Limpo                                               +1
+Floresta Leve (Light)                               +2
+Floresta Pesada (Heavy)
+
+                 Modificador de Terreno (GATOR)
+
+Alcance Curto
+Alcance M�dio
+Alcance Longo
+
+*Cumulativo por terreno atravessado , se o alvo estiver "dentro" do terreno +1.

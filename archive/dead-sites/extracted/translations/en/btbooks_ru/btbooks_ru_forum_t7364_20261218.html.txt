@@ -1,0 +1,126 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7364_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Мрачный призрак Внутренней Сферы
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7364
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (6289 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7364
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7364_20261218.html
+TITLE: Battletech Library Conference • View topic - Grim Specter of the Inner Sphere
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Grim Specter of the Inner Sphere
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 2
+• Page 1 of 1
+Reply with a quote
+Grim Specter of the Inner Sphere
+Strange_novice » April 25, 2023, 7:18 pm
+And again the advanced development department of Strange Industries is with you! Today we want to present to your strict judgment another low-visibility armored suit. Last time we offered our potential buyers the Kestrel scout-spotter. This armored infantry suit copes well with the assigned tasks, is well armored and is a difficult target. Nevertheless, technology does not stand still and our department decided to creatively rework the Kestrel chassis in order to create a combat incarnation of an invisible reconnaissance aircraft. So. meet a new threat to the enemy - the Grim Specter armored suit!
+Dark Specter DPR-01
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3070+
+Tech Rating: E/X-X-F-E
+BV: 314
+Cost: 2,562,000 C-bills
+Movement: 1/1/3
+Internal: 4
+Armor: 28 BA Stealth (Improved)
+Internal Armor
+Trooper 1 1 7
+Trooper 2 1 7
+Trooper 3 1 7
+Trooper 4 1 7
+Weapons Loc Heat
+Gauss Rifle [Magshot] (Right arm) Squad 0
+Swarm Mek Squad 0
+Attack Swarmed Mek Squad 0
+Stop Swarm Attack Squad 0
+Leg Attack Squad 0
+Machine Gun (Light) (Left arm) Squad 0
+Equipment Location
+BA Manipulators [Manipulator (Basic)] (Right arm) Squad
+Anti Personnel Weapon Mount (Left arm) Squad
+BA Manipulators [Manipulator (Basic)] (Left arm) Squad
+
+The main disadvantage of sphere armored suits (well, apart from the inability to jump with rocket launchers) is their low speed and short weapon range. And if we will struggle with low speed in our next developments, then this time we decided to focus on the firing range. It was decided not to install rocket launchers, so as not to reduce mobility; the armor scheme and jump engines also did not undergo changes (Improved stealth armor 7 units and 3 jump engines). But, thanks to the breakthrough developments of the early 70s, the weapons scheme was completely revised. This time, the role of the main caliber will be played by a gauss gun, reduced to the appropriate size, and you guessed it, a gauss mugshot will be installed in the right hand of our design! This weapon is not the most lethal weapon available for armored suits and (more unpleasantly) is not anti-personnel. However, its presence allows you to shoot accurately from 270 meters. For most of the armored men's line of weapons, this is an prohibitive distance. In order not to be helpless in the event of a meeting with enemy infantry, a newfangled light machine gun has been added to the left hand, which allows us to effectively deal with enemy infantry from 180 meters, while most infantry weapons from such a distance cannot cause us significant harm. Well, this impressive selection is completed by the suspension point of the anti-personnel weapon in the left hand. The recommended hands are equipped with standard manipulators. What is the advantage of our development? As in the case of the Kestrel, we are a difficult target even at point-blank range (+4 difficulty to hit when shooting from a fur, if we jump 90 meters), a difficult target at medium distances (+7 difficulty to hit) and almost impossible at long range (+10 difficulty to hit us). “Short-footed” slow opponents, such as “hunchback” or “demolisher” will have to either run away from us or get closer so as not to receive unanswered hits. And in this case, we can try to carry out a swarm attack with corresponding consequences for the enemy. Thus, we will not only be a difficult target, but also have the opportunity to bite the enemy in response already on approach. In most cases, this will be a big surprise for the enemy, who is accustomed to the fact that our machine guns and flamethrowers are only effective when fired at point-blank range. And of course, stealth armor makes us invisible to most active enemy sensors. Even the Beagle probe gives in to new technologies, and only the active Bloodhound probe can expose us.
+We hope that this development will find its grateful buyer and will be a popular means of supporting 'Mechs on the battlefield. Buy our armored suits and stay with us!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Basilian » Apr 25, 2023, 11:40 pm
+The main thing is that it is not the “ghost of communism” by Manei Domini
+Basilian
+Well-read
+Messages: 351
+Registered: 17 Jan 2018, 16:48
+From: Belgrade, Serbia
+Thanked(s): 894 times.
+Thanked: 136 times.
+Awards: 2
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 2
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

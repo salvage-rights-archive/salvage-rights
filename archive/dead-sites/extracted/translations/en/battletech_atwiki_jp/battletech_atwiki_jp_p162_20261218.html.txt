@@ -1,0 +1,275 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p162_20261218.html
+Title: 車輌戦闘
+Source URL: https://w.atwiki.jp/battletech/pages/162.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 19738 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/162.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p162_20261218.html
+TITLE: Vehicle Combat
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+vehicle combat
+Battletech Japanese Rules @ Wiki
+vehicle combat
+Last updated: September 8, 2023 12:08
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+Unit characteristics
+move
+Movement of ground vehicles
+VTOL movement
+VTOL landing
+side slip
+collision
+VTOL crash
+weapon attack
+Ground vehicle attack
+VTOL attack
+melee attack
+Melee attack with vehicles
+Melee attack from mech
+damage
+Determining the hit area
+critical damage
+Ground combat vehicle critical hit effect
+VTOL combat vehicle critical hit effect
+fever
+extrusion
+vehicular urban combat
+pavement hex
+skidding sideways
+Unit characteristics
+The vehicle is operated by a crew (a number of individuals who work together to keep the unit functioning properly). This unit type's performance on the battlefield decreases when it takes damage. In the BattleTech game rules, the term "warrior" refers to the human element of a unit, whether it is an individual or consists of a large crew.
+Vehicle crew members have driving skills rather than piloting skills. This is used in the same way as the piloting skill.
+Vehicle occupants only make driving skill rolls to avoid skidding (paved hexes only), sideslips (VTOL and hover vehicles only), and to avoid damage when entering buildings.
+Vehicles have cruise MP/full throttle MP for cruise movement and full throttle movement. This is equivalent to walking/running a 'Mech.
+Unlike 'Mechs, damage to a vehicle does not directly affect the fighter. If the vehicle instead suffers damage to its internal structures, a roll on the Ground Vehicle Critical Hits table may result in the crew being stunned or killed.
+A vehicle has a level one level above the level of its base hex.
+VTOL units are ground combat vehicles and are always considered to be present on the ground map sheet. VTOLs are not airborne units, do not fly at high altitudes, and do not use low-altitude map sheets in Total Warfare.
+BattleTech's VTOL represents a wide range of vehicles, from standard rotor helicopters to tilt-wing aircraft; it also includes airborne vehicles designed for intraatmospheric flight with vertical takeoff and landing. However, for the sake of rule simplicity, the following rules center on standard rotor helicopters, and apply this template to all VTOLs in the game, regardless of how the VTOL's design is depicted or how the setting book's fiction technically describes the VTOL.
+move
+Movement of ground vehicles
+Ground vehicles move on the map in the same way as 'Mechs (excluding VTOLs, etc.). See below for limitations and differences. Note that if a ground vehicle (other than a hover vehicle) fails a driving skill roll and skids, the vehicle must immediately roll on the Power System Damage Table (see below).
+Hover Vehicles: If you change direction while moving at full MP, you will be required to make a driving skill roll before entering the next hex. If you fail, you will side slip (described later).
+Level Change: Ground vehicles can only change one level per hex (does not apply to VTOL or WiGE units). Any level change beyond this will be treated as prohibited terrain. Ground vehicles consume 2 MP to change their level by 1 level.
+Minimum Movement: A player may perform minimum movement if the vehicle has at least 1 MP available (can move) and is not prohibited from entering the terrain; any unit whose MP is reduced to 1 due to heat or damage may use the minimum movement rule. A unit entering a hex under this condition is considered to have used full movement.
+Moving backwards: You cannot change levels while moving backwards. You cannot use full MP to move backwards.
+Water Hex: Hover vehicles moving over water are one level higher than the water surface level of the water hex. No other type of ground vehicle may enter a water hex with a depth of 1 or greater (except for support vehicles with amphibious modifications).
+Forbidden terrain
+Forest hex: wheeled vehicles, hover vehicles, VTOL
+Forest hex: all vehicles
+Wasteland hex: wheeled vehicles
+Debris hex: wheeled vehicles
+Water hex (depth 1 or more): All ground vehicles (other than hover vehicles)
+VTOL movement
+Like other vehicles, VTOLs can move at cruise or full speed during the movement phase. A Driving Skill roll is required when a VTOL making full-throttle movement turns around and moves to the next hex. If it fails, side slip will occur (described later).
+It costs 1 MP to enter a new hex, regardless of terrain type. To turn or enter a new hex, a VTOL must be at least one height above the height of the hex it is currently in.
+VTOL units can move up and down vertically at a cost of 1 MP per level. A VTOL can move up or down in a hex any number of times as long as it has enough MP. The player must record the altitude of each VTOL in the altitude column of the record sheet at the end of the movement phase. VTOL can reach altitudes up to 500 levels.
+While in a forest hex (2 levels high), a VTOL cannot fly at or below treetop level, and in a building hex, it cannot fly at or below building height level unless it lands on a building.
+Other units capable of VTOL movement: Although this type of movement is primarily used for VTOLs, other units may also share this movement type, such as sylph battle armor; the rules that apply to that unit type cover additional rules that apply to movements other than VTOL movement.
+VTOL landing
+The only movement a VTOL can make while on the ground (landed) is to rise to a height of at least 1 level above the ground.
+
+A VTOL that begins or ends its movement at the same height as the terrain level is in a landing state. VTOLs can only land in clear ground hexes, paved hexes, or building hexes (on rooftops; see Collapse on page 176 for information on how units interact with building hexes), or on large naval support vehicle helipads. If a unit attempts to land in any other hex, it will automatically crash, even if using Vertical Movement (see VTOL and WiGE Crashes, page 68); if a unit attempts to land in a hex with a dropship or large support vehicle, it will automatically charge (see Collision, page 67).
+Roads: VTOLs can traverse forest hexes at lower tree level by moving along roads. To do this, the VTOL must begin its journey on a road in the forest and remain on the road throughout its journey. Of course, at any point the VTOL can gain altitude, climb into the trees, leave the road and continue moving.
+Side slips and collisions: VTOLs that experience side slips may crash. If a VTOL enters a hex horizontally (landing instead of vertically) and falls below the height of the terrain in that hex, it will also crash (see VTOL and WiGE Crashes, page 68). Additionally, if a VTOL enters a hex containing a ground unit (either by spontaneous movement or skidding) that is horizontally at the same height as its current height, it may accidentally charge that unit (see Collision, page 67).
+Water: A VTOL cannot land in water hexes, nor can it land below depth 0, unless the unit has an amphibious chassis modification. The VTOL that made these movements crashed and was destroyed.
+side slip
+Although superficially similar to skidding, the rules for skidding do not apply unless otherwise specified. Most notably, there are no sideslip modifiers applied to driving skill rolls, and a sideslip unit is not actually touching the ground while moving, so it won't take damage unless it hits something.
+If a VTOL, WiGE, or hover vehicle using flat-out movement changes direction at any point during a turn and attempts to enter a new hex during the same turn, it must make a Driving Skill roll to determine whether it will sideslip before entering that hex.
+A successful driving skill roll causes the unit to proceed on the desired course.
+If a driving skill roll fails, the unit sideslips a number of hexes equal to the width of the failure in the direction of the hex it would have moved in had it not turned; regardless of its width, the unit only sideslips one hex less than the number of hexes it entered before the roll. For example, if a unit moves 3 hexes and then must make a Driving skill roll, and the result is a failure margin of 4 or more, the vehicle sideslips 2 hexes.
+If a unit does not move after changing its orientation, no driving skill roll is required.
+Players have no opportunity to change the altitude of a sideslipped VTOL or WiGE vehicle (see WiGE section for exceptions) before entering a new hex.
+As a result, the unit may skid and collide with obstacles. If the sideslip does not result in a collision, the vehicle can move normally (proceeding in the direction it turned) after the failed turn. Sideslips do not cost MP, regardless of the number of hexes traversed during the sideslip. The number of hexes sidesliped counts toward the target movement modifier for that turn.
+collision
+Sideskidding VTOL, WiGE, and hover vehicles use all the standard rules for skidding collisions described in Sideskidding (see page 62), with the following exceptions:
+VTOL and WiGE units encounter a surprise charge during a sideslip only if the level of the sideslipped hex (base terrain level plus unit level) is greater than or equal to the height of the sideslipped unit.
+Buildings, Dropships, Large Support Vehicles, and Hills: If a VTOL or WiGE unit collides with a hex where the terrain level is at or above the height of the sideslip unit, it will automatically crash.
+If such a unit sideslips into a hex containing a building, dropship, or large support vehicle, and the level of that hex (base terrain level plus the level of the unit or building) is greater than or equal to the height of the unit it sideslips, it automatically charges the building hex or large support vehicle and the landed dropship (see Stacking, p. 57).
+Other Units: If a VTOL or WiGE unit sideslips into a hex that could potentially charge an infantry unit (which has a height of level 1), its height will be the base level of that hex and it will automatically crash.
+Accidental Falls from Above: VTOLs ignore rules that allow normal ground vehicles to fall accidentally from above.
+VTOL crash
+If a side-slip VTOL or WiGE crashes, it will take crash damage on the surface it hits the terrain. Damage is calculated by dividing the number of hexes moved that turn by the number of tons (rounded up) by 10. Damage is grouped into 5 damage values. The player then rolls the VTOL Vehicle Hit Area Table (or Ground Combat Vehicle Hit Area Table in the case of WiGE) once for each damage group (see pages 196 and 193, respectively).
+If a unit takes damage from a fall but is still functional and can land normally on the terrain in the hex it crashed into, it is considered to have landed in that hex and can move normally on its next turn. Otherwise, the unit is considered destroyed.
+That unit cannot attack on the turn it crashes.
+Accidental Fall from Above: If a VTOL or WiGE crashes during a sideslip and there are units in that hex, all standard rules for Accidental Fall from Above apply (see page 152).
+weapon attack
+Ground vehicle attack
+Combat vehicles use standard rules for hit modifiers and multiple targets. The standard rules regarding firing arcs also follow, with two exceptions: Side-mounted weapons can never fire into a forward arc. The turret has a 3 hex wide arc similar to the forward arc and can rotate.
+Ground Combat Vehicle Attacks: Ground combat vehicles use the same standard rules as Mechs to determine hits, with the following exceptions:
+Direction of Attack: Each hexside of every combat vehicle indicates a direction of attack: front, side (left and right), and rear. The vehicle uses the Mech's Firing Arc.
+Turret: Vehicles with a turret can place the turret on any hexside. Rotating the turret fixes the firing arc of the vehicle.
+Weapons mounted on the front of the vehicle can only be fired at targets within the forward arc.
+Turret-mounted weapons can also be fired into a forward arc, but this firing arc can be rotated.
+Weapons mounted on the left side of the vehicle can only be fired at targets within the left arc.
+Weapons mounted on the right side of the vehicle can only be fired at targets within the right arc.
+Weapons mounted on the rear of the vehicle can only fire at targets within the rear arc.
+Treat the turret arc as a forward arc, except that it is defined by the hexside the turret is currently facing, not the hexside the vehicle is facing.
+Multiple Targets: Treats vehicle turret rotation in the same way as 'Mech torso rotation in multiple target modifiers.
+VTOL attack
+Combat VTOLs use the same rules as ground combat vehicles regarding firing arcs, multiple targets, hit modifiers, damage taking, etc., with the following exceptions:
+Declaration of Attack: VTOL vehicles cannot attack targets in the same hex, regardless of their height.
+LOS: Resolve LOS as if you were in a clear hex with a height equal to the VTOL's current height.
+Accuracy Modifier: Even when the VTOL is in the air, the attacker's movement modifier remains +1 or +2 depending on whether the VTOL expended cruise or full MP.
+Attacking VTOLs: Units in the air using VTOL movement are considered airborne units and are harder to hit, so add an additional +1 modifier to the target movement modifier (see attack modifier table on page 117; this includes non-vehicles that are in the air and consuming VTOL MP). Because VTOLs typically fly over forests, they do not benefit from forest or other terrain hit modifiers for the hex they are flying in, unless they cross a forest hex along a road and their height is less than the height of the trees.
+melee attack
+Melee attack with vehicles
+The only melee attack a vehicle can make is a charge (ram) attack unless it is equipped with a melee weapon.
+
+All vehicles except VTOLs, WiGEs, airships, and fixed-wing support vehicles can perform charge attacks. Vehicles can charge attack other vehicles, but cannot be charged attacks by 'Mechs.
+When a vehicle makes a charge attack on a standing Mech, the damage is distributed according to the Mech Kick Parts table. For 'Mechs at depth 1, use the Punch Area Chart if the vehicle is on the surface, or use the Kick Area Chart if the vehicle is at depth 1.
+For other vehicles or prone 'Mechs, the normal hit chart applies.
+Regardless of whether a vehicle successfully charges or becomes the target of a charge, the vehicle must immediately roll on the Power Damage Table (see page 193) in addition to any rolls it may make for damage.
+Melee attack from mech
+Mech Melee Attacks on Ground Vehicles: A 'Mech can kick or stomp vehicles in its hex. In that case, the vehicle receives damage randomly.
+If a deadly attack from above is successful, resolve by applying the front row of the vehicle's hit area table.
+Mech Melee Attacks on VTOLs: Mechs can melee attack landed VTOLs in the same manner as they do against ground vehicles. Mechs can also perform melee attacks against flying VTOLs according to the VTOL Melee Attacks table. The first column is the level difference between the mech's hex and the VTOL; to find this number, subtract the level of the mech's hex from the VTOL's altitude. A successful physical attack by a 'Mech will automatically destroy the VTOL's rotor.
+Death attacks against VTOLs from above can only be performed if the Mech's jump MP is equal to or greater than the level difference between both units.
+damage
+The rules for receiving damage for combat vehicles are slightly different as shown below. First, use the vehicle attack direction map (P.192). The side on which a vehicle is attacked is determined by the vehicle's front placement.
+Hits against vehicles follow the same general procedure as hits against 'Mechs, but the vehicle cannot survive having parts destroyed and the damage is not transferred. Additionally, there are some differences between combat vehicles and support vehicles.
+A vehicle is considered destroyed and leaves the game when all of its internal structure circles (including the turret, if any) are marked off or are marked destroyed by a critical hit effect. Vehicle occupants die if the vehicle is destroyed. Unlike 'Mechs, which have their own critical hit tables, all vehicles use a standard critical hit table.
+Damage to VTOL's power system: During a turn, if the VTOL's MP becomes 0 due to damage while it is in the air, it is treated as having received a critical hit with engine damage. The engine itself continues to function, but its VTOL cannot be moved during the game.
+VTOL Explosion: If any part of the VTOL's internal structure is damaged by a crash, the VTOL will explode and be destroyed. VTOLs can also explode as a result of critical hits. The latter rule does not apply to units equipped with fusion, fission, or fuel cell engines.
+Determining the hit area
+Combat vehicles are hit in 4-5 places: front, right side, left side, back, and turret or rotor (if applicable). If a combat vehicle takes a hit, roll 2D6, refer to the Ground Combat Vehicle Hit Area Table/VTOL Combat Vehicle Hit Area Table for that vehicle type, and use the appropriate column depending on the attack direction to determine the area affected. Other results may apply as noted in the table.
+Armor-Piercing Special Ammunition: Each successful attack against a vehicle automatically causes a roll corresponding to the area damaged in the corresponding column of the critical hit table for that vehicle. The standard modifiers for determining critical hits for armor-piercing rounds also apply when rolling on the Vehicle Critical Hits table (see Armor-Piercing Rounds, page 140).
+Hits on non-existent turrets: If a combat vehicle does not have a turret, hits on the turret will hit the armor of the attacked side.
+Hitting Rotor: Each attack that hits Rotor deals 1 point of damage for every 10 points (or fractions) of the weapon's damage value. For example, a 5 point medium laser and 10 point PPC will each deal 1 point of damage, while a close range heavy gauss rifle (25 points of damage) will deal 3 points of damage to the rotor.
+Damage sources that do not have weapon damage values ​​are not modified this way.
+Each damage value group is considered separately when determining damage to the rotor of a cluster (C) weapon. For example, if an LRM20 fires 12 missiles at a VTOL and all three groupings (5, 5, 2) hit the rotor, it will deal a total of 3 points of damage to the rotor (1 point for each damage value group).
+critical damage
+Combat vehicles can take critical damage under two circumstances, both of which require an immediate roll on the Ground Combat Vehicle Critical Hits Table/VTOL Combat Vehicles Critical Hits Table.
+As written in the Ground Combat Vehicle Critical Hit Table/VTOL Combat Vehicle Critical Hit Table, critical damage in the Ground Combat Vehicle Critical Hit Table/VTOL Combat Vehicle Critical Hit Table occurs when the die shows a specific value.
+A critical hit occurs whenever the internal structure of a location is damaged; the player automatically rolls in the appropriate column on the Ground Combat Vehicle Critical Hit Table/VTOL Combat Vehicle Critical Hit Table. At least 1 point of damage must be dealt to cause a critical hit.
+Ground combat vehicle critical hit effect
+Critical hits only affect the item in the affected area. If an item listed in the Ground Combat Vehicle Critical Hits table does not apply to that location (the item does not exist, such a critical hit can only occur once per location, etc.), simply move down the column until you get the appropriate critical result. For example, if the die result for a rear hit is a 9, the weapon is destroyed. If the vehicle does not have a weapon mounted in that area, the player makes a rear hit result in 10 engine hits. If you reach 12 without going critical, start over at 6 and go back to 12. If the vehicle has already taken all critical damage in that row, ignore that critical hit.
+Ammunition: This result means that the combat vehicle's ammunition explodes. Unlike 'Mechs, where only a single slot explodes, combat vehicles lose all ammunition (see page 125) except for one-shot weapons. Counts the total damage of all loaded ammunition and applies that damage directly to the vehicle's internal structures at the location of the attack. If the vehicle has CASE, it deals damage to the rear armor instead, the extra damage is ignored, and the vehicle receives the Crew Stun result.
+Cargo/Infantry Hits: Hits cargo and infantry in combat vehicles (this result applies to items in dedicated cargo bays, not those transported using the P.261 cargo carrier rules). Infantry takes damage as if the weapon that caused the critical hit had hit the infantry unit; apply the full damage of that weapon. For example, if an SRM causes a critical hit, an infantry unit takes 2 points of damage, but a Gauss Rifle deals 15 points of damage. Cargo is destroyed. If a combat vehicle carries multiple types of cargo or multiple infantry units, which one receives the hit is determined randomly.
+Commander injured: The commander is injured and the crew is confused. In addition, the vehicle receives a +1 modifier on all Hit Rolls and Driving Skill Rolls for the duration of the game. Consecutive commander injuries result in crew unconsciousness.
+Crew Kill: A critical hit penetrates the crew cabin, killing or seriously injuring all crew members. The combat vehicle remains intact, but is considered destroyed for victory purposes. A combat vehicle that loses its crew cannot move, fire, or take any other actions for the rest of the game and is considered immobile (VTOL, WiGE are considered crashed and destroyed). However, all of its electronics remain functional until the vehicle is destroyed. This result does not affect infantry carried by the vehicle.
+
+Crew Stun: Critical hit damage shakes the crew compartment, disorienting the crew. During the next turn, the combat vehicle cannot move faster than its cruise speed or take any other actions (such as firing a weapon). After that, you can function normally. If multiple crew members are stunned in the same turn, the number of turns the effect lasts will be extended. If a vehicle receives a Commander Wounded and a Driver Wounded result, then a Crew Stunned result (even if this all happens in the same phase), treat the latter result as a Crew Killed. This result does not affect infantry units carried by the vehicle.
+Driver Injury: The driver of the vehicle is injured. Apply a +2 modifier to all driving skill rolls for the remainder of the game. If the driver is hit consecutively, the occupants are treated as unconscious.
+Engine hit: The vehicle's engine is severely damaged. The vehicle cannot move or turn for the remainder of the game and is considered a moving, immovable target. But the electronics still work.
+Fuel Tank: The fuel tank is damaged and the entire combat vehicle explodes spectacularly. All cargo and infantry are destroyed. This critical hit only affects ICE engines; if equipped with a fusion engine, it is treated as an engine hit.
+Sensors: Each critical hit to a vehicle's sensor adds +1 to all hit rolls. If four shots hit the sensor, the weapon will no longer be able to fire.
+Stabilizer: A vehicle's weapon stabilizer helps it fire straight while on the move. If this system receives a critical hit, it doubles the attacker's movement modifier for all attacks made with weapons mounted on the area hit. Weapons mounted elsewhere on the vehicle are not affected. Subsequent hits to the stabilizer in the same area have no further effect.
+Turret Blown Off: The turret of a combat vehicle is blown off and completely destroyed.
+Turret Malfunction: The turret's rotation mechanism temporarily freezes, causing the turret to remain fixed in its current orientation until the crew spends a weapon attack phase to repair the malfunction. failure

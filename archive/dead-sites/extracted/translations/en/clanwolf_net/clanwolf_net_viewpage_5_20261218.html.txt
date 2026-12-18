@@ -1,0 +1,208 @@
+# English translation (machine translation)
+Source file: pages/clanwolf_net/clanwolf_net_viewpage_5_20261218.html
+Title: Masterkodax - ClanWolf Netzwerk
+Source URL: https://www.clanwolf.net/viewpage.php?page_id=5
+Source language: German (de)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (5875 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.clanwolf.net/viewpage.php?page_id=5
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_viewpage_5_20261218.html
+TITLE: Masterkodax - ClanWolf Network
+| |
+01 We are the founder's clan!
+02 We live according to Kerensky's vision!
+03 We exist to return to Terra!
+R8 CW attacks Blair Atholl (CJF).
+R8 CJF attacks Romulus (CW).
+R8 Romulus is now owned by CJF
+|
+|
+| |     |
+|
+|
+|
+|
+|
+|
+0 1 2 3 4 5 6 7 8 (*W6)
+0 1 2 3 (*W10)
+|
+|
+Meldric
+10/22/2026 8:53:19 AM
+2d6(7)+0d10(0)=7
+Litter list
+|
+|
+PhoenixCon
+Recruitment
+Requirements
+Application
+Signatures
+----------------------
+Rituals
+Ritual process
+----------------------
+Memory
+Blood law
+Doctrine
+Touman
+Master Codex
+Codex
+----------------------
+Avatar
+Documents
+History of IS
+The clans
+----------------------
+Clan Wolf
+Clan language
+Clan military
+Ranks
+Plan training
+----------------------
+Training / times
+Combat language
+Training modules
+Tactical maps
+Operation planning
+Online Mechlab
+Forum area
+Do not show forum in menu
+Do not show forum in menu
+Do not show dice results in menu
+|
+|
+|
+|
+Frame on / off (stats)
+Open window
+|
+|
+●   Ulric
+|
+|
+|
+C3
+S1/R8 [~-752h]
+-CW | 7.5.53 | > 2d      |
+- CJF | 7.5.53 | > 2d      |
+R8 |   |   CW | >> | Blair Atholl [CJF]     |
+R8 |   |    Romulus    >>   CJF     |
+|
+|
+Status:
+OFFLINE
+7.5.53
+|
+|
+Master Code |
+Memory
+|
+Blood law
+|
+Doctrine
+|
+Touman
+|
+Master Codex
+|
+Codex
+|
+|
+Status |   | Pilot | Call sign | house | birth | Task | Index | Cell | XP | TP |
+A | | GCom Khan Meldric WARD | Meldric | Ward | true | CO/DL/A | 0.50 | 2 | 82430 | 20 |
+A | | SCpt saKhan Liam Wolf | Liam | Showers | true | | 0.17 | 1 | 76026 | 12 |
+A | | SCpt teacher Aurelius | Nimrod | Kerensky | true | AdC | 0.50 | 2 | 23002 | 8 |
+A | | SCom Andreas Wolf | Praetor | Linn | true | | 0.00 | 0 | 111025 | 2 |
+A | | MW Michael | Michael | Carns | true | | 0.00 | 0 | 0 | 0 |
+A | | Wlp Alex | Ling Huang | Nostra | true | | 0.00 | 0 | 35654 | 0 |
+NA |   | Martin | ArchAngel | Boulder | true | | 0.00 | 0 | 13178 | 1 |
+NA |   | Christian | Phelam | - | free | | 0.00 | 0 | 29624 | 1 |
+NA |   | Nuclear reactor | Nuclear reactor | Shaw | true | | 0.00 | 0 | 13527 | 0 |
+Non-player characters (NPC)
+Status |   | Pilot | Call sign | house | birth | Task | Index | Cell | XP | TP |
+NPC | | GCom Dexter KERENSKY | Hunter | Kerensky | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCol Carmin WINSON | Carmine | Winson | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCpt Dalk CARNS | Maneater | Carns | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCpt Lena FETLADRAL | Paladin | Fetladral | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCpt Robert VICKERS | Robert | Vickers | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCom Dane FETLADRAL | Dane | Fetladral | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCom Jyll VICKERS | Jyll | Vickers | true | | 0.00 | 0 | 0 | 0 |
+NPC | | SCom Treh CARNS | Treh | Carns | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Bainbridge | Bainbridge | Radick | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Beal | Beal | Radick | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Cassiton | Cassiton | Conner's | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Cynth | Cynthia | Shaw | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Dwanick | Dwanick | Ward | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Galatea | Galatea | Levy | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Korl Wolf | Korl | Hall | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Leeam | Leeam | Winson | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Livengood | Livengood | transmitter | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Moston Wolf | Moston | Calvert | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Murguia CARNS | Murguia | Carns | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Palitrice RADICK | Palitrice | Radick | true | | 0.00 | 0 | 0 | 0 |
+
+NPC | | MW Rammee | Rammee | Carns | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Red | Red | Waters | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Res | Res | Feng | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Satalla Wolf | Satalla | Vordermark | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Secriz Wolf | Secriz | Conner's | true | | 0.00 | 0 | 0 | 0 |
+NPC | | MW Tabafunda | Tabafunda | Winson | true | | 0.00 | 0 | 0 | 0 |
+NPC | | ESCom Marvin TUTUOLA | Marvin | Tutuola | true | | 0.00 | 0 | 0 | 0 |
+NPC | | EPCom Alyse MURPHY | Alyse | Murphy | true | | 0.00 | 0 | 0 | 0 |
+NPC | | EPCom Elise SRADAC | Elise | Sradac | true | | 0.00 | 0 | 0 | 0 |
+NPC | | EPCom Gaven KERENSKY | Gaven | Kerensky | true | | 0.00 | 0 | 0 | 0 |
+NPC | | EPCom Gerram WARD | Gerram | Ward | true | | 0.00 | 0 | 0 | 0 |
+NPC | | EPCom Graffam SHAW | Graffam | Shaw | true | | 0.00 | 0 | 0 | 0 |
+NPC | | PPCom Arvil | Arvil | Leroux | true | | 0.00 | 0 | 0 | 0 |
+NPC | | PPCom Diman CHIN | Diman | Chin | true | | 0.00 | 0 | 0 | 0 |
+NPC | | PPCom Librado LEROUX | Librado | Leroux | true | | 0.00 | 0 | 0 | 0 |
+NPC | | Pilot Kassinick | Cassinick | Leroux | true | | 0.00 | 0 | 0 | 0 |
+NPC | | Pilot Meredith | Meredith | Kerensky | true | | 0.00 | 0 | 0 | 0 |
+NPC | | Pilot Zilla | Zilla | Stims | true | | 0.00 | 0 | 0 | 0 |
+Cemetery
+Status |   | Pilot | Call sign | house | birth | Task | Index | Cell | XP | TP |
+KIA | | SCpt Thomas | KIA_Xfirestorm | Ward | true | | 0.00 | 0 | 36110 | 0 |
+KIA | | SCom Beltran | KIA_Beltran | Shaw | true | | 0.00 | 0 | 0 | 0 |
+KIA | | SCom Kiara | KIA_Strongwind | Ward | true | | 0.00 | 0 | 26134 | 8 |
+KIA | | MW Cathedral | KIA_Rabatzbaer | Fetladral | true | | 0.00 | 0 | 0 | 0 |
+|
+|
+Open Roleplay Threads |
+I am the Oathmaster
+|
+open
+|
+Principles
+|
+open
+|
+[R8] CW attacks Blair Atholl (CJF).
+|
+open
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Imprint     Data protection
+ClanWolf.net / Theme “ClanWolf” (© Meldric or stated author 2007-2026).
+BattleTech, 'Mech, Mechwarrior [...] are registered trademarks of
+Catalyst Gamelabs / InMediaRes / Wizkids.
+|
+|
+8,361,924 unique visits
+|
+Sarna
+MegaMek
+Master Unit List
+|

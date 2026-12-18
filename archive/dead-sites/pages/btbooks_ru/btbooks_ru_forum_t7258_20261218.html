@@ -1,0 +1,752 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - Hailstorm II</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header4.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="923b4f90457ce94f9474dd2fdf3e34d1" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=7258&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=7258&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Hailstorm II</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7258&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=923b4f90457ce94f9474dd2fdf3e34d1">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="7258" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="923b4f90457ce94f9474dd2fdf3e34d1" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			Сообщений: 6
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p163797" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=163797&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p163797">Hailstorm II</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=163797&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1#p163797"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Strange_novice</a></strong> &raquo; 13 сен 2021, 03:06 </p>
+
+			
+
+			<div class="content">И снова с вами отдел перспективных разработок фирмы Стрэндж Индастриз. Сегодня мы расскажем вам о нелёгкой судьбе разработки меха ракетной поддержки и её благополучном завершении. Оставайтесь с нами! Как вы все возможно помните, не так давно <a href="http://forums.btbooks.ru/viewtopic.php?f=44&amp;t=7209" class="postlink-local">мы рассказывали вам</a> о разработки тяжёлого меха поддержки. Работы шли в хорошем темпе, пока с проверкой не заявился финансовый отдел <strike>и конкретно охренел</strike> и очень сильно расстроился такой нецелевой растрате выделенных ресурсов. Итоговая резолюция гласила, что разработчики боевого меха с ценой и скоростью штурмового, бронированием тяжёлого и ракетным залпом ниже среднего <strike>должны вечно гореть в аду</strike> должны направить все усилия для воплощения данной концепции на шасси среднего тоннажа. При этом требования по дешевизне, живучести и простоте ремонта (читай: броня обязана быть стандартной!) никто конечно не отменял. После тяжёлой дискуссии было выработано предварительное ТЗ: скорость не ниже 64 км/ч, обязательное наличие прыжковых двигателей, стандартная броня, стандартный двигатель, обязательное наличие CASE`ов и возможность продолжать бой после однократного подрыва боезапаса. Боезапаса же должно было хватить на 10 боевых залпов. При этом боевая машина должна была комплектоваться более-менее достойным вооружением для ближнего боя. Требования показались отделу разработок трудновыполнимыми и в виде компромисса было дано разрешение собрать мех на эндостальном шасси. Конечно требования звучали как вызов здравому смыслу и возможностям технической базы внутрисферных комплектующих, однако отдел перспективных разработок не привык пасовать перед трудностями! Несколько месяцев экспериментов и перед вами готовый к серийному выпуску образец мехостроения, полностью соответствующий заданному ТЗ. Итак, встречайте! &quot;Ливень II&quot;. Если вашему подразделению нужен полновесный залп ракет дальнего боя, то вы попали по правильному адресу! &quot;Ливень II&quot; - это отличная боевая машина поддержки! Живучая, маневренная и по очень привлекательной цене! Итак, без лишних предисловий:<br />На данный момент &quot;Ливень II&quot; имеет две модификации. Обе собраны на эндостальном 55-ти тонном шасси и прикрыты 10-ю тоннами стандартной брони. Все локации переда неплохо прикрыты в ущерб защите спины. Об этом стоит помнить. Стандартный двигатель рейтинга 220 разгоняет нас до 64 км/ч бегом. Стандартные прыжковые двигатели дают возможность быстро занять выбранную позицию для стрельбы. Мы приносим свои извинения мехводам, которые будут пилотировать наши изделия, ибо кокпит был уменьшен для размещения в головной локации оборонительного вооружения. Лучше уж быть живым в стеснённом кокпите, чем помереть со всем возможным комфортом. Схема размещения оборудования и вооружения обоих моделей &quot;ливня&quot; во многом схожа и выглядит следующим образом. Прыжковые двигатели размещаются в ногах. В руках с полным набором актуаторов симметрично расположены наборы пусковых ракет дальнего боя. Отдел разработок сознательно пошёл на некоторое усложнение конструкции ради повышения общей живучести системы. Вместо одной большой пусковой мы имеем несколько поменьше. Таким образом критические повреждения не приведут к полной невозможности запуска ракет, а лишь уменьшат общий залп. Наличие актуаторов с одной стороны не даёт выворачивать руки с пусковыми в заднюю полусферу, а с другой стороны облегчает подьём меха из положения лёжа. Данное обстоятельство было решающим при вопросе сохранения локтей и кистей на &quot;ливне&quot;. В каждом из боковых полуторсов размещается по одному охладителю и по две тонны боезапаса под защитой CASE. Это позволит продолжать бой после подрыва одного полуторса, хотя масса залпа закономерно упадёт вдвое. В центральной торсовой локации и голове размещается оборонительное лазерное вооружение. Для удешевления разработки и уменьшения головной боли снабженцам было решено отказаться от поддержки продвинутых систем &quot;Артемида&quot;. Итак, после получения общих сведений мы рассмотрим каждую модификацию в отдельности:<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;">Hailstorm II HLS-01<br />Base Tech Level: Standard &#40;IS&#41;<br />Level 	Era <br />Experimental 	- <br />Advanced 	3070-3079 <br />Standard 	3080+ <br />Tech Rating: E/X-X-E-D<br /><br />Weight: 55 tons<br />BV: 1,405<br />Cost: 5,374,573 C-bills<br /><br />Movement: 4/6/3<br />Engine: 220<br />Double Heat Sinks: 10 [20]<br />Cockpit: Small Cockpit<br />Gyro: XL Gyro<br /><br />Internal: 91 &#40;Endo-Steel&#41;<br />Armor: 160/185<br />	Internal 	Armor 		<br />Head 	3 	9 		<br />Center Torso 	18 	21 		<br />Center Torso &#40;rear&#41; 		6 		<br />Right Torso 	13 	20 		<br />Right Torso &#40;rear&#41; 		6 		<br />Left Torso 	13 	20 		<br />Left Torso &#40;rear&#41; 		6 		<br />Right Arm 	9 	16 		<br />Left Arm 	9 	16 		<br />Right Leg 	13 	20 		<br />Left Leg 	13 	20 		<br /><br />Weapons 	Loc 	Heat 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />ER Medium Laser 	HD 	5 	<br />ER Medium Laser 	HD 	5 	<br /><br />Ammo 	Loc 	Shots 	<br />LRM 5 Ammo 	LT 	24 	<br />LRM 5 Ammo 	LT 	24 	<br />LRM 5 Ammo 	RT 	24 	<br />LRM 5 Ammo 	RT 	24 	<br /><br />Equipment 	Loc 	<br />CASE 	LT 	<br />CASE 	RT</div></div></div><br />Первая модель оснащена внушительным арсеналом для привнесения добра на больших дистанциях. В каждой руке размещается по 5 5-ти трубных пусковых ракет дальнего боя. Суммарный залп в 50(!) ракет - это несколько больше того, что ожидаешь от боевой машины среднего тоннажа, не так ли? 10 охладителей всё-таки маловато и мы греемся на движение. Так что лучше сразу занять хорошую позицию и отгружать с неё ракеты в сторону неприятеля. 3 прыжковых двигателя, расположеные в ногах меха должны нам в этом помочь. Боезапаса к ракетам хватит на 10 залпов, так что экономить его не стоит. Как уже упоминалось, симметричное расположение пусковых в руках и боезапаса под защитой CASE в полуторсах позволит нам пережить отрыв одного из них и остаться в строю. Для самообороны модель оснащена 2-мя средними лазерами повышенной дальности в локации головы. Для экономии веса отдел разработок пошёл на неоднозначный шаг и оснастил &quot;ливень&quot; первой модели облегчённой версией гироскопа. Так что берегите центральный торс! Так или иначе мы имеем живучий и достаточно подвижный мех поддержки со стандартной бронёй. Конечно скорость меньше, чем у современных &quot;дервишей&quot;, но мы не боимся отрыва полуторса, можем единовременно &quot;отгрузить&quot; 50 ракет дальнего боя. А самое привлекательное - это цена нашей боевой машины: чуть больше 5 миллионов ц-биллов.<br /><div style="margin:20px; margin-top:5px"><div class="quotetitle"><input type="button" value="Показать" style="width:65px;font-size:10px;margin:0px;padding:0px;" onclick="if (this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display != '') { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = '';      this.innerText = ''; this.value = 'Скрыть'; } else { this.parentNode.parentNode.getElementsByTagName('div')[1].getElementsByTagName('div')[0].style.display = 'none'; this.innerText = ''; this.value = 'Показать'; }" /></div><div class="quotecontent"><div style="display: none;">Hailstorm II HLS-02<br />Base Tech Level: Standard &#40;IS&#41;<br />Level 	Era <br />Experimental 	- <br />Advanced 	3070-3079 <br />Standard 	3080+ <br />Tech Rating: E/X-X-E-D<br /><br />Weight: 55 tons<br />BV: 1,332<br />Cost: 5,300,173 C-bills<br /><br />Movement: 4/6/4<br />Engine: 220<br />Double Heat Sinks: 10 [20]<br />Cockpit: Small Cockpit<br />Gyro: Standard Gyro<br /><br />Internal: 91 &#40;Endo-Steel&#41;<br />Armor: 160/185<br />	Internal 	Armor 		<br />Head 	3 	9 		<br />Center Torso 	18 	21 		<br />Center Torso &#40;rear&#41; 		6 		<br />Right Torso 	13 	20 		<br />Right Torso &#40;rear&#41; 		6 		<br />Left Torso 	13 	20 		<br />Left Torso &#40;rear&#41; 		6 		<br />Right Arm 	9 	16 		<br />Left Arm 	9 	16 		<br />Right Leg 	13 	20 		<br />Left Leg 	13 	20 		<br /><br />Weapons 	Loc 	Heat 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	LA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />LRM 5 	RA 	2 	<br />ER Medium Laser 	CT 	5 	<br />ER Medium Laser 	CT 	5 	<br />ER Medium Laser 	HD 	5 	<br />ER Medium Laser 	HD 	5 	<br /><br />Ammo 	Loc 	Shots 	<br />LRM 5 Ammo 	LT 	24 	<br />LRM 5 Ammo 	LT 	24 	<br />LRM 5 Ammo 	RT 	24 	<br />LRM 5 Ammo 	RT 	24 	<br /><br />Equipment 	Loc 	<br />CASE 	LT 	<br />CASE 	RT</div></div></div><br />Вторая модель &quot;Ливня II&quot; уменьшает общую массу залпа ракет дальнего боя с 50 до 40 ради стандартного гироскопа и увеличения лазерного вооружения. В руках теперь размещается по 4 5-ти трубных пусковых ракет. Так что при залпе на дальней дистанции мы больше не греемся и можем сделать 12 залпов до исчерпания боезапаса. Количество прыжковых двигателей в ногах увеличено до 4-х, что конечно повышает нашу мобильность на поле боя. Замена гироскопа на стандартную версию позволила разместить в центральной секции ещё два средних лазера увеличеной дальности в добавление к имеющимся двум в головной локации. Теперь мы можем уронить подбежавшего поближе врага одним хорошим залпом вблизи, но за нагревом нужно приглядывать. Конечно не стоит забывать, что это мех поддержки от критических повреждений структуры нас защищает лишь 10 тонн брони. Так что старайтесь поддерживать товарищей, пока они делают свою работу в первой боевой линии. <br />Так или иначе, &quot;Ливень II&quot; - это недорогой, маневренный и живучий мех поддержки. Если &quot;Дервиш&quot; кажется вам слишком хрупким, чрезмерно дорогим и недостаточно вооружённым, вам определённо стоит обратить внимание на нашу разработку. Приобретайте наши мехи и оставайтесь с нами!</div>
+
+			<div id="sig163797" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile163797">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p163798" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=163798&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p163798"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=163798&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1#p163798"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=280&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">DoubleGreen</a></strong> &raquo; 13 сен 2021, 09:49 </p>
+
+			
+
+			<div class="content">У этого меха есть существенный недостаток, в мегамеке замахаешься переводить каждую ракетницу в индирект режим и назад.  <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile163798">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=280&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1"><img src="./download/file.php?avatar=280_1597690761.jpg" width="130" height="220" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=280&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">DoubleGreen</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1068</dd><dd><strong>Зарегистрирован:</strong> 25 июн 2009, 19:09</dd><dd><strong>Откуда:</strong> Терра</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=280&amp;give=true&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">274</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=280&amp;give=false&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">225</a> раз.</dd>
+		<dd><strong>Награды:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/vesen1.gif" border="0" alt="Великое Весеннее Кише-14, 1ст (1)" title="Великое Весеннее Кише-14, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="https://www.youtube.com/@Dekard_Cain" title="WWW: https://www.youtube.com/@Dekard_Cain"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p163799" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=163799&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p163799"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=163799&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1#p163799"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Strange_novice</a></strong> &raquo; 13 сен 2021, 16:55 </p>
+
+			
+
+			<div class="content">Зато сколько боли для противника <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> А ещё противоракетные системы против &quot;ливня II&quot; практически неэффективны! Ведь каждая пятёрка ракет подлетает по своей траектории! И плевать они хотели на этот защитный зонтик.</div>
+
+			<div id="sig163799" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile163799">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p164990" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=164990&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p164990">Re: Hailstorm II</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=164990&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1#p164990"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2838&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Tatoshkin</a></strong> &raquo; 30 янв 2022, 21:05 </p>
+
+			
+
+			<div class="content">Интересно, почему ничего похожего среди стандартных мехов нет? Я про 10 по 5 ЛРМ, или чего-то сравнимого. Всегда было обидно, когда Арчер промахивается два из двух, мне казалось более логичным, чтобы ракеты на попадание, как и на локации, кидались пятёрками по дефолту. Типа &quot;засыпал площадь 40 ЛРМами, а там как рандом ляжет&quot;.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile164990">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2838&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Tatoshkin</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Новичок</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 40</dd><dd><strong>Зарегистрирован:</strong> 07 июл 2019, 21:10</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2838&amp;give=true&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">26</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2838&amp;give=false&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">21</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p164992" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=164992&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p164992"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=164992&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1#p164992"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=225&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Darth Val</a></strong> &raquo; 31 янв 2022, 00:12 </p>
+
+			
+
+			<div class="content">устанешь кидать кости )</div>
+
+			<div id="sig164992" class="signature">Без жалости</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile164992">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=225&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Darth Val</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 952</dd><dd><strong>Зарегистрирован:</strong> 30 янв 2009, 03:01</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=225&amp;give=true&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">719</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=225&amp;give=false&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">112</a> раз.</dd>
+		<dd><strong>Награды:</strong> 2</dd>
+			<dd>
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+					<img src="./images/medals/btcon2012.gif" border="0" alt="За участие в БТконе12 (1)" title="За участие в БТконе12 (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p164994" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=164994&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p164994"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=164994&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1#p164994"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">acefalcon</a></strong> &raquo; 31 янв 2022, 00:52 </p>
+
+			
+
+			<div class="content">Много мелких пусковых - выше шанс поломки и сложнее техническое обслуживание. Сборка такой машины на заводе тоже сложнее. Хотя в бою свои достоинства у подобной батареи мелких пусковых есть.</div>
+
+			<div id="sig164994" class="signature">Jack, you have debauched my sloth!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile164994">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1"><img src="./download/file.php?avatar=946_1389937412.png" width="130" height="120" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=946&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">acefalcon</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Академик</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 6537</dd><dd><strong>Зарегистрирован:</strong> 25 янв 2011, 12:26</dd><dd><strong>Откуда:</strong> Желтогорск</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=true&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">1764</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=946&amp;give=false&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">3662</a> раз.</dd>
+		<dd><strong>Награды:</strong> 6</dd>
+			<dd>
+				
+					<img src="./images/medals/3rd_rate.jpg" border="0" alt="За заслуги перед порталом, 3ст (1)" title="За заслуги перед порталом, 3ст (1)"  width="45"  />
+				
+					<img src="./images/medals/fanfic2.jpg" border="0" alt="Серебряный призер ФанФик-2011 (1)" title="Серебряный призер ФанФик-2011 (1)"  width="45"  />
+				
+					<img src="./images/medals/11grandkishe1st.png" border="0" alt="Великое Гранд Кишение-11, 1ст. (1)" title="Великое Гранд Кишение-11, 1ст. (1)"  width="45"  />
+				
+					<img src="./images/medals/12grandairkishe1st.png" border="0" alt="Вел. Воздушное Кишение-12, 1ст (1)" title="Вел. Воздушное Кишение-12, 1ст (1)"  width="45"  />
+				
+					<img src="./images/medals/med_customs_2015.png" border="0" alt="Кастом-2015 (1)" title="Кастом-2015 (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<form id="viewtopic" method="post" action="./viewtopic.php?f=44&amp;t=7258&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">
+
+	<fieldset class="display-options" style="margin-top: 0; ">
+		
+		<label>Показать сообщения за: <select name="st" id="st"><option value="0" selected="selected">Все сообщения</option><option value="1">1 день</option><option value="7">7 дней</option><option value="14">2 недели</option><option value="30">1 месяц</option><option value="90">3 месяца</option><option value="180">6 месяцев</option><option value="365">1 год</option></select></label>
+		<label>Поле сортировки <select name="sk" id="sk"><option value="a">Автор</option><option value="t" selected="selected">Время размещения</option><option value="s">Заголовок</option></select></label> <label><select name="sd" id="sd"><option value="a" selected="selected">по возрастанию</option><option value="d">по убыванию</option></select> <input type="submit" name="sort" value="Перейти" class="button2" /></label>
+		
+	</fieldset>
+
+	</form>
+	<hr />
+
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7258&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			Сообщений: 6
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=923b4f90457ce94f9474dd2fdf3e34d1" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=923b4f90457ce94f9474dd2fdf3e34d1">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=923b4f90457ce94f9474dd2fdf3e34d1">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

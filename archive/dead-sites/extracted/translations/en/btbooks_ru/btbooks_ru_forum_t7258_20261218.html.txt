@@ -1,0 +1,248 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7258_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Hailstorm II
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7258
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: first 12000 of 12150 characters (partial)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7258
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7258_20261218.html
+TITLE: Battletech Library Conference • View topic - Hailstorm II
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Hailstorm II
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 6
+• Page 1 of 1
+Reply with a quote
+Hailstorm II
+Strange_novice » 13 Sep 2021, 03:06
+And again the advanced development department of Strange Industries is with you. Today we will tell you about the difficult fate of developing a missile support mech and its successful completion. Stay tuned! As you all may remember, not long ago we told you about the development of a heavy support mech. The work was progressing at a good pace until the financial department showed up to inspect it and went crazy and was very upset about such a misuse of allocated resources. The final resolution stated that the developers of a combat mech with the price and speed of an assault mech, heavy armor and a below-average missile salvo should forever burn in hell and should direct all efforts to implement this concept on a medium-tonnage chassis. At the same time, of course, no one has canceled the requirements for cheapness, survivability and ease of repair (read: the armor must be standard!). After a difficult discussion, a preliminary technical specification was developed: a speed of at least 64 km/h, the mandatory presence of jump engines, standard armor, a standard engine, the mandatory presence of CASEs and the ability to continue the battle after a single detonation of ammunition. The ammunition should have been enough for 10 combat salvoes. At the same time, the combat vehicle had to be equipped with more or less decent weapons for close combat. The requirements seemed difficult to meet for the development department and, as a compromise, permission was given to assemble the 'Mech on an endo-steel chassis. Of course, the requirements sounded like a challenge to common sense and the capabilities of the technical base of in-sphere components, but the advanced development department was not used to giving in to difficulties! Several months of experiments and you have before you a mechanical engineering sample ready for serial production that fully complies with the given technical specifications. So, welcome! "Rainstorm II". If your unit needs a full barrage of long-range missiles, then you've come to the right place! "Rain II" is an excellent combat support vehicle! Tough, maneuverable and at a very attractive price! So, without further ado:
+
+At the moment, "Rain II" has two modifications. Both are assembled on a 55-ton endosteal chassis and covered with 10 tons of standard armor. All areas of the front are well covered at the expense of protecting the back. This is worth remembering. The standard 220 rated engine gets us up to 64 km/h at a run. Standard jump engines provide the ability to quickly take up a chosen shooting position. We apologize to the drivers who will pilot our products, as the cockpit has been reduced to accommodate defensive weapons at the head location. It’s better to be alive in a cramped cockpit than to die in all possible comfort. The arrangement of equipment and weapons for both models of the "rain" is largely similar and looks like this. Jump engines are located in the legs. In hands with a full set of actuators, sets of long-range missile launchers are symmetrically located. The development department deliberately went for some complication of the design in order to increase the overall survivability of the system. Instead of one large launcher, we have several smaller ones. Thus, critical damage will not lead to the complete impossibility of launching missiles, but will only reduce the overall salvo. The presence of actuators on one side prevents you from twisting your arms with the triggers into the rear hemisphere, and on the other hand it makes it easier to lift the mech from a lying position. This circumstance was decisive in the issue of preserving elbows and hands in the “downpour”. Each of the side torsos houses one cooler and two tons of ammunition under CASE protection. This will allow the battle to continue after the explosion of one torso, although the mass of the salvo will naturally drop by half. Defensive laser weapons are located in the central torso location and head. To reduce the cost of development and reduce headaches for suppliers, it was decided to abandon support for advanced Artemis systems. So, after obtaining general information, we will consider each modification separately:
+Hailstorm II HLS-01
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced 3070-3079
+Standard 3080+
+Tech Rating: E/X-X-E-D
+Weight: 55 tons
+BV: 1.405
+Cost: 5,374,573 C-bills
+Movement: 4/6/3
+Engine: 220
+Double Heat Sinks: 10 [20]
+Cockpit: Small Cockpit
+Gyro: XL Gyro
+Internal: 91 (Endo-Steel)
+Armor: 160/185
+Internal Armor
+Head 3 9
+Center Torso 18 21
+Center Torso (rear) 6
+Right Torso 13 20
+Right Torso (rear) 6
+Left Torso 13 20
+Left Torso (rear) 6
+Right Arm 9 16
+Left Arm 9 16
+Right Leg 13 20
+Left Leg 13 20
+Weapons Loc Heat
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+ER Medium Laser HD 5
+ER Medium Laser HD 5
+Ammo Loc Shots
+LRM 5 Ammo LT 24
+LRM 5 Ammo LT 24
+LRM 5 Ammo RT 24
+LRM 5 Ammo RT 24
+Equipment Location
+CASE LT
+CASE RT
+
+The first model is equipped with an impressive arsenal to bring goodness over long distances. Each hand houses 5 5-tube long-range missile launchers. A total salvo of 50(!) missiles is somewhat more than what you would expect from a medium-tonnage combat vehicle, isn’t it? 10 coolers is still not enough and we are warming up while moving. So it’s better to immediately take a good position and launch missiles from it towards the enemy. 3 jump engines located in the legs of the mech should help us with this. The ammunition for the missiles is enough for 10 salvos, so there is no point in saving it. As already mentioned, the symmetrical arrangement of the launchers in the hands and the ammunition protected by CASE in the torso will allow us to survive the separation of one of them and remain in service. For self-defense, the model is equipped with 2 medium long-range lasers at the head location. To save weight, the development department took the controversial step of equipping the “rain” of the first model with a lightweight version of the gyroscope. So take care of the central torso! One way or another, we have a durable and fairly mobile support mech with standard armor. Of course, the speed is lower than that of modern “dervishes”, but we are not afraid of the torso being torn off, we can “ship” 50 long-range missiles at a time. And the most attractive thing is the price of our combat vehicle: a little more than 5 million c-bills.
+Hailstorm II HLS-02
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced 3070-3079
+Standard 3080+
+Tech Rating: E/X-X-E-D
+Weight: 55 tons
+BV: 1.332
+Cost: 5,300,173 C-bills
+Movement: 4/6/4
+Engine: 220
+Double Heat Sinks: 10 [20]
+Cockpit: Small Cockpit
+Gyro: Standard Gyro
+Internal: 91 (Endo-Steel)
+Armor: 160/185
+Internal Armor
+Head 3 9
+Center Torso 18 21
+Center Torso (rear) 6
+Right Torso 13 20
+Right Torso (rear) 6
+Left Torso 13 20
+Left Torso (rear) 6
+Right Arm 9 16
+Left Arm 9 16
+Right Leg 13 20
+Left Leg 13 20
+Weapons Loc Heat
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+ER Medium Laser CT 5
+ER Medium Laser CT 5
+ER Medium Laser HD 5
+ER Medium Laser HD 5
+Ammo Loc Shots
+LRM 5 Ammo LT 24
+LRM 5 Ammo LT 24
+LRM 5 Ammo RT 24
+LRM 5 Ammo RT 24
+Equipment Location
+CASE LT
+CASE RT
+The second model of "Livn II" reduces the total mass of a salvo of long-range missiles from 50 to 40 for the sake of a standard gyroscope and an increase in laser weapons. The hands now hold 4 5-tube launch rockets. So when firing at a long range, we no longer warm up and can fire 12 salvos before running out of ammunition. The number of jump engines in the legs has been increased to 4, which of course increases our mobility on the battlefield. Replacing the gyroscope with a standard version made it possible to place two more medium lasers of increased range in the central section in addition to the existing two in the head location. Now we can drop an enemy who has run closer with one good volley at close range, but we need to keep an eye on the heating. Of course, we should not forget that this support mech is protected from critical damage to the structure by only 10 tons of armor. So try to support your comrades while they do their job in the first battle line.
+One way or another, "Rain II" is an inexpensive, maneuverable and tenacious support mech. If the Dervish seems too fragile, overly expensive and under-armed to you, you should definitely pay attention to our development. Buy our furs and stay with us!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DoubleGreen » 13 Sep 2021, 09:49
+This mech has a significant drawback: in a megamek you will try to switch each rocket launcher to indirect mode and back.
+DoubleGreen
+
+Advanced Reader
+Messages: 1068
+Registered: 25 Jun 2009, 19:09
+From: Terra
+Thanked(s): 274 times.
+Thanked: 225 times.
+Awards: 2
+Website
+Return to top
+Reply with a quote
+Strange_novice » Sep 13, 2021 4:55 pm
+But how much pain for the enemy. And anti-missile systems against “rain II” are practically ineffective! After all, each five missiles flies along its own trajectory! And they didn’t care about this protective umbrella.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Re: Hailstorm II
+by Tatoshkin » January 30, 2022, 09:05 pm
+I wonder why there is nothing similar among standard furs? I'm talking about 10 x 5 LRM, or something comparable. It was always a shame when Archer missed two out of two; it seemed more logical to me that missiles to hit, as well as at locations, would be thrown in fives by default. Like “I covered the area with 40 LRMs, and then it will fall randomly.”
+Tatoshkin
+Newbie
+Messages: 40
+Registered: 07 Jul 2019, 21:10
+Thanked (a): 26 times.
+Thanked: 21 times.
+Return to top
+Reply with a quote
+Darth Val » Jan 31, 2022 00:12
+you'll get tired of throwing dice)
+Without pity
+Darth Val
+Advanced Reader
+Messages: 952
+Registered: 30 Jan 2009, 03:01
+Thanked(s): 719 times.
+Thanked: 112 times.
+Awards: 2
+Return to top
+Reply with a quote
+acefalcon » Jan 31, 2022 00:52
+Many small launchers - a higher chance of breakdown and more difficult maintenance. Assembling such a machine at a factory is also more difficult. Although in battle such a battery of small launchers has its advantages.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 6
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Oud

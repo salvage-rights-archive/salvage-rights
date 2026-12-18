@@ -1,0 +1,479 @@
+SOURCE: https://www.campbthist.club/regras
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/campbthist/campbthist_regras_20261218.html
+TITLE: Campanha Battletech Histórias - regras
+
+top of page
+Login
+Início
+O que é?
+Regras
+Prelúdio
+Missões Esfera Interior
+Missões Exodus
+Posts
+Podcast
+Grupos
+Cronologia
+Membros
+Meu Hangar
+Arquivos
+Quiz
+Criação de Mapas
+More
+Use tab to navigate through the menu items.
+REGRAS
+CAMPANHA
+HISTÓRIAS
+A Campanha
+Criação de Personagem
+Ganhando Experiência (XP)
+Patente do MechWarrior (Rank)
+Força de Combate
+Ganhando C-Bills (Dinheiro)
+Tempo de Reparo e Disponibilidade
+Gastando C-Bills (Dinheiro)
+Customizando seu Mech
+Atos da Campanha - Especificações
+Empréstimo
+Mercado Negro
+Salvage – Espólio
+Reputação da Companhia
+Feito Lendário
+Gastando Experiência (XP)
+Habilidades Especiais de Pilotos
+Habilidades Especiais - Descrição
+A Campanha
+A Campanha BattleTech Histórias foi desenvolvida para oferecer uma experiência única dentro do universo BattleTech, permitindo que os jogadores mergulhem em eventos icônicos da linha do tempo da Esfera Interior — e participem deles pilotando seus próprios BattleMechs. Mais do que combates, esta campanha é uma jornada narrativa, onde cada missão conecta seu MechWarrior a momentos cruciais da história.
+As missões são temáticas e seguem cronologicamente períodos marcantes da lore oficial, com objetivos específicos e cenários inspirados em batalhas reais do universo BattleTech. O jogo pode ser realizado de forma remota, pela plataforma gratuita MegaMek, ou adaptado para partidas presenciais — a escolha é do grupo.
+A base das regras da campanha segue o sistema original de BattleTech, respeitando os princípios do jogo oficial. No entanto, para possibilitar a continuidade da narrativa, evolução dos personagens e a dinâmica de campanha prolongada, foram criadas regras adicionais exclusivas, que funcionam como uma extensão natural das regras oficiais. Essas regras complementares podem ser observadas aqui abaixo, e foram pensadas para tornar a experiência mais rica, divertida e imersiva, sem quebrar a essência do jogo.
+Cada jogador controla um MechWarrior mercenário independente, que participa das missões contratado por uma das forças em conflito. À medida que completa objetivos e sobrevive aos combates, o jogador acumula Experiência (XP), dinheiro (C-Bills) e reputação, que poderão ser usados para:
+Evoluir atributos de pilotagem e artilharia;
+Adquirir habilidades especiais exclusivas;
+Comprar novos Mechs ou realizar modificações na oficina;
+Reparar danos após a missão e gerenciar recursos para se manter funcional.
+Os jogadores atuam como uma Companhia Mercenária, enfrentando inimigos controlados pela IA do MegaMek ou pelo Mestre do Jogo (GM), que pode assumir o papel de adversário em missões mais complexas — especialmente aquelas com objetivos estratégicos que exigem flexibilidade tática não compreendida pela IA.
+Quando isso acontece, o GM pode:
+Controlar as forças inimigas diretamente em uma segunda tela do MegaMek;
+Ou ceder seu MechWarrior temporariamente a outro jogador da equipe.
+Essa mecânica garante que todos possam jogar, colaborar e evoluir juntos, mesmo que em diferentes momentos da campanha. Ao longo do tempo, a companhia se fortalece, os desafios aumentam, e a narrativa avança conforme as escolhas do grupo.
+Cada missão é uma peça do quebra-cabeça maior da guerra.
+Cada MechWarrior, um protagonista nessa história viva.
+E cada combate, um passo em direção à glória... ou à destruição.
+Download MegaMek 0.51.00.1 CBH Pt Br
+Download MegaMek 0.50.11 CBH
+Download MegaMek 0.50.06 CBH
+Download MegaMek 0.49.19 CBH
+Download MegaMek 0.48 CBH
+Download MegaMek 0.48
+Criação de Personagem
+Independente do momento em que o jogador entrar na Campanha, ele começará com um único MechWarrior "verde" ou "recruta" o qual possui Artilharia 5, Pilotagem 6. Não é permitido possuir mais de um MechWarrior sob seu comando.
+Para o dinheiro inicial, o MechWarrior tem automaticamente o valor de 3.000.000 de C-Bills, porém ele pode escolher abdicar deste valor e tentar a sorte na tabela abaixo:
+Um segundo passo é o jogador definir o nome, sobrenome, apelido, idade e características físicas do seu MechWarrior, informando ao Mestre do Jogo para que este faça as anotações, de modo que possa acompanhar a evolução do personagem durante a campanha.
+Com o XP recebido após as batalhas, o MechWarrior pode melhorar suas habilidades de Artilharia, Pilotagem ou adquirir Habilidades Especiais gastando o XP conforme o custo na Tabela de Evolução de Habilidade Artilharia e Pilotagem ou a Tabela de Custo das Habilidades Especiais.
+Com os recursos iniciais ele deve adquirir seu primeiro BattleMech dentre os permitidos na tabela abaixo:
+Com o avanço da Campanha ele pode melhorar, vender/comprar e fazer a manutenção do seu BattleMech. Para as compras futuras, o jogador poderá escolher BattleMechs conforme Tabela de Patente do MechWarrior (Rank),  nela há a referência de qual tecnologia é permitida ao MechWarrior dependendo de sua patente. Os BattleMechs e suas tecnologias podem ser consultados no link do Master Unit List ou no MegaMekLab. É permitido possuir mais de um BattleMech sob seu comando, sendo o máximo possível conforme "Atos da Campanha - Especificações", descrito abaixo, mas somente pode utilizar um deles em cada missão/batalha.
+Para um novo jogador que entre após o início da Campanha Battletech Histórias, deve escolher um Battlemech do período histórico ou facção (baseado nos custos do programa MegaMekLab e que esteja conforme a Tabela de Patente do MechWarrior ).
+Ganhando Experiência (XP)
+Ao final de cada Missão, cada MechWarrior do time dos jogadores que participou da missão ganha experiência de acordo com as seguintes condições:
+Regra Especial – Mechwarrior Highlander : a proposta desta Campanha é evoluir seu MechWarrior e não perdê-lo tendo que começar do zero, portanto, caso o MechWarrior de qualquer jogador seja morto ou capturado, considere que ele sobreviveu ou escapou de alguma forma, podendo ser utilizado nas missões futuras.
+Opcional: o jogador pode optar por desabilitar esta regra especial – MechWarrior Highlander Caso opte por isto, o anúncio ao Mestre do Jogo-GM deve ser feito no início de cada capítulo da Campanha a ser jogado.
+Ao desativar a regra MechWarrior Highlander , se o MechWarrior do jogador morrer durante uma das batalhas do capítulo declarado, o jogador ficará com seu hangar, e dinheiro (incluindo dívidas), porém terá que contratar outro MechWarrior que começará sem experiência e com habilidades de Artilharia 5 e Pilotagem 6.
+Os benefícios de desativar a regra MechWarrior Highlander são 25% a mais de ganho em experiência e remuneração (C-Bills) por batalha em que a regra esteja desativada.
+O jogador com a regra MechWarrior Highlander desativada só poderá ativá-la novamente no início de outro capítulo da Campanha.
+Patente do MechWarrior (Rank)
+Na Campanha BattleTech Histórias, cada MechWarrior possui uma patente (rank) que representa sua reputação, experiência e confiança conquistada ao longo das operações.
+A patente não é só estética, ela define o que você pode acessar (mercado negro, equipes extras de reparo, nível de customização, tecnologias e categorias de ‘Mechs, etc.).
+A evolução acontece por dois critérios:
+Pontos de Carreira (ganhos por missão)
+Habilidade mínima (Artilharia e Pilotagem)
+Só há promoção quando atinge os dois.​
+​
+Pontos de Carreira por missão ​ ​ ​ ​
+Ao final de cada missão, você soma seus Pontos de Carreira usando as regras abaixo:
+Resultado da Missão
+Condição do seu BattleMech ao final da missão
+Observação: isso premia o bom gerenciamento do ‘Mech (sobreviver bem também é vitória).​
+Pontos de Conquista líquidos (da equipe)
+Feitos Lendários
+Como funciona a promoção
+As patentes são verificadas entre missões (fim da missão / período de reparos)​
+Caso o jogador não esteja presente não irá ganhar os pontos de carreira​
+Se houver pontuação mínima, mas ainda não tiver a habilidade mínima, você pode gastar XP para evoluir Artilharia/Pilotagem e então promover o MechWarrior.​
+Os benefícios de patente são cumulativos (ao subir, o MechWarrior mantêm tudo o que já liberou antes).
+Tabela de Patente do MechWarrior (Rank)
+​¹ Pontos de Carreira Mínimo: soma de pontos obtidos nas missões.
+² Habilidades Mínimas: valores de Artilharia e Pilotagem no padrão da campanha.
+³ Categoria de 'Mech permitida: classes de peso (Light, Medium, Heavy e Assault) permitidas para pilotagem.
+⁴ Tecnologias de 'Mech permitidas:
+“IS Introductory Box Set” refere-se à tecnologia básica;
+“IS TW non-box set” são mechs padrão TW (Total Warfare) fora da caixa;
+“Clan TW” são mechs clânicos padrão;
+“IS Advanced” inclui Endo Steel, Ferro-Fibrous, DHS etc.;
+“Clan Advanced” inclui versões clânicas avançadas;
+“Experimental” e “Unofficial” cobrem protótipos e designs fora do cânone.
+⁵ Customização permitida: “Customização padrão” corresponde às regras já definidas (armas, blindagem, equipamentos). “Customização total” permite alterar qualquer componente (5× valor), conforme as regras da campanha.
+Notas:
+Tecnologias "Clã" e "Advanced" só valem quando o período da campanha permitir acesso narrativo / cronológico;​
+Customização (padrão / média / avançada / total) segue as regras e custos associados já descritas na campanha;
+Mercado Negro com sucesso em 8+ / 7+ / 6+ / 5+ usa o mesmo teste de sorte / rolagem definido na regra de Mercado Negro da campanha.
+Força de Combate
+A Força de Combate é baseada no cálculo do Battle Valeu (BV) atualizada a cada rodada (round), automaticamente pelo MegaMek.
+Opcional: para partidas onde a regra especial “Dano Incapacitante (Aleijado/Crippled)” seja utilizada, a Força de Combate estará vinculada ao BV integral do Mech, ou seja, caso o Mech atinja condição Aleijado/Crippled, a equipe deverá descontar o BV total daquele Mech para contagem dos objetivos da Força de Combate daquela missão.
+Ganhando C-Bills (Dinheiro)
+Ao final de cada Missão, o Mestre do Jogo-GM contabiliza os C-Bills do time de jogadores de acordo com a seguinte instrução:
+Somar o BV total dos adversários e multiplique por 1.500 para achar a remuneração total da Companhia dos jogadores.
+O valor representa o total de remuneração que a Companhia dos jogadores recebeu, porém existem os custos de manutenção, munições e consertos dos BattleMechs, os quais devem ser descontados do total calculado.
+O cálculo da remuneração líquida, descontando as despesas ao final da missão é feito da seguinte forma:
+Baseado no relatório final da batalha no programa MegaMek, cada jogador deve identificar na tabela abaixo em qual situação seu BattleMech terminou a missão e utilizar o percentual correspondente.
+Assim que todos os jogadores encontrarem o valor do custo de reparo de cada um de seus BattleMech, o valor de todos deve ser somado e então subtrai-lo do total da remuneração recebida na missão pela Companhia, ou seja, a despesa de manutenção, reparos e munição de cada BattleMech individual é coberto por toda a Companhia dos jogadores.
+Ao valor residual, caso seja positivo, é aplicado o fator de resultado da missão/batalha, onde vitória representa 100%, empate 50% e derrota 30%, em seguida o valor resultante é dividido entre os MechWarrios. Caso o valor residual seja negativo, deve ser feita a divisão igual entre os MechWarriors participantes da missão.
+Exemplo: em uma missão com 3 MechWarriors onde possuem os seguintes BattleMechs:
+Ao término da missão, os jogadores enfrentaram adversários com um total de BV de 2.580 e empataram, os seus BattleMechs sofreram as seguintes avarias:
+O valor do pagamento à Companhia é no total de 3.670.000 (BV adversário = 2.580 x 1.500), deste total, descontando o custo do reparo de todos os BattleMechs dos jogadores o valor residual é de 1.801.024 (3.870.000 – 2.068.976), o qual deve ser aplicado a condição final da batalha (50% de 3.870.000 = 1.935.000), e por fim divido igualmente entre os MechWarrios, o que dá 645.000 de remuneração para cada jogador (1.935.000 / 3).
+Observação 1:  caso os jogadores adquiram uma DropShip para a Companhia aplique ao resultado final recebido pelos Mechwarriors +5% de ganho.
+Observação 2:  caso os jogadores adquiram uma JumpShip para a Companhia aplique ao resultado final recebido pelos Mechwarriors +5% de ganho.
+Gastando C-Bills (Dinheiro)
+A remuneração é utilizada para adquirir ou melhorar BattleMechs.
+Você pode adquirir novos BattleMechs pagando seu custo total ou trocar seu BattleMech por um novo (seu BattleMech usado vale 80% do valor de mercado).
+Tempo de Reparo e Disponibilidade
+A campanha BattleTech Histórias já contempla os custos de manutenção/reparo após cada missão. Para missões com janela curta entre combates (quando o Narrador indicar que “há restrição pela missão”), além do custo em C‑Bills é preciso considerar o tempo que cada reparo consome na linha do tempo da campanha.
+As missões seguem um calendário cronológico. Como algumas batalhas acontecem com apenas 2 ou 3 dias de intervalo, um ‘Mech gravemente danificado pode não estar pronto a tempo para a próxima missão. Este conjunto de regras mostra quando e como aplicar o tempo de reparo.
+​
+Quando aplicar esta regra
+1. Destruído de verdade (Truly Destroyed)
+Se o Torso Central chegar a 0 de Estrutura Interna, o ‘Mech é sucata irrecuperável e não pode ser reparado.
+A coluna “Destruído (Reconstrução)” da tabela só é usada quando o ‘Mech foi declarado destruído, mas o Torso Central não zerou.
+Ao final da missão, o jogador deve escolher adquirir um novo ‘Mech – pagando o valor de compra padrão (verifique se o modelo/variante está disponível para o período da campanha)
+2. Tempo entre missões menor que 8 dias e 5 horas
+Assim que a missão terminar, verifique o estado de dano do seu ‘Mech (leve, moderado, pesado, aleijado ou destruído).
+Consulte a Tabela de Tempo de Reparo por Tonelagem : localize a tonelagem do seu ‘Mech e o nível de dano para saber quanto tempo de trabalho a reparação exige.
+Compare esse tempo com o intervalo até a próxima missão:
+Se o reparo terminar antes do início da próxima missão, o ‘Mech estará disponível normalmente;
+Se o reparo ultrapassar o intervalo, você precisará usar outro ‘Mech ou contratar uma segunda equipe de reparo (veja Modificadores) para acelerar o serviço;
+Observação: 1 dia na tabela equivale a 8 horas de trabalho da equipe de manutenção.
+​ ​​
+Significado dos níveis de dano
+Use o relatório final do MegaMek para determinar o nível de dano. Em caso de dúvida, utilize estes critérios:
+Dano leve: perda de ~20 % da blindagem total.
+Dano moderado: ~50 % da blindagem perdida + reparo simples de estrutura + 1 componente substituído.
+Dano pesado: ~90 % da blindagem perdida + reparos estruturais complexos + 2 a 3 componentes críticos substituídos.
+Aleijado (Crippled): geralmente exige a substituição de um membro (braço/perna), recabeamento e reinstalação completa de blindagem no membro.
+Destruído (Reconstrução): o ‘Mech foi destruído em jogo, mas o Torso Central não chegou a 0 de Estrutura Interna; ele ainda pode ser reconstruído conforme o tempo indicado na tabela.
+​ ​
+Modificadores de tempo e custo
+Em situações excepcionais, você pode ajustar o tempo de reparo. Estes modificadores podem ser aplicados de forma acumulativa:
+Mais equipe (acelera, mas encarece)
+Contrate +1 Técnico e +6 AsTechs para trabalhar em paralelo.
+Tempo: reduz pela metade (× 0,5) o tempo listado na tabela.
+Custo: aumenta em +50 % o custo de reparo daquele ‘Mech.
+Local improvisado (mais lento)
+A tabela assume uma baia de reparo equipada e condições normais.
+Em bases improvisadas ou sem estrutura adequada:
+Tempo: dobra (× 2).
+Ao combinar com a segunda equipe, o cálculo fica:
+Tempo final = Tempo da Tabela × 2 (improvisado) × 0,5 (segunda equipe).
+Tabela de Tempo de Reparo por Tonelagem
+Customizando seu Mech
+A customização de BattleMechs só pode ser feita 1 vez por capítulo e após a última missão.
+Utilize o MegaMekLab para fazer alterações no seu BattleMech. Toda vez que o MechWarrior for customizar seu BattleMech deverá pagar o custo de 20% do BattleMech (C-Bills) em serviço mais o valor da arma, equipamento, armadura, etc. em separado. A despesa deverá sair da sua reserva pessoal.
+Existe apenas uma restrição para customização das armas de um BattleMech, cada Modelo e Variante tem uma quantidade específica de armas classificadas em Balísticas, de Energia e de Mísseis, e os locais onde esses tipos de armas ficam alocados, que não podem ser alterados para mais ou menos.
+Lista de restrições para customização:
+Respeitar os tipos de armas (Balístico, Energia e Míssil);
+Respeitar a quantidade de tipos de armas (se um BattleMech tem 2 laser médios, esses 2 podem ser substituídos por qualquer outro tipo de arma de Energia);
+Respeitar localização padrão da arma no BattleMech (se um BattleMech tem armas de energia, 2 espaços no braço esquerdo, então esse local só pode receber armas de Energia).
+Por exemplo, um Atlas AS7-D possui 4 laser médios, 1 LRM 20, 1 SRM 6 e 1 AC/20,  ou seja, no total ele tem 4 armas de energia, 2 armas de míssil e 1 armas balística. Caso o MechWarrior queira customizar seu BattleMech com 6 laser médio não será permitido, mas pode colocar até 4 armas de energia de qualquer tipo, desde que os outros critérios de peso, localização e crítico permitam.
+Para facilitar o cálculo da customização, é disponibilizado abaixo ficha.
+Download do arquivo
+Os tipos de customização:
+Sem Customização:​
+O Mech é um dos modelos e variantes já existentes na Esfera Interior
+Respeitar o ano da história
+Customização Padrão:​
+Podem ser customizados as armas e blindagem do BattleMech, conforme regras acima
+Respeitar o ano da história
+Customização Média:​
+Podem ser customizados as armas, blindagem e equipamentos (sensores, heatsinks, jatos de salto, etc.) do BattleMech, conforme regras acima
+Respeitar o ano da história
+Customização Avançada:
+Podem ser customizados as armas, blindagem, equipamentos (sensores, heatsinks, jatos de salto, etc.) e estrutura interna do BattleMech, conforme regras acima
+Respeitar o ano da história
+Customização Especializada:
+Podem ser customizados as armas, blindagem, equipamentos (sensores, heatsinks, jatos de salto, etc.), estrutura interna e reator do BattleMech, conforme regras acima
+Respeitar o ano da história
+Customização Total:
+O Mech pode ter qualquer quantidade de armas, tipos de armadura, equipamentos diferenciados desde que respeite a regra de criação de Mechs​
+O custo para criar um Mech com Customização Total é o valor do serviço de customização x10
+Respeitar o ano da história​
+Atos da Campanha - Especificações
+Os Capítulos e Missões progridem no jogo ao longo dos anos, trazendo consigo períodos na história que modificam a forma como os personagens interagem com o ambiente ao seu redor. Isso pode incluir dificuldades em consertar Mechs, desafios na aquisição de um BattleMech específico e custos mais elevados com saltos estelares, entre outros fatores.
+Para garantir uma maior semelhança da Campanha com os principais eventos da história de BattleTech, recomenda-se o uso das descrições abaixo para cada Ato, que promove alterações no jogo conforme o avanço dos jogadores nos atos:
+Ato 01
+Recursos iniciais do MechWarrior: 3.000.000 ou sorte, veja regras Criação de Personagem;
+Fator de ganho de C-Bills para cada personagem durante uma missão: normal, desde que não haja restrição pela missão;
+( ( ( BV adversário x 1500  ) - Manutenção de todos os Mechs ​) / Número de jogadores da missão ) * Resultado da Missão;
+Aquisição de novos Mechs: o jogador poderá escolher qualquer Type (Tipo) no MegaMekLab, exceto os classificados como “advanced”, “experimental” e “unofficial” ;
+Quantidade máxima de Mechs no hangar de cada jogador: 10​;
+Tipos de Mechs possíveis no hangar de cada jogador:
+01 Mech com customização total​;
+10 Mechs com customização padrão, veja regras de customização acima;
+10 Mechs sem customização;
+Reparos dos Mechs: o jogador pode reparar totalmente seu Mech entre missões​, desde que não haja restrição pela missão;
+Condição do Mech antes do início de cada missão: o Mech dos jogadores inicia a missão completamente reparado, desde que não haja restrição pela missão;
+Ato 02
+Recursos iniciais do MechWarrior: 3.000.000 de C-Bills, mais 250.000 C-Bills por cada missão em que o jogador participou durante o Ato 01 da Campanha Battletech Histórias e mais 10.000 C-Bills por Unidades Draconis destruída/desabilitada na missão 02 do capítulo 16;
+Fator de ganho de C-Bills para cada personagem durante uma missão:  normal, desde que não haja restrição pela missão;
+( ( ( BV adversário x 1500* ) - Manutenção de todos os Mechs ​) / Número de jogadores da missão ) * Resultado da Missão
+Aquisição de novos Mechs: o jogador poderá escolher qualquer Type (Tipo) no MegaMekLab, exceto os classificados como “advanced”, “experimental” e “unofficial” ​
+Quantidade máxima de Mechs no hangar de cada jogador: 10​
+Tipos de Mechs possíveis no hangar de cada jogador:
+00 Mech com customização total​ (exceto se alguma missão permitir)
+10 Mechs com customização padrão, veja regras de customização acima
+10 Mechs sem customização
+Reparos dos Mechs: o jogador pode reparar totalmente seu Mech entre missões​, desde que não haja restrição pela missão
+Condição do Mech antes do início de cada missão: o Mech dos jogadores inicia a missão completamente reparado, desde que não haja restrição pela missão
+Empréstimo
+Durante a Campanha, mas nunca durante a criação do Mercenário, se algum jogador precisar de empréstimos fica ao critério do time este empréstimo. Em todo caso, ele pode adquirir um empréstimo bancário, tendo sua recompensa individual em C-Bills reduzida em 20% (juros) inicial, podendo ser menor dependendo da patente, em cada missão até pagar o empréstimo total.
+Exemplo: um jogador tem na sua reserva 500.000 C-Bills e um Mech que comprou por 2.000.000 C-Bills, ele quer adquirir um novo Mech que custa 3.000.000 C-Bills. Para isso, ele vende seu Mech antigo por 1.600.000 C-Bills (80% do valor) e pega empréstimo de 1.000.000 C-Bills, totalizando 3.100.000 para comprar um novo e sobrando 100.000 C-Bills. Após a missão com seu Mech novo o jogador recebe 800.000 C-Bills que descontando o juros do empréstimo de 200.000 C-Bills, fica com 600.000 mais o seu fundo de 100.000 C-Bills, totalizando 700.000 C-Bills.
+O jogado então declara que irá pagar 400.000 C-Bills de sua dívida do empréstimo, e dessa forma resta 300.000 C-Bills em seu fundo. Na próxima missão, ao final, o jogador deverá pagar de juros de 20% pelos 600.000 C-Bills pendentes do empréstimo.
+Mercado Negro
+​       Um MechWarrior, ao adquirir um novo BattleMech, pode optar por comprá-lo pelo mercado oficial ou tentar encontrá-lo no Mercado Negro.
+Compra pelo mercado oficial
+Ao comprar de forma oficial, utilize o valor de referência do MegaMek ou do site Master Unit List para o modelo e variante escolhidos.
+Compra pelo Mercado Negro (aposta com risco)
+Ao optar pelo Mercado Negro, o MechWarrior está tentando localizar o ‘Mech desejado por rotas ilegais, atravessadores e contatos duvidosos.
+Depósito inicial: pague 10% do valor total do BattleMech (valor do MegaMek ou Master Unit List ).
+Teste de disponibilidade: role 2D6.
+Se o resultado for 8 ou mais, você encontrou o ‘Mech e pode comprá-lo por 60% do valor original.
+Se o resultado for 7 ou menos, você não encontrou o ‘Mech e perde o depósito pago (os 10%).
+Observação: os valores e a dificuldade acima são os padrões iniciais. Eles podem ser melhorados conforme a sua Patente (Rank), de acordo com a tabela de patentes da campanha.
+Salvage – Espólio
+Os direitos de espólio foram um dos termos de contrato mais contestados em uma negociação mercenária. Historicamente, as forças têm preferido manter tudo o que capturam, pois o resgate no campo de batalha pode aumentar drasticamente as margens de lucro de uma missão bem-sucedida.           Para muitos mercenários e piratas, o espólio é a única maneira de obter lucro.
+Os empregadores, por outro lado, veem os direitos de espólio como uma forma de recuperar parte do dinheiro que estão gastando, para não falar do potencial de engenharia reversa de tecnologias inimigas capturadas.
+Na Campanha Battletech Histórias estaremos utilizando o direito de espólio conforme descrição das missões, porém, em geral, quando a história permitir “tempo” para que os MechWarriors possam coletar os espólios do campo de batalha e considerando o resultado da batalha (vitória, empate ou derrota), deve ser aplicada a seguinte regra:
+Espólios só podem ser retirados do campo de batalha se não forem completamente destruídos;
+O espólio a ser recuperado terá sua condição de dano apurada (conforme tabela Condição do Mech acima) e será vendido pelo valor residual (descontando o dano sofrido) ao empregador, banco, etc;
+O valor obtido da venda será dividido igualmente entre os jogadores que participaram da missão;
+Caso um dos jogadores tenham interesse em adquirir o espólio, ele deverá pagar aos outros jogadores o valor que receberiam caso o item tivesse sido vendido;
+Caso mais de um jogador tenha interesse em adquirir o espólio, eles devem entrar em acordo e restituir os outros jogadores que não tem interesse no item.
+Reputação da Companhia
+Existem muitas facções em Battletech, todas com seus próprios aliados, inimigos e interesses. Navegar entre os fios da política é crucial para sobreviver à luta.
+A cada missão os MechWarriors recebem pontuação em duas categorias, as quais são Reputação na Esfera Interior, onde ganham pontos pela Facção que estão representando (Sóis Federados, Marik, etc.) e Reputação Mercenária, que representa uma lista classificatória das Companhias Mercenárias. Cada uma influencia de seu jeito o montante final de ganho em C-Bills.
+Reputação Esfera Interior
+Como mercenários contratados, a cada missão finalizada o grupo de jogadores receberá pontuação que fará a Companhia subir na reputação para com a Facção da Esfera Interior que os contrataram, esses pontos devem ser anotados para a Facção contratante e de forma negativa para a Facção adversária:
+Assim como os mercenários ganham pontos com a Facção contratada, ele irão perder pontos com a Facção adversária na mesma proporção e baseado na a condição final da missão.
+Os pontos ganhos e perdidos influenciam no valor recebido pelos jogadores, no pagamento geral da missão, onde para cada ponto positivo obtém-se 0,1% a mais de remuneração, da mesma forma, caso o total de reputação da Companhia Mercenária seja negativa para aquela facção contratante ele receberão menos remuneração.
+A Companhia começa com 0% (0 pontos) de reputação em cada Casa e deve progredir sem limite de máximo ou mínimo.
+Exemplo: a Companhia Mercenária tem reputação 57 com os Sóis Federados e -27 com o Combinado Draconis. Os jogadores foram contratados pelos Sóis Federados para invadir uma fábrica do Combinado Draconis, após missão vitoriosa a Companhia Mercenária anota 3 pontos para Sóis Federados, totalizando 60 e -3 Pontos para o Combinado Draconis, totalizando -30. Após apuração do valor  de remuneração, obteve o valor de 1.000.000 para cada jogador, isso ajustado com a pontuação dos Sóis Federados, que é 60, representando 6% (0,1 x 60) a mais de recursos no pagamento pela missão (antes da manutenção dos Mechs), os jogadores então recebem cada um total de 1.060.000.
+Reputação Mercenária
+A Companhia Mercenária dos jogadores faz parte de uma grande comunidade de mercenários dentro da Esfera Interior, com isso existe uma ranking de classificação entre as Companhias Mercenárias que estabelece desde as mais conceituadas até as menos eficientes e mais problemáticas.
+Cada missão conta para a classificação, onde os pontos obtidos favorecem melhores classificações e permitem melhores pagamentos dos contratantes, da mesma forma perder uma missão faz a colocação no ranking cair e consequentemente menor pagamento pelos contratos.
+A cada missão vitoriosa a Companhia Mercenária ganha 1 ponto, no caso de empate não ganha nenhuma pontuação e em de derrota perde 1 ponto. Os pontos obtidos a cada missão devem ser anotados e somados, esses pontos influenciam no valor recebido ao final da missão, onde para cada ponto positivo obtém-se 0,1% a mais de C-Bills, da mesma forma, caso o total da reputação mercenária seja negativa irá retornar menos remuneração. A Companhia começa com 0% (0 pontos) no ranking e deve progredir, sem limites máximo ou mínimo.
+Feito Lendário
+Um Feito Lendário ocorre quando uma ou mais unidades realizam atos excepcionais, fora do esperado, no campo de batalha. São ações que vão além da estratégia comum, desafiando as probabilidades e entrando para os registros históricos da facção ou da unidade mercenária. Esses feitos geram reconhecimento, glória e, naturalmente, recompensas materiais e operacionais.
+​
+Tipos de Feitos Lendários e suas Recompensas:
+Superioridade Tática Absoluta
+Condição: A Companhia destrói ou desabilita o equivalente ao dobro da sua própria força em BattleMechs inimigos e conclui a missão com sucesso.​
+Recompensa: pagamento final da missão acrescido em +25% ao final da missão e +1 na iniciativa para a próxima missão.
+Abate Improvável — Derrubar um Gigante
+Condição: Destruir um BattleMech com duas classes de peso superior ao seu, sendo que o inimigo sofreu dano exclusivamente daquele MechWarrior.
+Recompensa: O MechWarrior poderá adicionar, na próxima missão, um veículo de combate de classe leve ou média, sob seu controle, não contando para o BV da equipe.
+Missão Perfeita
+Condição: Concluir todos os objetivos da missão sem nenhuma baixa (não sendo destruído), enfrentando forças numericamente ou com força superior.
+Recompensa: pagamento final da missão acrescido em +25% ao final da missão e a dificuldade de encontrar um Mech pelo Mercado Negro cai para 6, podendo comprar por 50% do valor.
+Mão de Ferro
+Condição: Derrubar cinco ou mais unidades inimigas durante uma única missão.
+Recompensa: +1 de XP para o MechWarrior.
+Sacrifício Heroico
+Condição: Realizar um ataque suicida bem-sucedido, como Death From Above (DFA) ou Charge, contribuindo de forma direta para a vitória do grupo.
+Recompensa: O custo de reparo do BattleMech utilizado é diminuído em -25% ao término da missão, caso a missão seja considerada vitoriosa.
+Feitos Narrativos
+Condição: Situações extraordinárias não previstas nas condições acima, mas que representem atos de bravura, genialidade tática ou resistência excepcional.
+Recompensa: A critério do Narrador/Mestre da campanha.
+Double Kill​
+Condição: destruir dois BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +2 de XP para o MechWarrior.
+Triple Kill​
+Condição: destruir três BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +3 de XP para o MechWarrior.
+Wrampage​
+Condição: destruir quatro BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +4 de XP para o MechWarrior.
+Godlike​
+Condição: destruir cinco BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +5 de XP para o MechWarrior.
+Beyond Godlike​
+Condição: destruir seis BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +6 de XP para o MechWarrior.
+Living Legend​
+Condição: destruir sete BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +7 de XP para o MechWarrior.
+Titan Slayer​
+Condição: destruir oito BattleMechs no mesmo round, seja por ataque com arma de fogo ou físico.
+Recompensa: +8 de XP para o MechWarrior.
+​
+Observações:
+Os Feitos Lendários não são cumulativos em uma mesma categoria na mesma missão, mas podem ser somados se ocorrerem feitos diferentes (ex.: derrubar 5 Mechs e também superar o dobro da força inimiga).
+A avaliação e validação do feito é sempre do Narrador/Mestre, considerando o equilíbrio da campanha e o contexto da missão.
+O sistema visa enriquecer a narrativa, aumentar o envolvimento dos jogadores e promover momentos épicos que ficarão marcados na história da campanha.
+A Galeria de Glória será todo feito lendário registrado no menu grupo da Companhia e constará o nome da missão, nome do jogador e da unidade, data no calendário da lore, e descrição detalhada do feito. ​
+Gastando Experiência (XP)
+Quando um MechWarrior acumula XP suficiente, ele pode evoluir, melhorando uma de suas Habilidades ou adquirindo uma Habilidade Especial.
+Melhorar um nível de Habilidade em Artilharia ou Pilotagem é necessário que o MechWarrior gaste o XP, conforme abaixo:
+Tabela de Evolução de Habilidade Artilharia e Pilotagem
+Habilidades Especiais de Pilotos
+Ao invés de melhorar uma de suas Competências, o jogador pode optar por adquirir uma Habilidade Especial para o seu MechWarrior, pagando seu custo em XP. A descrição de cada Habilidade Especial se encontra no MegaMek e seu custo em XP é conforme tabela abaixo:
+Tabela de Custo das Habilidades Especiais
+ATENÇÃO: é preciso habilitar o MegaMek para reconhecer estas Habilidades. Clique em “Game Options” e na aba “RPG Related” marque a caixa “Pilot Special Abilities”. Depois, entre na tela de configuração do piloto e marque a caixa relacionada à Habilidade Especial adquirida. Note que o MegaMek fornece outras Habilidades que são relacionadas a outros tipos de personagens e não pilotos. Utilize somente as mencionadas acima.
+Os pilotos são limitados no número de Habilidades Especiais que podem ter, com base em suas Habilidades atuais conforme tabela abaixo:
+Habilidades Especiais - Descrição
+Animal Mimicry – Mimetismo Animal
+Custo: 10 XP
+Permite um Quad Mech ou ProtoMech, ou um Mech ou ProtoMech bípede com a peculiaridade animalesca, os seguintes benefícios.
+-1 PM por hexágono ou terreno Floresta e Selva.
+Além disso, os quads ganham -1 em qualquer teste de Pilotagem relacionado.
+Nota: o quirk deve ser usado apenas em unidades bípedes que tenham uma aparência animal
+All Weather – Todas as Condições Meteorológicas
+Custo: 50 XP
+Um piloto com esta habilidade não sofre penalidades no teste de pilotagem devido ao clima.
+Blind Fighter – Lutador Cego
+Custo: 50 XP
+Um piloto com esta habilidade não sofre o -1 inicial para acertar devido à escuridão.
+Cluster Hitter – Rebatedor do Agrupamento
+Custo: 50 XP
+Pré requisito para Cluster Master - Mestre do Agrupamento
+Um piloto com essa habilidade recebe +1 na tabela de acertos de mísseis.
+Cluster Master – Mestre do Agrupamento
+Custo: +100 XP
+Necessário ter Cluster Hitter - Rebatedor do Agrupamento
+Um piloto com essa habilidade recebe +2 na tabela de acertos do cluster.
+Dodge – Desviar
+Custo: 50 XP
+Permite que a unidade faça uma manobra de esquiva em vez de um ataque físico.
+Esta manobra adiciona +2 a chance de acerto para ataques físicos contra a unidade.
+NOTA: A manobra de esquiva é declarada durante a fase de armas e esta habilidade é usada apenas para BattleMechs.
+Eagle’s Eyes – Olhos de Águia
+Custo: 25 XP
+Atua como um active probe ou estende o alcance do active probe existente. Também torna mais fácil evitar campos minados.
+Forward Observer – Observador Avançado
+Custo: 100 XP
+Melhora a precisão de sua artilharia. O Ajuste de Ataque recebe um modificador de -2. Avistar recebe um modificador de -1 adicional para cada ponto de artilharia abaixo de 4.
+Golden Goose – Ganso Dourado
+Custo: 25 XP
+Prerrequisitos: apenas para veículos aéreos
+Alvos terrestres são mais fáceis. Ataques tem -1 na chance de acerto e Bombardeio tem -2. Também diminui a distância de dispersão em 2 hex.
+Gunnery Specialization – Especialização em Artilharia
+Custo: 60 XP
+Um piloto especializado em um tipo de arma recebe -1 no modificador de acerto ao usar armas desse tipo e +1 no modificador de acerto ao usar outros tipos de armas.
+Hopping Jack  - Jack Saltitando
+Custo: 50 XP
+Pré requisito para Jumping Jack – Jack Pulando
+A unidade só sofre uma penalidade de +2 no acerto ao saltar, em vez de uma penalidade de +3 no acerto.
+Hot Dog – Cachorro Quente
+Custo: 50 XP
+Reduza o valor das rolagens relacionadas a calor (por exemplo, munição, dano, desligamento) em 1.
+Human TRO – Humano TRO
+Custo: 50 XP
+O Human TRO estudou um determinado tipo de unidade de campo de batalha dando ao piloto um bônus ao rolar para um acerto crítico. Isso aplica +1 ao determinar críticos para um tipo de unidade específico (Mek, Aero, etc.)
+Iron Man – Homem de Ferro
+Custo: 25 XP
+Um piloto com esta habilidade recebe apenas 1 de ferimento no piloto quando ocorrer explosões de munição.
+Jumping Jack – Jack Pulando
+Custo: +50 XP
+Necessário ter Hopping Jack
+A unidade só sofre uma penalidade de +1 no acerto ao saltar, em vez de uma penalidade de +3 no acerto.
+Maneuvering Ace – Ás de Manobras
+Custo: 50 XP
+Permite que a unidade se mova lateralmente como um QuadMech.
+Quads podem se mover lateralmente por 1 MP ao menos.
+As unidades aeroespaciais podem realizar manobras com 1 ponto de empuxo a menos.
+As unidades também recebem -1 para rolagens contra derrapagens e descontrole.
+Melee Master – Mestre da Luta
+Custo: 150 XP
+Permite que a unidade faça um chute, soco ou ataque de clava adicional no mesmo oponente.
+Melee Specialist – Especialista da Luta
+Custo: 100 XP
+Permite que a unidade cause 1 ponto adicional de dano com ataques físicos e aplica um modificador de -1 de acerto a ataques físicos.
+Nota: Esta habilidade é usada apenas para BattleMechs.
+Multi-Tasker – Multitarefa
+Custo: 50 XP
+Modificadores de alvo secundários são reduzidos em um.
+Natural Aptitude, Gunnery – Aptidão Natural para Artilharia
+Custo: 300 XP
+Jogue 3d6 e pegue os dois melhores para testes de artilharia.
+Natural Aptitude, Piloting – Aptidão Natural para Pilotar
+Custo: 300 XP
+Jogue 3d6 e pegue os dois melhores para testes de pilotagem
+Oblique Artilleryman – Artilheiro Oblíquo
+Custo: 50 XP
+Reduz a distância de dispersão em dois hexágonos.
+Oblique Attacker – Atacante Oblíquo
+Custo: 150 XP
+A penalidade por ataque indireto é reduzida em um e também pode usar ataque indireto sem um observador.
+Pain Resistance – Resistência à Dor
+Custo: 50 XP
+Ao fazer testes de consciência, 1 é adicionado a todos os testes.
+Além disso, o dano recebido de explosões de munição é reduzido para 1.
+Nota: Esta habilidade é usada apenas para BattleMechs.
+RangeMaster – Mestre em Alcance
+Custo: 100 XP
+Os modificadores de alcance são trocados por curto alcance (Médio, Longo ou Extremo).
+Sandblaster
+Custo: 100 XP
+Um piloto com essa habilidade recebe +4, +3 ou +2 na tabela de disparo de mísseis
+a curto, médio ou longo alcance, respectivamente, mas apenas com uma arma especializada.
+Shaky Stick – Vara Instável
+Custo: 25 XP
+As unidades terrestres têm mais dificuldade em atingir este alvo no ar. Unidades atacantes recebem uma penalidade de +1 para acertar.
+Restrição: apenas utilizadas com unidades aéreas
+Small Pilot
+Custo: 25 XP
+Um pequeno piloto pode usar cockpits pequenos e apertados sem problemas e sem gerar penalidades pela quirk cramped cockpit.
+Sniper
+Custo: 150 XP
+As penalidades de alcance são reduzidas pela metade.
+Some Like It Hot – Alguns Gostam de Calor
+Custo: 50 XP
+Um piloto com esta habilidade não sofre o -1 inicial para acertar devido ao calor.
+Tactical Genius – Gênio Tático
+Custo: 75 XP
+Um piloto que tenha a habilidade especial Gênio Tático pode rolar novamente sua iniciativa uma vez por turno.
+A segunda rolagem deve ser a definitiva.
+Nota: só poderá haver um Gênio Tático por equipe.
+Terrain Master [Forest Ranger] – Mestre do Terreno [Ranger]
+Custo: 100 XP
+O movimento na floresta dispersa/mata ou na floresta densa custa 1 PM a menos.
+Usando PM de Caminhar enquanto estiver na mata/floresta densa dá +1 a chance de acerto ao ser atacado.
+Além disso, você ganha -1 em testes de pilotagem em terreno de floresta densa.
+Terrain Master [Frogman] – Mestre do Terreno [Homem-rã]
+Custo: 100 XP
+Movimento em profundidade 2 ou maior custa 1 PM a menos.
+Também concede -1 a todos os testes de pilotagem (incluindo físicos), bem como -2 a testes de esmagamento referente a pressão da água.
+Terrain Master [Mountaineer] – Mestre do Terreno [Alpinista]
+Custo: 100 XP
+Movimento em escombros ou fragmentado custa 1 PM a menos e mudanças de elevação também custam 1 MP a menos.
+O montanhista também recebe -1 nos testes de pilotagem para o terreno em questão.
+Terrain Master [Swamp Beast] – Mestre do Terreno [Monstro do Pântano]
+Custo: 100 XP
+Movimento na lama ou pântano custa 1 PM a menos.
+Usar PM de corrida enquanto estiver na lama/pântano dá +1 a chance de acerto ao ser atacado.
+Weapon Specialist – Especialista em Arma
+Custo: 100 XP
+Um piloto especializado em uma arma em particular recebe um modificador de -2 para acertar em todos os ataques com essa arma.
+Weathered – Resistente
+Custo: 50 XP
+Um piloto com essa habilidade não sofre o -1 inicial para acertar devido às condições climáticas.
+Zweihander
+Custo: 25 XP
+O Mech tem que ter 2 atuadores de mãos. Você pode causar mais dano com ataques físicos com duas mãos, correndo o risco de causar dano a si mesmo. Pode segurar uma arma branca com 2 mãos e causar mais dano. Chance de danificar o braço principal da arma.
+campbthist@gmail.com
+Campanha Battletech Histórias© - criado em 10/06/2022
+Orgulhosamente desenvolvido por  Rosemberg A. F.
+Com apoio de Fernando C. M.
+Fazemos parte do grupo
+Battletech Brasil
+Comunidade Brasileira de Battletech
+MechWarrior, BattleMech, Mech e Aerotech são marcas registradas da  The Topps Company, Inc.  Todos os direitos reservados.
+Catalyst Game Labs  e o logotipo  Catalyst Game Labs  são marcas registradas da  InMediaRes Productions, LLC.
+bottom of page

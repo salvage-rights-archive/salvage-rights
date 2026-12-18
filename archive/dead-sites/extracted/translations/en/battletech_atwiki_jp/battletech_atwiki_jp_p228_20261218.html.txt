@@ -1,0 +1,608 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p228_20261218.html
+Title: 戦場支援:空襲
+Source URL: https://w.atwiki.jp/battletech/pages/228.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (10181 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/228.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p228_20261218.html
+TITLE: Battlefield Support: Air Raid
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+Battlefield Support: Air Raid
+Battletech Japanese Rules @ Wiki
+Battlefield Support: Air Raid
+Last updated: April 7, 2025 22:58
+battletech
+-
+view
+Can only be edited by administrator
+With the exception of minefields (see page 15), use the following rules when declaring an airstrike:
+Air raids can be used during the weapon attack phase.
+If a player wishes to use one or more air attacks, they must declare their use during the attack declaration part of the weapon attack phase of the turn in which they are used. That player declares the selection and use of the raid. If you purchase multiple copies of the same air raid, there is no need to reveal all the numbers of purchased but unused air raids.
+The attacking player declares the target hex for the raid; in the case of a strafing attack, the player must specify multiple hexes (see Strafing, page 13).
+The use of all air attacks must be announced during the attack declaration, but players may conduct air attacks at any time during the weapon attack phase. Each player can conduct up to three air raids per turn (not including minefields, bluffs, and air defenses). Artillery attacks count on the turn they are fired, not on the turn they land.
+Assets: Air raid rules apply to 'Mechs, but also apply to assets if they are used.
+Attack Direction: If the raid is successful, roll 1D6. A result of 1-4 causes all damage value groups in the attack to hit forward; a result of 5-6 causes them all to hit backwards. There are exceptions to this rule, such as artillery, splash, and minefields. See below.
+Damage Value Grouping: If the raid is successful, all damage groupings are applied, but separate hit area rolls are made for each grouping. Battlefield Support: Each damage value group listed in Air Raid consists of 5 damage. For example, Heavy Bombing has 5 damage groupings, each with 5 damage for a total of 25 points of damage.
+Target Numbers: No modifiers apply to target numbers shown on the Battlefield Support: Airstrike Table. The player simply rolls 2D6 and compares the result to the target number of the airstrike to determine whether the attack was successful.
+Water: A target cannot be targeted for air raids if it is completely submerged in water. If a bombing or artillery attack splashes on a submerged target or attempts to cause any damage to such a target, the attack is ignored.
+For a 'Mech standing in water at a depth of 1, damage is applied using the punch hit chart (after determining the attack direction by rolling 1D6 as usual).
+Weapon Types: Weapon types are listed on most unit record sheets, but are not included in standard AGOAC play (see AGOAC Rulebook, p. 4). Many air raids have an AE type, meaning "area effect" (see page 113, TW or page 96, BMM). Without these rulebooks, you can ignore the air attack weapon type, except for the additional damage that AE weapons deal to infantry (see Damage to Assets, page 7).
+Hidden atmosphere rules (selective)
+Offensive air support (bluff)
+Offensive air support (air raid)
+Offensive air support (bombing)
+Offensive air support (strafing)
+artillery support
+Hidden atmosphere rules (selective)
+All players must agree to use this selection rule before they begin purchasing BSP.
+In standard battlefield support rules, players reveal all the offensive air support cards they want to use that turn, then select which defensive air support cards (if any) their opponents want to play against the revealed offensive air support cards.
+In this optional rule, players place all offensive air support cards they wish to use that turn face down on the table. The opponent then chooses the defensive air support card they wish to use and places it face down next to the hidden offensive air support card it targets. After all cards are placed, they are revealed and normal rules apply.
+Using this rule, you can purchase the Bluff Offensive Air Sphere Support Card (see below).
+Offensive air support (bluff)
+Target number: N/A
+Effect: This is not an attack. Each side can only have one bluff card per game. This card can only be purchased if the optional Hidden Air Sphere Rule (see above) is in play.
+Bluff cards can be placed face down like other offensive air support cards. However, if it is revealed, nothing happens and the Bluff card and its assigned Defensive Air Support card are discarded without effect. No rolls needed.
+Offensive air support (air raid)
+Light air attack target number: 5
+Heavy air attack target number: 6
+Successful Attack: If the attack is successful, make a separate roll on the appropriate Hit Area table for each damage value group.
+Attack failure: No effect.
+Offensive air support (bombing)
+Light bombing target number: 5
+Heavy bombing target number: 7
+Successful Attack: If the attack is successful, make a separate roll on the appropriate Hit Area table for each damage value group.
+If the target hex of the bombing is a building hex and there is a 'Mech in that building hex, all damage is applied to both the building and 'Mech at the same time.
+Attack failure: If the attack fails, it will scatter.
+Determine the margin of failure (MoF) between the modified target number and the die result. For each MoF point, the bombardment scatters 1 hex.
+
+Next, roll 1D6 and compare it with the scatter map (see p.14) to determine the impact point of the attack. If there is a 'Mech in that hex (even a friendly 'Mech), that 'Mech is automatically attacked. Use the rules above for applying damage, but use the direction of the attack from the original target hex (i.e., do not roll 1D6 to determine the direction of the attack as in a normal air raid).
+Offensive air support (strafing)
+Strafing target number: 7
+When declaring a strafing attack, the player must designate consecutive hexes 1 through 5, all in a straight line. When resolving the attack, the player makes a separate attack roll for each 'Mech in one of the five hexes against strafing target number 7.
+Successful Attack: If the attack is successful, make a separate roll on the appropriate Hit Area table for each damage value group. In other words, if a player successfully attacks four targets, all four targets will be attacked with three damage groups each, and the attacker will perform a hit check for each group. (Remember to roll 1D6 first to determine whether each attack hits the front or back of the 'Mech).
+Attack Failure: If an attack fails in a hex, nothing happens, but attacks in other hexes are unaffected.
+artillery support
+Basic artillery target number: 8 (see below)
+Pre-specified Hexes: Before the deployment of forces in a scenario begins, each side using artillery fires secretly selects five hexes on the play area for each artillery selection (hexes cannot be shared between each artillery selection). These are pre-plotted hexes.
+When a bombardment is fired, it will automatically hit if it is directed at one of the five pre-plotted hexes. In other words, no roll is made to the target number, and no scattering is made. The attack is simply announced and damage is dealt (as described below).
+Note that this number of hexes assumes a play area consisting of 4 paper maps (or 2 Battlemats, or 1 BFM Battlemat). For every two additional maps used, add three pre-plotted target hexes per artillery selection.
+However, regardless of the size of the play area, a player may not place more than 5 hexes of preplots per map sheet (an area of ​​17 hexes by 15 hexes). These restrictions apply regardless of the number of artillery options in use by either side.
+Targeting: When targeting a hex that is not previously specified, use the following rules.
+During the weapon attack phase of any turn, a player must declare an attack and secretly record the target hex number. The bombardment reaches the weapon attack phase of the next turn, at which point the player rolls a die to determine whether the attack hit the target hex.
+If a 'Mech spots a target hex for indirect fire on both the turn it fires and the turn it arrives, apply the -2 target modifier to the artillery.
+A spotter can spot a hex any number of times (similar to indirect fire), but only once per turn. If the spotter makes an attack during the weapon attack phase of the turn and also spots, he applies a +1 target number modifier to those attacks and only a -1 aim modifier (instead of -2).
+Search for "Battlefield Support: Air Raid" in Wiki
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+Anastasius Focht
+Grayson Carlyle
+free lasalhug republic
+Crusader
+Theodore Kurita
+phoenix hawk
+Hunchback
+wolverine
+marauder
+See more
+Recently updated pages
+619 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+624 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+634 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+674 days ago
+weapons and equipment
+688 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+Anastasius Focht
+Grayson Carlyle
+free lasalhug republic
+Crusader
+Theodore Kurita
+phoenix hawk
+Hunchback
+wolverine
+marauder
+See more
+Recently updated pages
+619 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+624 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+634 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+674 days ago
+weapons and equipment
+688 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Mahjong Fight Girl Unofficial Wiki
+VCRSTORY summary wiki
+Eiketsu Taisen Wiki
+Cookie☆Explanation Wiki
+Medarot Dictionary@wiki
+NEWTOWN summary wiki
+Rockman Exe Summary @ Wiki
+Pokemon Works Narikiri Wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+SD Gundam G Generation Genesis Strategy Wiki
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

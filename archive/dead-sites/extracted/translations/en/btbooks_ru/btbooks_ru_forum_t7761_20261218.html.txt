@@ -1,0 +1,246 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7761_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Новая жизнь старого меха.
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7761
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (10533 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7761
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7761_20261218.html
+TITLE: Battletech Library Conference • View topic - New life for old mech.
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+New life for old fur.
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 5
+• Page 1 of 1
+Reply with a quote
+New life for old fur.
+Strange_novice » 09 Nov 2025, 22:11
+Welcome to another presentation from the Advanced Development Department of Strange Industries! Today we want to offer you our fire support mech "Rain"!
+The idea itself had been ripening for a long time in the depths of our design bureau, but the need to create a rather specific chassis slowed down the entire implementation process. However, after carefully analyzing the fur market, we found an acceptable solution to our annoying problem. Two models of the well-known Centurion fur are ideal for our needs. Namely CN10-B and CN10-J. Of course, we have completely revised the weapon design of the combat vehicle and replaced a number of components. However, the availability of a ready-made chassis and a common armor scheme make it possible to launch the production of a new 'Mech literally in the shortest possible time!
+As we all know very well, the Centurion is an inexpensive, time-tested battlefield workhorse. However, its low speed does not allow us to hope for high survivability of this generally good combat vehicle. But what if a line fighter was turned into an excellent fire support vehicle? At the same time, we will maintain a low price and standard armor and chassis parts, but will there be no need to expose ourselves to concentrated enemy fire? Of course, support vehicles alone cannot win a battle. But what if you can assign these functions to inexpensive 'Mechs, with standard spare parts, with amazing firepower and without loss of maneuverability? Do you think this is impossible? Well, Strange Industries is not the first to destroy established patterns and stereotypes. Let's see what we got.
+So, the “rain” of the first model.
+Hailstorm HLS-01A
+Base Tech Level: Standard (IS)
+Level Era
+Experimental 3055-3066 (Clan Invasion to Civil War)
+Advanced 3067-3079 (Civil War to Jihad)
+Standard 3080+ (Jihad -)
+Tech Rating: E/X-X-E-D
+Weight: 55 tons
+BV: 1.401
+Cost: 5,665,353 C-bills
+Source: TRO: 3050
+Role: Brawler
+Movement: 4/6/4
+Engine: 220 Fusion
+Double Heat Sinks: 10 [20]
+Cockpit: Small Cockpit
+Gyro: XL Gyro
+Internal: 91 (Endo Steel)
+Armor: 184/185 (Standard)
+Internal Armor
+Head 3 9
+Center Torso 18 28
+Center Torso (rear) 7
+Right Torso 13 20
+Right Torso (rear) 6
+Left Torso 13 20
+Left Torso (rear) 6
+Right Arm 9 18
+Left Arm 9 18
+Right Leg 13 26
+Left Leg 13 26
+Weapons Loc Heat
+ER Medium Laser HD 5
+ER Medium Laser HD 5
+ER Medium Laser RA 5
+ER Medium Laser RA 5
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 LA 2
+LRM 5 RA 2
+Ammo Loc Shots
+LRM 5 Ammo LT 24
+LRM 5 Ammo RT 24
+LRM 5 Ammo RT 24
+LRM 5 Ammo LT 24
+Equipment Location
+CASE RT
+CASE LT
+Quirks
+Non-Standard Parts
+Improved Targeting (Short)
+
+The combat vehicle is built on the CN10-B Centurion mech chassis. Yes, yes, that same “wrong” 55-ton “Centurion” with an endo-steel frame. The reservation scheme remains the same, the absence of a hand in the right hand and a curl, too. It’s not that it’s very good, but you won’t have to redo anything. We don’t even touch the system of separate storage of ammunition. Also, the standard 220-rated engine is still there, allowing you to reach a maximum speed of 64 km/h while running. But then the differences begin. To begin with, we are changing the cockpit to a smaller one and the gyroscope to a lighter one. We also add SRHB to the second torso. 4 jump engines are sent to the legs. Thus, the final movement formula looks like 4/6/4. You won't be able to set any speed records, but the maneuverability is quite decent. We also keep the coolers in the torso, but of course switch to a dual cooling circuit. At the same time, we are completely revising the weapon design of our combat vehicle. In each hand we have 4 five-tube long-range missile launchers. This allows you to simultaneously fire up to 40 long-range missiles. Agree, the salvo is impressive. So that our holiday does not end too quickly, each side contains 2 tons of ammunition, carefully covered with SRKhBZ. In the event of a missile explosion, the mech will lose an arm and half its firepower, but it will certainly not lose its combat effectiveness. In case of short-range contacts, we have four medium extended-range lasers, 2 of which are in the head and 2 in the right hand in place of the missing hand. Thus, even having lost both arms and both torsos, we still do not lose the ability to jump and shoot back from the enemy. And even an explosion of ammunition in both torsos will not destroy our combat vehicle. Provided the pilot can survive it. And with all this, the price of the combat vehicle still remains very low - a little more than 5.5 million for a jumping 40 lrm in a salvo at par and without overheating. Where else can you find something like this?
+As you probably noticed, the first model of the "rain" is good, but a little limited in maneuverability. To overcome this annoying limitation, we took the Centurion chassis of the CN-10J model as a basis. There is, of course, less armor here, and the number of lasers had to be halved. But we kept the standard cockpit and installed five improved jump engines, distributed between the legs and torso. Cooling, ammunition, and main weapons remained unchanged. So, at the cost of reducing our defensive capabilities, we have seriously increased our mobility. What is more important for fur support is of course up to the buyer to decide. One way or another, the price of the second model of the "rain" also remains low - a little more than 6 million sy-bills for a maneuverable support vehicle with an excellent salvo.
+Hailstorm HLS-02J
+Base Tech Level: Standard (IS)
+Level Era
+Experimental 3067-3069 (Civil War to Jihad)
+Advanced 3070-3071 (Jihad)
+Standard 3072+ (Jihad -)
+Tech Rating: E/X-X-E-D
+Weight: 55 tons
+BV: 1.518
+Cost: 6,217,928 C-bills
+Source: Strange Industries
+Role: Fire Support
+Movement: 4/6/5
+Engine: 220 Fusion
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: XL Gyro
+Internal: 91 (Endo Steel)
+Armor: 152/185 (Standard)
+Internal Armor
+Head 3 9
+Center Torso 18 22
+Center Torso (rear) 7
+Right Torso 13 17
+Right Torso (rear) 6
+Left Torso 13 17
+Left Torso (rear) 6
+Right Arm 9 16
+Left Arm 9 16
+Right Leg 13 18
+Left Leg 13 18
+Weapons Loc Heat
+ER Medium Laser RA 5
+ER Medium Laser HD 5
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 LA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+LRM 5 RA 2
+Ammo Loc Shots
+LRM 5 Ammo LT 24
+LRM 5 Ammo LT 24
+LRM 5 Ammo RT 24
+LRM 5 Ammo RT 24
+Equipment Location
+CASE RT
+CASE LT
+Design Quirks:
+Improved Targeting (Short)
+Non-Standard Parts
+
+Our company hopes that after the deployment of full-fledged production, we will receive stable demand in the market, both for the bellows themselves and for spare parts for them. The car turned out to be inexpensive, efficient and interesting. So buy our furs and stay with us!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » 09 Nov 2025, 22:54
+Close to the 8D Dervish, only the Dervish has 2*15 RBD with Artemis and 4 medakas with increased range.
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strange_novice » 09 Nov 2025, 23:32
+It just costs twice as much and can’t withstand tearing off a torso.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Imryk » 10 Nov 2025, 03:45
+Centurions already have “non-standard spare parts”
+and this will be aggravated by the fact that the chassis is not the basic 50-ton version, but the later and even less common 55-ton version
+Imryk
+Beginner
+Messages: 136
+Registered: 07 Feb 2024, 01:44
+From: Nizhny Novgorod region, Volodarsk
+Thanked (a): 230 times.
+Thanked: 116 times.
+Return to top
+Reply with a quote
+Strange_novice » 10 Nov 2025, 17:13
+All “centurions” have Quirk, as I understand it. As for the suffering of the technicians... Well, put yourself in the place of the supplier. They offer you a mech with standard ammunition (no need to look for expensive Artemis-compatible missiles), with a standard (and widespread) armor protection scheme and... half the price of a “dervish”! Will you give up already? At the same time, they also promise that it is more durable. So, will you be concerned about the future suffering of technicians due to non-standard spare parts? I think not)) You’ll tell yourself that this is their share and go buy it!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 5
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

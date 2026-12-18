@@ -1,0 +1,579 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p147_20261218.html
+Title: 星系内航行
+Source URL: https://w.atwiki.jp/battletech/pages/147.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (9331 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/147.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p147_20261218.html
+TITLE: Intrasystem Navigation
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+Intrasystem navigation
+Battletech Japanese Rules @ Wiki
+Intrasystem navigation
+Last updated: September 1, 2023 16:01
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+The TAS Columbia breakthrough demonstrated the capabilities of fusion rockets. Columbia was originally built as the fourth ship in the Altair-class interplanetary ships. The Altair was on a six-month journey to Mars, which is located outside of Terra. Mars was within half an astronomical distance of Terra, and could be reached by a short burst of a chemical rocket. During the demonstration voyage in 2027, when the Columbia was retrofitted with GM's FP-100D fusion rocket, it was achieved in 14 days with an acceleration of 1/10G. Around the same time Columbia was setting records, a giant unmanned probe, Magellan, was being born at the Crippen Space Station. It was the largest unmanned spacecraft at the time, over 300 meters long, and was equipped with a next-generation fusion engine, the FP-2000XE, which allowed it to accelerate at 2G for several months, eventually reaching 68% of the speed of light.
+A century and a half later, fusion engines are still moving through star systems at 1G for our health and convenience. Most of the improvements were to increase the efficiency and power of the engine, as well as its size. As the Federal Republic learned with the Fox class, building large fusion rockets requires considerable effort, sometimes more difficult than designing a compact K-F drive.
+There are two common approaches to interstellar navigation: constant acceleration and inertial navigation.
+The constant acceleration method selects a certain acceleration and uses it from the beginning to the middle of the voyage. At the halfway point, the drive is temporarily turned off, the engine is turned 180 degrees to face the direction of travel, and the engine is operated at the same acceleration for the second half of the voyage. As a result, the ship arrives at its destination in a stationary state, and the crew and passengers are satisfied with the experience of ``gravity'' throughout the journey.
+To minimize fuel consumption or maintain stealth, some ships use "inertial navigation" methods. This involves accelerating for a while and then coasting with the engine off for most of the voyage until an equivalent brake burn is achieved at the destination. Depending on engine burn time and power, inertial navigation can be as short as constant-acceleration navigation, or it can take several months, such as Altair's six-month voyage to the vicinity of Mars.
+How fast can it travel through the system with 1G, or some other constant acceleration and braking? It requires a bit of algebraic calculation, and you need to be concerned with distance and acceleration. Transit times are on this board...
+Time = 2x square root(distance/acceleration)
+For those of you in the humanities, you cannot fool yourself with easy numbers and approximations. In this formula, "time" is the total travel time (seconds), "distance" is the total travel distance (meters), and "acceleration" is meters per second (seconds). If you're a little confused, remember that there are 3,600 seconds in an hour and 24 hours in a day, that a kilometer is equal to 1,000 meters, that an astronomical unit is about 150 million kilometers, and that 1G is 9.8 m/s/s. If you don't make a mistake in the units, you should get the correct value. Here are some common travel examples for 1G (rounded):
+A typical 150,000km trip to the moon takes 2 hours and 10 minutes
+7 hours to travel 1.5 million km to the L1 Lagrangian point of a typical habitable planet and its typical star
+49 hours on a 75 million km journey between a typical habitable planet and a typical neighboring planet
+69 hours for 1 astronomical unit (AU) journey
+218 hours for a 10AU journey like Terra to standard jump point
+I pointed out earlier that even if the acceleration increases, the arrival time does not directly decrease. For example, 2G does not cut travel time in half. The reason is clear from this formula. Travel time decreases with the square root of acceleration. It also shows why doubling the distance only increases travel time by about 41%. So how about looking at six examples of 1G navigation in 1.5G, 2G, and 4G? First, find the square root of the new acceleration as a fraction of the old acceleration (in this case, the square root of 1.5, the square root of 2, and the square root of 4) and divide the 1G flight time by that square root.
+Typical 150,000 km journey to the moon: 106 minutes on 1.5G, 92 minutes on 2G, 65 minutes on 4G
+1.5 million km journey: 5 hours 42 minutes, 4 hours 57 minutes, 3 hours 3 minutes
+75 million km: 40.5 hours, 34.6 hours, 24.5 hours
+1AU journey: 56 hours, 49 hours, 35 hours
+10AU journey: 178 hours, 154 hours, 109 hours
+Another question is, "How far does it travel with a known length and acceleration?" Interstellar passenger lines tend to post their schedules in standard 1G days, and many planet summaries tend to list the "travel time" from the jump point to the planet rather than the "distance traveled." If you're interested, for constant acceleration navigation:
+Distance = 0.25 x acceleration x time 2
+Again, the unit of distance (total travel distance) is meters, the unit of acceleration is meters/per second/second, and the unit of time (total travel time) is seconds. Anyone who remembers basic physics and is about to ask why 0.25 and not 0.5, please put your hands down. This formula does not indicate the distance when a constant acceleration is applied in one direction. Instead, it shows how far you would travel if you burned in one direction half the time and braked the rest of the time.
+How to use this formula? Well, I'm not saying this will be on Dr. Ledley's exam, but you'd better pay close attention to the following question: Considering the travel time from Terra to a standard jump point, why is Terra's Titan Shipyards...or should I say Saturn's Titan Shipyards, Sol VI in the best location for jumpship testing and production? Let's think about it tonight.
+
+Calculations for inertial navigation are complicated because they depend on burn time, coasting time, and other factors. If you're really interested, I recommend taking a course in interplanetary navigation. A simpler scenario could be taught in a first-year physics course.
+Speaking of scenarios, you might be wondering about trajectories, flight paths, gravity assist, slingshots, and other worries that make your navigation courses bleed your eyes and melt your brain. Fortunately for the layman, the basics of interplanetary travel using fusion rockets are very simple. The acceleration is so high and so long-lived that back-of-the-envelope calculations are perfectly adequate, assuming straight flight. Calculations only become complicated when the planet slows down enough to enter a planet's orbit. Slingshots, which rely on hovering around planets and moons to provide gravity boosts and brakes, are virtually irrelevant for today's flight. When passing a large gas planet in a 1G dropship, you probably won't be near the planet long enough to significantly boost or hinder your flight. In real life, astronauts have to be concerned about the effects of gravity in order to get their ships within 1 to 2 kilometers of their destination. With Dr. Ledley's course, you don't have to worry about that.
+...That's it. I think Dr. Ledley filled this lecture with all the transtech topics I skipped, but be careful. Because I'm going to take the exam.
+Wiki search for "intrasystem navigation"
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

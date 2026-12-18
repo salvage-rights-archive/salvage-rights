@@ -1,0 +1,231 @@
+# English translation (machine translation)
+Source file: pages/clanwolf_net/clanwolf_net_viewpage_18_20261218.html
+Title: Ränge - ClanWolf Netzwerk
+Source URL: https://www.clanwolf.net/viewpage.php?page_id=18
+Source language: German (de)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (7910 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.clanwolf.net/viewpage.php?page_id=18
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/clanwolf_net/clanwolf_net_viewpage_18_20261218.html
+TITLE: Ranks - ClanWolf Network
+| |
+01 We are the founder's clan!
+02 We live according to Kerensky's vision!
+03 We exist to return to Terra!
+R8 CW attacks Blair Atholl (CJF).
+R8 CJF attacks Romulus (CW).
+R8 Romulus is now owned by CJF
+|
+|
+| |     |
+|
+|
+|
+|
+|
+|
+0 1 2 3 4 5 6 7 8 (*W6)
+0 1 2 3 (*W10)
+|
+|
+Meldric
+10/22/2026 8:53:19 AM
+2d6(7)+0d10(0)=7
+Litter list
+|
+|
+PhoenixCon
+Recruitment
+Requirements
+Application
+Signatures
+----------------------
+Rituals
+Ritual process
+----------------------
+Memory
+Blood law
+Doctrine
+Touman
+Master Codex
+Codex
+----------------------
+Avatar
+Documents
+History of IS
+The clans
+----------------------
+Clan Wolf
+Clan language
+Clan military
+Ranks
+Plan training
+----------------------
+Training / times
+Combat language
+Training modules
+Tactical maps
+Operation planning
+Online Mechlab
+Forum area
+Do not show forum in menu
+Do not show forum in menu
+Do not show dice results in menu
+|
+|
+|
+|
+Frame on / off (stats)
+Open window
+|
+|
+●   Ulric
+|
+|
+|
+C3
+S1/R8 [~-752h]
+-CW | 7.5.53 | > 2d      |
+- CJF | 7.5.53 | > 2d      |
+R8 |   |   CW | >> | Blair Atholl [CJF]     |
+R8 |   |    Romulus    >>   CJF     |
+|
+|
+Status:
+OFFLINE
+7.5.53
+|
+|
+Ranks |
+Inner sphere
+|
+Clans
+|
+Clan Wolf
+|
+language
+|
+military
+|
+Ranks
+|
+|
+Badge | Rank | Abbreviation |
+serf
+|
+|
+A fight may require a particularly worthy pilot as Isorla. With appropriate leadership, adoption into the clan takes place. Serfdom is widespread among the clans and it is common practice. The affected pilot is usually grateful for the opportunity to fight in a 'Mech again, even if it is for a different clan.
+This designation is not a rank!
+(non-canon)
+|
+(LE) |
+Puppy
+|
+|
+As a puppy, the primary task is to learn the basic fighting methods and tactics. There will usually be a trainer for this. It's important to get to know the different mechs and configurations to increase your effectiveness in combat. You should master game-specific peculiarities. The aim of the training is the ToP (Trial of Position).
+(non-canon)
+|
+(Wlp) |
+Warrior
+|
+|
+|
+By passing the first position test, a puppy's training is complete. The rank he then holds in the clan's Touman depends on the number of enemies defeated. Regardless of the rank achieved, the wolf achieves warrior status upon passing and thus earns a place in one of the fighting units. The symbol of the achieved warrior status is the dagger star. Different colors represent the different types of weapons. Red stands for MechWarrior, green for Elemental and blue for Pilot. The so-called bleeding is not the first position test, but rather the adoption into the warrior caste. Adoption into the Clan Wolf warrior caste is a chance for freeborn warriors and serfs to join the Touman of the Wolves. |
+|
+Veteran
+|
+|
+Former or inactive wolves who are no longer in service and therefore without a specific military rank within the clan structure.
+This designation is not a rank! Current status: Veteran / Solahma (maD = Currently out of service).
+(non-canon)
+|
+(maD) |
+MechWarrior
+|
+|
+This rank corresponds to a Beam Commander. The five units of an Elemental Beam or the two units of an Aerospace Fighter Beam are commanded by a BeamCommander. The Mech Warrior holds the same rank, even though his beam consists only of himself and his Mech.
+|
+(MW) | |
+StarCommander
+|
+|
+
+These warriors command a single star. MechWarriors command five omnimechs, fighter pilots 10 aerospace fighters and elementals 25 armored warriors. On jump and landing ships, a warrior of this rank serves as the commander of a specific section (detachment).
+|
+(SCom) |
+StarCaptain
+|
+|
+The StarCaptain commands either a binary or trinary star. Most binary or trinary stars consist of mixed units and therefore a star captain usually has experience in different areas. A Luftwaffe Star Captain commands a Trinary Star consisting of 30 fighters. On jump and landing ships, this rank serves as senior officer (first officer) or chief engineer. He commands a single jump or drop ship.
+|
+(SCpt) |
+StarColonel
+|
+|
+The StarColonel or StarCommodore commands a star cluster made up of several binary or trinary stars, usually of mixed forces. A Star Commodore commands a single Jump or DropShip or a star of Jump and/or DropShips.
+|
+(SCol) | |
+GalaxyCommander
+|
+|
+A warrior of this rank commands a clan galaxy. It takes special skills to achieve this very influential position. The GCom must be as skilled a warrior as he is a politician. He must be able to motivate his troops. A GCom may be able to command a quarter or even a third of the clan's total troops. The rank corresponds to that of Star Admiral in the Space Force. GCom and SternAdmiral report directly to the clan's Khans.
+|
+(GCom) |
+teacher
+|
+|
+The teacher is the keeper of traditions elected by the conclave. He decides questions about procedures in specific situations and evaluates them against the background of the teachings of Kerensky and the clan. The position of teacher is highly respected. |
+(LM) |
+sakhan
+|
+|
+The saKhan has a position that is difficult to define in most clans. As the second of the clan's commanding officers, he, like the Khan, also represents his clan in the Grand Conclave. Just as the Khan is elected by a majority of the Blood Name bearers from among them, he supports the Khan in every matter. The saKhan commands the clan's second of two elite fighting units, a Keshik. The Keshik can be anything from a binary star to a star cluster. The Keshik usually serves as the command unit of a specific galaxy, which brings it great honor.
+In some clans, the Keshik is also a separate unit that can take command of any galaxy as needed, in whatever manner seems appropriate. He advances to the position of Khan if the Khan dies or resigns.
+|
+(sK) |
+Khan
+|
+|
+The Khan is the single, most important warrior of the clan. Through his performances in the field, he proved his worth and earned his position. There is no inheritance of the title; each Khan has won his way to the top of the clan through hard and merciless struggle. The Khan is elected by a simple majority of the clan's bloodname bearers and has a place as his clan's representative in the Grand Conclave, which meets on Strana Mechty and determines the actions of the clans as a whole. The Khan commands the clan's first of two elite fighting units, a Keshik. The Keshik can be anything from a binary star to a star cluster. The Keshik usually serves as the command unit of a specific galaxy, which brings it great honor.
+In some clans, the Keshik is also a separate unit that can take command of any galaxy as needed. |
+(K) |
+|
+|
+Open Roleplay Threads |
+I am the Oathmaster
+|
+open
+|
+Principles
+|
+
+open
+|
+[R8] CW attacks Blair Atholl (CJF).
+|
+open
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Imprint     Data protection
+ClanWolf.net / Theme “ClanWolf” (© Meldric or stated author 2007-2026).
+BattleTech, 'Mech, Mechwarrior [...] are registered trademarks of
+Catalyst Gamelabs / InMediaRes / Wizkids.
+|
+|
+8,361,925 unique visits
+|
+Sarna
+MegaMek
+Master Unit List
+|

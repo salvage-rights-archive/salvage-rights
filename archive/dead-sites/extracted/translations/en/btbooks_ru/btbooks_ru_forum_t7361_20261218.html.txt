@@ -1,0 +1,113 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7361_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Пустельга птичка хищная.
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7361
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (5909 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7361
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7361_20261218.html
+TITLE: Battletech Library Conference • View topic - Kestrel is a bird of prey.
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+The kestrel is a bird of prey.
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+1 message
+• Page 1 of 1
+Reply with a quote
+The kestrel is a bird of prey.
+Strange_novice » 03 Apr 2023, 05:13
+Good afternoon, the advanced development department of Strange Industries is with you again. Today we decided to move away from the usual theme of combat robots and present for your consideration our new development in the field of combat armored suits. It is unlikely that it will be possible to surpass the elementals in the field of cutting large iron robots into pieces, so we took the risk of trying our hand at the support niche on the battlefield. Our promising product has received the name “kestrel” and, like its Terran mastermind, it can move through the air and has a rather predatory disposition. So, without further ado, let’s move straight on to consider our outstanding example of modern weapons.
+The Kestrel is a classic armored suit with an estimated weight of one ton. This allows for swarm attacks against mechs while maintaining sufficient mobility and protecting the armored suit operator from return fire from grateful mech drivers. 7 points of improved stealth armor are responsible for maintaining integrity on the battlefield. On the one hand, this will only allow us to survive the attack of a medium pulsating laser, but on the other hand, it’s not so easy to hit us. To make this process even more difficult, our armored suit is equipped with three jump engines, which gives it a sufficient degree of mobility so as not to be a sitting target. Yes, our armored suit is quite expensive due to the type of armor used, but this solution goes well with the weapon scheme that we equipped it with. The main caliber of the "Kestrel" is a pair of light Gaussian "David" rifles mounted in the left and right hands, so that it can peck the enemy from 240 meters. A lightweight version of a laser target designator, adapted for armored suits, is installed in the torso. As you can see, the ranges of the weapons are almost the same, which makes it possible to combine highlighting targets and causing damage to them. The arms are equipped with regular manipulators, so if necessary, you can swarm the mechs and attack their legs. It is clear that this must be done carefully. Our development is also additionally equipped with thermal sensors installed in the torso of the armored suit. Sometimes this can be useful during reconnaissance missions, and the presence of stealth armor seems to hint that we will be sent there quite often)
+Windhover WD-HT
+Base Tech Level: Standard (IS)
+Level Era
+Experimental-
+Advanced -
+Standard 3060+
+Tech Rating: E/X-X-F-F
+BV: 266
+Cost: 2,900,000 C-bills
+Movement: 1/1/3
+Internal: 4
+Armor: 28 BA Stealth (Improved)
+Internal Armor
+Trooper 1 1 7
+Trooper 2 1 7
+Trooper 3 1 7
+Trooper 4 1 7
+Weapons Loc Heat
+Swarm Mek Squad 0
+Attack Swarmed Mek Squad 0
+Stop Swarm Attack Squad 0
+Leg Attack Squad 0
+Gauss Rifle [David] (Right arm) Squad 0
+Gauss Rifle [David] (Left arm) Squad 0
+TAG (Light) (Body) Squad 0
+Equipment Location
+BA Manipulators [Manipulator (Basic)] (Left arm) Squad
+BA Manipulators [Manipulator (Basic)] (Right arm) Squad
+Heat Sensor (Body) Squad
+
+As you can see, our “kestrel” bird is quite predatory and inconspicuous. Because when working from an ambush, our armored suit is invisible to standard sensors (including the active beagle sensor). So, in addition to the obvious support, highlighting targets and swarm attacks, we can do great ambush work, be an invisible observer and help with reconnaissance. Stealth armor and thermal sensors will help us. Of course, the lack of missile launchers is a big disadvantage, but mobility is much more important. The advanced development department of Strange Industries is almost sure that our innovation will find its grateful buyer. Because we don’t have any analogues in this weight category yet and don’t expect them to. Buy our armored suits and stay with us!
+(NB. Improved stealth armor gives a hit modifier of +1 at close range, +2 at medium and +3 at long range, +3 in total for infantry, jump and jump distance. Let’s say our enemy is a regular driver and this round he was running. In total, at close range the base number of hits against us will be +10, (+13 at medium and +16 at long range distances accordingly). We are not very biting, but quite tenacious and reachable)
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply
+1 message
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

@@ -1,0 +1,385 @@
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=8434
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t8434_20261218.html
+TITLE: Конференция Библиотеки Battletech • Просмотр темы - Сверхсобака
+
+Конференция Библиотеки Battletech
+forums.btbooks.ru
+Пропустить
+Расширенный поиск
+Список форумов ‹ Общий форум ‹ Бешеные кубики ‹ Ангар кастомов
+Изменить размер шрифта
+Версия для печати
+FAQ
+Всего наград
+Регистрация
+Вход
+Сверхсобака
+Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!
+Модератор: Siberian-troll
+Ответить
+1 сообщение
+• Страница 1 из 1
+Ответить с цитатой
+Сверхсобака
+acefalcon » 06 ноя 2026, 22:41
+Попытка Вольчей империи в 3160-х запустить в производство "относительно простой и эффективный" омнимех для Третьей лиги. Назван в честь вымершего терранского хищника эпициона, самого крупного из псовых.
+Получилось... специфично. Шасси даже на бумаге не впечатляющее - 40 т, 97 км/ч, 10 тонн ферроламеллярной брони (хотя это впечатляет -- защита не хуже, чем у иных тяжёлых мехов), 10 двойных теплорассеивателей и XL-реактор. Удачная конструкция гироскопа обеспечивает устойчивость (DQ: Stable), а вот с защитой кокпита намудрили (DQ: Weak Head Armor (1)). Но главная проблема -- для упрощения проектирования и производства в корпусе омниподов нет. Все 16 тонн полезной нагрузки только в руках и ногах, а места там не очень много. Зато бронепехоту носить удобно.
+Картинка сделана новой GPT Image
+Prime - простой и понятный универсальный боец. ER LPL и ATM 12 с тремя тоннами боекомплекта -- разумное сочетание, к которому сложно придраться. Охлаждения немного не хватает, но это не критично.
+Код: Выделить всё
+Epicyon Prime
+BattleMek
+Base Tech Level: Advanced (Clan)
+Tech Rating: F/X-X-X-E
+Cost: 9,476,950 C-bills
+Weight: 40 tons
+BV: 1,678
+Movement: 6/9
+Engine: 240 XL
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 67 (Endo Steel)
+Armor: 137 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     3       9
+Center Torso            12       18
+Center Torso (rear)              6
+Right Torso             10       15
+Right Torso (rear)               5
+Left Torso              10       15
+Left Torso (rear)                5
+Right Arm                6       12
+Left Arm                 6       12
+Right Leg               10       20
+Left Leg                10       20
+Weapons                   Loc  Heat  Omni
+-----------------------------------------
+ATM 12                     LA    8    Pod
+ER Large Pulse Laser (Q)   RA   13    Pod
+Ammo                        Loc  Shots  Omni
+--------------------------------------------
+Extended-Range ATM/12 Ammo   LA    5     Pod
+High-Explosive ATM/12 Ammo   LA    5     Pod
+Standard ATM/12 Ammo         LA    5     Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+-------------------
+Stable
+Weak Head Armor (1)
+Weapon Quirks
+--------------------------------------------------
+ER Large Pulse Laser (RA): Jettison-Capable Weapon
+Альтернативная конфигурация A рассчитана на прокручивание больших дыр на ближней дистанции. Пара Improved Heavy Large Laser стреляют мощно, греются тоже. Охлаждения без использования экстренных мер (Coolant Pod) не хватает.
+Код: Выделить всё
+Epicyon A
+BattleMek
+Base Tech Level: Advanced (Clan)
+Tech Rating: F/X-X-X-E
+Cost: 9,321,200 C-bills
+Weight: 40 tons
+BV: 1,606
+Movement: 6/9
+Engine: 240 XL
+Double Heat Sinks: 16 [32, 48 with Coolant Pod]
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 67 (Endo Steel)
+Armor: 137 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     3       9
+Center Torso            12       18
+Center Torso (rear)              6
+Right Torso             10       15
+Right Torso (rear)               5
+Left Torso              10       15
+Left Torso (rear)                5
+Right Arm                6       12
+Left Arm                 6       12
+Right Leg               10       20
+Left Leg                10       20
+Weapons                         Loc  Heat  Omni
+-----------------------------------------------
+Improved Heavy Large Laser (Q)   RA   18    Pod
+Improved Heavy Large Laser (Q)   LA   18    Pod
+Ammo         Loc  Shots  Omni
+-----------------------------
+Coolant Pod   RA    1     Pod
+Coolant Pod   LA    1     Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+-------------------
+Stable
+Weak Head Armor (1)
+Weapon Quirks
+--------------------------------------------------------
+Improved Heavy Large Laser (RA): Jettison-Capable Weapon
+Improved Heavy Large Laser (LA): Jettison-Capable Weapon
+Альтернативная конфигурация B -- вспомогательная. Тот случай, когда на одно шасси просто навалили оружие и оборудование для любой вспомогательной задачи, которая пришла в голову конструкторам, а потом воинов поставили перед фактом: теперь вы на этом сражаетесь. Низкая дальность прыжка (всего 120 м) связана с тем, что ни пятый, ни шестой прыжковый ускорители в торс не влезли (там же нет омниподов!). Огневая мощь... ну стрелять есть чем, и на том спасибо.
+Код: Выделить всё
+Epicyon B
+BattleMek
+Base Tech Level: Advanced (Clan)
+Tech Rating: F/X-X-X-E
+Cost: 10,754,100 C-bills
+Weight: 40 tons
+BV: 1,510
+Movement: 6/9/4
+Engine: 240 XL
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 67 (Endo Steel)
+Armor: 137 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     3       9
+Center Torso            12       18
+Center Torso (rear)              6
+Right Torso             10       15
+Right Torso (rear)               5
+Left Torso              10       15
+Left Torso (rear)                5
+Right Arm                6       12
+Left Arm                 6       12
+Right Leg               10       20
+Left Leg                10       20
+Weapons            Loc  Heat  Omni
+----------------------------------
+Plasma Cannon (Q)   RA    7    Pod
+AP Gauss Rifle      LA    1    Pod
+AP Gauss Rifle      LA    1    Pod
+AP Gauss Rifle      LA    1    Pod
+AP Gauss Rifle      LA    1    Pod
+TAG                 LA    0    Pod
+SRM 4               RA    3    Pod
+SRM 4               RA    3    Pod
+Ammo                             Loc  Shots  Omni
+-------------------------------------------------
+Plasma Cannon Ammo                RA    10    Pod
+Anti-Personnel Gauss Rifle Ammo   LA    40    Pod
+SRM 4 Ammo                        RA    25    Pod
+Equipment        Loc  Omni
+--------------------------
+Angel ECM Suite   RA   Pod
+Active Probe      LA   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+-------------------
+Stable
+Weak Head Armor (1)
+Weapon Quirks
+-------------------------------------------
+Plasma Cannon (RA): Jettison-Capable Weapon
+Альтернативная конфигурация C явно создавалась под тлетворным соколиным влиянием, иначе чем ещё объяснить связку кластерной автопушки с одной тонной боекомплекта и когтей? Последние были бы неплохим оружием ного рукопашной, если бы сочетались с TSM или были бы установлены на машине потяжелее.
+Код: Выделить всё
+Epicyon C
+BattleMek
+Base Tech Level: Advanced (Clan)
+Tech Rating: F/X-X-X-E
+Cost: 8,603,175 C-bills
+Weight: 40 tons
+BV: 1,278
+Movement: 6/9
+Engine: 240 XL
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 67 (Endo Steel)
+Armor: 137 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     3       9
+Center Torso            12       18
+Center Torso (rear)              6
+Right Torso             10       15
+Right Torso (rear)               5
+Left Torso              10       15
+Left Torso (rear)                5
+Right Arm                6       12
+Left Arm                 6       12
+Right Leg               10       20
+Left Leg                10       20
+Weapons             Loc  Heat  Omni
+-----------------------------------
+LB 5-X AC (Q)        LA    1    Pod
+ER Large Laser (Q)   RA   12    Pod
+ER Flamer            RA    4    Pod
+Ammo                 Loc  Shots  Omni
+-------------------------------------
+LB 5-X Cluster Ammo   LA    20    Pod
+Equipment   Loc   Omni
+----------------------
+Talons     RL/LL   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+-------------------
+Stable
+Weak Head Armor (1)
+Weapon Quirks
+--------------------------------------------
+LB 5-X AC (LA): Jettison-Capable Weapon
+ER Large Laser (RA): Jettison-Capable Weapon
+Альтернативная конфигурация D строится вокруг среднекалиберной ультра-автопушки (что само по себе неплохо). Вопросы вызывает подборка вспомогательного вооружения, рассчитанная в основном на то, чтобы не вляпаться в пехоту или бронепехоту.
+Код: Выделить всё
+Epicyon D
+BattleMek
+Base Tech Level: Advanced (Clan)
+Tech Rating: F/X-X-X-E
+Cost: 8,617,350 C-bills
+Source: (Unknown)
+Weight: 40 tons
+BV: 1,272
+Movement: 6/9
+Engine: 240 XL
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 67 (Endo Steel)
+Armor: 137 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     3       9
+Center Torso            12       18
+Center Torso (rear)              6
+Right Torso             10       15
+Right Torso (rear)               5
+Left Torso              10       15
+Left Torso (rear)                5
+Right Arm                6       12
+Left Arm                 6       12
+Right Leg               10       20
+Left Leg                10       20
+Weapons                         Loc  Heat  Omni
+-----------------------------------------------
+Ultra AC/10 (Q)                  RA    3    Pod
+ER Micro Laser (R)               LL    1    Pod
+ER Micro Laser                   LA    1    Pod
+ER Micro Laser                   LA    1    Pod
+ER Micro Laser (R)               RL    1    Pod
+Anti-BattleArmor Pods (B-Pods)   RL    0    Pod
+Anti-BattleArmor Pods (B-Pods)   LL    0    Pod
+Heavy Medium Laser               LA    7    Pod
+Ammo              Loc  Shots  Omni
+----------------------------------
+Ultra AC/10 Ammo   RA    10    Pod
+Ultra AC/10 Ammo   RA    10    Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+-------------------
+Stable
+Weak Head Armor (1)
+Weapon Quirks
+-----------------------------------------
+Ultra AC/10 (RA): Jettison-Capable Weapon
+Альтернативная конфигурация U -- неожиданно разумная (для Epicyon) подборка оружия для действий под водой. Четыре UMU обеспечивают приемлемую мобильность, а две LRT 20 и Medium Pulse Laser -- более чем солидную огневую мощь на дистанциях, на которых не адаптированным для подводных боёв мехов редко когда есть чем ответить. Стоит верхней части корпуса высунуться из воды, как эта конфигурация почти беспомощна.
+Код: Выделить всё
+Epicyon U
+BattleMek
+Base Tech Level: Advanced (Clan)
+Tech Rating: F/X-X-X-E
+Cost: 9,167,200 C-bills
+Weight: 40 tons
+BV: 1,793
+Movement: 6/9/0/4
+Engine: 240 XL
+Double Heat Sinks: 10 [20]
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 67 (Endo Steel)
+Armor: 137 (Ferro-Lamellor)
+Internal  Armor
+----------------------------------------
+Head                     3       9
+Center Torso            12       18
+Center Torso (rear)              6
+Right Torso             10       15
+Right Torso (rear)               5
+Left Torso              10       15
+Left Torso (rear)                5
+Right Arm                6       12
+Left Arm                 6       12
+Right Leg               10       20
+Left Leg                10       20
+Weapons             Loc  Heat  Omni
+-----------------------------------
+LRT 20               LA    6    Pod
+LRT 20               RA    6    Pod
+Medium Pulse Laser   RA    4    Pod
+Ammo         Loc  Shots  Omni
+-----------------------------
+LRT 20 Ammo   RA    6     Pod
+LRT 20 Ammo   LA    6     Pod
+Equipment  Loc  Omni
+--------------------
+UMU         LL   Pod
+UMU         RL   Pod
+UMU         LL   Pod
+UMU         RL   Pod
+Carrying Capacity
+----------------------
+One battle armor squad
+Quirks
+-------------------
+Stable
+Weak Head Armor (1)
+Jack, you have debauched my sloth!
+acefalcon
+Академик
+Сообщения: 6537
+Зарегистрирован: 25 янв 2011, 12:26
+Откуда: Желтогорск
+Благодарил (а): 1764 раз.
+Поблагодарили: 3662 раз.
+Награды: 6
+Вернуться к началу
+Ответить
+1 сообщение
+• Страница 1 из 1
+Вернуться в Ангар кастомов
+Перейти:
+Выберите форум
+------------------
+Общий форум
+Новости вселенной Battletech
+Общий форум
+Battlecorps.ru
+Фанфикшн, фанатское творчество.
+Наемник мехвоин и монахиня КомСтара
+Battletech-Арт
+CamoSpecs.ru
+Бешеные кубики
+Ангар кастомов
+MegaMek Лига StarTerra
+Военная Олимпиада-3113
+Другие игры
+Форум компьютерных игр вселенной Battletech
+MechWarrior Online
+RPG-форум
+Отдых мехвоина
+Холивар-форум
+SiberianForge
+Банкетный зал
+Место встречи
+Архив Аукционного Дома
+Конструктив
+Работа сайта и форума
+Кто сейчас на конференции
+Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1
+Список форумов
+Наша команда • Удалить cookies конференции • Часовой пояс: UTC + 3 часа [ Летнее время ]
+Создано на основе phpBB ® Forum Software © phpBB Group
+Русская поддержка phpBB

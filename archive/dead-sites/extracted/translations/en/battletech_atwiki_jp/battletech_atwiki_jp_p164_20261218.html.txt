@@ -1,0 +1,603 @@
+# English translation (machine translation)
+Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p164_20261218.html
+Title: 抽象的気圏システム
+Source URL: https://w.atwiki.jp/battletech/pages/164.html
+Source language: Japanese (ja)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (11007 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://w.atwiki.jp/battletech/pages/164.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p164_20261218.html
+TITLE: Abstract atmospheric system
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+Page list
+List of tags on this wiki
+Tags for this wiki (in order of updates)
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+This wiki new page RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, failures, etc.)
+bulletin board
+Page search
+menu
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+Operation guide
+Create new
+Edit
+List of all pages
+bulletin board
+Registration/Login
+Page list
+Battletech Japanese Rules @ Wiki
+bulletin board
+Page search
+menu
+Create new
+Edit
+Registration/Login
+Management menu
+Management menu
+Create new
+Create new page
+Creating a new page (other)
+Copy this page and create a new page
+Create a new page by copying another page in this wiki
+Create a child page of this page
+Create new wiki
+Edit
+Edit page
+Edit page (simple version)
+Change page name
+Edit page without displaying menu
+Change page viewing/editing permissions
+Change page edit mode
+Upload file to this page
+edit menu
+Edit right menu
+version control
+Latest version changes (differences)
+Edit history (backup)
+Upload file history
+Operation history of this page
+Page operation history for this wiki
+Page list
+List of all pages on this wiki
+List of tags on this wiki
+List of tags for this wiki (in order of updates)
+List of all comments on this page
+List of all comments on this wiki
+Automatic page movement
+bulletin board
+List of threads on this wiki
+List of threads on this page
+RSS
+Update information RSS for this wiki
+New pages on this wiki RSS
+help
+User guide
+Wiki Beginner's Guide (Basic Operations)
+Contact this wiki's administrator
+Contact the operating company (defects, obstacles, etc.)
+atwiki
+Battletech Japanese Rules @ Wiki
+Abstract atmospheric system
+Battletech Japanese Rules @ Wiki
+Abstract atmospheric system
+Last updated: February 4, 2024 10:36
+Bot (page name link)
+-
+view
+Can only be edited by administrator
+*This item is not completed.
+Abstract atmospheric system
+radar map
+Troop deployment
+abstract ground support
+Abstract air-to-air combat
+fighter squadron
+Abstract atmospheric system
+Air support for ground forces is a part of many games, but is often peripheral to ground combat. However, the full-fledged rules provided in Low Altitude Operations (see pages 241-249, TW) may make the game too boring for players who prefer action centered on ground operations. The following rules simplify the space mechanics for quick and easy use of aircraft in ground-based games. A radar map is an abstract representation of the airspace surrounding a battlefield, instead of a low-altitude map.
+radar map
+The radar map at the end of the book is a sheet showing the airspace around the play area. The radar map is divided into concentric rings, with each ring representing distance from ground combat. Each ring is further divided into one or more zones, which regulate movement. To use a radar map, first copy it. Radar maps should be placed on a table near the ground battle play area so that units can easily move between maps.
+The central zone corresponds to the ground combat play area and represents the airspace directly above the battlefield, with the "north" indicated on the radar map pointing to one hexside; this must be determined and agreed upon by all players before play begins.
+The center ring represents airspace close to the ground combat area but not readily accessible to ground units. Air units in this area can quickly react to events occurring on the ground battlefield. To make it easier to record the direction of each unit's approach to the center zone, the center ring is divided into six sections by dotted lines, but unlike the middle and outer rings, it is a single game zone.
+The middle ring represents the middle distance from the ground play area. Air units in this ring are far away from the battlefield, but fast units can react to events on the ground. This ring is divided into six zones from A to F.
+The outer ring represents the furthest distance from the ground play area at which air units are considered to be participating in combat. The ring is divided into 12 zones, with numbers 1 to 12 corresponding to the clock face.
+Troop deployment
+A scenario may require units to be placed in specific zones. If the scenario does not specify zones, air units must be placed in the outer ring directly across from each other in the direction that best suits their placement in the ground play area.
+abstract ground support
+initiative
+In abstract ground support rules, air units (including fighter squadrons) use standard rules for initiative and movement orders. During the initiative phase, players decide when and how to move air units at the same time as ground units, since air units are simply part of a player's strength.
+move
+Each region of the radar map represents an abstract, large area. This allows units on the radar map to move between airspaces according to safe thrust values ​​(rather than standard movement rules). Units that currently have a safe thrust of less than 10 can move one zone per turn. Units with a current safety thrust of 10 or higher can move two zones per turn. Players must select a starting altitude when a unit on the radar map enters play. Units moving into the center zone to engage ground units may use available zone movement points to increase or decrease their altitude by 1.
+For example, a light fighter that can move two zones in one turn may use one to move into the center zone and one to lose one altitude.
+Units must move through at least one zone per turn, and each movement must be between adjacent zones (unless in combat; see Air-to-Air Combat Overview, page 19). The center ring is adjacent to all intermediate ring zones. Each zone can have an unlimited number of fighters, and they do not follow the orientation of hexes.
+Units that end their movement in the center zone are considered to be conducting ground attacks against targets in the ground play area.
+Air units leaving the ground play area are placed in the center zone of the radar map. Units that move further out of the outer ring are removed from the game for the remainder of the scenario and cannot rejoin the game.
+Aerospace units using abstract movement do not suffer from random movement. If it could happen and it's not already out of control, it will instead be out of control.
+attack
+Units conducting ground attacks must be assigned a flight line. This is a line of hexes across the ground play area (see Air-to-Ground Attack P.242-247, TW). The first hex of this line must be located at the edge of the playing area that corresponds to the direction in which the unit entered the center zone from the center ring. Air units can pass through the battlefield once and return to the center ring of the radar map at the end of the combat phase, as long as they survive anti-aircraft fire.
+With the consent of all players, at any time during the game, players may leave fighters on the map using the Air Sphere Unit Rules (see page 91, TW) on the Ground Map Sheet.
+Abstract air-to-air combat
+
+Two air units that end their turns in the same area on the radar map can engage in combat if one or both choose to do so. Both pilots perform control rolls. If the control roll is successful, add half the unit's current safe thrust (rounded down) to the die; if the control roll fails, add one-quarter of the unit's current safe thrust (rounded down) to the die.
+The player with the higher modified die roll determines the range of the battle (if neither player succeeds on the control roll, the battle is at range). If fighters have the same modified die result, the fighter with the highest unmodified MoS determines the range. If the modified die results are the same and the unmodified MoS is the same, the battle is fought at medium range.
+If both succeed on the control roll, or neither succeeds, each unit may use wing- and nose-mounted weapons, and hits against opponents are rolled in the nose column of the Atmospheric Hit Table (see page 237, TW).
+If one pilot succeeds and the other fails, the winner goes to the rear of the other unit. This means that the winning unit can move to the back arc of the enemy unit. Units in the rear can use weapons mounted on the wings and nose, and hits to enemy units are determined in the rear column of the airspace hit table (see page 237, TW). Tracked units can only use rear weapons, and must roll on the nose column of the Air Sphere Hit Table to hit an opponent.
+At the end of the turn, players can choose to continue or end the engagement. If both players choose to continue the engagement, their units remain in the same airspace and make control rolls to determine position (as described above). If both players choose to end the engagement, the units are free to move next turn according to standard rules. If one side chooses to continue the engagement and the other wishes to end the engagement, both players make the control roll again, decreasing the chasing unit's target value by 2 and increasing the chased unit's target value by 2; add half or a quarter of that unit's current safe thrust to the die result, based on whether the control roll was a success or failure, as described above. The pilot with the higher modified die roll decides whether to continue the engagement. In the case of a tie, the unit with the higher unmodified MoS decides whether to continue the engagement or not. If the MoS before modification is a tie, the fighter with the current highest safe thrust will be determined (if it is also a tie, the winner will be randomly determined). If both sides fail, the engagement is automatically terminated.
+Movement: If the dogfight continues on the next turn, neither fighter may move from the zone. As mentioned in the movement section, this is an exception to the rule that fighters must move at least one zone each turn.
+Multi-fighter engagement
+Abstract When aerospheric combat involves a large number of fighters, players are encouraged to use the procedure outlined above with the following modifications:
+Assemble all fighters from each side into as many flight formations as possible (see Recommended Fighter Squadron Formation Table, p. 28). When a player decides to move an aerospace unit, they move the entire flight (rather than just a single fighter as described above). For example, if Player A is fielding a Free Rhasalhug Republic Army of 9 fighters, that faction will field 4 fighters per squadron, so Player A will field 3 formations. In other words, two formations of four fighters and one formation of one fighter are formed.
+Combat between fighter formations is a dogfight, using the rules described above.
+All control rolls use the best piloting skill rating of the fighters in each flight, but add 1 point for each two aircraft after the first two. For example, if a commander has a flight skill rating of 3 in a 6-person fighter formation, add up the total of 4 additional aircraft after the first 2 aircraft to get 5 points (1 point for each pair of 2 aircraft).
+All, some, or all fighters in a formation may fire in any attack.
+If the enemy target is a formation of two or more fighters, use fighter squadron rules (see page 25).
+Fighters not participating in a dogfight, but in the same zone, can fire as if at long range. In such an attack, the attack target is randomly determined from among all the fighters (friends and foes alike) participating in the dogfight.
+fighter squadron
+Attack on fighter squadron
+When a unit attacks a fighter squadron, individual fighters take damage, but the attack targets the entire squadron. A fighter in a squadron cannot be targeted for attack; if the attack is successful, the fighter that receives damage is determined randomly. Use all standard fixes.
+If an attack against a fighter squadron is successful, roll 1D6 for each damage value group to determine which fighter is hit. Each group hits a different, randomly determined fighter. If the squadron does not have that many fighters, or if any fighters were destroyed in the current or previous phase, roll again. Excess damage from one damage value group is discarded. A fighter is considered destroyed in that scenario after the last circle of armor is marked.
+The following additional rules apply to attacks against fighter squadrons.
+Search for "Abstract Atmospheric System" in Wiki
+LINE
+share
+Tweet
+Battletech Japanese Rules @ Wiki
+Article menu
+menu
+Top page
+Overview of various rulebooks
+rule level
+rules;
+total warfare
+gameplay
+mech combat
+Examples of unequal moves
+Damage resolution flow
+Part destruction and critical effect
+common misconceptions
+urban warfare
+skidding sideways
+vehicle combat
+infantry combat
+atmospheric combat
+Abstract atmospheric system
+battlefield support
+assets
+air raid
+unit data
+Mech list
+▹Inner sphere (open/close)
+Lightweight
+[] Locust
+[] Stinger
+[] Wasp
+[] Mercury
+[] Commando
+[] Mongoose
+[] Valkyrie
+[] Spider
+[] Urban Mech
+[] panther
+[] Wolfhound
+[] Jenner
+[] Raven
+[]
+Medium weight class
+[] Sentinel
+[] Phoenix Hawk
+[] black jack
+[] Hatchetman
+[] Hunchback
+[] Enforcer
+[] Trebuchet
+[] Centurion
+[] Club
+[] Griffin
+[] Shadow Hawk
+[] Wolverine
+[] Bushwacker
+[]
+heavyweight
+[] Rifleman
+[] Dragon
+[] Lancelot
+[] Crusader
+[] Thunderbolt
+[] Catapult
+[] Exterminator
+[] Axman
+[] Archer
+[] Warhammer
+[] Grasshopper
+[] Guillotine
+[] Cataphract
+[] Marauder
+[] Orion
+[] Black Knight
+[] Flashman
+[]
+Assault class
+[] Awesome
+[] Victor
+[] Zeus
+[] Sag
+[] Battle Master
+[] Longbow
+[] Stalker
+[] Crockett
+[] Cyclops
+[] Highlander
+[] Banshee
+[] Night Star
+[] Atlas
+[] King Crab
+[] Marauder II
+[] Annihilator
+[]
+▹Unit roll (open/close)
+emboucher
+brawler
+juggernaut
+missile boat
+scout
+Skirmisher
+sniper
+striker
+[]
+weapons and equipment
+▹Building the unit (opening/closing)
+battle mech
+regular infantry
+Organization/Scenario
+Building a formation
+formation
+special pilot abilities
+special command abilities
+▹Chaos Campaign (open/close)
+succession war
+Battle of Tukayid
+[] New clan formation type
+Shattered Fortress
+Irkran
+mercenary
+Create a custom campaign
+[] Purpose
+[] option
+[] [] Planetary environment
+[] Special rules
+[] [] Clan Honor
+[] [] Battlefield support
+Map list
+▹Unique rules (opening/closing)
+Map Pack: Alien World
+Map Pack: Battle of Tukayid
+[]
+initiative deck
+▹Suit (opening and closing)
+dragon
+eagle
+fist
+sun wheel
+sword
+[]
+settings
+General worldview
+What is Battletech?
+▹Terms (opening/closing)
+Handbook
+[] BattleMech
+[] Mechwarrior
+[] Mercenary
+[] Clan terminology
+▹Society/Culture/Technology (open/close)
+worldview
+[] governing power
+[] Society and Culture
+[] Technology
+[] Water, food and resources
+[] Interstellar travel
+[] Intra-system navigation
+[]
+▹History (opening/closing)
+Star League (2005-2780)
+[] Interstellar Colonial Era (2005-2397)
+[] Age of War (2398-2570)
+[] Golden Age (2571-2780)
+Succession War (2781-3049)
+
+[] → Story starting point (3025)
+[] Fourth Succession War (3028-3030)
+[] Ronin War (3034-3035)
+[] 3039 War (3039-3040)
+Clan Invasion (3050-3061)
+[] Founding of the Clan (2807-)
+[] Operation Revival (3049-3052)
+[] Battle of Tukayid (3052)
+[] War of Rejection
+[] Operation Bulldog
+[] Great rejection
+Civil War (3062-3067)
+Jihad (3068-3080)
+Dark Age (3081-3150)
+[] HPG Blackout
+Irkran(3151-)
+[]
+organization/person
+▹ Successor nation (open/close)
+draco alliance
+[] Takashi Kurita
+[] Theodore Kurita
+[] Minobu Tetsuhara
+[] Yorinaga Kurita
+free world alliance
+[] Janos Marik
+republic of lyra
+[] Katrina Steiner
+Federation of Suns
+[] Hans Davion
+[] Justin Allard
+Capella Confederation
+[] Romano Liao
+Federal Republic (3028-3067)
+[] Victor Steiner-Davion
+[] Katherine Steiner-Davion
+[]
+▹Terra (open/close)
+comstar
+[] Anastasius Focht
+word of break
+[] Cameron Saint-Jamet
+Sphere Republic
+[] Devlin Stone
+Terran Hegemony
+[] Charles Kincaid
+[]
+▹Mercenary (open/close)
+wolf dragoons
+[] James Wolfe
+[] Natasha Kerensky
+kell hound
+[] Morgan Kell
+Gray Death Corps
+[] Grayson Carlyle
+Independent
+[] The Bounty Hunter
+Other mercenaries
+[]
+▹Other areas (open/close)
+Solaris VII
+[] Gray Norton
+free lasalhug republic
+St Ives Agreement
+[] Kai Allard-Liao
+[]
+▹Clan (open/close)
+Exile SLDF
+[] Alexander Kerensky
+[] Nicholas Kerensky
+[] Jerome Winson
+[] Elizabeth Hazen
+clan wolf
+[] Ulrik Kerensky
+[] Vlad Ward
+wolf empire
+[] Alaric Ward
+[] Anastasia Kerensky
+wandering wolf
+[] Ferran Kell
+clan jade falcon
+[] Martha Pryde
+[] Aidan Pride
+[] Malvina Hazen
+Other clans
+clan ghost bear
+clan smoke jaguar
+clan diamond shark
+clan novacat
+Clan Steel Viper
+[]
+rules;
+Mechwarrior: Destiny
+Others
+total warfare house rules
+Custom Chaos Campaign
+AS conversion
+▹Track (open/close)
+Stand-up Fight
+Capture the Flag
+King of the Hill
+Hold the Line
+Reconnaissance
+[]
+goon format
+Contact corner
+link
+Official website
+edit here
+Article menu 2
+Update history
+Currently being acquired.
+edit here
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Recently updated threads
++Create a new thread
+Popular article ranking
+Mech list
+longbow
+Awesome
+Commando
+Crusader
+Cyclops
+Anastasia Kerensky
+black jack
+dragon
+night star
+See more
+Recently updated pages
+620 days ago
+Battlefield Support: Air Raid
+620 days ago
+menu
+625 days ago
+Chaos Campaign: Mercenary
+634 days ago
+Hotspot: Esteros
+635 days ago
+Hotspot: Mkuranga
+635 days ago
+Hotspot: Toland
+635 days ago
+Mech list
+675 days ago
+weapons and equipment
+689 days ago
+grasshopper
+720 days ago
+Battlefield Support: Assets
+See more
+Overall bulletin board thread ranking
+This is a ranking of bulletin board threads that were accessed the most yesterday. Let's take a look at the trending threads!
+Sanshoku Nue Chat with Vocaloid friends 142 - Hatsune Miku wiki bulletin board wiki
+Regarding threads with personal names - Hatsune Miku wiki bulletin board wiki
+Let's talk about Kakkieeee Vocaloid songs - Hatsune Miku Wiki
+A thread to evaluate today's snacks/snack on a scale of 10 to 10 - Hatsune Miku Wiki Bulletin Board Wiki
+Thread to ask questions and opinions to the administrator - Hatsune Miku wiki bulletin board wiki
+Listening to complaints thread 13 - Hatsune Miku wiki bulletin board wiki
+Orilova NO Main Thread - Orilova NO@Wiki
+Let's make a Polish baller cheaply! - poland bowler wiki
+Please tell me in detail how to edit the wiki and the rules! - GO with Kanji! Question collection @wiki
+Strongest Group - 5th generation prosemunity [unofficial]
+Rising Wiki Ranking
+This is a Wiki ranking that is rapidly increasing. Check out the topics that are currently attracting attention!
+Cat and Dragon Unofficial Wiki/Database
+Fate/Grand Order @wiki [FGO]
+beatmania IIDX SP strategy @ wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Nico Nico MUGENwiki
+Hatsune Miku Wiki Bulletin Board Wiki
+Stogra Summary @Wiki
+Gran Turismo Wiki
+Top 100 game music wiki decided by everyone
+Chidori no Oni Renchan chorus only karaoke database
+See more
+New Wiki ranking
+This is the access ranking of recently created Wikis. Don't just look at it, try adding to it!
+VCRSTORY summary wiki
+Arcadia RPG @ Wiki
+Katsuhoden Japanese Strategy Wiki
+Slime Farm Unofficial Strategy Wiki
+SURGE Town summary wiki
+Cultivator A retired knight and a monster girl's lively development story strategy wiki
+Hatsune Miku Wiki Bulletin Board Wiki
+hyperflip explanation wiki
+Auto Drill: Galaxy @wiki
+Re:Life @Wiki
+See more
+Popular Wiki ranking
+This is a ranking of commonly viewed wikis on atwiki. Let's discover new information!
+Aniota Wiki (tentative)
+Hatsune Miku Wiki
+Game Catalog@Wiki ~From masterpieces to shitty games~
+Stogra Summary @Wiki
+VCRSTORY summary wiki
+Monster Retsuden Oreca Battle 2@wiki
+Wiki dedicated to role logic
+Words you shouldn't search @ Wiki
+Mobile Suit Gundam Battle Operation 2 Strategy Wiki 3rd Season
+Mobile Suit Gundam EXTREME VS.2 INFINITEBOOST wiki
+See more
+Overall page ranking
+This is the ranking of pages that have been accessed the most recently. Let's go see the trending page!
+Big breasted black magician girl cosplay with over 20,000 followers! - Hitopoisan
+PUKEY GODDESS SHOT TRICK - Aniota Wiki (tentative)
+Femme Soeur (PUKEY GODDESS SHOT TRICK) - Aniota Wiki (tentative)
+Gang - VCRSTORY summary wiki
+Participant list - VCRSTORY summary wiki
+Tata Evaluation List - Monster Survival@wiki
+MOZU - Stogra Summary @Wiki
+Foxy Tempest - VCRSTORY summary wiki
+SHENRIR - VCRSTORY summary wiki
+Capella - VCRSTORY summary wiki
+See more
+Go to the top of this Wiki
+List of all pages
+AtWiki TOP
+Terms of use
+Privacy policy
+2019 AtWiki, Inc.

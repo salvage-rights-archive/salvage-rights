@@ -1,0 +1,242 @@
+# English translation (machine translation)
+Source file: pages/btkurgan/btkurgan_clan_mechs_20220401_20261218.xls
+Title: Список клановских мехов (Clan Mech chronology spreadsheet)
+Source URL: http://btkurgan.narod.ru/Download/Clan_Mechs.xls
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (8296 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://btkurgan.narod.ru/Download/Clan_Mechs.xls
+WAYBACK CAPTURE: 20220401134806
+FILE: pages/btkurgan/btkurgan_clan_mechs_20220401_20261218.xls
+TITLE: List of clan mechs (Clan Mech chronology spreadsheet)
+[Sheet: Clan Mechs] rows=226 cols=3
+2823.0 | Shogun SHG-2E | Clans
+ | Hoplite HOP-4B | Clans
+ | Hoplite HOP-4C | Clans
+ | Firefly FFL-4A | Clans
+2824.0 | Annihilator ANH-1A | Clans
+2826.0 | Imp IMP-2E | Clans
+2828.0 | Icestorm | Clan Ice Hellion
+2829.0 | Annihilator C | Clans
+ | Firefly C | Clans
+ | Hoplite C | Clans
+ | Imp C | Clans
+ | Shogun C | Clans
+2830.0 | Clint IIC | Clan Snow Raven
+ | Jenner IIC | Clan Nova Cat
+2831.0 | Corvis | Clan Hell's Horses
+ | Jenner IIC 2 | Clan Nova Cat
+ | Jenner IIC 3 | Clan Nova Cat
+2832.0 | Locust IIC | Clan Mongoose
+ | Mandrill | Clan Fire Mandrill
+2833.0 | Fire Scorpion | Clan Goliath Scorpion
+ | Commando IIC | Clan Goliath Scorpion
+2834.0 | Rifleman IIC | Clans
+ | Rifleman IIC 2 | Clans
+2835.0 | Howler | Clan Jade Falcon
+2836.0 | Warhammer IIC | Clans
+2837.0 | Marauder IIC | Clans
+2838.0 | Shadow Hawk IIC | Clans
+ | Griffin IIC | Clans
+2840.0 | Griffin IIC 2 | Clan Nova Cat
+ | Shadow Hawk IIC 2 | Clan Ghost Bear
+ | Warhammer IIC 2 | Clan Smoke Jaguar
+2841.0 | Glass Spider | Clans
+ | Incubus | Clans
+ | Incubus 2 | Clans
+ | Incubus 3 | Clans
+2842.0 | Hunchback IIC | Clans
+2843.0 | Thunder Stallion | Clan Hell's Horses
+ | Thunder Stallion 2 | Clan Hell's Horses
+ | Stone Rhino | Clans
+2844.0 | Great Wyrm | Clan Mongoose
+ | Matador | Clan Steel Viper
+2845.0 | Horned Owl | Clans
+ | Orion IIC | Clan Wolf
+2846.0 | Horned Owl 2 | Clan Smoke Jaguar
+ | Glass Spider 2 | Clan Wolf
+2850.0 | Wyvern IIC | Clans
+2851.0 | Bane | Clan Jade Falcon
+ | Bane 2 | Clan Jade Falcon
+ | Bane 3 | Clan Jade Falcon
+2852.0 | Supernova | Clan Nova Cat
+2855.0 | Phoenix Hawk IIC | Clan Steel Viper
+ | Phoenix Hawk IIC 2 | Clan Steel Viper
+2856.0 | Conjurer | Clans
+2858.0 | Urbanmech IIC | Clan Coyote
+2860.0 | Highlander IIC | Clans
+2868.0 | Locust IIC 2 | Clan Smoke Jaguar
+ | Locust IIC 3 | Clan Smoke Jaguar
+2869.0 | Mad Dog Prime, A, B, C | Clan Coyote
+2870.0 | Hellbringer Prime, A, B | Clan Jade Falcon
+2871.0 | Fire Moth Prime, A, B, C, D | Clan Ice Hellion
+2872.0 | Gargoyle Prime, A, B, C | Clan Wolf
+ | Kit Fox Prime, A, B, C, D | Clan Sea Fox
+2873.0 | Summoner Prime, A, B, C, D, M | Clan Jade Falcon
+ | Mist Lynx Prime, A, B, C, D | Clan Smoke Jaguar
+ | Adder Prime, A, B, C, D | Clan Star Adder
+2875.0 | Nova Prime, A, B, C, D | Clan Nova Cat
+ | Timber Wolf Prime, A, B, C, D | Clan Wolf
+ | Ice Ferret Prime, A, B, C, D | Clan Ice Hellion
+2876.0 | Warhawk Prime, A, B, C | Clans
+ | Viper Prime, A, B, C, D | Clan Steel Viper
+2877.0 | Stooping Hawk Prime, A, B, C | Clan Blood Spirit
+ | Stormcrow Prime, A, B, C, D | Clan Hell's Horses
+2880.0 | Executioner Prime, A, B, C, D | Clan Ghost Bear
+2882.0 | Dire Wolf Prime, A, B | Clans
+2889.0 | Guillotine IIC | Clans
+2900.0 | Blood Kite | Clan Blood Spirit
+2902.0 | Naga Prime, A, B, C, D | Clan Wolf
+2910.0 | Crossbow Prime, A, B | Clan Steel Viper
+2912.0 | Battle Cobra Prime, A, B | Clan Steel Viper
+2940.0 | Bowman | Clan Hell's Horses
+ | Bowman 2 | Clan Hell's Horses
+2950.0 | Grizzly | Clan Ghost Bear
+2996.0 | Vapor Eagle | Clans
+ | Vapor Eagle 2 | Clans
+3025.0 | Piranha | Clan Diamond Shark
+3032.0 | Kingfisher Prime, A, B, C, D | Clans
+3040.0 | Kodiak | Clan Ghost Bear
+3042.0 | Thresher | Clan Diamond Shark
+3044.0 | Linebacker Prime, A, B, C, D, | Clan Wolf
+3045.0 | Grendel Prime, A, B, C, D | Clan Diamond Shark
+3046.0 | Phantom Prime, A, B, C, D | Clan Wolf
+3048.0 | Pouncer Prime, A, B, C, D | Clan Wolf
+3050.0 | Dire Wolf S | Clans
+ | Timber Wolf S | Clans
+ | Nova S | Clans
+ | Kit Fox S | Clans
+3051.0 | Wolfhound IIC | Clan Wolf
+
+| Turkina Prime, A, B, C, D | Clan Jade Falcon
+ | Night Gyr Prime, A, B, C, D | Clan Jade Falcon
+ | Black Lanner Prime, A, B, C, D | Clan Jade Falcon
+ | Fire Falcon Prime, A ,B ,C ,D | Clan Jade Falcon
+ | Cauldron-Born Prime, A, B, C, D | Clan Smoke Jaguar
+ | Hankyu Prime, A, B, C | Clan Smoke Jaguar
+ | Shadow Cat Prime, A, B | Clan Nova Cat
+ | Huntsman Prime, A, B, C | Clan Nova Cat
+3052.0 | Timber Wolf Pryde | Clan Jade Falcon
+3053.0 | Black Python | Clan Steel Viper
+ | Black Python 2 | Clan Steel Viper
+3055.0 | Snow Fox | Clan Ice Hellion
+ | Snow Fox 2 | Clan Ice Hellion
+ | Hankyu D | Clan Smoke Jaguar
+3058.0 | Cougar Prime, A, B, C, D | Clan Jade Falcon
+ | Canis | Clan Coyote
+ | Hellfire | Clan Star Adder
+ | Night Gyr with Laser Heat Sinks | Clan Jade Falcon
+3059.0 | Stalking Spider | Clan Cloud Cobra
+ | Stalking Spider 2 | Clan Cloud Cobra
+ | Ursus | Clan Ghost Bear
+ | Hellion Prime, A, B | Clan Ice Hellion
+ | Predator | Clan Fire Mandrill
+ | Hellfire 2 | Clan Star Adder
+ | Pack Hunter | Clan Wolf in Exile
+ | Arctic Wolf | Clan Wolf in Exile
+ | Arctic Wolf 2 | Clan Wolf in Exile
+ | Nova Cat Prime, A, B, C, D | Clan Nova Cat
+ | Mist Lynx P | Clan Smoke Jaguar
+3060.0 | Ha Otoko | Clan Diamond Shark
+ | Marauder IIC 2 | Clan Star Adder
+ | Blood Asp Prime, A, B, C, D | Clan Star Adder
+ | Shadow Hawk IIC 3 | Clan Nova Cat + Clan Diamond Shark
+ | Griffin IIC 3 | Clan Nova Cat + Clan Diamond Shark
+ | Warhammer IIC 3 | Clan Diamond Shark
+ | Fire Scorpion 2 | Clan Goliath Scorpion
+ | Linebacker H | Clan Wolf
+ | Pouncer H | Clan Wolf
+ | Cougar H | Clan Jade Falcon
+ | Turkina H | Clan Jade Falcon
+ | Night Gyr H | Clan Jade Falcon
+ | Black Lanner H | Clan Jade Falcon
+ | Fire Falcon H | Clan Jade Falcon
+ | Cauldron-Born H | Clans
+ | Hankyu H | Clans
+ | Crossbow H | Clan Steel Viper
+ | Battle Cobra H | Clan Steel Viper
+ | Shadow Cat H | Clan Nova Cat
+ | Huntsman H | Clan Nova Cat
+ | Grendel H | Clan Diamond Shark
+ | Adder H | Clan Star Adder
+ | Executioner H | Clan Ghost Bear
+ | Dire Wolf H | Clans
+ | Fire Moth H | Clan Ice Hellion
+ | Gargoyle H | Clan Wolf
+ | Hellbringer H | Clan Jade Falcon
+ | Ice Ferret H | Clan Ice Hellion
+ | Kingfisher H | Clans
+ | Kit Fox H | Clans
+ | Mad Dog H | Clan Coyote
+ | Mist Lynx H | Clans
+ | Nova H | Clan Nova Cat
+ | Stormcrow H | Clan Hell's Horses
+ | Summoner H | Clan Jade Falcon
+ | Timber Wolf H | Clan Wolf
+ | Viper H | Clan Steel Viper
+ | Warhawk H | Clans
+3061.0 | Arcas | Clan Ghost Bear
+ | Arcas 2 | Clan Ghost Bear
+ | Burrock | Clan Star Adder
+ | Savage Coyote Prime, A, B, C | Clan Coyote
+ | Blood Asp E | Clan Star Adder
+ | Stooping Hawk D | Clan Blood Spirit
+ | Nova Cat E | Clan Nova Cat
+ | Turkina D | Clan Jade Falcon
+ | Night Gyr E | Clan Jade Falcon
+ | Black Lanner E | Clan Jade Falcon
+ | Fire Falcon E | Clan Jade Falcon
+ | Crossbow C | Clan Steel Viper
+ | Battle Cobra C | Clan Steel Viper
+ | Shadow Cat C | Clan Nova Cat
+ | Huntsman D | Clan Nova Cat
+ | Pouncer E | Clan Wolf
+ | Phantom E | Clan Wolf
+ | Grendel E | Clan Diamond Shark
+ | Adder E | Clan Star Adder
+ | Executioner E | Clan Ghost Bear
+ | Dire Wolf C | Clans
+ | Fire Moth E | Clan Ice Hellion
+ | Gargoyle D | Clan Wolf
+ | Hellbringer C | Clan Jade Falcon
+ | Ice Ferret E | Clan Ice Hellion
+ | Kingfisher E | Clans
+ | Kit Fox E | Clans
+ | Mad Dog D | Clan Coyote
+ | Mist Lynx E | Clans
+ | Nova E | Clan Nova Cat
+ | Stormcrow E | Clan Hell's Horses
+ | Summoner E | Clan Jade Falcon
+ | Timber Wolf E | Clan Wolf
+ | Viper E | Clan Steel Viper
+ | Warhawk D | Clans
+ | Marauder IIC 3 | Clan Star Adder
+ | Shadow Hawk IIC 4 | Clan Nova Cat + Clan Diamond Shark
+ | Griffin IIC 4 | Clan Nova Cat + Clan Diamond Shark
+ | Warhammer IIC 4 | Clan Diamond Shark
+3062.0 | Scylla | Clan Steel Viper
+ | Mad Cat Mk II | Clan Diamond Shark
+
+| Rifleman IIC 3 | Clan Cloud Cobra
+ | Rifleman IIC 4 | Clan Star Adder
+ | Linebacker E | Clan Wolf
+ | Cougar E | Clan Jade Falcon
+ | Stooping Hawk E | Clan Blood Spirit
+ | Phantom H | Clan Wolf
+3063.0 | Spirit | Clan Jade Falcon
+ | Lobo | Clan Wolf
+3064.0 | Locust IIC 4 | Clan Jade Falcon
+ | BattleMaster BLR-4S | Clan Jade Falcon
+ | Rifleman RFL-5D | Clan Jade Falcon
+3065.0 | Pinion | Clan Jade Falcon
+ | Pinion 2 | Clan Jade Falcon
+ | Crimson Langur Prime, A, B, C | Clan Fire Mandrill + Clan Blood Spirit
+3066.0 | Rabid Coyote | Clan Coyote
+ | Solitaire | Clan Diamond Shark
+ | Locust IIC 5 | Clan Wolf
+ | Phoenix Hawk IIC 3 | Clan Diamond Shark
+ | Phoenix Hawk IIC 4 | Clan Diamond Shark
+3067.0 | Blood Kite 2 | Clan Blood Spirit
+ | Hellion C | Clan Ice Hellion

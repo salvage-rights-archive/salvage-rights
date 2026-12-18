@@ -1,0 +1,195 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7332_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Swordsman
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7332
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (8044 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7332
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7332_20261218.html
+TITLE: Battletech Library Conference • View topic - Swordsman
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Swordsman
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 7
+• Page 1 of 1
+Reply with a quote
+Swordsman
+Strange_novice » Sep 16, 2022, 11:53 am
+“There were two of them, and in battle they pestered me. They stuck the Nazgul blade... where they got it...”
+And again the advanced development department of Strange Industries is with you! Today we will present to you the concept of a new lightweight fighting vehicle. We decided to remind the world about the unfairly forgotten technology of a vibrosword for combat robots! We present to your attention a lightweight car for dashing races, capable of cutting through the back of most existing cars, except for the most protected ones. So, welcome!
+The Swordsman is a 35-ton humanoid light combat 'Mech built on an endosteal chassis. The design uses a lightweight gyroscope and an ultra-light engine. Movement formula 7/11/7. These weight-saving elements allowed us to allocate enough free space and weight to install a large vibroblade in the right hand of the combat vehicle. Tremble, I'm hitting you in the ass, now most of the backs of enemy combat vehicles are under threat because not every back can survive 14 points of damage in one location for one successful hit. The weapons of our combat vehicle are represented by two small pulsating and three regular medium lasers. So when operating at point-blank range, you can throw enough punches that the enemy will have to pass a pilot test. At the same time, the target’s back armor can be softened a little before the signature blow. Ten double coolers allow you to run up, shoot from all weapons, slash, and at the same time overheating will still not affect the speed of movement. When attacking from a jump, you will have to keep an eye on the heat. 7 tons of standard armor are responsible for protection. The central torso and legs will withstand a hit from a Gauss rifle, the torso and arms will withstand a hit from an intra-sphere PII once. Traditionally, the back is poorly protected. The jump engines of our combat vehicle are distributed between the legs and torso. On the one hand, this constrains the fur when operating knee-deep in water, on the other, it protects the fragile leg actuators from critical damage. All of the “swordsman’s” weapons are scattered between his torso, which leaves his hands free to carry out physical attacks. The right side also houses the tenth double cooler, which did not fit into the engine, and one medium laser is installed in the head location. As you can see, despite its fragility, the car turned out to be relatively durable and quite fast. One way or another, our mech is capable of creating quite a threat in close combat, and its impressive speed and maneuverability allow it to attack the enemy from the most advantageous angle. Buy our furs and stay with us!
+Swordsman SWD-01M
+Base Tech Level: Experimental (IS)
+Level Era
+Experimental 3070-3090
+Advanced 3091+
+Standard -
+Tech Rating: E/X-X-E-D
+Weight: 35 tons
+BV: 986
+Cost: 7,118,910 C-bills
+Movement: 7/11/7
+Engine: 245 XL
+Double Heat Sinks: 10 [20]
+Gyro: XL Gyro
+Internal: 58 (Endo-Steel)
+Armor: 112/119
+Internal Armor
+Head 3 8
+Center Torso 11 15
+Center Torso (rear) 5
+Right Torso 8 12
+Right Torso (rear) 3
+Left Torso 8 12
+Left Torso (rear) 3
+Right Arm 6 12
+Left Arm 6 12
+Right Leg 8 15
+Left Leg 8 15
+Weapons Loc Heat
+Small Pulse Laser LT 2
+Small Pulse Laser RT 2
+Medium Laser HD 3
+
+Medium Laser RT 3
+Medium Laser LT 3
+Equipment Location
+Vibroblade (Large) RA
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » Sep 16, 2022 12:17 pm
+And if you put triple-strength myomers minus the cold tanks? So that after the alpha and poking your back with a vibroblade in the ass, you can successfully hit the slippers at maximum speed.
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strange_novice » Sep 16, 2022, 3:44 pm
+With this weight, a kick under the TSM turns out to be as strong as a blow with a vibrosword. And at the same time there is no +1 penalty for shooting. And there is no need to fuss with heating. And not every back can survive 14 damage. Those. This is not about kicking off legs, but about removing torsos. And the speed seems to be enough. And you can jump.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » Sep 16, 2022 4:09 pm
+I forgot, but is it possible to kick the torso?
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strange_novice » Sep 16, 2022, 5:27 pm
+No, you cannot torso kick unless the opponent is lying down or one level below you. Just punch and stuff. . The legs are usually strong and the back is thin. This is what we are counting on.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+DELmar » 16 Sep 2022, 17:57
+Strange_novice
+Well, I just suggested adding a little madness to the configuration)). By the way, does TCM give a bonus to military weapons? For physical attacks with limbs it gives +2 damage, sort of.
+“And we will build our own humanity, without vices and political prostitutes!” A. Kerensky (C)
+DELmar
+Academician
+Messages: 3645
+Registered: 07 Aug 2009, 23:22
+From: Bryansk
+Thanked (a): 2741 times.
+Thanked: 855 times.
+Return to top
+Reply with a quote
+Strange_novice » Sep 16, 2022, 8:45 pm
+FCM doubles damage from physatacks, but an enabled vibroblade does not receive the bonus from heated myomeres. This is where it turns out that we inflict severe damage to the enemy’s back and at the same time do not lose accuracy for conventional weapons.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 7
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

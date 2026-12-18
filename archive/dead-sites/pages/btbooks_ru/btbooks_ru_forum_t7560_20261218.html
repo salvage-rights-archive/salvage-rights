@@ -1,0 +1,764 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru" xml:lang="ru">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="content-language" content="ru" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Конференция Библиотеки Battletech &bull; Просмотр темы - LHY-2X Leshy</title>
+
+
+
+<!--
+	phpBB style name: prosilver
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:
+-->
+
+<script type="text/javascript">
+// <![CDATA[
+	var jump_page = 'Введите номер страницы, на которую хотите перейти:';
+	var on_page = '1';
+	var per_page = '';
+	var base_url = '';
+	var style_cookie = 'phpBBstyle';
+	var style_cookie_settings = '; path=/; domain=forums.btbooks.ru';
+	var onload_functions = new Array();
+	var onunload_functions = new Array();
+
+	
+
+	/**
+	* Find a member
+	*/
+	function find_username(url)
+	{
+		popup(url, 760, 570, '_usersearch');
+		return false;
+	}
+
+	/**
+	* New function for handling multiple calls to window.onload and window.unload by pentapenguin
+	*/
+	window.onload = function()
+	{
+		for (var i = 0; i < onload_functions.length; i++)
+		{
+			eval(onload_functions[i]);
+		}
+	};
+
+	window.onunload = function()
+	{
+		for (var i = 0; i < onunload_functions.length; i++)
+		{
+			eval(onunload_functions[i]);
+		}
+	};
+
+// ]]>
+</script>
+<script type="text/javascript" src="./styles/prosilver/template/styleswitcher.js"></script>
+<script type="text/javascript" src="./styles/prosilver/template/forum_fn.js"></script>
+
+<link href="./styles/prosilver/theme/print.css" rel="stylesheet" type="text/css" media="print" title="printonly" />
+<link href="./style.php?id=1&amp;lang=ru&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" rel="stylesheet" type="text/css" media="screen, projection" />
+
+<link href="./styles/prosilver/theme/normal.css" rel="stylesheet" type="text/css" title="A" />
+<link href="./styles/prosilver/theme/medium.css" rel="alternate stylesheet" type="text/css" title="A+" />
+<link href="./styles/prosilver/theme/large.css" rel="alternate stylesheet" type="text/css" title="A++" />
+
+<script type="text/javascript">
+
+	function countAdClick(id)
+	{
+	   loadXMLDoc('./ads/click.php?a=' + id);
+	}
+
+	function countAdView(id)
+	{
+	   loadXMLDoc('./ads/view.php?a=' + id);
+	}
+
+	function loadXMLDoc(url) {
+	   req = false;
+	   if(window.XMLHttpRequest) {
+	      try {
+	         req = new XMLHttpRequest();
+	      } catch(e) {
+	         req = false;
+	      }
+	   } else if(window.ActiveXObject) {
+	      try {
+	         req = new ActiveXObject("Msxml2.XMLHTTP");
+	      } catch(e) {
+	         try {
+	            req = new ActiveXObject("Microsoft.XMLHTTP");
+	         } catch(e) {
+	            req = false;
+	         }
+	      }
+	   }
+	   if(req) {
+	      req.open("GET", url, true);
+	      req.send(null);
+	   }
+	}
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+	var reimg_swapPortrait = true;
+	var reimg_loadingImg = "./images/spacer.gif";
+	var reimg_loadingStyle = "width: 16px; height: 16px; background: url(./styles/prosilver/imageset/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+	
+	var reimg_autoLink = true;
+	
+	var reimg_zoomImg = "./images/spacer.gif";
+	var reimg_zoomStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+	
+	var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+	var reimg_zoomTarget = "_litebox";
+	var reimg_ajax_url = "http://forums.btbooks.ru/reimg/reimg_ajax.php";
+
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+<script type="text/javascript" src="./reimg/reimg.js"></script>
+
+	
+<style type="text/css" media="screen, projection">
+<!--
+	
+	#topicreview .reimg-zoom { display: none; }
+	
+-->
+</style>
+	
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Light box for resized images
+	*/
+	
+	var litebox_alt = "Zoom out";
+		
+	var litebox_zoomImg = reimg_zoomImg;
+	var litebox_zoomStyle = reimg_zoomStyle;
+	var litebox_zoomHover = reimg_zoomHover;
+	var litebox_zoomAlt = reimg_zoomAlt;
+			
+	var litebox_style = "cursor: pointer;"
+		
+	var litebox_closeImg = "./images/spacer.gif";
+	var litebox_closeStyle = "width: 20px; height: 20px; background: url(./styles/prosilver/imageset/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var litebox_closeHover = reimg_zoomHover;
+	var litebox_closeAlt = "Zoom out";
+		
+	var litebox_rtl = false;
+	
+// ]]>
+</script>
+
+	
+<script type="text/javascript" src="./reimg/litebox.js"></script>
+	
+<script type="text/javascript">
+// <![CDATA[
+	reimg_loading('./styles/prosilver/imageset/icon_reimg_loading.gif');
+// ]]>
+</script>
+
+<link rel="shortcut icon" href="http://www.btbooks.ru/favicon.ico" />
+</head>
+
+<body id="phpbb" class="section-viewtopic ltr">
+
+<div id="wrap">
+	<a id="top" name="top" accesskey="t"></a>
+	<div id="page-header">
+		<center>
+<p><a href="http://www.btbooks.ru"><img alt="Библиотека Battletech" width="719" height="120" src="http://forums.btbooks.ru/images/stories/headers/header2.jpg" /></a></p>
+</center>
+		<div class="headerbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<div id="site-description">
+				<a href="./index.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Список форумов" id="logo"><img src="./styles/prosilver/imageset/site_logo.gif" width="336" height="47" alt="" title="" /></a>
+				<h1>Конференция Библиотеки Battletech</h1>
+				<p>forums.btbooks.ru</p>
+				<p class="skiplink"><a href="#start_here">Пропустить</a></p>
+			</div>
+
+		
+			<div id="search-box">
+				<form action="./search.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" method="get" id="search">
+				<fieldset>
+					<input name="keywords" id="keywords" type="text" maxlength="128" title="Ключевые слова" class="inputbox search" value="Поиск…" onclick="if(this.value=='Поиск…')this.value='';" onblur="if(this.value=='')this.value='Поиск…';" />
+					<input class="button2" value="Поиск" type="submit" /><br />
+					<a href="./search.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Параметры расширенного поиска">Расширенный поиск</a> <input type="hidden" name="sid" value="d0cf94dcb9ccdcaf5d69926dbc3015d3" />
+
+				</fieldset>
+				</form>
+			</div>
+		
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+		<div class="navbar">
+			<div class="inner"><span class="corners-top"><span></span></span>
+
+			<ul class="linklist navlinks">
+				<li class="icon-home"><a href="./index.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" accesskey="h">Список форумов</a>  <strong>&#8249;</strong> <a href="./viewforum.php?f=26&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Общий форум</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=18&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Бешеные кубики</a> <strong>&#8249;</strong> <a href="./viewforum.php?f=44&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Ангар кастомов</a></li>
+
+				<li class="rightside"><a href="#" onclick="fontsizeup(); return false;" onkeypress="return fontsizeup(event);" class="fontsize" title="Изменить размер шрифта">Изменить размер шрифта</a></li>
+
+				<li class="rightside"><a href="./viewtopic.php?f=44&amp;t=7560&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3&amp;view=print" title="Версия для печати" accesskey="p" class="print">Версия для печати</a></li>
+			</ul>
+
+			
+
+			<ul class="linklist rightside">
+				<li class="icon-faq"><a href="./faq.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Часто задаваемые вопросы">FAQ</a></li>
+				<li class="icon-medal"><a href="./medals.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Просмотр медалей">Всего наград</a></li><li class="icon-register"><a href="./ucp.php?mode=register&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Регистрация</a></li>
+					<li class="icon-logout"><a href="./ucp.php?mode=login&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Вход" accesskey="x">Вход</a></li>
+				
+			</ul>
+
+			<span class="corners-bottom"><span></span></span></div>
+		</div>
+
+	</div>
+
+
+	
+	<a name="start_here"></a>
+	<div id="page-body">
+		
+<h2><a href="./viewtopic.php?f=44&amp;t=7560&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">LHY-2X Leshy</a></h2>
+<!-- NOTE: remove the style="display: none" when you want to have the forum description on the topic body --><div style="display: none !important;">Скучно играть каноническими конфигурациями? Пропадает талант конструктора? Специально для вас место для тестов!<br /></div>
+	<p>
+			<strong>Модератор:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=20&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #FF9900;" class="username-coloured">Siberian-troll</a>
+	</p>
+
+<div class="topic-actions">
+
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7560&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="search-box">
+			<form method="get" id="topic-search" action="./search.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">
+			<fieldset>
+				<input class="inputbox search tiny"  type="text" name="keywords" id="search_keywords" size="20" value="Поиск в теме…" onclick="if(this.value=='Поиск в теме…')this.value='';" onblur="if(this.value=='')this.value='Поиск в теме…';" />
+				<input class="button2" type="submit" value="Поиск" />
+				<input type="hidden" name="t" value="7560" />
+<input type="hidden" name="sf" value="msgonly" />
+<input type="hidden" name="sid" value="d0cf94dcb9ccdcaf5d69926dbc3015d3" />
+
+			</fieldset>
+			</form>
+		</div>
+	
+		<div class="pagination">
+			Сообщений: 6
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+
+</div>
+<div class="clear"></div>
+
+
+	<div id="p173648" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=173648&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 class="first"><a href="#p173648">LHY-2X Leshy</a></h3>
+			<p class="author"><a href="./viewtopic.php?p=173648&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3#p173648"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 08 мар 2025, 00:25 </p>
+
+			
+
+			<div class="content"><span style="font-style: italic">Вдохновившись картинкою из <a href="https://vk.com/wall-50539235_4820" class="postlink" rel="nofollow" onclick="this.target='_blank';">вконтакта</a>...</span><br /><br /><div style="text-align: center;"><img src="https://sun9-17.userapi.com/s/v1/ig2/Pi8rOOYN0c-wRloH1KbzObJTiDAnVJACbSeBymm97Qoeztneeqa2xtHbAhNXH3af3sI97UoffUhAbR8549QmOjYw.jpg?quality=95&amp;as=32x25,48x37,72x56,108x84,160x124,240x187,360x280,480x373,540x420,640x498,720x560,1080x840,1152x896&amp;from=bu&amp;u=5B5iRnVqUkgfbn0U7vFnS9A5guQJwv0Ifkmrx6_GY4I&amp;cs=807x628" alt="Изображение" class="reimg" onload="reimg(this);" onerror="reimg(this);" /></div><br /><br /><span style="font-weight: bold">LHY-2X Leshy</span> <br /><br /><span style="font-weight: bold">Chassis</span>: Earthwerks LHY Standard<br /><span style="font-weight: bold">Power Plant</span>: Vlar 300 Fusion Engine<br /><span style="font-weight: bold">Walking Speed</span>: 54,0 km/h (64,8 km/h)<br /><span style="font-weight: bold">Maximum Speed</span>: 86,4 km/h (97,2 km/h)<br /><span style="font-weight: bold">Jump Jets</span>: None<br /><span style="font-weight: bold">Jump Capacity</span>: 0 meters<br /><span style="font-weight: bold">Armor</span>: Riese 300 Standard Armor<br /><span style="font-weight: bold">Armament</span>:<br />8 Ceres Arms Medium Lasers<br />2 Sian/Ceres Lynx SRM-2s<br /><span style="font-weight: bold">Manufacturer</span>: Earthwerks, Ltd.<br /><span style="font-weight: bold">Primary Factory</span>: Grand Base<br /><span style="font-weight: bold">Communications System</span>: Datacom 50<br /><span style="font-weight: bold">Targeting and Tracking System</span>: Salamander System CommPhase Unit<br /><br /><span style="font-weight: bold">ОБЗОР</span>:<br />После успешного принятия &quot;катафракта&quot; на вооружение ВСКК конструкторское бюро<br />&quot;Эрсверкс лимитед&quot; не остановилось на достигнутом, а в инициативном порядке<br />начало разработку проекта быстроходного тяжёлого меха -- застрельщика. Первые<br />три прототипа были собраны и приступили к полигонным испытаниям в 10-х числах<br />сентября 3028-го года, всего за неделю до того как в системе Тихонова появился<br />дэвионовский флот вторжения. Их пилоты-испытатели немедля примкнули ко 2-му<br />полку фузилёров Арианы, обороняющему Караганду; в последовавших затем боях два<br />прототипа из трёх были уничтожены, а последний оставшийся покинул планету<br />вместе с отступающими фузилёрами и был затем потерян в ходе неудачной<br />контратаки фузилёров на Алготе. Однако же, эвакуирующиеся с Тихонова инженеры и<br />менеджеры &quot;Эрсверкс&quot; вывезли документацию проекта на Гранд-Бэйз, где попытались<br />перезапустить производство с использованием захваченной у Дэвионов технологии<br />миомера утроенной силы.<br /><br /><span style="font-weight: bold">ВОЗМОЖНОСТИ</span>:<br />По четыре средних лазера в правой и левой руке составляют основное вооружение<br />&quot;лешего&quot;; его дополняют две 2-трубные установки ракет малой дальности на<br />плечах, питаемые от общего магазина, который расположен позади кабины пилота.<br />Первоначальный проект предусматривал размещение его ниже -- в центральной<br />секции торса, но весь отряд испытателей, возглавляемый капитаном Бо Хуйцинем,<br />настоял на такой переделке, указывая, что вероятность попадания в область<br />кабины много ниже, чем в торс, поэтому несмотря на кажущуся опасность такого<br />соседства, фактическая живучесть меха от этого увеличится. Так как миомеры<br />утроенной силы были наиболее эффективны при умеренном перегреве, охлаждающий<br />контур второй модели был редуцирован, за счёт чего дополнительно усилено<br />бронирование меха.<br /><br /><span style="font-weight: bold">ИСТОРИЯ ПРИМЕНЕНИЯ</span>:<br />Из-за последовавшего в октябре нападения андуриенцев на Гранд-Бэйз работы по<br />прототипу второй модели затянулись до конца января следующего года, когда<br />административный комплекс &quot;Эрсверкс&quot; был уже захвачен андуриенцами, и бои<br />переместились на территорию промзоны. Старший пилот-испытатель Бо Хуйцинь<br />возглавил атаку остатков охранного отряда корпорации против сводной роты 6-х<br />андуриенских защитников, чтобы выиграть время для эвакуации заводского<br />оборудования и персонала; в этом бою два &quot;леших&quot; были потеряны, но два других<br />оказались единственными капелланскими мехами, сумевшими прорваться к своим и<br />догнать отступающую колонну воинского дома Фудзита.<br /><br /><span style="font-weight: bold">РАЗВЁРТЫВАНИЕ</span>:<br />Так как значительная часть технической документации была уничтожена при захвате<br />административного комплекса &quot;Эрсверкс&quot; андуриенцами 22 января 3031 года,<br />компания заморозила дальнейшие работы по проекту на неопределённый срок, плавно<br />ставший бессрочным. В конце 3032-го года два уцелевших прототипа второй модели<br />были переданы полку Рейнджеров Кинкэйда, восстанавливающему силы после<br />успешного отвоевания Дрозана и в его составе участвовали в дальнейшем<br />контрнаступлении ВСКК на Рипалсе и Ринауне. Оба пережили эту войну; в<br />дальнейшем один был угнан своим дезертировавшим мехвоином, второй же оставался<br />в строю до войны Синь-Шэнь, когда был потерян в сражении за Тантару с войсками<br />Сент-Ивского Пакта.<br /><br /><span style="font-weight: bold">ВАРИАНТЫ</span>:<br />Первая модель &quot;лешего&quot; несла всего семь тонн брони, что оказалась совершенно<br />недостаточно для меха, ориентированного на ближний бой. Вместе с тем, она<br />обладала более эффективным охлаждающим контуром, позволяющим задействовать<br />одновременно до семи средних лазеров из восьми без перегрева.<br /><br /><span style="font-weight: bold">ИЗВЕСТНЫЕ МЕХВОИНЫ</span>:<br /><span style="font-weight: bold">капитан БО ХУЙЦИНЬ</span> прослужил двадцать два года в полкку Нарушителей Керра из<br />Тихоновского резерва ВСКК и вышел в отставку в январе 3028-го, рассчитывая<br />найти тёплое место во главе отряда испытателей &quot;Эрсверкс лимитед&quot;. Четвёртая<br />война за наследство разбила эту надежду вдребезги. Капитан не успел<br />присоединиться к полевым испытаниям первой группы прототипов &quot;лешего&quot; на<br />полигоне под Карагандой, и вместо этого оказался в эвакуации на Гранд-Бэйз, где<br />вместе с инженерами конструкторского бюро продолжил работу над этим проектом.<br />Иронично, но погиб он от детонации боеукладки, подорванной заброневым<br />повреждением при попадании шальной ракеты в голову его меха<br /><span style="font-weight: bold">субкоммандер ВАСИЛИСА КОТОВА</span>, известная под прозвищем Кот Вася среди<br />сослуживцев, начала свою карьеру как пилот &quot;ханчбэка&quot;-4П и прославилась в полку<br />Кинкэйда как специалист по стрельбе средними лазерами. Поэтому выдать её<br />&quot;лешего&quot; взамен потерянного в боях за Рипалс в 3030-м &quot;ханчбэка&quot; было вполне<br />резонным шагом полкового командования. Но вскоре после войны она попала под<br />подозрение в неблагонадёжности и была вынуждена покинуть Конфедерацию и<br />податься в наёмники, угнав бэттлмех <br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Leshy LHY-2X<br /><br />Mass: 60 tons<br />Tech Base: Inner Sphere<br />Chassis Config: Biped<br />Rules Level: Tournament Legal<br />Era: Clan Invasion<br />Tech Rating/Era Availability: E/X-X-E-D<br />Production Year: 3031<br />Dry Cost: 6 364 800 C-Bills<br />Total Cost: 6 391 800 C-Bills<br />Battle Value: 1 473<br /><br />Chassis: Earthwerks LHY Standard<br />Power Plant: Vlar 300 Fusion Engine<br />Walking Speed: 54,0 km/h (64,8 km/h)<br />Maximum Speed: 86,4 km/h (97,2 km/h)<br />Jump Jets: None<br />&nbsp; &nbsp; Jump Capacity: 0 meters<br />Armor: Riese 300 Standard Armor<br />Armament:<br />&nbsp; &nbsp; 8 Ceres Arms&nbsp; Medium Lasers<br />&nbsp; &nbsp; 2 Sian/Ceres Lynx SRM-2s<br />Manufacturer: Earthwerks, Ltd.<br />&nbsp; &nbsp; Primary Factory: Grand Base<br />Communications System: Datacom 50<br />Targeting and Tracking System: Salamander System CommPhase Unit<br /><br /><br />================================================================================<br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Type&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Rating&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Mass&nbsp; <br />--------------------------------------------------------------------------------<br />Internal Structure: Standard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 99 points&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6,00<br />Engine:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Fusion Engine&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 300&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 19,00<br />&nbsp; &nbsp; Walking MP: 5 (6)<br />&nbsp; &nbsp; Running MP: 8 (9)<br />&nbsp; &nbsp; Jumping MP: 0 <br />Heat Sinks:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Single Heat Sink&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;17&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7,00<br />&nbsp; &nbsp; Heat Sink Locations: 1 CT, 2 LT, 2 RT<br />Gyro:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Standard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3,00<br />Cockpit:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Standard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3,00<br />&nbsp; &nbsp; Actuators:&nbsp; &nbsp; &nbsp; L: SH+UA+LA&nbsp; &nbsp; R: SH+UA+LA<br />&nbsp; &nbsp; TSM Locations: 1 LT, 1 RT, 2 LL, 2 RL<br />Armor:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Standard Armor&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;AV - 176&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;11,00<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Internal&nbsp; &nbsp; &nbsp; &nbsp;Armor&nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Structure&nbsp; &nbsp; &nbsp; Factor&nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Head&nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Center Torso&nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;26&nbsp; &nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;L/R Torso&nbsp; &nbsp; &nbsp;14&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;22&nbsp; &nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; L/R Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;L/R Arm&nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;17&nbsp; &nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;L/R Leg&nbsp; &nbsp; &nbsp;14&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;22&nbsp; &nbsp; &nbsp; &nbsp; <br /><br />================================================================================<br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Location&nbsp; &nbsp; Heat&nbsp; &nbsp; Critical&nbsp; &nbsp; Mass&nbsp; <br />--------------------------------------------------------------------------------<br />SRM-2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,00<br />SRM-2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,00<br />4 Medium Lasers&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4,00<br />4 Medium Lasers&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4,00<br />@SRM-2 (50)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; HD&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,00<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Free Critical Slots: 27<br /><br />BattleForce Statistics<br />MV&nbsp; &nbsp; &nbsp; S (+0)&nbsp; M (+2)&nbsp; L (+4)&nbsp; E (+6)&nbsp; &nbsp;Wt.&nbsp; &nbsp;Ov&nbsp; &nbsp;Armor:&nbsp; &nbsp; &nbsp; 6&nbsp; &nbsp; Points: 15<br />5&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;2&nbsp; &nbsp;Structure:&nbsp; 5<br />Special Abilities: TSM, SRCH, ES, SEAL, SOA<br /><br /></code></dd></dl><br /><br /><dl class="codebox"><dt>Код: <a href="#" onclick="selectCode(this); return false;" class="postlink-local">Выделить всё</a></dt><dd><code>Leshy LHY-1X<br /><br />Mass: 60 tons<br />Tech Base: Inner Sphere<br />Chassis Config: Biped<br />Rules Level: Tournament Legal<br />Era: Succession Wars<br />Tech Rating/Era Availability: D/X-E-D-D<br />Production Year: 3028<br />Dry Cost: 4 969 600 C-Bills<br />Total Cost: 4 996 600 C-Bills<br />Battle Value: 1 210<br /><br />Chassis: Earthwerks LHY Standard<br />Power Plant: Vlar 300 Fusion Engine<br />Walking Speed: 54,0 km/h<br />Maximum Speed: 86,4 km/h<br />Jump Jets: None<br />&nbsp; &nbsp; Jump Capacity: 0 meters<br />Armor: Riese 300 Standard Armor<br />Armament:<br />&nbsp; &nbsp; 8 Ceres Arms&nbsp; Medium Lasers<br />&nbsp; &nbsp; 2 Sian/Ceres Lynx SRM-2s<br />Manufacturer: Earthwerks, Ltd.<br />&nbsp; &nbsp; Primary Factory: Grand Base<br />Communications System: Datacom 50<br />Targeting and Tracking System: Salamander System CommPhase Unit<br /><br />================================================================================<br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Type&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Rating&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Mass&nbsp; <br />--------------------------------------------------------------------------------<br />Internal Structure: Standard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 99 points&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6,00<br />Engine:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Fusion Engine&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 300&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 19,00<br />&nbsp; &nbsp; Walking MP: 5<br />&nbsp; &nbsp; Running MP: 8<br />&nbsp; &nbsp; Jumping MP: 0 <br />Heat Sinks:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Single Heat Sink&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;21&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;11,00<br />&nbsp; &nbsp; Heat Sink Locations: 1 CT, 2 LT, 2 RT, 2 LL, 2 RL<br />Gyro:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Standard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3,00<br />Cockpit:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Standard&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3,00<br />&nbsp; &nbsp; Actuators:&nbsp; &nbsp; &nbsp; L: SH+UA+LA&nbsp; &nbsp; R: SH+UA+LA<br />Armor:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Standard Armor&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;AV - 112&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7,00<br /><br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Internal&nbsp; &nbsp; &nbsp; &nbsp;Armor&nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Structure&nbsp; &nbsp; &nbsp; Factor&nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Head&nbsp; &nbsp; &nbsp;3&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 9&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Center Torso&nbsp; &nbsp; &nbsp;20&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;17&nbsp; &nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Center Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;L/R Torso&nbsp; &nbsp; &nbsp;14&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;14&nbsp; &nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; L/R Torso (rear)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;L/R Arm&nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10&nbsp; &nbsp; &nbsp; &nbsp; <br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;L/R Leg&nbsp; &nbsp; &nbsp;14&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;13&nbsp; &nbsp; &nbsp; &nbsp; <br /><br />================================================================================<br />Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Location&nbsp; &nbsp; Heat&nbsp; &nbsp; Critical&nbsp; &nbsp; Mass&nbsp; <br />--------------------------------------------------------------------------------<br />SRM-2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RT&nbsp; &nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,00<br />SRM-2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LT&nbsp; &nbsp; &nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,00<br />4 Medium Lasers&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; RA&nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4,00<br />4 Medium Lasers&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; LA&nbsp; &nbsp; &nbsp; &nbsp; 12&nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4,00<br />@SRM-2 (50)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; HD&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1,00<br />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Free Critical Slots: 29<br /><br />BattleForce Statistics<br />MV&nbsp; &nbsp; &nbsp; S (+0)&nbsp; M (+2)&nbsp; L (+4)&nbsp; E (+6)&nbsp; &nbsp;Wt.&nbsp; &nbsp;Ov&nbsp; &nbsp;Armor:&nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; Points: 12<br />5&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp; &nbsp;4&nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; 3&nbsp; &nbsp; &nbsp;1&nbsp; &nbsp;Structure:&nbsp; 5<br />Special Abilities: SRCH, ES, SEAL, SOA<br /><br /></code></dd></dl></div>
+
+			<div id="sig173648" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile173648">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p173650" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=173650&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p173650"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=173650&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3#p173650"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Strange_novice</a></strong> &raquo; 08 мар 2025, 13:42 </p>
+
+			
+
+			<div class="content">70 тонн веса, 8 средних лазеров из которых можно использовать, дай бог, половину. Нет оружия на нечётный нагрев. Месье знает толк )))</div>
+
+			<div id="sig173650" class="signature">Удача как награда придёт к тебе опять. И ни о чём не надо жалеть и унывать!</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile173650">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3"><img src="./download/file.php?avatar=2016_1398944182.jpg" width="130" height="98" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2016&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Strange_novice</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Энциклопедист</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1608</dd><dd><strong>Зарегистрирован:</strong> 14 апр 2014, 13:44</dd><dd><strong>Откуда:</strong> Санкт-Петербург</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=true&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">1935</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2016&amp;give=false&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">1112</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p173652" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=173652&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p173652"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=173652&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3#p173652"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=223&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Родривар Тихера</a></strong> &raquo; 08 мар 2025, 14:18 </p>
+
+			
+
+			<div class="content"><blockquote><div><cite>Strange_novice писал(а):</cite>70 тонн веса, 8 средних лазеров из которых можно использовать, дай бог, половину. Нет оружия на нечётный нагрев. Месье знает толк )))</div></blockquote><br />С чего бы изврат то? Вполне себе кошерный нишевый мех: 60 тонн (а не 70) на 6/9 способный стабильно выдавать в клозе 25-28 единиц дамага за ход и имеющий 11 тонн брони против 12 тонн возможных полных - для 3030-ых очень даже неплохо! Активация ТСМ &quot;со стопа&quot; - 8МЛ+1СРМ2: активация ТСМ &quot;с шага&quot; - 7МЛ+2СРМ2; активация &quot;с бега&quot; - тупо стреляем из восьми медлазеров. Так же легко поддерживается тепловой баланс что на шаге, что на беге - причем, даже без выключения хитсинков. Не забываем еще и про волшебный пинок под ТСМ.<br />В принципе, можно было бы еще с даблхитсинками поиграться, за их счет сэкономив вес для того, чтобы до максимума усилить броню и поставить прыги, или - как вариант, - вставить дополнительные ракетницы.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile173652">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=223&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Родривар Тихера</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1037</dd><dd><strong>Зарегистрирован:</strong> 28 янв 2009, 19:42</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=223&amp;give=true&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">113</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=223&amp;give=false&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">61</a> раз.</dd>
+		<dd><strong>Награды:</strong> 1</dd>
+			<dd>
+				
+					<img src="./images/medals/mech_design.gif" border="0" alt="Конструктор мехостроения (1)" title="Конструктор мехостроения (1)"  width="45"  />
+				
+			</dd>
+			
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p173662" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=173662&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p173662"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=173662&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3#p173662"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 08 мар 2025, 19:57 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Strange_novice</span>, шисят всего тонн )) <br /><blockquote><div><cite>Strange_novice писал(а):</cite>Нет оружия на нечётный нагрев</div></blockquote><br />Бег 2 плюс (3×8)24 = 26, да минус 17 = 9 <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> <br />Черезжопно, конечно, но для эпохи первых экспериментов с ТСМ сойдёт. <br />И да, у модели 1Х хитсинков было 21 <img src="./images/smilies/icon_smile.gif" alt=":)" title="Smile" class="reimg" onload="reimg(this);" onerror="reimg(this);" /> при семи тоннах брони, правда. Что опять-таки черезжопно, но вполне себе в ключе таких капелланских разработок 3-SW как чарджер-1L и урбик-60L.</div>
+
+			<div id="sig173662" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile173662">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p173666" class="post bg2">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=173666&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p173666"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=173666&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3#p173666"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Fulcrum</a></strong> &raquo; 09 мар 2025, 15:24 </p>
+
+			
+
+			<div class="content">Ну вообще-то восемь медаков на интре - это очень, очень злобно, пусть и с небольшим нагревом. Есть в этом что-то ягуарское - почти как мед дог, только ближник.<br />ТСМная версия тоже выглядит достаточно интересно. Меньше огневая мощь, больше брони, сильнее пинок... Я бы попробовал поиграть таими мехами, должно получиться забавно и фаново.</div>
+
+			
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile173666">
+			<dt>
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=2121&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Fulcrum</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Продвинутый читатель</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 1024</dd><dd><strong>Зарегистрирован:</strong> 02 сен 2014, 18:24</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=true&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">187</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=2121&amp;give=false&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">468</a> раз.</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<div id="p173669" class="post bg1">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<div class="postbody">
+			
+				<ul class="profile-icons">
+					<li class="quote-icon"><a href="./posting.php?mode=quote&amp;f=44&amp;p=173669&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить с цитатой"><span>Ответить с цитатой</span></a></li>
+				</ul>
+			
+
+			<h3 ><a href="#p173669"></a></h3>
+			<p class="author"><a href="./viewtopic.php?p=173669&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3#p173669"><img src="./styles/prosilver/imageset/icon_post_target.gif" width="11" height="9" alt="Сообщение" title="Сообщение" /></a> <strong><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #009900;" class="username-coloured">Маленький Скорпион</a></strong> &raquo; 09 мар 2025, 16:02 </p>
+
+			
+
+			<div class="content"><span style="font-weight: bold">Fulcrum</span>, мтф-файлы для мегамека я прикрепил к посту вконтакте, по ссылке в первой строчке. На форуме мне уже не прикрепить ((</div>
+
+			<div id="sig173669" class="signature">Rp.: Acidum Ascobrinici 96% -- 100500  <br />D.t.d. № ∞<br />S. Принимать до полного окобрения<br />---------------------------------------------<br />Справка действительна по предъявлении справки о наличии справки<br /><br />з.ы. Your logic sucks, bro.</div>
+
+		</div>
+
+		
+			<dl class="postprofile" id="profile173669">
+			<dt>
+				<a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3"><img src="./download/file.php?avatar=7_1733305722.jpg" width="130" height="130" alt="Аватара пользователя" /></a><br />
+				<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><a href="./memberlist.php?mode=viewprofile&amp;u=7&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" style="color: #009900;" class="username-coloured">Маленький Скорпион</a>
+			</dt>
+
+<!-- We use "\r\n" newline here because insert_text() JS function doesn't insert newline with "\n" (at least in Windows) --><dd>Модератор</dd>
+
+		<dd>&nbsp;</dd>
+
+		<dd><strong>Сообщения:</strong> 13124</dd><dd><strong>Зарегистрирован:</strong> 27 мар 2007, 22:52</dd><dd><strong>Откуда:</strong> няшный солнечный Херотитус, Нью-Гедон, улица Больших Сисек, д.17</dd>
+			<dd><strong>Благодарил&nbsp;(а):</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=true&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">2668</a> раз.</dd>
+			<dd><strong>Поблагодарили:</strong> <a href="./thankslist.php?mode=givens&amp;author_id=7&amp;give=false&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">6184</a> раз.</dd>
+		<dd><strong>Награды:</strong> 3</dd>
+			<dd>
+				
+					<img src="./images/medals/Novel.gif" border="0" alt="Отличный переводчик/писатель (1)" title="Отличный переводчик/писатель (1)"  width="45"  />
+				
+					<img src="./images/medals/wingsvsirregulars.gif" border="0" alt="Иррегуляры vs Крылья (1)" title="Иррегуляры vs Крылья (1)"  width="45"  />
+				
+					<img src="./images/medals/OR_Ribbon.gif" border="0" alt="Операция &quot;Крыса&quot; (1)" title="Операция &quot;Крыса&quot; (1)"  width="45"  />
+				
+			</dd>
+			
+			<dd>
+				<ul class="profile-icons">
+					<li class="web-icon"><a href="http://samlib.ru/r/rjumin_d_j/" title="WWW: http://samlib.ru/r/rjumin_d_j/"><span>Сайт</span></a></li>
+				</ul>
+			</dd>
+		
+
+		</dl>
+	
+
+		<div class="back2top"><a href="#wrap" class="top" title="Вернуться к началу">Вернуться к началу</a></div>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<hr class="divider" />
+
+	
+	<form id="viewtopic" method="post" action="./viewtopic.php?f=44&amp;t=7560&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">
+
+	<fieldset class="display-options" style="margin-top: 0; ">
+		
+		<label>Показать сообщения за: <select name="st" id="st"><option value="0" selected="selected">Все сообщения</option><option value="1">1 день</option><option value="7">7 дней</option><option value="14">2 недели</option><option value="30">1 месяц</option><option value="90">3 месяца</option><option value="180">6 месяцев</option><option value="365">1 год</option></select></label>
+		<label>Поле сортировки <select name="sk" id="sk"><option value="a">Автор</option><option value="t" selected="selected">Время размещения</option><option value="s">Заголовок</option></select></label> <label><select name="sd" id="sd"><option value="a" selected="selected">по возрастанию</option><option value="d">по убыванию</option></select> <input type="submit" name="sort" value="Перейти" class="button2" /></label>
+		
+	</fieldset>
+
+	</form>
+	<hr />
+
+
+<div class="topic-actions">
+	<div class="buttons">
+	
+		<div class="reply-icon"><a href="./posting.php?mode=reply&amp;f=44&amp;t=7560&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" title="Ответить"><span></span>Ответить</a></div>
+	
+	</div>
+
+	
+		<div class="pagination">
+			Сообщений: 6
+			 &bull; Страница <strong>1</strong> из <strong>1</strong>
+		</div>
+	
+</div>
+
+
+	<p></p><p><a href="./viewforum.php?f=44&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" class="left-box left" accesskey="r">Вернуться в Ангар кастомов</a></p>
+
+	<form method="post" id="jumpbox" action="./viewforum.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3" onsubmit="if(this.f.value == -1){return false;}">
+
+	
+		<fieldset class="jumpbox">
+	
+			<label for="f" accesskey="j">Перейти:</label>
+			<select name="f" id="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+			
+				<option value="-1">Выберите форум</option>
+			<option value="-1">------------------</option>
+				<option value="26">Общий форум</option>
+			
+				<option value="4">&nbsp; &nbsp;Новости вселенной Battletech</option>
+			
+				<option value="1">&nbsp; &nbsp;Общий форум</option>
+			
+				<option value="10">&nbsp; &nbsp;&nbsp; &nbsp;Battlecorps.ru</option>
+			
+				<option value="17">&nbsp; &nbsp;Фанфикшн, фанатское творчество.</option>
+			
+				<option value="57">&nbsp; &nbsp;&nbsp; &nbsp;Наемник мехвоин и монахиня КомСтара</option>
+			
+				<option value="12">&nbsp; &nbsp;Battletech-Арт</option>
+			
+				<option value="14">&nbsp; &nbsp;CamoSpecs.ru</option>
+			
+				<option value="18">&nbsp; &nbsp;Бешеные кубики</option>
+			
+				<option value="44" selected="selected">&nbsp; &nbsp;&nbsp; &nbsp;Ангар кастомов</option>
+			
+				<option value="21">&nbsp; &nbsp;MegaMek Лига StarTerra</option>
+			
+				<option value="47">&nbsp; &nbsp;&nbsp; &nbsp;Военная Олимпиада-3113</option>
+			
+				<option value="20">&nbsp; &nbsp;Другие игры</option>
+			
+				<option value="22">&nbsp; &nbsp;Форум компьютерных игр вселенной Battletech</option>
+			
+				<option value="45">&nbsp; &nbsp;&nbsp; &nbsp;MechWarrior Online</option>
+			
+				<option value="25">&nbsp; &nbsp;RPG-форум</option>
+			
+				<option value="2">&nbsp; &nbsp;Отдых мехвоина</option>
+			
+				<option value="35">&nbsp; &nbsp;&nbsp; &nbsp;Холивар-форум</option>
+			
+				<option value="37">&nbsp; &nbsp;SiberianForge</option>
+			
+				<option value="19">&nbsp; &nbsp;Банкетный зал</option>
+			
+				<option value="38">&nbsp; &nbsp;Место встречи</option>
+			
+				<option value="41">&nbsp; &nbsp;&nbsp; &nbsp;Архив Аукционного Дома</option>
+			
+				<option value="28">Конструктив</option>
+			
+				<option value="5">&nbsp; &nbsp;Работа сайта и форума</option>
+			
+			</select>
+			<input type="submit" value="Перейти" class="button2" />
+		</fieldset>
+	</form>
+
+
+	<h3>Кто сейчас на конференции</h3>
+	<p>Сейчас этот форум просматривают: нет зарегистрированных пользователей и гости: 1</p>
+</div>
+
+
+<div id="page-footer">
+
+	<div class="navbar">
+		<div class="inner"><span class="corners-top"><span></span></span>
+
+		<ul class="linklist">
+			<li class="icon-home"><a href="./index.php?sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Список форумов</a></li>
+				
+			<li class="rightside"><a href="./memberlist.php?mode=leaders&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Наша команда</a> &bull; <a href="./ucp.php?mode=delete_cookies&amp;sid=d0cf94dcb9ccdcaf5d69926dbc3015d3">Удалить cookies конференции</a> &bull; Часовой пояс: UTC + 3 часа [ Летнее время ]</li>
+		</ul>
+
+		<span class="corners-bottom"><span></span></span></div>
+	</div>
+
+	<div class="copyright">Создано на основе <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+		<br /><a href='http://www.phpbbguru.net/'>Русская поддержка phpBB</a>
+	</div>
+	<div class="copyright" style="text-align: center; margin-top: 5px;"></div>
+</div>
+
+</div>
+
+<div>
+	<a id="bottom" name="bottom" accesskey="z"></a>
+	
+</div>
+
+</body>
+</html>

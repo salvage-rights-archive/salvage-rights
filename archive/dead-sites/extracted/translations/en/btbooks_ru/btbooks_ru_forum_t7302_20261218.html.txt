@@ -1,0 +1,167 @@
+# English translation (machine translation)
+Source file: pages/btbooks_ru/btbooks_ru_forum_t7302_20261218.html
+Title: Конференция Библиотеки Battletech • Просмотр темы - Arrow V
+Source URL: http://forums.btbooks.ru/viewtopic.php?t=7302
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (5895 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7302
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/btbooks_ru/btbooks_ru_forum_t7302_20261218.html
+TITLE: Battletech Library Conference • View topic - Arrow V
+Battletech Library Conference
+forums.btbooks.ru
+Skip
+Advanced Search
+List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
+Change font size
+Print version
+FAQ
+Total awards
+Registration
+Login
+Arrow V
+Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
+Moderator: Siberian-troll
+Reply
+Posts: 5
+• Page 1 of 1
+Reply with a quote
+Arrow V
+acefalcon » 08 Mar 2022, 01:30
+The Arrow IV tactical missile in the sphertech version flies at a speed of somewhere around 1500 km/h, in the clantech version it flies at about 1700 km/h. Aircraft and other space technology, when they accelerate, fly faster. What if we built something that tried to match the speed of a rocket?
+Arrow V is a hydrofoil boat designed to set a straight line speed record. It doesn’t catch up with the rocket after which it was named, but the result is still impressive. The key to success is the XXL engine with a rating of 170, which accelerates the five-ton boat to 745.2 km/h. Everything else is a lot of calculations in the field of hydro- and aerodynamics. Because the traditional BT formula “With enough thrust, a brick will fly” is not suitable for a glider.
+The boat is not cheap, but within reason, given its purpose. Sponsors still pay.
+Code: Select all
+Arrow V
+Mass: 5 tons
+Tech Base: Inner Sphere
+Motive Type: Naval (Hydrofoil)
+Production Year: 3096
+Total Cost: 1,235,556 C-Bills
+Battle Value: 53
+Power Plant: 170 XXL Fusion Engine
+Cruise Speed: 496.8 km/h
+Flanking Speed: 745.2 km/h
+Armor: Standard Armor
+Armament:
+None
+====================================================================================================
+Equipment           Type                     Rating                 Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                   4 points              0.50
+Engine:            XXL Fusion Engine            170                     3.00
+Cruise MP: 46
+Flank MP: 69
+Heat Sinks:        Single Heat Sink             10                      0.00
+Control Equipment:                                              0.50
+Lift Equipment:                                                   0.50
+Armor:             Standard Armor             AV - 8                0.50
+Armor
+factor
+Front 2
+Left/Right 2/2
+Rear 2
+The current IRL world record was set in 1978 by Australian Ken Warby on the homemade glider “Spirit of Australia”. The average speed based on the results of two measurements is 511.11 km/h, the maximum is 555 km/h.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Reply with a quote
+Strange_novice » 08 Mar 2022, 02:22
+It is noteworthy that the VTOL will not be much faster: 810 km/h with a weight of 3 tons.
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Lyra Rise Again » 08 Mar 2022, 08:23
+Where is the armament column - or is it a draconian kamikaze boat, fortunately there were such in history, I don’t remember the name.
+Lyra uber alles! Lyra rise again!
+Lyra Rise Again
+Well-read
+Messages: 312
+Registered: 13 Feb 2022, 09:39
+Thanked (a): 2 times.
+Thanked: 9 times.
+Return to top
+Reply with a quote
+Strange_novice » 08 Mar 2022, 15:07
+
+I don’t remember the boats, but this was the drone: Guardian in the Bullet Suicide Drone configuration. Thanks to the self-destruction system, it dealt 140 damage to everyone who happened to be in the same hex with the drone, half of its neighbors, a quarter of a hex, and even an eighth of two hexes. A terrible thing against columns on the march!
+Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
+Strange_novice
+Encyclopedist
+Messages: 1608
+Registered: 14 Apr 2014, 13:44
+From: St. Petersburg
+Thanks(a): 1935 times.
+Thanked: 1112 times.
+Return to top
+Reply with a quote
+Re:
+acefalcon » Mar 08, 2022 3:25 pm
+Lyra Rise Again wrote: Where is the armament column - or is it a draconian kamikaze boat, fortunately there were such in history, I don’t remember the name.
+This is a civilian boat, it was not initially equipped with weapons. The conditional eight points of standard armor are a body made of high-strength materials.
+Jack, you have debauched my sloth!
+acefalcon
+Academician
+Messages: 6537
+Registered: 25 Jan 2011, 12:26
+From: Zheltogorsk
+Thanks (a): 1764 times.
+Thanked: 3662 times.
+Awards: 6
+Return to top
+Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
+Sort field Author Posting time Title ascending descending
+Reply
+Posts: 5
+• Page 1 of 1
+Return to Custom Hangar
+Go to:
+Select a forum
+------------------
+General forum
+Battletech universe news
+General forum
+Battlecorps.ru
+Fanfiction, fan art.
+Mercenary MechWarrior and ComStar Nun
+Battletech-Art
+CamoSpecs.ru
+Crazy cubes
+Custom hangar
+MegaMek StarTerra League
+Military Olympics-3113
+Other games
+Forum for computer games in the Battletech universe
+MechWarrior Online
+RPG forum
+Mech Warrior's Rest
+Holivar forum
+SiberianForge
+Banquet hall
+Meeting point
+Auction House Archive
+Constructive
+Website and forum operation
+Who's at the conference now?
+This forum is currently viewed by: no registered users and guests: 1
+List of forums
+Our team • Delete conference cookies • Time zone: UTC + 3 hours [Summer Time]
+Powered by phpBB ® Forum Software © phpBB Group
+Russian phpBB support

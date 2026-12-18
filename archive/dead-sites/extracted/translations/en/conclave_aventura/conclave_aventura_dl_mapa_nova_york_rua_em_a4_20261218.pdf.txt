@@ -1,0 +1,13 @@
+# English translation (machine translation)
+Source file: pages/conclave_aventura/conclave_aventura_dl_mapa_nova_york_rua_em_a4_20261218.pdf
+Title: Mapa+Nova+York+-+rua+em+A4.pdf
+Source URL: https://www.mediafire.com/file/3plnd6vbxhq37bf/Mapa+Nova+York+-+rua+em+A4.pdf/file
+Source language: Portuguese (pt)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (248 characters)
+Translation date: 2026-12-18
+---
+SOURCE: https://www.mediafire.com/file/3plnd6vbxhq37bf/Mapa+Nova+York+-+rua+em+A4.pdf/file
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/conclave_aventura/conclave_aventura_dl_mapa_nova_york_rua_em_a4_20261218.pdf
+TITLE: Mapa+New+York+-+street+in+A4.pdf
