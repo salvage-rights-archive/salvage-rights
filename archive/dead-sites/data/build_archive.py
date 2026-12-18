@@ -190,7 +190,7 @@ SITES = [
     ('operation_lancaster', 'BattleTech: Operation Lancaster', 'https://battletechfanon.fandom.com/wiki/Operation_Lancaster', 'live, 514-page fan sourcebook (Dropbox)', 'archived 2026-12-18 (live copies)', 'Fan-made 514-page sourcebook and Technical Readout led by Devin Ramsey, with Donald Butler, Zach Schaffer and others; sourcebook V106 and Record Sheets PDFs downloaded from the author Dropbox links listed on the BattleTech Fanon Wiki.'),
     ('battletechfanon', 'BattleTech Fanon Wiki (direct fan files)', 'https://battletechfanon.fandom.com/', 'live, fan wiki', 'selected fan PDFs and wiki articles archived 2026-12-18 (live copies)', 'Independent BattleTech fanon wiki; seven linked fan PDFs (TRO Fan Council 3048, TRO 3062 Orion Aerospace Book 1 and Addendum, Army Report AFFS 3025, Field Manual: The Society, MechWarrior Second Edition Optional Rules and The Hexening Sector Atlas) and seven wiki articles saved.'),
     ('outworlds_wastes', 'BattleTech: Outworlds Wastes', 'https://outworlds-wastes.jeremylt.org/', 'live, fan campaign project', 'archived 2026-12-18 (live copies)', 'Fan narrative league and campaign framework by Jeremy L Thompson; rules PDF, Antallos scenario pack and introduction page saved from the project site and GitHub repository.'),
-         ('spawningpool', 'Spawningpool archive - BattleTech and mecha files', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', 'live, file archive', 'BattleTech and mecha magazines, RPG books and collections archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech and mecha tabletop material. BattleTech magazines: all eight issues of Fanzine Battletech (ed. Jeff), five issues of Argent Fire, BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts, Commando Quarterly, Future Wars, The Mech Factory / The Tech Factory, MechForce Quarterly and Shrapnel, with directory index pages. 2026-12-18 mecha pass: Mecha Press issue 11 (Ianus Publications) and mecha-based content from Vault 2.0 TTRPG-Gamebooks and Collections: the Anime & Cartoon RPG Mecha & Kaiju collection (50 files), Mekton, Robotech and Robotech (Palladium), Gundam, Evangelion, DragonMech, Armored Trooper Votoms, Mecha Hack, Mecha Crusade, Mecha vs Kaiju (True20 and FUDGE/FATE), Mechanical Dreams, The Mechanoids, Mechasys, Technoir/Mechnoir, Heavy Gear, Gear Krieg, Jovian Chronicles, Silhouette core rules, GURPS Mecha, BESM d20 Mecha and several mecha supplements, with 25 directory index pages. Raw PDFs, archives, images and RTF files are kept in ignored folders for now.'),
+         ('spawningpool', 'Spawningpool archive - BattleTech and mecha files', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', 'live, file archive', 'BattleTech and mecha magazines, RPG books, collections and the BattleTech [multi] library archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech and mecha tabletop material. BattleTech magazines: all eight issues of Fanzine Battletech (ed. Jeff), five issues of Argent Fire, BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts, Commando Quarterly, Future Wars, The Mech Factory / The Tech Factory, MechForce Quarterly and Shrapnel, with directory index pages. 2026-12-18 mecha pass: Mecha Press issue 11 (Ianus Publications) and mecha-based content from Vault 2.0 TTRPG-Gamebooks and Collections: the Anime & Cartoon RPG Mecha & Kaiju collection (50 files), Mekton, Robotech and Robotech (Palladium), Gundam, Evangelion, DragonMech, Armored Trooper Votoms, Mecha Hack, Mecha Crusade, Mecha vs Kaiju (True20 and FUDGE/FATE), Mechanical Dreams, The Mechanoids, Mechasys, Technoir/Mechnoir, Heavy Gear, Gear Krieg, Jovian Chronicles, Silhouette core rules, GURPS Mecha, BESM d20 Mecha and several mecha supplements, with 25 directory index pages. 2026-12-18 BattleTech [multi] pass: the full official BattleTech [multi] library (1,267 files, 12.6 GB: 1,013 PDFs, 176 EPUB novels, 62 JPG images, 6 7z archives, 2 PNG images, 2 JPEG images, 2 text files, 1 DOC, 1 XLS, 1 GIF and 1 MOBI) with 61 directory index pages, added at user request. Raw PDFs, archives, images, Office files, EPUB and MOBI files are kept in ignored folders for now.'),
     ('jaredblando', 'Jared Blando - BattleTech', 'https://jaredblando.com/battletech', 'live, artist page', 'archived 2026-12-18 (live copies)', 'Artist page with free fan BattleTech Alpha Strike downloads; Narrative Campaign v1.4, fillable Infantry Detachment unit card and page saved.'),
     ('comstar_home_blog', 'ComStar blog - Betrayal of Ideas', 'https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas', 'live, fan blog', 'archived 2026-12-18 (live copies)', 'ComStar fan blog; article and A Chaos Campaign Guide to Betrayal of Ideas PDF by Stuart Marsh saved.'),
          ('lostastronaut', 'Lost Astronaut Studios - BattleTech maps', 'https://lostastronaut.com/bt/', 'live, page updated; old maps folder 404', 'all linked Creative Commons fan map PDFs and PNG images archived 2026-12-18 (live copies)', 'Lost Astronaut Studios BattleTech page saved with all three linked Creative Commons map PDFs (Deep Space Battle Platform, Mars: Proctor Crater Dunes and Mars: Danielson Crater) and all three PNG map images. The old maps folder returns 404 and no other old maps were found in Wayback. Raw PDFs and PNG images are kept in ignored folders for now.'),
@@ -1429,7 +1429,7 @@ CHECKS = [
     ('battletechfanon.fandom.com', 'https://battletechfanon.fandom.com/', '200', 'live, fan wiki', 'Seven fan PDFs and seven wiki articles archived 2026-12-18.'),
     ('operation_lancaster Dropbox files', 'https://battletechfanon.fandom.com/wiki/Operation_Lancaster', '200', 'live, fan sourcebook', 'Sourcebook V106 (121 MB) and Record Sheets (59 MB) archived 2026-12-18.'),
     ('outworlds-wastes.jeremylt.org', 'https://outworlds-wastes.jeremylt.org/', '200', 'live, fan campaign site', 'Rules PDF, Antallos scenario pack and introduction page archived 2026-12-18.'),
-         ('files.spawningpool.net', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', '200', 'live, file archive', 'BattleTech magazines (Fanzine Battletech, Argent Fire, BattleTechnology, Commando Quarterly, Future Wars, Mech-Tech Factory, MechForce Quarterly, Shrapnel) and mecha content (Mecha Press issue 11, Mecha & Kaiju collection, Mekton, Robotech, Gundam, Evangelion, DragonMech, Heavy Gear, Gear Krieg, Jovian Chronicles and more) with directory pages archived 2026-12-18.'),
+         ('files.spawningpool.net', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', '200', 'live, file archive', 'BattleTech magazines (Fanzine Battletech, Argent Fire, BattleTechnology, Commando Quarterly, Future Wars, Mech-Tech Factory, MechForce Quarterly, Shrapnel), mecha content (Mecha Press issue 11, Mecha & Kaiju collection, Mekton, Robotech, Gundam, Evangelion, DragonMech, Heavy Gear, Gear Krieg, Jovian Chronicles and more) and the full official BattleTech [multi] library (1,267 files, 12.6 GB) with directory pages archived 2026-12-18.'),
     ('jaredblando.com', 'https://jaredblando.com/battletech', '200', 'live, fan downloads', 'Alpha Strike Narrative Campaign v1.4, infantry unit card and page archived 2026-12-18.'),
     ('comstar.home.blog', 'https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas', '200', 'live, fan blog', 'Betrayal of Ideas campaign guide PDF and article archived 2026-12-18.'),
          ('lostastronaut.com', 'https://lostastronaut.com/bt/', '200', 'live, page updated; maps folder 404', 'Three map PDFs (Deep Space Battle Platform, Proctor Crater Dunes, Danielson Crater), three PNG map images and the /bt/ page archived 2026-12-18.'),
@@ -1830,6 +1830,63 @@ def extract_zip_text(path):
         return '\n'.join(lines)
 
 
+def page_kind(filename):
+    low = filename.lower()
+    if low.endswith(('.html', '.htm', '.shtml', '.php', '.asp')):
+        return 'html'
+    for ext, kind in (('.pdf', 'pdf'), ('.txt', 'txt'), ('.csv', 'csv'), ('.doc', 'doc'), ('.docx', 'docx'),
+                      ('.xls', 'xls'), ('.xlsx', 'xlsx'), ('.zip', 'zip'), ('.png', 'png'), ('.rar', 'rar'),
+                      ('.7z', '7z'), ('.rtf', 'rtf'), ('.cbr', 'cbr'), ('.epub', 'epub'),
+                      ('.jpg', 'jpg'), ('.jpeg', 'jpg'), ('.gif', 'gif'), ('.mobi', 'mobi')):
+        if low.endswith(ext):
+            return kind
+    return 'other'
+
+
+def extract_page(raw_path, filename):
+    low_name = filename.lower()
+    if low_name.endswith(('.html', '.htm', '.shtml', '.php', '.asp')):
+        return html_text(read_html(raw_path))
+    if low_name.endswith('.pdf'):
+        return extract_pdf_text(raw_path)
+    if low_name.endswith(('.txt', '.csv')):
+        return extract_plain_text(raw_path)
+    if low_name.endswith('.doc'):
+        return extract_doc_text(raw_path)
+    if low_name.endswith('.docx'):
+        return extract_docx_text(raw_path)
+    if low_name.endswith('.xls'):
+        return extract_xls_text(raw_path)
+    if low_name.endswith('.xlsx'):
+        return extract_xlsx_text(raw_path)
+    if low_name.endswith('.zip'):
+        return extract_zip_text(raw_path)
+    if low_name.endswith('.png'):
+        return f'PNG map image ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith('.rar'):
+        return f'RAR archive part ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith('.7z'):
+        return f'7Z archive ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith('.rtf'):
+        data = open(raw_path, 'rb').read()
+        m = re.search(rb'\\ansicpg(\d+)', data[:3000])
+        cp = 'cp' + m.group(1).decode('ascii') if m else 'cp1252'
+        if cp not in ('cp1251', 'cp1252'):
+            cp = 'cp1252'
+        return rtf_to_text(data.decode(cp, 'replace'))
+    if low_name.endswith('.cbr'):
+        return f'Comic book RAR archive ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith('.epub'):
+        return f'EPUB e-book ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith(('.jpg', '.jpeg')):
+        return f'JPEG image ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith('.gif'):
+        return f'GIF image ({os.path.getsize(raw_path)} bytes).'
+    if low_name.endswith('.mobi'):
+        return f'MOBI e-book ({os.path.getsize(raw_path)} bytes).'
+    return ''
+
+
 def main():
     os.makedirs(os.path.join(ROOT, 'extracted', 'pages'), exist_ok=True)
     os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
@@ -1846,67 +1903,22 @@ def main():
         raw_path = os.path.join(ROOT, 'pages', site, filename)
         if not os.path.exists(raw_path):
             raise SystemExit('Missing raw page: ' + raw_path)
-        low_name = filename.lower()
-        if low_name.endswith(('.html', '.htm', '.shtml', '.php', '.asp')):
-            kind = 'html'
-            raw = read_html(raw_path)
-            text = html_text(raw)
-        elif low_name.endswith('.pdf'):
-            kind = 'pdf'
-            text = extract_pdf_text(raw_path)
-        elif low_name.endswith('.txt'):
-            kind = 'txt'
-            text = extract_plain_text(raw_path)
-        elif low_name.endswith('.csv'):
-            kind = 'csv'
-            text = extract_plain_text(raw_path)
-        elif low_name.endswith('.doc'):
-            kind = 'doc'
-            text = extract_doc_text(raw_path)
-        elif low_name.endswith('.docx'):
-            kind = 'docx'
-            text = extract_docx_text(raw_path)
-        elif low_name.endswith('.xls'):
-            kind = 'xls'
-            text = extract_xls_text(raw_path)
-        elif low_name.endswith('.xlsx'):
-            kind = 'xlsx'
-            text = extract_xlsx_text(raw_path)
-        elif low_name.endswith('.zip'):
-            kind = 'zip'
-            text = extract_zip_text(raw_path)
-        elif low_name.endswith('.png'):
-            kind = 'png'
-            text = f'PNG map image ({os.path.getsize(raw_path)} bytes).'
-        elif low_name.endswith('.rar'):
-            kind = 'rar'
-            text = f'RAR archive part ({os.path.getsize(raw_path)} bytes).'
-        elif low_name.endswith('.7z'):
-            kind = '7z'
-            text = f'7Z archive ({os.path.getsize(raw_path)} bytes).'
-        elif low_name.endswith('.rtf'):
-            kind = 'rtf'
-            data = open(raw_path, 'rb').read()
-            m = re.search(rb'\\ansicpg(\d+)', data[:3000])
-            cp = 'cp' + m.group(1).decode('ascii') if m else 'cp1252'
-            if cp not in ('cp1251', 'cp1252'):
-                cp = 'cp1252'
-            text = rtf_to_text(data.decode(cp, 'replace'))
-        elif low_name.endswith('.cbr'):
-            kind = 'cbr'
-            text = f'Comic book RAR archive ({os.path.getsize(raw_path)} bytes).'
-        elif low_name.endswith('.epub'):
-            kind = 'epub'
-            text = f'EPUB e-book ({os.path.getsize(raw_path)} bytes).'
-        elif low_name.endswith(('.jpg', '.jpeg')):
-            kind = 'jpg'
-            text = f'JPEG image ({os.path.getsize(raw_path)} bytes).'
-        else:
-            kind = 'other'
-            text = ''
+        kind = page_kind(filename)
         ext_rel = f'extracted/pages/{site}/{filename}.txt'
         ext_path = os.path.join(ROOT, ext_rel)
         os.makedirs(os.path.dirname(ext_path), exist_ok=True)
+        text = None
+        if os.path.exists(ext_path) and os.path.getsize(ext_path) > 0 and os.path.getmtime(ext_path) >= os.path.getmtime(raw_path) - 2:
+            cached = open(ext_path, encoding='utf-8', errors='replace').read()
+            pieces = cached.split('\n', 4)
+            if len(pieces) == 5:
+                text = pieces[4]
+                if text.startswith('\n'):
+                    text = text[1:]
+                if text.endswith('\n'):
+                    text = text[:-1]
+        if text is None:
+            text = extract_page(raw_path, filename)
         if capture_source == 'live':
             source_line = f'LIVE FETCH: {ts} UTC\n'
         elif capture_source == 'commoncrawl':

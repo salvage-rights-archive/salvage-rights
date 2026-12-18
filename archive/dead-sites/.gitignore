@@ -33,6 +33,12 @@ pages/spawningpool/*.rtf
 pages/spawningpool/*.cbr
 pages/spawningpool/*.epub
 pages/spawningpool/*.jpg
+pages/spawningpool/*.jpeg
+pages/spawningpool/*.gif
+pages/spawningpool/*.png
+pages/spawningpool/*.doc
+pages/spawningpool/*.xls
+pages/spawningpool/*.mobi
 pages/jaredblando/*.pdf
 pages/comstar_home_blog/*.pdf
 pages/lostastronaut/*.pdf
