@@ -7,48 +7,487 @@ Method: Local neural machine translation (facebook/nllb-200-distilled-600M model
 Coverage: full extracted text (25207 characters)
 Translation date: 2026-12-18
 ---
-Source: http://classicbattletech.freeforums.org/European Tournament-2016-t1520.html WAYBACK CAPTURE: 20161204172147 FILE: pages/clasticbattlettech_freeforum/classicbattletch_freforums_European_tournament_2016_20261218.html Contact TITLE: ClassicBattletex.es  View our EUROPE TOURNEO 2016 Page  Portal Identify Register Arcade Calendar Chat FAQ Search  It is currently Dom Dic 04, 2016 Author 7:21 pm  UTC Have posted posts  JuneBattletche  Quaded posts ♂️ Active posts ♀️ See topics  Monthly posts ↓  Thank you  Please see the website  🏻 ️ 🏼 ️️️ ♂🏻 ♂🏼 ♂♂️ ♀🏻 Welcome to our EURO 2016 TORNEO 2017  Page ♂  WEB  Next Post:  Posted by: 1st January 2016  Members of the EURO 2020 
+SOURCE: http://classicbattletech.freeforums.org/torneo-europeo-2016-t1520.html
+WAYBACK CAPTURE: 20161204172147
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_torneo_europeo_2016_20261218.html
+TITLE: ClassicBattletech.es » Ver Tema - TORNEO EUROPEO 2016
 
-This year we are going to be hosting the European Battletech Tournament at Llobregat Hospital. It is the first time it is being held in Spain. It will be held at the Sant Josep Cultural Hall, at 32nd Ave Isabel la Católica, Hospitalet de LLobregat, Barcelona. It's going to take place from 16 to 18 September. On 16th we will have a preparatory fight for the blood-name trial on Sunday. On 17th we'll be the big tournament and on 18th we have the blood name trial. The winning player will have (in addition to several mechs) the right to be called De Vega by the players of David Battletec. We'd like to be informed!
-
-Posts: 2482 Has thanked: 1 time Have thanks: 17 time ➡️ It will be one-on-one fighting. Yes, clan honor will apply. No physical attacks or hiding from the enemy. Thank you for coming! _________________ Imperialist Davion without complexes. ➡➡️ Top ➡ ➡ God and Davion ➡ Post subject: And now the roll: Posted: June 29, 2016 10:48 pm ➡🏻 MIIO ➡© Joined: June 15, 2007 10:19 pm Posts: 24,82 Has Thanked:
-
-__________________ Imperialist Davion without complexes.   Top  God and Davion  Post subject: Re: European Tournament 2016 Posted: June 29, 2016 10:48 pm  MIIO  Joined: July 15, 2007 10:19 pm Posts: 2482 Has thanked: 1 time Have thanks: 17 time  Army lists (machwarriors are the usual 4/5) Round 1: 75 tons introductory technology (level 1) Swordsman SW2 - Firestarter FS9-A Vindicator VND-1R  Hermes HER-1A Cicada CDA-3C  Wolfhound WLF-1B Panther PNT-8Z  ClintNT-2-3T Round 2: 120 tons introducting technology (Level 1)  HHHH HH H HH HH ♂️ HH 3T TXT Storch C-H ♀️C-C-R ♂ Dawd  C-H H-H-H C-C ♂ HH-C C-R-H - H-C - H H-R - HH - C-D R ♀ 
-
-Post subject: Re: EUROPEAN TOURNEY 2016 Posted: Mié June 29, 2016 10:48 pm ♬ ♬ MIIO ♬ Joined: Jue Nov 15, 2007 10:19 pm Posts: 2482 Has thanked: 1 time Have thanks: 17 time ♬ European Championship 2016 Rules 1. General rules. The tournament will have 4 rules.
-
-The player will choose the deployment side (which can be done along and wide). The units will be deployed as much as 3 boxes from the starting edge. The referees will be able to introduce surprises in the game, such as weather and special rules. 2.3 Use of Edge. Each player can use an edge point in each round. The player shall announce that he will use the edge after a draw from his or his opponent. The draw will be final. The edge cannot be used to defeat the edges of an opponent.[citation needed] 2.4 Final round.
-
-3.1 Points table. Players will earn points for damage caused to enemy mechs according to the following table. BV of the mech Critical Damage Level Critical Destruction Heavily Damaged Hit 2401-x 250 188 114 88 63 2301-2400 240 180 110 84 60 2201-2300 230 173 105 81 68 2101-2200 220 165 99 77 55 2001-2100 158 95 53 2101-2000 200 150 90 70 70 80 80 80 100 80 80 86 48 1701-1800 180 135 81 46 1601-1700 170 180 128 77 60 60 1501-1600 160 120 60 40 40 1401-1500 150 130 130 140 140 140 150 63 50 50 50 40 130 130 130 113 130 1301-1300 130 98 59 33 33 1101-1200 120 90 54 40 40 40 100 100 100 50 100 100 130 100 100 300 100 100 35 50 50 100 50 50 1 100 100 500 100 50 35 50 100 90 100 100 90 90 100 50 1 50 100 80 100 100 80 50 100 1 100 50 80 100 50 40 50 100 20 50 50 80 80 50 50 20 20 20 50 100 60 60 60 50 50 60 50 100 0 50 50 0 50 100 200 100 100 0 100 100 200 50 50 200 100 50 60 100 100 40 50 50 500 100 100 60 100 50 0 100 50 200 50 100 40 100 50 500 50 50 00 100 100 1 50 501 50 505 50 502 50 503 501 100 100 00 100 501 0 501 601 501 401 502 100 100 5 100 100 2 501 00 100 0 0 502 0 505 100 100 10 100 100 3 100 100 11 100 100 20 100 100 301 505 0 503 100 100
-
-- Amputation of a leg if both arms have been lost. - Ampution of a foot if the mech has an impact on the gyroscope. - 2 Impacts on the engine. - 3 Impact on the sensors. - 4 or more wounded or unconscious Mechwarrior. - Mech has lost more than 80% of armor.
-
-The Swiss system and classification. The Swiss-style tournament is designed to match players with the same skill in each round to ensure matched matches. 4.1 First round. In the first round, there will be two types of players: A players who have won tournaments, European players named Blood, the champion of the last round of the local tournament and the player who has won the game on Friday. B The rest of the players.
-
-Group B players will play against group B players Group C players (if more than 2) will play with group C players. If there are two, they will play randomly against group A or group B. To ensure equality and interesting matches, players in the same group will play players in that same group with the most points they can have. The points are the difference between the damage caused and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has damaged one player he gets 200 points and loses 53. The result is +147.
-
-Group A players will play against group A players players will be playing against group B players will also play against Group B players Group C players will have to play against team C players Group D players will compete against team D players to ensure equality and interesting matches, the same group players will match players from the same team with the most points possible. The points are the difference between the damage caused and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has injured one player he gets 200 points and loses 53. The result is +147. If he has the same in the second round match he has 294 points. If three players from that group with the highest number of points will play, then the following groups will be sold.
-
-C Players with two wins and one loss. D Players who have a win, a loss and a draw. E Players whose wins and losses are two. F Players in a draw and a loss. G Players of a draw, a defeat and a defeats. H Players from Group A Players against Group A. Players From Group B Players will play against Group B. Player from Group C Player will play with Group C. Playing with Group D Player of Group D. Played with Group E Player F Player against Group F Playing against Group G Player G. Playes from Group H. Play players from Group G.
-
-The points are the difference between the damage done and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged by one player he gets 200 points and loses 53. The result is +147. If he has the same in the second match he has 294 points. If the same happens in the third match he will have 441. The players from the same group with the most points will fight, then the next ones will come. To avoid repeat matches it is possible to change the order. If possible, the players with draws will be used to match the top and bottom groups and avoid matches.
-
-As you will surely know, it will be from 16 to 18 September. There will be a match on Friday afternoon, the tournament will be played on Saturday and the blood name tournament on Sunday. https://www.google.es/maps/place/Centre ... gQ_BIIbzAN Where? It will be held in the Sant Josep Cultural Hall, located on Isabel la Católica 32 Avenue, of Hospitalet de Llobregat, Barcelona, headquarters of the Necronomicons Club.
-
-There's an alternate way. You take the L9 south up to Torras Station. Then you link with L1 (towards Bellvitge, NOT the other way) and go to Bellvitga, two stops away. Here again, you are on the way from the Bellvitg and Hayvitg from the station. Here you are at the hotel, next to the L.A.L. (local station) and next to L.C.L.: The hotel is located on the 500 meters (lower side of the hotel) side of L.L.-C. (below the hotel).
-
-They are from a private operator called Sagalés. They are the lines 602 and 604. They depart each hour and arrive at Barcelona Nord Bus Station. b) From Girona (also known as Barcelona Norte) To begin with, the airport's name is somewhat misleading. It is 100 km away from Barcelona. However, there are a few ways to arrive.
-
-Barcelona Estació del Nord bus station is 200 metres from a metro station on L1 (Arco de Triunfo station, at the corner of Vilanova Avenue with San Juan Passage. There is a nice triumphal arch that serves as a reference. Take that line towards Bellvitge Hospital and get down to Can Serra station (at 13 stops, about 25 minutes) This page is a link to the Northern Station area https://www.google.es/maps/place/Estaci ... d2.1828274 By train: Barcelona Sants Station is a very communicable hub.
-
--Be careful with the plugs. English and Irish plugs are different. You'll need a plugs adapter. At airports or hardware stores you can find them. - Tap water. - As always, tap water is not recommended for foreign tourists. You can buy bottled water in supermarkets and shops near the hotel. - Time. They are expected from 35 to 30 degrees with a humidity of 50 to 90%. - In September there are usually storms. -Types of interest 012 General Emergency Posts 088 Local Police 092 Local Police 080 _ _ _______________ _ _______
-
-The mech of Friday afternoon, indoor sphere, but level? I understand that nothing custom   Top  God and David  Post subject: Re: European Tournament 2016 Posted: June 30, 2016 9:24 pm  MIIO  Joined: June 15, 2007 10:19 pm Posts: 2482 Has thanked: 1 time Have thanks: 17 time  It's technology 3067 Custom indoor tournament custom ♂️ (PPC compact fish cabin, for example) You customise and bring it to combat.  3-4  Imperialist Solo without David complexes  Posted: July 30, 2016  top  Download  Reds  Have found a post: Re  TORNEO  EUR 01, 2016 ♂🏻 Thank you  I want to stay 🏻 ♂ ♂🏼 ♂♂️ ♂ ♂ Thank you for joining  Time: July 20, 2012 Posted: December 15, 2016 ♀️ Posted: January 15, 2016: July 18, 2016 ✨ ♂: July 2, 2017 ♂ # # #: I have to change my existing posts: ♂ @: July 0: 0: 1 ♂ + ♂ , ♂ Post: ♀:  Thank you: ✍ ♂
-
-Relax... the customization level is free. You can do a mech from zero, put all the lasers on an original Atlas forward or come with a regular mech with a tricked pilot. The only thing is that it must be level 2 technology from 3067 and not go beyond 2850 (and not have a better barrel than 3). _________________ Imperialist Davion without complexes.
-
-As for the Friday combat designs... in principle anything that is level 2 (or TW tournament) is allowed for 3067 of the Inner Sphere. That includes lightweight CPP, short CPP (or snub-nose) and heavy CPP. The mech can't exceed the 2850 limit with the modified mechwarrior. Essentially, they allow shooting skills 3 or 4 and piloting skills between Page 3 and 5. I hope I've clarified (or not to read it further). And... we can's still get more out of it... but several bad projects on the Atlantic side are being rolled out about the European Championship.
-
-Go to page 1 , 2 Next  Board index  ClassicBattletech  Leftovers and Tournaments Contact Us  All times are UTC + 1 hour [DST ]  Who is online  Users browsing this forum: No registered users visiting the Forum and 0 invited guests  You cannot open new topics on this forum You cannot answer topics in this forum Can't edit your messages on this Forum You cannot delete your messages in this Forum Can' t delete attachments on this platform  Search for:  Jump to Switch: Select a forum   Click here  Download  Music  Play  Video  Live  Games  World Games 🔥  Free Games ♂️ Download 🔥 Music 🔥 Free Games and Tours  General Discussion  Official Workshop  Art Gallery  TBS  2011  Power  Mobile Games   Movies  Media  VRO  Community  Forums  Members  The Media   🔥 Media 🔥 Video  ️ Free 
-
-Suspicion-preferred
+Portal
+Log in
+Register
+Arcade
+Calendar
+Chat
+FAQ
+Search
+It is currently Sun Dec 04, 2016 7:21 pm
+View unanswered posts | View active topics
+Board index » ClassicBattletech » Games, Meetups and Tournaments
+Contact Us | All times are UTC + 1 hour [ DST ]
+Welcome
+Welcome to ClassicBattletech.es
+You're entering as a guest with limited access to many of the forum's features, registering in our community, you can write on the forum and send private messages with other members, answer surveys, upload content and other special features.
+TORNEO EUROPEO 2016
+Page 1 of 2
+[ 19 mensajes ]
+Go to page 1, 2 Next
+Print view
+Previous topic | Next topic
+Author
+Message
+God and Davion
+Post subject: TORNEO EUROPEO 2016
+Posted: Wed Jun 01, 2016 9:48 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+This year we will be hosting the European Battletech Tournament in Hospitalet de Llobregat, the first time it has been held in Spain.
+On the 16th we will have a preparatory fight for the blood name trial on Sunday. on the 17th the big tournament and on the 18th the blood-name trial. the winner will have (in addition to several mechs) the right to be called De Vega by the Battletech players.
+Os tendremos informados!
+_________________
+Unapologetic Davion imperialist.
+Top
+Redsquig
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Mon Jun 27, 2016 2:29 pm
+Newbie
+Joined: Thu Dec 20, 2012 12:15 pm
+Posts: 18
+Location: Barcelona
+Has thanked: 2 time
+Have thanks: 0 time
+I have a couple of colleagues we'd like to go, we get some questions like... being a blood trial, should we respect the clan code?
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Wed Jun 29, 2016 10:46 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Yes, clan honor will apply, no physical attacks, no hiding from the enemy.
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: And now the roll:
+Posted: Wed Jun 29, 2016 10:48 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Schedule:
+Viernes 16.
+The Great Mel
+From 6pm to 10pm. bring a mech of 2850 BV 2.0 from the Inner Sphere (pilot can be modified, but no shooting skills worse than 4 or better than 3 are allowed).
+Saturday the 17th.
+The big tournament.
+10.00 Registration of participants is started.
+11:00 First round
+12.30 Final of the first round
+12.45 Start of the second round
+14.15 Final of the second round
+14.30 Break for lunch
+16.30 Start of the third round
+18:00 Final of the third round
+18.15 Start of the fourth round
+19.45 Final of the fourth round
+20.00 Awarding of prizes
+Domingo 18.
+The Blood Name tournament (foreseen 5 hours).
+At 10.00 hours, 32 participants, the champion will be named after blood DeVega.
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Wed Jun 29, 2016 10:48 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Army lists (the mechwarriors are the usual 4/5s)
+Round 1: 75 tonnes introductory technology (level 1)
+Swordsman SW2 - Firestarter FS9-A
+Vindicator VND-1R – Hermes HER-1A
+Cicada CDA-3C – Wolfhound WLF-1B
+Panther PNT-8Z – Clint CLNT-2-3T
+Round 2: 120 tonnes of introductory technology (level 1)
+Warhammer WHM-6K – Trebuchet TBT-5J
+Cataphract CFT-2X – Enforcer ENF-4R
+Catapult CPLT-C1- Griffin GRF-1S
+Hammerhands HMH-3D – Phoenix Hawk PXH-1
+Round 3: 130 tonnes of technology for the tournament
+Catapract CTF-3LL – Starslayer STY-3C
+Caesar CES-4S – Huron Warrior HUR-WO-R40
+Hercules HRC-LS-9001 – Blitzkrieg BTZ-3F
+Jagermech JM6-D4 – Wolverine WVR-7K
+Round 4.120 tonnes Clan 3067 tournament technology
+Cauldron Born H – Hoplite C
+Lupus B – Mad Dog A
+Linebacker D – Hoplite C
+Crimson Langur A-Bowman 2
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Wed Jun 29, 2016 10:48 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+European Championship 2016 Rules
+1. Normas Generales.
+The tournament will have 4 rules. The number of rounds may vary depending on the number of players. If there is an odd number of player, one of the referees will play the round to ensure that everyone can play all rounds.
+2. information on rounds.
+2.1 Armies
+The first round will have 2 mechs with 75 tons of level 1 technology. The second round will be 2 meches with 120 tons of tier 1 technology; the third round will hold 2 mech, 130 tons of Tier 2 technology.
+2.2 Preparation of the land.
+The players will play on two normal Battletech maps. The maps will be ready and there will be special maps, with the players drawing 2d6. The winner will choose the deployment side (you can do it along and wide).
+2.3 Use of Edge.
+Each player may use an edge point in each round. The player will announce that he will use the edge after a throw from his or her opponent. The new throw will be the final.
+2.4 End of round.
+The rounds will last 90 minutes. The players will be notified 20 minutes before the end so that they do not lose their game.
+Each mech will only give points for the maximum level of damage that is calculated (it will be moderated according to the table below).
+3. Puntos
+3.1 Table of points.
+Players will earn points for damage to enemy mechs according to the following table.
+BV mech Level of damage
+Destroyed Critically Damaged Heavily Damaging Touched
+2401-x 250 188 114 88 63
+2301-2400 240 180 110 84 60
+2201-2300 230 173 105 81 68
+2101-2200 220 165 99 77 55
+2001-2100 210 158 95 74 53
+1901-2000 200 150 90 70 50
+1801-1900 190 143 86 67 48
+1701-1800 180 135 81 63 46
+1601-1700 170 128 77 60 43
+1501-1600 160 120 72 56 40
+1401-1500 150 113 68 53 38
+1301-1400 140 105 63 49 35
+1201-1300 130 98 59 46 33
+1101-1200 120 90 54 42 30
+1001-1100 110 83 50 39 28
+901-1000 100 75 45 35 25
+801-900 90 68 41 32 23
+701-800 80 60 36 8 20
+601-700 70 53 32 25 17
+501-600 60 45 27 21 15
+0-500 50 38 23 18 13
+3.2 Mech destroyed.
+A mech is considered destroyed if it meets the requirements of Total Warfare.
+3.3 mech critical.
+A mech is considered critical if it meets one or more of the following conditions:
+- No weapons or ammunition for weapons (not applicable to mechs with any energy weapon)
+- Amputation of 2 legs (4 for quads)
+- Amputation of a leg if both arms are lost.
+- Amputation of a leg if the mech impacts the gyroscope.
+- Two impacts on the engine.
+- 2 Impacts on sensors
+- Two impacts on the gyroscope.
+- Mechwarrior with four or more wounds or unconscious.
+- The Mech has lost over 80% of its armor.
+- The Mech has lost more than 25% of its internal structure.
+3.4 Mech very damaged.
+A mech is considered to be very damaged if it meets one or more of the following requirements:
+- 1 impact on the engine and 1 impact to the gyroscope.
+- Armamento Principal destruido.
+- Two or more weapons destroyed or without ammunition.
+- Lose a side torso.
+- Perder ambos brazos.
+- Lose a leg (two for quads).
+- The mech has lost over 60% of its armor.
+- The mech has lost more than 15% of its internal structure.
+3.5 Mech damaged.
+A mech is considered damaged if it fulfils one or more of the following conditions:
+- Lose an arm (or a leg for quads).
+- 1 impact on the engine.
+- 1 impact on the gyroscope.
+- The mech has lost over 40% of its armor.
+- The mech has lost more than 10% of its internal structure.
+3.6 deteriorated mech
+The mech is considered to be deteriorated if it meets one or more of the following conditions:
+- Any critical impact.
+- The mech has lost more than 20% of its armor.
+4. the Swiss system and classification.
+The Swiss-style tournament is designed to match players with the same skill in each round to ensure matched matches.
+4.1 First round.
+In the first round, there will be two types of players:
+To players who have won European tournaments, players with blood names, the champion of the last local tournament and the player who has won the Friday match.
+B. The rest of the players.
+Group A players will play against rank A players. If there are an odd number of group A players, a random player will play a random member of rank B
+Group B players shall play against group B players with the exception mentioned.
+4.2 Second round.
+In the second round there will be three groups of players
+To players who won the first round
+B Players who lost the first round
+C players who tied the first round
+Group A players will play against Group A.
+Group B players will play against Group B
+Players in group C (if more than 2) will play with players in group B. If there are two, they will play randomly against group A or group B).
+To ensure equality and interesting matches, players in the same group will play players in that group with the most similar points possible.
+The points are the difference between the damage caused and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53.
+The players in the same group with the most points will fight, then the next ones will come.
+Group C players shall be used, if possible, to match the groups and avoid having odd numbers of players in groups A and B.
+4.3 Tercera Ronda
+In the third round, the following groups of players will be:
+To players with two wins
+B players with one win and one draw.
+C Players with a win and a loss
+D Players with two losses
+Group A players will play against Group A
+Group B players will play against Group B
+Group C players will play against Group C
+Group D players will play against Group D
+To ensure equality and interesting matches, players in the same group will play players in that group with the most similar points possible.
+The points are the difference between the damage done and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53. The result is +147.
+The players in the same group with the most points will fight, then the next ones will come.
+If possible, players with a tie will be used to level up and down groups and avoid odd matches.
+4.4 Cuarta ronda.
+In the third round, the following groups of players will be:
+To players with three wins.
+B players with two wins and one draw.
+C Players with two wins and one loss.
+D Players with one win, one loss and one draw.
+And players with one win and two losses.
+F players with two draws and one defeat.
+G Players with one draw and two losses.
+H players with three losses.
+Group A players will play against Group A
+Group B players will play against Group B
+Group C players will play against Group C
+Group D players will play against Group D
+Group E players will play against group E players
+Group F players will play against Group F
+Group G players will play against Group G
+Group H players will play against Group H
+To ensure equality and interesting matches, players in the same group will play players in that group with the most similar points possible.
+The points are the difference between the damage done and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53. The result is +147. If he has the same in the second match he has 294 points. If he passes the same on the third he will have 441.
+The players in the same group with the most points will fight, then the next ones will come.
+If possible, players with a tie will be used to level up and down groups and avoid odd matches.
+The player from Group A of the fourth round with the most points will be the winner of the tournament.
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: Travel advice for foreigners
+Posted: Wed Jun 29, 2016 10:49 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Travel advice
+Welcome to the 2016 European Tournament, which will be held this year at Hospitalet de Llobregat, Barcelona.
+¿Cuando?
+As you're probably aware, it's September 16 to 18th, with a game on Friday afternoon, the tournament on Saturday, and the blood name tournament Sunday.
+https://www.google.es/maps/place/Centre ... gQ_BIIbzAN
+¿Dónde?
+It will be held in the Aula de Cultura de Sant Josep, located on Avenida Isabel la Católica 32, Hospitalet de Llobregat, Barcelona, headquarters of the Club Necronomicons.
+This is the website:
+http://www.ccsantjosep.cat/
+This is the location on google maps.
+https://www.google.es/maps/place/Centre ... gQ_BIIbzAN
+Any recommended hotels?
+Yes, we have looked for a suitable hotel nearby and we have found it. It is the Hotel Aura Park Sud Apartments. Unfortunately, we could not get discounts but the site is cheap, it is fine and it is well located. It's on Avenida Fabregada, 54-56 of Hospitalet de Llobregat, Barcelona.
+Here is the website:
+http://www.auraparkaparthotel.com/
+Here's the location on google maps (as you can see, it's near the Culture Hall):
+https://www.google.es/maps/place/Aparta ... d2.1074468
+Both the hotel and the classroom are close to supermarkets, pubs, restaurants and shops. There are several parking lots nearby.
+How do I get there?
+In the plane:
+From Barcelona to El Prat, it is quite easy to get from the Prat Airport. There is a metro line (the new southern L9) that ends at the airport. The easiest way to get there is to take that line to Plaza Europa station. There you take the link of the Generalitat de Catalunya Railroes (FGC, a local train line) and head towards Llobregat to the Sant Josep station (two stops further). You will be less than 500 metres from both the hotel and the classroom.
+There's an alternate way. You take the L9 south up to Torrassa Station. Then you link with L1 (towards Bellvitge Hospital, NOT the other way) and go to Can Serra Station, two stops away. Again, you are 500 meters away from both the Venue and the Hotel.
+There is an alternative route: follow the L9 to Torrassa station, take the link to the L1 (Bellvitge Hospital address) and get off at Can Serra station (two stations beyond).
+Here's a link to the subway plane (Hospitalet is on the left side, down):
+http://www.metrobarcelona.es/img_lineas ... celona.gif
+b) From Girona (also known as Barcelona North).
+First of all, the airport's name is somewhat misleading. It is 100 kms away from Barcelona. However, there are a few ways to arrive. By far, the easiest choice is taking a bus. There are 2 bus lines from the airport to Barcelona. They are from a private operator called Sagalés. They're the lines 602 and 604. They depart every hour and arrive at Barcelona Nord Bus Station.
+b) From Girona (also known as Barcelona Norte)
+The airport is located 100 kilometers from Barcelona, but it can be reached in several ways. From far away the easiest is to take a bus. There are two bus lines from the airport to Barcelona. They are owned by a private company called Sagalés. They're lines 602 and 604. They leave every hour and arrive at the bus station of Barcelona's Nord Station.
+Here's the company information, complete with schedules.
+http://www.sagales.com/en/search-result ... 16+19%3A17
+Barcelona Estació del Nord bus station is 200 metres from a metro station on L1 (Arco de Triunfo station, on the corner of Vilanova Avenue with the Paseo de San Juan. There is a nice triumphal arch that serves as a reference. Take that line towards Bellvitge Hospital and get off at Can Serra station (at 13 stops, about 25 minutes)
+This is a link to the Northern Station area.
+https://www.google.es/maps/place/Estaci ... d2.1828274
+By train:
+Barcelona Sants Station is a very important communication hub. All international trains stop there. After arriving there you can use the metro. Just take the L5 towards Cornellà Centre and travel one station to the stop at Plaza de Sants. There take the l1 towards Bellvitge Hospital and disembark at Can Serra, 5 stops later.
+There is another option, the nearby train lines.The stop at Hospitalet de Llobregat (not Bellvitge) is a stop at Sants station.The halt is 200 metres from the Culture Hall.
+Here's the map page:
+http://www.renfe.com/viajeros/cercanias ... elona.html
+Consejos extra:
+- Be careful with the plugs, the English and Irish plugs are different, you'll need a plugs adapter, you can find them at airports or ferry stations.
+As always, tap water is not recommended for foreign tourists.
+Weather is expected to be 35 to 30 degrees with a humidity of 50 to 90 percent.
+-Phones of interest
+012 Emergencias generales
+088 Police
+092 Local police
+080 Bomberos
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Wed Jun 29, 2016 10:50 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Facebook event:
+https://www.facebook.com/events/518639081642284/
+_________________
+Unapologetic Davion imperialist.
+Top
+Redsquig
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Thu Jun 30, 2016 9:14 am
+Newbie
+Joined: Thu Dec 20, 2012 12:15 pm
+Posts: 18
+Location: Barcelona
+Has thanked: 2 time
+Have thanks: 0 time
+Friday night mech, inner sphere, but level?
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Thu Jun 30, 2016 9:24 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+It's 3067 technology, legal indoor tournament sphere (heavy PPC yes, compact cabin no, for example).
+_________________
+Unapologetic Davion imperialist.
+Top
+Redsquig
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Fri Jul 01, 2016 8:46 am
+Newbie
+Joined: Thu Dec 20, 2012 12:15 pm
+Posts: 18
+Location: Barcelona
+Has thanked: 2 time
+Have thanks: 0 time
+Following my weight level, as you mean customizing it, I can:
+Design a Mech from scratch
+Take an existing mech and change it to four modules
+Just change the pilot between 3-4/3-4
+It's just that we're gonna be a little late and we want to "train" to cool off.
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Tue Jul 05, 2016 10:04 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+You can do a zero mech, put all the lasers on an original Atlas forward or come with a regular mech with a tricked pilot.
+_________________
+Unapologetic Davion imperialist.
+Top
+Redsquig
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Tue Jul 05, 2016 11:58 pm
+Newbie
+Joined: Thu Dec 20, 2012 12:15 pm
+Posts: 18
+Location: Barcelona
+Has thanked: 2 time
+Have thanks: 0 time
+We're working on it.
+Top
+God and Davion
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Mon Aug 08, 2016 12:20 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Hello! The list of confirmed armies is already here. All mechwarriors are 4/5. From here, I take the opportunity to thank the group of mewchwarriers from Barcelona for helping me test the armies, with special thanks to Kira, who has been sweeping the ground with me these past few months.
+Regarding the designs of the Friday combat... in principle anything that is level 2 (or TW tournament) valid for 3067 of the Inner Sphere is allowed. That includes the lightweight CPP, the short CPP (or snub-nose) and the heavy CPP. The mech cannot exceed the 2850 limit with the modified mechwarrior.
+And well... we can't get any more stuff out yet... but several evil projects across the Atlantic are being laid around the European Championship.
+_________________
+Unapologetic Davion imperialist.
+Top
+Salvitas
+Post subject: Re: TORNEO EUROPEO 2016
+Posted: Fri Aug 12, 2016 6:24 pm
+Regular
+Joined: Fri May 22, 2009 3:06 pm
+Posts: 45
+Has thanked: 0 time
+Have thanks: 0 time
+I may abandon my retirement for this event...
+Top
+Display posts from previous: All posts 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sort by Author Date of publication Subject Ascending Descending
+Page 1 of 2
+[ 19 mensajes ]
+Go to page 1, 2 Next
+Board index » ClassicBattletech » Games, Meetups and Tournaments
+Contact Us | All times are UTC + 1 hour [ DST ]
+Who is online
+Users browsing this Forum: No registered users visiting the Forum and 0 guests
+You can't open up new topics in this forum.
+You can't answer questions on this forum.
+You can't edit your messages on this forum.
+You can't delete your messages on this forum.
+You can't send attachments to this forum.
+Search for:
+Jump to:
+Select a forum
+------------------
+ClassicBattletech
+News
+General Discussion
+Introductions
+Games, Meetups and Tournaments
+BattleTech World
+Rules
+Officers' Lounge
+Help Desk
+Workshop
+Painting Workshop
+Arsenal
+Software
+TRO 2011
+Inner Sphere Vehicles
+Inner Sphere Mechs
+Clan Vehicles
+Clan Mechs
+Other Units
+TRO 2012
+Roleplaying and Games
+Where to Play
+Suggestions
+Drums of War
+NBT League
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+Switch to mobile style
+Hosted by © 2016 FreeForums.org | Create a free forum | Powered by phpBB
+A Member of the Crowdgather Forum Community
+About FreeForums
+Legal
+Advertise Here
+Investors
+Contact FreeForums.org
+Report Violation
+suspicion-preferred

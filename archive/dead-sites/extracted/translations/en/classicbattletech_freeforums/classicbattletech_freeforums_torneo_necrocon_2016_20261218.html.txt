@@ -7,28 +7,275 @@ Method: Local neural machine translation (facebook/nllb-200-distilled-600M model
 Coverage: full extracted text (14063 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://classicbattletech.freeforums.org/post11365.html WAYBACK CAPTURE: 20170205060226 FILE: pages/clasticbattlettech_freeforum/classicbattletch_freforums_tournament_necrocon_2016_20261218.html TITLE: ClassicBattletex.es  See Theme - Necrocon 2016 Page Contact Us Portal Identify Register Arcade Calendar Chat FAQ It is currently Dom Feb 05, 2017 8:02 am  Have a few active posts  Watch the latest posts ♂️ See the latest Posts  View the past few months  Thank you  All times are + 1 hour   Destroyed  MORE 
+SOURCE: http://classicbattletech.freeforums.org/post11365.html
+WAYBACK CAPTURE: 20170205060226
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_torneo_necrocon_2016_20261218.html
+TITLE: ClassicBattletech.es » Ver Tema - Torneo Necrocon 2016
 
-As every year (and we're already heading to the 15th edition) there will be Battletech at the Necrocon Days, organized by the Necronomicon's Role Club. On Friday 21 we'll have free matches, Saturday 22 we've got a big tournament and Sunday a set-up match The venue is the old one: Saint Joseph Cultural Center, on Isabel Avenue the Catholic Hospitallet of Llobregat, near the Llobrigat Hospitallet station, and Metro Line 1, Serra Davi and Rambla Just Oliveras. We'll see! _________________ Imperialist without tournaments.
-
-The third round will have 2 mechs, 130 tons of level 2 technology from Interior Sphere 3067. The fourth round will be with 2 meches with 120 tons of Level 2 Clan 3066. The lists are pre-set and players will be limited to deciding which pair to use before each match, knowing the map but not the mechs of the opponent. 2.2 Ground preparation. Players will play on two normal Battletech maps. The maps will be ready and there will be specials. Player will shoot 2d6. The winner opponent will choose the side of the draw (which can be done along the edge and the edges of the final edge). The units of the game will be deployed to 3 edges from the outcome, but not to the opponents' mechs.
-
-2.4 End of round. The rounds will last 90 minutes. The points will be counted and if a player has more than 20 points of advantage, he has won. If he has less than 20 is a draw. At the end of the game, players must go to the referee and bring the chips to calculate the damage, points and the final result. Each mech will only score points for the maximum level of damage that is calculated (it will be moderated according to the table below). The points are counted, and if any player has over 20 points, he won.
-
-701-800 80 60 36 8 20 601-700 70 53 25 17 501-600 60 45 27 21 15 0-500 50 38 23 18 13 3.2 Mech destroyed. A mech is considered destroyed if it meets the requirements of Total Warfare. Mechs ejected from the battlefield or fleeing are considered destroyed. 3.3 Critical mech. A mech is considered critical when it meeth one or more of the following conditions: - No weapons or ammunition for weapons (no weapons for weapons with any energy weapons) - Amputation of 2 legs (4 for quads) -Amputation to a leg if both have been lost. - Ammutation to one leg if the arm has a spinning impact on the gyroscope. - 2 in the arm. - Impact to 2 in two main armor - Impact on the main armors - Most of the impact on one side. - Impact to one side of the armor. - 1 - Mech damage or damage to the arm or armor; - Loss to the other side.
-
-- Loss of one leg (two for quads). - The mech has lost more than 60% of armour. - The mech has lost over 15% of internal structure. 3.5 Mech damaged. A mech is considered damaged if it meets one or more of the following conditions: - Lose an arm (or one leg for quades). - 1 Impact on the engine. - 1 impact on the gyroscope. - Mech has missed more than 40% of armor. - mech has missed over 10% of internal structure. 3.6 Spoiled mech It is considered spoiled if it fulfils one or several of the below conditions. - Any critical impact. - the mech has more than 20% of arming. 4. The Swiss system and classification of the mech are designed to ensure that the European player has lost the same round of the tournament with the first round and the remaining players of the first and fourth round of tournament will have the same ability to play the game.
-
-4.2 Second round There will be three groups of A players Players who won the first round B Players that lost the first Round C Players which drew the firstround C Player who drew a draw The players of Group A play against players of group A Players of Group B play against player of group B Player of Group C players (if more than 2) Players from Group C Play players If there are two, they will play randomly against group A or group B. To ensure equality and obtaining the total points, the players of the group B play with the same number of points and the player of the same group has lost a total of more than 200 points.
-
-The players in group C will be used, if possible, to match the groups and avoid having odd numbers of players in groups A and B. 4.3 Third Round In the third round there will be the following groups of players: A Players with two victories B Players who have a win and a draw. C Players whose wins and losses are equal.
-
-The points are the difference between the damage caused and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53. The result is +147. If he has the same in the second match he has 294 points. The players in the same group with the most points will fight, then the next ones will come. To avoid repeated matches it is possible to change the order. If possible, the players with draws will be used to match the upper and lower groups and avoid even draws. 4.4 Four round. In the third round there will be the following groups of players: A players with three wins. B players with two wins and one draw. C players with one win and one defeat, D players with a win, one defeats and one loss. A players play with two losses and A players against two losers and A team players with the group A players and A teams with two defeats.
-
-Group C players will play against group C players Group D players will be playing against group D players Group E players will game against group E players Group F players will match against group F players Group G players will fight group G players Group H players will face group H players To ensure equality and interesting matches, players from the same group will play with players from that same group with the most similar number of points possible. The points are the difference between the damage caused and the damage received in each round. For example, if a player has destroyed two enemy teams for a total of 2000 BVs and has scored 200 points and lost 53.
-
-If possible, the players with the tie will be used to match the upper and lower groups and avoid odd pairs. The player in Group A of the fourth round with the most points will be the winner of the tournament. _________________ Imperialist Davion without complexes. ➡️ ➡➡️ Top ➡🏻 ➡🏼 ➡✔️ God and Davion ➡ ➡ Post subject: Army lists Posted: Sab Oct 08, 2016 12:39 pm ➡✅ MIIO ➡ ✔️ Joined: Jue Nov 15, 2007 10:19 pm Posts: 2482 Has thanked: 1 time Have thanks: 17 time Have a time ➡
-
-Cauldron Born H  Hoplite C Lupus B  Mad Dog A Linebacker D  Hopplite C C Crimson Langur A-Bowman 2 _________________ Imperialist Davion without complexes. ➡️ ➡➡️ Top ➡🏻 ➡✔ Display posts from previous: All posts from 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sort by Author Published date Ascending issue Downstream ➡ ➡© Page 1 of 1 ➡ ✔️ Page 1 ✍️ ✍🏻 ✍ ✍ Board index  ClassicBattletech   Remaining Games and Tournaments Contact Us All times are UTC + 1 World ➡🏼 ➡￼￼￼ Who is online ➡ Users on this forum: There are no messages on the forum ➡✍️ No new items can be opened on this Forum ➡
-
-Where to play War Drums League NBT Off Topics Games Moe's Bar Videos The Persian Zook ∙ Switch to mobile style Hosted by © 2017 FreeForums.org ∙ Create a free forum ∙ Powered by phpBB A Member of the Crowdgather Forum Community About FreeForms ∙ Legal ∙ Advertise Here ∙ Investors ∙ Contact FreeForoms.org Report Violation suspicion-preferred
+Portal
+Log in
+Register
+Arcade
+Calendar
+Chat
+FAQ
+Search
+It is currently Sun Feb 05, 2017 8:02 am
+View unanswered posts | View active topics
+Board index » ClassicBattletech » Games, Meetups and Tournaments
+Contact Us | All times are UTC + 1 hour [ DST ]
+Welcome
+Welcome to ClassicBattletech.es
+You're entering as a guest with limited access to many of the forum's features, registering in our community, you can write on the forum and send private messages with other members, answer surveys, upload content and other special features.
+Torneo Necrocon 2016
+Page 1 of 1
+[ 3 mensajes ]
+Print view
+Previous topic | Next topic
+Author
+Message
+God and Davion
+Post subject: Torneo Necrocon 2016
+Posted: Sat Oct 08, 2016 12:37 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+As every year (and we're already heading for the 15th edition) there will be Battletech at the Necrocon days, organized by the Necronomicon's role club.
+The place is the usual:
+Cultural Centre of Sant Josep, on the 32nd Avenida Isabel la Católica. Hospitalet de Llobregat, near the Hospitalets de L Lobregat train station, and the 1st metro line, Can Serra and Rambla Just Oliveras stations.
+I'll see you guys!
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: The rules!
+Posted: Sat Oct 08, 2016 12:38 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Normas torneo Necrocon
+1. Normas Generales.
+The tournament will have 4 rounds. The number of rounds may vary depending on the number of players. If there is an odd number of player, one of the referees will play the round to ensure that everyone can play all rounds.[citation needed] Matches will be played using the Swiss format of tournaments.
+2. information on rounds.
+2.1 Armies
+The first round will have 2 mechs with 75 tons of level 1 technology. The second round will be 2 meches with 120 tons of tier 1 technology.[1] The third round will feature 2 mech, 130 tons of Tier 2 technology from Interior Sphere 3067. The fourth round will include 2 mechses with 120 tonnes of tier 2 Clan 3067 technology.[2] The lists are pre-set and players will be limited to deciding which pair to use before each match, knowing the map, but not the mechs of the opponent.
+2.2 Preparation of the land.
+The players will play on two normal Battletech maps. The maps will be ready and there will be special maps, with the players drawing 2d6. The winner will choose the deployment side (you can do it along and wide).
+2.3 Use of Edge.
+Each player may use an edge point in each round. The player will announce that he will use the edge after a throw from his or her opponent. The new throw will be the final.
+2.4 End of round.
+The rounds will last 90 minutes. The players will be notified 20 minutes before the end so that they do not lose their game.
+Each mech will only give points for the maximum level of damage that is calculated (it will be moderated according to the table below).
+3. Puntos
+3.1 Table of points.
+Players will earn points for damage to enemy mechs according to the following table.
+BV mech Level of damage
+Destroyed Critically Damaged Heavily Damaging Touched
+2401-x 250 188 114 88 63
+2301-2400 240 180 110 84 60
+2201-2300 230 173 105 81 68
+2101-2200 220 165 99 77 55
+2001-2100 210 158 95 74 53
+1901-2000 200 150 90 70 50
+1801-1900 190 143 86 67 48
+1701-1800 180 135 81 63 46
+1601-1700 170 128 77 60 43
+1501-1600 160 120 72 56 40
+1401-1500 150 113 68 53 38
+1301-1400 140 105 63 49 35
+1201-1300 130 98 59 46 33
+1101-1200 120 90 54 42 30
+1001-1100 110 83 50 39 28
+901-1000 100 75 45 35 25
+801-900 90 68 41 32 23
+701-800 80 60 36 8 20
+601-700 70 53 32 25 17
+501-600 60 45 27 21 15
+0-500 50 38 23 18 13
+3.2 Mech destroyed.
+A mech is considered destroyed if it meets the requirements of Total Warfare.
+3.3 mech critical.
+A mech is considered critical if it meets one or more of the following conditions:
+- No weapons or ammunition for weapons (not applicable to mechs with any energy weapon)
+- Amputation of 2 legs (4 for quads)
+- Amputation of a leg if both arms are lost.
+- Amputation of a leg if the mech impacts the gyroscope.
+- Two impacts on the engine.
+- 2 Impacts on sensors
+- Two impacts on the gyroscope.
+- Mechwarrior with four or more wounds or unconscious.
+- The Mech has lost over 80% of its armor.
+- The Mech has lost more than 25% of its internal structure.
+3.4 Mech very damaged.
+A mech is considered to be very damaged if it meets one or more of the following requirements:
+- 1 impact on the engine and 1 impact to the gyroscope.
+- Armamento Principal destruido.
+- 2 or more weapons destroyed or without ammunition.
+- Lose a side torso.
+- Perder ambos brazos.
+- Lose a leg (two for quads).
+- The mech has lost over 60% of its armor.
+- The mech has lost more than 15% of its internal structure.
+3.5 Mech damaged.
+A mech is considered damaged if it fulfils one or more of the following conditions:
+- Lose an arm (or a leg for quads).
+- 1 impact on the engine.
+- 1 impact on the gyroscope.
+- The mech has lost more than 40% of its armor.
+- The mech has lost more than 10% of its internal structure.
+3.6 deteriorated mech
+The mech is considered to be deteriorated if it meets one or more of the following conditions:
+- Any critical impact.
+- The mech has lost more than 20% of its armor.
+4. the Swiss system and classification.
+The Swiss-style tournament is designed to match players with the same skill in each round to ensure matched matches.
+4.1 First round.
+In the first round, there will be two types of players:
+To players who have won European tournaments, players with blood names, the champion of the last local tournament and the player who has won the Friday match.
+B the rest of the players.
+Group A players will play against rank A players. If there are an odd number of group A players, a random player will play a random member of rank B
+Group B players shall play against group B players with the exception mentioned.
+4.2 Second round.
+In the second round there will be three groups of players
+To players who won the first round
+B Players who lost the first round
+C players who tied the first round
+Group A players will play against Group A.
+Group B players will play against Group B
+Players in group C (if more than 2) will play with players in group B. If there are two, they will play randomly against group A or group B).
+To ensure equality and interesting matches, players in the same group will play players in that group with the most similar points possible.
+The points are the difference between the damage caused and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53.
+The players in the same group with the most points will fight, then the next ones will come.
+Group C players shall be used, if possible, to match the groups and avoid having odd numbers of players in groups A and B.
+4.3 Tercera Ronda
+In the third round, the following groups of players will be:
+To players with two wins
+B players with one win and one draw.
+C Players with a win and a loss
+D Players with two losses
+Group A players will play against Group A
+Group B players will play against Group B
+Group C players will play against Group C
+Group D players will play against Group D
+To ensure equality and interesting matches, players in the same group will play players in that group with the most similar points possible.
+The points are the difference between the damage done and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53. The result is +147.
+The players in the same group with the most points will fight, then the next ones will come.
+If possible, players with a tie will be used to match up and down groups and avoid odd matches.
+4.4 Cuarta ronda.
+In the third round, the following groups of players will be:
+To players with three wins.
+B players with two wins and one draw.
+C Players with two wins and one loss.
+D Players with one win, one loss and one draw.
+And players with one win and two losses.
+F players with two draws and one defeat.
+G Players with one draw and two losses.
+H players with three losses.
+Group A players will play against Group A
+Group B players will play against Group B
+Group C players will play against Group C
+Group D players will play against Group D
+Group E players will play against group E players
+Group F players will play against Group F
+Group G players will play against Group G
+Group H players will play against Group H
+To ensure equality and interesting matches, players in the same group will play players in that group with the most similar points possible.
+The points are the difference between the damage done and the damage received in each round. For example, if a player has destroyed two enemy mechs for a total of 2000 BV and has been damaged one gets 200 points and loses 53. The result is +147. If he has the same in the second match he has 294 points. If he passes the same on the third he will have 441.
+The players in the same group with the most points will fight, then the next ones will come.
+If possible, players with a tie will be used to match up and down groups and avoid odd matches.
+The player from Group A of the fourth round with the most points will be the winner of the tournament.
+_________________
+Unapologetic Davion imperialist.
+Top
+God and Davion
+Post subject: List of army
+Posted: Sat Oct 08, 2016 12:39 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+List of army
+Round 1: 75 tonnes introductory technology (level 1)
+Swordsman SW2 - Firestarter FS9-A
+Vindicator VND-1R – Hermes HER-1A
+Cicada CDA-3C – Wolfhound WLF-1B
+Panther PNT-8Z – Clint CLNT-2-3T
+Round 2: 120 tonnes of introductory technology (level 1)
+Warhammer WHM-6K – Trebuchet TBT-5J
+Cataphract CFT-2X – Enforcer ENF-4R
+Catapult CPLT-C1- Griffin GRF-1S
+Hammerhands HMH-3D – Phoenix Hawk PXH-1
+Round 3: 130 tonnes of technology for the tournament
+Catapract CTF-3LL – Starslayer STY-3C
+Caesar CES-4S – Huron Warrior HUR-WO-R40
+Hercules HRC-LS-9001 – Blitzkrieg BTZ-3F
+Jagermech JM6-D4 – Wolverine WVR-7K
+Round 4.120 tonnes Clan 3067 tournament technology
+Cauldron Born H – Hoplite C
+Lupus B – Mad Dog A
+Linebacker D – Hoplite C
+Crimson Langur A-Bowman 2
+_________________
+Unapologetic Davion imperialist.
+Top
+Display posts from previous: All posts 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sort by Author Date of publication Subject Ascending Descending
+Page 1 of 1
+[ 3 mensajes ]
+Board index » ClassicBattletech » Games, Meetups and Tournaments
+Contact Us | All times are UTC + 1 hour [ DST ]
+Who is online
+Users browsing this Forum: No registered users visiting the Forum and 0 guests
+You can't open up new topics in this forum.
+You can't answer questions on this forum.
+You can't edit your messages on this forum.
+You can't delete your messages on this forum.
+You can't send attachments to this forum.
+Search for:
+Jump to:
+Select a forum
+------------------
+ClassicBattletech
+News
+General Discussion
+Introductions
+Games, Meetups and Tournaments
+BattleTech World
+Rules
+Officers' Lounge
+Help Desk
+Workshop
+Painting Workshop
+Arsenal
+Software
+TRO 2011
+Inner Sphere Vehicles
+Inner Sphere Mechs
+Clan Vehicles
+Clan Mechs
+Other Units
+TRO 2012
+Roleplaying and Games
+Where to Play
+Suggestions
+Drums of War
+NBT League
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+Switch to mobile style
+Hosted by © 2017 FreeForums.org | Create a free forum | Powered by phpBB
+A Member of the Crowdgather Forum Community
+About FreeForums
+Legal
+Advertise Here
+Investors
+Contact FreeForums.org
+Report Violation
+suspicion-preferred

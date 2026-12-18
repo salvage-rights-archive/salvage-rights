@@ -7,34 +7,197 @@ Method: Local neural machine translation (facebook/nllb-200-distilled-600M model
 Coverage: full extracted text (16229 characters)
 Translation date: 2026-12-18
 ---
-Source: http://classicbattletech.freeforums.org:80/viewtopic.php?f=22&t=371 WAYBACK CAPTURE: 20091220204201 FILE: pages/clasticbattlettech_freeforum/classicbattletch_Freeforums_los_mechs_de_asalto_y_tu_20261218.html TITLE: ClassicBattleteach.es  View topic - The Mechs of Assault and You.
+SOURCE: http://classicbattletech.freeforums.org:80/viewtopic.php?f=22&t=371
+WAYBACK CAPTURE: 20091220204201
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_los_mechs_de_asalto_y_tu_20261218.html
+TITLE: ClassicBattletech.es » View topic - Los mechs de asalto y tú.
 
-This article is about assault mechs, their types and how to handle them. It is not a definitive article, you can always find more optimal ways or more effective tactics, but I hope this will help less experienced players. What is an assault mech? It is an 80 to 100 ton mech, which usually has more weapons than other mechs and more armor. The basic mission of an assaul mech is to get into the heart of the battle and accumulate mechs until they fall.
-
-Mechs 4/6. Mechs of assault 4/6, in my opinion, should be treated like other mechs 4/ 6, are like heavy mechs but with some additional advantage, such as physical attacks and internal structure. They are not carried differently from heavy weights. This category is extra because weight does play a factor. Mechs 4, which are 80 and 85 tonnes, such the Victor, Thug, Char, and 4/6) are more powerful, have better internal movements, and have better attack structure, blindage, and are better than Zeus, and even have better physical movements and structure.
-
-If you put a 4/6 assault mech into a fight with 4/6 heavy mechs it's obvious you'll have an advantage. This is especially noticeable in certain short-range combat-oriented mechs, such as the BattleMaster. A Warhammer/BattleMaster duel is usually out of balance in a short time. 4/6 mechs over 85 tons cease to be as effective by engine weight. The Cyclops is no wonder though it'll be similar to the 3025 Hunchback. It's a little better, but it'd be no consolation if you take it seriously. The Banshee has more armor and less heavy weapons.
-
-This doesn't change much with weight. The 80 ton Awesome is as dangerous (for some even more) as the Atlas. The Stalker is also a clear example of this. Weapons. Armour. Radiators. Danger. These are the most dangerous mechs of all. The trick is that they are the ones that move the least. Taktics for assault mechs. In 3025 these mechs have a lot of firepower, especially close up. It's very interesting to note that in a short distance combat an assault mech will get less damage than it will cause. That, combined with the greater armor, puts them at a disadvantage.
-
-It's basic to maintain cohesion in the units. If mechs 4/6 or 5/8 are thrown on board and left behind 3/5 will go wrong. Another thing is that mechs 3/5 tend to be predictable (efficient movements are 3 or 5 forward) or inefficient. That's the biggest problem, but there are always solutions like forests. And remember that many times mechs that go for the assault mechs have less firepower. So here's part of how to take them. But there's another part. How to destroy them. Mobility.
-
-When I started playing I had a marked preference for very mobile mechs and assault mechs were relatively easy to shoot down units thanks to that. Unfortunately, with 4/5 pilots they took their blood quota before falling. But with 3/5 pilotes they quickly become lethal units for mobile and lighter units. From this it can be concluded that assault machs have a smaller weight advantage than you might expect with 4/5, where the mobilities are favored.
-
-The Archer, for example, can do a lot of damage remotely against slow units. Thanks to its heavy armor it can survive the response shots of some of them. Support mechs and wear tactics are one of the best options. Of course, isolating the assault mech is another great idea. Often a unit is the importance it is given and no more. If you focus on crushing a Stalker it may have its heavy mechs escort you first. If You attack with just your Stalcker the heavy mech of the enemy will kill you between several. 3/5 mechs, and the ground that is loaded do not go well. That's another valid tactic. To weigh the mechs 4/6 there are no special features.
-
-Post subject: Re: The assault mechs and you. Posted: Mon Dec 14, 2009 9:18 pm ➡️ Regular ➡➡️ Joined: Sun Nov 15, 2009 11:02 pm Posts: 58 Reputation: 0 Location: The Periphery...Hosea, Argentina, Buenos Aires ➡ I can attest to the power of a standard charger in 3025, like the Banshee-3E. Generally, as G&D said, the 4/6 assault mechs are nothing more than "strong hands". _________________ CBT in Argentina - The Battlete Day of Argentina ➡🏻 Top weight ➡✔️ ➡🏼 ➡ ➡ ➡ ✔️ Post subject ➡= Re: the assault chargers and you ➡: 15, 2009 7:50 am ➡✍️ ✍️ Regulated ➡
-
-In the face of that issue, the first thing that comes to mind is the one that has mov 4 and jump. (Charger? good as it's called) It's given a mediocre ability in your comments (compared to others). Well, commenting that in open field and sparsely populated areas it can be easily targeted by reaching weapons and not to say that its firepower is comparable to 50 tm mechs. Also, even though it has more mobility than most of its weight, it'll not be enough to avoid flanks organized by two or more light or medium spots.
-
-I think it's a big bug with support functions and dirty urban combat. I don't know if I'm leaving anything in the tincture, but maybe what we have to do is open a post for each mech and try out its possibilities and versions. Another machine that comes to mind now is the marauder and his older brother (El 2) With 75 tm I consider him, for power and efficiency within the assault. (Maybe it'll give me good results, I don 't know) but it' s undeniable that "big kid" is within the category we've mentioned.
-
-Highscores: 3 . In 3025 technology, where there are no XL, Endo-Steel, double radiators ... which greatly reduce the empty weight of the mech, an assault mech designed to exercise as such with a 4/6 movement is a relative advantage. There is a minimal difference between 3/5 and 4/6, a well-carried 4/6 should always have a difference between used movement and defensive bonus per movement of 1. But even if you move a 3/5 there will always be shifts in which the ratio between Movement/Freezer will be 1. You can always jump, but for color tastes... I understand that the role of an assaul is to be the center of battle.
-
-100 30,5 30,50 65 65,00 Table 2. Weight with engine XL Code: [ 4/6 ] [ 3/5 ] T.Tons T.Free %Free % Free T.FREE %Free 70 49 70,00 52,5 75,00 75 52 69,33 56,5 75.33 80 53,5 66,88 60 75,00, 85 56 65,88 64 75,29 90 57,89 67,5 67,8 75,5 95 58 61,05 71 74,74 100 56,5 56,50 74,5 74,50 In the case we deal with in this post, the assault mechs, we see for a 4/6, which from 85t (fusion) or 90t for (XL) the weight of the free kick, so in that with you and being assaulted, the move factor is M.G.G,  , ̊ ̊, √, ↓, ➡️ and the advantage of taking the most necessary t t.
-
-Ertywert, the mech you're talking about, the 4/6/4 assault one, is the Victor. I haven't commented on it in the report. It's not mediocre. The Victor is the mech with the most mobile AC20 of all 3025. But it has to pay a very high price, the armor. It has a powerful weapon and doesn't hurt more than 10 boxes and has 160 armor points (there are other versions with fewer, but those are better for suicide bombers).
-
-Marauder II and Marauder 3D have the same weapons. The 75-ton Marauder fails because of its lack of armor, its heat problems and its wonderful ton of orphaned ammunition in the left torso so you can kill it with a single critic. The 3D version is a little better than no ammunitions. The 3-M is fine for being a little more heat-efficient. Contact but there are still units, which I'll comment on later, which are known as pocket assault rifles. The Hammerhands are the clear example.
-
-You cannot edit your posts in this forum You cannot delete your posts on this forumYou cannot post attachments in this Forum. You cannot post any attachments. You can't delete your post in this discussion. You don't have the ability to post any posts. You do not have the capacity to edit your post. You are not able to delete your articles in this conversation. You have the power to create a blog.
+Portal
+Arcade
+Calendar
+Chat
+FAQ
+Last visit was: Sun Dec 20, 2009 8:42 pm
+It is currently Sun Dec 20, 2009 8:42 pm
+mechispania blog ‹ classicbattletech.es
+Board index » ClassicBattletech » Officers' Lounge
+Contact Us | All times are UTC
+The assault mechs and you.
+Page 1 of 1
+[ 6 posts ]
+Previous topic | Next topic
+Author
+Message
+God and Davion
+Post subject: The assault mechs and you.
+Posted: Mon Dec 14, 2009 9:09 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+The assault mechs and you.
+Subtlety is a virtue...
+But it's a little overrated.
+Anonymous pilot Lirano of Zeus.
+This article is about attack mechs, their types and how to handle them. It's not a definitive article, you can always find more optimal ways or more effective tactics, but I hope this will help less experienced players.
+What is an assault mech? It is a mech of 80 to 100 tons, which usually has more weapons than other mechs and more armor.
+Classification of assault mechs in 3025.
+More than the weight itself, what determines the profile of each attack mech is its mobility.
+Mechs 5/8. the charger. yes, there is a mech 5/8 of 80 tons. the engine weighs over 50 tons. and there is an Locust with more firepower. they're not very useful for frontal assaults or for entering short range combat. but they have one thing that other mechs don't have. weight. a charger can kick a 16 point damage like that.
+A kick from a side position always hits the same leg. Mechs like the Warhammer or the Marauder can't resist a medium laser and a Charger kick on the same foot without getting into criticism.
+Mechs 4/6. 4/6 assault mechs, in my opinion, should be treated like other 4/6 mechs. They are like heavy mechs but with some additional advantages, like physical attacks and internal structure.
+This category is odd because weight does play an important factor. The 80 and 85-ton mechs, such as the Victor, Thug, Battlemaster, Charger (yes, there are 4/6 versions) and Zeus are superior to heavy mechs of the same movement, have more armor, more internal structure, have stronger physical attacks and are equally or better armed.
+If you put a 4/6 assault mech into a match with 4/6 heavy mechs it is obvious that you will have an advantage. This is especially noticeable in certain mechs oriented to short-range combat, such as the BattleMaster.
+The 4/6 mechs over 85 tons cease to be so effective by the weight of the engine. The Cyclops is no wonder though it is similar to the 3025 Hunchback. It is a little better, but it is no consolation to take you seriously. The Banshee has more armor and fewer weapons. Its powerful physical attack is reduced by the minimization of its main weapons. It's not an absolute loser, but requires delicacy to carry it well and shoot one mech and kick another.
+Mechs 3/5. heavy cavalry. yes, although it sounds strange mechs 3/5 are considered heavy cavalries. but it has nothing to do with mobility. heavy cavallery was a type of unit that made the earth tremble at its pass, it was the old equivalent of the tank, the slow unit that is indestructible and can do you a lot of harm.
+This doesn't change much with weight. The 80-ton Awesome is as dangerous (for some even more) than the Atlas. The Stalker is also a clear example of this. Weapons. Armour. Radiators. Danger. These are the most dangerous mechs of all.
+Tactics for assault mechs.
+In 3025 these mechs have a lot of firepower, especially close-up. It is very interesting to note that in a short-range combat an assault mech will receive less damage than it will cause. That, combined with the larger armor, puts the others at a disadvantage.
+Again, this is a little basic, but I've seen a lot of losing fights for people who have been left behind or for people that have been backed up doing support jobs when they can do much more damage up close.
+It's basic to keep a cohesion in the units. If mechs 4/6 or 5/8 are thrown on board and left behind 3/5 will go wrong. Another thing is that mechs 3/5 tend to be predictable (efficient movements are 3 or 5 forward) or inefficient. That's the biggest problem, but there are always solutions like forests. And remember that many times mechs that go for the assault mech have less firepower.
+So far, the part about how to take them, but there's another part, how to destroy them.
+The assault mechs, especially in the 3025, especially the most dangerous, are not outstanding for their mobility.
+So the first problem they have is getting to the direct confrontation. The other problem is their low defensive modifications per movement. An assault mech is usually an easier target than others for their little movement and that's bad.
+That means that the whole army can slow down to go at their own pace. That means the opponent can look for an advantageous position or can more easily isolate those units. Very mobile units can do a lot of damage. When I started playing I had a marked preference for very mobile mechs and assault mechs were relatively easy units to shoot down thanks to that. Unfortunately, with 4/5 pilots they took their blood share before falling. But with 3/5 pillars they quickly become lethal units for mobile and lighter units.
+From this it can be concluded that assault mechs have a smaller advantage than one might expect with 4/5 pilots, where mobility is more favored. With 3/5 pilotes and static tactics mobility ceases to be so useful and assault mechs become fearsome.
+But there's another factor to add, the range. I've mentioned that things like getting close to three boxes of a Stalker is bad. But there are mechs that can do a lot of damage at a great distance, almost ideal for dropping assault mechs.
+The Archer, for example, can do a lot of damage remotely against slow units. Thanks to its heavy armor it can survive the response shots of some of them.
+Of course, isolating the assault mech is another great idea. Many times a unit is given the importance it deserves and no more. If you focus on crushing a Stalker, its heavy escort mechs may kill you first. If your attack is only with your Stalcker, the enemy's heavy mechs will kill you among several. 3/5 mechs and broken ground don't go well. That's another valid tactic.
+To combat mechs 4/6 there are no special tactics, they are usually more powerful heavy mechs, with the same mobility as the average, so they must be carried or attacked as would be done with a heavy mech, with special caution with physical attacks.
+Well, I hope this towel is of use to anyone, but I'll be back on the payload soon with 3050 technology and beyond.
+_________________
+Battletech Agent 346.
+Top
+Mekorig
+Post subject: Re: The assault mechs and you.
+Posted: Mon Dec 14, 2009 9:18 pm
+Regular
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+I can attest to the power of a standard Charger in 3025, like the Banshee-3E. Generally, as G&D said, 4/6 assault mechs are nothing more than "small heavyweights".
+_________________
+CBT in Argentina - The Battletechero Blog of Argentina
+Top
+ERTYWERT
+Post subject: Re: The assault mechs and you.
+Posted: Tue Dec 15, 2009 7:50 am
+Regular
+Joined: Mon Aug 31, 2009 3:21 pm
+Posts: 39
+Reputation: 0
+Highscores: 5
+We've already talked about how each mech has its use.
+I'm not even allowed to hold my books, but I've got a good idea and you understand.
+You've been talking about mobility and weight.
+In the face of that subject, the first thing that comes to mind is the one that has mov 4 and jump. (Charger? good as it's called) It's given a mediocre capacity in your comments (compared to others).
+It's not always necessary to make everyone green altogether, so let's see its benefits: Its jumping ability gives a chance to be a very gentle monster, which can face (or at least scare the other player) something smaller and avoid flanking more powerful brothers.
+I don't know if I'm gonna leave anything in the tin but maybe what we need to do is open up a post for each mech and in it we'll deal with its possibilities and versions.
+Another machine that comes to mind now is the marauder and his older brother (El 2)
+I think it is a good thing that the Commission has not yet done anything about the situation in the Member States.
+The firepower is slightly outstripped by others, but even being 3/5, it gives some leaps that increase its versatility and missions. (which are often desired in the little brother) Its armor is a hard armour difficult to penetrate and the range that its weapons allow, it is a dangerous curtain to penetrate.
+_________________
+__________________________________________________
+Top
+xanton
+Post subject: Re: The assault mechs and you.
+Posted: Tue Dec 15, 2009 10:57 am
+Loki
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+In 3025 technology, where there are no XL, Endo-Steel, double radiators... that greatly reduce the empty weight of the mech, an assault mech designed to exercise as such with a 4/6 motion is a relative advantage.
+There's a minimal difference between 3/5 and 4/6, a well-carried 4/6 should always have a difference between used motion and defensive bonus per 1 motion. But no matter how well you move a 3/5 there will always be turns where the ratio between motion/penalty is less than 1.
+You can always jump, but for color tastes...
+I understand that the role of an assault mech is to be the center of the battle, to be positioned at a proper distance for their weapons, and one of them is physical attacks.
+The optimal weight for a 4/6 motion depends on the % of free space and as we can see in these tables:
+Table 1. Weight with engine Fusion
+Code:
+[ 4/6 ] [ 3/5 ]
+Toneladas T.Libre %Libre T.Libre %Libre
+70 41 58,57 48 68,57
+75 42,5 56,67 51,5 68,67
+80 42,5 53,13 54,5 68,13
+85 42,5 50,00 57,5 67,65
+90 41 45,56 60,5 67,22
+95 37,5 39,47 63 66,32
+100 30,5 30,50 65 65,00
+Table 2. Weight with XL engine
+Code:
+[ 4/6 ] [ 3/5 ]
+Toneladas T.Libre %Libre T.Libre %Libre
+70 49 70,00 52,5 75,00
+75 52 69,33 56,5 75,33
+80 53,5 66,88 60 75,00
+85 56 65,88 64 75,29
+90 57,5 63,89 67,5 75,00
+95 58 61,05 71 74,74
+100 56,5 56,50 74,5 74,50
+In the case we're dealing with in this post, the assault mechs, we see for a 4/6 motion, that from 85t (fusion) or 90t for (XL) the free weight declines, so with that weight and motion factor it starts to be less efficient.
+And the only advantage is the ability to carry more armor and more internal structure.
+We can only see from here that free space is a good use of it.
+Sorry about the roar.
+Top
+God and Davion
+Post subject: Re: The assault mechs and you.
+Posted: Tue Dec 15, 2009 5:38 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+Thank you so much for the Xanton board.
+Ertywert, the mech you're talking about, the 4/6/4 assault mech, is the Victor. I haven't commented on it in the report. It's not mediocre. The Victor is the mech with the most mobile AC20 of all 3025. But it has to pay a very high price, the armor. It has a powerful weapon and doesn't hurt more than 10 boxes and has 160 armor points (there are other versions with less, but those are better left to the suicide bombers).
+It's not that it's bad, it could be better, but it'll be fine if it' s used in conditions (avoid getting shot at a distance, look for backs, fight in a city). Yes, to do damage you have to get closer and close is where you can do more damage mechs.
+The Marauder II and the Marauder 3D have the same weapons. The 75-ton Marauder fails because of its lack of armor, its heat problems and its wonderful ton of orphaned ammunition in the left torso so you can kill it with just one critic. The 3D version is a little better for not having ammunitions. The 3-M is fine for being a little more heat efficient.
+_________________
+Battletech Agent 346.
+Top
+ERTYWERT
+Post subject: Re: The assault mechs and you.
+Posted: Tue Dec 15, 2009 6:39 pm
+Regular
+Joined: Mon Aug 31, 2009 3:21 pm
+Posts: 39
+Reputation: 0
+Highscores: 5
+That was a detail I forgot to comment on, the misplaced ammo that.
+_________________
+__________________________________________________
+Top
+Page 1 of 1
+[ 6 posts ]
+Board index » ClassicBattletech » Officers' Lounge
+Contact Us | All times are UTC
+Who is online
+Users browsing this forum: Alexa [Bot] and 0 guests
+You cannot post new topics in this forum
+You cannot reply to topics in this forum
+You cannot edit your posts in this forum
+You cannot delete your posts in this forum
+You cannot post attachments in this forum
+Jump to:
+Select a forum
+------------------ ClassicBattletech
+General Discussion
+News
+Introductions
+BattleTech World
+Rules
+Translations
+Officers' Lounge
+Help Desk
+Workshop
+Miniatures
+Arsenal
+Software
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+mechispania blog ‹ classicbattletech.es
+Powered by phpBB © 2000, 2002, 2005, 2007 phpBB Group
+Hosted by FreeForums.org | Create a free forum
