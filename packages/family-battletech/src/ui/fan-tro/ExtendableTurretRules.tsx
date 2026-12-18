@@ -12,7 +12,7 @@ export default function ExtendableTurretRules() {
       </p>
       <p>
         {
-          "In the app the item is called Extendable Turret. It is Fan-made, so every edition offers it at the Custom (Fan-made) rules level in the 'Mech editor: add it to the head or a torso, then open each weapon's Actions and put it in the turret. The record sheet weighs and prices it. On the Classic map board, pick the 'Mech in its turn and press Raise turret or Lower turret. The board's line of sight is flat (a building, cliff, cave or third woods hex blocks it whatever the levels), so we read \"one level higher\" this way: a raised turret sees over any hex whose ground is no higher than the ground its 'Mech stands on. A 'Mech that mounts one cannot be downloaded for MegaMekLab. \"Our part\" says where we filled a gap or made a choice."
+          "In the app the item is called Extendable Turret. It is Fan-made, so every edition offers it at the Custom (Fan-made) rules level in the 'Mech editor: add it to the head or a torso, then open each weapon's Actions and put it in the turret. The record sheet weighs and prices it. On the Classic map board, pick the 'Mech in its turn and press Raise turret or Lower turret. The board traces line of sight by levels, so a raised turret simply stands one level above its 'Mech's eyes: its guns see over a hill or building that would hide the 'Mech, and an enemy may see the turret alone over the same cover. A 'Mech that mounts one cannot be downloaded for MegaMekLab. \"Our part\" says where we filled a gap or made a choice."
         }
       </p>
       {EXTENDABLE_TURRET_FLUFF.map((part) => (

@@ -1,5 +1,5 @@
 import type { JSX, KeyboardEvent as ReactKeyboardEvent } from "react";
-import { DEPLOY_FILL, TERRAIN, boardSize, centreOf, cornersOf, hexAt, type HexCoord, type MapFile, type MapHex } from "./format";
+import { DEPLOY_FILL, TERRAIN, boardSize, centreOf, cornersOf, hexAt, neighbours, type HexCoord, type MapFile, type MapHex } from "./format";
 import { facingAngle, facingLabel, unitAt, unitLabel, weightRank, type BoardUnit } from "./units";
 
 /**
@@ -7,7 +7,7 @@ import { facingAngle, facingLabel, unitAt, unitLabel, weightRank, type BoardUnit
  * no network — so a page may show the same map twice, or show a map beside a battle log.
  *
  * Each hex is filled with its ground's colour, carries a small mark for the ground (trees, water lines, a building
- * outline), shows its elevation when it stands above the map's level, and is tinted when a side deploys there. A
+ * outline), shows its level when it stands above the map's level, is shaded darker the higher it stands with a contour line where the ground drops, and is tinted when a side deploys there. A
  * pickable hex is a button, so the board works from a keyboard as well as a finger.
  *
  * A unit on the board is drawn as its kind: a 'Mech is a hexagonal base sized by its weight class with a small mark for
@@ -131,10 +131,39 @@ function GroundMark({ kind, x, y, size }: { kind: MapHex["terrain"]; x: number; 
   }
 }
 
+/** The brown of a hill's shading and its contour lines. */
+const HILL = "#5b3a17";
+
+/** How dark a hill's shading is: a little more each level, never hiding the ground's colour. */
+const hillShade = (elevation: number): number => Math.min(0.08 * elevation, 0.48);
+
+/**
+ * The sides of a hex where the ground drops to a lower neighbour, as line ends, so a hill reads by its contours as a
+ * printed map's does. Building hexes take no contours: their elevation is the roof's.
+ */
+function contourSides(map: MapFile, column: number, row: number, size: number): { x1: number; y1: number; x2: number; y2: number }[] {
+  const hex = hexAt(map, column, row);
+  if (hex === null || hex.elevation === 0 || hex.terrain === "building") return [];
+  const middle = centreOf(column, row, size);
+  const corners = cornersOf(column, row, size);
+  const near = neighbours(map, column, row).map((place) => ({ place, at: centreOf(place.column, place.row, size) }));
+  const out: { x1: number; y1: number; x2: number; y2: number }[] = [];
+  corners.forEach((a, index) => {
+    const b = corners[(index + 1) % corners.length] ?? a;
+    const across = { x: a.x + b.x - middle.x, y: a.y + b.y - middle.y };
+    const other = near.find((one) => Math.hypot(one.at.x - across.x, one.at.y - across.y) < size * 0.5);
+    if (other === undefined) return;
+    const next = hexAt(map, other.place.column, other.place.row);
+    if (next === null || next.terrain === "building" || next.elevation >= hex.elevation) return;
+    out.push({ x1: a.x, y1: a.y, x2: b.x, y2: b.y });
+  });
+  return out;
+}
+
 /** What a screen reader hears for one hex, and for the unit that stands there. */
 export function hexLabel(column: number, row: number, hex: MapHex, unit?: BoardUnit): string {
   const ground = TERRAIN[hex.terrain].label;
-  const height = hex.elevation === 0 ? "" : `, elevation ${String(hex.elevation)}`;
+  const height = hex.elevation === 0 ? "" : hex.terrain === "building" ? `, ${String(hex.elevation)} levels high` : `, level ${String(hex.elevation)}`;
   const note = hex.note === undefined ? "" : `, ${hex.note}`;
   const held = unit === undefined ? "" : `, holds ${unit.name} facing ${facingLabel(unit.facing)}`;
   return `Column ${String(column)}, row ${String(row)}: ${ground}${height}${note}${held}`;
@@ -328,8 +357,12 @@ export function Board({ map, units = [], highlight = [], onPick, size = 24 }: Bo
         <g key={key(column, row)} data-hex={key(column, row)} data-ground={hex.terrain} {...pick} style={onPick === undefined ? undefined : { cursor: "pointer" }}>
           <title>{label}</title>
           <polygon points={corners} fill={TERRAIN[hex.terrain].fill} stroke={INK} strokeWidth={1} />
+          {hex.elevation > 0 && hex.terrain !== "building" && <polygon data-hill={hex.elevation} points={corners} fill={HILL} fillOpacity={hillShade(hex.elevation)} stroke="none" />}
           {deployTint !== undefined && <polygon points={corners} fill={deployTint} stroke={deployEdge} strokeWidth={2} />}
           <GroundMark kind={hex.terrain} x={middle.x} y={middle.y} size={size} />
+          {contourSides(map, column, row, size).map((side, index) => (
+            <line key={index} data-contour="" {...side} stroke={HILL} strokeWidth={size * 0.09} strokeLinecap="round" style={{ pointerEvents: "none" }} />
+          ))}
           {hex.elevation > 0 && (
             <text
               x={middle.x}

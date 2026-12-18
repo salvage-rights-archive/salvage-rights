@@ -75,18 +75,18 @@ describe("the range between two hexes", () => {
   });
 });
 
-describe("the line of sight (pp. 99-100)", () => {
+describe("the line of sight on flat ground (pp. 99-100)", () => {
   it("is clear over open ground, and the two ends are left out of it", () => {
     expect(lineOfSight(map, { column: 1, row: 1 }, { column: 1, row: 4 })).toEqual({ clear: true, woods: 0 });
     expect(lineOfSight(map, { column: 1, row: 1 }, { column: 5, row: 5 })).toEqual({ clear: true, woods: 0 });
   });
 
   it("is stopped by a building on the way, and says which hex", () => {
-    const town = setHex(map, 1, 2, { terrain: "building" });
+    const town = setHex(map, 1, 2, { terrain: "building", elevation: 2 });
     expect(lineOfSight(town, { column: 1, row: 1 }, { column: 1, row: 4 })).toEqual({
       clear: false,
       blocker: { column: 1, row: 2 },
-      why: "Building at column 1, row 2 blocks the line of sight.",
+      why: "Building at column 1, row 2 rises to level 2 and blocks the line of sight (p. 100).",
     });
     expect(lineOfSight(town, { column: 1, row: 2 }, { column: 1, row: 4 })).toEqual({ clear: true, woods: 0 });
   });
@@ -145,9 +145,9 @@ describe("whether a shot may be taken", () => {
   });
 
   it("refuses a shot through a building, and says what stops it", () => {
-    const town = setHex(map, 1, 2, { terrain: "building" });
+    const town = setHex(map, 1, 2, { terrain: "building", elevation: 2 });
     const behind = scout({ column: 1, row: 4 });
-    expect(shotProblem(town, [unit(), behind], unit(), behind)).toBe("Building at column 1, row 2 blocks the line of sight.");
+    expect(shotProblem(town, [unit(), behind], unit(), behind)).toBe("Building at column 1, row 2 rises to level 2 and blocks the line of sight (p. 100).");
   });
 
   it("lists the enemies a unit may fire at now", () => {

@@ -7,9 +7,15 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "Hills, canyons and true line of sight on the map board",
+    text: "The Classic map board now reads the levels of the ground the way Total Warfare does. A standing 'Mech's eyes are two levels above its hex, a vehicle's one; a hill, building, woods or water in the way blocks only when it is as high as both units, or stands next to one and is as high as that one. So a 'Mech on a hill sees over the woods below, a Level 1 building no longer hides a 'Mech behind it, and a 'Mech in Depth 2 water is hidden from everything above the surface. A hex one level above a standing 'Mech's ground, next to it on the line, gives it partial cover, unless the shot comes from higher up. When the line runs exactly between two hexes, the board picks the side that shelters the target. Hills are shaded and outlined by their contours. Redstone Canyon is now cut three levels into a plateau with a ramp down each wall, Tycho Scarp's plateau climbs in steps at its break, Halden's hill and the Ridge Line have real slopes, and a new map, Broken Hills, has two summits either side of a creek. The extendable turret now simply adds a level to whichever end raises it.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "Raise the turret on the map board",
-    text: "Thunder's extendable turret now works on the Classic map board. Pick the 'Mech in its turn and press Raise turret: a mast rises on its token, and its turret guns can fire over a building or a woods line no higher than the ground it stands on. Enemies can shoot back at the raised turret alone, at +1 for partial cover, and only that location can be hit. Moving or falling brings it down, and a critical hit on it jams it where it is. The board's line of sight is flat, so how high one level reaches is our reading.",
+    text: "Thunder's extendable turret now works on the Classic map board. Pick the 'Mech in its turn and press Raise turret: a mast rises on its token, and its turret guns see one level higher, over cover that would hide the 'Mech. Enemies can shoot back at the raised turret alone, at +1 for partial cover, and only that location can be hit. Moving or falling brings it down, and a critical hit on it jams it where it is. The board's line of sight is flat, so how high one level reaches is our reading.",
   },
   {
     date: "2026-12-17",
