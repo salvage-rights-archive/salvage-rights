@@ -45,6 +45,16 @@ describe("Dig Dispatches on a family tile", () => {
     expect(screen.getByTestId("family-tile").contains(box)).toBe(true);
   });
 
+  it("names the summary with its visible text first, then the family (WCAG 2.5.3)", () => {
+    tile(2, NEWS);
+    const summary = screen.getByTestId("dig-dispatches").querySelector("summary");
+    const visible = (summary?.textContent ?? "").replace(/\s+/g, " ").trim();
+    expect(visible).toMatch(/^Dig Dispatches latest /);
+    const label = summary?.getAttribute("aria-label") ?? "";
+    expect(label.startsWith(visible)).toBe(true);
+    expect(label.length).toBeGreaterThan(visible.length);
+  });
+
   it("shows the older dispatches on a button press", () => {
     tile(2, NEWS);
     fireEvent.click(screen.getByRole("button", { name: "Show 2 older" }));

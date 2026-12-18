@@ -26,10 +26,12 @@ export function DigDispatches({ familyName, dispatches }: { familyName: string; 
   if (dispatches === undefined || dispatches.length === 0) return null;
   const shown = all ? dispatches : dispatches.slice(0, DISPATCHES_SHOWN);
   const older = dispatches.length - shown.length;
+  // The summary's accessible name must start with its visible text (WCAG 2.5.3, axe label-content-name-mismatch).
+  const latest = dayOf(shown[0]?.date ?? "");
   return (
     <details className="sr-dispatches" data-testid="dig-dispatches">
-      <summary aria-label={`Dig Dispatches, ${familyName}`}>
-        Dig Dispatches <span className="sr-dispatches__latest">latest {dayOf(shown[0]?.date ?? "")}</span>
+      <summary aria-label={`Dig Dispatches latest ${latest}, ${familyName}`}>
+        Dig Dispatches <span className="sr-dispatches__latest">latest {latest}</span>
       </summary>
       <ol className="sr-dispatches__list">
         {shown.map((dispatch) => (
