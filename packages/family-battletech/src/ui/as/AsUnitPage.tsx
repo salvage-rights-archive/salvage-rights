@@ -5,13 +5,13 @@ import { printUnitHref } from "./AsForces";
 import { Link, useBlocker, useLocation, useNavigate, useSearchParams } from "react-router";
 import { AS_AEROSPACE_ROLES, AS_EDITION, AS_GROUND_ROLES, AS_UNIT_TYPES, SKILLS } from "../../data/alpha-strike";
 import { DEFAULT_EDITION } from "../../data/editions";
-import { pleiadesSpecOf } from "../../data/pleiades-designs";
+import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { conversionDraft } from "../../rules/as-convert";
 import { convertClassicMech, convertClassicVehicle } from "../../rules/as-convert-all";
 import { loadCatalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
-import { pleiadesDesignOf } from "../../rules/pleiades-designs";
+import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
@@ -278,7 +278,7 @@ export default function AsUnitPage() {
         if (!live) return;
         if (!entry) {
           // A Pleiades design (BattleMech or Combat Vehicle) or a team sample opens as a converted card for review when it is not saved on this device yet.
-          const spec = pleiadesSpecOf(id);
+          const spec = homebrewSpecOf(id);
           const team = teamSampleSpecOf(id);
           if (spec !== undefined || team !== undefined) {
             const catalog = await loadCatalog();
@@ -286,7 +286,7 @@ export default function AsUnitPage() {
             if (team !== undefined) {
               setLoaded({ state: "ready", storage, unit: teamSampleCardOf(id, catalog, DEFAULT_EDITION), isNew: true, review: true });
             } else {
-              const record = pleiadesDesignOf(id, DEFAULT_EDITION, catalog);
+              const record = homebrewDesignOf(id, DEFAULT_EDITION, catalog);
               const conversion = spec!.family === "vehicle" ? convertClassicVehicle(record as VehicleRecord, catalog) : convertClassicMech(record as MechRecord, catalog);
               setLoaded({ state: "ready", storage, unit: conversionDraft(record, conversion, id, new Date().toISOString()), isNew: true, review: true });
             }

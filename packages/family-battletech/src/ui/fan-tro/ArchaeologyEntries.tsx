@@ -1,10 +1,13 @@
 // The entries on the Archaeology-TRO pages: a fact list, a catalog row, an armor mapping and a saved Solaris7 work.
 import { Fragment, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
+import type { SampsonDesign, SampsonPage } from "../../data/archaeology-sampson";
 import type { Solaris7Work } from "../../data/solaris7-bays";
 import HexapodRules from "./HexapodRules";
 import { BuiltMark } from "./ArchaeologyTiles";
-import { rowBuilt, workBuilt } from "./archaeology";
+import { designBuilt, rowBuilt, workBuilt } from "./archaeology";
+import { Link } from "react-router";
+import { sampsonUnitsOf } from "./sampson-records";
 import ExtendableTurretRules from "./ExtendableTurretRules";
 
 /** The team's write-ups that go with a work, where we built its rules into the app: by `author/work id`. */
@@ -140,6 +143,93 @@ export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author
         {houseRules.map((HouseRule, i) => (
           <HouseRule key={i} />
         ))}
+      </div>
+    </details>
+  );
+}
+
+/** The original and archive links of one recovered page. */
+export function PageLinks({ page }: { page: SampsonPage }) {
+  return (
+    <p className="ft-links">
+      <a className="bt-button bt-button--secondary" href={page.originalUrl} target="_blank" rel="noreferrer">
+        Original page
+      </a>
+      <a className="bt-button bt-button--secondary" href={page.archiveUrl} target="_blank" rel="noreferrer">
+        {`Archive capture, ${page.archivedWhen}`}
+      </a>
+    </p>
+  );
+}
+
+export function PageEntry({ page }: { page: SampsonPage }) {
+  return (
+    <details className="ft-entry">
+      <summary>
+        <span className="ft-entry__name">{page.title}</span>
+        <span className="ft-entry__meta">{page.file}</span>
+      </summary>
+      <div className="ft-entry__body">
+        <p>{page.holds}</p>
+        <PageLinks page={page} />
+      </div>
+    </details>
+  );
+}
+
+const MARKS = { "*": "uses Tactical Handbook equipment", "#": "uses special equipment from the R+D page or another site" } as const;
+
+export function DesignEntry({ design, page }: { design: SampsonDesign; page?: SampsonPage }) {
+  const mass = design.tons === null ? "mass not printed" : `${design.tons.toLocaleString("en")} t`;
+  const fields: Field[] = [
+    { label: "Catalogue", value: design.catalogClass },
+    { label: "Kind", value: design.kind },
+    { label: "Mass", value: mass },
+    { label: "By", value: design.by },
+  ];
+  if (design.mark !== undefined) fields.push({ label: "Catalogue mark", value: `${design.mark} ${MARKS[design.mark]}` });
+  if (design.mordel !== undefined) fields.push({ label: "On Mordel", value: design.mordel });
+  const units = sampsonUnitsOf(design.id);
+  if (units.length === 0) fields.push({ label: "Built", value: "Not yet: the record is still to be built and checked." });
+  return (
+    <details className="ft-entry">
+      <summary>
+        <span className="ft-entry__name">
+          {design.name}
+          {designBuilt(design) && <BuiltMark />}
+        </span>
+        <span className="ft-entry__meta">{`${design.kind}, ${mass}`}</span>
+      </summary>
+      <div className="ft-entry__body">
+        {design.fluff.length === 0 ? <p>The page prints the design without a description.</p> : design.fluff.map((text, i) => <p key={i}>{text}</p>)}
+        <Fields fields={fields} />
+        {units.length > 0 && (
+          <>
+            <p className="ft-built-note">{`Built and in the game: ${units.length === 1 ? "one unit" : `${String(units.length)} units`}, each with what does not add up in its notes.`}</p>
+            <ul className="ft-units">
+              {units.map((unit) => (
+                <li key={unit.id}>
+                  <span>{`${unit.name} (${unit.where})`}</span>{" "}
+                  <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Open`} to={unit.editor}>
+                    Open
+                  </Link>{" "}
+                  <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Record sheet`} to={unit.sheet}>
+                    Record sheet
+                  </Link>
+                  {unit.card !== undefined && (
+                    <>
+                      {" "}
+                      <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Alpha Strike card`} to={unit.card}>
+                        Alpha Strike card
+                      </Link>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+        {page !== undefined && <PageLinks page={page} />}
       </div>
     </details>
   );

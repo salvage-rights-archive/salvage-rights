@@ -24,6 +24,7 @@ import { ConfigurationRows } from "../editor/ConfigurationRows";
 import LevelSelect from "../editor/LevelSelect";
 import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { aeroMagazineList, aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
+import { sampsonAeroListFor } from "../../rules/sampson-aero";
 import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -247,6 +248,7 @@ export default function AeroHomePage() {
                 <p>{`Builds: ${edition.types.filter((t) => typeReady(edition.id, t.type)).map((t) => t.label).join(", ")}.`}</p>
                 {aeroReadyMadeList(edition.id).length > 0 && <p className="bt-hint">{`Ready-made: ${String(aeroReadyMadeList(edition.id).length)} designs the book prints, under Build a new unit.`}</p>}
                 {aeroMagazineList(edition.id).length > 0 && <p className="bt-hint">{`Magazine: ${String(aeroMagazineList(edition.id).length)} BattleTechnology designs, under Build a new unit.`}</p>}
+                {sampsonAeroListFor(edition.id).length > 0 && <p className="bt-hint">{`Fan-made: ${String(sampsonAeroListFor(edition.id).length)} Sampson Mechanized Industries designs (Archaeology-TRO), under Build a new unit.`}</p>}
                 <p className="bt-hint">{count === 0 ? "No units saved." : `${String(count)} ${count === 1 ? "unit" : "units"} saved.`}</p>
                 <button
                   type="button"

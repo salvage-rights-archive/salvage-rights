@@ -2,14 +2,16 @@
 // The rows are catalog rows so they can be mounted in the builders. Most are Fan-made (custom);
 // the Ultra PPC, a 50-damage range-75 area weapon built as a practical joke, is Unlimited.
 // The site cards keep the provenance: who posted the material, when, the original and archive URLs,
-// what was gathered and left out, and the rights position (no reuse permission was granted).
+// what was gathered and left out, and the rights position of each site.
 import type { EquipmentGroup } from "../rules/catalog";
+import { SAMPSON_DESIGNS, SAMPSON_HISTORY, SAMPSON_PAGES, SAMPSON_PHILOSOPHY } from "./archaeology-sampson";
+import type { SampsonDesign, SampsonPage } from "./archaeology-sampson";
 
 export const ARCHAEOLOGY_SAMPSON_BOOK = { book: "Archaeology-TRO: Sampson Mechanized Industries", page: 1 };
 export const ARCHAEOLOGY_SAMPSON_CREDIT =
-  "Nic and Chris, Sampson Mechanized Industries (Nic's BattleTech Page). Archived dead-site fan work; no reuse permission found.";
+  "Nic and Chris, Sampson Mechanized Industries (Nic's BattleTech Page). Archived dead-site fan work, shared by its authors with their readers; reproduced with credit.";
 export const ARCHAEOLOGY_ULTRA_PPC_CREDIT =
-  "Nic and Chris, with the Ultra PPC credited to Greg Loken (Sampson Mechanized Industries, Nic's BattleTech Page). Archived dead-site fan work; no reuse permission found.";
+  "Nic and Chris, with the Ultra PPC credited to Greg Loken (Sampson Mechanized Industries, Nic's BattleTech Page). Archived dead-site fan work, shared by its authors with their readers; reproduced with credit.";
 
 export interface ArchaeologyArmorMapping {
   readonly sourceName: string;
@@ -34,7 +36,19 @@ export interface ArchaeologySite {
   readonly rights: string;
   readonly itemIds: readonly string[];
   readonly armor?: readonly ArchaeologyArmorMapping[];
+  /** Every page of the site we recovered, each with its original address and archive copy. */
+  readonly pages?: readonly SampsonPage[];
+  /** The site's own story, as printed, under headings. */
+  readonly story?: readonly { readonly heading: string; readonly paragraphs: readonly string[]; readonly credit: string }[];
+  /** The designs the site presents, with their own text. */
+  readonly designs?: readonly SampsonDesign[];
 }
+
+const SAMPSON_STORY_CREDIT = "By Nic and Chris, from the history page of Sampson Mechanized Industries (samphist.html), as printed.";
+
+/** The owner's ruling (2026-12-17) on Sampson's pages, and the wording it rests on. */
+export const ARCHAEOLOGY_SAMPSON_SHARING =
+  "Shared by its authors: the main page offers the designs to its readers (\"We have everything from low-tech vehicles for the warrior on a budget to highly advanced assault battlemechs for those with C-Bills to spare. We only ask that you use these weapons wisely.\"), invites readers to send in designs for the catalogue, and asks only to be told of problems: \"Legal note: this is an unofficial page. If anyone has a problem with our use of anything in this page, E-Mail us and we will fix it.\" The owner rules that sharing is clearly intended. We reproduce the authors' text with credit and link the original and the archive copy of every page; the game rules for their equipment and units are restated in our words. The reader-submitted designs (the Gunslinger and the four Net Mechs pages) were sent to the site for display and are credited to the names the pages print. Unofficial; the page carries FASA's BattleTech trademark notice.";
 
 const SAMPSON_ITEMS = [
   "mini-grenade-is",
@@ -64,21 +78,27 @@ export const ARCHAEOLOGY_SITES: readonly ArchaeologySite[] = [
   {
     id: "sampson",
     title: "Sampson Mechanized Industries (Nic's BattleTech Page)",
-    meta: "18 retained terms · 21 catalog rows · archived 8 Feb 2000",
-    postedBy: "Nic and Chris, Nic's BattleTech Page (Sampson Mechanized Industries); the Ultra PPC is credited to Greg Loken.",
+    meta: "36 pages · 31 designs built as 38 units, in every edition from 1998 on · 21 catalog rows · archived from Dec 1998",
+    postedBy:
+      "Nic and Chris, Nic's BattleTech Page (Sampson Mechanized Industries); the Ultra PPC is credited to Greg Loken, the Gunslinger to its designer David Matthew Gottlieb, and the Net Mechs designs to Nathan Galeotti, John Almond and an unnamed reader.",
     postedWhen:
-      "No posting date is printed on the equipment page. The site main page is dated 29 February 2000 and the catalog 4 November 1999; the Wayback Machine captured the equipment page on 8 February 2000.",
-    archivedWhen: "8 February 2000",
-    checkedOn: "15 December 2026",
-    originalUrl: "http://infoweb.magi.com/~chopla/nicholas/equip.html",
-    archiveUrl: "https://web.archive.org/web/20000208051856/http://infoweb.magi.com/~chopla/nicholas/equip.html",
+      "Two pages print a date: the Halifax Exploratory Cruiser \"Last Updated: Monday, September 16, 1996\" and the history page \"Last Updated: February 7, 1997\". The others print none. The Wayback Machine first captured the site on 1 December 1998 and last in December 2002; each page's text is the same in all its captures.",
+    archivedWhen: "1 December 1998 to December 2002 (each page's first capture is listed with it)",
+    checkedOn: "17 December 2026",
+    originalUrl: "http://infoweb.magi.com/~chopla/nicholas/NIC2.html",
+    archiveUrl: "https://web.archive.org/web/19981203043232/http://infoweb.magi.com/~chopla/nicholas/NIC2.html",
     gathered:
-      "New Equipment page: 9 sections / 19 named terms. 18 retained terms are cataloged here: 'Mech Grenades (Mini-Grenade, Grenade, Demolition Charge), EMP Cannons (Small, Medium, Large), Ground-Effect Jump Jets, Screamer NARC Pods, Heavy Flamers (Medium Flamer and \"Block Clearer\" Ultra-Heavy Flamer), Ultra PPC, Mech Buster Assault Cannon (Light and Heavy models), Spider Drones (Basic and Advanced drones, Bomb/Sensor/Courier modules) and Stealth Cloak. The two Mech Buster models are separate rows; their two ammunition bins and the Screamer pod bin are catalog rows too.",
+      "The whole site as the Wayback Machine kept it: 36 pages (main page, history and design philosophies, both catalogues, the R+D equipment page, 23 design pages and 4 Net Mechs pages), listed below with their original and archive links. All 28 catalogue links are recovered, the Black Widow BLWD-03 and the Conqueror DropShip included (the catalogue links conquer.htm; the page is at conquer.html). 31 designs: 16 'Mechs, 2 vehicles, 1 DropShip, 1 WarShip, 3 aerospace fighters, the Gunslinger and 7 reader designs; their own text is on this page. New Equipment page: 9 sections / 19 named terms. 18 retained terms are cataloged here: 'Mech Grenades (Mini-Grenade, Grenade, Demolition Charge), EMP Cannons (Small, Medium, Large), Ground-Effect Jump Jets, Screamer NARC Pods, Heavy Flamers (Medium Flamer and \"Block Clearer\" Ultra-Heavy Flamer), Ultra PPC, Mech Buster Assault Cannon (Light and Heavy models), Spider Drones (Basic and Advanced drones, Bomb/Sensor/Courier modules) and Stealth Cloak. The two Mech Buster models are separate rows; their two ammunition bins and the Screamer pod bin are catalog rows too.",
     excluded:
-      "Heavy Flamer is left out: it is an exact existing Mordel match (Equipment id 156 \"Heavy Flamer\"). Only the retained terms are cataloged here.",
-    rights:
-      "No reuse permission found on the recovered pages; not granted. The original site is dead (DNS fails). Archived content is recorded for provenance; the fan rules and text remain the authors'.",
+      "Heavy Flamer is left out: it is an exact existing Mordel match (Equipment id 156 \"Heavy Flamer\"). Only the retained terms are cataloged here. Left out of the site: the MIDI jukebox (film and TV tunes that are not Sampson's), the authors' e-mail addresses, and the personal pages on the same host (a home page, an HTML tutorial, family photos), none of which carry BattleTech material.",
+    rights: `${ARCHAEOLOGY_SAMPSON_SHARING} The original site is dead (DNS fails).`,
     itemIds: SAMPSON_ITEMS,
+    pages: SAMPSON_PAGES,
+    story: [
+      { heading: "The History of Sampson", paragraphs: SAMPSON_HISTORY, credit: SAMPSON_STORY_CREDIT },
+      { heading: "Sampson Design Philosophies", paragraphs: SAMPSON_PHILOSOPHY, credit: SAMPSON_STORY_CREDIT },
+    ],
+    designs: SAMPSON_DESIGNS,
   },
   {
     id: "pryderock",

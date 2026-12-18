@@ -47,6 +47,10 @@ class Slots {
     const free = this.cells(location);
     return free.find((start) => Array.from({ length: slots }, (_, i) => start + i).every((slot) => free.includes(slot)));
   }
+  /** Takes `count` cells from `slot` on, whatever holds them: an item the sheet places itself (a split weapon). */
+  reserve(location: LocationCode, slot: number, count: number): void {
+    this.free.set(location, this.cells(location).filter((cell) => cell < slot || cell >= slot + count));
+  }
   /** The same, taking the cells: the first slot of the run. */
   take(location: LocationCode, slots: number): number | undefined {
     const start = this.find(location, slots);
@@ -65,6 +69,8 @@ export interface PlacedMounts {
   arms?: MechRecord["arms"];
   /** Jump jets the sheet does not place: two to a leg, then the side torsos (Third Edition p. 43). */
   jump: number;
+  /** The jump jet those are. Absent: the Inner Sphere one. */
+  jetId?: string;
   /** Every heat sink the sheet counts, the engine's free ones included. */
   heatSinks: number;
   /** The engine's rating: a sink for each 25 of it sits in the engine. */
@@ -75,12 +81,19 @@ export interface PlacedMounts {
   cells?: Readonly<Record<string, number>>;
   /** The engine's slots at the top of each side torso (an XL engine's three). Absent: none. */
   sideEngine?: number;
+  /** A sheet whose layout does not fit: an item that finds no room stays unplaced (the slot check reports it) instead of stopping the build. */
+  overflow?: true;
+  /** A four-legged 'Mech, whether or not the sheet puts an item in a front leg. */
+  quad?: true;
+  /** Cells the sheet fills itself, kept out of the builder's way: [location, first slot, count]. */
+  reserve?: readonly (readonly [LocationCode, number, number])[];
 }
 
 /** Every mount of a design: the sheet's weapons and rounds, then its unplaced jump jets, then the heat sinks the engine does not hold. */
 export function placedMounts(spec: PlacedMounts): Mount[] {
-  const { catalog, editionId, sinkId = "heat-sink-is" } = spec;
+  const { catalog, editionId, sinkId = "heat-sink-is", jetId = "jump-jet-is" } = spec;
   const slots = new Slots(spec.arms, spec.sideEngine);
+  for (const [location, slot, count] of spec.reserve ?? []) slots.reserve(location, slot, count);
   const mounts: Mount[] = [];
   const idOf = mountIds();
   const rowOf = (equipmentId: string) => catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
@@ -90,32 +103,35 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
   const put = (equipmentId: string, location: LocationCode, rear = false, amount?: number): void => {
     const needed = slotsOf(equipmentId, amount);
     const slot = needed === 0 ? (slots.find(location, 0) ?? 0) : slots.take(location, needed);
-    if (slot === undefined) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
-    mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}), ...(amount === undefined ? {} : { amount }) });
+    if (slot === undefined && spec.overflow !== true) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
+    const at = slot === undefined ? { location: null, slot: null } : { location, slot };
+    mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", ...at, ...(rear ? { rear: true as const } : {}), ...(amount === undefined ? {} : { amount }) });
   };
+  // A four-legged design (one with an item in a front leg) has four legs where a biped has its legs and arms.
+  const quad = spec.quad === true || spec.items.some(([, location]) => location === "FLL" || location === "FRL");
   for (const [id, location, count = 1, rear, amount] of spec.items) {
     for (let i = 0; i < count; i++) put(id, location as LocationCode, rear === true, amount);
   }
   let jets = 0;
-  for (const location of ["LL", "RL", "LT", "RT"] as LocationCode[]) {
-    while (jets < spec.jump && slots.find(location, slotsOf("jump-jet-is")) !== undefined) {
-      put("jump-jet-is", location);
+  for (const location of (quad ? ["RLL", "RRL", "FLL", "FRL", "LT", "RT"] : ["LL", "RL", "LT", "RT"]) as LocationCode[]) {
+    while (jets < spec.jump && slots.find(location, slotsOf(jetId)) !== undefined) {
+      put(jetId, location);
       jets += 1;
     }
   }
-  if (jets < spec.jump) throw new Error(`${spec.model}: no room for its ${String(spec.jump)} jump jets`);
+  if (jets < spec.jump && spec.overflow !== true) throw new Error(`${spec.model}: no room for its ${String(spec.jump)} jump jets`);
+  for (; jets < spec.jump; jets++) put(jetId, "CT");
   // The sinks the engine does not hold, the sheets placing none: the legs, the side torsos, the arms, the centre torso and the head.
   const held = Math.min(spec.heatSinks, Math.floor(spec.engine / 25));
   let placed = 0;
-  // A four-legged design (one with an item in a front leg) has four legs where a biped has its legs and arms.
-  const quad = spec.items.some(([, location]) => location === "FLL" || location === "FRL");
   for (const location of (quad ? ["FLL", "FRL", "RLL", "RRL", "LT", "RT", "CT", "HD"] : ["LL", "RL", "LT", "RT", "LA", "RA", "CT", "HD"]) as LocationCode[]) {
     while (placed < spec.heatSinks - held && slots.find(location, slotsOf(sinkId)) !== undefined) {
       put(sinkId, location);
       placed += 1;
     }
   }
-  if (placed < spec.heatSinks - held) throw new Error(`${spec.model}: no room for its ${String(spec.heatSinks - held)} placed heat sinks`);
+  if (placed < spec.heatSinks - held && spec.overflow !== true) throw new Error(`${spec.model}: no room for its ${String(spec.heatSinks - held)} placed heat sinks`);
+  for (; placed < spec.heatSinks - held; placed++) put(sinkId, "CT");
   return mounts;
 }
 

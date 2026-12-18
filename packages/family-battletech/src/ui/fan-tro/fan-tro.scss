@@ -436,3 +436,17 @@
   color: var(--sr-ok);
   font-weight: 600;
 }
+
+/* The units built from a Sampson design entry, one line each with its links. */
+.ft-units {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.ft-units li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}

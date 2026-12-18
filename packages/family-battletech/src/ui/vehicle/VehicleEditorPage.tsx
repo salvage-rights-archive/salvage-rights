@@ -42,8 +42,8 @@ import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
 import { DEFAULT_EDITION, bvLabel, bvSpelled, bvWord, editionName } from "../../data/editions";
-import { pleiadesSpecOf } from "../../data/pleiades-designs";
-import { pleiadesDesignOf } from "../../rules/pleiades-designs";
+import { homebrewSpecOf } from "../../data/homebrew-designs";
+import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
@@ -82,8 +82,8 @@ function Loader({ id }: { id: string }) {
         if (!live) return;
         if (!entry) {
           // A Pleiades design opens as a preview in Classic when it is not saved on this device yet.
-          const spec = pleiadesSpecOf(id);
-          if (spec?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
+          const spec = homebrewSpecOf(id);
+          if (spec?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
           else {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
